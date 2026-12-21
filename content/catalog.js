@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221m";
+window.BUILD = "20261221n";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -851,6 +851,33 @@ LESSONS["m3/religion"] = [
    ["Around the World", ["Have you ever explored the world?", "A tour around Cairo: comparing places", "Travel writing"]],
    ["Young Innovators", ["Turning ideas into impact", "Inspiring young inventors", "An invention for my community"]]
   ].forEach(([u, ls], k) => add("m2/english", "m2-en", `m2-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  // إنجليزي تانية إعدادي: الشرط الأول والثاني (الوحدة 6 كما في الكتاب) + مراجعتا الوحدات
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m2/english"] = [
+      L("m2-en-1-1", "m2-en-u1.js", "Unit 1: Gen Alpha", "Meet Gen Alpha"),
+      L("m2-en-1-2", "m2-en-u1.js", "Unit 1: Gen Alpha", "Gen Alpha's digital life"),
+      L("m2-en-1-3", "m2-en-u1.js", "Unit 1: Gen Alpha", "The digital bridge: summary writing"),
+      L("m2-en-2-1", "m2-en-u2.js", "Unit 2: My Digital Footprint", "Protecting your privacy online"),
+      L("m2-en-2-2", "m2-en-u2.js", "Unit 2: My Digital Footprint", "The passive voice"),
+      L("m2-en-2-3", "m2-en-u2.js", "Unit 2: My Digital Footprint", "Story time and summaries"),
+      L("m2-en-3-1", "m2-en-u3.js", "Unit 3: Facing Challenges", "Overcoming challenges"),
+      L("m2-en-3-2", "m2-en-u3.js", "Unit 3: Facing Challenges", "While, when, as and during"),
+      L("m2-en-3-3", "m2-en-u3.js", "Unit 3: Facing Challenges", "Writing about a story and its lessons"),
+      L("m2-en-3-4", "m2-en-u3b.js", "Unit 3: Facing Challenges", "Review 1: Units 1-3"),
+      L("m2-en-4-1", "m2-en-u4.js", "Unit 4: Art and Expression", "A journey through art"),
+      L("m2-en-4-2", "m2-en-u4.js", "Unit 4: Art and Expression", "Although, because and but"),
+      L("m2-en-4-3", "m2-en-u4.js", "Unit 4: Art and Expression", "An adventure story"),
+      L("m2-en-5-1", "m2-en-u5.js", "Unit 5: Around the World", "Have you ever explored the world?"),
+      L("m2-en-5-2", "m2-en-u5.js", "Unit 5: Around the World", "A tour around Cairo: comparing places"),
+      L("m2-en-5-3", "m2-en-u5.js", "Unit 5: Around the World", "Travel writing"),
+      L("m2-en-6-1", "m2-en-u6.js", "Unit 6: Young Innovators", "Turning ideas into impact"),
+      L("m2-en-6-2", "m2-en-u6.js", "Unit 6: Young Innovators", "Inspiring young inventors"),
+      L("m2-en-6-3", "m2-en-u6.js", "Unit 6: Young Innovators", "An invention for my community"),
+      L("m2-en-6-4", "m2-en-u6b.js", "Unit 6: Young Innovators", "Grammar: First and Second Conditionals"),
+      L("m2-en-6-5", "m2-en-u6b.js", "Unit 6: Young Innovators", "Review 2: Units 4-6")
+    ];
+  })();
   [["الملامح الطبيعية لقارتي آسيا وأوروبا", ["موقع ومظاهر سطح قارتي آسيا وأوروبا", "المعادن ومصادر الطاقة في قارتي آسيا وأوروبا"]],
    ["الحضارات القديمة في قارة آسيا وعلاقتها بمصر", ["حضارات الشرق الأدنى القديم", "حضارات بلاد اليمن القديم", "حضارات الشرق الأقصى القديم", "الحضارة الإسلامية"]],
    ["النظم البيئية في قارتي آسيا وأوروبا", ["نظم الغابات في قارتي آسيا وأوروبا", "نظم الحشائش والصحاري في قارتي آسيا وأوروبا", "النظم البيئية المائية في قارتي آسيا وأوروبا"]],
