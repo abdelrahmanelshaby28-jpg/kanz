@@ -463,4 +463,180 @@
   partWholeLesson("ar", "kg2-ma-15");
   partWholeLesson("en", "kg2-me-7");
 
+
+  // ===== الترم الثاني: الجمع والطرح والمسائل اللفظية والمال والبيانات =====
+  // الأنشطة مؤلَّفة (كراس الرياضيات قائمة تعليمات للمعلم، لا صفحات أنشطة)، والأعداد والأسعار من صفحات الكتاب.
+  const T2S = {
+    ar: {
+      d: n => String(n).replace(/\d/g, x => "٠١٢٣٤٥٦٧٨٩"[x]),
+      g: n => n + " جنيهات",
+      plus: (a, b) => `كم يساوي ${a} + ${b}؟`,
+      addStory: (a, b) => `معك ${a} بالونات، وأعطاك صديقك ${b}. كم صار معك؟`,
+      addMissing: (a, c) => `${a} + ... = ${c}. ما العدد الناقص؟`,
+      three: (a, b, c) => `كم يساوي ${a} + ${b} + ${c}؟`,
+      double: a => `كم يساوي ${a} + ${a}؟`,
+      zero: a => `كم يساوي ${a} + 0؟`,
+      sub: (a, b) => `كم يساوي ${a} - ${b}؟`,
+      subStory: (a, b) => `معك ${a} تفاحات، وأكلت ${b}. كم بقي معك؟`,
+      subMissing: (a, c) => `${a} - ... = ${c}. ما العدد الناقص؟`,
+      tf: s => s,
+      bigger: (x, y) => `أيّهما أكبر: ${x} أم ${y}؟`,
+      storyAdd: (a, b, who) => `${who} معه ${a} كورة، وأهداه صديقه ${b}. كم صار معه؟`,
+      storySub: (a, b, who) => `${who} معها ${a} حلوى، وأكلت ${b}. كم بقي معها؟`,
+      storyMore: (a, b, who) => `${who} معه ${a} قلمًا، واشترى ${b} أقلام. كم صار معه؟`,
+      storyLeft: (a, b) => `في السلة ${a} فاكهة، أخذنا ${b}. كم بقي؟`,
+      total: (a, b) => `سعر ${a} جنيهات، وسعر آخر ${b} جنيهات. كم التكلفة الإجمالية؟`,
+      change: (paid, price) => `معك ${paid} جنيهات، اشتريت بـ${price} جنيهات. كم يبقى؟`,
+      afford: (budget, price) => `معك ${budget} جنيهات، وسعر المنتج ${price} جنيهات. هل يكفي؟`,
+      least: (a, b) => `أيّ السعرين أقل: ${a} جنيهات أم ${b} جنيهات؟`,
+      diff: (a, b) => `ما الفرق بين ${a} جنيهات و${b} جنيهات؟`,
+      count: (e, n) => `كم ${e} في المجموعة؟ ${n}`,
+      more: (a, b) => `أيّهما أكثر: ${a} أم ${b}؟`,
+      tableQ: (x, n, y, m) => `في الجدول: ${x} = ${n}، و${y} = ${m}. أيّهما أكثر؟`,
+      total2: (x, n, y, m) => `في الجدول: ${x} = ${n}، و${y} = ${m}. كم مجموعهما؟`,
+      ok: "صح.", no: n => `الصحيح ${n}.`
+    },
+    en: {
+      d: n => String(n),
+      g: n => n + " pounds",
+      plus: (a, b) => `What is ${a} + ${b}?`,
+      addStory: (a, b) => `You have ${a} balloons and your friend gives you ${b}. How many now?`,
+      addMissing: (a, c) => `${a} + ... = ${c}. What is the missing number?`,
+      three: (a, b, c) => `What is ${a} + ${b} + ${c}?`,
+      double: a => `What is ${a} + ${a}?`,
+      zero: a => `What is ${a} + 0?`,
+      sub: (a, b) => `What is ${a} - ${b}?`,
+      subStory: (a, b) => `You have ${a} apples and you eat ${b}. How many are left?`,
+      subMissing: (a, c) => `${a} - ... = ${c}. What is the missing number?`,
+      tf: s => s,
+      bigger: (x, y) => `Which is bigger: ${x} or ${y}?`,
+      storyAdd: (a, b, who) => `${who} has ${a} balls and gets ${b} more. How many now?`,
+      storySub: (a, b, who) => `${who} has ${a} sweets and eats ${b}. How many are left?`,
+      storyMore: (a, b, who) => `${who} has ${a} pencils and buys ${b}. How many now?`,
+      storyLeft: (a, b) => `There are ${a} fruits in the basket and we take ${b}. How many are left?`,
+      total: (a, b) => `One item costs ${a} pounds and another ${b} pounds. What is the total?`,
+      change: (paid, price) => `You have ${paid} pounds and spend ${price}. How much is left?`,
+      afford: (budget, price) => `You have ${budget} pounds and the item costs ${price}. Is that enough?`,
+      least: (a, b) => `Which is cheaper: ${a} pounds or ${b} pounds?`,
+      diff: (a, b) => `What is the difference between ${a} and ${b} pounds?`,
+      count: (e, n) => `How many ${e} are there? ${n}`,
+      more: (a, b) => `Which is more: ${a} or ${b}?`,
+      tableQ: (x, n, y, m) => `In the table: ${x} = ${n} and ${y} = ${m}. Which is more?`,
+      total2: (x, n, y, m) => `In the table: ${x} = ${n} and ${y} = ${m}. What is the total?`,
+      ok: "True.", no: n => `The right answer is ${n}.`
+    }
+  };
+  const NAMES2 = {
+    ar: ["نجمع", "نطرح", "العدد الناقص", "صح أم خطأ؟", "مسائل من الحياة", "المال والتكلفة", "الميزانية والباقي", "البيانات والجدول", "أكثر وأقل", "التحدي الكبير"],
+    en: ["Add", "Subtract", "Missing number", "True or false?", "Word problems", "Money and cost", "Budget and change", "Data and tables", "More and less", "Big challenge"]
+  };
+  const PICK2 = (arr, n, seed2) => { const a = shuf(arr); return a.slice(0, n); };
+  const pairs = (hi, cap) => { const out = []; for (let a = 1; a <= hi; a++) for (let b = 1; b <= hi; b++) if (a + b <= cap) out.push([a, b]); return out; };
+  const ADDP = pairs(19, 20), SUBP = pairs(19, 19).filter(([a, b]) => a > b);
+  function t2Lesson(kind, lang, id, title, intro, terms) {
+    seed = 900 + id.length * 17 + (lang === "en" ? 7 : 0);
+    const S = T2S[lang], D = S.d, P = [];
+    const num = (n, hi) => nOpts(n, 0, hi || 20).map(D);
+    if (kind === "add") {
+      P.push(PICK2(ADDP, 14).map(([a, b]) => C(S.plus(D(a), D(b)), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)}.`)));
+      P.push(PICK2(ADDP, 12).map(([a, b]) => C(S.addStory(D(a), D(b)), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)}.`)));
+      P.push(PICK2(ADDP, 12).map(([a, b]) => C(S.addMissing(D(a), D(a + b)), num(b), `الناقص ${D(b)}: ${D(a)} + ${D(b)} = ${D(a + b)}.`)));
+      P.push(PICK2(ADDP, 12).map(([a, b]) => { const good = a + b, bad = good + (a % 2 ? 1 : -1); return T(S.tf(`${D(a)} + ${D(b)} = ${D(good)}`), true, S.ok); }));
+      P.push(PICK2(ADDP, 10).map(([a, b]) => C(S.bigger(D(a + b), D(a + b - 2)), [D(a + b), D(a + b - 2), D(a + b + 1), D(a + b - 1)], `${D(a + b)} أكبر.`)));
+      P.push(PICK2(ADDP, 12).map(([a, b]) => { const c = Math.max(1, Math.min(20 - a - b, 5)); return C(S.three(D(a), D(b), D(c)), num(a + b + c), `${D(a)}+${D(b)}+${D(c)} = ${D(a + b + c)}.`); }));
+      P.push([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(a => C(S.zero(D(a)), num(a), `${D(a)} + ٠ = ${D(a)}.`)));
+      P.push([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(a => C(S.double(D(a)), num(a + a), `${D(a)} + ${D(a)} = ${D(a + a)}.`)));
+      P.push(PICK2(ADDP, 12).map(([a, b]) => C(S.storyMore(D(a), D(b), "أحمد"), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)}.`)));
+      P.push(PICK2(ADDP, 12).map(([a, b]) => C(S.addStory(D(a), D(b)), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)}.`)));
+    } else if (kind === "sub") {
+      P.push(PICK2(SUBP, 14).map(([a, b]) => C(S.sub(D(a), D(b)), num(a - b), `${D(a)} - ${D(b)} = ${D(a - b)}.`)));
+      P.push(PICK2(SUBP, 12).map(([a, b]) => C(S.subStory(D(a), D(b)), num(a - b), `${D(a)} - ${D(b)} = ${D(a - b)}.`)));
+      P.push(PICK2(SUBP, 12).map(([a, b]) => C(S.subMissing(D(a), D(a - b)), num(b), `الناقص ${D(b)}: ${D(a)} - ${D(b)} = ${D(a - b)}.`)));
+      P.push(PICK2(SUBP, 12).map(([a, b]) => T(S.tf(`${D(a)} - ${D(b)} = ${D(a - b)}`), true, S.ok)));
+      P.push(PICK2(SUBP, 10).map(([a, b]) => C(S.bigger(D(a), D(a - b)), [D(a), D(a - b), D(a + 1), D(a - b - 1)].filter((v, i, arr) => arr.indexOf(v) === i).concat([D(a + 2)]).slice(0, 4), `${D(a)} أكبر.`)));
+      P.push(PICK2(SUBP, 12).map(([a, b]) => { const c = Math.min(a - b, 6) || 1; return C(S.sub(D(a), D(b + c)), num(a - b - c >= 0 ? a - b - c : 0), `${D(a)} - ${D(b + c)} = ${D(a - b - c >= 0 ? a - b - c : 0)}.`); }));
+      P.push([10, 9, 8, 7, 6, 5, 4, 3, 2, 1].map(a => C(S.sub(D(a), D(a)), num(0), `${D(a)} - ${D(a)} = ٠.`)));
+      P.push([5, 6, 7, 8, 9, 10, 12, 14, 16, 20].map(a => C(S.sub(D(a), "١"), num(a - 1), `${D(a)} - ١ = ${D(a - 1)}.`)));
+      P.push(PICK2(SUBP, 12).map(([a, b]) => C(S.storyLeft(D(a), D(b)), num(a - b), `${D(a)} - ${D(b)} = ${D(a - b)}.`)));
+      P.push(PICK2(SUBP, 12).map(([a, b]) => C(S.subStory(D(a), D(b)), num(a - b), `${D(a)} - ${D(b)} = ${D(a - b)}.`)));
+    } else if (kind === "word") {
+      P.push(PICK2(ADDP, 12).map(([a, b]) => C(S.storyAdd(D(a), D(b), "عمر"), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)}.`)));
+      P.push(PICK2(SUBP, 12).map(([a, b]) => C(S.storySub(D(a), D(b), "سلمى"), num(a - b), `${D(a)} - ${D(b)} = ${D(a - b)}.`)));
+      P.push(PICK2(ADDP, 10).map(([a, b]) => C(S.addStory(D(a), D(b)), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)}.`)));
+      P.push(PICK2(SUBP, 10).map(([a, b]) => C(S.subStory(D(a), D(b)), num(a - b), `${D(a)} - ${D(b)} = ${D(a - b)}.`)));
+      P.push(PICK2(ADDP, 10).map(([a, b]) => C(`${S.addStory(D(a), D(b))} نرسم ${D(a)} و${D(b)} ثم نجمع.`, num(a + b), `الجواب ${D(a + b)}.`)));
+      P.push(PICK2(SUBP, 10).map(([a, b]) => C(`${S.subStory(D(a), D(b))} نتخيل ${D(a)} ونأخذ ${D(b)}.`, num(a - b), `الجواب ${D(a - b)}.`)));
+      P.push(PICK2(ADDP, 10).map(([a, b]) => C(S.bigger(D(a + b), D(a)), [D(a + b), D(a), D(b), D(a - b >= 0 ? a - b : 0)].filter((v, i, arr) => arr.indexOf(v) === i).concat([D(a + b + 1)]).slice(0, 4), `${D(a + b)} أكبر.`)));
+      P.push(PICK2(SUBP, 10).map(([a, b]) => T(`${S.subStory(D(a), D(b))} الجواب ${D(a - b)}.`, true, S.ok)));
+      P.push(PICK2(ADDP, 10).map(([a, b]) => C(S.plus(D(a), D(b)), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)}.`)));
+      P.push(PICK2(SUBP, 10).map(([a, b]) => C(S.sub(D(a), D(b)), num(a - b), `${D(a)} - ${D(b)} = ${D(a - b)}.`)));
+    } else if (kind === "money") {
+      const PR = [1, 2, 3, 5, 7, 10];
+      P.push(PR.flatMap(a => PR.filter(b => a + b <= 20).slice(0, 3).map(b => C(S.total(D(a), D(b)), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)} جنيهًا.`))).slice(0, 12));
+      P.push([10, 20].flatMap(p => PR.filter(x => x < p).slice(0, 5).map(x => C(S.change(D(p), D(x)), num(p - x), `${D(p)} - ${D(x)} = ${D(p - x)} جنيهًا.`))).slice(0, 12));
+      P.push(PR.flatMap(a => PR.filter(b => b !== a).slice(0, 2).map(b => C(S.least(D(a), D(b)), [D(Math.min(a, b)), D(Math.max(a, b)), D(a + b), D(a + b + 1)], `${D(Math.min(a, b))} أقل.`))).slice(0, 12));
+      P.push(PR.flatMap(a => PR.filter(b => b < a).slice(0, 2).map(b => C(S.diff(D(a), D(b)), num(a - b), `الفرق ${D(a - b)} جنيهًا.`))).slice(0, 12));
+      P.push([5, 7, 10, 12, 15, 20].flatMap(b => [1, 3, 5].map(p => C(S.afford(D(b), D(p)), ["نعم", "لا", "لا أعرف", "ربما"], b >= p ? "نعم، المبلغ يكفي." : "لا، المبلغ لا يكفي."))).slice(0, 12));
+      P.push([[3, 4], [5, 2], [6, 3], [7, 5], [8, 4], [9, 6], [10, 5], [2, 2], [4, 6], [5, 5]].map(([a, b]) => C(S.total(D(a), D(b)), num(a + b), `${D(a)} + ${D(b)} = ${D(a + b)} جنيهًا.`)));
+      P.push([[10, 3], [10, 4], [10, 5], [10, 6], [10, 7], [20, 5], [20, 8], [20, 10], [20, 12], [20, 15]].map(([p, x]) => C(S.change(D(p), D(x)), num(p - x), `${D(p)} - ${D(x)} = ${D(p - x)} جنيهًا.`)));
+      P.push([[1, 2], [2, 3], [3, 5], [5, 7], [7, 10], [1, 10], [2, 7], [3, 10], [1, 5], [5, 10]].map(([a, b]) => C(S.least(D(a), D(b)), [D(Math.min(a, b)), D(Math.max(a, b)), D(a + b), D(a + b + 1)], `${D(Math.min(a, b))} أقل.`)));
+      P.push(PR.flatMap(a => PR.filter(b => a + b <= 20).slice(0, 2).map(b => T(S.tf(`${D(a)} + ${D(b)} = ${D(a + b)} جنيهًا`), true, S.ok))).slice(0, 12));
+      P.push([[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [1, 4], [2, 6], [5, 10]].map(([a, b]) => C(S.total(D(a), D(b)), num(a + b), `التكلفة ${D(a + b)} جنيهًا.`)));
+    } else {
+      // بيانات
+      const ITEMS = [["تفاح", "🍎"], ["موز", "🍌"], ["كورة", "⚽"], ["قلم", "✏️"], ["زهرة", "🌸"], ["نجمة", "⭐"], ["سمكة", "🐟"], ["كوب", "🥛"]];
+      P.push(ITEMS.map(([n, e], i) => { const k = 3 + i; return C(S.count(e, grp(e, k)), num(k), `عددها ${D(k)}.`); }));
+      P.push(ITEMS.map(([n, e], i) => { const k = 2 + i; return C(S.count(e, grp(e, k)), num(k), `عددها ${D(k)}.`); }));
+      P.push([[3, 5], [4, 2], [6, 3], [2, 7], [5, 5], [8, 1], [4, 6], [3, 3], [7, 2], [9, 4]].map(([a, b]) => C(S.more(D(a), D(b)), a === b ? ["متساويان", D(a), D(a + 1), "لا أعرف"] : [D(Math.max(a, b)), D(Math.min(a, b)), D(a + b), "لا أعرف"], a === b ? "متساويان." : `${D(Math.max(a, b))} أكثر.`)));
+      P.push([["تفاح", 4, "موز", 3], ["كورة", 5, "قلم", 2], ["زهرة", 6, "نجمة", 1], ["سمكة", 3, "كوب", 7], ["تفاح", 8, "موز", 8], ["قلم", 9, "كورة", 4], ["نجمة", 5, "زهرة", 5], ["كوب", 2, "سمكة", 6], ["موز", 7, "تفاح", 2], ["كورة", 1, "قلم", 8]].map(([x, n, y, m]) => C(S.tableQ(x, D(n), y, D(m)), n === m ? ["متساويان", D(n), D(n + 1), "لا أعرف"] : [n > m ? x : y, n > m ? y : x, "لا أعرف", "متساويان"], n === m ? "متساويان." : `${n > m ? x : y} أكثر.`)));
+      P.push([["تفاح", 4, "موز", 3], ["كورة", 5, "قلم", 2], ["زهرة", 6, "نجمة", 1], ["سمكة", 3, "كوب", 7], ["قلم", 9, "كورة", 4], ["كوب", 2, "سمكة", 6], ["موز", 7, "تفاح", 2], ["كورة", 1, "قلم", 8], ["زهرة", 4, "نجمة", 6], ["سمكة", 5, "كوب", 5]].map(([x, n, y, m]) => C(S.total2(x, D(n), y, D(m)), num(n + m), `المجموع ${D(n + m)}.`)));
+      P.push([3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(k => C(S.count("⭐", grp("⭐", Math.min(k, 20))), num(Math.min(k, 20)), `عددها ${D(Math.min(k, 20))}.`)));
+      P.push([[2, 5], [3, 8], [4, 1], [5, 2], [6, 4], [7, 3], [8, 2], [9, 1], [10, 5], [4, 9]].map(([a, b]) => C(S.more(D(a), D(b)), [D(Math.max(a, b)), D(Math.min(a, b)), D(a + b), "متساويان"], `${D(Math.max(a, b))} أكثر.`)));
+      P.push(ITEMS.map(([n, e], i) => { const k = 5 + (i % 5); return C(S.count(e, grp(e, k)), num(k), `عددها ${D(k)}.`); }));
+      P.push([[1, 9], [2, 8], [3, 7], [4, 6], [5, 5], [6, 4], [7, 3], [8, 2], [9, 1], [10, 10]].map(([a, b]) => C(S.total2("تفاح", D(a), "موز", D(b)), num(a + b), `المجموع ${D(a + b)}.`)));
+      P.push([[5, 5], [6, 6], [7, 7], [8, 8], [9, 9], [10, 10], [4, 4], [3, 3], [2, 2], [1, 1]].map(([a, b]) => T(S.tf(`${a} = ${b}`), true, S.ok)));
+      P.push(ITEMS.slice(0, 10).map(([n, e], i) => { const k = 2 + i; return T(S.count(e, grp(e, k)) + " " + D(k), true, S.ok); }));
+    }
+    if (kind === "money") {
+      P.push([[1, 1], [2, 2], [3, 3], [4, 4], [5, 5], [6, 6], [7, 7], [8, 8], [9, 9], [10, 10]].map(([a, b]) => C(S.total(D(a), D(b)), num(a + b), `التكلفة ${D(a + b)} جنيهًا.`)));
+      P.push([[20, 1], [20, 2], [20, 3], [20, 4], [20, 6], [20, 7], [20, 9], [20, 11], [20, 13], [20, 14]].map(([p, x]) => C(S.change(D(p), D(x)), num(p - x), `${D(p)} - ${D(x)} = ${D(p - x)} جنيهًا.`)));
+    } else {
+      const IT2 = [["تفاح", "🍎"], ["موز", "🍌"], ["كورة", "⚽"], ["قلم", "✏️"], ["زهرة", "🌸"], ["نجمة", "⭐"], ["سمكة", "🐟"], ["كوب", "🥛"], ["كتاب", "📖"], ["بالون", "🎈"]];
+      P.push(IT2.map(([n, e], i) => { const k = 1 + i; return C(S.count(e, grp(e, k)), num(k), `عددها ${D(k)}.`); }));
+      P.push([[2, 1], [3, 1], [4, 2], [5, 3], [6, 2], [7, 4], [8, 3], [9, 2], [10, 1], [10, 4]].map(([a, b]) => C(S.more(D(a), D(b)), [D(Math.max(a, b)), D(Math.min(a, b)), D(a + b), "متساويان"], `${D(Math.max(a, b))} أكثر.`)));
+    }
+    registerLesson({ id, title, intro, terms, levels: build(P, NAMES2[lang]) });
+  }
+  t2Lesson("add", "ar", "kg2-ma-16", "الجمع حتى ٢٠",
+    "نجمع الأعداد حتى ٢٠: نجمع المجموعتين، ونعدّ على الأصابع، ونكتب الناتج. ➕",
+    [{ t: "جمع", d: "نضمّ مجموعة إلى مجموعة" }, { t: "المجموع", d: "ناتج الجمع" }, { t: "أكثر", d: "عدد أكبر" }]);
+  t2Lesson("sub", "ar", "kg2-ma-17", "الطرح حتى ٢٠",
+    "نطرح من الأعداد حتى ٢٠: نأخذ من المجموعة، ونعدّ ما بقي. ➖",
+    [{ t: "طرح", d: "نأخذ من مجموعة" }, { t: "الباقي", d: "ما يبقى بعد الطرح" }, { t: "أقل", d: "عدد أصغر" }]);
+  t2Lesson("word", "ar", "kg2-ma-18", "المسائل اللفظية: تخيّل وارسم وأجب",
+    "نقرأ المسألة، ونتخيلها، ونرسمها، ثم نجيب. ➕➖",
+    [{ t: "مسألة لفظية", d: "حكاية صغيرة فيها حساب" }, { t: "أتخيّل", d: "أرسم المسألة في ذهني" }, { t: "أرسم", d: "أحوّل المسألة إلى صورة" }]);
+  t2Lesson("money", "ar", "kg2-ma-19", "المال والتكلفة حتى ٢٠ جنيهًا",
+    "نعرف أسعار الأشياء، ونحسب التكلفة، والباقي، والأقل سعرًا — بأسعار صفحة «إلى السوق». 💰",
+    [{ t: "جنيه", d: "نقد مصري" }, { t: "سعر", d: "كم يكلّف الشيء" }, { t: "تكلفة", d: "مجموع الأسعار" }, { t: "الباقي", d: "ما يبقى معنا بعد الشراء" }]);
+  t2Lesson("data", "ar", "kg2-ma-20", "البيانات: نعدّ ونسجّل",
+    "نعدّ الأشياء، ونسجّل النتيجة، ونقارن: أيّهما أكثر؟ وكم المجموع؟ 📊",
+    [{ t: "بيانات", d: "أعداد نسجّلها" }, { t: "أكثر", d: "العدد الأكبر" }, { t: "أقل", d: "العدد الأصغر" }]);
+
+  t2Lesson("add", "en", "kg2-me-8", "Addition to 20",
+    "We add numbers to 20: join the two groups, count on, and write the answer. ➕",
+    [{ t: "add", d: "join two groups" }, { t: "sum", d: "the answer to an addition" }, { t: "more", d: "a bigger number" }]);
+  t2Lesson("sub", "en", "kg2-me-9", "Subtraction to 20",
+    "We subtract from numbers to 20: take away from the group and count what is left. ➖",
+    [{ t: "subtract", d: "take away from a group" }, { t: "left", d: "what remains" }, { t: "less", d: "a smaller number" }]);
+  t2Lesson("word", "en", "kg2-me-10", "Word problems: imagine, draw, answer",
+    "We read the problem, imagine it, draw it, then answer. ➕➖",
+    [{ t: "word problem", d: "a short story with a sum in it" }, { t: "imagine", d: "picture the problem in your head" }, { t: "draw", d: "turn the problem into a picture" }]);
+  t2Lesson("money", "en", "kg2-me-11", "Money and cost to 20 pounds",
+    "We read prices, work out the total, the change and the cheaper item — with the prices from the market pages. 💰",
+    [{ t: "pound", d: "Egyptian money" }, { t: "price", d: "what an item costs" }, { t: "total", d: "the prices added together" }, { t: "change", d: "what is left after paying" }]);
+  t2Lesson("data", "en", "kg2-me-12", "Data: count and record",
+    "We count things, record the number, and compare: which is more, and what is the total? 📊",
+    [{ t: "data", d: "numbers we record" }, { t: "more", d: "the bigger number" }, { t: "less", d: "the smaller number" }]);
+
 })();

@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222q";
+window.BUILD = "20261222r";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -471,6 +471,11 @@ const LESSONS = {
     { id: "kg2-ma-13", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ١٧ و ١٨" },
     { id: "kg2-ma-14", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ١٩ و ٢٠" },
     { id: "kg2-ma-15", file: "kg2-ma.js", unit: "الكل والجزء", title: "الكل والجزء: مكونات الأعداد" },
+    { id: "kg2-ma-16", file: "kg2-ma.js", unit: "الجمع والطرح", title: "الجمع حتى ٢٠" },
+    { id: "kg2-ma-17", file: "kg2-ma.js", unit: "الجمع والطرح", title: "الطرح حتى ٢٠" },
+    { id: "kg2-ma-18", file: "kg2-ma.js", unit: "المسائل اللفظية", title: "المسائل اللفظية: تخيّل وارسم وأجب" },
+    { id: "kg2-ma-19", file: "kg2-ma.js", unit: "المال والتكلفة", title: "المال والتكلفة حتى ٢٠ جنيهًا" },
+    { id: "kg2-ma-20", file: "kg2-ma.js", unit: "البيانات", title: "البيانات: نعدّ ونسجّل" },
     { id: "kg2-ma-6", file: "kg2-ma.js", unit: "إضافي (ليس في الكتاب)", title: "العد والمقارنة حتى ١٠" },
     { id: "kg2-ma-8", file: "kg2-ma.js", unit: "إضافي (ليس في الكتاب)", title: "الأنماط" },
     { id: "kg2-ma-9", file: "kg2-ma.js", unit: "إضافي (ليس في الكتاب)", title: "أيام الأسبوع وشهور السنة" }
@@ -481,6 +486,11 @@ const LESSONS = {
     { id: "kg2-me-2", file: "kg2-ma.js", unit: "Numbers 1 to 20", title: "Numbers 6 to 10" },
     { id: "kg2-me-3", file: "kg2-ma.js", unit: "Numbers 1 to 20", title: "Numbers 11 to 20" },
     { id: "kg2-me-7", file: "kg2-ma.js", unit: "Part and whole", title: "Part and whole: numbers to 20" },
+    { id: "kg2-me-8", file: "kg2-ma.js", unit: "Addition and subtraction", title: "Addition to 20" },
+    { id: "kg2-me-9", file: "kg2-ma.js", unit: "Addition and subtraction", title: "Subtraction to 20" },
+    { id: "kg2-me-10", file: "kg2-ma.js", unit: "Word problems", title: "Word problems: imagine, draw, answer" },
+    { id: "kg2-me-11", file: "kg2-ma.js", unit: "Money and cost", title: "Money and cost to 20 pounds" },
+    { id: "kg2-me-12", file: "kg2-ma.js", unit: "Data", title: "Data: count and record" },
     { id: "kg2-me-4", file: "kg2-ma.js", unit: "Extra (not in the book)", title: "Counting and comparing" },
     { id: "kg2-me-6", file: "kg2-ma.js", unit: "Extra (not in the book)", title: "Patterns" }
   ],
