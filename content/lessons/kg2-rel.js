@@ -43,8 +43,8 @@
         if (wrong !== V[i + 1]) out.push(T(`في ${name}: بعد ﴿${v}﴾ مباشرة تأتي ﴿${wrong}﴾.`, false, `خطأ: بعدها ﴿${V[i + 1]}﴾.`));
       }
     });
-    out.push(C(`ما أول آية في ${name}؟`, [`﴿${V[0]}﴾`, ...shuf(V.slice(1)).slice(0, 3).map(x => `﴿${x}﴾`)], ""));
-    out.push(C(`ما آخر آية في ${name}؟`, [`﴿${V[V.length - 1]}﴾`, ...shuf(V.slice(0, -1)).slice(0, 3).map(x => `﴿${x}﴾`)], ""));
+    out.push(C(`ما أول آية في ${name}؟`, [`﴿${V[0]}﴾`, ...shuf(V.slice(1)).slice(0, 3).map(x => `﴿${x}﴾`)], `أول آية في ${name} هي ﴿${V[0]}﴾.`));
+    out.push(C(`ما آخر آية في ${name}؟`, [`﴿${V[V.length - 1]}﴾`, ...shuf(V.slice(0, -1)).slice(0, 3).map(x => `﴿${x}﴾`)], `آخر آية في ${name} هي ﴿${V[V.length - 1]}﴾.`));
     return out;
   }
 
