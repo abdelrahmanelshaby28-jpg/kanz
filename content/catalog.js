@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222r";
+window.BUILD = "20261222s";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -500,6 +500,11 @@ const LESSONS = {
     { id: "kg2-en-u3", file: "kg2-en.js", unit: "Unit 3: My Week!", title: "Days of the week" },
     { id: "kg2-en-u4", file: "kg2-en.js", unit: "Unit 4: My Busy Day!", title: "My day: morning to night" },
     { id: "kg2-en-review", file: "kg2-en.js", unit: "Review", title: "Review: Units 1 to 4" },
+    { id: "kg2-en-t2u1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1: Let's Eat!" },
+    { id: "kg2-en-t2u2", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2: Jobs Around Us" },
+    { id: "kg2-en-t2u3", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3: The Sky Above!" },
+    { id: "kg2-en-t2u4", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Unit 4: Summer Time!" },
+    { id: "kg2-en-t2review", file: "kg2-en.js", unit: "Term 2: Review", title: "Review: Units 1 to 4" },
     { id: "kg2-en-5", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Colors" },
     { id: "kg2-en-6", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Animals" },
     { id: "kg2-en-1", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters A to F" },

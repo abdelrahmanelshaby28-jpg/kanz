@@ -435,4 +435,203 @@
     terms: [{ t: "actions", d: "walk, run, jump, kick, throw, catch" }, { t: "clothes", d: "T-shirt, dress, shoes, cap" }, { t: "days", d: "Saturday to Friday" }]
   });
 
+
+  // ===== KG2 English – Term 2 (book unit grid, PDF pages 3-4; printed = PDF - 4) =====
+  const UN2 = ["Words", "Sentences", "True or false?", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Mixed practice", "Big challenge"];
+  unitLesson({
+    id: "kg2-en-t2u1", title: "Unit 1: Let's Eat!", names: UN2,
+    intro: "Let's talk about food we like, healthy food, and the letters A, T and H. 🍎",
+    letters: ["A", "T", "H"],
+    vocab: [["fruits", "🍎"], ["banana", "🍌"], ["orange", "🍊"], ["vegetables", "🥕"], ["carrot", "🥕"], ["cucumber", "🥒"], ["chicken", "🍗"], ["meat", "🥩"], ["healthy", "💪"], ["alligator", "🐊"], ["truck", "🚚"], ["tooth", "🦷"], ["hippo", "🦛"]],
+    sentences: [
+      ["...... are healthy. 🍎", "Fruits", "Fruits are healthy."],
+      ["Vegetables are healthy ...... . 🥕", "too", "Vegetables are healthy too."],
+      ["I like ...... . 🍊", "oranges", "I like oranges."],
+      ["I like ...... . 🍗", "chicken", "I like chicken."],
+      ["I eat ...... . 🥕", "carrots", "I eat carrots."],
+      ["I eat ...... . 🥩", "meat", "I eat meat."],
+      ["Wash your ...... before you eat.", "hands", "Wash your hands before eating."],
+      ["Say ...... when you want something.", "please", "Say please."]
+    ],
+    facts: [
+      ["Fruits are healthy.", true, "The book says so."],
+      ["Vegetables are healthy too.", true, "The book says so."],
+      ["We wash our hands before and after eating.", true, "That is table manners."],
+      ["We eat slowly and do not waste food.", true, "That is table manners."],
+      ["We say please and thank you.", true, "Good manners."],
+      ["\"apple\" starts with A.", true, "a-p-p-l-e."],
+      ["\"tooth\" starts with H.", false, "It starts with T."],
+      ["\"hippo\" starts with H.", true, "h-i-p-p-o."],
+      ["\"alligator\" starts with A.", true, "a-l-l-i-g-a-t-o-r."],
+      ["\"truck\" starts with T.", true, "t-r-u-c-k."],
+      ["We throw food away.", false, "We do not waste food."],
+      ["Chicken and meat are food.", true, "Yes."],
+      ["An orange is a fruit.", true, "Yes."],
+      ["A carrot is a fruit.", false, "A carrot is a vegetable."]
+    ],
+    sections: [
+      { icon: "🍎", h: "Food words", html: "<p style='font-size:1.2em'>🍎 fruits · 🍌 banana · 🍊 orange · 🥕 vegetables · 🥒 cucumber · 🍗 chicken · 🥩 meat · 💪 healthy</p>" },
+      { icon: "💬", h: "Say it", html: "<p><b>Fruits are healthy.</b><br><b>Vegetables are healthy too.</b><br>I like <b>oranges</b>.<br>I like <b>chicken</b>.<br>I eat <b>carrots</b>.<br>I eat <b>meat</b>.</p>" },
+      { icon: "🍽️", h: "Table manners", html: "<ul><li>Wash your hands before and after eating.</li><li>Eat slowly and don't waste food.</li><li>Say <b>please</b> and <b>thank you</b>.</li></ul>" },
+      { icon: "🔤", h: "Letters A, T and H", html: "<p><b>A a</b> — apple 🍎, alligator 🐊, apricot<br><b>T t</b> — truck 🚚, tooth 🦷, tiger 🐯<br><b>H h</b> — hippo 🦛, head, hat 🎩</p>" }
+    ],
+    terms: [{ t: "healthy", d: "good for your body" }, { t: "waste", d: "throw food away for nothing" }, { t: "manners", d: "the polite way to behave" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u2", title: "Unit 2: Jobs Around Us", names: UN2,
+    intro: "People work all around us. Let's learn the jobs, the places they work in, and the letters S, I and N. 👩‍⚕️",
+    letters: ["S", "I", "N"],
+    vocab: [["doctor", "👩‍⚕️"], ["hospital", "🏥"], ["teacher", "👩‍🏫"], ["school", "🏫"], ["farmer", "🧑‍🌾"], ["farm", "🚜"], ["firefighter", "🧑‍🚒"], ["fire station", "🚒"], ["police officer", "👮"], ["police station", "🚓"], ["soap", "🧼"], ["spoon", "🥄"], ["insect", "🐞"], ["igloo", "🛖"], ["nut", "🥜"], ["nail", "🔨"]],
+    sentences: [
+      ["He is a ...... . 👩‍⚕️", "doctor", "He is a doctor."],
+      ["He works at the ...... . 🏥", "hospital", "He works at the hospital."],
+      ["She is a ...... . 👩‍🏫", "teacher", "She is a teacher."],
+      ["The ...... puts out fire. 🧑‍🚒", "firefighter", "The firefighter puts out fire."],
+      ["The ...... keeps us safe. 👮", "police officer", "The police officer keeps us safe."],
+      ["I want to be a ...... .", "doctor", "I want to be a doctor."],
+      ["The farmer works on the ...... . 🚜", "farm", "The farmer works on the farm."],
+      ["We wash with ...... . 🧼", "soap", "We wash with soap."]
+    ],
+    facts: [
+      ["A doctor works at the hospital.", true, "The book says so."],
+      ["A teacher works at the school.", true, "Yes."],
+      ["A firefighter puts out fire.", true, "The book says so."],
+      ["A police officer keeps us safe.", true, "The book says so."],
+      ["A farmer works on the farm.", true, "Yes."],
+      ["We respect all jobs.", true, "That is the unit's value."],
+      ["\"soap\" starts with S.", true, "s-o-a-p."],
+      ["\"insect\" starts with N.", false, "It starts with I."],
+      ["\"nail\" starts with N.", true, "n-a-i-l."],
+      ["\"igloo\" starts with I.", true, "i-g-l-o-o."],
+      ["\"spoon\" starts with S.", true, "s-p-o-o-n."],
+      ["A doctor helps sick people.", true, "Yes."],
+      ["Only one job is important.", false, "All jobs are important."],
+      ["We can dream about our job when we grow up.", true, "Have a dream job."]
+    ],
+    sections: [
+      { icon: "👩‍⚕️", h: "Jobs and places", html: "<ul><li><b>doctor</b> — hospital 🏥</li><li><b>teacher</b> — school 🏫</li><li><b>farmer</b> — farm 🚜</li><li><b>firefighter</b> — fire station 🚒</li><li><b>police officer</b> — police station 🚓</li></ul>" },
+      { icon: "💬", h: "Say it", html: "<p><b>He is a doctor.</b><br><b>He works at the hospital.</b><br><b>She is a teacher.</b><br><b>The firefighter puts out fire.</b><br><b>The police officer keeps us safe.</b><br><b>I want to be a …</b></p>" },
+      { icon: "💛", h: "Respect all jobs", html: "<p>Every job helps us. Respect all jobs, and have a dream job of your own.</p>" },
+      { icon: "🔤", h: "Letters S, I and N", html: "<p><b>S s</b> — soap 🧼, spoon 🥄, sun ☀️<br><b>I i</b> — insect 🐞, igloo 🛖, ice 🧊<br><b>N n</b> — nut 🥜, nail 🔨, nose 👃</p>" }
+    ],
+    terms: [{ t: "job", d: "the work a person does" }, { t: "respect", d: "show that you value someone" }, { t: "dream job", d: "the job you wish to have" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u3", title: "Unit 3: The Sky Above!", names: UN2,
+    intro: "Look up! Space, planets, the sun and the moon — with the letters P, E and Y. 🚀",
+    letters: ["P", "E", "Y"],
+    vocab: [["space", "🌌"], ["sky", "🌤️"], ["sun", "☀️"], ["moon", "🌙"], ["stars", "⭐"], ["planets", "🪐"], ["Earth", "🌍"], ["rocket", "🚀"], ["spaceship", "🛸"], ["astronaut", "🧑‍🚀"], ["popcorn", "🍿"], ["puzzle", "🧩"], ["pencil", "✏️"], ["egg", "🥚"], ["elephant", "🐘"], ["elbow", "💪"], ["yellow", "💛"], ["yo-yo", "🪀"]],
+    sentences: [
+      ["There are many ...... in space. 🪐", "planets", "There are many planets in space."],
+      ["We live on ...... . 🌍", "Earth", "We live on Earth."],
+      ["An ...... flies in a spaceship. 🧑‍🚀", "astronaut", "An astronaut flies in a spaceship."],
+      ["The ...... shines in the sky. ☀️", "sun", "The sun shines in the sky."],
+      ["We see the ...... at night. 🌙", "moon", "We see the moon at night."],
+      ["A ...... goes up into space. 🚀", "rocket", "A rocket goes into space."],
+      ["The ...... is yellow. 💛", "sun", "The sun is yellow."],
+      ["We look up at the ...... . 🌤️", "sky", "We look up at the sky."]
+    ],
+    facts: [
+      ["There are many planets in space.", true, "The book says so."],
+      ["We live on Earth.", true, "The book says so."],
+      ["An astronaut flies in a spaceship.", true, "The book says so."],
+      ["The sun is a star.", true, "Yes."],
+      ["We see the stars at night.", true, "Yes."],
+      ["We keep the Earth clean.", true, "That is the unit's value."],
+      ["We throw trash on the ground.", false, "We don't throw trash; keep the Earth clean."],
+      ["We save water.", true, "Good habit."],
+      ["We plant trees.", true, "Good habit."],
+      ["\"pencil\" starts with P.", true, "p-e-n-c-i-l."],
+      ["\"elephant\" starts with Y.", false, "It starts with E."],
+      ["\"yellow\" starts with Y.", true, "y-e-l-l-o-w."],
+      ["\"egg\" starts with E.", true, "e-g-g."],
+      ["The moon is in the sky.", true, "Yes."]
+    ],
+    sections: [
+      { icon: "🌌", h: "Space words", html: "<p style='font-size:1.2em'>🌌 space · 🌤️ sky · ☀️ sun · 🌙 moon · ⭐ stars · 🪐 planets · 🌍 Earth · 🚀 rocket · 🛸 spaceship · 🧑‍🚀 astronaut</p>" },
+      { icon: "💬", h: "Say it", html: "<p><b>There are many planets in space.</b><br><b>We live on Earth.</b><br><b>An astronaut flies in a spaceship.</b></p>" },
+      { icon: "🌍", h: "Take care of our Earth", html: "<ul><li>Keep the Earth clean.</li><li>Don't throw trash.</li><li>Save water and plant trees.</li><li>Share with your friends.</li></ul>" },
+      { icon: "🔤", h: "Letters P, E and Y", html: "<p><b>P p</b> — popcorn 🍿, puzzle 🧩, pencil ✏️<br><b>E e</b> — egg 🥚, elephant 🐘, elbow<br><b>Y y</b> — yellow 💛, yo-yo 🪀, Yasmine</p>" }
+    ],
+    terms: [{ t: "planet", d: "a big round world in space" }, { t: "astronaut", d: "a person who travels to space" }, { t: "Earth", d: "the planet we live on" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u4", title: "Unit 4: Summer Time!", names: UN2,
+    intro: "Summer, the beach and the sea — with the letters V, Q, Z and X. 🏖️",
+    letters: ["V", "Q", "Z", "X"],
+    vocab: [["summer", "☀️"], ["hot", "🔥"], ["pool", "🏊"], ["beach", "🏖️"], ["sea", "🌊"], ["swimming", "🏊"], ["sand", "🏝️"], ["bucket", "🪣"], ["sandcastle", "🏰"], ["seashell", "🐚"], ["van", "🚐"], ["vase", "🏺"], ["queen", "👸"], ["quiet", "🤫"], ["zebra", "🦓"], ["zoo", "🦁"], ["zipper", "🧥"], ["box", "📦"], ["six", "6️⃣"]],
+    sentences: [
+      ["In summer the weather is ...... . ☀️", "hot", "In summer the weather is hot."],
+      ["We go to the ...... . 🏖️", "beach", "We go to the beach."],
+      ["We swim in the ...... . 🌊", "sea", "We swim in the sea."],
+      ["I build a ...... on the beach. 🏰", "sandcastle", "I build a sandcastle on the beach."],
+      ["I put sand in my ...... . 🪣", "bucket", "I put sand in my bucket."],
+      ["We swim safely in the ...... . 🌊", "sea", "Swim safely in the sea."],
+      ["We play nicely and take ...... .", "turns", "Take turns."],
+      ["I take care of my ...... .", "belongings", "Take care of your belongings."]
+    ],
+    facts: [
+      ["In summer the weather is hot.", true, "The book says so."],
+      ["We go to the beach in summer.", true, "The book says so."],
+      ["We swim in the sea.", true, "The book says so."],
+      ["I build a sandcastle on the beach.", true, "The book says so."],
+      ["We swim safely in the sea.", true, "That is the unit's value."],
+      ["We take care of our belongings.", true, "Yes."],
+      ["We play nicely and take turns.", true, "Yes."],
+      ["\"van\" starts with V.", true, "v-a-n."],
+      ["\"zebra\" starts with X.", false, "It starts with Z."],
+      ["\"queen\" starts with Q.", true, "q-u-e-e-n."],
+      ["\"box\" ends with X.", true, "b-o-x."],
+      ["\"six\" has the letter X.", true, "s-i-x."],
+      ["\"quiet\" starts with Q.", true, "q-u-i-e-t."],
+      ["Summer is cold.", false, "Summer is hot."],
+      ["We swim in the sand.", false, "We swim in the sea."]
+    ],
+    sections: [
+      { icon: "🏖️", h: "Summer words", html: "<p style='font-size:1.2em'>☀️ summer · 🔥 hot · 🏖️ beach · 🌊 sea · 🪣 bucket · 🏰 sandcastle · 🐚 seashell · 🏊 swimming</p>" },
+      { icon: "💬", h: "Say it", html: "<p><b>In summer the weather is hot.</b><br><b>We go to the beach.</b><br><b>We swim in the sea.</b><br><b>I build a sandcastle on the beach.</b></p>" },
+      { icon: "🧴", h: "Summer manners", html: "<ul><li>Swim safely in the sea.</li><li>Take care of your belongings.</li><li>Play nicely and take turns.</li></ul>" },
+      { icon: "🔤", h: "Letters V, Q, Z and X", html: "<p><b>V v</b> — van 🚐, vase 🏺<br><b>Q q</b> — queen 👸, quiet 🤫<br><b>Z z</b> — zebra 🦓, zoo 🦁, zipper<br><b>X x</b> — box 📦, six 6️⃣, x-ray</p>" }
+    ],
+    terms: [{ t: "beach", d: "the sand next to the sea" }, { t: "belongings", d: "the things that are yours" }, { t: "take turns", d: "wait and let others play too" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2review", title: "Review: Units 1 to 4", names: ["Words", "Sentences", "True or false?", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Numbers 11 to 20", "Big challenge"],
+    intro: "We review the four units: food, jobs, space and summer — all thirteen letters and the numbers from 11 to 20. 🎉",
+    letters: ["A", "T", "H", "S", "I", "N", "P", "E", "Y", "V", "Q", "Z", "X"],
+    vocab: [["fruits", "🍎"], ["carrot", "🥕"], ["doctor", "👩‍⚕️"], ["teacher", "👩‍🏫"], ["firefighter", "🧑‍🚒"], ["planets", "🪐"], ["astronaut", "🧑‍🚀"], ["rocket", "🚀"], ["beach", "🏖️"], ["sandcastle", "🏰"], ["queen", "👸"], ["zebra", "🦓"]],
+    sentences: [
+      ["Fruits are ...... . 🍎", "healthy", "Fruits are healthy."],
+      ["He is a ...... . 👩‍⚕️", "doctor", "He is a doctor."],
+      ["We live on ...... . 🌍", "Earth", "We live on Earth."],
+      ["In summer the weather is ...... . ☀️", "hot", "In summer the weather is hot."],
+      ["We swim in the ...... . 🌊", "sea", "We swim in the sea."],
+      ["The ...... keeps us safe. 👮", "police officer", "The police officer keeps us safe."],
+      ["An ...... flies in a spaceship. 🧑‍🚀", "astronaut", "An astronaut flies in a spaceship."],
+      ["We go to the ...... in summer. 🏖️", "beach", "We go to the beach."]
+    ],
+    facts: [
+      ["Fruits and vegetables are healthy.", true, "Unit 1."],
+      ["We respect all jobs.", true, "Unit 2."],
+      ["We live on Earth.", true, "Unit 3."],
+      ["In summer the weather is hot.", true, "Unit 4."],
+      ["We keep the Earth clean.", true, "Unit 3."],
+      ["We take turns when we play.", true, "Units 2 and 4."],
+      ["\"queen\" starts with Q.", true, "q-u-e-e-n."],
+      ["\"zebra\" starts with X.", false, "It starts with Z."],
+      ["\"yellow\" starts with Y.", true, "y-e-l-l-o-w."],
+      ["\"insect\" starts with I.", true, "i-n-s-e-c-t."],
+      ["\"box\" ends with X.", true, "b-o-x."],
+      ["\"doctor\" starts with D.", true, "d-o-c-t-o-r."],
+      ["\"planet\" starts with P.", true, "p-l-a-n-e-t."],
+      ["\"van\" starts with V.", true, "v-a-n."]
+    ],
+    sections: [
+      { icon: "🎉", h: "The four units", html: "<ul><li><b>Unit 1 Let's Eat!</b> — fruits, vegetables, healthy, table manners.</li><li><b>Unit 2 Jobs Around Us</b> — doctor, teacher, farmer, firefighter, police officer.</li><li><b>Unit 3 The Sky Above!</b> — space, planets, Earth, rocket, astronaut.</li><li><b>Unit 4 Summer Time!</b> — summer, beach, sea, sandcastle.</li></ul>" },
+      { icon: "🔤", h: "The thirteen letters", html: "<p><b>Aa · Tt · Hh · Ss · Ii · Nn · Pp · Ee · Yy · Vv · Qq · Zz · Xx</b></p>" },
+      { icon: "🔢", h: "Numbers 11 to 20", html: "<p><b>11 12 13 14 15 16 17 18 19 20</b></p>" }
+    ],
+    terms: [{ t: "review", d: "go over what we learned again" }, { t: "healthy", d: "good for your body" }, { t: "astronaut", d: "a person who travels to space" }]
+  });
+
 })();
