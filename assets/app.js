@@ -1,0 +1,342 @@
+(() => {
+  const CAT = window.CATALOG;
+  const app = document.getElementById("app");
+  const KEY = "faheem-progress";
+
+  /* ---------- التخزين (تقدّم الطالب على جهازه) ---------- */
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
+  const save = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} };
+  const best = (lid, lvl) => (load()[lid] || {})[lvl];
+  function record(lid, lvl, score) {
+    const p = load();
+    p[lid] = p[lid] || {};
+    if (!(p[lid][lvl] >= score)) p[lid][lvl] = score;
+    save(p);
+    paintPoints();
+  }
+  function paintPoints() {
+    let t = 0;
+    Object.values(load()).forEach(l => Object.values(l).forEach(s => (t += s * 10)));
+    document.getElementById("points").textContent = t;
+  }
+  const starCount = (score, total) => {
+    const r = score / total;
+    return r >= 0.9 ? 3 : r >= 0.7 ? 2 : r >= 0.5 ? 1 : 0;
+  };
+  const stars = n => `<span class="stars">${[0, 1, 2].map(i => `<span class="${i < n ? "" : "off"}">⭐</span>`).join("")}</span>`;
+
+  // عدد الدروس الجاهزة (التي لها ملف) في المادة
+  const ready = s => s.lessons.filter(l => l.file).length;
+
+  /* ---------- نصوص الواجهة حسب لغة الدرس (lang: "en" للدروس الإنجليزية) ---------- */
+  const AR = {
+    terms: "كلمات مهمة", quiz: n => `🎯 تحدّي الـ ${n} سؤال`,
+    hint: "كل مستوى 10 أسئلة. جاوب صح على 9 أو أكثر عشان تاخد 3 نجوم!",
+    level: i => `المستوى ${i}`, notStarted: "لم يبدأ", best: (b, n) => `أفضل نتيجة ${b} / ${n}`,
+    qOf: (i, n) => `سؤال ${i} من ${n}`, yes: "✔️ صح", no: "✖️ خطأ",
+    right: "🎉 إجابة صحيحة!", wrong: "💡 مش دي… خلّينا نفهمها",
+    next: "السؤال التالي ←", result: "النتيجة ←", nextLevel: "المستوى التالي ←", again: "إعادة المستوى", back: "رجوع للدرس",
+    msgs: ["حاول تاني، إنت قدّها 💪", "بداية كويسة! راجع الشرح وجرّب تاني", "شاطر! قرّبت من القمة", "ممتاز! إنت بطل 🏆"]
+  };
+  const EN = {
+    terms: "Key words", quiz: n => `🎯 The ${n}-Question Challenge`,
+    hint: "Each level has 10 questions. Get 9 or more right to earn 3 stars!",
+    level: i => `Level ${i}`, notStarted: "Not started", best: (b, n) => `Best score ${b} / ${n}`,
+    qOf: (i, n) => `Question ${i} of ${n}`, yes: "✔️ True", no: "✖️ False",
+    right: "🎉 Correct!", wrong: "💡 Not quite… here is why",
+    next: "Next question →", result: "See result →", nextLevel: "Next level →", again: "Try again", back: "Back to lesson",
+    msgs: ["Try again, you can do it 💪", "Good start! Review the lesson and try again", "Well done! Almost at the top", "Excellent! You are a champion 🏆"]
+  };
+  const L = d => (d.lang === "en" ? EN : AR);
+  const dirAttr = d => (d.lang === "en" ? 'dir="ltr" lang="en"' : "");
+
+  // في الدروس العربية: التعبيرات الرياضية (مثل 12 + 18 = 6 × (2 + 3)) تُعرض من اليسار لليمين
+  // يشمل الأعداد السالبة، الكسور 3/4، القيمة المطلقة |−3|، المتغير x، ورموز المقارنة المنفردة
+  // (يشمل أيضًا الجذور √ ∛ و± وπ و∞ ورموز المجموعات والفترات المفتوحة مثل ]2, 5[ )
+  // (وأيضًا الحروف الكبيرة A-Z ورموز الهندسة Δ ∠ ≡ ° والأسهم ⟹ والأرقام السفلية في الصيغ الكيميائية مثل H₂O)
+  const MATH = /[−-]?[0-9□(|\[\]a-zA-Z√∛±π∞Δ∠][0-9□×÷+\-−–=().,:\/<>≤≥|\[\]a-zA-Z⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉√∛±π∞∩∪∈∉⊂Δ∠≡⟹⟸→°′ ]*[0-9□)%|\]\[a-zA-Z⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉π∞°′]|[−-]?[0-9□a-zA-Zπ]|[<>≤≥]/g;
+  const count = (s, c) => s.split(c).length - 1;
+  function fixMath(root) {
+    if (!root) return;
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (w.nextNode()) if (!w.currentNode.parentNode.closest("svg, bdi, script, style")) nodes.push(w.currentNode);
+    nodes.forEach(n => {
+      const t = n.nodeValue;
+      if (!/[0-9□<>≤≥a-zA-Z√∛πΔ∠]/.test(t)) return;
+      const frag = document.createDocumentFragment();
+      let last = 0, m;
+      MATH.lastIndex = 0;
+      while ((m = MATH.exec(t))) {
+        let s = m[0], start = m.index;
+        // قوس زائد في أول أو آخر التعبير يخص النص العربي المحيط، لا التعبير
+        while (s.endsWith(")") && count(s, ")") > count(s, "(")) s = s.slice(0, -1);
+        while (s.startsWith("(") && count(s, "(") > count(s, ")")) { s = s.slice(1); start++; }
+        s = s.replace(/^ +/, x => { start += x.length; return ""; });
+        if (!s) continue;
+        if (start > last) frag.append(t.slice(last, start));
+        const b = document.createElement("bdi");
+        b.dir = "ltr";
+        b.textContent = s;
+        frag.append(b);
+        last = start + s.length;
+        MATH.lastIndex = last;
+      }
+      if (last < t.length) frag.append(t.slice(last));
+      n.replaceWith(frag);
+    });
+  }
+
+  // رسم سلسلة خانات بينها أسهم، تستخدمه ملفات الدروس: chainSVG([{t, s, c}], ltr, label)
+  // رسم خط أعداد من min إلى max مع نقاط مميزة: numLineSVG(-5, 5, [{v: -3, t: "−3", c: "#e5484d"}], label)
+  window.numLineSVG = (min, max, pts, label) => {
+    const x = v => 30 + (v - min) * 460 / (max - min);
+    let ticks = "";
+    for (let v = min; v <= max; v++) {
+      ticks += `<path d="M${x(v)} 52V68" stroke="#6f6787" stroke-width="3"/>
+        <text x="${x(v)}" y="92" font-size="15" direction="ltr">${v < 0 ? "−" + -v : v}</text>`;
+    }
+    const dots = (pts || []).map(p => `<circle cx="${x(p.v)}" cy="60" r="8" fill="${p.c || "#e5484d"}"/>
+      <text x="${x(p.v)}" y="36" font-size="15" direction="ltr" style="fill:${p.c || "#e5484d"}">${p.t}</text>`).join("");
+    return `<div class="diagram"><svg viewBox="0 0 520 104" role="img" aria-label="${label}">
+      <path d="M12 60H508" stroke="#6f6787" stroke-width="4"/>
+      <path d="M12 60l10-7v14zM508 60l-10-7v14z" fill="#6f6787"/>
+      <g font-family="Cairo, sans-serif" font-weight="700" text-anchor="middle">${ticks}${dots}</g></svg></div>`;
+  };
+
+  // نص بلا حروف عربية (تعبير رياضي) يُرسم من اليسار لليمين داخل الرسم
+  const ltrAttr = t => (/[؀-ۿ]/.test(t) ? "" : ' direction="ltr" style="unicode-bidi:isolate"');
+  window.chainSVG = (items, ltr, label) => {
+    const n = items.length, gap = 24, w = (500 - gap * (n - 1)) / n;
+    const x = i => 10 + (ltr ? i : n - 1 - i) * (w + gap);
+    const boxes = items.map((it, i) => `<rect x="${x(i)}" y="12" width="${w}" height="70" rx="14" fill="${it.c || "#fff0c2"}"/>
+      <text x="${x(i) + w / 2}" y="${it.s ? 42 : 53}" font-size="15"${ltrAttr(it.t)}>${it.t}</text>${it.s ? `<text x="${x(i) + w / 2}" y="64" font-size="12"${ltrAttr(it.s)}>${it.s}</text>` : ""}`).join("");
+    const arrows = items.slice(1).map((_, i) => {
+      const a = ltr ? x(i) + w + 3 : x(i) - 3, b = ltr ? x(i + 1) - 5 : x(i + 1) + w + 5;
+      return `<path d="M${a} 47H${b}" marker-end="url(#chm)"/>`;
+    }).join("");
+    return `<div class="diagram"><svg viewBox="0 0 520 94" role="img" aria-label="${label}">
+      <defs><marker id="chm" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" viewBox="0 0 10 10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6f6787"/></marker></defs>
+      <g font-family="Cairo, sans-serif" font-weight="700" text-anchor="middle">${boxes}</g>
+      <g fill="none" stroke="#6f6787" stroke-width="4">${arrows}</g></svg></div>`;
+  };
+
+  // خيارات رقمية: الإجابة أولًا ثم 3 مشتتات مختلفة (لأسئلة الرياضيات المولّدة)
+  // numOpts(12) → ["12","13","11","24"] ؛ يمكن تمرير مشتتات مقترحة: numOpts(12, [6, 21])
+  window.numOpts = (ans, sugg) => {
+    const fmt = v => (typeof v === "number" ? (v < 0 ? "−" + -v : String(Math.round(v * 1000) / 1000)) : String(v));
+    const out = [fmt(ans)];
+    const cand = (sugg || []).concat(typeof ans === "number" ? [ans + 1, ans - 1, ans * 2, ans + 2, ans - 2, ans + 10, -ans, ans + 3] : []);
+    for (const c of cand) { const f = fmt(c); if (out.length < 4 && !out.includes(f)) out.push(f); }
+    return out;
+  };
+
+  /* ---------- البحث في الفهرس ---------- */
+  const findGrade = gid => CAT.flatMap(s => s.grades).find(g => g.id === gid);
+  function findLesson(lid) {
+    for (const st of CAT) for (const g of st.grades) for (const s of g.subjects) {
+      const l = s.lessons.find(x => x.id === lid);
+      if (l) return { g, s, l };
+    }
+  }
+
+  /* ---------- تحميل ملفات الدروس عند الحاجة ---------- */
+  const cache = {};
+  window.registerLesson = d => { cache[d.id] = d; };
+  function loadLesson(meta) {
+    return new Promise((ok, fail) => {
+      if (cache[meta.id]) return ok(cache[meta.id]);
+      const s = document.createElement("script");
+      s.src = "content/lessons/" + meta.file + "?v=" + (window.BUILD || "1");
+      s.onload = () => (cache[meta.id] ? ok(cache[meta.id]) : fail());
+      s.onerror = fail;
+      document.head.append(s);
+    });
+  }
+
+  const crumbs = parts => `<div class="crumbs">${parts.map(([t, h]) => (h ? `<a href="${h}">${t}</a>` : t)).join(" ‹ ")}</div>`;
+  const notFound = () => { app.innerHTML = `<div class="empty"><div class="big">🧭</div><p>الصفحة غير موجودة.</p><a class="btn" href="#/">الرئيسية</a></div>`; };
+
+  /* ---------- الصفحات ---------- */
+  function home() {
+    const total = CAT.flatMap(s => s.grades).flatMap(g => g.subjects).reduce((n, s) => n + ready(s), 0);
+    app.innerHTML = `
+      <section class="hero">
+        <h1>اتعلّم، العب، وجمّع نجوم!</h1>
+        <p>شرح بسيط وممتع لكل درس، وبعده 100 سؤال وإجابة على 10 مستويات تثبّت المعلومة.</p>
+        <div class="chips">
+          <span class="chip">📘 ${total} درس متاح</span>
+          <span class="chip">🎯 100 سؤال لكل درس</span>
+          <span class="chip">🆕 دروس جديدة باستمرار</span>
+        </div>
+      </section>
+      ${CAT.map(st => `
+        <h2 class="sec">${st.icon} ${st.name}</h2>
+        <div class="grid">
+          ${st.grades.map(g => `
+            <a class="card" href="#/g/${g.id}">
+              <div class="num">${g.n}</div>
+              <h3>${g.name}</h3>
+              <small>${g.subjects.reduce((n, s) => n + ready(s), 0)} درس</small>
+            </a>`).join("")}
+        </div>`).join("")}`;
+  }
+
+  function gradeView(gid) {
+    const g = findGrade(gid);
+    if (!g) return notFound();
+    app.innerHTML = `
+      ${crumbs([["الرئيسية", "#/"], [g.name]])}
+      <h1 class="page-title">${g.name}</h1>
+      <p class="lead">اختر المادة اللي عايز تذاكرها.</p>
+      <div class="grid">
+        ${g.subjects.map(s => `
+          <a class="card ${ready(s) ? "" : "soon"}" href="#/g/${g.id}/${s.id}">
+            <div class="big">${s.icon}</div>
+            <h3>${s.name}</h3>
+            <small>${ready(s) ? ready(s) + " درس" : "قريبًا"}</small>
+          </a>`).join("")}
+      </div>`;
+  }
+
+  function subjectView(gid, sid) {
+    const g = findGrade(gid);
+    const s = g && g.subjects.find(x => x.id === sid);
+    if (!s) return notFound();
+    const p = load();
+    app.innerHTML = `
+      ${crumbs([["الرئيسية", "#/"], [g.name, "#/g/" + g.id], [s.name]])}
+      <h1 class="page-title">${s.icon} ${s.name}</h1>
+      <p class="lead">${g.name}</p>
+      ${s.lessons.length ? s.lessons.map((l, i) => {
+        const got = Object.values(p[l.id] || {}).reduce((n, sc) => n + starCount(sc, 10), 0);
+        const head = l.unit && l.unit !== (s.lessons[i - 1] || {}).unit ? `<h2 class="unit">${l.unit}</h2>` : "";
+        if (!l.file) return `${head}
+        <div class="card lesson-row soon">
+          <div class="num">${i + 1}</div>
+          <div class="grow"><h3>${l.title}</h3></div>
+          <span class="pill">قريبًا</span>
+        </div>`;
+        return `${head}
+        <a class="card lesson-row" href="#/l/${l.id}">
+          <div class="num">${i + 1}</div>
+          <div class="grow"><h3>${l.title}</h3></div>
+          <span class="pill">⭐ ${got} / 30</span>
+        </a>`;
+      }).join("") : `<div class="empty"><div class="big">🚧</div><p>دروس المادة دي بتتجهز… ارجع قريب!</p></div>`}`;
+  }
+
+  async function lessonView(lid) {
+    const f = findLesson(lid);
+    if (!f) return notFound();
+    let d;
+    try { d = await loadLesson(f.l); } catch { return notFound(); }
+    app.innerHTML = `
+      ${crumbs([["الرئيسية", "#/"], [f.g.name, "#/g/" + f.g.id], [f.s.name, `#/g/${f.g.id}/${f.s.id}`], [d.title]])}
+      <div ${dirAttr(d)}>
+      <h1 class="page-title">${d.title}</h1>
+      <p class="lead">${d.intro}</p>
+      ${d.sections.map(s => `<article class="block"><h2><span>${s.icon}</span>${s.h}</h2>${s.html}</article>`).join("")}
+      <article class="block">
+        <h2><span>🗝️</span>${L(d).terms}</h2>
+        <div class="terms">${d.terms.map(t => `<div class="term"><b>${t.t}</b>${t.d}</div>`).join("")}</div>
+      </article>
+      <h2 class="sec" id="quiz">${L(d).quiz(d.levels.reduce((n, l) => n + l.questions.length, 0))}</h2>
+      <p class="lead">${L(d).hint}</p>
+      <div class="levels">
+        ${d.levels.map((lv, i) => {
+          const b = best(lid, i);
+          return `
+          <a class="card level" href="#/l/${lid}/q/${i}">
+            <div class="n">${L(d).level(i + 1)}</div>
+            <h3>${lv.name}</h3>
+            ${stars(b == null ? 0 : starCount(b, lv.questions.length))}
+            <div><small>${b == null ? L(d).notStarted : L(d).best(b, lv.questions.length)}</small></div>
+          </a>`;
+        }).join("")}
+      </div>
+      </div>`;
+    if (d.lang !== "en") fixMath(app);
+  }
+
+  async function quizView(lid, lvl) {
+    const f = findLesson(lid);
+    if (!f) return notFound();
+    let d;
+    try { d = await loadLesson(f.l); } catch { return notFound(); }
+    const level = d.levels[lvl];
+    if (!level) return notFound();
+    const qs = level.questions;
+    let i = 0, score = 0;
+
+    const shuffle = a => { for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
+
+    function ask() {
+      const q = qs[i];
+      // أسئلة صح/خطأ لها الحقل t، وأسئلة الاختيار أول اختيار فيها هو الصحيح ثم تُخلط
+      const opts = "t" in q
+        ? [{ t: L(d).yes, ok: q.t === true }, { t: L(d).no, ok: q.t === false }]
+        : shuffle(q.o.map((t, k) => ({ t, ok: k === 0 })));
+      app.innerHTML = `
+        <div class="quiz" ${dirAttr(d)}>
+          ${crumbs([[d.title, "#/l/" + lid], [`${L(d).level(lvl + 1)}: ${level.name}`]])}
+          <div class="row" style="justify-content:space-between"><b>${L(d).qOf(i + 1, qs.length)}</b><b>✅ ${score}</b></div>
+          <div class="bar"><i style="width:${(i / qs.length) * 100}%"></i></div>
+          <p class="qtext">${q.q}</p>
+          <div class="opts">${opts.map((o, k) => `<button class="opt" data-k="${k}">${o.t}</button>`).join("")}</div>
+          <div id="fb"></div>
+        </div>`;
+      if (d.lang !== "en") fixMath(app);
+      const btns = [...app.querySelectorAll(".opt")];
+      btns.forEach(b => b.onclick = () => {
+        const pick = opts[+b.dataset.k];
+        btns.forEach((x, k) => { x.disabled = true; if (opts[k].ok) x.classList.add("right"); });
+        if (pick.ok) score++; else b.classList.add("wrong");
+        const last = i === qs.length - 1;
+        document.getElementById("fb").innerHTML = `
+          <div class="fb ${pick.ok ? "ok" : "no"}">
+            <b>${pick.ok ? L(d).right : L(d).wrong}</b>${q.e}
+          </div>
+          <button class="btn" id="next">${last ? L(d).result : L(d).next}</button>`;
+        if (d.lang !== "en") fixMath(document.getElementById("fb"));
+        const nx = document.getElementById("next");
+        nx.onclick = () => { i++; last ? finish() : ask(); };
+        nx.focus();
+      });
+    }
+
+    function finish() {
+      record(lid, lvl, score);
+      const n = starCount(score, qs.length);
+      const msg = L(d).msgs[n];
+      const hasNext = lvl + 1 < d.levels.length;
+      app.innerHTML = `
+        <div class="quiz result block" ${dirAttr(d)}>
+          ${stars(n)}
+          <h2>${score} / ${qs.length}</h2>
+          <p>${msg}</p>
+          <div class="row">
+            ${hasNext ? `<a class="btn" href="#/l/${lid}/q/${lvl + 1}">${L(d).nextLevel}</a>` : ""}
+            <button class="btn ghost" id="again">${L(d).again}</button>
+            <a class="btn ghost" href="#/l/${lid}">${L(d).back}</a>
+          </div>
+        </div>`;
+      document.getElementById("again").onclick = () => { i = 0; score = 0; ask(); };
+    }
+    ask();
+  }
+
+  /* ---------- التنقل ---------- */
+  function route() {
+    const p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+    window.scrollTo(0, 0);
+    if (p[0] === "g" && p[2]) return subjectView(p[1], p[2]);
+    if (p[0] === "g") return gradeView(p[1]);
+    if (p[0] === "l" && p[2] === "q") return quizView(p[1], +p[3]);
+    if (p[0] === "l") return lessonView(p[1]);
+    home();
+  }
+  window.addEventListener("hashchange", route);
+  paintPoints();
+  route();
+})();

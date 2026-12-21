@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>كنز – اتعلّم، العب، وجمّع نجوم</title>
+  <meta name="description" content="تطبيق مجاني لكل دروس المنهج المصري من KG1 للإعدادي: شرح مبسّط وواضح لكل درس، و100 سؤال وإجابة، وتجميع نجوم بعد كل مستوى.">
+  <link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/">
+
+  <!-- معاينة الرابط على فيسبوك وغيره -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="كنز">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/">
+  <meta property="og:title" content="كنز – اتعلّم، العب، وجمّع نجوم">
+  <meta property="og:description" content="كل دروس المنهج المصري بشرح مبسّط وواضح، و100 سؤال بعد كل درس. العب وجمّع النجوم في كل مستوى.">
+  <meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="كنز – تطبيق دروس المنهج المصري">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="كنز – اتعلّم، العب، وجمّع نجوم">
+  <meta name="twitter:description" content="كل دروس المنهج المصري بشرح مبسّط وواضح، و100 سؤال بعد كل درس. العب وجمّع النجوم في كل مستوى.">
+  <meta name="twitter:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+  <style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+  <!-- تطبيق قابل للتثبيت (PWA) -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#6c3ce9">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="كنز">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=20261128c">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/"><img class="logo" src="assets/icons/icon-192.png" alt=""> كنز</a>
+    <div class="score" title="مجموع نقاطك">⭐ <b id="points">0</b> نقطة</div>
+  </header>
+  <main id="app"></main>
+  <footer class="foot">كنز — كل درس كنز معلومات 💎</footer>
+  <!-- غيّر رقم v هنا وقيمة BUILD في catalog.js مع كل تحديث حتى لا يعرض المتصفح نسخة قديمة -->
+  <script src="content/catalog.js?v=20261128c"></script>
+  <script src="assets/app.js?v=20261128c"></script>
+  <script>
+    // يعمل التطبيق بدون إنترنت بعد أول فتح (لا يعمل داخل الإطارات أو من ملف محلي)
+    if ("serviceWorker" in navigator && location.protocol !== "file:") {
+      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>

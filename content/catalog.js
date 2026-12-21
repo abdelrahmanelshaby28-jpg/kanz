@@ -1,0 +1,802 @@
+/* ============================================================
+   فهرس الموقع
+   لإضافة درس جديد:
+   1) ضع ملف الدرس داخل content/lessons/
+   2) أضف سطرًا له في LESSONS تحت "الصف/المادة"
+   ============================================================ */
+
+// رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
+window.BUILD = "20261128c";
+
+const SUBJECTS = {
+  arabic:     { name: "اللغة العربية",        icon: "📖" },
+  english:    { name: "اللغة الإنجليزية",     icon: "🔤" },
+  math:       { name: "الرياضيات",            icon: "➗" },
+  math_en:    { name: "Math (لغات)",          icon: "📐" },
+  science:    { name: "العلوم",               icon: "🔬" },
+  science_en: { name: "Science (لغات)",       icon: "🧪" },
+  social:     { name: "الدراسات الاجتماعية",  icon: "🌍" },
+  religion:   { name: "التربية الدينية",      icon: "🕌" },
+  ict:        { name: "تكنولوجيا المعلومات",  icon: "💻" },
+  french:     { name: "اللغة الفرنسية",       icon: "🥐" },
+  physics:    { name: "الفيزياء",             icon: "⚡" },
+  chemistry:  { name: "الكيمياء",             icon: "⚗️" },
+  biology:    { name: "الأحياء",              icon: "🧬" },
+  history:    { name: "التاريخ",              icon: "🏛️" },
+  programming:{ name: "البرمجة والذكاء الاصطناعي", icon: "🤖" }
+};
+
+// الدروس المتاحة: "معرّف الصف/معرّف المادة": [ دروس ]
+const LESSONS = {
+  // رياضيات الصف السادس (منهج 2027): 7 وحدات
+  "p6/math": [
+    { id: "p6-math-1-1", unit: "الوحدة 1: قابلية القسمة والعوامل والمضاعفات", title: "قابلية القسمة", file: "p6-math-1-1.js" },
+    { id: "p6-math-1-2", unit: "الوحدة 1: قابلية القسمة والعوامل والمضاعفات", title: "تحليل العدد إلى عوامله الأولية", file: "p6-math-1-2.js" },
+    { id: "p6-math-1-3", unit: "الوحدة 1: قابلية القسمة والعوامل والمضاعفات", title: "كتابة تعبيرات عددية باستخدام (ع.م.أ)", file: "p6-math-1-3.js" },
+    { id: "p6-math-1-4", unit: "الوحدة 1: قابلية القسمة والعوامل والمضاعفات", title: "المضاعف المشترك الأصغر (م.م.أ)", file: "p6-math-1-4.js" },
+    { id: "p6-math-2-1", unit: "الوحدة 2: الأعداد النسبية", title: "خط الأعداد: وصف البيانات ومقارنة الأعداد", file: "p6-math-2-1.js" },
+    { id: "p6-math-2-2", unit: "الوحدة 2: الأعداد النسبية", title: "تمثيل الأعداد النسبية باستخدام النماذج", file: "p6-math-2-2.js" },
+    { id: "p6-math-2-3", unit: "الوحدة 2: الأعداد النسبية", title: "مقارنة الأعداد النسبية وترتيبها", file: "p6-math-2-3.js" },
+    { id: "p6-math-2-4", unit: "الوحدة 2: الأعداد النسبية", title: "القيمة المطلقة ومقارنة القيم المطلقة", file: "p6-math-2-4.js" },
+    { id: "p6-math-3-1", unit: "الوحدة 3: المقادير الجبرية", title: "تكوين التعبيرات الرياضية وتحليلها", file: "p6-math-3-1.js" },
+    { id: "p6-math-3-2", unit: "الوحدة 3: المقادير الجبرية", title: "كتابة مقادير جبرية", file: "p6-math-3-2.js" },
+    { id: "p6-math-3-3", unit: "الوحدة 3: المقادير الجبرية", title: "ترتيب العمليات والأسس وإيجاد قيمة المقدار الجبري", file: "p6-math-3-3.js" },
+    { id: "p6-math-3-4", unit: "الوحدة 3: المقادير الجبرية", title: "المقادير الجبرية المتكافئة", file: "p6-math-3-4.js" },
+    { id: "p6-math-4-1", unit: "الوحدة 4: المعادلات والمتباينات", title: "حل المعادلات الجبرية", file: "p6-math-4-1.js" },
+    { id: "p6-math-4-2", unit: "الوحدة 4: المعادلات والمتباينات", title: "استكشاف المتباينات وحلّها", file: "p6-math-4-2.js" },
+    { id: "p6-math-5-1", unit: "الوحدة 5: المتغيرات التابعة والمستقلة", title: "العلاقة بين المتغير التابع والمتغير المستقل", file: "p6-math-5-1.js" },
+    { id: "p6-math-5-2", unit: "الوحدة 5: المتغيرات التابعة والمستقلة", title: "تحليل العلاقة بين المتغيرين", file: "p6-math-5-2.js" },
+    { id: "p6-math-5-3", unit: "الوحدة 5: المتغيرات التابعة والمستقلة", title: "التمثيل البياني للمتغيرات التابعة والمستقلة", file: "p6-math-5-3.js" },
+    { id: "p6-math-6-1", unit: "الوحدة 6: توزيع البيانات", title: "البيانات والأسئلة الإحصائية", file: "p6-math-6-1.js" },
+    { id: "p6-math-6-2", unit: "الوحدة 6: توزيع البيانات", title: "المدرج التكراري وتمثيل البيانات", file: "p6-math-6-2.js" },
+    { id: "p6-math-6-3", unit: "الوحدة 6: توزيع البيانات", title: "مخطط الصندوق وذي العارضتين", file: "p6-math-6-3.js" },
+    { id: "p6-math-7-1", unit: "الوحدة 7: مقاييس النزعة المركزية والانتشار", title: "الوسط الحسابي", file: "p6-math-7-1.js" },
+    { id: "p6-math-7-2", unit: "الوحدة 7: مقاييس النزعة المركزية والانتشار", title: "الوسيط والمنوال والقيم المتطرفة", file: "p6-math-7-2.js" },
+    { id: "p6-math-7-3", unit: "الوحدة 7: مقاييس النزعة المركزية والانتشار", title: "المدى", file: "p6-math-7-3.js" }
+  ],
+  // Science (لغات) للصف السادس: نفس منهج العلوم بالإنجليزية. ملفات الدروس تحمل lang: "en"
+  "p6/science_en": [
+    { id: "p6-scie-1-1", unit: "Chapter 1: Conditions for Burning", title: "How Things Burn and Air", file: "p6-scie-1-1.js" },
+    { id: "p6-scie-1-2", unit: "Chapter 1: Conditions for Burning", title: "The Role of Oxygen", file: "p6-scie-1-2.js" },
+    { id: "p6-scie-1-3", unit: "Chapter 1: Conditions for Burning", title: "Air After Burning", file: "p6-scie-1-3.js" },
+    { id: "p6-scie-2-1", unit: "Chapter 2: Respiration", title: "How Breathing Works", file: "p6-scie-2-1.js" },
+    { id: "p6-scie-2-2", unit: "Chapter 2: Respiration", title: "How Lungs Work", file: "p6-scie-2-2.js" },
+    { id: "p6-scie-3-1", unit: "Chapter 3: Digestion", title: "Where Food Goes", file: "p6-scie-3-1.js" },
+    { id: "p6-scie-3-2", unit: "Chapter 3: Digestion", title: "The Function of Saliva", file: "p6-scie-3-2.js" },
+    { id: "p6-scie-3-3", unit: "Chapter 3: Digestion", title: "How Absorption Works", file: "p6-scie-3-3.js" },
+    { id: "p6-scie-4-1", unit: "Chapter 4: Blood Circulation and Excretion", title: "Heart and Blood", file: "p6-scie-4-1.js" },
+    { id: "p6-scie-4-2", unit: "Chapter 4: Blood Circulation and Excretion", title: "How the Kidneys Work", file: "p6-scie-4-2.js" },
+    { id: "p6-scie-4-3", unit: "Chapter 4: Blood Circulation and Excretion", title: "Various Organs", file: "p6-scie-4-3.js" },
+    { id: "p6-scie-5-1", unit: "Chapter 5: Photosynthesis", title: "Sunlight and Starch", file: "p6-scie-5-1.js" },
+    { id: "p6-scie-5-2", unit: "Chapter 5: Photosynthesis", title: "Gas Exchange in Plants", file: "p6-scie-5-2.js" },
+    { id: "p6-scie-6-1", unit: "Chapter 6: Transportation of Water in Plants", title: "Transpiration", file: "p6-scie-6-1.js" },
+    { id: "p6-scie-6-2", unit: "Chapter 6: Transportation of Water in Plants", title: "The Path of Water", file: "p6-scie-6-2.js" },
+    { id: "p6-scie-7-1", unit: "Chapter 7: Food Chain", title: "Food Chain", file: "p6-scie-7-1.js" },
+    { id: "p6-scie-7-2", unit: "Chapter 7: Food Chain", title: "Living Organisms, Water and Air", file: "p6-scie-7-2.js" },
+    { id: "p6-scie-8-1", unit: "Chapter 8: Food Chains in Egypt", title: "Desert and Nile Food Chains", file: "p6-scie-8-1.js" },
+    { id: "p6-scie-9-1", unit: "Chapter 9: Properties of Solutions", title: "Grouping Solutions", file: "p6-scie-9-1.js" },
+    { id: "p6-scie-9-2", unit: "Chapter 9: Properties of Solutions", title: "What Is Dissolved in Solutions", file: "p6-scie-9-2.js" },
+    { id: "p6-scie-10-1", unit: "Chapter 10: Reaction Between Solutions and Metals", title: "Aqueous Solutions and Metals", file: "p6-scie-10-1.js" },
+    { id: "p6-scie-10-2", unit: "Chapter 10: Reaction Between Solutions and Metals", title: "What Is Left After Evaporation", file: "p6-scie-10-2.js" }
+  ],
+  "p6/science": [
+    // الدرس الذي ليس له file يظهر في الموقع بعلامة «قريبًا»
+    { id: "p6-sci-1-1", unit: "الفصل 1: شروط الاحتراق", title: "الهواء واحتراق الأشياء", file: "p6-sci-1-1.js" },
+    { id: "p6-sci-1-2", unit: "الفصل 1: شروط الاحتراق", title: "دور الأكسجين", file: "p6-sci-1-2.js" },
+    { id: "p6-sci-1-3", unit: "الفصل 1: شروط الاحتراق", title: "الهواء بعد الاحتراق", file: "p6-sci-1-3.js" },
+    { id: "p6-sci-2-1", unit: "الفصل 2: التنفس", title: "كيف نتنفس؟", file: "p6-sci-2-1.js" },
+    { id: "p6-sci-2-2", unit: "الفصل 2: التنفس", title: "كيف تعمل الرئتان؟", file: "p6-sci-2-2.js" },
+    { id: "p6-sci-3-1", unit: "الفصل 3: الهضم", title: "أين يذهب الطعام؟", file: "p6-sci-3-1.js" },
+    { id: "p6-sci-3-2", unit: "الفصل 3: الهضم", title: "وظيفة اللعاب", file: "p6-sci-3-2.js" },
+    { id: "p6-sci-3-3", unit: "الفصل 3: الهضم", title: "كيف يتم الامتصاص؟", file: "p6-sci-3-3.js" },
+    { id: "p6-sci-4-1", unit: "الفصل 4: الدورة الدموية والإخراج", title: "القلب والدم", file: "p6-sci-4-1.js" },
+    { id: "p6-sci-4-2", unit: "الفصل 4: الدورة الدموية والإخراج", title: "كيف تعمل الكليتان؟", file: "p6-sci-4-2.js" },
+    { id: "p6-sci-4-3", unit: "الفصل 4: الدورة الدموية والإخراج", title: "أعضاء الجسم المختلفة", file: "p6-sci-4-3.js" },
+    { id: "p6-science-body", unit: "الفصل 4: الدورة الدموية والإخراج", title: "مراجعة: أجهزة الجسم تعمل كفريق واحد", file: "p6-science-body.js" },
+    { id: "p6-sci-5-1", unit: "الفصل 5: البناء الضوئي", title: "ضوء الشمس والنشا", file: "p6-sci-5-1.js" },
+    { id: "p6-sci-5-2", unit: "الفصل 5: البناء الضوئي", title: "تبادل الغازات في النبات", file: "p6-sci-5-2.js" },
+    { id: "p6-sci-6-1", unit: "الفصل 6: انتقال الماء في النبات", title: "النتح", file: "p6-sci-6-1.js" },
+    { id: "p6-sci-6-2", unit: "الفصل 6: انتقال الماء في النبات", title: "مسار الماء في النبات", file: "p6-sci-6-2.js" },
+    { id: "p6-sci-7-1", unit: "الفصل 7: السلسلة الغذائية", title: "السلسلة الغذائية", file: "p6-sci-7-1.js" },
+    { id: "p6-sci-7-2", unit: "الفصل 7: السلسلة الغذائية", title: "الكائنات الحية والهواء والماء", file: "p6-sci-7-2.js" },
+    { id: "p6-sci-8-1", unit: "الفصل 8: السلاسل الغذائية في مصر", title: "سلاسل الصحراء والنيل الغذائية", file: "p6-sci-8-1.js" },
+    { id: "p6-sci-9-1", unit: "الفصل 9: خواص المحاليل", title: "تصنيف المحاليل", file: "p6-sci-9-1.js" },
+    { id: "p6-sci-9-2", unit: "الفصل 9: خواص المحاليل", title: "ما المذاب في المحاليل؟", file: "p6-sci-9-2.js" },
+    { id: "p6-sci-10-1", unit: "الفصل 10: تفاعل المحاليل مع الفلزات", title: "المحاليل المائية والفلزات", file: "p6-sci-10-1.js" },
+    { id: "p6-sci-10-2", unit: "الفصل 10: تفاعل المحاليل مع الفلزات", title: "ماذا يتبقى بعد التبخر؟", file: "p6-sci-10-2.js" },
+    { id: "p6-science-cell", unit: "دروس إثرائية", title: "الخلية: وحدة بناء الكائن الحي", file: "p6-science-cell.js" }
+  ],
+  "p6/arabic": [
+    { id: "p6-ar-1-1", file: "p6-ar-1-1.js", unit: "الوحدة 1: أطوّر ذاتي", title: "الاستماع: سمر تطوّر نفسها" },
+    { id: "p6-ar-1-2", file: "p6-ar-1-2.js", unit: "الوحدة 1: أطوّر ذاتي", title: "القراءة: كنز لا يقدّر بثمن" },
+    { id: "p6-ar-1-3", file: "p6-ar-1-3.js", unit: "الوحدة 1: أطوّر ذاتي", title: "النحو: الاسم النكرة والاسم المعرفة" },
+    { id: "p6-ar-1-4", file: "p6-ar-1-4.js", unit: "الوحدة 1: أطوّر ذاتي", title: "الإملاء: الهمزة المتوسطة على الألف" },
+    { id: "p6-ar-1-5", file: "p6-ar-1-5.js", unit: "الوحدة 1: أطوّر ذاتي", title: "القراءة: اصنع قرارك" },
+    { id: "p6-ar-1-6", file: "p6-ar-1-6.js", unit: "الوحدة 1: أطوّر ذاتي", title: "النحو: أنواع المعارف" },
+    { id: "p6-ar-1-7", file: "p6-ar-1-7.js", unit: "الوحدة 1: أطوّر ذاتي", title: "النص الشعري: إلى الشباب" },
+    { id: "p6-ar-2-1", file: "p6-ar-2-1.js", unit: "الوحدة 2: أنا مسئول", title: "الاستماع: من هم الناجحون؟" },
+    { id: "p6-ar-2-2", file: "p6-ar-2-2.js", unit: "الوحدة 2: أنا مسئول", title: "القراءة: قوة الكلمات" },
+    { id: "p6-ar-2-3", file: "p6-ar-2-3.js", unit: "الوحدة 2: أنا مسئول", title: "النحو: الأسماء الخمسة" },
+    { id: "p6-ar-2-4", file: "p6-ar-2-4.js", unit: "الوحدة 2: أنا مسئول", title: "الإملاء: الهمزة المتوسطة على الياء (النبرة)" },
+    { id: "p6-ar-2-5", file: "p6-ar-2-5.js", unit: "الوحدة 2: أنا مسئول", title: "القراءة: سر القوة والنجاح" },
+    { id: "p6-ar-2-6", file: "p6-ar-2-6.js", unit: "الوحدة 2: أنا مسئول", title: "النحو: أنواع الخبر" },
+    { id: "p6-ar-2-7", file: "p6-ar-2-7.js", unit: "الوحدة 2: أنا مسئول", title: "النص الشعري: بناء المجد" },
+    { id: "p6-ar-3-1", file: "p6-ar-3-1.js", unit: "الوحدة 3: العلم والخيال والمستقبل", title: "الاستماع: من الخيال إلى الواقع" },
+    { id: "p6-ar-3-2", file: "p6-ar-3-2.js", unit: "الوحدة 3: العلم والخيال والمستقبل", title: "القراءة: من وراء الكاميرا؟" },
+    { id: "p6-ar-3-3", file: "p6-ar-3-3.js", unit: "الوحدة 3: العلم والخيال والمستقبل", title: "النحو: كان وأخواتها" },
+    { id: "p6-ar-3-4", file: "p6-ar-3-4.js", unit: "الوحدة 3: العلم والخيال والمستقبل", title: "الإملاء: الهمزة المتوسطة على الواو" },
+    { id: "p6-ar-3-5", file: "p6-ar-3-5.js", unit: "الوحدة 3: العلم والخيال والمستقبل", title: "القراءة: رحلة إلى المستقبل" },
+    { id: "p6-ar-3-6", file: "p6-ar-3-6.js", unit: "الوحدة 3: العلم والخيال والمستقبل", title: "النحو: إنّ وأخواتها" },
+    { id: "p6-ar-3-7", file: "p6-ar-3-7.js", unit: "الوحدة 3: العلم والخيال والمستقبل", title: "النص الشعري: سعادة الأوطان" }
+  ],
+  "p6/english": [
+    { id: "p6-en-1-1", file: "p6-en-1-1.js", unit: "Unit 1: Amazing Places in Egypt", title: "Lesson 1: A Day in Egypt" },
+    { id: "p6-en-1-2", file: "p6-en-1-2.js", unit: "Unit 1: Amazing Places in Egypt", title: "Lesson 2: The Beauty of Ras Mohamed + Present Simple" },
+    { id: "p6-en-1-3", file: "p6-en-1-3.js", unit: "Unit 1: Amazing Places in Egypt", title: "Lesson 3: Around Egypt + the /er/ sound" },
+    { id: "p6-en-1-4", file: "p6-en-1-4.js", unit: "Unit 1: Amazing Places in Egypt", title: "Lessons 4 & 5: A Day in My School / Think and Create" },
+    { id: "p6-en-2-1", file: "p6-en-2-1.js", unit: "Unit 2: Our Nature", title: "Lesson 1: Caring for Plants" },
+    { id: "p6-en-2-2", file: "p6-en-2-2.js", unit: "Unit 2: Our Nature", title: "Lesson 2: How's the Weather in Your City? + Present Continuous" },
+    { id: "p6-en-2-3", file: "p6-en-2-3.js", unit: "Unit 2: Our Nature", title: "Lesson 3: The Wonderful Nile River + /e/ and /ɪ/" },
+    { id: "p6-en-2-4", file: "p6-en-2-4.js", unit: "Unit 2: Our Nature", title: "Lessons 4 & 5: Unforgettable Trip to Wadi El Rayan" },
+    { id: "p6-en-3-1", file: "p6-en-3-1.js", unit: "Unit 3: Community Builders", title: "Lesson 1: Jobs That Help the Community" },
+    { id: "p6-en-3-2", file: "p6-en-3-2.js", unit: "Unit 3: Community Builders", title: "Lesson 2: Let's Help Our Community + can / be able to" },
+    { id: "p6-en-3-3", file: "p6-en-3-3.js", unit: "Unit 3: Community Builders", title: "Lesson 3: The Proud Rose + Syllables and Stress" },
+    { id: "p6-en-3-4", file: "p6-en-3-4.js", unit: "Unit 3: Community Builders", title: "Lessons 4 & 5: A Biography of an Egyptian Hero" },
+    { id: "p6-en-4-1", file: "p6-en-4-1.js", unit: "Unit 4: Resources Around Us", title: "Lesson 1: Materials of Ancient Egypt" },
+    { id: "p6-en-4-2", file: "p6-en-4-2.js", unit: "Unit 4: Resources Around Us", title: "Lesson 2: Let's Use Energy Wisely! + must / should" },
+    { id: "p6-en-4-3", file: "p6-en-4-3.js", unit: "Unit 4: Resources Around Us", title: "Lesson 3: Gifts from Under the Ground + long/short «oo»" },
+    { id: "p6-en-4-4", file: "p6-en-4-4.js", unit: "Unit 4: Resources Around Us", title: "Lessons 4 & 5: Man-Made Resources" },
+    { id: "p6-en-5-1", file: "p6-en-5-1.js", unit: "Unit 5: Made in Egypt", title: "Lesson 1: The Grand Egyptian Museum" },
+    { id: "p6-en-5-2", file: "p6-en-5-2.js", unit: "Unit 5: Made in Egypt", title: "Lesson 2: A Dream Comes True (Al Galala) + Past Simple" },
+    { id: "p6-en-5-3", file: "p6-en-5-3.js", unit: "Unit 5: Made in Egypt", title: "Lesson 3: The Bundle of Sticks + -ed endings" },
+    { id: "p6-en-5-4", file: "p6-en-5-4.js", unit: "Unit 5: Made in Egypt", title: "Lessons 4 & 5: Egypt Goes Green" },
+    { id: "p6-en-6-1", file: "p6-en-6-1.js", unit: "Unit 6: The Water Savers", title: "The Water Savers (Story)" },
+    { id: "p6-en-6-2", file: "p6-en-6-2.js", unit: "Unit 6: The Water Savers", title: "Unit 6 + Term Review: Grammar & Writing" }
+  ],
+  "p6/math_en": [
+    { id: "p6-me-1-1", file: "p6-me-1-1.js", unit: "Unit 1: Division, Factors, and Multiples", title: "Using Long Division in the Real World (Divisibility)" },
+    { id: "p6-me-1-2", file: "p6-me-1-2.js", unit: "Unit 1: Division, Factors, and Multiples", title: "Factorizing a Number to Its Prime Factors" },
+    { id: "p6-me-1-3", file: "p6-me-1-3.js", unit: "Unit 1: Division, Factors, and Multiples", title: "Writing Expressions Using the GCF" },
+    { id: "p6-me-1-4", file: "p6-me-1-4.js", unit: "Unit 1: Division, Factors, and Multiples", title: "Analyzing Least Common Multiples (LCM)" },
+    { id: "p6-me-2-1", file: "p6-me-2-1.js", unit: "Unit 2: Rational Numbers", title: "Using a Number Line to Describe Data and Compare Numbers" },
+    { id: "p6-me-2-2", file: "p6-me-2-2.js", unit: "Unit 2: Rational Numbers", title: "Analyzing Rational Numbers by Using Models" },
+    { id: "p6-me-2-3", file: "p6-me-2-3.js", unit: "Unit 2: Rational Numbers", title: "Comparing and Ordering Rational Numbers" },
+    { id: "p6-me-2-4", file: "p6-me-2-4.js", unit: "Unit 2: Rational Numbers", title: "Exploring and Comparing Absolute Value" },
+    { id: "p6-me-3-1", file: "p6-me-3-1.js", unit: "Unit 3: Algebraic Expressions", title: "Creating and Analyzing Mathematical Expressions" },
+    { id: "p6-me-3-2", file: "p6-me-3-2.js", unit: "Unit 3: Algebraic Expressions", title: "Writing Algebraic Expressions" },
+    { id: "p6-me-3-3", file: "p6-me-3-3.js", unit: "Unit 3: Algebraic Expressions", title: "Order of Operations, Exponents and Evaluating Expressions" },
+    { id: "p6-me-3-4", file: "p6-me-3-4.js", unit: "Unit 3: Algebraic Expressions", title: "Determining Equivalent Algebraic Expressions" },
+    { id: "p6-me-4-1", file: "p6-me-4-1.js", unit: "Unit 4: Equations and Inequalities", title: "Solving Algebraic Equations" },
+    { id: "p6-me-4-2", file: "p6-me-4-2.js", unit: "Unit 4: Equations and Inequalities", title: "Exploring and Solving Inequalities" },
+    { id: "p6-me-5-1", file: "p6-me-5-1.js", unit: "Unit 5: Dependent and Independent Variables", title: "The Relationship Between Dependent and Independent Variables" },
+    { id: "p6-me-5-2", file: "p6-me-5-2.js", unit: "Unit 5: Dependent and Independent Variables", title: "Analyzing the Relationship Between the Variables" },
+    { id: "p6-me-5-3", file: "p6-me-5-3.js", unit: "Unit 5: Dependent and Independent Variables", title: "Graph Representation of Dependent and Independent Variables" },
+    { id: "p6-me-6-1", file: "p6-me-6-1.js", unit: "Unit 6: Data Distributions", title: "Data and Statistical Questions" },
+    { id: "p6-me-6-2", file: "p6-me-6-2.js", unit: "Unit 6: Data Distributions", title: "Exploring the Histogram" },
+    { id: "p6-me-6-3", file: "p6-me-6-3.js", unit: "Unit 6: Data Distributions", title: "Exploring the Box Plot" },
+    { id: "p6-me-7-1", file: "p6-me-7-1.js", unit: "Unit 7: Measures of Central Tendency and Spread", title: "Interpreting the Arithmetic Mean" },
+    { id: "p6-me-7-2", file: "p6-me-7-2.js", unit: "Unit 7: Measures of Central Tendency and Spread", title: "Exploring Median, Mode, and Outliers" },
+    { id: "p6-me-7-3", file: "p6-me-7-3.js", unit: "Unit 7: Measures of Central Tendency and Spread", title: "Exploring the Range" }
+  ],
+  "p6/ict": [
+    { id: "p6-ict-1-1", file: "p6-ict-1-1.js", unit: "الوحدة 1: دور تكنولوجيا المعلومات في حياتنا", title: "شبكات الكمبيوتر" },
+    { id: "p6-ict-1-2", file: "p6-ict-1-2.js", unit: "الوحدة 1: دور تكنولوجيا المعلومات في حياتنا", title: "التكنولوجيا المستقبلية" },
+    { id: "p6-ict-1-3", file: "p6-ict-1-3.js", unit: "الوحدة 1: دور تكنولوجيا المعلومات في حياتنا", title: "التكنولوجيا المتطورة لذوي الاحتياجات الخاصة" },
+    { id: "p6-ict-1-4", file: "p6-ict-1-4.js", unit: "الوحدة 1: دور تكنولوجيا المعلومات في حياتنا", title: "أدوات البحث الرقمي" },
+    { id: "p6-ict-1-5", file: "p6-ict-1-5.js", unit: "الوحدة 1: دور تكنولوجيا المعلومات في حياتنا", title: "كيف تعمل أنظمة تشغيل الأجهزة؟" },
+    { id: "p6-ict-1-6", file: "p6-ict-1-6.js", unit: "الوحدة 1: دور تكنولوجيا المعلومات في حياتنا", title: "أنا مصمم مواقع إنترنت" },
+    { id: "p6-ict-2-1", file: "p6-ict-2-1.js", unit: "الوحدة 2: احتياطات الأمن والسلامة الرقمية", title: "عالم الألعاب الإلكترونية: متعة وأمان" },
+    { id: "p6-ict-2-2", file: "p6-ict-2-2.js", unit: "الوحدة 2: احتياطات الأمن والسلامة الرقمية", title: "حماية بياناتي الرقمية" },
+    { id: "p6-ict-2-3", file: "p6-ict-2-3.js", unit: "الوحدة 2: احتياطات الأمن والسلامة الرقمية", title: "كن بطل الأمن السيبراني" },
+    { id: "p6-ict-2-4", file: "p6-ict-2-4.js", unit: "الوحدة 2: احتياطات الأمن والسلامة الرقمية", title: "التداول المالي" },
+    { id: "p6-ict-2-5", file: "p6-ict-2-5.js", unit: "الوحدة 2: احتياطات الأمن والسلامة الرقمية", title: "الحوسبة السحابية" },
+    { id: "p6-ict-2-6", file: "p6-ict-2-6.js", unit: "الوحدة 2: احتياطات الأمن والسلامة الرقمية", title: "تطبيقات التخزين السحابي" }
+  ],
+  "p6/religion": [
+    { id: "p6-rel-1-1", file: "p6-rel-1-1.js", unit: "الوحدة 1: الرحمة والرفق", title: "الإيمان باليوم الآخر" },
+    { id: "p6-rel-1-2", file: "p6-rel-1-2.js", unit: "الوحدة 1: الرحمة والرفق", title: "سورة المعارج (تلاوة وحفظ وتفسير)" },
+    { id: "p6-rel-1-3", file: "p6-rel-1-3.js", unit: "الوحدة 1: الرحمة والرفق", title: "ورتّل القرآن ترتيلًا: أحكام الاستعاذة والبسملة" },
+    { id: "p6-rel-1-4", file: "p6-rel-1-4.js", unit: "الوحدة 1: الرحمة والرفق", title: "الحج" },
+    { id: "p6-rel-1-5", file: "p6-rel-1-5.js", unit: "الوحدة 1: الرحمة والرفق", title: "غزوة حنين" },
+    { id: "p6-rel-1-6", file: "p6-rel-1-6.js", unit: "الوحدة 1: الرحمة والرفق", title: "الصحابي الجليل أبو هريرة رضي الله عنه" },
+    { id: "p6-rel-1-7", file: "p6-rel-1-7.js", unit: "الوحدة 1: الرحمة والرفق", title: "الرفق بالحيوان" },
+    { id: "p6-rel-2-1", file: "p6-rel-2-1.js", unit: "الوحدة 2: الأخوة في الدين", title: "الإيمان بالبعث والنشور" },
+    { id: "p6-rel-2-2", file: "p6-rel-2-2.js", unit: "الوحدة 2: الأخوة في الدين", title: "سورة الحاقة (تلاوة وحفظ وتفسير)" },
+    { id: "p6-rel-2-3", file: "p6-rel-2-3.js", unit: "الوحدة 2: الأخوة في الدين", title: "ورتّل القرآن ترتيلًا: أحكام الميم الساكنة" },
+    { id: "p6-rel-2-4", file: "p6-rel-2-4.js", unit: "الوحدة 2: الأخوة في الدين", title: "أركان الحج" },
+    { id: "p6-rel-2-5", file: "p6-rel-2-5.js", unit: "الوحدة 2: الأخوة في الدين", title: "حصار الطائف" },
+    { id: "p6-rel-2-6", file: "p6-rel-2-6.js", unit: "الوحدة 2: الأخوة في الدين", title: "الإمام أبو حنيفة النعمان" },
+    { id: "p6-rel-2-7", file: "p6-rel-2-7.js", unit: "الوحدة 2: الأخوة في الدين", title: "الاجتهاد في العلم" },
+    { id: "p6-rel-3-1", file: "p6-rel-3-1.js", unit: "الوحدة 3: التقوى والعمل الصالح", title: "الإيمان بالحساب والجزاء" },
+    { id: "p6-rel-3-2", file: "p6-rel-3-2.js", unit: "الوحدة 3: التقوى والعمل الصالح", title: "سورة القلم (تلاوة وحفظ وتفسير)" },
+    { id: "p6-rel-3-3", file: "p6-rel-3-3.js", unit: "الوحدة 3: التقوى والعمل الصالح", title: "آداب الحج" },
+    { id: "p6-rel-3-4", file: "p6-rel-3-4.js", unit: "الوحدة 3: التقوى والعمل الصالح", title: "غزوة تبوك" },
+    { id: "p6-rel-3-5", file: "p6-rel-3-5.js", unit: "الوحدة 3: التقوى والعمل الصالح", title: "الإمام مالك بن أنس" },
+    { id: "p6-rel-3-6", file: "p6-rel-3-6.js", unit: "الوحدة 3: التقوى والعمل الصالح", title: "التقوى" }
+  ],
+  "p6/social": [
+    { id: "p6-soc-1-1", file: "p6-soc-1-1.js", unit: "الوحدة 1: وطننا العربي (خصائص وتحديات)", title: "وطننا العربي: الموقع والأهمية" },
+    { id: "p6-soc-1-2", file: "p6-soc-1-2.js", unit: "الوحدة 1: وطننا العربي (خصائص وتحديات)", title: "تضاريس وطننا العربي" },
+    { id: "p6-soc-1-3", file: "p6-soc-1-3.js", unit: "الوحدة 1: وطننا العربي (خصائص وتحديات)", title: "وطننا العربي: المناخ والنبات الطبيعي" },
+    { id: "p6-soc-1-4", file: "p6-soc-1-4.js", unit: "الوحدة 1: وطننا العربي (خصائص وتحديات)", title: "التحديات البيئية في وطننا العربي" },
+    { id: "p6-soc-2-1", file: "p6-soc-2-1.js", unit: "الوحدة 2: الدولة الإسلامية من النشأة إلى العالمية", title: "شبه الجزيرة العربية قبل ظهور الإسلام وبعده" },
+    { id: "p6-soc-2-2", file: "p6-soc-2-2.js", unit: "الوحدة 2: الدولة الإسلامية من النشأة إلى العالمية", title: "الهجرة وعالمية الدعوة" },
+    { id: "p6-soc-2-3", file: "p6-soc-2-3.js", unit: "الوحدة 2: الدولة الإسلامية من النشأة إلى العالمية", title: "إنجازات الخلفاء الراشدين" },
+    { id: "p6-soc-2-4", file: "p6-soc-2-4.js", unit: "الوحدة 2: الدولة الإسلامية من النشأة إلى العالمية", title: "الدولة الإسلامية: الأمويون والعباسيون" },
+    { id: "p6-soc-3-1", file: "p6-soc-3-1.js", unit: "الوحدة 3: وطننا العربي والتنمية الاقتصادية", title: "النشاط الزراعي في وطننا العربي" },
+    { id: "p6-soc-3-2", file: "p6-soc-3-2.js", unit: "الوحدة 3: وطننا العربي والتنمية الاقتصادية", title: "الثروة الحيوانية والسمكية في وطننا العربي" },
+    { id: "p6-soc-3-3", file: "p6-soc-3-3.js", unit: "الوحدة 3: وطننا العربي والتنمية الاقتصادية", title: "المعادن ومصادر الطاقة في وطننا العربي" },
+    { id: "p6-soc-3-4", file: "p6-soc-3-4.js", unit: "الوحدة 3: وطننا العربي والتنمية الاقتصادية", title: "النشاط السياحي في وطننا العربي" }
+  ],
+
+  // ===================== كي جي 1 (الفصل الدراسي الأول) =====================
+  "kg1/arabic": [
+    { id: "kg1-ar-1", file: "kg1-ar.js", unit: "الاستعداد", title: "مهارات الاستعداد: ألاحظ وأميّز" },
+    { id: "kg1-ar-2", file: "kg1-ar.js", unit: "الحروف", title: "الحروف (أ – ب – ت – ث)" },
+    { id: "kg1-ar-3", file: "kg1-ar.js", unit: "الحروف", title: "الحروف (ج – ح – خ)" },
+    { id: "kg1-ar-4", file: "kg1-ar.js", unit: "الحروف", title: "الحروف (د – ذ – ر – ز)" },
+    { id: "kg1-ar-5", file: "kg1-ar.js", unit: "الحروف", title: "الحروف (س – ش – ص – ض)" },
+    { id: "kg1-ar-6", file: "kg1-ar.js", unit: "الحروف", title: "الحروف (ط – ظ – ع – غ)" },
+    { id: "kg1-ar-7", file: "kg1-ar.js", unit: "الحروف", title: "الحروف (ف – ق – ك – ل)" },
+    { id: "kg1-ar-8", file: "kg1-ar.js", unit: "الحروف", title: "الحروف (م – ن – هـ – و – ي)" },
+    { id: "kg1-ar-9", file: "kg1-ar.js", unit: "مراجعة", title: "الحروف المتشابهة (ب – ت – ث – ن – ي)" },
+    { id: "kg1-ar-10", file: "kg1-ar.js", unit: "مراجعة", title: "مراجعة الحروف وترتيبها" }
+  ],
+  "kg1/math": [
+    { id: "kg1-ma-1", file: "kg1-ma.js", unit: "الأعداد", title: "الأعداد ١ و ٢ و ٣" },
+    { id: "kg1-ma-2", file: "kg1-ma.js", unit: "الأعداد", title: "العددان ٤ و ٥" },
+    { id: "kg1-ma-3", file: "kg1-ma.js", unit: "الأشكال", title: "الأشكال الهندسية" },
+    { id: "kg1-ma-4", file: "kg1-ma.js", unit: "الأعداد", title: "العددان ٦ و ٧" },
+    { id: "kg1-ma-5", file: "kg1-ma.js", unit: "الأعداد", title: "الأعداد ٨ و ٩ و ١٠" },
+    { id: "kg1-ma-6", file: "kg1-ma.js", unit: "المقارنة", title: "كبير وصغير – طويل وقصير – ثقيل وخفيف" },
+    { id: "kg1-ma-7", file: "kg1-ma.js", unit: "الأنماط", title: "الأنماط" },
+    { id: "kg1-ma-8", file: "kg1-ma.js", unit: "الجمع", title: "الجمع: نضمّ مجموعتين" },
+    { id: "kg1-ma-9", file: "kg1-ma.js", unit: "الزمن", title: "أيام الأسبوع وشهور السنة" }
+  ],
+  "kg1/math_en": [
+    { id: "kg1-me-1", file: "kg1-ma.js", unit: "Numbers", title: "Numbers 1 to 3" },
+    { id: "kg1-me-2", file: "kg1-ma.js", unit: "Numbers", title: "Numbers 4 and 5" },
+    { id: "kg1-me-3", file: "kg1-ma.js", unit: "Numbers", title: "Numbers 6 to 10" },
+    { id: "kg1-me-4", file: "kg1-ma.js", unit: "Shapes and sizes", title: "Shapes" },
+    { id: "kg1-me-5", file: "kg1-ma.js", unit: "Shapes and sizes", title: "Big and small, long and short" },
+    { id: "kg1-me-6", file: "kg1-ma.js", unit: "Patterns and adding", title: "Patterns" },
+    { id: "kg1-me-7", file: "kg1-ma.js", unit: "Patterns and adding", title: "Adding" }
+  ],
+  "kg1/english": [
+    { id: "kg1-en-1", file: "kg1-en.js", unit: "Me and my world", title: "Hello! Greetings and feelings" },
+    { id: "kg1-en-2", file: "kg1-en.js", unit: "Me and my world", title: "My classroom" },
+    { id: "kg1-en-3", file: "kg1-en.js", unit: "Me and my world", title: "Let's play!" },
+    { id: "kg1-en-4", file: "kg1-en.js", unit: "Me and my world", title: "Food I like" },
+    { id: "kg1-en-5", file: "kg1-en.js", unit: "Me and my world", title: "Animals on the farm" },
+    { id: "kg1-en-6", file: "kg1-en.js", unit: "Me and my world", title: "My body and my family" },
+    { id: "kg1-en-7", file: "kg1-en-l.js", unit: "Letters", title: "Letters A, C, D, E, H, I, K" },
+    { id: "kg1-en-8", file: "kg1-en-l.js", unit: "Letters", title: "Letters L, M, N, P, R, S, T, U" }
+  ],
+  "kg1/religion": [
+    { id: "kg1-rel-1", file: "kg1-rel.js", unit: "العقيدة", title: "الله خالقنا" },
+    { id: "kg1-rel-2", file: "kg1-rel.js", unit: "القرآن الكريم", title: "سورة الفاتحة" },
+    { id: "kg1-rel-3", file: "kg1-rel.js", unit: "القرآن الكريم", title: "سورة الإخلاص وسورة النصر" },
+    { id: "kg1-rel-4", file: "kg1-rel.js", unit: "القرآن الكريم", title: "المعوذتان: سورة الفلق وسورة الناس" },
+    { id: "kg1-rel-5", file: "kg1-rel.js", unit: "الحديث والدعاء", title: "أحاديث نبوية" },
+    { id: "kg1-rel-6", file: "kg1-rel.js", unit: "الحديث والدعاء", title: "أدعية يومية" },
+    { id: "kg1-rel-7", file: "kg1-rel.js", unit: "الآداب", title: "آداب الطعام والنظافة والوضوء" },
+    { id: "kg1-rel-8", file: "kg1-rel.js", unit: "السيرة", title: "نبينا محمد ﷺ" }
+  ],
+
+  // ===================== كي جي 2 (الفصل الدراسي الأول) =====================
+  "kg2/arabic": [
+    { id: "kg2-ar-1", file: "kg2-ar.js", unit: "الحروف", title: "الحركات القصيرة والطويلة" },
+    { id: "kg2-ar-2", file: "kg2-ar.js", unit: "الحروف", title: "حرفا الألف والباء (أ – ب)" },
+    { id: "kg2-ar-3", file: "kg2-ar.js", unit: "الحروف", title: "حرفا الميم والحاء (م – ح)" },
+    { id: "kg2-ar-4", file: "kg2-ar.js", unit: "الحروف", title: "حرفا الجيم والدال (ج – د)" },
+    { id: "kg2-ar-5", file: "kg2-ar.js", unit: "الحروف", title: "حرفا الخاء والتاء (خ – ت)" },
+    { id: "kg2-ar-6", file: "kg2-ar.js", unit: "الحروف", title: "حرفا اللام والسين (ل – س)" },
+    { id: "kg2-ar-7", file: "kg2-ar.js", unit: "الحروف", title: "حرفا النون والراء (ن – ر)" },
+    { id: "kg2-ar-8", file: "kg2-ar.js", unit: "الحروف", title: "حرفا الفاء والكاف (ف – ك)" },
+    { id: "kg2-ar-9", file: "kg2-ar.js", unit: "الحروف", title: "حروف القاف والياء والعين (ق – ي – ع)" },
+    { id: "kg2-ar-10", file: "kg2-ar.js", unit: "مراجعة", title: "مراجعة الحروف" }
+  ],
+  "kg2/math": [
+    { id: "kg2-ma-1", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ١ و ٢" },
+    { id: "kg2-ma-2", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ٣ و ٤" },
+    { id: "kg2-ma-3", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ٥ و ٦" },
+    { id: "kg2-ma-4", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ٧ و ٨" },
+    { id: "kg2-ma-5", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ٩ و ١٠" },
+    { id: "kg2-ma-6", file: "kg2-ma.js", unit: "الأعداد", title: "العد والمقارنة حتى ١٠" },
+    { id: "kg2-ma-7", file: "kg2-ma.js", unit: "الأشكال والأنماط", title: "الأشكال الهندسية" },
+    { id: "kg2-ma-8", file: "kg2-ma.js", unit: "الأشكال والأنماط", title: "الأنماط" },
+    { id: "kg2-ma-9", file: "kg2-ma.js", unit: "الزمن", title: "أيام الأسبوع وشهور السنة" }
+  ],
+  "kg2/math_en": [
+    { id: "kg2-me-1", file: "kg2-ma.js", unit: "Numbers", title: "Numbers 1 to 5" },
+    { id: "kg2-me-2", file: "kg2-ma.js", unit: "Numbers", title: "Numbers 6 to 10" },
+    { id: "kg2-me-3", file: "kg2-ma.js", unit: "Numbers", title: "Numbers 11 to 20" },
+    { id: "kg2-me-4", file: "kg2-ma.js", unit: "Numbers", title: "Counting and comparing" },
+    { id: "kg2-me-5", file: "kg2-ma.js", unit: "Shapes and patterns", title: "Shapes" },
+    { id: "kg2-me-6", file: "kg2-ma.js", unit: "Shapes and patterns", title: "Patterns" }
+  ],
+  "kg2/english": [
+    { id: "kg2-en-1", file: "kg2-en.js", unit: "Letters", title: "Letters A to F" },
+    { id: "kg2-en-2", file: "kg2-en.js", unit: "Letters", title: "Letters G to L" },
+    { id: "kg2-en-3", file: "kg2-en.js", unit: "Letters", title: "Letters M to R" },
+    { id: "kg2-en-4", file: "kg2-en.js", unit: "Letters", title: "Letters S to Z" },
+    { id: "kg2-en-5", file: "kg2-en.js", unit: "Words", title: "Colors" },
+    { id: "kg2-en-6", file: "kg2-en.js", unit: "Words", title: "Animals" }
+  ],
+  "kg2/religion": [
+    { id: "kg2-rel-1", file: "kg2-rel.js", unit: "الآداب والعبادات", title: "تحية الإسلام وآداب الاستئذان" },
+    { id: "kg2-rel-2", file: "kg2-rel.js", unit: "الآداب والعبادات", title: "الوضوء" },
+    { id: "kg2-rel-3", file: "kg2-rel.js", unit: "الآداب والعبادات", title: "الصلاة" },
+    { id: "kg2-rel-4", file: "kg2-rel.js", unit: "القرآن الكريم", title: "سورة الفيل وقصة أصحاب الفيل" },
+    { id: "kg2-rel-5", file: "kg2-rel.js", unit: "القرآن الكريم", title: "سورة قريش" },
+    { id: "kg2-rel-6", file: "kg2-rel.js", unit: "القرآن الكريم", title: "سورة التين" },
+    { id: "kg2-rel-7", file: "kg2-rel.js", unit: "القرآن الكريم", title: "سورة الماعون" },
+    { id: "kg2-rel-8", file: "kg2-rel.js", unit: "الحديث والدعاء", title: "أحاديث نبوية" },
+    { id: "kg2-rel-9", file: "kg2-rel.js", unit: "الحديث والدعاء", title: "أدعية يومية" },
+    { id: "kg2-rel-10", file: "kg2-rel.js", unit: "الأخلاق", title: "أخلاق المسلم وصفات النبي ﷺ" }
+  ],
+
+  // ===================== الصف الثالث الابتدائي (الفصل الدراسي الأول) =====================
+  "p3/arabic": [
+    { id: "p3-ar-1-1", file: "p3-ar-1-1.js", unit: "الوحدة 1: العمل والأمل", title: "الاستماع: ازرع نبتة" },
+    { id: "p3-ar-1-2", file: "p3-ar-1-2.js", unit: "الوحدة 1: العمل والأمل", title: "القراءة: من فضلك.. كرر المحاولة + أدوات الاستفهام + المقاطع الصوتية" },
+    { id: "p3-ar-1-3", file: "p3-ar-1-3.js", unit: "الوحدة 1: العمل والأمل", title: "القراءة: البطل الخفي + أسماء الإشارة (هؤلاء – أولئك)" },
+    { id: "p3-ar-1-4", file: "p3-ar-1-4.js", unit: "الوحدة 1: العمل والأمل", title: "نشيد: أسرار النجاح" },
+    { id: "p3-ar-2-1", file: "p3-ar-2-1.js", unit: "الوحدة 2: صفاتي الجميلة", title: "الاستماع: الزهرة والصبار" },
+    { id: "p3-ar-2-2", file: "p3-ar-2-2.js", unit: "الوحدة 2: صفاتي الجميلة", title: "القراءة: السعادة في المساعدة + المفرد والمثنى والجمع + التنوين" },
+    { id: "p3-ar-2-3", file: "p3-ar-2-3.js", unit: "الوحدة 2: صفاتي الجميلة", title: "القراءة: أول من رفع يده + أسلوب النفي (لم – لن)" },
+    { id: "p3-ar-2-4", file: "p3-ar-2-4.js", unit: "الوحدة 2: صفاتي الجميلة", title: "نشيد: أخلاقنا" },
+    { id: "p3-ar-3-1", file: "p3-ar-3-1.js", unit: "الوحدة 3: أحب بلدي", title: "الاستماع: العصفور الجريء" },
+    { id: "p3-ar-3-2", file: "p3-ar-3-2.js", unit: "الوحدة 3: أحب بلدي", title: "القراءة: صندوق الابتكار + حروف الجر (عن – على) + التاء والهاء" },
+    { id: "p3-ar-3-3", file: "p3-ar-3-3.js", unit: "الوحدة 3: أحب بلدي", title: "القراءة: ورقة من التاريخ + حروف العطف (ثم – ف)" },
+    { id: "p3-ar-3-4", file: "p3-ar-3-4.js", unit: "الوحدة 3: أحب بلدي", title: "نشيد: وطني" }
+  ],
+  "p3/english": [
+    { id: "p3-en-1-1", file: "p3-en-1-1.js", unit: "Unit 1: Let's Learn Together!", title: "Lesson 1: Greetings and Introductions" },
+    { id: "p3-en-1-2", file: "p3-en-1-2.js", unit: "Unit 1: Let's Learn Together!", title: "Lesson 2: Classroom Rules" },
+    { id: "p3-en-1-3", file: "p3-en-1-3.js", unit: "Unit 1: Let's Learn Together!", title: "Lesson 3: Describing People" },
+    { id: "p3-en-1-4", file: "p3-en-1-4.js", unit: "Unit 1: Let's Learn Together!", title: "Lesson 4: Daily Routines" },
+    { id: "p3-en-2-1", file: "p3-en-2-1.js", unit: "Unit 2: My Family and I", title: "Lesson 1: Meet My Family" },
+    { id: "p3-en-2-2", file: "p3-en-2-2.js", unit: "Unit 2: My Family and I", title: "Lesson 2: Family Traditions and Celebrations" },
+    { id: "p3-en-2-3", file: "p3-en-2-3.js", unit: "Unit 2: My Family and I", title: "Lesson 3: My Family Helps Me Grow" },
+    { id: "p3-en-2-4", file: "p3-en-2-4.js", unit: "Unit 2: My Family and I", title: "Lesson 4: Jobs in My Family" },
+    { id: "p3-en-3-1", file: "p3-en-3-1.js", unit: "Unit 3: New Adventures", title: "Lesson 1: Places Around Me" },
+    { id: "p3-en-3-2", file: "p3-en-3-2.js", unit: "Unit 3: New Adventures", title: "Lesson 2: Egypt's Landmarks" },
+    { id: "p3-en-3-3", file: "p3-en-3-3.js", unit: "Unit 3: New Adventures", title: "Lesson 3: Map It Out" },
+    { id: "p3-en-3-4", file: "p3-en-3-4.js", unit: "Unit 3: New Adventures", title: "Lesson 4: A School Trip to the Zoo" }
+  ],
+  "p3/math": [
+    { id: "p3-math-1-1", file: "p3-math-1-1.js", unit: "الفصل 1: قواعد الضرب", title: "خواص الضرب (الجزء الأول)" },
+    { id: "p3-math-1-2", file: "p3-math-1-2.js", unit: "الفصل 1: قواعد الضرب", title: "خواص الضرب (الجزء الثاني)" },
+    { id: "p3-math-1-3", file: "p3-math-1-3.js", unit: "الفصل 1: قواعد الضرب", title: "الضرب في 10 وفي 0" },
+    { id: "p3-math-1-4", file: "p3-math-1-4.js", unit: "الفصل 1: قواعد الضرب", title: "إيجاد العدد المجهول" },
+    { id: "p3-math-2-1", file: "p3-math-2-1.js", unit: "الفصل 2: الوقت والمدة الزمنية", title: "إيجاد الوقت قبل وبعد (الجزء الأول)" },
+    { id: "p3-math-2-2", file: "p3-math-2-2.js", unit: "الفصل 2: الوقت والمدة الزمنية", title: "إيجاد الوقت قبل وبعد (الجزء الثاني)" },
+    { id: "p3-math-2-3", file: "p3-math-2-3.js", unit: "الفصل 2: الوقت والمدة الزمنية", title: "وحدات زمنية أقصر" },
+    { id: "p3-math-3-1", file: "p3-math-3-1.js", unit: "الفصل 3: القسمة", title: "القسمة والتوزيع" },
+    { id: "p3-math-3-2", file: "p3-math-3-2.js", unit: "الفصل 3: القسمة", title: "حالات استخدام القسمة" },
+    { id: "p3-math-3-3", file: "p3-math-3-3.js", unit: "الفصل 3: القسمة", title: "القسمة للمقارنة" },
+    { id: "p3-math-4-1", file: "p3-math-4-1.js", unit: "الفصل 4: الجمع والطرح", title: "جمع الأعداد المكونة من 3 و4 أرقام" },
+    { id: "p3-math-4-2", file: "p3-math-4-2.js", unit: "الفصل 4: الجمع والطرح", title: "طرح الأعداد المكونة من 3 و4 أرقام" },
+    { id: "p3-math-4-3", file: "p3-math-4-3.js", unit: "الفصل 4: الجمع والطرح", title: "مسائل كلامية على الجمع والطرح" },
+    { id: "p3-math-5-1", file: "p3-math-5-1.js", unit: "الفصل 5: الطول", title: "وحدات الطول الأكبر" },
+    { id: "p3-math-5-2", file: "p3-math-5-2.js", unit: "الفصل 5: الطول", title: "المسافة وأقصر مسافة" },
+    { id: "p3-math-6-1", file: "p3-math-6-1.js", unit: "الفصل 6: تنظيم البيانات", title: "استخدام علامات العد والجداول" },
+    { id: "p3-math-6-2", file: "p3-math-6-2.js", unit: "الفصل 6: تنظيم البيانات", title: "قراءة الأعمدة البيانية" },
+    { id: "p3-math-6-3", file: "p3-math-6-3.js", unit: "الفصل 6: تنظيم البيانات", title: "رسم الأعمدة البيانية" },
+    { id: "p3-math-6-4", file: "p3-math-6-4.js", unit: "الفصل 6: تنظيم البيانات", title: "تنظيم البيانات في جداول" },
+    { id: "p3-math-7-1", file: "p3-math-7-1.js", unit: "الفصل 7: الحساب الذهني", title: "الحساب الذهني للجمع" },
+    { id: "p3-math-7-2", file: "p3-math-7-2.js", unit: "الفصل 7: الحساب الذهني", title: "الحساب الذهني للطرح" },
+    { id: "p3-math-8-1", file: "p3-math-8-1.js", unit: "الفصل 8: القسمة مع الباقي", title: "القسمة مع الباقي والتحقق من الإجابة" },
+    { id: "p3-math-8-2", file: "p3-math-8-2.js", unit: "الفصل 8: القسمة مع الباقي", title: "استخدام القسمة مع الباقي" },
+    { id: "p3-math-9-1", file: "p3-math-9-1.js", unit: "الفصل 9: أعداد أكبر من 10000", title: "كيف نكتب الأعداد الكبيرة؟" },
+    { id: "p3-math-9-2", file: "p3-math-9-2.js", unit: "الفصل 9: أعداد أكبر من 10000", title: "الأعداد الكبيرة وخط الأعداد" },
+    { id: "p3-math-9-3", file: "p3-math-9-3.js", unit: "الفصل 9: أعداد أكبر من 10000", title: "مقارنة الأعداد الكبيرة" },
+    { id: "p3-math-9-4", file: "p3-math-9-4.js", unit: "الفصل 9: أعداد أكبر من 10000", title: "الضرب في 10 والقسمة على 10" },
+    { id: "p3-math-10-1", file: "p3-math-10-1.js", unit: "الفصل 10: الضرب الرأسي (الجزء الأول)", title: "الضرب في العشرات والمئات" },
+    { id: "p3-math-10-2", file: "p3-math-10-2.js", unit: "الفصل 10: الضرب الرأسي (الجزء الأول)", title: "الضرب الرأسي (عدد من رقمين أو 3 أرقام × عدد من رقم واحد)" },
+    { id: "p3-math-10-3", file: "p3-math-10-3.js", unit: "الفصل 10: الضرب الرأسي (الجزء الأول)", title: "قواعد الضرب" },
+    { id: "p3-math-10-4", file: "p3-math-10-4.js", unit: "الفصل 10: الضرب الرأسي (الجزء الأول)", title: "استخدام الضرب" }
+  ],
+  "p3/math_en": [
+    { id: "p3-me-1-1", file: "p3-me-ch1.js", unit: "Chapter 1: Rules of Multiplication", title: "Properties of Multiplication (Part 1)" },
+    { id: "p3-me-1-2", file: "p3-me-ch1.js", unit: "Chapter 1: Rules of Multiplication", title: "Properties of Multiplication (Part 2)" },
+    { id: "p3-me-1-3", file: "p3-me-ch1.js", unit: "Chapter 1: Rules of Multiplication", title: "Multiplying by 10 and 0" },
+    { id: "p3-me-1-4", file: "p3-me-ch1.js", unit: "Chapter 1: Rules of Multiplication", title: "Finding the Missing Numbers" },
+    { id: "p3-me-2-1", file: "p3-me-ch2.js", unit: "Chapter 2: Time and Duration", title: "Finding Time Before and After (Part 1)" },
+    { id: "p3-me-2-2", file: "p3-me-ch2.js", unit: "Chapter 2: Time and Duration", title: "Finding Time Before and After (Part 2)" },
+    { id: "p3-me-2-3", file: "p3-me-ch2.js", unit: "Chapter 2: Time and Duration", title: "Shorter Time Units" },
+    { id: "p3-me-3-1", file: "p3-me-ch3.js", unit: "Chapter 3: Division", title: "Division, Sharing and Division" },
+    { id: "p3-me-3-2", file: "p3-me-ch3.js", unit: "Chapter 3: Division", title: "Cases for Division" },
+    { id: "p3-me-3-3", file: "p3-me-ch3.js", unit: "Chapter 3: Division", title: "Division to Compare" },
+    { id: "p3-me-4-1", file: "p3-me-ch4.js", unit: "Chapter 4: Addition and Subtraction", title: "Adding 3- and 4-Digit Numbers" },
+    { id: "p3-me-4-2", file: "p3-me-ch4.js", unit: "Chapter 4: Addition and Subtraction", title: "Subtracting 3- and 4-Digit Numbers" },
+    { id: "p3-me-4-3", file: "p3-me-ch4.js", unit: "Chapter 4: Addition and Subtraction", title: "Addition and Subtraction Word Problems" },
+    { id: "p3-me-5-1", file: "p3-me-ch5.js", unit: "Chapter 5: Length", title: "Longer Units of Length" },
+    { id: "p3-me-5-2", file: "p3-me-ch5.js", unit: "Chapter 5: Length", title: "Distance and Shortest Distance" },
+    { id: "p3-me-6-1", file: "p3-me-ch6.js", unit: "Chapter 6: Organizing Data", title: "Using Tally Marks and Tables" },
+    { id: "p3-me-6-2", file: "p3-me-ch6.js", unit: "Chapter 6: Organizing Data", title: "Reading Bar Graphs" },
+    { id: "p3-me-6-3", file: "p3-me-ch6.js", unit: "Chapter 6: Organizing Data", title: "Drawing Bar Graphs" },
+    { id: "p3-me-6-4", file: "p3-me-ch6.js", unit: "Chapter 6: Organizing Data", title: "Organizing Data in Tables" },
+    { id: "p3-me-7-1", file: "p3-me-ch7.js", unit: "Chapter 7: Mental Math", title: "Mental Math of Addition" },
+    { id: "p3-me-7-2", file: "p3-me-ch7.js", unit: "Chapter 7: Mental Math", title: "Mental Math of Subtraction" },
+    { id: "p3-me-8-1", file: "p3-me-ch8.js", unit: "Chapter 8: Division with Remainders", title: "Division with a Remainder and Checking the Answer" },
+    { id: "p3-me-8-2", file: "p3-me-ch8.js", unit: "Chapter 8: Division with Remainders", title: "Using Division with a Remainder" },
+    { id: "p3-me-9-1", file: "p3-me-ch9.js", unit: "Chapter 9: Numbers Bigger than 10,000", title: "How to Write Big Numbers?" },
+    { id: "p3-me-9-2", file: "p3-me-ch9.js", unit: "Chapter 9: Numbers Bigger than 10,000", title: "The Structure of Big Numbers" },
+    { id: "p3-me-9-3", file: "p3-me-ch9.js", unit: "Chapter 9: Numbers Bigger than 10,000", title: "Comparing Big Numbers" },
+    { id: "p3-me-9-4", file: "p3-me-ch9.js", unit: "Chapter 9: Numbers Bigger than 10,000", title: "Numbers Multiplied by 10 and Divided by 10" },
+    { id: "p3-me-10-1", file: "p3-me-ch10.js", unit: "Chapter 10: Vertical Multiplication (Part 1)", title: "Multiplying by Tens and Hundreds" },
+    { id: "p3-me-10-2", file: "p3-me-ch10.js", unit: "Chapter 10: Vertical Multiplication (Part 1)", title: "Vertical Multiplication (2- and 3-digit × 1-digit)" },
+    { id: "p3-me-10-3", file: "p3-me-ch10.js", unit: "Chapter 10: Vertical Multiplication (Part 1)", title: "Rules of Multiplication" },
+    { id: "p3-me-10-4", file: "p3-me-ch10.js", unit: "Chapter 10: Vertical Multiplication (Part 1)", title: "Using Multiplication" }
+  ],
+  "p3/religion": [
+    { id: "p3-rel-1", file: "p3-rel-a.js", unit: "سبتمبر وأكتوبر", title: "أركان الإيمان" },
+    { id: "p3-rel-2", file: "p3-rel-a.js", unit: "سبتمبر وأكتوبر", title: "بين الإسلام والإيمان" },
+    { id: "p3-rel-3", file: "p3-rel-a.js", unit: "سبتمبر وأكتوبر", title: "سورة الغاشية (الآيات 1–16)" },
+    { id: "p3-rel-4", file: "p3-rel-a.js", unit: "سبتمبر وأكتوبر", title: "سورة الغاشية (الآيات 17–26)" },
+    { id: "p3-rel-5", file: "p3-rel-a.js", unit: "سبتمبر وأكتوبر", title: "سورة الأعلى (الآيات 1–5)" },
+    { id: "p3-rel-6", file: "p3-rel-b.js", unit: "سبتمبر وأكتوبر", title: "سورة الأعلى (الآيات 6–19)" },
+    { id: "p3-rel-7", file: "p3-rel-b.js", unit: "سبتمبر وأكتوبر", title: "صلاة الجمعة" },
+    { id: "p3-rel-8", file: "p3-rel-b.js", unit: "سبتمبر وأكتوبر", title: "عام الحزن" },
+    { id: "p3-rel-9", file: "p3-rel-b.js", unit: "سبتمبر وأكتوبر", title: "نبي الله زكريا عليه السلام" },
+    { id: "p3-rel-10", file: "p3-rel-b.js", unit: "سبتمبر وأكتوبر", title: "الثقة بالله" },
+    { id: "p3-rel-11", file: "p3-rel-c.js", unit: "نوفمبر", title: "من أركان الإيمان: الإيمان بالله تعالى" },
+    { id: "p3-rel-12", file: "p3-rel-c.js", unit: "نوفمبر", title: "سورة الطارق (الآيات 1–5)" },
+    { id: "p3-rel-13", file: "p3-rel-c.js", unit: "نوفمبر", title: "سورة الطارق (الآيات 6–9)" },
+    { id: "p3-rel-14", file: "p3-rel-c.js", unit: "نوفمبر", title: "صلاة العيدين" },
+    { id: "p3-rel-15", file: "p3-rel-c.js", unit: "نوفمبر", title: "شروط صحة الصلاة" },
+    { id: "p3-rel-16", file: "p3-rel-c.js", unit: "نوفمبر", title: "رحلة النبي ﷺ إلى الطائف ودعوة أهله" },
+    { id: "p3-rel-17", file: "p3-rel-d.js", unit: "نوفمبر", title: "نبي الله عيسى عليه السلام" },
+    { id: "p3-rel-18", file: "p3-rel-d.js", unit: "نوفمبر", title: "من صفات المؤمن: المحبة" },
+    { id: "p3-rel-19", file: "p3-rel-d.js", unit: "ديسمبر", title: "سورة الطارق (الآيات 10–17)" },
+    { id: "p3-rel-20", file: "p3-rel-d.js", unit: "ديسمبر", title: "الإسراء والمعراج" },
+    { id: "p3-rel-21", file: "p3-rel-d.js", unit: "ديسمبر", title: "أبو بكر الصديق رضي الله عنه" },
+    { id: "p3-rel-22", file: "p3-rel-d.js", unit: "ديسمبر", title: "الصداقة" }
+  ]
+};
+
+// ===================== الصف الأول الابتدائي (الفصل الدراسي الأول) =====================
+(() => {
+  const P1_READY = new Set(["p1-math-u1.js", "p1-math-u2.js", "p1-math-u3.js", "p1-math-u4.js", "p1-math-u5.js", "p1-math-u6.js", "p1-math-u7.js", "p1-math-u8.js", "p1-math-u9.js", "p1-ar.js", "p1-en-ph.js", "p1-en-u1.js", "p1-en-u2.js", "p1-en-u3.js", "p1-en-u4.js", "p1-en-u5.js", "p1-en-u6.js"]);
+  // add1(key, id, file, unit, title) — كل درس يحدد ملفه
+  const add1 = (key, id, file, unit, title) => { LESSONS[key] = LESSONS[key] || []; LESSONS[key].push(Object.assign({ id, unit, title }, P1_READY.has(file) ? { file } : {})); };
+  [["الأعداد حتى ١٠", "Numbers to 10", [["الأعداد من 1 إلى 5", "Numbers 1 to 5"], ["تكوين الأعداد حتى 5", "Making numbers to 5"], ["الأعداد من 6 إلى 10", "Numbers 6 to 10"], ["تكوين الأعداد من 6 إلى 10", "Making numbers 6 to 10"], ["الصفر ومقارنة الأعداد", "Zero and comparing numbers"]]],
+   ["الموقع", "Position", [["أعلى وأسفل وفوق وتحت", "Above, below, on and under"], ["يمين ويسار وأمام وخلف", "Right, left, in front of and behind"]]],
+   ["الجمع", "Addition", [["معنى الجمع: جزء وجزء وكل", "Adding: part, part, whole"], ["الجمع مع الصفر وعلى خط الأعداد", "Adding zero and on a number line"]]],
+   ["الطرح", "Subtraction", [["معنى الطرح", "What subtraction means"], ["الطرح للمقارنة (كم الفرق؟)", "Subtracting to compare"]]],
+   ["مقارنة الأطوال", "Comparing lengths", [["أيهما أطول؟", "Which is longer?"], ["القياس بوحدات غير قياسية", "Measuring with non-standard units"]]],
+   ["تمثيل البيانات", "Data", [["التمثيل بالصور", "Picture graphs"], ["قراءة البيانات ومقارنتها", "Reading and comparing data"]]],
+   ["الأعداد حتى ٢٠", "Numbers to 20", [["الأعداد من 11 إلى 20", "Numbers 11 to 20"], ["خط الأعداد", "The number line"], ["الجمع والطرح حتى 20", "Adding and subtracting to 20"]]],
+   ["الوقت", "Time", [["الساعة ونصف الساعة", "O'clock and half past"]]],
+   ["العمليات على ثلاثة أعداد", "Three numbers", [["جمع ثلاثة أعداد", "Adding three numbers"]]]
+  ].forEach(([ua, ue, ls], k) => ls.forEach((l, i) => {
+    const f = `p1-math-u${k + 1}.js`;
+    add1("p1/math", `p1-math-${k + 1}-${i + 1}`, f, `الوحدة ${k + 1}: ${ua}`, l[0]);
+    add1("p1/math_en", `p1-me-${k + 1}-${i + 1}`, f, `Unit ${k + 1}: ${ue}`, l[1]);
+  }));
+  [["أسرتي", ["مهارات الاستعداد: ألاحظ وأميّز", "الاستماع والنشيد: أسرتي السعيدة", "الحرفان (ب – م)", "الحرفان (ح – ج)", "الحروف (د – خ – ت)", "القصة: أحب أسرتي"]],
+   ["حيواناتي", ["الاستماع والنشيد: عالم الحيوان", "الحرفان (ل – س)", "الحرفان (ن – ر)", "الحروف (ف – ك – ق)"]],
+   ["أجزاء جسمي", ["الاستماع والنشيد: صندوق جدتي", "الحرفان (ي – ع)", "الحرفان (ش – و)", "الحروف (هـ – ذ – ظ)"]],
+   ["مدرستي", ["الاستماع والنشيد: يوم في المدرسة", "الحروف (ز – ط – ص)", "الحروف (ض – ث – غ)", "هذا وهذه ومراجعة الحروف"]]
+  ].forEach(([u, ls], k) => ls.forEach((t, i) => add1("p1/arabic", `p1-ar-${k + 1}-${i + 1}`, "p1-ar.js", `الوحدة ${k + 1}: ${u}`, t)));
+  [["Hello, Friends!", ["Greetings", "Phonics: Tt", "Around my classroom", "Phonics: Ii"]],
+   ["In the Garden", ["In the garden", "Phonics: Ss", "Shapes and colors", "Phonics: Aa"]],
+   ["My Family", ["Who's in my family?", "Phonics: Nn and Pp", "Numbers 1 to 5", "Phonics: Hh and Dd"]],
+   ["My Body", ["Head to toe", "Phonics: Ee and Rr", "My five senses", "Phonics: Cc and Kk"]],
+   ["On the Farm", ["Welcome to the farm", "Phonics: Mm and Gg", "Numbers 6 to 10", "Phonics: Oo and Ff"]],
+   ["In the Jungle", ["Welcome to the jungle", "Phonics: Bb and Ll", "My pets", "Phonics: Jj and Uu"]]
+  ].forEach(([u, ls], k) => ls.forEach((t, i) => add1("p1/english", `p1-en-${k + 1}-${i + 1}`, i % 2 ? "p1-en-ph.js" : `p1-en-u${k + 1}.js`, `Unit ${k + 1}: ${u}`, t)));
+})();
+
+// ===================== الصف الثاني الابتدائي (الفصل الدراسي الأول) =====================
+(() => {
+  const P2_READY = new Set(["p2-math-u1.js", "p2-math-u2.js", "p2-math-u3.js", "p2-math-u4.js", "p2-math-u5.js", "p2-math-u6.js", "p2-math-u7.js", "p2-math-u8.js", "p2-math-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
+  const add = (key, pre, file, unitNo, unit, titles) => {
+    LESSONS[key] = LESSONS[key] || [];
+    titles.forEach((t, i) => LESSONS[key].push(Object.assign(
+      { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, P2_READY.has(file) ? { file } : {})));
+  };
+  [["الجداول والرسوم البيانية", "Tables and graphs", [["الجداول والرسوم البيانية", "Tables and graphs"]]],
+   ["الجمع الرأسي", "Vertical addition", [["الجمع الرأسي بدون إعادة تجميع", "Adding without regrouping"], ["الجمع الرأسي مع إعادة التجميع", "Adding with regrouping"]]],
+   ["الطرح الرأسي", "Vertical subtraction", [["الطرح الرأسي بدون استلاف", "Subtracting without regrouping"], ["الطرح الرأسي مع الاستلاف", "Subtracting with regrouping"]]],
+   ["الوقت والمدة الزمنية", "Time", [["قراءة الساعة", "Telling time"], ["المدة الزمنية", "How long does it take?"]]],
+   ["وحدات الطول", "Length", [["وحدات الطول: السنتيمتر والمتر", "Length: centimeters and meters"]]],
+   ["أعداد حتى 1000", "Numbers to 1,000", [["القيمة المكانية حتى 1000", "Place value to 1,000"], ["صور كتابة العدد", "Forms of numbers"], ["مقارنة الأعداد وترتيبها", "Comparing and ordering numbers"]]],
+   ["وحدات السعة", "Capacity", [["وحدات السعة: اللتر والملليلتر", "Capacity: liters and milliliters"]]],
+   ["الجمع والطرح لأعداد من 3 أرقام", "Adding and subtracting 3-digit numbers", [["جمع أعداد من 3 أرقام", "Adding 3-digit numbers"], ["طرح أعداد من 3 أرقام", "Subtracting 3-digit numbers"]]],
+   ["طرق الحساب الذهني", "Mental math", [["طرق الحساب الذهني", "Mental math strategies"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `p2-math-u${k + 1}.js`;
+    add("p2/math", "p2-math", f, k + 1, `الفصل ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("p2/math_en", "p2-me", f, k + 1, `Chapter ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["المعاملة الطيبة", ["الاستماع: يوم جميل", "القراءة: كلمات جميلة", "الأساليب: أسماء الإشارة", "الكتابة: وصف صورة", "نشيد: الطفل المؤدب"]],
+   ["أرتب حياتي", ["الاستماع: أرتب حياتي", "القراءة: يومي المنظم", "الأساليب: ظرف المكان وظرف الزمان", "الإملاء: اللام الشمسية واللام القمرية", "التحدث والكتابة: يومي"]],
+   ["الرياضة والتكنولوجيا", ["الاستماع: الرياضة لنا جميعًا", "القراءة: حسام والكمبيوتر", "الأساليب: الاسم الموصول", "نشيد: رياضتي", "الكتابة: رياضتي المفضلة"]]
+  ].forEach(([u, ls], k) => add("p2/arabic", "p2-ar", `p2-ar-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+  [["Let's Get Started", ["Around the classroom", "Our classroom objects"]],
+   ["Colors, Shapes and Numbers", ["Shapes and colors around us", "Numbers and counting"]],
+   ["Classroom Actions and Routines", ["Classroom actions", "Class routines"]],
+   ["Everyday Life", ["All about me", "Me and my family"]],
+   ["My Home", ["What's in my home?", "Where things are in my home"]],
+   ["Rooms at Home", ["Rooms at home", "Actions at home"]]
+  ].forEach(([u, ls], k) => add("p2/english", "p2-en", `p2-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+})();
+
+// ===================== الصف الأول الإعدادي (الفصل الدراسي الأول) =====================
+(() => {
+  const M1_READY = new Set(["m1-math-u1.js", "m1-math-u2.js", "m1-math-u3.js", "m1-math-u4.js", "m1-sci-u1.js", "m1-sci-u2.js", "m1-sci-u3.js", "m1-sci-u4.js", "m1-ar-u1.js", "m1-ar-u2.js", "m1-ar-u3.js", "m1-en-u1.js", "m1-en-u2.js", "m1-en-u3.js", "m1-en-u4.js", "m1-en-u5.js", "m1-en-u6.js", "m1-soc-u1.js", "m1-soc-u2.js", "m1-soc-u3.js", "m1-soc-u4.js"]);
+  const add = (key, pre, file, unitNo, unit, titles) => {
+    LESSONS[key] = LESSONS[key] || [];
+    titles.forEach((t, i) => LESSONS[key].push(Object.assign({ id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M1_READY.has(file) ? { file } : {})));
+  };
+  [["الأعداد", "Numbers", [["التناسب", "Proportion"], ["تطبيقات النسبة والتناسب", "Applications of ratio and proportion"], ["المجموعات والعمليات عليها", "Sets and operations on sets"], ["العمليات على الأعداد الصحيحة", "Operations on integers"], ["العمليات على الأعداد النسبية", "Operations on rational numbers"]]],
+   ["الجبر", "Algebra", [["التعابير والجمل الرياضية", "Expressions and number sentences"], ["حل المعادلات الخطية", "Solving linear equations"]]],
+   ["الهندسة", "Geometry", [["أنواع الزوايا والعلاقات بينها", "Types of angles and angle relationships"], ["التوازي", "Parallel lines"], ["المثلث", "The triangle"], ["الأشكال الرباعية", "Quadrilaterals"], ["المستوى الإحداثي", "The coordinate plane"]]],
+   ["الإحصاء", "Statistics", [["جمع البيانات وتمثيلها", "Collecting and representing data"], ["الوسط الحسابي", "The mean"], ["القطاعات الدائرية", "Pie charts"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `m1-math-u${k + 1}.js`;
+    add("m1/math", "m1-math", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("m1/math_en", "m1-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["المادة", "Matter", [["تركيب الذرة", "The structure of the atom"], ["الجدول الدوري لتصنيف العناصر", "The periodic table"], ["المادة وخصائصها", "Matter and its properties"], ["الروابط الكيميائية", "Chemical bonds"]]],
+   ["القوى", "Forces", [["القوة الكهربية", "Electric force"], ["القوة المغناطيسية", "Magnetic force"], ["قوى الجاذبية", "Gravity"]]],
+   ["الكائنات الحية", "Living Things", [["الخلايا والحياة", "Cells and life"], ["الصفات العامة للكائنات الحية", "Characteristics of living things"], ["الميكروبات", "Microbes"]]],
+   ["نظام الأرض والشمس والقمر", "The Earth–Sun–Moon System", [["الأرض والنظام الشمسي", "Earth and the solar system"], ["أطوار القمر", "Phases of the Moon"], ["خسوف القمر وكسوف الشمس", "Eclipses"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `m1-sci-u${k + 1}.js`;
+    add("m1/science", "m1-sci", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("m1/science_en", "m1-scie", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["مصر العلم والبطولة", ["الاستماع: مصر مهد العلم (د. أحمد زويل)", "القراءة: البطل أحمد منسي", "القواعد: الفعل المجرد والمزيد", "الإملاء: الهمزة على الألف", "القراءة: رسالة إلى المرأة المصرية", "التحدث والكتابة: موضوعات عن الوطن"]],
+   ["شباب يصنع المستقبل", ["الاستماع: شباب مصر أساس مستقبلها", "القراءة: أشياء صنعت مني كاتبًا", "القواعد: أنواع الفعل الصحيح", "الإملاء: الهمزة على الواو", "الكتابة: السيرة الغيرية", "القراءة: بطولات مصرية", "النص الشعري: صنّاع الغد"]],
+   ["مواقف إنسانية", ["الاستماع: دروس من الحياة", "القراءة: رحمة تداوي وعلم يضيء (ابن النفيس)", "القواعد: ظن وأخواتها", "الإملاء: الهمزة على الياء وعلى السطر", "القراءة: إنسان في عصر التكنولوجيا", "القواعد: الفعل اللازم والمتعدي", "النص الشعري: دعاء شاعرة"]]
+  ].forEach(([u, ls], k) => add("m1/arabic", "m1-ar", `m1-ar-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+  [["Life in a Digital World", ["A day in my digital life", "We use technology: digital devices", "An email to a friend"]],
+   ["Learning to Learn", ["My learning journey", "Learning challenges and solutions", "Learning together and my learning plan"]],
+   ["Role Models", ["An Egyptian hero", "Heroes and great thinkers", "A hero who made a difference: Dr. Mohamed Ghoneim"]],
+   ["Smart Choices", ["Think before you choose", "Decisions and consequences", "Asking for and giving advice"]],
+   ["Future Dreams", ["Discover your future", "An interview with a scientist", "My plan for a future career"]],
+   ["Global Citizens", ["Being a global citizen", "Ocean circle: protecting our oceans", "Let's make a difference"]]
+  ].forEach(([u, ls], k) => add("m1/english", "m1-en", `m1-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  [["قارة أفريقيا", ["قارة أفريقيا: الموقع والكشوف الجغرافية", "مظاهر سطح قارة أفريقيا", "نهر النيل والحضارات القديمة في أفريقيا"]],
+   ["مصر الفرعونية", ["عصر الدولة القديمة (عصر بناة الأهرام)", "عصر الدولة الوسطى (عصر الرخاء الاقتصادي)", "عصر الدولة الحديثة (عصر المجد الحربي)"]],
+   ["النظم البيئية في أفريقيا", ["نظم الغابات في أفريقيا", "نظم الحشائش والصحاري الحارة", "النظم البيئية المائية في أفريقيا"]],
+   ["الإسلام ومصر في أفريقيا", ["انتشار الإسلام في أفريقيا", "دور مصر الحضاري في أفريقيا"]]
+  ].forEach(([u, ls], k) => add("m1/social", "m1-soc", `m1-soc-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+})();
+
+// ===================== الصف الثاني الإعدادي (الفصل الدراسي الأول) =====================
+(() => {
+  const M2_READY = new Set(["m2-math-u1.js", "m2-math-u2.js", "m2-math-u3.js", "m2-math-u4.js", "m2-sci-u1.js", "m2-sci-u2.js", "m2-sci-u3.js", "m2-sci-u4.js", "m2-ar-u1.js", "m2-ar-u2.js", "m2-ar-u3.js", "m2-en-u1.js", "m2-en-u2.js", "m2-en-u3.js", "m2-en-u4.js", "m2-en-u5.js", "m2-en-u6.js", "m2-soc-u1.js", "m2-soc-u2.js", "m2-soc-u3.js", "m2-soc-u4.js"]);
+  const add = (key, pre, file, unitNo, unit, titles) => {
+    LESSONS[key] = LESSONS[key] || [];
+    titles.forEach((t, i) => LESSONS[key].push(Object.assign(
+      { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M2_READY.has(file) ? { file } : {})));
+  };
+  [["الأعداد الحقيقية", "Real numbers", [["الأعداد الحقيقية", "Real numbers"], ["الفترات والعمليات عليها", "Intervals and operations on them"], ["العمليات على الأعداد الحقيقية", "Operations on real numbers"], ["قوانين الجذور التربيعية والتكعيبية", "Laws of square and cube roots"], ["قوانين الأسس في الأعداد الحقيقية", "Laws of exponents in real numbers"]]],
+   ["الجبر: التحليل", "Algebra: factorization", [["التحليل بإخراج العامل المشترك الأكبر", "Factoring out the GCF"], ["تحليل المقدار الثلاثي", "Factoring trinomials"], ["تحليل الحالات الخاصة", "Factoring special cases"], ["التحليل بالتقسيم", "Factoring by grouping"]]],
+   ["الهندسة", "Geometry", [["التطابق", "Congruence"], ["نظرية فيثاغورث وعكسها", "Pythagoras' theorem and its converse"], ["تطبيقات التوازي", "Applications of parallel lines"], ["متوسطات المثلث", "Medians of a triangle"], ["المثلث المتساوي الساقين", "The isosceles triangle"], ["الزوايا الداخلة والخارجة للمضلعات", "Interior and exterior angles of polygons"]]],
+   ["الإحصاء", "Statistics", [["الجدول التكراري المتجمع الصاعد وتمثيله بيانيًا", "Ascending cumulative frequency tables and graphs"], ["مقاييس النزعة المركزية للجدول التكراري ذي المجموعات", "Measures of central tendency for grouped data"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `m2-math-u${k + 1}.js`;
+    add("m2/math", "m2-math", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("m2/math_en", "m2-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["المادة والطاقة", "Matter and Energy", [["حالات المادة", "States of matter"], ["تغير حالات المادة", "Changes of state"], ["الطاقة الداخلية ودرجة الحرارة", "Internal energy and temperature"], ["طرق انتقال الحرارة", "Methods of heat transfer"]]],
+   ["المادة والتفاعلات الكيميائية", "Matter and Chemical Reactions", [["التفاعلات الكيميائية", "Chemical reactions"], ["المعادلة الكيميائية", "The chemical equation"], ["كيمياء التغذية", "The chemistry of nutrition"]]],
+   ["الطاقة في الكائنات الحية", "Energy in Living Things", [["عملية البناء الضوئي", "Photosynthesis"], ["عملية التنفس الخلوي", "Cellular respiration"]]],
+   ["التغيرات الجيولوجية", "Geological Changes", [["تغير سطح الأرض", "Changes to Earth's surface"], ["تكوين المعادن والتربة", "Formation of minerals and soil"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `m2-sci-u${k + 1}.js`;
+    add("m2/science", "m2-sci", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("m2/science_en", "m2-scie", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["انتمائي قوتي", ["الاستماع: سيدة دهشان أيقونة المقاومة", "القراءة: العبور إلى المستقبل", "القواعد: المعرب والمبني من الأسماء والحروف", "الإملاء: الألف اللينة في الأفعال والأسماء", "النص الشعري: مصر التي في خاطري"]],
+   ["بيئتي مسئوليتي", ["الاستماع: أقدم وديعة في يد المصري", "القراءة: من أجل غد", "الإملاء: الألف اللينة في الحروف", "التحدث: موضوعات عن البيئة", "القواعد: أسلوب الشرط وأدوات الشرط الجازمة", "النص الشعري: ريفنا المصري"]],
+   ["علم وقيم", ["الاستماع: إنسان أم ظل إنسان؟", "القراءة: عندما يصبح العلم رسالة (الخوارزمي)", "القواعد: أدوات الشرط غير الجازمة", "الإملاء: التاء المربوطة والتاء المفتوحة والهاء", "النص الشعري: العلم سبيل المعالي"]]
+  ].forEach(([u, ls], k) => add("m2/arabic", "m2-ar", `m2-ar-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+  [["Gen Alpha", ["Meet Gen Alpha", "Gen Alpha's digital life", "The digital bridge: summary writing"]],
+   ["My Digital Footprint", ["Protecting your privacy online", "The passive voice", "Story time and summaries"]],
+   ["Facing Challenges", ["Overcoming challenges", "While, when, as and during", "Writing about a story and its lessons"]],
+   ["Art and Expression", ["A journey through art", "Although, because and but", "An adventure story"]],
+   ["Around the World", ["Have you ever explored the world?", "A tour around Cairo: comparing places", "Travel writing"]],
+   ["Young Innovators", ["Turning ideas into impact", "Inspiring young inventors", "An invention for my community"]]
+  ].forEach(([u, ls], k) => add("m2/english", "m2-en", `m2-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  [["الملامح الطبيعية لقارتي آسيا وأوروبا", ["موقع ومظاهر سطح قارتي آسيا وأوروبا", "المعادن ومصادر الطاقة في قارتي آسيا وأوروبا"]],
+   ["الحضارات القديمة في قارة آسيا وعلاقتها بمصر", ["حضارات الشرق الأدنى القديم", "حضارات بلاد اليمن القديم", "حضارات الشرق الأقصى القديم", "الحضارة الإسلامية"]],
+   ["النظم البيئية في قارتي آسيا وأوروبا", ["نظم الغابات في قارتي آسيا وأوروبا", "نظم الحشائش والصحاري في قارتي آسيا وأوروبا", "النظم البيئية المائية في قارتي آسيا وأوروبا"]],
+   ["الحضارات القديمة في قارة أوروبا وعلاقتها بمصر", ["الحضارة اليونانية", "الحضارة الرومانية"]]
+  ].forEach(([u, ls], k) => add("m2/social", "m2-soc", `m2-soc-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+})();
+
+// ===================== الصف الخامس الابتدائي (الفصل الدراسي الأول) =====================
+(() => {
+  const P5_READY = new Set(["p5-math-u1.js", "p5-math-u2.js", "p5-math-u3.js", "p5-math-u4.js", "p5-math-u5.js", "p5-math-u6.js", "p5-sci-ch1.js", "p5-sci-ch2.js", "p5-sci-ch3.js", "p5-sci-ch4.js", "p5-sci-ch5.js", "p5-sci-ch6.js", "p5-sci-ch7.js", "p5-sci-ch8.js", "p5-sci-ch9.js", "p5-ar-u1.js", "p5-ar-u2.js", "p5-ar-u3.js", "p5-en-u1.js", "p5-en-u2.js", "p5-en-u3.js", "p5-en-u4.js", "p5-en-u5.js", "p5-en-u6.js", "p5-soc-u1.js", "p5-soc-u2.js", "p5-soc-u3.js"]);
+  const add = (key, pre, file, unitNo, unit, titles) => {
+    LESSONS[key] = LESSONS[key] || [];
+    titles.forEach((t, i) => LESSONS[key].push(Object.assign(
+      { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, P5_READY.has(file) ? { file } : {})));
+  };
+  [["الكسور العشرية: الجمع والطرح", "Decimals: adding and subtracting", [["القيمة المكانية حتى الأجزاء من ألف", "Place value to thousandths"], ["صور كتابة الكسر العشري", "Forms of decimals"], ["مقارنة الكسور العشرية وترتيبها", "Comparing and ordering decimals"], ["تقريب الكسور العشرية", "Rounding decimals"], ["جمع الكسور العشرية والتقدير", "Adding decimals and estimating"], ["طرح الكسور العشرية والتقدير", "Subtracting decimals and estimating"], ["مسائل الجمع والطرح", "Word problems"]]],
+   ["الجبر ونظرية الأعداد", "Algebra and number theory", [["المتغيرات والمعادلات", "Variables and equations"], ["حل معادلات الجمع والطرح", "Solving addition and subtraction equations"], ["التحليل إلى العوامل الأولية", "Prime factorization"], ["العامل المشترك الأكبر والمضاعف المشترك الأصغر", "GCF and LCM"]]],
+   ["ضرب الأعداد الصحيحة", "Multiplying whole numbers", [["الضرب باستخدام نموذج المساحة", "Multiplying with the area model"], ["ضرب أعداد متعددة الأرقام", "Multiplying multi-digit numbers"]]],
+   ["القسمة على عدد من رقمين", "Dividing by 2-digit numbers", [["القسمة على عدد من رقمين", "Dividing by a 2-digit number"], ["التقدير والتحقق في القسمة", "Estimating and checking division"]]],
+   ["ضرب وقسمة الكسور العشرية", "Multiplying and dividing decimals", [["الضرب في 10 و100 و0.1 و0.01", "Multiplying by 10, 100, 0.1 and 0.01"], ["ضرب كسر عشري في عدد صحيح", "Multiplying a decimal by a whole number"], ["ضرب كسرين عشريين", "Multiplying two decimals"], ["تحويل وحدات القياس المترية", "Converting metric units"], ["القسمة على 10 و100 و0.1", "Dividing by 10, 100 and 0.1"], ["قسمة كسر عشري على عدد صحيح", "Dividing a decimal by a whole number"]]],
+   ["ترتيب العمليات", "Order of operations", [["ترتيب العمليات مع الكسور العشرية", "Order of operations with decimals"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `p5-math-u${k + 1}.js`;
+    add("p5/math", "p5-math", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("p5/math_en", "p5-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["العظام والعضلات", "Bones and Muscles", [["الهيكل العظمي ووظائفه", "The skeleton and its functions"], ["العضلات والحركة", "Muscles and movement"]]],
+   ["التغيرات في الفصول", "Changes in the Seasons", [["الفصول الأربعة", "The four seasons"], ["تكيف الكائنات مع الفصول", "How living things adapt to the seasons"]]],
+   ["شروط الإنبات", "Conditions of Germination", [["شروط إنبات البذور", "What seeds need to germinate"]]],
+   ["ظروف النمو", "Conditions for Growth", [["ظروف نمو النبات", "What plants need to grow"], ["المجهر", "The microscope"]]],
+   ["من الزهرة إلى الثمرة", "From Flower to Fruit", [["أجزاء الزهرة", "Parts of a flower"], ["التلقيح وتكوين الثمرة", "Pollination and fruit"]]],
+   ["نمو الإنسان", "Human Growth", [["مراحل نمو الإنسان", "Stages of human growth"], ["النمو الصحي", "Healthy growth"]]],
+   ["نمو الحيوان وتكاثره", "Animal Growth and Reproduction", [["حيوانات تلد وحيوانات تبيض", "Animals that give birth and animals that lay eggs"], ["دورات حياة الحيوانات", "Animal life cycles"]]],
+   ["التغيرات في الطقس", "Changes in Weather", [["السحب والطقس", "Clouds and weather"], ["التنبؤ بالطقس", "Weather forecasting"]]],
+   ["دورة الماء", "The Water Cycle", [["دورة الماء في الطبيعة", "The water cycle"], ["أين يذهب الماء؟", "Where does water go?"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `p5-sci-ch${k + 1}.js`;
+    add("p5/science", "p5-sci", f, k + 1, `الفصل ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("p5/science_en", "p5-scie", f, k + 1, `Chapter ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["نيلنا أمانة", ["الاستماع: سر الحياة", "القراءة: بطل حل المشكلات", "القواعد: المفعول به (المفرد وجمع التكسير)", "الإملاء: همزة القطع وألف الوصل", "الكتابة: الرسالة الرسمية", "النص الشعري: حكاية عطاء", "التحدث: خطوات حل المشكلات"]],
+   ["فن التواصل", ["الاستماع: جسر التواصل", "القراءة: الرسالة عبر الزمن", "القواعد: المفعول به (المثنى وجمع المذكر السالم)", "الكتابة: كتابة اليوميات", "التحدث: سحر اللغات"]],
+   ["جمال الاختلاف", ["الاستماع: التنوع حياة", "القراءة: كيف يصبح العالم أجمل؟", "القواعد: المفعول لأجله", "الإملاء: الهمزة المتطرفة على الألف", "القواعد: إعراب ظرفي الزمان والمكان", "القراءة: حائر أمام محل الزهور", "النص الشعري: أخي الإنسان"]]
+  ].forEach(([u, ls], k) => add("p5/arabic", "p5-ar", `p5-ar-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+  [["Food, Nature, and Culture", ["Egyptian food and nature", "Let's make a recipe", "Writing a flyer"]],
+   ["My Healthy Body", ["Healthy habits", "Sports and exercise", "Life savers in action"]],
+   ["When Nature Changes", ["Weather and seasons", "Natural events", "Once upon my imagination"]],
+   ["My Community", ["City and village life", "Egyptian villages", "The New Administrative Capital"]],
+   ["Our World, Our Resources", ["The gifts of nature", "Metals and minerals in our world", "Story: The little digger"]],
+   ["The Talking Earth", ["Our amazing Earth", "Protecting the Earth", "Review: Earth and us"]]
+  ].forEach(([u, ls], k) => add("p5/english", "p5-en", `p5-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  [["أرض مصر", ["موقع مصر الفلكي", "مناخ مصر", "البيئات الطبيعية والأنشطة الاقتصادية"]],
+   ["الحضارة المصرية القديمة", ["مصر قبل عصر الأسرات", "الدولة القديمة", "الدولة الوسطى", "الدولة الحديثة", "مصر في عصر البطالمة والرومان"]],
+   ["كنوز مصر", ["الثروة المعدنية ومصادر الطاقة", "الطاقة الجديدة والمتجددة", "المشروعات القومية"]]
+  ].forEach(([u, ls], k) => add("p5/social", "p5-soc", `p5-soc-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+})();
+
+// ===================== الصف الرابع الابتدائي (الفصل الدراسي الأول) =====================
+// ملف واحد لكل وحدة يسجّل كل دروسها. الملفات المكتوبة فقط تُضاف إلى P4_READY، والباقي يظهر «قريبًا».
+(() => {
+  const P4_READY = new Set(["p4-math-u1.js", "p4-math-u2.js", "p4-math-u3.js", "p4-math-u4.js", "p4-math-u5.js", "p4-math-u6.js", "p4-math-u7.js", "p4-math-u8.js", "p4-sci-ch1.js", "p4-sci-ch2.js", "p4-sci-ch3.js", "p4-sci-ch4.js", "p4-sci-ch5.js", "p4-sci-ch6.js", "p4-sci-ch7.js", "p4-sci-ch8.js", "p4-soc-u1.js", "p4-soc-u2.js", "p4-soc-u3.js", "p4-ar-u1.js", "p4-ar-u2.js", "p4-ar-u3.js", "p4-en-u1.js", "p4-en-u2.js", "p4-en-u3.js", "p4-en-u4.js", "p4-en-u5.js", "p4-en-u6.js"]);
+  // add("p4/math", "p4-math", "p4-math-u1.js", "الوحدة 1: ...", ["درس", ...]) → ids p4-math-1-1, p4-math-1-2 ...
+  const add = (key, pre, file, unitNo, unit, titles) => {
+    LESSONS[key] = LESSONS[key] || [];
+    titles.forEach((t, i) => LESSONS[key].push(Object.assign(
+      { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, P4_READY.has(file) ? { file } : {})));
+  };
+  const MATH = [
+    ["القيمة المكانية والأعداد الكبيرة", "Place value and large numbers", [["القيمة المكانية حتى عشرات الملايين", "Place value to ten millions"], ["صور كتابة العدد", "Forms of writing numbers"], ["مقارنة الأعداد وترتيبها", "Comparing and ordering numbers"], ["تقريب الأعداد", "Rounding numbers"]]],
+    ["الجمع والطرح", "Addition and subtraction", [["خواص الجمع", "Properties of addition"], ["جمع الأعداد الكبيرة والتقدير", "Adding large numbers and estimating"], ["طرح الأعداد الكبيرة", "Subtracting large numbers"], ["إيجاد العدد المجهول", "Finding the unknown number"], ["مسائل متعددة الخطوات", "Multi-step word problems"]]],
+    ["القياس", "Measurement", [["وحدات الطول", "Units of length"], ["الكتلة والسعة", "Mass and capacity"], ["وحدات الزمن", "Units of time"], ["الزمن المنقضي", "Elapsed time"], ["مسائل القياس", "Measurement word problems"]]],
+    ["المحيط والمساحة", "Perimeter and area", [["المحيط", "Perimeter"], ["المساحة", "Area"], ["مسائل المحيط والمساحة", "Perimeter and area problems"]]],
+    ["الضرب: المقارنة والخواص", "Multiplication: comparison and properties", [["المقارنة الضربية", "Multiplicative comparison"], ["الضرب في 10 و100 و1000", "Multiplying by 10, 100 and 1,000"], ["خواص الضرب", "Properties of multiplication"]]],
+    ["العوامل والمضاعفات", "Factors and multiples", [["العوامل", "Factors"], ["الأعداد الأولية وغير الأولية", "Prime and composite numbers"], ["المضاعفات", "Multiples"], ["الأنماط العددية", "Number patterns"], ["العوامل والمضاعفات المشتركة", "Common factors and multiples"]]],
+    ["الضرب والقسمة", "Multiplication and division", [["الضرب في عدد من رقم واحد", "Multiplying by a 1-digit number"], ["ضرب عدد من رقمين في عدد من رقمين", "Multiplying 2-digit by 2-digit numbers"], ["القسمة وباقي القسمة", "Division and remainders"], ["القسمة على عدد من رقم واحد", "Dividing by a 1-digit number"], ["مسائل الضرب والقسمة", "Multiplication and division word problems"]]],
+    ["ترتيب العمليات", "Order of operations", [["ترتيب العمليات الحسابية", "Order of operations"]]]
+  ];
+  MATH.forEach(([ua, ue, ls], k) => {
+    const f = `p4-math-u${k + 1}.js`;
+    add("p4/math", "p4-math", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("p4/math_en", "p4-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  const SCI = [
+    ["الطبيعة من حولنا", "Nature Around Us", [["الكائنات الحية من حولنا والملاحظة", "Living organisms and observation"], ["ألوان الكائنات الحية وأشكالها", "Colors and shapes of living organisms"], ["أماكن مختلفة وكائنات مختلفة", "Different places, different organisms"], ["كائنات الصحراء وتكيفها", "Desert organisms and adaptations"]]],
+    ["كيف تنمو الحشرات", "How Insects Grow", [["تركيب جسم الحشرة", "Body structure of insects"], ["نمو الحشرات والتحول", "Growth and metamorphosis of insects"]]],
+    ["كيف تنمو النباتات", "How Plants Grow", [["إنبات البذور", "Germination of seeds"], ["أجزاء النبات ووظائفها", "Plant parts and their functions"]]],
+    ["خصائص الضوء", "Characteristics of Light", [["كيف ينتقل ضوء الشمس وتجميعه", "How sunlight travels and focusing light"], ["الظلال والشمس", "Shadows and the Sun"]]],
+    ["خصائص الصوت", "Characteristics of Sound", [["كيف يحدث الصوت؟", "How is sound produced?"], ["انتقال الصوت وتطبيقاته", "How sound travels and its applications"]]],
+    ["طاقة الرياح", "Wind Power", [["الرياح والأشرعة", "Wind and sails"], ["القوى المتزنة وغير المتزنة", "Balanced and unbalanced forces"]]],
+    ["قوة المطاط", "Force of Rubber", [["قوة المطاط والمركبات المطاطية", "Rubber force and rubber-band vehicles"]]],
+    ["التربة والماء والحياة في مصر", "Soil, Water and Life in Egypt", [["التربة والماء في مصر", "Soil and water in Egypt"]]]
+  ];
+  SCI.forEach(([ua, ue, ls], k) => {
+    const f = `p4-sci-ch${k + 1}.js`;
+    add("p4/science", "p4-sci", f, k + 1, `الفصل ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("p4/science_en", "p4-scie", f, k + 1, `Chapter ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["أنا وحلمي", ["الاستماع: كل منا له حلم", "القراءة: صندوق الأحلام", "القواعد: أنواع الكلمة وعلامات الاسم", "الإملاء: دخول (ب، ك، ل، ف) على الكلمات المبدوءة بـ«ال»", "القراءة: من أنا؟", "الكتابة: كتابة رسالة"]],
+   ["أخلاقي.. حياتي", ["الاستماع: قوة الأخلاق في حياتنا", "القراءة: الغالي المجاني", "القواعد: الضمائر", "الإملاء: علامات الترقيم", "القراءة: فكّر قليلًا تربح كثيرًا", "القواعد: المبتدأ والخبر (المفرد وجمع المؤنث السالم وجمع التكسير)", "النص الشعري: طريق السعادة", "الكتابة: مناقشة فكرة"]],
+   ["رسالة من أطفال مصر", ["الاستماع: رسالة إلى أصدقاء الطبيعة", "القراءة: رسالة الشجرة العجوز", "القواعد: المبتدأ والخبر (المثنى)", "الإملاء: حروف تُنطق ولا تُكتب", "القواعد: المبتدأ والخبر (جمع المذكر السالم)", "القراءة: أفعال صغيرة ونتائج كبيرة", "التحدث: شارك موقفًا بيئيًا"]]
+  ].forEach(([u, ls], k) => add("p4/arabic", "p4-ar", `p4-ar-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+  [["The Five Senses", ["What are the five senses?", "Healthy habits", "Story time: Goha's Great Meal", "Sequence words: think and create"]],
+   ["My Community", ["Helping the community", "Community problems and solutions", "Egypt: my culture", "A diary entry and a poster"]],
+   ["Animals in Our World", ["Let's meet the animals", "Taking care of animals", "Story time: The Old Lion and the Fox", "A research report and a collage"]],
+   ["Egypt My Homeland", ["Places in Egypt", "My city", "The world of big numbers", "Writing a blog and a leaflet"]],
+   ["A Day at Work", ["Different jobs", "Jobs I love", "Story time: The Lost House", "Writing non-fiction"]],
+   ["The Hundred Dresses", ["The story: the beginning", "The story: the middle", "The story: the end"]]
+  ].forEach(([u, ls], k) => add("p4/english", "p4-en", `p4-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  [["اتجاهاتنا ترسم خطواتنا", ["الاتجاهات والشمس", "الخريطة وعناصرها", "تطور الخريطة"]],
+   ["مدينتنا وحياتنا اليومية", ["القرية والمدينة", "نشأة مدينتنا وتطورها", "الخدمات والمرافق في مدينتنا", "مدينتنا في المستقبل", "أين تقع محافظتي؟"]],
+   ["مصر وطني", ["مصر على خريطة العالم", "ثروات مصر الطبيعية والبشرية", "العلم المصري ورموز الوطن"]]
+  ].forEach(([u, ls], k) => add("p4/social", "p4-soc", `p4-soc-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+})();
+
+// ===================== الصف الثالث الإعدادي (الفصل الدراسي الأول) =====================
+(() => {
+  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js"]);
+  const add = (key, pre, file, unitNo, unit, titles) => {
+    LESSONS[key] = LESSONS[key] || [];
+    titles.forEach((t, i) => LESSONS[key].push(Object.assign({ id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M3_READY.has(file) ? { file } : {})));
+  };
+  [["الأسس", "Powers", [["قوة القوة وقوانين الأسس", "Power of powers and the laws of exponents"]]],
+   ["الدوال", "Functions", [["الدالة التربيعية", "Quadratic functions"], ["مجموعة أصفار الدالة كثيرة الحدود", "Set of real zeros of polynomial functions"], ["الدالة الكسرية الجبرية", "Rational algebraic functions"], ["المجال المشترك وتساوي دالتين كسريتين", "Common domain and equivalent rational functions"], ["العمليات على الدوال الكسرية الجبرية", "Operations on rational algebraic functions"]]],
+   ["الهندسة وحساب المثلثات", "Geometry and Trigonometry", [["تشابه المضلعات", "Similarity of polygons"], ["تشابه المثلثات", "Similarity of triangles"], ["التمدد", "Dilation"], ["النسب المثلثية للزاوية الحادة", "Trigonometric ratios of acute angles"], ["النسب المثلثية لبعض الزوايا الخاصة", "Trigonometric ratios of special angles"], ["العلاقة بين المستقيمات المتوازية والمتعامدة", "Parallel and perpendicular lines"], ["معادلة الخط المستقيم", "Equation of a straight line"]]],
+   ["الإحصاء", "Statistics", [["مقاييس التشتت", "Measures of dispersion"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `m3-math-u${k + 1}.js`;
+    add("m3/math", "m3-math", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("m3/math_en", "m3-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["التفاعلات الكيميائية وأثرها على البيئة", "Chemical Reactions and the Environment", [["أنواع التفاعلات الكيميائية", "Types of chemical reactions"], ["تفاعلات الاحتراق والتلوث البيئي", "Combustion reactions and pollution"], ["التدخين وأضراره", "Smoking and its hazards"]]],
+   ["الكهربية", "Electricity", [["التيار الكهربي", "The electric current"], ["المقاومة الكهربية وقانون أوم", "Electrical resistance and Ohm's law"], ["القوى الكهربية والمغناطيسية", "Electric and magnetic forces"]]],
+   ["تنوع الصفات في الكائنات الحية", "Variation of Traits in Living Organisms", [["الوراثة وتنوع الصفات", "Heredity and variation of traits"], ["الانتخاب الطبيعي والانتخاب الصناعي", "Natural and artificial selection"]]],
+   ["تأريخ كوكب الأرض", "Dating Planet Earth", [["السجل الحفري والزمن الجيولوجي", "The fossil record and geological time"]]]
+  ].forEach(([ua, ue, ls], k) => {
+    const f = `m3-sci-u${k + 1}.js`;
+    add("m3/science", "m3-sci", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
+    add("m3/science_en", "m3-scie", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
+  });
+  [["قيم تحمي شبابنا", ["الاستماع: آداب التعامل مع الوالدين", "القراءة: أغلى من الذهب", "القواعد: اسم الفاعل", "الكتابة: النص الإقناعي", "القراءة: الصداقة", "القواعد: اسم المفعول", "النص الشعري: تحية للشباب"]],
+   ["نحو تفكير سليم", ["الاستماع: ثمرة القراءة", "القراءة: أفضل النعم", "القواعد: صيغ المبالغة", "الإملاء: الهمزة المتوسطة", "القراءة: خير جليس", "القواعد: اسم المكان", "النص الشعري: تاج الفضائل"]],
+   ["أنا والمستقبل", ["الاستماع: بناء المستقبل في عصر الآلة", "القراءة: حرفتك بين يديك", "القواعد: اسم الزمان", "القراءة: مستقبل مصر في الزراعة", "القواعد: اسم الآلة", "الإملاء: الهمزة المتطرفة", "النص الشعري: اصنع بيدك مجدك"]]
+  ].forEach(([u, ls], k) => add("m3/arabic", "m3-ar", `m3-ar-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+  [["Personal Identity", ["Who am I?", "Self-confidence", "Writing about myself"]],
+   ["Communication with Family and Friends", ["Talking with family", "Good friends", "Polite conversations"]],
+   ["AI", ["What is artificial intelligence?", "AI in our daily life", "The future of AI"]],
+   ["Screen Time", ["How much screen time?", "Healthy digital habits", "Better ways to spend free time"]],
+   ["Design Thinking", ["What is design thinking?", "Solving problems step by step", "Our design project"]],
+   ["Why Do We Like Stories?", ["The power of stories", "Story elements", "Telling my own story"]]
+  ].forEach(([u, ls], k) => add("m3/english", "m3-en", `m3-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  [["الملامح الطبيعية والحضارية لقارات العالم الجديد", ["موقع ومظاهر سطح قارات العالم الجديد", "الحضارات القديمة في الأمريكتين"]],
+   ["مصر في عصر محمد علي وخلفائه", ["تولية محمد علي حكم مصر وتثبيت دعائم حكمه", "محمد علي وبناء الدولة الحديثة في مصر", "مصر في عصر خلفاء محمد علي"]],
+   ["النظم البيئية في قارات العالم الجديد", ["نظم الغابات والحشائش في قارات العالم الجديد", "النظم البيئية الصحراوية والمائية", "التغير المناخي وتأثيره على النظم البيئية"]],
+   ["الحركة الوطنية في مواجهة الاحتلال البريطاني", ["الثورة العرابية وبداية الاحتلال البريطاني لمصر"]]
+  ].forEach(([u, ls], k) => add("m3/social", "m3-soc", `m3-soc-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
+})();
+
+const LOWER   = ["arabic", "english", "math", "math_en", "religion"];
+const UPPER   = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
+const PREP    = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
+const SECOND  = ["arabic", "english", "french", "math", "physics", "chemistry", "biology", "history", "programming"];
+
+function grade(id, n, name, subs) {
+  return {
+    id, n, name,
+    subjects: subs.map(s => ({ id: s, ...SUBJECTS[s], lessons: LESSONS[id + "/" + s] || [] }))
+  };
+}
+
+const KG = ["arabic", "english", "math", "math_en", "religion"];
+
+window.CATALOG = [
+  { name: "رياض الأطفال", icon: "🧸", grades: [
+    grade("kg1", 1, "كي جي 1", KG),
+    grade("kg2", 2, "كي جي 2", KG)
+  ]},
+  { name: "المرحلة الابتدائية", icon: "🎒", grades: [
+    grade("p1", 1, "الصف الأول الابتدائي", LOWER),
+    grade("p2", 2, "الصف الثاني الابتدائي", LOWER),
+    grade("p3", 3, "الصف الثالث الابتدائي", LOWER),
+    grade("p4", 4, "الصف الرابع الابتدائي", UPPER),
+    grade("p5", 5, "الصف الخامس الابتدائي", UPPER),
+    grade("p6", 6, "الصف السادس الابتدائي", UPPER)
+  ]},
+  { name: "المرحلة الإعدادية", icon: "📚", grades: [
+    grade("m1", 1, "الصف الأول الإعدادي", PREP),
+    grade("m2", 2, "الصف الثاني الإعدادي", PREP),
+    grade("m3", 3, "الصف الثالث الإعدادي", PREP)
+  ]},
+  { name: "المرحلة الثانوية", icon: "🎓", grades: [
+    grade("s1", 1, "الصف الأول الثانوي", SECOND),
+    grade("s2", 2, "الصف الثاني الثانوي (بكالوريا)", SECOND),
+    grade("s3", 3, "الصف الثالث الثانوي", SECOND)
+  ]}
+];
