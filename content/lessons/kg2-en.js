@@ -110,7 +110,7 @@
       id, title, lang: "en",
       intro: `Let's learn the letters ${ls.join(", ")}! We will see the capital and small letter, hear the first sound, and learn new words. 🔤`,
       sections: [
-        { icon: "🔤", h: "Our letters", html: `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.6em">${ls.map(x => `<div style="text-align:center;border:2px dashed #c9b6ff;border-radius:14px;padding:.5em"><div style="font-size:2.2em;font-weight:800">${x} ${x.toLowerCase()}</div><div style="font-size:1.05em">${W[x].map(w => w[1] + " " + w[0]).join("<br>")}</div></div>`).join("")}</div>` },
+        { icon: "🔤", h: "Our letters (not in the book)", html: `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.6em">${ls.map(x => `<div style="text-align:center;border:2px dashed #c9b6ff;border-radius:14px;padding:.5em"><div style="font-size:2.2em;font-weight:800">${x} ${x.toLowerCase()}</div><div style="font-size:1.05em">${W[x].map(w => w[1] + " " + w[0]).join("<br>")}</div></div>`).join("")}</div>` },
         { icon: "💡", h: "Tip", html: "<p>Say the word slowly: <b>c</b>…<b>a</b>…<b>t</b>. The first sound you hear is the first letter!</p>" + (ls.includes("X") ? "<p>Few words start with X, so we listen for x at the <b>end</b>: fox, box, six.</p>" : "") }
       ],
       terms: ls.map(x => ({ t: `${x} ${x.toLowerCase()}`, d: W[x].map(w => w[0]).join(", ") })),
@@ -276,10 +276,10 @@
       ["Playing with friends is fun.", true, "Yes!"]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Jj and Kk", html: "<p><b>Jj</b> — jump, juice, <b>Jad</b><br><b>Kk</b> — kick, kite, <b>Karma</b></p><p>Trace Jj and Kk, then circle the pictures that start with them.</p>" },
+      { icon: "🔤", h: "Letters in this unit: Jj and Kk (from the book, page 15)", html: "<p><b>Jj</b> — jump, juice, <b>Jad</b><br><b>Kk</b> — kick, kite, <b>Karma</b></p><p>Trace Jj and Kk, then circle the pictures that start with them.</p>" },
       { icon: "🏃", h: "Action words", html: "<p style='font-size:1.2em'>🚶 walk · 🏃 run · 🤸 jump · 🦘 skip · 🦵 kick · 🤾 throw · 🧤 catch · 🎈 play</p>" },
       { icon: "💬", h: "Say it", html: "<p>I can <b>jump</b>.<br>I can <b>run</b>.<br>I can <b>kick</b> the ball.<br>I can <b>throw</b> the ball.<br>I can <b>catch</b> the ball.<br>I <b>play</b> with my friends.</p>" },
-      { icon: "🔤", h: "Letters J and K", html: "<p><b>J j</b> — juice 🧃, jeans 👖, jacket 🧥<br><b>K k</b> — key 🔑, king 🤴, koala 🐨</p>" }
+      { icon: "➕", h: "Extra — not in the book: more words with J and K", html: "<p><b>These words are ours, not the book's.</b> The book's own words for J and K are on the card above (page 15).</p><p>J j — juice 🧃, jeans 👖, jacket 🧥<br>K k — key 🔑, king 🤴, koala 🐨</p>" }
     ],
     terms: [{ t: "jump", d: "go up in the air" }, { t: "catch", d: "take the ball with your hands" }, { t: "take turns", d: "wait and let others play too" }]
   });
@@ -313,10 +313,10 @@
       ["Trousers are a colour.", false, "Trousers are clothes."]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Dd, Mm, Gg", html: "<p><b>Dd</b> — <b>Dina</b>, dress, donkey<br><b>Mm</b> — <b>Mazen</b>, mug, mommy<br><b>Gg</b> — guitar, grass, <b>Gamila</b></p>" },
+      { icon: "🔤", h: "Letters in this unit: Dd, Mm, Gg (from the book, pages 38 and 47)", html: "<p><b>Dd</b> — <b>Dina</b>, dress, donkey<br><b>Mm</b> — <b>Mazen</b>, mug, mommy<br><b>Gg</b> — guitar, grass, <b>Gamila</b></p>" },
       { icon: "👕", h: "Clothes", html: "<p style='font-size:1.2em'>👕 T-shirt · 👗 dress · 👖 trousers · 🩳 shorts · 🧢 cap · 👟 shoes · 🧦 socks · 🧥 jacket</p>" },
       { icon: "🎨", h: "Colours", html: "<p>red · yellow · green · blue<br>I have a <b>yellow</b> T-shirt. My dress is <b>red</b>.</p>" },
-      { icon: "🔤", h: "Letters D, M, G", html: "<p><b>D d</b> — dog 🐶, duck 🦆, door 🚪<br><b>M m</b> — moon 🌙, milk 🥛, monkey 🐒<br><b>G g</b> — goat 🐐, grapes 🍇, gift 🎁</p>" }
+      { icon: "➕", h: "Extra — not in the book: more words with D, M and G", html: "<p><b>These words are ours, not the book's.</b> The book's own words for D, M and G are on the card above (pages 38 and 47).</p><p>D d — dog 🐶, duck 🦆, door 🚪<br>M m — moon 🌙, milk 🥛, monkey 🐒<br>G g — goat 🐐, grapes 🍇, gift 🎁</p>" }
     ],
     terms: [{ t: "clothes", d: "what we wear" }, { t: "cap", d: "a hat we wear on the head" }, { t: "tidy", d: "clean and in order" }]
   });
@@ -351,10 +351,9 @@
       ["Yesterday means the day before today.", true, "Yes."]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Ff, Ll", html: "<p><b>Ff</b> — flag, flower, <b>Farida</b><br><b>Ll</b> — lamp, leaf, leg</p>" },
+      { icon: "🔤", h: "Letters in this unit: Ff, Ll (from the book, page 72)", html: "<p><b>Ff</b> — flag, flower, <b>Farida</b><br><b>Ll</b> — lamp, leaf, leg</p>" },
       { icon: "📅", h: "Days of the week", html: "<p style='font-size:1.15em'>Saturday · Sunday · Monday · Tuesday · Wednesday · Thursday · Friday</p>" },
-      { icon: "💬", h: "Say it", html: "<p>What day is it?<br>Today is <b>Sunday</b>.<br>Tomorrow is <b>Monday</b>.<br>I go to the park on <b>Friday</b>.</p>" },
-      { icon: "🔤", h: "Letters F, L", html: "<p><b>F f</b> — flag 🚩, flower 🌸, <b>Farida</b> 👧<br><b>L l</b> — lamp 💡, leaf 🍃, leg 🦵</p>" }
+      { icon: "💬", h: "Say it", html: "<p>What day is it?<br>Today is <b>Sunday</b>.<br>Tomorrow is <b>Monday</b>.<br>I go to the park on <b>Friday</b>.</p>" }
     ],
     terms: [{ t: "today", d: "this day now" }, { t: "tomorrow", d: "the day after today" }, { t: "yesterday", d: "the day before today" }]
   });
@@ -388,10 +387,9 @@
       ["We eat healthy food.", true, "Good for us."]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Rr, Uu", html: "<p><b>Rr</b> — rice, rabbit, ruler<br><b>Uu</b> — under, umbrella</p>" },
+      { icon: "🔤", h: "Letters in this unit: Rr, Uu (from the book, page 96)", html: "<p><b>Rr</b> — rice, rabbit, ruler<br><b>Uu</b> — under, umbrella</p>" },
       { icon: "🌅", h: "My day", html: "<p>🌅 morning · ☀️ noon · 🌙 night<br>🥣 breakfast · 🍱 lunch · 🍽️ dinner</p>" },
-      { icon: "💬", h: "Say it", html: "<p>I <b>get up</b> in the morning.<br>I <b>go to school</b>.<br>I <b>have breakfast</b>.<br>I <b>go to bed</b> at night.</p>" },
-      { icon: "🔤", h: "Letters R, U", html: "<p><b>R r</b> — rice 🍚, rabbit 🐰, ruler 📏<br><b>U u</b> — under ⬇️, umbrella ☂️</p>" }
+      { icon: "💬", h: "Say it", html: "<p>I <b>get up</b> in the morning.<br>I <b>go to school</b>.<br>I <b>have breakfast</b>.<br>I <b>go to bed</b> at night.</p>" }
     ],
     terms: [{ t: "breakfast", d: "the first meal of the day" }, { t: "noon", d: "the middle of the day" }, { t: "healthy", d: "good for your body" }]
   });
@@ -434,7 +432,7 @@
       { icon: "👕", h: "Unit 2: clothes and colours", html: "<p>T-shirt · dress · trousers · shorts · cap · shoes · socks · jacket<br>red · yellow · green · blue</p>" },
       { icon: "📅", h: "Unit 3: my week", html: "<p>Saturday · Sunday · Monday · Tuesday · Wednesday · Thursday · Friday<br>today · tomorrow · yesterday</p>" },
       { icon: "🌅", h: "Unit 4: my day", html: "<p>morning · noon · night · breakfast · lunch · dinner<br>I get up. I go to school. I go to bed.</p>" },
-      { icon: "🔤", h: "Our letters", html: "<p style='font-size:1.4em;letter-spacing:.2em'>J K D M G O B F L W C R U</p>" }
+      { icon: "🔤", h: "Our letters (not in the book)", html: "<p style='font-size:1.4em;letter-spacing:.2em'>J K D M G O B F L W C R U</p>" }
     ],
     terms: [{ t: "actions", d: "walk, run, jump, kick, throw, catch" }, { t: "clothes", d: "T-shirt, dress, shoes, cap" }, { t: "days", d: "Saturday to Friday" }]
   });
@@ -477,7 +475,7 @@
       { icon: "🍎", h: "Food words", html: "<p style='font-size:1.2em'>🍎 fruits · 🍌 banana · 🍊 orange · 🥕 vegetables · 🥒 cucumber · 🍗 chicken · 🥩 meat · 💪 healthy</p>" },
       { icon: "💬", h: "Say it", html: "<p><b>Fruits are healthy.</b><br><b>Vegetables are healthy too.</b><br>I like <b>oranges</b>.<br>I like <b>chicken</b>.<br>I eat <b>carrots</b>.<br>I eat <b>meat</b>.</p>" },
       { icon: "🍽️", h: "Table manners", html: "<ul><li>Wash your hands before and after eating.</li><li>Eat slowly and don't waste food.</li><li>Say <b>please</b> and <b>thank you</b>.</li></ul>" },
-      { icon: "🔤", h: "Letters Aa, Tt, Hh", html: "<p><b>A a</b> — alligator 🐊, apricot, <b>Amina</b> 👧<br><b>T t</b> — tooth 🦷, truck 🚚, <b>Tarek</b> 👦<br><b>H h</b> — hippo 🦛, head, <b>Hesham</b> 👦</p>" }
+      { icon: "🔤", h: "Letters Aa, Tt, Hh (from the book, pages 9 and 18)", html: "<p><b>A a</b> — alligator 🐊, apricot, <b>Amina</b> 👧<br><b>T t</b> — tooth 🦷, truck 🚚, <b>Tarek</b> 👦<br><b>H h</b> — hippo 🦛, head, <b>Hesham</b> 👦</p>" }
     ],
     terms: [{ t: "healthy", d: "good for your body" }, { t: "waste", d: "throw food away for nothing" }, { t: "manners", d: "the polite way to behave" }]
   });
@@ -516,7 +514,7 @@
       { icon: "👩‍⚕️", h: "Jobs and places", html: "<ul><li><b>doctor</b> — hospital 🏥</li><li><b>teacher</b> — school 🏫</li><li><b>farmer</b> — farm 🚜</li><li><b>firefighter</b> — fire station 🚒</li><li><b>police officer</b> — police station 🚓</li></ul>" },
       { icon: "💬", h: "Say it", html: "<p><b>He is a doctor.</b><br><b>He works at the hospital.</b><br><b>She is a teacher.</b><br><b>The firefighter puts out fire.</b><br><b>The police officer keeps us safe.</b><br><b>I want to be a …</b></p>" },
       { icon: "💛", h: "Respect all jobs", html: "<p>Every job helps us. Respect all jobs, and have a dream job of your own.</p>" },
-      { icon: "🔤", h: "Letters Ss, Ii, Nn", html: "<p><b>S s</b> — <b>Sara</b> 👧, soap 🧼, spoon 🥄<br><b>I i</b> — <b>Iman</b> 👧, insect 🐞, igloo 🛖<br><b>N n</b> — nail 🔨, nuts 🥜, <b>Nader</b> 👦</p>" }
+      { icon: "🔤", h: "Letters Ss, Ii, Nn (from the book, pages 35 and 44)", html: "<p><b>S s</b> — <b>Sara</b> 👧, soap 🧼, spoon 🥄<br><b>I i</b> — <b>Iman</b> 👧, insect 🐞, igloo 🛖<br><b>N n</b> — nail 🔨, nuts 🥜, <b>Nader</b> 👦</p>" }
     ],
     terms: [{ t: "job", d: "the work a person does" }, { t: "respect", d: "show that you value someone" }, { t: "dream job", d: "the job you wish to have" }]
   });
@@ -555,7 +553,7 @@
       { icon: "🌌", h: "Space words", html: "<p style='font-size:1.2em'>🌌 space · 🌤️ sky · ☀️ sun · 🌙 moon · ⭐ stars · 🪐 planets · 🌍 Earth · 🚀 rocket · 🛸 spaceship · 🧑‍🚀 astronaut</p>" },
       { icon: "💬", h: "Say it", html: "<p><b>There are many planets in space.</b><br><b>We live on Earth.</b><br><b>An astronaut flies in a spaceship.</b></p>" },
       { icon: "🌍", h: "Take care of our Earth", html: "<ul><li>Keep the Earth clean.</li><li>Don't throw trash.</li><li>Save water and plant trees.</li><li>Share with your friends.</li></ul>" },
-      { icon: "🔤", h: "Letters Pp, Ee, Yy", html: "<p><b>P p</b> — popcorn 🍿, pencil ✏️, puzzle 🧩<br><b>E e</b> — egg 🥚, elephant 🐘, elbow<br><b>Y y</b> — yellow 💛, yo-yo 🪀, <b>Yasmine</b> 👧</p>" }
+      { icon: "🔤", h: "Letters Pp, Ee, Yy (from the book, pages 61 and 70)", html: "<p><b>P p</b> — popcorn 🍿, pencil ✏️, puzzle 🧩<br><b>E e</b> — egg 🥚, elephant 🐘, elbow<br><b>Y y</b> — yellow 💛, yo-yo 🪀, <b>Yasmine</b> 👧</p>" }
     ],
     terms: [{ t: "planet", d: "a big round world in space" }, { t: "astronaut", d: "a person who travels to space" }, { t: "Earth", d: "the planet we live on" }]
   });
@@ -595,7 +593,7 @@
       { icon: "🏖️", h: "Summer words", html: "<p style='font-size:1.2em'>☀️ summer · 🔥 hot · 🏖️ beach · 🌊 sea · 🪣 bucket · 🏰 sandcastle · 🐚 seashell · 🏊 swimming</p>" },
       { icon: "💬", h: "Say it", html: "<p><b>In summer the weather is hot.</b><br><b>We go to the beach.</b><br><b>We swim in the sea.</b><br><b>I build a sandcastle on the beach.</b></p>" },
       { icon: "🧴", h: "Summer manners", html: "<ul><li>Swim safely in the sea.</li><li>Take care of your belongings.</li><li>Play nicely and take turns.</li></ul>" },
-      { icon: "🔤", h: "Letters Vv, Qq, Zz, Xx", html: "<p><b>V v</b> — vegetables 🥕, van 🚐, vase 🏺<br><b>Q q</b> — queen 👸, quiet 🤫<br><b>Z z</b> — zebra 🦓, zipper, zoo 🦁<br><b>X x</b> — box 📦, x-ray, six 6️⃣</p>" }
+      { icon: "🔤", h: "Letters Vv, Qq, Zz, Xx (from the book, pages 87 and 95)", html: "<p><b>V v</b> — vegetables 🥕, van 🚐, vase 🏺<br><b>Q q</b> — queen 👸, quiet 🤫<br><b>Z z</b> — zebra 🦓, zipper, zoo 🦁<br><b>X x</b> — box 📦, x-ray, six 6️⃣</p>" }
     ],
     terms: [{ t: "beach", d: "the sand next to the sea" }, { t: "belongings", d: "the things that are yours" }, { t: "take turns", d: "wait and let others play too" }]
   });
