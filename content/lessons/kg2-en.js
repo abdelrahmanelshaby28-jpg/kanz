@@ -1881,5 +1881,713 @@
     terms: [{ t: "hygiene", d: "keeping your body clean" }, { t: "neat", d: "clean and in order" }, { t: "healthy", d: "good for your body" }]
   });
 
+  // ===== KG2 English Term 2 – Unit 2: Jobs Around Us — activity pages, story, song, review (printed 47-53; PDF = printed + 4) =====
+  unitLesson({
+    id: "kg2-en-t2u2lesson3", title: "Term 2 Unit 2: Lesson 3 — Respect All Jobs", names: UT2,
+    intro: "Listen, repeat, and discuss: respect all jobs, work hard, and have a dream job. 🤝",
+    letters: ["J", "D", "T"],
+    vocab: [["jobs", "🧰"], ["respect", "🤝"], ["work hard", "💪"], ["carefully", "🔍"], ["dream job", "⭐"], ["doctor", "🧑‍⚕️"], ["teacher", "🧑‍🏫"], ["farmer", "🧑‍🌾"], ["police officer", "👮"], ["firefighter", "🧑‍🚒"]],
+    sentences: [
+      ["Respect all ...... . 🤝", "jobs", "The page says: Respect all jobs."],
+      ["Work ...... and do your job carefully. 💪", "hard", "Work hard and do your job carefully."],
+      ["Do your job ...... . 🔍", "carefully", "Do your job carefully."],
+      ["Have a ...... job. ⭐", "dream", "The page says: Have a dream job."],
+      ["A ...... works in a hospital. 🧑‍⚕️", "doctor", "A doctor works in a hospital."],
+      ["A ...... works in a school. 🧑‍🏫", "teacher", "A teacher works in a school."],
+      ["A ...... works on a farm. 🧑‍🌾", "farmer", "A farmer works on a farm."],
+      ["A ...... keeps things good. 👮", "police officer", "The song says so."],
+      ["A ...... is strong and brave. 🧑‍🚒", "firefighter", "The song says so."]
+    ],
+    facts: [
+      ["The page says: Respect all jobs.", true, "Read the page."],
+      ["The page says: Work hard and do your job carefully.", true, "Read the page."],
+      ["The page says: Have a dream job.", true, "Read the page."],
+      ["The chant says: I have a dream job, yes, I do.", true, "Read the chant."],
+      ["The chant says: I work hard, so should you!", true, "Read the chant."],
+      ["The chant says: Respect all jobs, big or small.", true, "Read the chant."],
+      ["The chant says: Each one matters, we need them all!", true, "Read the chant."],
+      ["The page says some jobs are not important.", false, "It says each one matters."],
+      ["A doctor works in a school.", false, "A doctor works in a hospital."],
+      ["A farmer works on a farm.", true, "Yes."],
+      ["\"doctor\" starts with D.", true, "d-o-c-t-o-r."],
+      ["\"teacher\" starts with T.", true, "t-e-a-c-h-e-r."],
+      ["\"jobs\" starts with J.", true, "j-o-b-s."]
+    ],
+    sections: [
+      { icon: "🤝", h: "Lesson 3: Listen, Learn, and Sing! (page 48)", html: `<p><b>Respect all jobs.</b><br><b>Work hard and do your job carefully.</b><br><b>Have a dream job.</b></p><p>Chant: <b>"I have a dream job, yes, I do. I work hard, so should you! Respect all jobs, big or small. Each one matters, we need them all!"</b></p>` },
+      { icon: "👂", h: "Listen and discuss", html: `<p>The page says: <b>Listen, repeat, and discuss with your teacher and peers.</b></p>` }
+    ],
+    terms: [{ t: "respect", d: "treat someone well" }, { t: "dream job", d: "the job you wish for" }, { t: "carefully", d: "with care, not in a hurry" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u2practice", title: "Term 2 Unit 2: It's Practice Time!", names: UT2,
+    intro: "Circle the smiley face for the good actions, colour the good action, and talk about working hard. 🙂",
+    letters: ["S", "F", "C"],
+    vocab: [["smiley face", "🙂"], ["good action", "👍"], ["firefighter", "🧑‍🚒"], ["fire", "🔥"], ["classroom", "🏫"], ["work hard", "💪"], ["discuss", "💬"], ["colour", "🖍️"], ["circle", "⭕"], ["teacher", "🧑‍🏫"]],
+    sentences: [
+      ["Circle the ...... face for the good actions. 🙂", "smiley", "Read the page."],
+      ["The firefighter helps at a ...... . 🔥", "fire", "The page shows a firefighter at a fire."],
+      ["The children learn in the ...... . 🏫", "classroom", "The page shows a classroom."],
+      ["Discuss with your teacher: How can we work ...... ? 💪", "hard", "Read the page."],
+      ["Colour the ...... action. 👍", "good", "Read the page."],
+      ["A firefighter puts out the ...... . 🔥", "fire", "Yes."],
+      ["We ...... with our teacher and friends. 💬", "discuss", "Read the page."],
+      ["We ...... the smiley face for a good action. ⭕", "circle", "Read the page."]
+    ],
+    facts: [
+      ["The page asks you to circle the smiley face for the good actions.", true, "Read the page."],
+      ["The page asks you to colour the good action.", true, "Read the page."],
+      ["The page shows a firefighter at a fire.", true, "Look at the picture."],
+      ["The page shows a classroom.", true, "Look at the picture."],
+      ["The page asks: How can we work hard?", true, "Read the page."],
+      ["The page asks: why can we work hard?", false, "It asks: How can we work hard? and why?"],
+      ["Working hard is a good action.", true, "Yes."],
+      ["Learning in the classroom is a good action.", true, "Yes."],
+      ["Helping at a fire is a good action.", true, "Yes."],
+      ["\"fire\" starts with F.", true, "f-i-r-e."],
+      ["\"classroom\" starts with K.", false, "It starts with C."],
+      ["\"smiley\" starts with S.", true, "s-m-i-l-e-y."]
+    ],
+    sections: [
+      { icon: "🙂", h: "It's Practice Time! (page 49)", html: `<p><b>Circle the smiley face for the good actions.</b></p><p><b>Color the good action:</b> a firefighter at a fire · a classroom.</p><p>Discuss with your teacher: <b>How can we work hard? and why?</b></p>` },
+      { icon: "🎨", h: "Draw Your Dream (page 34)", html: `<p>The page says: <b>Draw your dream job, then color.</b></p><p>Say and share with your friends: <b>I want to be a/an ......</b></p>` }
+    ],
+    terms: [{ t: "good action", d: "something kind or right to do" }, { t: "smiley face", d: "a face that shows happy" }, { t: "work hard", d: "try your best" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u2story", title: "Term 2 Unit 2 Story: Nader and Iman's Dream Jobs", names: UT2,
+    intro: "Listen to the story of Nader and Iman and their dream jobs. 🧑‍🚒",
+    letters: ["N", "I", "F"],
+    vocab: [["dream job", "⭐"], ["firefighter", "🧑‍🚒"], ["fire station", "🚒"], ["doctor", "🧑‍⚕️"], ["hospital", "🏥"], ["farmer", "🧑‍🌾"], ["farm", "🚜"], ["fruits", "🍎"], ["vegetables", "🥕"], ["important", "⭐"], ["friends", "👫"], ["sick", "🤒"]],
+    sentences: [
+      ["Nader and Iman are ...... . 👫", "friends", "The story says so."],
+      ["One day, they were talking about their ...... jobs. ⭐", "dream", "The story says so."],
+      ["Iman says, I want to be a ...... . 🧑‍🚒", "firefighter", "The story says so."],
+      ["I will work in a fire ...... and help people. 🚒", "station", "The story says so."],
+      ["Nader says, I want to be a ...... . 🧑‍⚕️", "doctor", "The story says so."],
+      ["A doctor works in a ...... . 🏥", "hospital", "The story says so."],
+      ["A doctor helps ...... people get better. 🤒", "sick", "The story says so."],
+      ["A ...... works on a farm. 🧑‍🌾", "farmer", "The story says so."],
+      ["A farmer gives us fruits and ...... . 🥕", "vegetables", "The story says so."],
+      ["Iman smiles and says, Yes, every job is ...... ! ⭐", "important", "The story says so."]
+    ],
+    facts: [
+      ["Nader and Iman are friends.", true, "The story says so."],
+      ["They were talking about their dream jobs.", true, "The story says so."],
+      ["Iman wants to be a firefighter.", true, "The story says so."],
+      ["Iman will work in a fire station and help people when there is a fire.", true, "The story says so."],
+      ["Nader wants to be a doctor.", true, "The story says so."],
+      ["Nader wants to work in a hospital and help sick people get better.", true, "The story says so."],
+      ["A farmer works on a farm and gives us fruits and vegetables.", true, "The story says so."],
+      ["Iman says every job is important.", true, "The story says so."],
+      ["Nader wants to be a firefighter.", false, "Nader wants to be a doctor."],
+      ["Iman wants to work in a school.", false, "She wants to work in a fire station."],
+      ["A farmer works in a hospital.", false, "A farmer works on a farm."],
+      ["A doctor helps sick people get better.", true, "The story says so."],
+      ["\"farmer\" starts with F.", true, "f-a-r-m-e-r."]
+    ],
+    sections: [
+      { icon: "📖", h: "The story (page 50) — read it out loud", html: `<p><b>Nader and Iman are friends.</b><br>One day, they were talking about their dream jobs.<br>Iman says, <b>"I want to be a firefighter. I will work in a fire station and help people when there is a fire."</b><br>Nader says, <b>"And I want to be a doctor to work in a hospital and help sick people get better."</b><br>Nader says, <b>"That's awesome! A farmer is important, too."</b><br>A farmer works on a farm and gives us fruits and vegetables.<br>Iman smiles and says, <b>"Yes, every job is important!"</b></p>` },
+      { icon: "👂", h: "Listen and discuss", html: `<p>The page says: <b>Listen and discuss with your teacher and friends.</b></p>` }
+    ],
+    terms: [{ t: "fire station", d: "where firefighters work" }, { t: "hospital", d: "where doctors help sick people" }, { t: "important", d: "it matters" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u2ask", title: "Term 2 Unit 2 Story Questions", names: UT2,
+    intro: "Think back to the story of Nader and Iman. Circle the correct answer. ✏️",
+    letters: ["D", "F", "I"],
+    vocab: [["doctor", "🧑‍⚕️"], ["firefighter", "🧑‍🚒"], ["teacher", "🧑‍🏫"], ["farmer", "🧑‍🌾"], ["hospital", "🏥"], ["farm", "🚜"], ["school", "🏫"], ["fire station", "🚒"], ["answer", "✏️"], ["story", "📖"]],
+    sentences: [
+      ["Nader wants to be a ...... . 🧑‍⚕️", "doctor", "The story says so."],
+      ["The ...... works in a hospital. 🏥", "doctor", "The story says so."],
+      ["The ...... works on a farm. 🚜", "farmer", "The story says so."],
+      ["Iman wants to work in a ...... . 🚒", "fire station", "The story says so."],
+      ["Iman wants to be a ...... . 🧑‍🚒", "firefighter", "The story says so."],
+      ["The page says: listen and circle the correct ...... . ✏️", "answer", "Read the page."],
+      ["A ...... works in a school. 🧑‍🏫", "teacher", "Yes."],
+      ["Nader and Iman are talking about a ...... . 📖", "story", "Read the page."]
+    ],
+    facts: [
+      ["The story says Nader wants to be a doctor.", true, "Yes."],
+      ["The story says Nader wants to be a firefighter.", false, "Iman wants to be a firefighter."],
+      ["The doctor works in a hospital.", true, "Yes."],
+      ["The teacher works on a farm.", false, "The farmer works on a farm."],
+      ["The farmer works on a farm.", true, "Yes."],
+      ["Iman wants to work in a fire station.", true, "Yes."],
+      ["Iman wants to work in a school.", false, "She wants a fire station."],
+      ["The page says: listen and circle the correct answer.", true, "Read the page."],
+      ["The page asks four questions about the story.", true, "Look at the page."],
+      ["\"doctor\" starts with D.", true, "d-o-c-t-o-r."],
+      ["\"farmer\" starts with V.", false, "It starts with F."],
+      ["\"hospital\" starts with H.", true, "h-o-s-p-i-t-a-l."]
+    ],
+    sections: [
+      { icon: "✏️", h: "Think back to the story (page 51)", html: `<p><b>Listen and circle the correct answer:</b></p><p>1- Nader wants to be a ...... . (doctor – firefighter)<br>2- The ...... works in a hospital. (doctor – teacher)<br>3- The ...... works on a farm. (doctor – farmer)<br>4- Iman wants to work in a ...... . (school – fire station)</p>` }
+    ],
+    terms: [{ t: "answer", d: "what you reply" }, { t: "correct", d: "right" }, { t: "circle", d: "draw a ring round it" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u2song", title: "Term 2 Unit 2 Song: Who Helps Us?", names: UT2,
+    intro: "Sing the song Who Helps Us? Act out the actions as you sing! 🎵",
+    letters: ["D", "T", "F"],
+    vocab: [["doctor", "🧑‍⚕️"], ["teacher", "🧑‍🏫"], ["farmer", "🧑‍🌾"], ["police officer", "👮"], ["firefighter", "🧑‍🚒"], ["stories", "📚"], ["food", "🥕"], ["brave", "🦁"], ["save", "🛟"], ["helps", "🤝"]],
+    sentences: [
+      ["Doctor, doctor, helps us ...... . 🧑‍⚕️", "well", "The song says so."],
+      ["Teacher, teacher, ...... to tell. 📚", "stories", "The song says so."],
+      ["Farmer, farmer, grows our ...... . 🥕", "food", "The song says so."],
+      ["Police officer keeps things ...... . 👮", "good", "The song says so."],
+      ["Firefighter, strong and ...... . 🦁", "brave", "The song says so."],
+      ["Together they help, the world they ...... ! 🌍", "save", "The song says so."],
+      ["Act out the ...... as you sing! 🎭", "actions", "Read the page."],
+      ["Who ...... us? 🧑‍⚕️", "helps", "That is the song title."]
+    ],
+    facts: [
+      ["The song says: Doctor, doctor, helps us well.", true, "Read the song."],
+      ["The song says: Teacher, teacher, stories to tell.", true, "Read the song."],
+      ["The song says: Farmer, farmer, grows our food.", true, "Read the song."],
+      ["The song says: Police officer keeps things good.", true, "Read the song."],
+      ["The song says: Firefighter, strong and brave.", true, "Read the song."],
+      ["The song says: Together they help, the world they save.", true, "Read the song."],
+      ["The page says: act out the actions as you sing.", true, "Read the page."],
+      ["The song title is Who Helps Us?", true, "Read the page."],
+      ["The song says the teacher grows our food.", false, "The farmer grows our food."],
+      ["The song says the firefighter is strong and brave.", true, "Yes."],
+      ["The song says the police officer keeps things bad.", false, "It says keeps things good."],
+      ["\"doctor\" starts with D.", true, "d-o-c-t-o-r."]
+    ],
+    sections: [
+      { icon: "🎵", h: "Who helps us? Song (page 52) — the words", html: `<p><b>Doctor, doctor, helps us well<br>Teacher, teacher, stories to tell<br>Farmer, farmer, grows our food<br>Police officer keeps things good<br>Firefighter, strong and brave<br>Together they help, the world they save!</b></p><p>The page says: <b>Act out the actions as you sing!</b></p>` }
+    ],
+    terms: [{ t: "brave", d: "not afraid" }, { t: "save", d: "keep safe" }, { t: "police officer", d: "keeps people safe" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u2rev", title: "Term 2 Unit 2 Review", names: UT2,
+    intro: "Unit 2 review: who works here, match the picture to its beginning letter, count and trace, and the letter flowers. ✏️",
+    letters: ["N", "I", "S"],
+    vocab: [["school", "🏫"], ["teacher", "🧑‍🏫"], ["barn", "🏚️"], ["farmer", "🧑‍🌾"], ["police station", "🚓"], ["police officer", "👮"], ["nuts", "🥜"], ["igloo", "🧊"], ["flowers", "🌸"], ["pencils", "✏️"]],
+    sentences: [
+      ["Who works here? A school: the ...... . 🏫", "teacher", "Read the page."],
+      ["Who works here? A barn: the ...... . 🏚️", "farmer", "Read the page."],
+      ["Who works here? A police station: the ...... . 🚓", "police officer", "Read the page."],
+      ["Match the picture to its beginning letter: nuts start with ...... . 🥜", "n", "n-u-t-s."],
+      ["Match the picture to its beginning letter: igloo starts with ...... . 🧊", "i", "i-g-l-o-o."],
+      ["Count, match, and trace the ...... . ✏️", "pencils", "Read the page."],
+      ["Find the flowers with the letters s, i, and ...... . 🌸", "n", "Read the page."],
+      ["Colour the flowers, and then colour the ...... . 🧑‍🌾", "farmer", "Read the page."]
+    ],
+    facts: [
+      ["The page asks: who works here? Circle the correct job.", true, "Read the page."],
+      ["A teacher works in a school.", true, "Yes."],
+      ["A farmer works in a barn.", true, "Yes."],
+      ["A police officer works in a police station.", true, "Yes."],
+      ["The page asks you to match the picture to its beginning letter.", true, "Read the page."],
+      ["The page asks you to count, match, and trace.", true, "Read the page."],
+      ["\"nuts\" starts with n.", true, "n-u-t-s."],
+      ["\"igloo\" starts with i.", true, "i-g-l-o-o."],
+      ["\"nuts\" starts with s.", false, "It starts with n."],
+      ["The letter page asks you to find the flowers with letters s, i, and n.", true, "Read page 47."],
+      ["A doctor works in a school.", false, "A doctor works in a hospital."],
+      ["\"pencils\" starts with P.", true, "p-e-n-c-i-l-s."]
+    ],
+    sections: [
+      { icon: "🏫", h: "Unit 2 Review (page 53)", html: `<p><b>Who works here? Circle the correct job:</b> school → teacher · barn → farmer · police station → police officer.</p><p><b>Match the picture to its beginning letter:</b> nuts → n · igloo → i.</p><p><b>Count, match, and trace:</b> count the pencils, match the number, then trace it.</p>` },
+      { icon: "🌸", h: "Letter in the middle, Color a little! (page 47)", html: `<p>The page says: <b>Find the flowers with letters s, i, and n. Color the flowers, and then color the farmer.</b></p>` }
+    ],
+    terms: [{ t: "barn", d: "the farm building" }, { t: "igloo", d: "a house made of ice" }, { t: "trace", d: "follow the dots with your pencil" }]
+  });
+  // ===== KG2 English Term 2 – Unit 3: The Sky Above! — activity pages, story, song, review (printed 72-79; PDF = printed + 4) =====
+  unitLesson({
+    id: "kg2-en-t2u3lesson3", title: "Term 2 Unit 3: Lesson 3 — Keep Our Earth Clean", names: UT2,
+    intro: "Listen, repeat, and discuss: we live on Earth and we must keep it clean. 🌍",
+    letters: ["E", "W", "T"],
+    vocab: [["Earth", "🌍"], ["clean", "🧼"], ["trash", "🗑️"], ["water", "💧"], ["trees", "🌳"], ["share", "🤝"], ["astronauts", "🧑‍🚀"], ["space", "🚀"], ["planet", "🪐"], ["garden", "🌱"]],
+    sentences: [
+      ["We live on ...... ; we must keep it clean. 🌍", "Earth", "The page says so."],
+      ["We must keep our Earth ...... . 🧼", "clean", "The page says so."],
+      ["Share like ...... share food and water in space. 🧑‍🚀", "astronauts", "The page says so."],
+      ["Don't throw ...... , save water, and plant trees. 🗑️", "trash", "The page says so."],
+      ["Save ...... , and plant trees. 💧", "water", "The page says so."],
+      ["Don't throw trash, save water, and plant ...... . 🌳", "trees", "The page says so."],
+      ["Astronauts share food and ...... in space. 💧", "water", "The page says so."],
+      ["We live on Earth, keep it ...... ! 🌍", "clean", "The chant says so."]
+    ],
+    facts: [
+      ["The page says: We live on Earth; we must keep it clean.", true, "Read the page."],
+      ["The page says: Share like astronauts share food and water in space.", true, "Read the page."],
+      ["The page says: Don't throw trash, save water, and plant trees.", true, "Read the page."],
+      ["The chant says: We live on Earth, keep it clean!", true, "Read the chant."],
+      ["The chant says: Don't throw trash, keep it green!", true, "Read the chant."],
+      ["The chant says: Save the water, plant the trees.", true, "Read the chant."],
+      ["The chant says: Share in space, like astronauts, please!", true, "Read the chant."],
+      ["The page says it is good to throw trash.", false, "It says don't throw trash."],
+      ["The page says to save water.", true, "Yes."],
+      ["The page says to plant trees.", true, "Yes."],
+      ["Astronauts share food and water in space.", true, "The page says so."],
+      ["\"Earth\" starts with E.", true, "E-a-r-t-h."],
+      ["\"trees\" starts with T.", true, "t-r-e-e-s."]
+    ],
+    sections: [
+      { icon: "🌍", h: "Lesson 3: Listen, Learn, and Sing (page 74)", html: `<p><b>We live on Earth; we must keep it clean.</b><br><b>Share like astronauts share food and water in space.</b><br><b>Don't throw trash, save water, and plant trees.</b></p><p>Chant: <b>"We live on Earth, keep it clean! Don't throw trash, keep it green! Save the water, plant the trees. Share in space, like astronauts, please!"</b></p><p>The page says: <b>Listen, repeat, and discuss with your teacher and peers.</b></p>` }
+    ],
+    terms: [{ t: "trash", d: "rubbish you throw away" }, { t: "astronaut", d: "a person who travels in space" }, { t: "Earth", d: "the planet we live on" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u3practice", title: "Term 2 Unit 3: It's Practice Time!", names: UT2,
+    intro: "Circle the smiley faces for the good actions and earn the Earth Hero Medal. 🌍",
+    letters: ["S", "E", "P"],
+    vocab: [["smiley face", "🙂"], ["good actions", "👍"], ["save water", "💧"], ["school", "🏫"], ["clean", "🧼"], ["share", "🤝"], ["friend", "👫"], ["Earth Hero Medal", "🏅"], ["planet", "🌍"], ["discuss", "💬"]],
+    sentences: [
+      ["Circle the smiley faces for the good ...... . 👍", "actions", "Read the page."],
+      ["Did you ...... water today? 💧", "save", "Read the page."],
+      ["Did you keep your school ...... today? 🏫", "clean", "Read the page."],
+      ["Did you ...... something with a friend? 🤝", "share", "Read the page."],
+      ["If you coloured all the 3 smiley faces, you deserve the Earth Hero ...... . 🏅", "Medal", "Read the page."],
+      ["Colour the smiley faces if you did the ...... . 🙂", "following", "Read the page."],
+      ["Discuss with your teacher: Why is it important to keep our home ...... clean? 🌍", "planet", "Read the page."],
+      ["Sharing with a ...... is a good action. 👫", "friend", "Yes."]
+    ],
+    facts: [
+      ["The page asks you to circle the smiley faces for the good actions.", true, "Read the page."],
+      ["The page asks: Did you save water today?", true, "Read the page."],
+      ["The page asks: Did you keep your school clean today?", true, "Read the page."],
+      ["The page asks: Did you share something with a friend?", true, "Read the page."],
+      ["If you coloured all 3 smiley faces you deserve the Earth Hero Medal.", true, "Read the page."],
+      ["The page asks you to colour the Earth Hero Medal.", true, "Read the page."],
+      ["The teacher asks: Why is it important to keep our home planet clean?", true, "Read the page."],
+      ["The page shows three rows of good actions to circle.", true, "Look at the page."],
+      ["The page asks: Did you waste water today?", false, "It asks: Did you save water today?"],
+      ["Saving water is a good action.", true, "Yes."],
+      ["Keeping your school clean is a good action.", true, "Yes."],
+      ["\"school\" starts with S.", true, "s-c-h-o-o-l."],
+      ["\"water\" starts with W.", true, "w-a-t-e-r."]
+    ],
+    sections: [
+      { icon: "🙂", h: "It's Practice Time! (page 75)", html: `<p><b>Circle the smiley faces for the good actions.</b></p><p><b>Color the smiley faces if you did the following:</b> Did you save water today? · Did you keep your school clean today? · Did you share something with a friend?</p><p>If you colored all the 3 smiley faces, you deserve the <b>Earth Hero Medal</b>. Color it!</p><p>Discuss with your teacher: <b>Why is it important to keep our home planet clean?</b></p>` }
+    ],
+    terms: [{ t: "save water", d: "do not waste water" }, { t: "medal", d: "a prize you wear" }, { t: "planet", d: "Earth is one" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u3story", title: "Term 2 Unit 3 Story: Yasmine and the Sky", names: UT2,
+    intro: "Listen to the story of Yasmine in class, and what she sees in the sky. ☀️",
+    letters: ["Y", "S", "A"],
+    vocab: [["teacher", "🧑‍🏫"], ["class", "🏫"], ["picture", "🖼️"], ["sky", "🌌"], ["sun", "☀️"], ["moon", "🌙"], ["stars", "⭐"], ["astronaut", "🧑‍🚀"], ["rocket", "🚀"], ["space", "🌌"]],
+    sentences: [
+      ["One morning in ...... , the teacher smiled. 🏫", "class", "The story says so."],
+      ["The teacher showed a ...... and asked what do you see in the sky. 🖼️", "picture", "The story says so."],
+      ["Yasmine looked and said, I see the ...... ! ☀️", "sun", "The story says so."],
+      ["At night, what do we see in the ...... ? 🌌", "sky", "The story says so."],
+      ["Yasmine answered, The ...... and the stars. 🌙", "moon", "The story says so."],
+      ["Do you know who goes to ...... ? 🚀", "space", "The story says so."],
+      ["An ...... goes into space on a rocket. 🧑‍🚀", "astronaut", "The story says so."],
+      ["The teacher clapped her hands: Wonderful, ...... ! 👧", "Yasmine", "The story says so."]
+    ],
+    facts: [
+      ["One morning in class, the teacher smiled and said Good morning, Yasmine!", true, "The story says so."],
+      ["The teacher showed a picture and asked what do you see in the sky.", true, "The story says so."],
+      ["Yasmine said, I see the sun!", true, "The story says so."],
+      ["The teacher asked: at night, what do we see in the sky?", true, "The story says so."],
+      ["Yasmine answered: the moon and the stars.", true, "The story says so."],
+      ["Yasmine said an astronaut goes into space on a rocket.", true, "The story says so."],
+      ["The teacher said: You know all about space.", true, "The story says so."],
+      ["Yasmine said she sees the moon in the morning sky.", false, "She said she sees the sun."],
+      ["An astronaut goes into space on a car.", false, "On a rocket."],
+      ["The teacher was angry with Yasmine.", false, "She smiled and clapped."],
+      ["\"sun\" starts with S.", true, "s-u-n."],
+      ["\"moon\" starts with M.", true, "m-o-o-n."],
+      ["\"Yasmine\" starts with Y.", true, "Y-a-s-m-i-n-e."]
+    ],
+    sections: [
+      { icon: "📖", h: "The story (page 76) — read it out loud", html: `<p>One morning in class, the teacher smiled and said, <b>"Good morning, Yasmine!"</b><br>The teacher showed a picture and asked, <b>"What do you see in the sky?"</b><br>Yasmine looked and said, <b>"I see the sun!"</b><br><b>"Very good,"</b> said the teacher. <b>"At night, what do we see in the sky?"</b><br>Yasmine answered, <b>"The moon and the stars."</b><br>The teacher nodded. <b>"Amazing! Do you know who goes to space?"</b><br>Yasmine said quickly, <b>"An astronaut goes into space on a rocket."</b><br>The teacher clapped her hands: <b>"Wonderful, Yasmine! You know all about space."</b></p>` },
+      { icon: "👂", h: "Listen and discuss", html: `<p>The page says: <b>Listen and discuss with your teacher and friends.</b></p>` }
+    ],
+    terms: [{ t: "astronaut", d: "travels in space" }, { t: "rocket", d: "it flies into space" }, { t: "nodded", d: "moved her head to say yes" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u3ask", title: "Term 2 Unit 3 Story Questions", names: UT2,
+    intro: "Think back to Yasmine's story. Put a tick or a cross. ✅",
+    letters: ["S", "M", "E"],
+    vocab: [["sun", "☀️"], ["moon", "🌙"], ["stars", "⭐"], ["sky", "🌌"], ["Earth", "🌍"], ["spaceships", "🚀"], ["garden", "🌱"], ["astronaut", "🧑‍🚀"], ["car", "🚗"], ["rocket", "🚀"]],
+    sentences: [
+      ["We can see the ...... and the moon in the sky. ☀️", "sun", "Read the page."],
+      ["We can see the sun and the ...... in the sky. 🌙", "moon", "Read the page."],
+      ["We live on ...... . 🌍", "Earth", "Read the page."],
+      ["The astronaut goes to space in a ...... . 🚀", "rocket", "The story says so."],
+      ["Yasmine sees the ...... in the sky. ☀️", "sun", "The story says so."],
+      ["At night we see the moon and the ...... . ⭐", "stars", "The story says so."],
+      ["Put a tick if it is right, and a cross if it is ...... . ❌", "wrong", "Read the page."],
+      ["The teacher showed a ...... of the sky. 🖼️", "picture", "The story says so."]
+    ],
+    facts: [
+      ["We can see the sun and the moon in the sky.", true, "The page says tick."],
+      ["We can see spaceships in the garden.", false, "The page says cross."],
+      ["We live on Earth.", true, "The page says tick."],
+      ["The astronaut goes to space in a car.", false, "The page says cross."],
+      ["The page asks you to put a tick or a cross.", true, "Read the page."],
+      ["Yasmine said she sees the sun.", true, "The story says so."],
+      ["At night we see the moon and the stars.", true, "The story says so."],
+      ["An astronaut goes into space on a rocket.", true, "The story says so."],
+      ["The moon is in the sky.", true, "Yes."],
+      ["Spaceships grow in a garden.", false, "No."],
+      ["\"sun\" starts with S.", true, "s-u-n."],
+      ["\"Earth\" starts with A.", false, "It starts with E."]
+    ],
+    sections: [
+      { icon: "✅", h: "Think back to the story (page 77)", html: `<p><b>Listen and put (✓) or (✗):</b></p><p>1- We can see the sun and the moon in the sky. ( )<br>2- We can see spaceships in the garden. ( )<br>3- We live on Earth. ( )<br>4- The astronaut goes to space in a car. ( )</p>` }
+    ],
+    terms: [{ t: "tick", d: "✓ means right" }, { t: "cross", d: "✗ means wrong" }, { t: "sky", d: "above our heads" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u3song", title: "Term 2 Unit 3 Song: Our Space Song", names: UT2,
+    intro: "Sing Our Space song and turn around like the planets as you sing. 🪐",
+    letters: ["S", "B", "P"],
+    vocab: [["sky", "🌌"], ["blue", "🔵"], ["sun", "☀️"], ["bright", "✨"], ["moon", "🌙"], ["stars", "⭐"], ["night", "🌃"], ["planets", "🪐"], ["astronauts", "🧑‍🚀"], ["rockets", "🚀"]],
+    sentences: [
+      ["The sky is ...... . 🔵", "blue", "The song says so."],
+      ["The sun is ...... . ✨", "bright", "The song says so."],
+      ["The moon and stars shine at ...... . 🌃", "night", "The song says so."],
+      ["Earth and ...... spin in space. 🪐", "planets", "The song says so."],
+      ["...... fly in rockets and a spaceship race! 🧑‍🚀", "Astronauts", "The song says so."],
+      ["The moon and ...... shine at night. ⭐", "stars", "The song says so."],
+      ["Earth and planets ...... in space. 🪐", "spin", "The song says so."],
+      ["Turn around like the ...... as you sing. 🪐", "planets", "Read the page."]
+    ],
+    facts: [
+      ["The song says: The sky is blue, the sun is bright.", true, "Read the song."],
+      ["The song says: The moon and stars shine at night.", true, "Read the song."],
+      ["The song says: Earth and planets spin in space.", true, "Read the song."],
+      ["The song says: Astronauts fly in rockets and a spaceship race!", true, "Read the song."],
+      ["The page says: turn around like the planets as you sing.", true, "Read the page."],
+      ["The song title is Our Space song.", true, "Read the page."],
+      ["The song says the sun is dark.", false, "It says the sun is bright."],
+      ["The song says the moon shines at night.", true, "Yes."],
+      ["The song says Earth spins in space.", true, "Yes."],
+      ["The song says astronauts fly in cars.", false, "In rockets."],
+      ["\"sky\" starts with S.", true, "s-k-y."],
+      ["\"blue\" starts with B.", true, "b-l-u-e."]
+    ],
+    sections: [
+      { icon: "🎵", h: "Our Space song (page 78) — the words", html: `<p><b>The sky is blue, the sun is bright,<br>The moon and stars shine at night.<br>Earth and planets spin in space,<br>Astronauts fly in rockets<br>and a spaceship race!</b></p><p>The page says: <b>Turn around like the planets as you sing.</b></p>` }
+    ],
+    terms: [{ t: "bright", d: "full of light" }, { t: "spin", d: "turn round and round" }, { t: "planet", d: "Earth, and the others in space" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u3rev", title: "Term 2 Unit 3 Review", names: UT2,
+    intro: "Unit 3 review: trace and match, circle what you see in the sky, count, and the letter Yy page. ✏️",
+    letters: ["Y", "E", "P"],
+    vocab: [["moon", "🌙"], ["sun", "☀️"], ["star", "⭐"], ["tree", "🌳"], ["cat", "🐱"], ["eggs", "🥚"], ["number", "🔢"], ["yo-yo", "🪀"], ["pencil", "✏️"], ["elephant", "🐘"]],
+    sentences: [
+      ["Circle what you can see in the sky: the ...... . 🌙", "moon", "Read the page."],
+      ["Circle what you can see in the sky: the ...... . ☀️", "sun", "Read the page."],
+      ["Circle what you can see in the sky: the ...... . ⭐", "star", "Read the page."],
+      ["Count and circle the correct ...... . 🔢", "number", "Read the page."],
+      ["Trace letter Yy, then circle the beginning ...... . ✏️", "letter", "Read the page."],
+      ["A ...... starts with the letter Y. 🪀", "yo-yo", "Read the page."],
+      ["...... start with the letter E. 🥚", "eggs", "Read the page."],
+      ["Trace, match, and ...... . 🖍️", "colour", "Read the page."]
+    ],
+    facts: [
+      ["The page asks you to trace, match, and colour.", true, "Read the page."],
+      ["The page asks you to circle what you can see in the sky.", true, "Read the page."],
+      ["The moon is something you can see in the sky.", true, "Yes."],
+      ["The sun is something you can see in the sky.", true, "Yes."],
+      ["A star is something you can see in the sky.", true, "Yes."],
+      ["A cat is something you can see in the sky.", false, "No."],
+      ["A tree is something you can see in the sky.", false, "No."],
+      ["The page asks you to count and circle the correct number.", true, "Read the page."],
+      ["The page asks you to trace the letters Pp, Ee, and Yy.", true, "Look at the page."],
+      ["A yo-yo starts with the letter Y.", true, "y-o-y-o."],
+      ["Eggs start with the letter E.", true, "e-g-g-s."],
+      ["\"moon\" starts with N.", false, "It starts with M."]
+    ],
+    sections: [
+      { icon: "🌙", h: "Unit 3 Review (page 79)", html: `<p><b>Trace, match, and color:</b> Pp · Ee · Yy, then match each letter to its picture.</p><p><b>Circle what you can see in the sky:</b> the moon · a cat · the sun · a tree · eggs · a star.</p><p><b>Count and circle the correct number:</b> 16 · 17 · 18.</p>` },
+      { icon: "🪀", h: "It's Practice Time! — letter Yy (page 72)", html: `<p>The page says: <b>Trace letter Yy in its upper and lowercase forms.</b> Then: <b>Look, say, then circle the beginning letter:</b> a yo-yo (p - y) · a yellow splat (e - y) · eggs (y - e).</p>` }
+    ],
+    terms: [{ t: "match", d: "put the two that go together" }, { t: "beginning letter", d: "the first letter of a word" }, { t: "count", d: "say the numbers in order" }]
+  });
+  // ===== KG2 English Term 2 – Unit 4: Summer Time! — activity pages, story, song, review (printed 96-105; PDF = printed + 4) =====
+  unitLesson({
+    id: "kg2-en-t2u4lesson3", title: "Term 2 Unit 4: Lesson 3 — Good Manners at the Beach", names: UT2,
+    intro: "Listen, repeat, and discuss: swim safely, play nicely, and take care of your things. 🏖️",
+    letters: ["S", "P", "T"],
+    vocab: [["swim", "🏊"], ["safely", "🛟"], ["sea", "🌊"], ["play", "🎈"], ["take turns", "🔄"], ["take care", "🎒"], ["things", "🎒"], ["beach", "🏖️"], ["enjoy", "😄"], ["learn", "📚"]],
+    sentences: [
+      ["Swim ...... in the sea. 🛟", "safely", "The page says so."],
+      ["Play nicely and take ...... . 🔄", "turns", "The page says so."],
+      ["Take ...... of your things. 🎒", "care", "The page says so."],
+      ["Play nicely, take your turn, that's the way we all can ...... ! 📚", "learn", "The chant says so."],
+      ["Keep your things safe, don't let them ...... . 🎒", "stray", "The chant says so."],
+      ["Swim with care and ...... the day! 🏖️", "enjoy", "The chant says so."],
+      ["Swim safely in the ...... . 🌊", "sea", "The page says so."],
+      ["Play ...... and take turns. 🎈", "nicely", "The page says so."]
+    ],
+    facts: [
+      ["The page says: Swim safely in the sea.", true, "Read the page."],
+      ["The page says: Play nicely and take turns.", true, "Read the page."],
+      ["The page says: Take care of your things.", true, "Read the page."],
+      ["The chant says: Play nicely, take your turn, that's the way we all can learn!", true, "Read the chant."],
+      ["The chant says: Keep your things safe, don't let them stray.", true, "Read the chant."],
+      ["The chant says: Swim with care and enjoy the day!", true, "Read the chant."],
+      ["The page says to swim alone with no care.", false, "It says swim safely."],
+      ["The page says to take care of your things.", true, "Yes."],
+      ["Taking turns is good manners.", true, "Yes."],
+      ["Swimming safely means taking care in the sea.", true, "Yes."],
+      ["\"swim\" starts with S.", true, "s-w-i-m."],
+      ["\"beach\" starts with B.", true, "b-e-a-c-h."]
+    ],
+    sections: [
+      { icon: "🏖️", h: "Lesson 3: Listen, Learn, and Sing! (page 100)", html: `<p><b>Swim safely in the sea.</b><br><b>Play nicely and take turns.</b><br><b>Take care of your things.</b></p><p>Chant: <b>"Play nicely, take your turn, That's the way we all can learn! Keep your things safe, Don't let them stray, Swim with care and enjoy the day!"</b></p>` }
+    ],
+    terms: [{ t: "safely", d: "with care, no danger" }, { t: "take turns", d: "wait and let others go" }, { t: "stray", d: "get lost or wander off" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u4practice", title: "Term 2 Unit 4: It's Practice Time!", names: UT2,
+    intro: "Circle the smiley faces for the good actions and earn the Good Manners Medal. 🏅",
+    letters: ["P", "T", "B"],
+    vocab: [["smiley face", "🙂"], ["good actions", "👍"], ["play nicely", "🎈"], ["take turns", "🔄"], ["take care", "🎒"], ["Good Manners Medal", "🏅"], ["beach", "🏖️"], ["colour", "🖍️"], ["things", "🎒"], ["circle", "⭕"]],
+    sentences: [
+      ["Circle the smiley faces for the good ...... . 👍", "actions", "Read the page."],
+      ["Did you play ...... ? 🎈", "nicely", "Read the page."],
+      ["Did you take ...... ? 🔄", "turns", "Read the page."],
+      ["Did you take care of your ...... ? 🎒", "things", "Read the page."],
+      ["You deserve the Good Manners ...... . 🏅", "Medal", "Read the page."],
+      ["Discuss with your teacher: What do you do at the ...... to show good manners? 🏖️", "beach", "Read the page."],
+      ["Colour the smiley faces if you did the ...... . 🖍️", "following", "Read the page."],
+      ["Taking ...... is good manners. 🔄", "turns", "Yes."]
+    ],
+    facts: [
+      ["The page asks you to circle the smiley faces for the good actions.", true, "Read the page."],
+      ["The page asks: Did you play nicely?", true, "Read the page."],
+      ["The page asks: Did you take turns?", true, "Read the page."],
+      ["The page asks: Did you take care of your things?", true, "Read the page."],
+      ["If you coloured all 3 smiley faces you deserve the Good Manners Medal.", true, "Read the page."],
+      ["The page asks you to colour the Good Manners Medal.", true, "Read the page."],
+      ["The teacher asks: What do you do at the beach to show good manners?", true, "Read the page."],
+      ["The page shows three rows of actions to circle.", true, "Look at the page."],
+      ["The page asks: Did you take your friend's things?", false, "It asks: Did you take care of your things?"],
+      ["Playing nicely is good manners.", true, "Yes."],
+      ["Taking turns is good manners.", true, "Yes."],
+      ["\"beach\" starts with B.", true, "b-e-a-c-h."],
+      ["\"turns\" starts with T.", true, "t-u-r-n-s."]
+    ],
+    sections: [
+      { icon: "🙂", h: "It's Practice Time! (page 101)", html: `<p><b>Circle the smiley faces for the good actions.</b></p><p><b>Color the smiley faces if you did the following:</b> Did you play nicely? · Did you take turns? · Did you take care of your things?</p><p>If you colored all the 3 smiley faces, you deserve the <b>Good Manners Medal</b>. Color it!</p><p>Discuss with your teacher: <b>What do you do at the beach to show good manners?</b></p>` }
+    ],
+    terms: [{ t: "good manners", d: "being kind and polite" }, { t: "medal", d: "a prize you wear" }, { t: "take care", d: "look after" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u4story", title: "Term 2 Unit 4 Story: Sara and Zein at the Beach", names: UT2,
+    intro: "Listen to the story of Sara and Zein's summer day at the beach. 🏖️",
+    letters: ["S", "Z", "B"],
+    vocab: [["summer", "☀️"], ["weather", "🌤️"], ["hot", "🔥"], ["beach", "🏖️"], ["sea", "🌊"], ["sand", "🏖️"], ["bucket", "🪣"], ["sandcastle", "🏰"], ["seashell", "🐚"], ["happy", "😊"]],
+    sentences: [
+      ["It was ...... and the weather was hot. ☀️", "summer", "The story says so."],
+      ["Sara and Zein were at the ...... . 🏖️", "beach", "The story says so."],
+      ["They were very ...... . 😊", "happy", "The story says so."],
+      ["Let's swim in the ...... , said Sara. 🌊", "sea", "The story says so."],
+      ["And we can play in the ...... , said Zein. 🏖️", "sand", "The story says so."],
+      ["Sara had a ...... . 🪣", "bucket", "The story says so."],
+      ["Let's build a big sand ...... ! 🏰", "sandcastle", "The story says so."],
+      ["Wow! Look, I found a ...... ! 🐚", "seashell", "The story says so."],
+      ["It's so much fun. I love ...... ! ☀️", "summer", "The story says so."]
+    ],
+    facts: [
+      ["It was summer and the weather was hot.", true, "The story says so."],
+      ["Sara and Zein were at the beach.", true, "The story says so."],
+      ["They were very happy.", true, "The story says so."],
+      ["Sara said: Let's swim in the sea.", true, "The story says so."],
+      ["Zein said: And we can play in the sand.", true, "The story says so."],
+      ["Sara had a bucket.", true, "The story says so."],
+      ["Zein found a seashell.", true, "The story says so."],
+      ["They put the seashell on their sandcastle.", true, "The story says so."],
+      ["They played and laughed.", true, "The story says so."],
+      ["It was winter and the weather was cold.", false, "It was summer and hot."],
+      ["Sara and Zein were at school.", false, "They were at the beach."],
+      ["\"summer\" starts with S.", true, "s-u-m-m-e-r."],
+      ["\"bucket\" starts with B.", true, "b-u-c-k-e-t."]
+    ],
+    sections: [
+      { icon: "📖", h: "The story (page 102) — read it out loud", html: `<p><b>It was summer and the weather was hot. Sara and Zein were at the beach. They were very happy.</b><br><b>"Let's swim in the sea,"</b> said Sara. <b>"Yes! And we can play in the sand,"</b> said Zein.<br>Sara had a bucket. <b>"Let's build a big sand castle!"</b> she said.<br><b>"Wow! Look, I found a seashell,"</b> said Zein. <b>"Nice! We can put the seashell on our sandcastle,"</b> said Sara.<br>They played and laughed. <b>"It's so much fun. I love summer!"</b> said Zein.</p><p>The page says: <b>Listen and talk about your summer vacation.</b></p>` }
+    ],
+    terms: [{ t: "bucket", d: "you carry water or sand in it" }, { t: "sandcastle", d: "a castle built from sand" }, { t: "seashell", d: "a shell from the sea" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u4song", title: "Term 2 Unit 4 Song: Summer Time Song", names: UT2,
+    intro: "Sing the Summer time song and act out the actions as you sing. 🎵",
+    letters: ["S", "B", "P"],
+    vocab: [["summer", "☀️"], ["hot", "🔥"], ["fun", "🎉"], ["play", "🎈"], ["pool", "🏊"], ["beach", "🏖️"], ["sea", "🌊"], ["sand", "🏖️"], ["bucket", "🪣"], ["seashell", "🐚"]],
+    sentences: [
+      ["It's Summer, It's ...... ! ☀️", "hot", "The song says so."],
+      ["Let's have ...... and play! 🎉", "fun", "The song says so."],
+      ["In the ...... or at the beach all day! 🏊", "pool", "The song says so."],
+      ["The sea is fun for ...... in. 🏊", "swimming", "The song says so."],
+      ["Get the ...... and let's begin! 🏖️", "sand", "The song says so."],
+      ["With a ...... , make a sandcastle great. 🪣", "bucket", "The song says so."],
+      ["Find a pretty ...... and celebrate! 🐚", "seashell", "The song says so."],
+      ["Act out the ...... as you sing. 🎭", "actions", "Read the page."]
+    ],
+    facts: [
+      ["The song says: It's Summer, It's hot!", true, "Read the song."],
+      ["The song says: Let's have fun and play!", true, "Read the song."],
+      ["The song says: In the pool or at the beach all day!", true, "Read the song."],
+      ["The song says: The sea is fun for swimming in.", true, "Read the song."],
+      ["The song says: Get the sand and let's begin!", true, "Read the song."],
+      ["The song says: With a bucket, make a sandcastle great.", true, "Read the song."],
+      ["The song says: Find a pretty seashell and celebrate!", true, "Read the song."],
+      ["The page says: act out the actions as you sing.", true, "Read the page."],
+      ["The song says it is cold in summer.", false, "It says it's hot."],
+      ["The song says the sea is fun for swimming in.", true, "Yes."],
+      ["The song says to make a sandcastle with a pencil.", false, "With a bucket."],
+      ["\"summer\" starts with S.", true, "s-u-m-m-e-r."]
+    ],
+    sections: [
+      { icon: "🎵", h: "Summer time song (page 103) — the words", html: `<p><b>It's Summer, It's hot!<br>Let's have fun and play!<br>In the pool or at the beach all day!<br>The sea is fun for swimming in.<br>Get the sand and let's begin!<br>With a bucket, make a sandcastle great,<br>Find a pretty seashell and celebrate!</b></p><p>The page says: <b>Act out the actions as you sing.</b></p>` }
+    ],
+    terms: [{ t: "pool", d: "water you swim in" }, { t: "celebrate", d: "be happy about something" }, { t: "sandcastle", d: "a castle built from sand" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u4rev", title: "Term 2 Unit 4 Review", names: UT2,
+    intro: "Unit 4 review: trace and match Zz, Vv, Qq, Xx, circle what you see on the beach, count, and the letter pages. ✏️",
+    letters: ["Z", "X", "Q"],
+    vocab: [["zebra", "🦓"], ["van", "🚐"], ["queen", "👸"], ["x-ray", "🩻"], ["shell", "🐚"], ["sandcastle", "🏰"], ["bucket", "🪣"], ["box", "📦"], ["six", "6️⃣"], ["zoo", "🦁"]],
+    sentences: [
+      ["Trace, then match with the picture: Zz is for ...... . 🦓", "zebra", "Read the page."],
+      ["Trace, then match with the picture: Vv is for ...... . 🚐", "van", "Read the page."],
+      ["Trace, then match with the picture: Qq is for ...... . 👸", "queen", "Read the page."],
+      ["Trace, then match with the picture: Xx is for ...... . 🩻", "x-ray", "Read the page."],
+      ["Circle what you can see on the beach: the ...... . 🐚", "shell", "Read the page."],
+      ["Circle what you can see on the beach: the ...... . 🏰", "sandcastle", "Read the page."],
+      ["Circle the correct beginning letter: zebra starts with ...... . 🦓", "z", "z-e-b-r-a."],
+      ["Circle the correct beginning letter: pencil starts with ...... . ✏️", "p", "p-e-n-c-i-l."],
+      ["Circle the correct beginning letter: queen starts with ...... . 👸", "q", "q-u-e-e-n."],
+      ["Circle the common letter sound: box, six, x-ray all end with ...... . 📦", "x", "box, six, x-ray."]
+    ],
+    facts: [
+      ["The page asks you to trace, then match with the picture.", true, "Read the page."],
+      ["The page asks you to circle what you can see on the beach.", true, "Read the page."],
+      ["You can see a shell on the beach.", true, "Yes."],
+      ["You can see a sandcastle on the beach.", true, "Yes."],
+      ["You can see a bucket on the beach.", true, "Yes."],
+      ["You can see a bed on the beach.", false, "No."],
+      ["You can see a lion on the beach.", false, "No."],
+      ["The page asks you to count and match.", true, "Read the page."],
+      ["The page shows the numbers 20 and 19 to match.", true, "Look at the page."],
+      ["The review asks you to circle the correct beginning letter.", true, "Read page 105."],
+      ["Zebra starts with z.", true, "z-e-b-r-a."],
+      ["Elephant starts with e.", true, "e-l-e-p-h-a-n-t."],
+      ["Van starts with f.", false, "It starts with v."]
+    ],
+    sections: [
+      { icon: "🦓", h: "Unit 4 Review (page 104)", html: `<p><b>Trace, then match with the picture:</b> Zz · Vv · Qq · Xx.</p><p><b>Circle what you can see on the beach:</b> a shell · a sandcastle · a bed · a zebra · a lion · a bucket.</p><p><b>Count and match:</b> 20 · 19.</p>` },
+      { icon: "✏️", h: "Review (page 105)", html: `<p><b>Circle the correct beginning letter:</b> yellow splat (y - n) · zebra (t - z) · pencil (p - i) · spoon (t - s) · queen (v - q) · elephant (e - x) · van (v - a).</p>` },
+      { icon: "🔤", h: "It's Practice Time! — letters Zz and Xx (pages 97-98)", html: `<p>The page says: <b>Trace letter Zz in its upper and lowercase forms.</b> Then: <b>Listen, look at the picture, then put a (✓) if it matches, or a (✗) if it doesn't:</b> box · x-ray · zebra · zoo.</p><p>Page 98: <b>Trace letter Xx in its upper and lowercase forms.</b> Then: <b>Circle the common letter sound for each group:</b> (z - x) with zebra, zoo, x-ray · (z - x) with x-ray, box, six.</p>` }
+    ],
+    terms: [{ t: "beginning letter", d: "the first letter of a word" }, { t: "match", d: "put the two that go together" }, { t: "x-ray", d: "a photo of the bones inside" }]
+  });
+
+  // ===== KG2 English Term 2 – Unit 1: Let's Eat! — Lesson 3, Practice Time, Numbers are Fun (printed 16-17, 22-23; PDF = printed + 4) =====
+  unitLesson({
+    id: "kg2-en-t2u1lesson3", title: "Term 2 Unit 1: Lesson 3 — Table Manners", names: UT2,
+    intro: "Listen, repeat, and discuss: wash your hands, say please and thank you, and don't waste food. 🍽️",
+    letters: ["W", "S", "E"],
+    vocab: [["wash", "🧼"], ["hands", "🙌"], ["eating", "🍽️"], ["please", "🙏"], ["thank you", "🙏"], ["slowly", "🐢"], ["waste", "🗑️"], ["food", "🍎"], ["seat", "🪑"], ["manners", "😊"]],
+    sentences: [
+      ["Wash your ...... before and after eating. 🙌", "hands", "The page says so."],
+      ["Say please and ...... , too. 🙏", "thank you", "The page says so."],
+      ["Eat ...... and don't waste food. 🐢", "slowly", "The page says so."],
+      ["Don't ...... food, just take a few. 🗑️", "waste", "The chant says so."],
+      ["Wash your hands before you ...... . 🍽️", "eat", "The chant says so."],
+      ["Eat slowly, take your ...... . 🪑", "seat", "The chant says so."],
+      ["Say please and thank you ...... ! 🙏", "too", "The chant says so."],
+      ["We wash our ...... with soap and water. 🧼", "hands", "Yes."]
+    ],
+    facts: [
+      ["The page says: Wash your hands before and after eating.", true, "Read the page."],
+      ["The page says: Say please and thank you, too.", true, "Read the page."],
+      ["The page says: Eat slowly and don't waste food.", true, "Read the page."],
+      ["The chant says: Wash your hands before you eat.", true, "Read the chant."],
+      ["The chant says: Eat slowly, take your seat.", true, "Read the chant."],
+      ["The chant says: Don't waste food, just take a few.", true, "Read the chant."],
+      ["The chant says: Say please and thank you too!", true, "Read the chant."],
+      ["The page says to eat fast and waste food.", false, "It says eat slowly and don't waste food."],
+      ["The page says to say please and thank you.", true, "Yes."],
+      ["Washing your hands before eating is good manners.", true, "Yes."],
+      ["\"wash\" starts with W.", true, "w-a-s-h."],
+      ["\"food\" starts with F.", true, "f-o-o-d."]
+    ],
+    sections: [
+      { icon: "🍽️", h: "Lesson 3: Listen, Learn, and Sing (page 22)", html: `<p><b>1 Wash your hands before and after eating.</b><br><b>2 Say "please" and "thank you", too.</b><br><b>3 Eat slowly and don't waste food.</b></p><p>Chant: <b>"Wash your hands before you eat, Eat slowly, take your seat. Don't waste food, just take a few, Say please and thank you too!"</b></p><p>The page says: <b>Listen, repeat, and discuss with your teacher and peers.</b></p>` }
+    ],
+    terms: [{ t: "manners", d: "the polite way to act" }, { t: "waste", d: "throw away for nothing" }, { t: "slowly", d: "not fast" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u1practice", title: "Term 2 Unit 1: It's Practice Time!", names: UT2,
+    intro: "Circle the smiley faces for the good actions and earn the Table Manners Star. ⭐",
+    letters: ["W", "T", "F"],
+    vocab: [["smiley face", "🙂"], ["good actions", "👍"], ["wash hands", "🧼"], ["thank you", "🙏"], ["cooked", "🍳"], ["finish", "🍽️"], ["Table Manners Star", "⭐"], ["colour", "🖍️"], ["circle", "⭕"], ["before eating", "🍽️"]],
+    sentences: [
+      ["Circle the smiley faces for the good ...... . 👍", "actions", "Read the page."],
+      ["Did you wash your hands ...... eating? 🧼", "before", "Read the page."],
+      ["Did you say thank you to the one who ...... the food? 🍳", "cooked", "Read the page."],
+      ["Did you ...... your food? 🍽️", "finish", "Read the page."],
+      ["If you coloured all 3 smiley faces, you deserve the Table Manners ...... . ⭐", "Star", "Read the page."],
+      ["...... the smiley faces if you did the following. 🖍️", "Colour", "Read the page."],
+      ["...... the smiley faces for the good actions. ⭕", "Circle", "Read the page."],
+      ["Saying thank you is good ...... . 😊", "manners", "Yes."]
+    ],
+    facts: [
+      ["The page asks you to circle the smiley faces for the good actions.", true, "Read the page."],
+      ["The page asks: Did you wash your hands before eating?", true, "Read the page."],
+      ["The page asks: Did you say thank you to the one who cooked the food?", true, "Read the page."],
+      ["The page asks: Did you finish your food?", true, "Read the page."],
+      ["If you coloured all 3 smiley faces you deserve the Table Manners Star.", true, "Read the page."],
+      ["The page asks you to colour the Table Manners Star.", true, "Read the page."],
+      ["The page shows three rows of actions to circle.", true, "Look at the page."],
+      ["The page asks: Did you throw your food away?", false, "It asks: Did you finish your food?"],
+      ["Washing your hands before eating is a good action.", true, "Yes."],
+      ["Saying thank you to the cook is a good action.", true, "Yes."],
+      ["\"cooked\" starts with C.", true, "c-o-o-k-e-d."],
+      ["\"star\" starts with S.", true, "s-t-a-r."]
+    ],
+    sections: [
+      { icon: "🙂", h: "It's Practice Time! (page 23)", html: `<p><b>Circle the smiley faces for the good actions.</b></p><p><b>Color the smiley faces if you did the following:</b> Did you wash your hands before eating? · Did you say "thank you" to the one who cooked the food? · Did you finish your food?</p><p>If you colored all 3 smiley faces, you deserve the <b>Table Manners Star</b>. Color it!</p>` }
+    ],
+    terms: [{ t: "Table Manners Star", d: "the page's prize" }, { t: "finish", d: "eat it all" }, { t: "cooked", d: "made the food hot and ready" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2u1numbers", title: "Term 2 Unit 1: Numbers are Fun!", names: UT2,
+    intro: "Count and match, colour only 12 carrots, and circle 11 cucumbers. 🔢",
+    letters: ["C", "T", "N"],
+    vocab: [["count", "🔢"], ["match", "🔗"], ["teeth", "🦷"], ["apples", "🍎"], ["carrots", "🥕"], ["cucumbers", "🥒"], ["twelve", "12"], ["eleven", "11"], ["colour", "🖍️"], ["circle", "⭕"]],
+    sentences: [
+      ["...... and match the teeth and the apples. 🔢", "Count", "Read the page."],
+      ["There are 12 ...... . 🦷", "teeth", "Count them: 12."],
+      ["There are 11 ...... . 🍎", "apples", "Count them: 11."],
+      ["Colour only 12 ...... . 🥕", "carrots", "Read the page."],
+      ["Circle 11 ...... . 🥒", "cucumbers", "Read the page."],
+      ["...... only 12 carrots. 🖍️", "Colour", "Read the page."],
+      ["...... 11 cucumbers. ⭕", "Circle", "Read the page."],
+      ["The number after 11 is ...... . 🔢", "12", "11, then 12."]
+    ],
+    facts: [
+      ["The page says: count and match.", true, "Read the page."],
+      ["The page shows 12 teeth.", true, "Count them."],
+      ["The page shows 11 apples.", true, "Count them."],
+      ["The page asks you to colour only 12 carrots.", true, "Read the page."],
+      ["The page asks you to circle 11 cucumbers.", true, "Read the page."],
+      ["The page asks you to colour 12 carrots, not 11.", true, "It says only 12."],
+      ["The page asks you to circle 12 cucumbers.", false, "It says circle 11 cucumbers."],
+      ["The page shows 12 apples.", false, "It shows 11 apples."],
+      ["12 is more than 11.", true, "Yes."],
+      ["There are 11 carrots on the page.", false, "The page asks for 12 carrots."],
+      ["\"carrots\" starts with C.", true, "c-a-r-r-o-t-s."],
+      ["\"twelve\" starts with T.", true, "t-w-e-l-v-e."]
+    ],
+    sections: [
+      { icon: "🔢", h: "Numbers are Fun! (page 16)", html: `<p><b>Count and match:</b> teeth → 12 · apples → 11.</p>` },
+      { icon: "🥕", h: "It's Practice Time! (page 17)", html: `<p><b>Color only 12 carrots:</b> · <b>Circle 11 cucumbers:</b></p>` }
+    ],
+    terms: [{ t: "twelve", d: "12" }, { t: "eleven", d: "11" }, { t: "match", d: "join the two that go together" }]
+  });
 
 })();

@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ad";
+window.BUILD = "20261222ae";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -507,13 +507,33 @@ const LESSONS = {
     { id: "kg2-en-u4", file: "kg2-en.js", unit: "Unit 4: My Busy Day!", title: "Unit 4: My Busy Day!" },
     { id: "kg2-en-review", file: "kg2-en.js", unit: "Review", title: "Review: Units 1 to 4" },
     { id: "kg2-en-t2u1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1: Let's Eat!" },
+    { id: "kg2-en-t2u1lesson3", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Lesson 3: Table Manners" },
+    { id: "kg2-en-t2u1practice", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1: It's Practice Time!" },
+    { id: "kg2-en-t2u1numbers", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1: Numbers are Fun!" },
     { id: "kg2-en-t2story1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Story: Hesham and Amina" },
     { id: "kg2-en-t2ask1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Story Questions" },
     { id: "kg2-en-t2song1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Song: Food Song" },
     { id: "kg2-en-t2rev1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Review" },
     { id: "kg2-en-t2u2", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2: Jobs Around Us" },
+    { id: "kg2-en-t2u2lesson3", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2 Lesson 3: Respect All Jobs" },
+    { id: "kg2-en-t2u2practice", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2: It's Practice Time!" },
+    { id: "kg2-en-t2u2story", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2 Story: Nader and Iman's Dream Jobs" },
+    { id: "kg2-en-t2u2ask", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2 Story Questions" },
+    { id: "kg2-en-t2u2song", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2 Song: Who Helps Us?" },
+    { id: "kg2-en-t2u2rev", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2 Review" },
     { id: "kg2-en-t2u3", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3: The Sky Above!" },
+    { id: "kg2-en-t2u3lesson3", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3 Lesson 3: Keep Our Earth Clean" },
+    { id: "kg2-en-t2u3practice", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3: It's Practice Time!" },
+    { id: "kg2-en-t2u3story", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3 Story: Yasmine and the Sky" },
+    { id: "kg2-en-t2u3ask", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3 Story Questions" },
+    { id: "kg2-en-t2u3song", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3 Song: Our Space Song" },
+    { id: "kg2-en-t2u3rev", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3 Review" },
     { id: "kg2-en-t2u4", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Unit 4: Summer Time!" },
+    { id: "kg2-en-t2u4lesson3", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Unit 4 Lesson 3: Good Manners at the Beach" },
+    { id: "kg2-en-t2u4practice", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Unit 4: It's Practice Time!" },
+    { id: "kg2-en-t2u4story", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Unit 4 Story: Sara and Zein at the Beach" },
+    { id: "kg2-en-t2u4song", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Unit 4 Song: Summer Time Song" },
+    { id: "kg2-en-t2u4rev", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Unit 4 Review" },
     { id: "kg2-en-t2review", file: "kg2-en.js", unit: "Term 2: Review", title: "Review: Units 1 to 4" },
     { id: "kg2-en-r1", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 1 Review" },
     { id: "kg2-en-r2", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 2 Review" },
