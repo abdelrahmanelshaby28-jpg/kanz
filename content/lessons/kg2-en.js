@@ -351,10 +351,10 @@
       ["Yesterday means the day before today.", true, "Yes."]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Oo, Bb, Ff, Ee", html: "<p><b>Oo</b> — orange, ox<br><b>Bb</b> — ball, bag, book<br><b>Ff</b> — father, fish, foot<br><b>Ee</b> — eyes, ears, egg</p>" },
+      { icon: "🔤", h: "Letters in this unit: Ff, Ll", html: "<p><b>Ff</b> — flag, flower, <b>Farida</b><br><b>Ll</b> — lamp, leaf, leg</p>" },
       { icon: "📅", h: "Days of the week", html: "<p style='font-size:1.15em'>Saturday · Sunday · Monday · Tuesday · Wednesday · Thursday · Friday</p>" },
       { icon: "💬", h: "Say it", html: "<p>What day is it?<br>Today is <b>Sunday</b>.<br>Tomorrow is <b>Monday</b>.<br>I go to the park on <b>Friday</b>.</p>" },
-      { icon: "🔤", h: "Letters O, B, F, L", html: "<p><b>O o</b> — orange 🍊, owl 🦉, octopus 🐙<br><b>B b</b> — ball ⚽, banana 🍌, bear 🐻<br><b>F f</b> — fish 🐟, frog 🐸, flower 🌸<br><b>L l</b> — lion 🦁, lemon 🍋, leaf 🍃</p>" }
+      { icon: "🔤", h: "Letters F, L", html: "<p><b>F f</b> — flag 🚩, flower 🌸, <b>Farida</b> 👧<br><b>L l</b> — lamp 💡, leaf 🍃, leg 🦵</p>" }
     ],
     terms: [{ t: "today", d: "this day now" }, { t: "tomorrow", d: "the day after today" }, { t: "yesterday", d: "the day before today" }]
   });
@@ -388,10 +388,10 @@
       ["We eat healthy food.", true, "Good for us."]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Ww, Rr, Cc, Uu", html: "<p><b>Ww</b> — window, water, watch<br><b>Rr</b> — run, red, rabbit<br><b>Cc</b> — cat, car, cup<br><b>Uu</b> — umbrella, up</p>" },
+      { icon: "🔤", h: "Letters in this unit: Rr, Uu", html: "<p><b>Rr</b> — rice, rabbit, ruler<br><b>Uu</b> — under, umbrella</p>" },
       { icon: "🌅", h: "My day", html: "<p>🌅 morning · ☀️ noon · 🌙 night<br>🥣 breakfast · 🍱 lunch · 🍽️ dinner</p>" },
       { icon: "💬", h: "Say it", html: "<p>I <b>get up</b> in the morning.<br>I <b>go to school</b>.<br>I <b>have breakfast</b>.<br>I <b>go to bed</b> at night.</p>" },
-      { icon: "🔤", h: "Letters W, C, R, U", html: "<p><b>W w</b> — watch ⌚, whale 🐋, wolf 🐺<br><b>C c</b> — cat 🐱, car 🚗, cake 🎂<br><b>R r</b> — rabbit 🐰, rose 🌹, rain 🌧️<br><b>U u</b> — umbrella ☂️, unicorn 🦄, up ⬆️</p>" }
+      { icon: "🔤", h: "Letters R, U", html: "<p><b>R r</b> — rice 🍚, rabbit 🐰, ruler 📏<br><b>U u</b> — under ⬇️, umbrella ☂️</p>" }
     ],
     terms: [{ t: "breakfast", d: "the first meal of the day" }, { t: "noon", d: "the middle of the day" }, { t: "healthy", d: "good for your body" }]
   });
@@ -1656,6 +1656,229 @@
       { icon: "✏️", h: "It's Practice Time! — count then circle the number (page 45) and point, count, and match (page 95)", html: "<p>Count then circle the number: <b>4</b> t-shirts (2/4) · <b>5</b> caps (5/1) · <b>3</b> shorts (4/3).</p><p>Colour only <b>3</b> mugs. Colour only <b>4</b> mugs. (page 46)</p><p>Point, count, and match: <b>9</b> camels · <b>10</b> glasses of water.</p><p>Point, count, then trace <b>9</b> (nine suns) and <b>10</b> (ten watches), then follow the arrows and make the numbers. (page 94)</p>" }
     ],
     terms: [{ t: "count", d: "say the numbers one by one" }, { t: "match", d: "join the number to the pictures" }, { t: "circle", d: "draw a ring around it" }]
+  });
+
+
+  unitLesson({
+    id: "kg2-en-u2story", title: "Let's Learn With a Story! (Unit 2: Mazen and Dina)", names: UFM,
+    intro: "Listen, count, and act out with a friend: Mazen and Dina buy clothes. 👕",
+    letters: ["M", "D", "S"],
+    vocab: [["T-shirt", "👕"], ["dress", "👗"], ["shorts", "🩳"], ["skirt", "👚"], ["caps", "🧢"], ["buy", "🛍️"], ["clothes", "👚👕"], ["shop", "🏬"], ["pairs", "2️⃣"], ["count", "🔢"]],
+    sentences: [
+      ["Hi Mazen, I like your red ...... . 👕", "T-shirt", "Dina speaks first."],
+      ["Thank you, Dina! I like your ...... . 👗", "dress", "Mazen answers."],
+      ["Let's ...... clothes! 🛍️", "buy", "Picture 2."],
+      ["I want 4 pairs of ...... . 🩳", "shorts", "Mazen says this."],
+      ["I want 3 ...... . 👚", "skirts", "Dina says this."],
+      ["Let's get 5 ...... too! 🧢", "caps", "Mazen says this."],
+      ["Yes! Let's ...... ! 1,2,3,4,5! 🔢", "count", "Picture 4."],
+      ["Yay! ...... is fun! 🛍️", "Shopping", "Mazen says this."],
+      ["Mazen likes Dina's ...... . 👗", "dress", "Picture 1."],
+      ["Dina likes Mazen's red ...... . 👕", "T-shirt", "Picture 1."]
+    ],
+    facts: [
+      ["Dina says: I like your red T-shirt.", true, "Picture 1."],
+      ["Mazen says: I like your dress.", true, "Picture 1."],
+      ["Mazen wants 4 pairs of shorts.", true, "Picture 2."],
+      ["Dina wants 3 skirts.", true, "Picture 3."],
+      ["Mazen wants 5 caps.", true, "Picture 3."],
+      ["They count 1, 2, 3, 4, 5.", true, "Picture 4."],
+      ["Mazen says: Shopping is fun!", true, "Picture 4."],
+      ["The page says: listen, count, and act out with a friend.", true, "Read the page."],
+      ["They are in a clothes shop.", true, "Look at the pictures."],
+      ["Dina wants 5 skirts.", false, "She wants 3 skirts."],
+      ["Mazen wants 3 caps.", false, "He wants 5 caps."],
+      ["Mazen's T-shirt is red.", true, "Picture 1."]
+    ],
+    sections: [
+      { icon: "🛍️", h: "Let's Learn With a Story! — listen, count, and act out with a friend (page 53)", html: "<p>1 — Dina: <b>Hi Mazen, I like your red T-shirt.</b> / Mazen: <b>Thank you, Dina! I like your dress.</b><br>2 — Dina: <b>Let's buy clothes!</b> / Mazen: <b>I want 4 pairs of shorts.</b><br>3 — Dina: <b>I want 3 skirts.</b> / Mazen: <b>Let's get 5 caps too!</b><br>4 — Dina: <b>Yes! Let's count! 1,2,3,4,5!</b> / Mazen: <b>Yay! Shopping is fun!</b></p>" }
+    ],
+    terms: [{ t: "pairs", d: "two of the same thing" }, { t: "buy", d: "pay money and take it home" }, { t: "count", d: "say the numbers in order" }]
+  });
+  unitLesson({
+    id: "kg2-en-manners2", title: "Lesson 3: Listen, Learn, and Sing! (My Belongings)", names: UFM,
+    intro: "Take care of your belongings. Be clean and tidy. Celebrate differences. 🧺",
+    letters: ["C", "T", "B"],
+    vocab: [["belongings", "🎒"], ["clean", "🧼"], ["tidy", "🧺"], ["different", "🧒🧒"], ["same", "🟰"], ["kind", "💛"], ["happy", "😊"], ["socks", "🧦"], ["shoes", "👟"], ["pants", "👖"]],
+    sentences: [
+      ["Take care of your ...... . 🎒", "belongings", "The book says so."],
+      ["Be clean and ...... . 🧺", "tidy", "The book says so."],
+      ["Celebrate ...... . 🧒🧒", "differences", "The book says so."],
+      ["It's okay to wear ...... things. 👕👖", "different", "The book says so."],
+      ["I wear socks and ...... today. 👟", "shoes", "The song says so."],
+      ["You wear ...... when we play. 👖", "pants", "The song says so."],
+      ["We are ...... , that's okay. 🧒🧒", "different", "The song says so."],
+      ["Kind and ...... every day. 😊", "happy", "The song says so."],
+      ["Do we all wear the ...... clothes? 🟰", "same", "The teacher asks this."],
+      ["Draw a picture of yourself wearing your favorite ...... . 👗", "clothes", "The page asks this."]
+    ],
+    facts: [
+      ["Take care of your belongings.", true, "The book says so."],
+      ["Be clean and tidy.", true, "The book says so."],
+      ["Celebrate differences.", true, "The book says so."],
+      ["The book says: It's okay to wear different things.", true, "Read the page."],
+      ["The song says: We are different, that's okay.", true, "Read the song."],
+      ["The song says: Kind and happy every day.", true, "Read the song."],
+      ["The page says: Draw a picture of yourself wearing your favorite clothes.", true, "Read the page."],
+      ["The page says: Now, you deserve a medal!", true, "Read the page."],
+      ["The teacher asks: Do we all wear the same clothes?", true, "Read the page."],
+      ["The page says: Circle the smiley face for the good actions.", true, "Read the page."],
+      ["Leaving your clothes on the floor is tidy.", false, "That is messy."],
+      ["Everyone must wear the same clothes.", false, "The book says differences are okay."]
+    ],
+    sections: [
+      { icon: "🧺", h: "Lesson 3: Listen, Learn, and Sing! — listen, repeat, and discuss (page 51)", html: "<p><b>Take care of your belongings.</b><br><b>Be clean and tidy.</b><br><b>Celebrate differences. \"It's okay to wear different things.\"</b></p><p>Song: <b>I wear socks and shoes today, You wear pants when we play. We are different, that's okay, Kind and happy every day.</b></p>" },
+      { icon: "😊", h: "It's Practice Time! (page 52)", html: "<p>Circle the smiley face for the good actions.</p><p><b>Draw a picture of yourself wearing your favorite clothes, then color it.</b></p><p>Now, you deserve a medal!</p><p>Discuss with your teacher: <b>Do we all wear the same clothes?</b></p>" }
+    ],
+    terms: [{ t: "belongings", d: "the things that are yours" }, { t: "tidy", d: "everything in its place" }, { t: "differences", d: "the ways we are not the same" }]
+  });
+  unitLesson({
+    id: "kg2-en-u3story", title: "Let's Learn With a Story! (Unit 3: Farida and Bassem)", names: UFM,
+    intro: "Listen and act out the dialog with a friend: Farida and Bassem count the days of the week. 📅",
+    letters: ["F", "B", "D"],
+    vocab: [["Farida", "👧"], ["Bassem", "👦"], ["day", "📅"], ["Monday", "1️⃣"], ["Sunday", "☀️"], ["Tuesday", "2️⃣"], ["yesterday", "⬅️"], ["tomorrow", "➡️"], ["week", "📆"], ["calendar", "🗓️"]],
+    sentences: [
+      ["Hi, ...... ! What day is it? 👦", "Bassem", "Farida speaks first."],
+      ["Today is ...... ! 📅", "Monday", "Bassem answers."],
+      ["Oh! ...... was Sunday? ☀️", "Yesterday", "Farida asks."],
+      ["Yes! ...... is Tuesday. ➡️", "Tomorrow", "Bassem answers."],
+      ["Let's ...... the days! 🔢", "count", "Bassem says this."],
+      ["Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, ...... ! 📆", "Saturday", "Farida counts the days."],
+      ["There are ...... days in the week. 📆", "7", "Bassem says this."],
+      ["We did ...... ! 🎉", "it", "Bassem says this."],
+      ["The children look at a ...... . 🗓️", "calendar", "Look at the picture."],
+      ["Farida's friend is ...... . 👦", "Bassem", "Read the dialog."]
+    ],
+    facts: [
+      ["Farida says: Hi, Bassem! What day is it?", true, "Read the dialog."],
+      ["Bassem says: Today is Monday!", true, "Read the dialog."],
+      ["Yesterday was Sunday.", true, "Bassem says: Yes!"],
+      ["Tomorrow is Tuesday.", true, "Bassem says so."],
+      ["They count the days together.", true, "Read the dialog."],
+      ["There are 7 days in the week.", true, "Bassem says so."],
+      ["Bassem says: We did it!", true, "Read the dialog."],
+      ["The page says: listen and act out the dialog with a friend.", true, "Read the page."],
+      ["The days are Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.", true, "Farida counts them."],
+      ["There are 5 days in the week.", false, "There are 7."],
+      ["Yesterday was Monday.", false, "Yesterday was Sunday."],
+      ["Today is Tuesday.", false, "Today is Monday."]
+    ],
+    sections: [
+      { icon: "📅", h: "Let's Learn With a Story! — listen and act out the dialog with a friend (page 79)", html: "<p>Farida: <b>Hi, Bassem! What day is it?</b><br>Bassem: <b>Today is Monday!</b><br>Farida: <b>Oh! Yesterday was Sunday?</b><br>Bassem: <b>Yes! Tomorrow is Tuesday.</b><br>Bassem: <b>Let's count the days!</b><br>Farida: <b>Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday!</b><br>Bassem: <b>There are 7 days in the week. We did it!</b></p>" }
+    ],
+    terms: [{ t: "yesterday", d: "the day before today" }, { t: "tomorrow", d: "the day after today" }, { t: "week", d: "seven days" }]
+  });
+  unitLesson({
+    id: "kg2-en-manners3", title: "Lesson 3: Listen, Learn, and Sing! (Be Responsible)", names: UFM,
+    intro: "Be responsible. Each day has a job. Use time wisely. Follow your weekly routine. ⏰",
+    letters: ["R", "T", "J"],
+    vocab: [["responsible", "✅"], ["job", "🧹"], ["time", "⏰"], ["wisely", "🧠"], ["routine", "📋"], ["weekly", "📆"], ["homework", "📚"], ["school", "🏫"], ["early", "🌅"], ["on time", "⏰"]],
+    sentences: [
+      ["Be ...... . Each day has a job. ✅", "responsible", "The book says so."],
+      ["Each day has a ...... . 🧹", "job", "The book says so."],
+      ["Use time ...... . ⏰", "wisely", "The book says so."],
+      ["Follow your weekly ...... . 📋", "routine", "The book says so."],
+      ["Sunday's ...... , I learn and write. 🏫", "school", "The song says so."],
+      ["Friday's fun, I play just ...... ! 🎈", "right", "The song says so."],
+      ["Every day, I know what to ...... . ✅", "do", "The song says so."],
+      ["I use my time and follow ...... . 📋", "through", "The song says so."],
+      ["Did you go to school on ...... ? ⏰", "time", "The page asks this."],
+      ["Did you do your ...... before playing? 📚", "homework", "The page asks this."]
+    ],
+    facts: [
+      ["Be responsible. Each day has a job.", true, "The book says so."],
+      ["Use time wisely.", true, "The book says so."],
+      ["Follow your weekly routine.", true, "The book says so."],
+      ["The song says: Sunday's school, I learn and write.", true, "Read the song."],
+      ["The song says: Friday's fun, I play just right!", true, "Read the song."],
+      ["The song says: I use my time and follow through.", true, "Read the song."],
+      ["The page asks: Did you go to school on time?", true, "Read the page."],
+      ["The page asks: Did you do your homework before playing?", true, "Read the page."],
+      ["The page asks: Did you do what you need to do today?", true, "Read the page."],
+      ["If you coloured all 3 smiley faces, you deserve the Daily Task Hero Medal.", true, "Read the page."],
+      ["The teacher asks: Why is it important to know what to do every day?", true, "Read the page."],
+      ["Playing first and never doing homework is using time wisely.", false, "That is not wise."],
+      ["A weekly routine means the same plan every week.", true, "Yes."]
+    ],
+    sections: [
+      { icon: "⏰", h: "Lesson 3: Listen, Learn, and Sing! (page 77)", html: "<p><b>Be responsible. Each day has a job.</b><br><b>Use time wisely.</b><br><b>Follow your weekly routine.</b></p><p>Song: <b>Sunday's school, I learn and write, Friday's fun, I play just right! Every day, I know what to do, I use my time and follow through.</b></p>" },
+      { icon: "😊", h: "It's Practice Time! (page 78)", html: "<p>Circle the smiley face for the good actions.</p><p>Colour the smiley faces if you did the following: <b>Did you go to school on time? · Did you do your homework before playing? · Did you do what you need to do today?</b></p><p>If you coloured all 3 smiley faces, you deserve the <b>Daily Task Hero Medal</b>, colour it.</p><p>Discuss with your teacher: <b>Why is it important to know what to do every day?</b></p>" }
+    ],
+    terms: [{ t: "responsible", d: "you do your own jobs" }, { t: "routine", d: "the things you do every day in order" }, { t: "wisely", d: "in a good way" }]
+  });
+  unitLesson({
+    id: "kg2-en-u4story", title: "Let's Learn With a Story! (Unit 4: Gamila and Omneya)", names: UFM,
+    intro: "Listen and talk about your daily routine: Gamila and Omneya meet before school. 🌅",
+    letters: ["G", "O", "R"],
+    vocab: [["routine", "📋"], ["get up", "🌅"], ["breakfast", "🥣"], ["lunch", "🥗"], ["dinner", "🍽️"], ["noon", "🕛"], ["night", "🌙"], ["bed", "🛏️"], ["morning", "☀️"], ["school", "🏫"]],
+    sentences: [
+      ["Good ...... , Omneya! 🌅", "morning", "Gamila speaks first."],
+      ["Good morning, ...... ! 👧", "Gamila", "Omneya answers."],
+      ["Tell me about your daily ...... . 📋", "routine", "Gamila asks."],
+      ["I get up in the ...... . 🌅", "morning", "Omneya answers."],
+      ["Me too! I have ...... . 🥣", "breakfast", "Gamila says this."],
+      ["Then, I go to ...... . 🏫", "school", "Omneya says this."],
+      ["I go to school ...... ! 🏫", "too", "Gamila says this."],
+      ["At ...... , I have lunch. 🕛", "noon", "Omneya says this."],
+      ["At ...... , I have dinner. 🌙", "night", "Gamila says this."],
+      ["After dinner, I go to ...... . 🛏️", "bed", "Gamila says this."]
+    ],
+    facts: [
+      ["Gamila says: Good morning, Omneya!", true, "Read the dialog."],
+      ["Omneya says: Good morning, Gamila!", true, "Read the dialog."],
+      ["Gamila asks: Tell me about your daily routine.", true, "Read the dialog."],
+      ["Omneya gets up in the morning.", true, "Read the dialog."],
+      ["Gamila has breakfast.", true, "Read the dialog."],
+      ["Omneya goes to school.", true, "Read the dialog."],
+      ["Omneya has lunch at noon.", true, "Read the dialog."],
+      ["Gamila has dinner at night.", true, "Read the dialog."],
+      ["Gamila goes to bed after dinner.", true, "Read the dialog."],
+      ["The page says: listen and talk about your daily routine.", true, "Read the page."],
+      ["Omneya has lunch at night.", false, "She has lunch at noon."],
+      ["Gamila goes to school in the evening.", false, "She goes to school in the morning."]
+    ],
+    sections: [
+      { icon: "🌅", h: "Let's Learn With a Story! — listen and talk about your daily routine (page 103)", html: "<p>Gamila: <b>Good morning, Omneya!</b><br>Omneya: <b>Good morning, Gamila!</b><br>Gamila: <b>Tell me about your daily routine.</b><br>Omneya: <b>I get up in the morning.</b><br>Gamila: <b>Me too! I have breakfast.</b><br>Omneya: <b>Then, I go to school.</b><br>Gamila: <b>I go to school too!</b><br>Omneya: <b>At noon, I have lunch.</b><br>Gamila: <b>At night, I have dinner.</b><br>Omneya: <b>What do you do after dinner?</b><br>Gamila: <b>I go to bed.</b></p>" }
+    ],
+    terms: [{ t: "routine", d: "what you do every day" }, { t: "noon", d: "the middle of the day" }, { t: "get up", d: "leave your bed in the morning" }]
+  });
+  unitLesson({
+    id: "kg2-en-manners4", title: "Lesson 3: Listen, Learn, and Sing! (Hygiene and Healthy Food)", names: UFM,
+    intro: "Take care of your personal hygiene. Be neat. Eat healthy food. 🪥",
+    letters: ["H", "N", "F"],
+    vocab: [["hygiene", "🧼"], ["neat", "🧺"], ["healthy", "🥗"], ["food", "🍽️"], ["teeth", "🦷"], ["brush", "🪥"], ["room", "🛏️"], ["clean", "🧹"], ["early", "🌅"], ["choose", "👉"]],
+    sentences: [
+      ["Take care of your personal ...... . 🧼", "hygiene", "The book says so."],
+      ["Be ...... . 🧺", "neat", "The book says so."],
+      ["Eat ...... food. 🥗", "healthy", "The book says so."],
+      ["I wake up ...... , I'm on the go. 🌅", "early", "The song says so."],
+      ["...... my teeth, then clean my room so! 🪥", "brush", "The song says so."],
+      ["Healthy food is what I ...... . 🥗", "choose", "The song says so."],
+      ["Routine Champion, I never ...... . 🏆", "lose", "The song says so."],
+      ["Did you brush your ...... ? 🦷", "teeth", "The page asks this."],
+      ["Did you eat ...... ? 🥗", "healthy", "The page asks this."],
+      ["Did you ...... your room? 🧹", "clean", "The page asks this."]
+    ],
+    facts: [
+      ["Take care of your personal hygiene.", true, "The book says so."],
+      ["Be neat.", true, "The book says so."],
+      ["Eat healthy food.", true, "The book says so."],
+      ["The song says: I wake up early, I'm on the go.", true, "Read the song."],
+      ["The song says: brush my teeth, then clean my room so!", true, "Read the song."],
+      ["The song says: Healthy food is what I choose.", true, "Read the song."],
+      ["The song says: Routine Champion, I never lose.", true, "Read the song."],
+      ["The page asks: Did you brush your teeth?", true, "Read the page."],
+      ["The page asks: Did you eat healthy?", true, "Read the page."],
+      ["The page asks: Did you clean your room?", true, "Read the page."],
+      ["If you coloured all 3 smiley faces, you deserve the Routine Champion Medal.", true, "Read the page."],
+      ["The teacher asks: Why is it important to know what to do each day?", true, "Read the page."],
+      ["Sweets and crisps are the healthy food the page shows.", false, "The page shows fruit, vegetables and fish."]
+    ],
+    sections: [
+      { icon: "🪥", h: "Lesson 3: Listen, Learn, and Sing! (page 101)", html: "<p><b>Take care of your personal hygiene.</b><br><b>Be neat.</b><br><b>Eat healthy food.</b></p><p>Song: <b>I wake up early, I'm on the go, brush my teeth, then clean my room so! Healthy food is what I choose, Routine Champion, I never lose.</b></p>" },
+      { icon: "😊", h: "It's Practice Time! (page 102)", html: "<p>Circle the smiley face for the good actions.</p><p>Colour the smiley faces if you did the following: <b>Did you brush your teeth? · Did you eat healthy? · Did you clean your room?</b></p><p>If you coloured all 3 smiley faces, you deserve the <b>Routine Champion Medal</b>, colour it.</p><p>Discuss with your teacher: <b>Why is it important to know what to do each day?</b></p>" }
+    ],
+    terms: [{ t: "hygiene", d: "keeping your body clean" }, { t: "neat", d: "clean and in order" }, { t: "healthy", d: "good for your body" }]
   });
 
 })();
