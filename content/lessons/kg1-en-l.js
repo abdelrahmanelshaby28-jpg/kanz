@@ -9,24 +9,24 @@
   const W = {
     A: [["apple", "🍎"], ["ant", "🐜"], ["airplane", "✈️"], ["alligator", "🐊"]],
     B: [["ball", "⚽"], ["banana", "🍌"], ["bear", "🐻"], ["bee", "🐝"]],
-    C: [["cat", "🐱"], ["car", "🚗"], ["cake", "🎂"], ["cow", "🐄"]],
-    D: [["dog", "🐶"], ["duck", "🦆"], ["door", "🚪"], ["drum", "🥁"]],
+    C: [["cap", "🧢"], ["cloud", "☁️"], ["cat", "🐱"], ["car", "🚗"], ["cake", "🎂"], ["cow", "🐄"]],
+    D: [["desk", "🪑"], ["dress", "👗"], ["dog", "🐶"], ["duck", "🦆"], ["door", "🚪"], ["drum", "🥁"]],
     E: [["egg", "🥚"], ["elephant", "🐘"], ["eye", "👁️"], ["envelope", "✉️"]],
     F: [["fish", "🐟"], ["frog", "🐸"], ["flower", "🌸"], ["fork", "🍴"]],
     G: [["goat", "🐐"], ["grapes", "🍇"], ["gift", "🎁"], ["girl", "👧"]],
     H: [["hat", "🎩"], ["horse", "🐎"], ["house", "🏠"], ["heart", "❤️"]],
     I: [["ice cream", "🍦"], ["ice", "🧊"], ["island", "🏝️"], ["insect", "🐞"]],
     J: [["juice", "🧃"], ["jeans", "👖"], ["jacket", "🧥"], ["joystick", "🕹️"]],
-    K: [["key", "🔑"], ["king", "🤴"], ["koala", "🐨"], ["kangaroo", "🦘"]],
+    K: [["kiwi", "🥝"], ["kick", "🦵"], ["kite", "🪁"], ["key", "🔑"], ["king", "🤴"], ["koala", "🐨"], ["kangaroo", "🦘"]],
     L: [["lion", "🦁"], ["lemon", "🍋"], ["leaf", "🍃"], ["lollipop", "🍭"]],
-    M: [["monkey", "🐒"], ["moon", "🌙"], ["milk", "🥛"], ["mouse", "🐭"]],
-    N: [["nose", "👃"], ["nut", "🥜"], ["notebook", "📓"], ["night", "🌃"]],
+    M: [["mom", "👩"], ["man", "👨"], ["mud", "🟤"], ["monkey", "🐒"], ["moon", "🌙"], ["milk", "🥛"], ["mouse", "🐭"]],
+    N: [["nest", "🪹"], ["nose", "👃"], ["nut", "🥜"], ["notebook", "📓"], ["night", "🌃"]],
     O: [["orange", "🍊"], ["owl", "🦉"], ["octopus", "🐙"], ["ox", "🐂"]],
-    P: [["pen", "🖊️"], ["pig", "🐷"], ["pizza", "🍕"], ["pear", "🍐"]],
+    P: [["pants", "👖"], ["pen", "🖊️"], ["pig", "🐷"], ["pizza", "🍕"], ["pear", "🍐"]],
     Q: [["queen", "👸"], ["question", "❓"], ["quiet", "🤫"]],
     R: [["rabbit", "🐰"], ["rose", "🌹"], ["rain", "🌧️"], ["robot", "🤖"]],
-    S: [["sun", "☀️"], ["snake", "🐍"], ["star", "⭐"], ["sock", "🧦"]],
-    T: [["tree", "🌳"], ["tiger", "🐯"], ["train", "🚆"], ["tomato", "🍅"]],
+    S: [["school", "🏫"], ["sun", "☀️"], ["snake", "🐍"], ["star", "⭐"], ["sock", "🧦"]],
+    T: [["toys", "🧸"], ["turtle", "🐢"], ["tree", "🌳"], ["tiger", "🐯"], ["train", "🚆"], ["tomato", "🍅"]],
     U: [["umbrella", "☂️"], ["unicorn", "🦄"], ["up", "⬆️"]],
     V: [["van", "🚐"], ["violin", "🎻"], ["volcano", "🌋"], ["vase", "🏺"]],
     W: [["watch", "⌚"], ["whale", "🐋"], ["watermelon", "🍉"], ["wolf", "🐺"]],
@@ -52,7 +52,7 @@
       return [
         C(`Which is the small letter of ${x}?`, [lo, ...lows], `${x} ${lo}`),
         C(`Which is the capital letter of ${lo}?`, [x, ...lettersBut(x, ls)], `${lo} ${x}`),
-        C(`Find the letter ${x}:`, [x, ...lettersBut(x, ls)], ""),
+        C(`Find the letter ${x}:`, [x, ...lettersBut(x, ls)], `This is the letter ${x}.`),
         T(`${x} and ${lo} are the same letter.`, true, `${x} ${lo}`),
         T(`${x} and ${lows[0]} are the same letter.`, false, `The small letter of ${x} is ${lo}.`)
       ];
@@ -60,6 +60,10 @@
     ["First sound", (x, ls) => W[x].map(w => w[2]
       ? C(`Which letter is at the end of "${w[0]}" ${w[1]}?`, [x.toLowerCase(), ...lettersBut(x, ls).map(c => c.toLowerCase())], `${w[0]} ends with ${x.toLowerCase()}.`)
       : C(`What is the first letter of "${w[0]}" ${w[1]}?`, [x, ...lettersBut(x, ls)], `${w[0]} starts with ${x}.`))],
+    ["Where is the letter?", (x, ls) => W[x].filter(w => w[0].includes(x.toLowerCase())).map(w => {
+      const lo = x.toLowerCase(), i = w[0].indexOf(lo), pos = i === 0 ? "first" : (i === w[0].length - 1 ? "last" : "middle");
+      return C(`Where is the letter ${lo} in "${w[0]}" ${w[1]}?`, [pos, ...["first", "middle", "last", "not in the word"].filter(o => o !== pos)], `In "${w[0]}" the letter ${lo} is ${pos}.`);
+    })],
     ["Find the picture", (x, ls) => {
       const st = [`Which one starts with ${x}?`, `Find a word that begins with ${x}:`, `Which picture begins with the letter ${x}?`, `Choose the word that starts with ${x.toLowerCase()}:`];
       return W[x].filter(w => !w[2]).map((w, i) => C(st[i], [wd(w), ...shuf(wordsNot(x)).slice(0, 3).map(wd)], `${w[0]} starts with ${x}.`))
@@ -83,8 +87,9 @@
     ["Which is different?", (x) => {
       const own = W[x].filter(w => !w[2]);
       if (own.length < 3) return [];
-      return [C(`Which word does NOT start with ${x}?`, [wd(shuf(wordsNot(x))[0]), ...shuf(own).slice(0, 3).map(wd)], ""),
-              C(`Three pictures start with ${x}. Which one does not?`, [wd(shuf(wordsNot(x))[0]), ...shuf(own).slice(0, 3).map(wd)], "")];
+      const odd = shuf(wordsNot(x))[0];
+      return [C(`Which word does NOT start with ${x}?`, [wd(odd), ...shuf(own).slice(0, 3).map(wd)], `"${odd[0]}" does not start with ${x}.`),
+              C(`Three pictures start with ${x}. Which one does not?`, [wd(odd), ...shuf(own).slice(0, 3).map(wd)], `"${odd[0]}" does not start with ${x}.`)];
     }]
   ];
 

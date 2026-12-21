@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222f";
+window.BUILD = "20261222g";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -347,11 +347,11 @@ const LESSONS = {
     { id: "kg1-en-2", file: "kg1-en.js", unit: "Unit 2: I Can Find it at School!", title: "My classroom" },
     { id: "kg1-en-9", file: "kg1-en-b.js", unit: "Unit 3: My Body, My Care!", title: "My Body, My Care!" },
     { id: "kg1-en-10", file: "kg1-en-b.js", unit: "Unit 4: My Family Picnic!", title: "My Family Picnic!" },
-    { id: "kg1-en-4", file: "kg1-en.js", unit: "Unit 4: My Family Picnic!", title: "Food I like" },
+    { id: "kg1-en-4", file: "kg1-en.js", unit: "Extra practice (Unit 4 words)", title: "Food words — extra practice (Unit 4)" },
     { id: "kg1-en-11", file: "kg1-en-b.js", unit: "Colours: red, blue, yellow, green, orange", title: "Colours: red, blue, yellow, green, orange" },
     { id: "kg1-en-12", file: "kg1-en-b.js", unit: "Review units 1–4", title: "Review units 1–4" },
-    { id: "kg1-en-7", file: "kg1-en-l.js", unit: "Letters (Tt – Mm)", title: "Letters A, C, D, E, H, I, K" },
-    { id: "kg1-en-8", file: "kg1-en-l.js", unit: "Letters (Tt – Mm)", title: "Letters L, M, N, P, R, S, T, U" },
+    { id: "kg1-en-7", file: "kg1-en-l.js", unit: "Letters and phonics", title: "Letters A, C, D, E, H, I, K" },
+    { id: "kg1-en-8", file: "kg1-en-l.js", unit: "Letters and phonics", title: "Letters L, M, N, P, R, S, T, U" },
     // الترم الثاني (English KG1 Term 2، 96 صفحة): In My Home! / Let's Move Around! / Meet the Birds Around Us! / Under the Sea! + Review
     { id: "kg1-en-13", file: "kg1-en-u2.js", unit: "Term 2 – Unit 1: In My Home!", title: "Unit 1: In My Home!" },
     { id: "kg1-en-14", file: "kg1-en-u2.js", unit: "Term 2 – Unit 2: Let's Move Around!", title: "Unit 2: Let's Move Around!" },
