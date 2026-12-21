@@ -8,8 +8,8 @@
   const AB = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
   const W = {
     A: [["alligator", "🐊"], ["apricot", "🍑"], ["Amina", "👧"]],
-    B: [["ball", "⚽"], ["banana", "🍌"], ["bear", "🐻"], ["bee", "🐝"]],
-    C: [["cat", "🐱"], ["car", "🚗"], ["cake", "🎂"], ["cow", "🐄"]],
+    B: [["Bassem", "👦"], ["bag", "🎒"], ["bus", "🚌"]],
+    C: [["camel", "🐪"], ["cat", "🐱"], ["color", "🎨"]],
     D: [["Dina", "👧"], ["dress", "👗"], ["donkey", "🫏"]],
     E: [["egg", "🥚"], ["elephant", "🐘"], ["elbow", "💪"]],
     F: [["flag", "🚩"], ["flower", "🌸"], ["Farida", "👧"]],
@@ -21,7 +21,7 @@
     L: [["lamp", "💡"], ["leaf", "🍃"], ["leg", "🦵"]],
     M: [["Mazen", "👦"], ["mug", "☕"], ["mommy", "👩"]],
     N: [["nail", "🔨"], ["nuts", "🥜"], ["Nader", "👦"]],
-    O: [["orange", "🍊"], ["owl", "🦉"], ["octopus", "🐙"], ["ox", "🐂"]],
+    O: [["Omneya", "👧"], ["orange", "🍊"], ["on", "⬆️"]],
     P: [["popcorn", "🍿"], ["pencil", "✏️"], ["puzzle", "🧩"]],
     Q: [["queen", "👸"], ["quiet", "🤫"]],
     R: [["rice", "🍚"], ["rabbit", "🐰"], ["ruler", "📏"]],
@@ -29,7 +29,7 @@
     T: [["tooth", "🦷"], ["truck", "🚚"], ["Tarek", "👦"]],
     U: [["under", "⬇️"], ["umbrella", "☂️"]],
     V: [["vegetables", "🥕"], ["van", "🚐"], ["vase", "🏺"]],
-    W: [["watch", "⌚"], ["whale", "🐋"], ["watermelon", "🍉"], ["wolf", "🐺"]],
+    W: [["wolf", "🐺"], ["water", "💧"], ["watch", "⌚"]],
     X: [["x-ray", "🩻"], ["box", "📦", "end"], ["six", "6️⃣", "end"]],
     Y: [["yellow", "💛"], ["yo-yo", "🪀"], ["Yasmine", "👧"]],
     Z: [["zebra", "🦓"], ["zipper", "🤐"], ["zoo", "🦁"]]
@@ -327,7 +327,7 @@
   unitLesson({
     id: "kg2-en-u3", title: "Unit 3: My Week!", names: ["Words", "Sentences", "True or false?", "Days of the week", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Big challenge"],
     intro: "Let's learn the days of the week and new words, with the letters O, B, F and L. 📅",
-    letters: ["F", "L"], days: true,
+    letters: ["O", "B", "F", "L"], days: true,
     vocab: [["bag", "🎒"], ["bus", "🚌"], ["bed", "🛏️"], ["flag", "🚩"], ["flower", "🌸"], ["lamp", "💡"], ["leaf", "🍃"], ["leg", "🦵"]],
     sentences: [
       ["What ...... is it today?", "day", "What day is it?"],
@@ -354,7 +354,7 @@
       ["Yesterday means the day before today.", true, "Yes."]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Ff, Ll (from the book, page 72)", html: "<p><b>Ff</b> — flag, flower, <b>Farida</b><br><b>Ll</b> — lamp, leaf, leg</p>" },
+      { icon: "🔤", h: "Letters in this unit: Oo, Bb, Ff, Ll (from the book, pages 64 and 72)", html: "<p><b>Oo</b> — <b>Omneya</b>, orange, on<br><b>Bb</b> — <b>Bassem</b>, bag, bus<br><b>Ff</b> — flag, flower, <b>Farida</b><br><b>Ll</b> — lamp, leaf, leg</p>" },
       { icon: "📅", h: "Days of the week", html: "<p style='font-size:1.15em'>Saturday · Sunday · Monday · Tuesday · Wednesday · Thursday · Friday</p>" },
       { icon: "💬", h: "Say it", html: "<p>What day is it?<br>Today is <b>Sunday</b>.<br>Tomorrow is <b>Monday</b>.<br>I go to the park on <b>Friday</b>.</p>" }
     ],
@@ -363,7 +363,7 @@
   unitLesson({
     id: "kg2-en-u4", title: "Unit 4: My Busy Day!", names: UN,
     intro: "Let's talk about our day: morning, noon and night, with the letters W, C, R and U. 🌅",
-    letters: ["R", "U"],
+    letters: ["W", "C", "R", "U"],
     vocab: [["morning", "🌅"], ["noon", "☀️"], ["night", "🌙"], ["breakfast", "🥣"], ["lunch", "🍱"], ["dinner", "🍽️"], ["watch", "⌚"], ["rice", "🍚"], ["rabbit", "🐰"], ["umbrella", "☂️"]],
     sentences: [
       ["I get up in the ...... . 🌅", "morning", "I get up in the morning."],
@@ -390,7 +390,7 @@
       ["We eat healthy food.", true, "Good for us."]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Rr, Uu (from the book, page 96)", html: "<p><b>Rr</b> — rice, rabbit, ruler<br><b>Uu</b> — under, umbrella</p>" },
+      { icon: "🔤", h: "Letters in this unit: Ww, Cc, Rr, Uu (from the book, pages 88 and 96)", html: "<p><b>Ww</b> — wolf, water, watch<br><b>Cc</b> — camel, cat, color<br><b>Rr</b> — rice, rabbit, ruler<br><b>Uu</b> — under, umbrella</p>" },
       { icon: "🌅", h: "My day", html: "<p>🌅 morning · ☀️ noon · 🌙 night<br>🥣 breakfast · 🍱 lunch · 🍽️ dinner</p>" },
       { icon: "💬", h: "Say it", html: "<p>I <b>get up</b> in the morning.<br>I <b>go to school</b>.<br>I <b>have breakfast</b>.<br>I <b>go to bed</b> at night.</p>" }
     ],
