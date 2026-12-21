@@ -1142,4 +1142,151 @@
     terms: [{ t: "thumbs up", d: "yes, that is right" }, { t: "thumbs down", d: "no, that is not right" }, { t: "body part", d: "head, foot, hand…" }]
   });
 
+
+  // ===== KG2 English Term 2 – Unit 1: story, story questions, song, unit review (printed 24-27; PDF = printed + 4) =====
+  const UT2 = ["Words", "Sentences", "True or false?", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Mixed practice", "Big challenge"];
+  unitLesson({
+    id: "kg2-en-t2story1", title: "Term 2 Unit 1 Story: Hesham and Amina", names: UT2,
+    intro: "Listen and talk about your favorite food. Read about Hesham and Amina. 🍌",
+    letters: ["H", "A", "F"],
+    vocab: [["fruits", "🍎"], ["banana", "🍌"], ["orange", "🍊"], ["vegetables", "🥕"], ["cucumber", "🥒"], ["carrot", "🥕"], ["healthy", "💪"], ["strong", "💪"], ["park", "🌳"], ["favorite", "⭐"]],
+    sentences: [
+      ["Hesham and Amina are ...... .", "friends", "They are friends."],
+      ["They sit in the ...... and talk about food. 🌳", "park", "They sit in the park."],
+      ["Amina likes ...... . She eats bananas every day. 🍎", "fruits", "Amina likes fruits."],
+      ["Hesham likes oranges the ...... . ⭐", "most", "He likes oranges the most."],
+      ["Hesham also likes ...... . 🥕", "vegetables", "He likes vegetables too."],
+      ["His favorite vegetables are cucumbers and ...... . 🥕", "carrots", "Cucumbers and carrots."],
+      ["Fruits and vegetables are ...... . 💪", "healthy", "They are healthy."],
+      ["Healthy food makes us ...... . 💪", "strong", "It makes us strong."]
+    ],
+    facts: [
+      ["Hesham and Amina are friends.", true, "The story says so."],
+      ["They sit in the park and talk about food.", true, "The story says so."],
+      ["Amina eats bananas every day.", true, "The story says so."],
+      ["Hesham likes oranges the most.", true, "The story says so."],
+      ["Hesham likes vegetables.", true, "The story says so."],
+      ["Hesham's favorite vegetables are cucumbers and carrots.", true, "The story says so."],
+      ["Fruits and vegetables are healthy.", true, "They make us strong."],
+      ["Hesham does not like fruits.", false, "He likes fruits too."],
+      ["Amina likes meat the most.", false, "Amina likes fruits."],
+      ["Cucumbers and carrots are fruits.", false, "They are vegetables."],
+      ["\"banana\" starts with B.", true, "b-a-n-a-n-a."],
+      ["\"healthy\" starts with H.", true, "h-e-a-l-t-h-y."]
+    ],
+    sections: [
+      { icon: "📖", h: "The story — read it out loud", html: "<p><b>Hesham and Amina are friends.</b><br>One day, they sit in the park and talk about food.<br>Amina likes fruits. She eats bananas every day.<br>Hesham likes fruits, too. He likes oranges the most.<br>Hesham also likes vegetables. His favorite ones are cucumbers and carrots.<br>The two friends agree: fruits and vegetables are healthy as they make us strong.</p>" },
+      { icon: "👂", h: "Listen and talk", html: "<p>The page says: <b>Listen and talk about your favorite food.</b></p>" }
+    ],
+    terms: [{ t: "fruits", d: "banana, orange, apple" }, { t: "vegetables", d: "carrot, cucumber" }, { t: "healthy", d: "good for your body" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2ask1", title: "Term 2 Unit 1 Story Questions", names: UT2,
+    intro: "Think back to the story of Hesham and Amina. Put a tick or a cross. ✅",
+    letters: ["A", "H", "C"],
+    vocab: [["fruits", "🍎"], ["oranges", "🍊"], ["bananas", "🍌"], ["cucumbers", "🥒"], ["carrots", "🥕"], ["vegetables", "🥗"], ["healthy", "💪"], ["tick", "✅"], ["cross", "❌"]],
+    sentences: [
+      ["Amina likes ...... . 🍎", "fruits", "Amina likes fruits."],
+      ["Hesham likes ...... the most. 🍊", "oranges", "He likes oranges the most."],
+      ["Amina eats ...... every day. 🍌", "bananas", "She eats bananas every day."],
+      ["Cucumbers and carrots are ...... . 🥗", "vegetables", "They are vegetables."],
+      ["Fruits and vegetables are ...... . 💪", "healthy", "They make us strong."],
+      ["Hesham likes fruits, ...... .", "too", "Hesham likes fruits, too."],
+      ["Amina and Hesham are ...... .", "friends", "They are friends."],
+      ["A ...... means yes, it is right. ✅", "tick", "A tick is ✓."]
+    ],
+    facts: [
+      ["Amina likes fruits.", true, "Tick it."],
+      ["Hesham doesn't like oranges.", false, "He likes oranges the most."],
+      ["Cucumbers and carrots are fruits.", false, "They are vegetables."],
+      ["Fruits and vegetables are healthy.", true, "Tick it."],
+      ["Hesham likes vegetables.", true, "The story says so."],
+      ["Amina eats bananas every day.", true, "The story says so."],
+      ["Amina does not like fruits.", false, "She likes fruits."],
+      ["Hesham likes oranges the most.", true, "The story says so."],
+      ["Carrots are vegetables.", true, "Yes."],
+      ["Bananas are vegetables.", false, "Bananas are fruits."],
+      ["\"oranges\" starts with O.", true, "o-r-a-n-g-e-s."],
+      ["\"cucumber\" starts with C.", true, "c-u-c-u-m-b-e-r."]
+    ],
+    sections: [
+      { icon: "1️⃣", h: "1- Amina likes fruits.", html: "<p>( ✅ )</p>" },
+      { icon: "2️⃣", h: "2- Hesham doesn't like oranges.", html: "<p>( ❌ ) — he likes oranges the most.</p>" },
+      { icon: "3️⃣", h: "3- Cucumbers and carrots are fruits.", html: "<p>( ❌ ) — they are vegetables.</p>" },
+      { icon: "4️⃣", h: "4- Fruits and vegetables are healthy.", html: "<p>( ✅ )</p>" }
+    ],
+    terms: [{ t: "tick", d: "✓ means yes" }, { t: "cross", d: "✗ means no" }, { t: "story", d: "what we read and listen to" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2song1", title: "Term 2 Unit 1 Song: Food Song", names: UT2,
+    intro: "Sing the Food Song. When you hear a food word, clap your hands! 🎵",
+    letters: ["B", "C", "H"],
+    vocab: [["banana", "🍌"], ["orange", "🍊"], ["carrot", "🥕"], ["cucumber", "🥒"], ["chicken", "🍗"], ["meat", "🥩"], ["sweet", "🍯"], ["strong", "💪"], ["healthy", "🥗"], ["clap", "👏"]],
+    sentences: [
+      ["Banana, orange — fruits are ...... ! 🍌", "sweet", "Fruits are sweet."],
+      ["Carrot, cucumber — vegetables I ...... ! 🥕", "eat", "Vegetables I eat."],
+      ["Chicken and meat — make me ...... ! 💪", "strong", "Chicken and meat make me strong."],
+      ["Healthy food all day ...... ! 🥗", "long", "Healthy food all day long."],
+      ["When you hear a food word, ...... your hands. 👏", "clap", "Clap your hands."],
+      ["...... and orange are fruits. 🍌", "Banana", "Banana and orange."],
+      ["Chicken and ...... make me strong. 🥩", "meat", "Chicken and meat."],
+      ["Carrot and ...... are vegetables. 🥒", "cucumber", "Carrot and cucumber."]
+    ],
+    facts: [
+      ["The song says fruits are sweet.", true, "The first line."],
+      ["The song says carrot and cucumber are vegetables I eat.", true, "The second line."],
+      ["The song says chicken and meat make me strong.", true, "The third line."],
+      ["The song says healthy food all day long.", true, "The last line."],
+      ["The page says: when you hear a food word, clap your hands.", true, "Read the page."],
+      ["Banana is a fruit.", true, "Yes."],
+      ["Cucumber is a fruit.", false, "It is a vegetable."],
+      ["Chicken is in the song.", true, "Line three."],
+      ["The song says fruits are salty.", false, "It says sweet."],
+      ["\"banana\" starts with B.", true, "b-a-n-a-n-a."],
+      ["\"carrot\" starts with C.", true, "c-a-r-r-o-t."],
+      ["\"meat\" starts with M.", true, "m-e-a-t."]
+    ],
+    sections: [
+      { icon: "🎵", h: "Food Song — the words", html: "<p>\"Banana, orange — fruits are sweet!<br>Carrot, cucumber — vegetables I eat!<br>Chicken and meat — Make me strong!<br>Healthy food all day long!\"</p>" },
+      { icon: "👏", h: "Sing and clap", html: "<p>The page says: <b>When you hear a food word, clap your hands.</b></p>" }
+    ],
+    terms: [{ t: "sweet", d: "like sugar" }, { t: "strong", d: "with a lot of power" }, { t: "clap", d: "hit your hands together" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2rev1", title: "Term 2 Unit 1 Review", names: UT2,
+    intro: "Unit 1 review: circle the correct letter and trace, match the food to the right plate, and count. ✏️",
+    letters: ["A", "T", "H"],
+    vocab: [["tooth", "🦷"], ["teeth", "🦷"], ["apricot", "🍑"], ["hippo", "🦛"], ["fruits", "🍎"], ["vegetables", "🥗"], ["cucumber", "🥒"], ["orange", "🍊"], ["star", "⭐"], ["circle", "⭕"]],
+    sentences: [
+      ["The tooth starts with ...... . 🦷", "T", "T-t-tooth."],
+      ["The apricot starts with ...... . 🍑", "A", "A-a-apricot."],
+      ["The hippo starts with ...... . 🦛", "H", "H-h-hippo."],
+      ["Cucumbers go on the ...... plate. 🥒", "vegetables", "Cucumbers are vegetables."],
+      ["The orange goes on the ...... plate. 🍊", "fruits", "An orange is a fruit."],
+      ["There are ...... stars. ⭐", "eleven", "Count them: 11."],
+      ["There are ...... circles. ⭕", "twelve", "Count them: 12."],
+      ["We circle the correct ...... , then trace it. ✏️", "letter", "Read the page."]
+    ],
+    facts: [
+      ["The tooth starts with T.", true, "t-o-o-t-h."],
+      ["The apricot starts with A.", true, "a-p-r-i-c-o-t."],
+      ["The hippo starts with H.", true, "h-i-p-p-o."],
+      ["Cucumbers are vegetables.", true, "Vegetables plate."],
+      ["An orange is a fruit.", true, "Fruits plate."],
+      ["The page has eleven stars.", true, "Count them: 11."],
+      ["The page has twelve circles.", true, "Count them: 12."],
+      ["The tooth starts with H.", false, "It starts with T."],
+      ["The hippo starts with A.", false, "It starts with H."],
+      ["Twelve is more than eleven.", true, "12 > 11."],
+      ["\"tooth\" starts with T.", true, "t-o-o-t-h."],
+      ["\"apricot\" starts with A.", true, "a-p-r-i-c-o-t."]
+    ],
+    sections: [
+      { icon: "✏️", h: "Circle the correct letter, then trace", html: "<p>tooth → <b>Tt</b> ( Aa – Tt )<br>apricot → <b>Aa</b> ( Hh – Aa )<br>hippo → <b>Hh</b> ( Hh – Tt )</p>" },
+      { icon: "🍽️", h: "Match the food to the right plate", html: "<p>cucumbers → <b>vegetables</b><br>orange → <b>fruits</b></p>" },
+      { icon: "🔢", h: "Count and circle the correct number", html: "<p>Stars: <b>11</b> ( 11 – 12 )<br>Circles: <b>12</b> ( 11 – 12 )</p>" }
+    ],
+    terms: [{ t: "trace", d: "go over the dotted line" }, { t: "match", d: "join the two that belong together" }, { t: "count", d: "say how many" }]
+  });
+
 })();

@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222v";
+window.BUILD = "20261222w";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -501,6 +501,10 @@ const LESSONS = {
     { id: "kg2-en-u4", file: "kg2-en.js", unit: "Unit 4: My Busy Day!", title: "My day: morning to night" },
     { id: "kg2-en-review", file: "kg2-en.js", unit: "Review", title: "Review: Units 1 to 4" },
     { id: "kg2-en-t2u1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1: Let's Eat!" },
+    { id: "kg2-en-t2story1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Story: Hesham and Amina" },
+    { id: "kg2-en-t2ask1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Story Questions" },
+    { id: "kg2-en-t2song1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Song: Food Song" },
+    { id: "kg2-en-t2rev1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Review" },
     { id: "kg2-en-t2u2", file: "kg2-en.js", unit: "Term 2: Unit 2", title: "Unit 2: Jobs Around Us" },
     { id: "kg2-en-t2u3", file: "kg2-en.js", unit: "Term 2: Unit 3", title: "Unit 3: The Sky Above!" },
     { id: "kg2-en-t2u4", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Unit 4: Summer Time!" },
