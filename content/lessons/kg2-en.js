@@ -477,7 +477,7 @@
       { icon: "🍎", h: "Food words", html: "<p style='font-size:1.2em'>🍎 fruits · 🍌 banana · 🍊 orange · 🥕 vegetables · 🥒 cucumber · 🍗 chicken · 🥩 meat · 💪 healthy</p>" },
       { icon: "💬", h: "Say it", html: "<p><b>Fruits are healthy.</b><br><b>Vegetables are healthy too.</b><br>I like <b>oranges</b>.<br>I like <b>chicken</b>.<br>I eat <b>carrots</b>.<br>I eat <b>meat</b>.</p>" },
       { icon: "🍽️", h: "Table manners", html: "<ul><li>Wash your hands before and after eating.</li><li>Eat slowly and don't waste food.</li><li>Say <b>please</b> and <b>thank you</b>.</li></ul>" },
-      { icon: "🔤", h: "Letters A, T and H", html: "<p><b>A a</b> — apple 🍎, alligator 🐊, apricot<br><b>T t</b> — truck 🚚, tooth 🦷, tiger 🐯<br><b>H h</b> — hippo 🦛, head, hat 🎩</p>" }
+      { icon: "🔤", h: "Letters Aa, Tt, Hh", html: "<p><b>A a</b> — alligator 🐊, apricot, <b>Amina</b> 👧<br><b>T t</b> — tooth 🦷, truck 🚚, <b>Tarek</b> 👦<br><b>H h</b> — hippo 🦛, head, <b>Hesham</b> 👦</p>" }
     ],
     terms: [{ t: "healthy", d: "good for your body" }, { t: "waste", d: "throw food away for nothing" }, { t: "manners", d: "the polite way to behave" }]
   });
@@ -516,7 +516,7 @@
       { icon: "👩‍⚕️", h: "Jobs and places", html: "<ul><li><b>doctor</b> — hospital 🏥</li><li><b>teacher</b> — school 🏫</li><li><b>farmer</b> — farm 🚜</li><li><b>firefighter</b> — fire station 🚒</li><li><b>police officer</b> — police station 🚓</li></ul>" },
       { icon: "💬", h: "Say it", html: "<p><b>He is a doctor.</b><br><b>He works at the hospital.</b><br><b>She is a teacher.</b><br><b>The firefighter puts out fire.</b><br><b>The police officer keeps us safe.</b><br><b>I want to be a …</b></p>" },
       { icon: "💛", h: "Respect all jobs", html: "<p>Every job helps us. Respect all jobs, and have a dream job of your own.</p>" },
-      { icon: "🔤", h: "Letters S, I and N", html: "<p><b>S s</b> — soap 🧼, spoon 🥄, sun ☀️<br><b>I i</b> — insect 🐞, igloo 🛖, ice 🧊<br><b>N n</b> — nut 🥜, nail 🔨, nose 👃</p>" }
+      { icon: "🔤", h: "Letters Ss, Ii, Nn", html: "<p><b>S s</b> — <b>Sara</b> 👧, soap 🧼, spoon 🥄<br><b>I i</b> — <b>Iman</b> 👧, insect 🐞, igloo 🛖<br><b>N n</b> — nail 🔨, nuts 🥜, <b>Nader</b> 👦</p>" }
     ],
     terms: [{ t: "job", d: "the work a person does" }, { t: "respect", d: "show that you value someone" }, { t: "dream job", d: "the job you wish to have" }]
   });
@@ -555,7 +555,7 @@
       { icon: "🌌", h: "Space words", html: "<p style='font-size:1.2em'>🌌 space · 🌤️ sky · ☀️ sun · 🌙 moon · ⭐ stars · 🪐 planets · 🌍 Earth · 🚀 rocket · 🛸 spaceship · 🧑‍🚀 astronaut</p>" },
       { icon: "💬", h: "Say it", html: "<p><b>There are many planets in space.</b><br><b>We live on Earth.</b><br><b>An astronaut flies in a spaceship.</b></p>" },
       { icon: "🌍", h: "Take care of our Earth", html: "<ul><li>Keep the Earth clean.</li><li>Don't throw trash.</li><li>Save water and plant trees.</li><li>Share with your friends.</li></ul>" },
-      { icon: "🔤", h: "Letters P, E and Y", html: "<p><b>P p</b> — popcorn 🍿, puzzle 🧩, pencil ✏️<br><b>E e</b> — egg 🥚, elephant 🐘, elbow<br><b>Y y</b> — yellow 💛, yo-yo 🪀, Yasmine</p>" }
+      { icon: "🔤", h: "Letters Pp, Ee, Yy", html: "<p><b>P p</b> — popcorn 🍿, pencil ✏️, puzzle 🧩<br><b>E e</b> — egg 🥚, elephant 🐘, elbow<br><b>Y y</b> — yellow 💛, yo-yo 🪀, <b>Yasmine</b> 👧</p>" }
     ],
     terms: [{ t: "planet", d: "a big round world in space" }, { t: "astronaut", d: "a person who travels to space" }, { t: "Earth", d: "the planet we live on" }]
   });
@@ -595,7 +595,7 @@
       { icon: "🏖️", h: "Summer words", html: "<p style='font-size:1.2em'>☀️ summer · 🔥 hot · 🏖️ beach · 🌊 sea · 🪣 bucket · 🏰 sandcastle · 🐚 seashell · 🏊 swimming</p>" },
       { icon: "💬", h: "Say it", html: "<p><b>In summer the weather is hot.</b><br><b>We go to the beach.</b><br><b>We swim in the sea.</b><br><b>I build a sandcastle on the beach.</b></p>" },
       { icon: "🧴", h: "Summer manners", html: "<ul><li>Swim safely in the sea.</li><li>Take care of your belongings.</li><li>Play nicely and take turns.</li></ul>" },
-      { icon: "🔤", h: "Letters V, Q, Z and X", html: "<p><b>V v</b> — van 🚐, vase 🏺<br><b>Q q</b> — queen 👸, quiet 🤫<br><b>Z z</b> — zebra 🦓, zoo 🦁, zipper<br><b>X x</b> — box 📦, six 6️⃣, x-ray</p>" }
+      { icon: "🔤", h: "Letters Vv, Qq, Zz, Xx", html: "<p><b>V v</b> — vegetables 🥕, van 🚐, vase 🏺<br><b>Q q</b> — queen 👸, quiet 🤫<br><b>Z z</b> — zebra 🦓, zipper, zoo 🦁<br><b>X x</b> — box 📦, x-ray, six 6️⃣</p>" }
     ],
     terms: [{ t: "beach", d: "the sand next to the sea" }, { t: "belongings", d: "the things that are yours" }, { t: "take turns", d: "wait and let others play too" }]
   });
@@ -1880,5 +1880,6 @@
     ],
     terms: [{ t: "hygiene", d: "keeping your body clean" }, { t: "neat", d: "clean and in order" }, { t: "healthy", d: "good for your body" }]
   });
+
 
 })();
