@@ -213,9 +213,10 @@
       words.push(C(`Find the ${v.w}:`, opt(v.e, [...V.map(x => x.e), ...genE]), `${v.e} is ${v.w}.`));
       if (L.length) {
         const f = L[0].toUpperCase();
-        if (cfg.letters.includes(f)) words.push(C(`What is the first letter of "${v.w}"?`, opt(f, lettersBut(f, cfg.letters)), `"${v.w}" starts with ${f}.`));
+        const onPage = f => (W[f] || []).some(x => x[0].toLowerCase() === v.w.toLowerCase());
+        if (cfg.letters.includes(f) && onPage(f)) words.push(C(`What is the first letter of "${v.w}"?`, opt(f, lettersBut(f, cfg.letters)), `"${v.w}" starts with ${f}.`));
         words.push(C(`Complete: ${v.w[0]}_${v.w.slice(2)} ${v.e}`, opt(L[1], [...cfg.letters.map(x => x.toLowerCase()), "a", "e", "i", "o", "u"]), `The word is "${v.w}".`));
-        words.push(C(`How many letters are in "${v.w}"?`, opt(String(L.length), [String(L.length - 1), String(L.length + 1), String(L.length + 2)]), `"${v.w}" has ${L.length} letters.`));
+        if (onPage(f)) words.push(C(`How many letters are in "${v.w}"?`, opt(String(L.length), [String(L.length - 1), String(L.length + 1), String(L.length + 2)]), `"${v.w}" has ${L.length} letters.`));
       }
     });
     const sent = (cfg.sentences || []).map(s => C(`Complete: ${s[0]}`, opt(s[1], [...V.map(x => x.w), ...(cfg.extraWords || []), "is", "can", "my", "the"]), s[2]));
@@ -237,6 +238,13 @@
       pools.push(["Days of the week", shuf(D)]);
     }
     cfg.letters.forEach(x => POOLS.forEach(([n, g]) => pools.push([n, shuf(g(x, cfg.letters))])));
+    // سدّ النقص: أسئلة حروف مبنية على كلمات الكتاب نفسها
+    const top = [];
+    cfg.letters.forEach(x => (W[x] || []).filter(w => !w[2]).forEach((w, i) => {
+      const stems = [`Which word starts with ( ${x} )?`, `Which one begins with the letter ${x}?`, `Find the word that starts with ${x}:`];
+      top.push(C(stems[i % stems.length], opt(w[1] + " " + w[0], wordsNot(x).map(y => y[1] + " " + y[0])), `"${w[0]}" starts with ${x}.`));
+    }));
+    if (top.length) pools.push(["Letter words", shuf(top)]);
     return pools.filter(p => p[1] && p[1].length);
   }
   function unitLesson(cfg) {
@@ -486,7 +494,7 @@
     id: "kg2-en-t2u2", title: "Unit 2: Jobs Around Us", names: UN2,
     intro: "People work all around us. Let's learn the jobs, the places they work in, and the letters S, I and N. 👩‍⚕️",
     letters: ["S", "I", "N"],
-    vocab: [["doctor", "👩‍⚕️"], ["hospital", "🏥"], ["teacher", "👩‍🏫"], ["school", "🏫"], ["farmer", "🧑‍🌾"], ["farm", "🚜"], ["firefighter", "🧑‍🚒"], ["fire station", "🚒"], ["police officer", "👮"], ["police station", "🚓"], ["soap", "🧼"], ["spoon", "🥄"], ["insect", "🐞"], ["igloo", "🛖"], ["nut", "🥜"], ["nail", "🔨"]],
+    vocab: [["doctor", "👩‍⚕️"], ["hospital", "🏥"], ["teacher", "👩‍🏫"], ["school", "🏫"], ["farmer", "🧑‍🌾"], ["farm", "🚜"], ["firefighter", "🧑‍🚒"], ["fire station", "🚒"], ["police officer", "👮"], ["police station", "🚓"], ["soap", "🧼"], ["spoon", "🥄"], ["insect", "🐞"], ["igloo", "🛖"], ["nuts", "🥜"], ["nail", "🔨"]],
     sentences: [
       ["He is a ...... . 👩‍⚕️", "doctor", "He is a doctor."],
       ["He works at the ...... . 🏥", "hospital", "He works at the hospital."],
