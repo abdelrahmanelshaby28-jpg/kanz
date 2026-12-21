@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222a";
+window.BUILD = "20261222b";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -379,36 +379,43 @@ const LESSONS = {
     { id: "kg2-ar-10", file: "kg2-ar.js", unit: "تدريب الحروف", title: "مراجعة الحروف" }
   ],
   "kg2/math": [
-    { id: "kg2-ma-1", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ١ و ٢" },
-    { id: "kg2-ma-2", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ٣ و ٤" },
-    { id: "kg2-ma-3", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ٥ و ٦" },
-    { id: "kg2-ma-4", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ٧ و ٨" },
-    { id: "kg2-ma-5", file: "kg2-ma.js", unit: "الأعداد", title: "العددان ٩ و ١٠" },
-    { id: "kg2-ma-6", file: "kg2-ma.js", unit: "الأعداد", title: "العد والمقارنة حتى ١٠" },
-    { id: "kg2-ma-7", file: "kg2-ma.js", unit: "الأشكال والأنماط", title: "الأشكال الهندسية" },
-    { id: "kg2-ma-8", file: "kg2-ma.js", unit: "الأشكال والأنماط", title: "الأنماط" },
-    { id: "kg2-ma-9", file: "kg2-ma.js", unit: "الزمن", title: "أيام الأسبوع وشهور السنة" }
+    { id: "kg2-ma-7", file: "kg2-ma.js", unit: "الأشكال", title: "الأشكال الهندسية" },
+    { id: "kg2-ma-1", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ١ و ٢" },
+    { id: "kg2-ma-2", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ٣ و ٤" },
+    { id: "kg2-ma-3", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ٥ و ٦" },
+    { id: "kg2-ma-4", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ٧ و ٨" },
+    { id: "kg2-ma-5", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ٩ و ١٠" },
+    { id: "kg2-ma-10", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ١١ و ١٢" },
+    { id: "kg2-ma-11", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ١٣ و ١٤" },
+    { id: "kg2-ma-12", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ١٥ و ١٦" },
+    { id: "kg2-ma-13", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ١٧ و ١٨" },
+    { id: "kg2-ma-14", file: "kg2-ma.js", unit: "الأعداد من ١ إلى ٢٠", title: "العددان ١٩ و ٢٠" },
+    { id: "kg2-ma-15", file: "kg2-ma.js", unit: "الكل والجزء", title: "الكل والجزء: مكونات الأعداد" },
+    { id: "kg2-ma-6", file: "kg2-ma.js", unit: "إضافي (ليس في الكتاب)", title: "العد والمقارنة حتى ١٠" },
+    { id: "kg2-ma-8", file: "kg2-ma.js", unit: "إضافي (ليس في الكتاب)", title: "الأنماط" },
+    { id: "kg2-ma-9", file: "kg2-ma.js", unit: "إضافي (ليس في الكتاب)", title: "أيام الأسبوع وشهور السنة" }
   ],
   "kg2/math_en": [
-    { id: "kg2-me-1", file: "kg2-ma.js", unit: "Numbers", title: "Numbers 1 to 5" },
-    { id: "kg2-me-2", file: "kg2-ma.js", unit: "Numbers", title: "Numbers 6 to 10" },
-    { id: "kg2-me-3", file: "kg2-ma.js", unit: "Numbers", title: "Numbers 11 to 20" },
-    { id: "kg2-me-4", file: "kg2-ma.js", unit: "Numbers", title: "Counting and comparing" },
-    { id: "kg2-me-5", file: "kg2-ma.js", unit: "Shapes and patterns", title: "Shapes" },
-    { id: "kg2-me-6", file: "kg2-ma.js", unit: "Shapes and patterns", title: "Patterns" }
+    { id: "kg2-me-5", file: "kg2-ma.js", unit: "Shapes", title: "Shapes" },
+    { id: "kg2-me-1", file: "kg2-ma.js", unit: "Numbers 1 to 20", title: "Numbers 1 to 5" },
+    { id: "kg2-me-2", file: "kg2-ma.js", unit: "Numbers 1 to 20", title: "Numbers 6 to 10" },
+    { id: "kg2-me-3", file: "kg2-ma.js", unit: "Numbers 1 to 20", title: "Numbers 11 to 20" },
+    { id: "kg2-me-7", file: "kg2-ma.js", unit: "Part and whole", title: "Part and whole: numbers to 20" },
+    { id: "kg2-me-4", file: "kg2-ma.js", unit: "Extra (not in the book)", title: "Counting and comparing" },
+    { id: "kg2-me-6", file: "kg2-ma.js", unit: "Extra (not in the book)", title: "Patterns" }
   ],
   "kg2/english": [
-    { id: "kg2-en-u1", file: "kg2-en.js", unit: "Units 1-4", title: "Unit 1: Little Bodies, Big Moves!" },
-    { id: "kg2-en-u2", file: "kg2-en.js", unit: "Units 1-4", title: "Unit 2: Let's Get Dressed!" },
-    { id: "kg2-en-u3", file: "kg2-en.js", unit: "Units 1-4", title: "Unit 3: My Week!" },
-    { id: "kg2-en-u4", file: "kg2-en.js", unit: "Units 1-4", title: "Unit 4: My Busy Day!" },
-    { id: "kg2-en-review", file: "kg2-en.js", unit: "Units 1-4", title: "Review: Units 1 to 4" },
-    { id: "kg2-en-5", file: "kg2-en.js", unit: "Extra", title: "Colors" },
-    { id: "kg2-en-6", file: "kg2-en.js", unit: "Extra", title: "Animals" },
-    { id: "kg2-en-1", file: "kg2-en.js", unit: "Letters practice", title: "Letters A to F" },
-    { id: "kg2-en-2", file: "kg2-en.js", unit: "Letters practice", title: "Letters G to L" },
-    { id: "kg2-en-3", file: "kg2-en.js", unit: "Letters practice", title: "Letters M to R" },
-    { id: "kg2-en-4", file: "kg2-en.js", unit: "Letters practice", title: "Letters S to Z" }
+    { id: "kg2-en-u1", file: "kg2-en.js", unit: "Unit 1: Little Bodies, Big Moves!", title: "Actions and movement" },
+    { id: "kg2-en-u2", file: "kg2-en.js", unit: "Unit 2: Let's Get Dressed!", title: "Clothes and colours" },
+    { id: "kg2-en-u3", file: "kg2-en.js", unit: "Unit 3: My Week!", title: "Days of the week" },
+    { id: "kg2-en-u4", file: "kg2-en.js", unit: "Unit 4: My Busy Day!", title: "My day: morning to night" },
+    { id: "kg2-en-review", file: "kg2-en.js", unit: "Review", title: "Review: Units 1 to 4" },
+    { id: "kg2-en-5", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Colors" },
+    { id: "kg2-en-6", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Animals" },
+    { id: "kg2-en-1", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters A to F" },
+    { id: "kg2-en-2", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters G to L" },
+    { id: "kg2-en-3", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters M to R" },
+    { id: "kg2-en-4", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters S to Z" }
   ],
   "kg2/religion": [
     { id: "kg2-rel-1", file: "kg2-rel.js", unit: "الآداب والعبادات", title: "تحية الإسلام وآداب الاستئذان" },

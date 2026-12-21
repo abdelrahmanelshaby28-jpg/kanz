@@ -29,7 +29,7 @@
       biggest: s => `ما أكبر عدد في: ${s}؟`,
       smallest: s => `ما أصغر عدد في: ${s}؟`,
       order: s => `رتّب من الأصغر إلى الأكبر: ${s}`,
-      tens: (n, o) => `${n} = عشرة و ${o}`,
+      tens: (n, o) => `${n} = ${"\u0661\u0660"} + ${o}`,
       tensQ: n => `العدد ${n} يساوي عشرة و ... ؟`,
       ok: "صح.", no: n => `خطأ: العدد الصحيح ${n}.`,
       eCount: n => `نعدّ واحدًا واحدًا: العدد ${n}.`,
@@ -158,6 +158,11 @@
   numLesson("en", "kg2-me-1", "Numbers 1 to 5", [1, 2, 3, 4, 5], 1, 5, "Let's learn the numbers one to five and count fun things! 🍎");
   numLesson("en", "kg2-me-2", "Numbers 6 to 10", [6, 7, 8, 9, 10], 1, 10, "Now we count bigger: six, seven, eight, nine and ten! 🙌");
   numLesson("en", "kg2-me-3", "Numbers 11 to 20", [11, 12, 13, 14, 15, 16, 17, 18, 19, 20], 1, 20, "Numbers 11 to 20 are a ten and some more ones. Let's count! 🔟");
+  numLesson("ar", "kg2-ma-10", "العددان ١١ و ١٢", [11, 12], 1, 12, "بعد العشرة تبدأ الأعداد الكبيرة: أحد عشر ( ١١ ) واثنا عشر ( ١٢ )، وكل عدد منهما عشرة وزيادة. 🔟");
+  numLesson("ar", "kg2-ma-11", "العددان ١٣ و ١٤", [13, 14], 1, 14, "ثلاثة عشر ( ١٣ ) وأربعة عشر ( ١٤ ): نعدّ إلى العشرة ثم نزيد عليها. 🍪");
+  numLesson("ar", "kg2-ma-12", "العددان ١٥ و ١٦", [15, 16], 1, 16, "خمسة عشر ( ١٥ ) وستة عشر ( ١٦ )، ونعدّ واحدًا واحدًا حتى نتأكد. 🎈");
+  numLesson("ar", "kg2-ma-13", "العددان ١٧ و ١٨", [17, 18], 1, 18, "سبعة عشر ( ١٧ ) وثمانية عشر ( ١٨ )، ونقارن بينهما: أيّهما أكبر؟ 🐞");
+  numLesson("ar", "kg2-ma-14", "العددان ١٩ و ٢٠", [19, 20], 1, 20, "آخر عددين في الكتاب: تسعة عشر ( ١٩ ) وعشرون ( ٢٠ )، وبعدهما نعدّ إلى ما لا نهاية! 🌟");
 
   // ===== العد والمقارنة =====
   function compareLesson(lang, id, title, hi, intro) {
@@ -372,4 +377,90 @@
       levels: build(P.map(shuf), ["اليوم التالي", "اليوم السابق", "أمس وغدًا", "الشهر التالي", "الشهر السابق", "ترتيب الشهور", "أسئلة متنوعة", "يوم أم شهر؟", "نعدّ الأيام", "التحدي الكبير"])
     });
   })();
+
+  // ===== الكل والجزء: مكونات الأعداد (من الكتاب: مخطط الكل والجزء من العدد ٩) =====
+  function partWholeLesson(lang, id) {
+    seed = lang === "en" ? 1201 : 1202;
+    const en = lang === "en", L = LANG[lang], D = L.d, E = shuf(EMO);
+    const P = [[], [], [], [], [], [], [], [], [], []];
+    const W = []; for (let w = 5; w <= 20; w++) W.push(w);
+    const T1 = en ? {
+      q1: (w, a) => `The whole is ${D(w)}. One part is ${D(a)}. What is the other part?`,
+      q2: (a, b) => `One part is ${D(a)} and the other part is ${D(b)}. What is the whole?`,
+      q3: (w, a, b) => `Is this right? ${D(w)} = ${D(a)} + ${D(b)}`,
+      q4: w => `Which two parts make the whole ${D(w)}?`,
+      q5: (a, b, e) => `How many in all? ${grp(e, a)} and ${grp(e, b)}`,
+      q6: w => `Which number can NOT be a part of ${D(w)}?`,
+      q7: (w, b) => `The whole is ${D(w)} and one part is ${D(b)}. What is the missing part? ${D(w)} = □ + ${D(b)}`,
+      q8: (a, w) => `Complete the whole: ${D(a)} + □ = ${D(w)}`,
+      q9: (a, b) => `I put ${D(a)} beans in one cup and ${D(b)} beans in another cup. How many beans in all?`,
+      q10: w => `The whole is ${D(w)} and the two parts are the same. How big is each part?`,
+      ok: "True.",
+      no: (a, b) => `False: ${D(a)} + ${D(b)} = ${D(a + b)}.`,
+      e1: (w, a) => `${D(w)} = ${D(a)} + ${D(w - a)}.`,
+      e6: (w, x, a) => `${D(w)} = ${D(a)} + ${D(w - a)}, so ${D(x)} cannot be a part of ${D(w)}.`
+    } : {
+      q1: (w, a) => `الكل ${D(w)}، والجزء الأول ${D(a)}. فما الجزء الثاني؟`,
+      q2: (a, b) => `الجزء الأول ${D(a)} والجزء الثاني ${D(b)}. فما الكل؟`,
+      q3: (w, a, b) => `هل هذا صحيح؟ ${D(w)} = ${D(a)} + ${D(b)}`,
+      q4: w => `أيّ جزءين يكونان العدد ${D(w)} (الكل)؟`,
+      q5: (a, b, e) => `كم صار المجموع؟ ${grp(e, a)} و ${grp(e, b)}`,
+      q6: w => `أيّ عدد لا يمكن أن يكون جزءًا من العدد ${D(w)}؟`,
+      q7: (w, b) => `الكل ${D(w)} والجزء الأول ${D(b)}. فما الجزء الناقص؟ ${D(w)} = □ + ${D(b)}`,
+      q8: (a, w) => `أكمل الكل: ${D(a)} + □ = ${D(w)}`,
+      q9: (a, b) => `وضعت ${D(a)} حبة فول في كوب و ${D(b)} حبة في كوب آخر. كم حبة معك في الكل؟`,
+      q10: w => `الكل ${D(w)} والجزءان متساويان. فما مقدار كل جزء؟`,
+      ok: "صح.",
+      no: (a, b) => `خطأ: ${D(a)} + ${D(b)} = ${D(a + b)}.`,
+      e1: (w, a) => `${D(w)} = ${D(a)} + ${D(w - a)}.`,
+      e6: (w, x, a) => `${D(w)} = ${D(a)} + ${D(w - a)}، فلا يمكن أن يكون ${D(x)} جزءًا من ${D(w)}.`
+    };
+    const nums = (a, b) => { const o = []; for (let i = a; i <= b; i++) o.push(i); return o; };
+    const opts = n => nOpts(n, 1, 20).map(D);
+    // 1 الكل وجزء منه
+    W.forEach(w => shuf(nums(1, w - 1)).slice(0, 4).forEach(a => P[0].push(C(T1.q1(w, a), opts(w - a), T1.e1(w, a)))));
+    // 2 من الجزأين إلى الكل
+    W.forEach(w => shuf(nums(1, w - 1)).slice(0, 4).forEach(a => P[1].push(C(T1.q2(a, w - a), opts(w), `${D(a)} + ${D(w - a)} = ${D(w)}.`))));
+    // 3 صح أم خطأ
+    W.forEach(w => shuf(nums(1, w - 1)).slice(0, 3).forEach((a, i) => {
+      const b = w - a, t = i % 2 === 0, bb = t ? b : b + 1;
+      P[2].push(T(T1.q3(w, a, bb), t, t ? T1.ok : T1.no(a, bb)));
+    }));
+    // 4 أيّ جزءين يكونان الكل
+    W.forEach(w => shuf(nums(1, w - 1)).slice(0, 2).forEach(a => {
+      const right = `${D(a)} + ${D(w - a)}`;
+      P[3].push(C(T1.q4(w), [right, `${D(a + 1)} + ${D(w - a)}`, `${D(a + 2)} + ${D(w - a)}`, `${D(a + 3)} + ${D(w - a)}`], `${D(w)} = ${D(a)} + ${D(w - a)}.`));
+    }));
+    // 5 نعدّ ونضمّ
+    W.forEach((w, i) => { const a = 1 + (i % 4), b = w - a; if (b >= 1) P[4].push(C(T1.q5(a, b, E[i % E.length]), opts(w), `${D(a)} + ${D(b)} = ${D(w)}.`)); });
+    // 6 أيّ عدد ليس جزءًا
+    W.forEach(w => { const a = 1 + (w % 3); P[5].push(C(T1.q6(w), [D(w + 1), D(a), D(w - 1), D(w + 2)], T1.e6(w, w + 1, a))); });
+    // 7 الجزء الناقص
+    W.forEach(w => shuf(nums(1, w - 1)).slice(0, 3).forEach(b => P[6].push(C(T1.q7(w, b), opts(w - b), `${D(w)} = ${D(w - b)} + ${D(b)}.`))));
+    // 8 أكمل الكل (الجزء + الناقص = الكل)
+    W.forEach(w => shuf(nums(1, w - 1)).slice(0, 4).forEach(a => P[7].push(C(T1.q8(a, w), opts(w - a), `${D(a)} + ${D(w - a)} = ${D(w)}.`))));
+    // 9 حبات الفول
+    W.forEach((w, i) => { const a = 1 + (i % 4), b = w - a; if (b >= 1) P[8].push(C(T1.q9(a, b), opts(w), `${D(a)} + ${D(b)} = ${D(w)}.`)); });
+    // 10 جزءان متساويان
+    for (let w = 6; w <= 20; w += 2) P[9].push(C(T1.q10(w), opts(w / 2), `${D(w)} = ${D(w / 2)} + ${D(w / 2)}.`));
+    const names = en ? ["Part and whole", "Two parts make the whole", "True or false?", "Which two parts?", "Count them all", "Which is not a part?", "The missing part", "Complete the whole", "Beans in two cups", "Big challenge"]
+                     : ["الكل والجزء", "من الجزأين إلى الكل", "صح أم خطأ؟", "أيّ جزءين؟", "نعدّ ونضمّ", "أيّها ليس جزءًا؟", "الجزء الناقص", "أكمل الكل", "حبات الفول", "التحدي الكبير"];
+    const circle = (n, lbl, col) => `<div style="display:inline-block;text-align:center;margin:.3em"><div style="width:4.6em;height:4.6em;border:3px solid ${col};border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.9em;font-weight:800;margin:auto">${n}</div><div style="font-size:.95em">${lbl}</div></div>`;
+    registerLesson({
+      id, lang: en ? "en" : undefined,
+      title: en ? "Part and whole: numbers to 20" : "الكل والجزء: مكونات الأعداد",
+      intro: en ? "Every number can be split into two parts, and the two parts always make the whole again. Let's try it the way the book does, with beans! 🥜" : "كل عدد يمكن أن ينقسم إلى جزأين، والجزءان معًا يعطيان الكل مرة أخرى. هيا نجرّبها كما في الكتاب بحبات الفول! 🥜",
+      sections: [
+        { icon: "⭕", h: en ? "The whole and its parts" : "الكل والجزء", html: `<div style="text-align:center">${circle("٩", en ? "the whole" : "الكل", "#7c4dff")}<div style="font-size:1.5em;font-weight:800">↓</div>${circle("٤", en ? "part" : "الجزء الأول", "#26a69a")}${circle("٥", en ? "part" : "الجزء الثاني", "#26a69a")}</div><p>${en ? "4 and 5 together make 9, so 9 = 4 + 5. The whole is the biggest number; the two parts are smaller." : "٤ و ٥ معًا يكونان ٩، إذن ٩ = ٤ + ٥. الكل هو العدد الأكبر، والجزءان أصغر منه."}</p>` },
+        { icon: "🥜", h: en ? "Beans in a cup (like the book)" : "حبات الفول (كما في الكتاب)", html: en ? "<p>Put 9 beans in a cup. Now move one bean to the second cup: 8 and 1. Move another: 7 and 2. Keep going: 6 and 3, 5 and 4. Every time the two cups still make 9!</p><p>Write the whole in the big circle and the two parts in the small circles.</p>" : "<p>ضع ٩ حبات فول في كوب. انقل حبة إلى الكوب الثاني: ٨ و ١. انقل أخرى: ٧ و ٢. ثم ٦ و ٣، ثم ٥ و ٤. في كل مرة يعطينا الكوبان العدد ٩ نفسه!</p><p>اكتب الكل في الدائرة الكبيرة، والجزأين في الدائرتين الصغيرتين.</p>" },
+        { icon: "💡", h: en ? "Tip" : "نصيحة", html: en ? "<p>If you know the whole and one part, count on from the part until you reach the whole: that is the other part.</p>" : "<p>إذا عرفت الكل وأحد الجزأين، اعدّ من الجزء حتى تصل إلى الكل: الباقي هو الجزء الآخر.</p>" }
+      ],
+      terms: en ? [{ t: "whole", d: "the number we split" }, { t: "part", d: "one of the two pieces of the whole" }, { t: "+", d: "put the two parts together" }]
+                 : [{ t: "الكل", d: "العدد الذي نقسمه" }, { t: "الجزء", d: "أحد قسمي الكل" }, { t: "+", d: "نجمع الجزأين" }],
+      levels: build(P.map(shuf), names)
+    });
+  }
+  partWholeLesson("ar", "kg2-ma-15");
+  partWholeLesson("en", "kg2-me-7");
+
 })();
