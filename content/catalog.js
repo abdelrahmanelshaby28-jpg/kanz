@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222at";
+window.BUILD = "20261222au";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -727,7 +727,7 @@ const LESSONS = {
 
 // ===================== الصف الأول الابتدائي (الفصل الدراسي الأول) =====================
 (() => {
-  const P1_READY = new Set(["p1-math-u1.js", "p1-math-u2.js", "p1-math-u3.js", "p1-math-u4.js", "p1-math-u5.js", "p1-math-u6.js", "p1-math-u7.js", "p1-math-u8.js", "p1-math-u9.js", "p1-ar.js", "p1-en-ph.js", "p1-en-u1.js", "p1-en-u2.js", "p1-en-u3.js", "p1-en-u4.js", "p1-en-u5.js", "p1-en-u6.js"]);
+  const P1_READY = new Set(["p1-math-u1.js", "p1-math-u2.js", "p1-math-u3.js", "p1-math-u4.js", "p1-math-u5.js", "p1-math-u6.js", "p1-math-u7.js", "p1-math-u8.js", "p1-math-u9.js", "p1-ar.js", "p1-en.js"]);
   // add1(key, id, file, unit, title) — كل درس يحدد ملفه
   const add1 = (key, id, file, unit, title) => { LESSONS[key] = LESSONS[key] || []; LESSONS[key].push(Object.assign({ id, unit, title }, P1_READY.has(file) ? { file } : {})); };
   [["الأعداد حتى ١٠", "Numbers to 10", [["الأعداد من 1 إلى 5", "Numbers 1 to 5"], ["تكوين الأعداد حتى 5", "Making numbers to 5"], ["الأعداد من 6 إلى 10", "Numbers 6 to 10"], ["تكوين الأعداد من 6 إلى 10", "Making numbers 6 to 10"], ["الصفر ومقارنة الأعداد", "Zero and comparing numbers"]]],
@@ -796,13 +796,34 @@ const LESSONS = {
     { id: "p1-ar-4-12", file: "p1-ar.js", unit: "ملحق الكتاب: قصص الاستماع وقصص الحروف", title: "قصص الاستماع" },
     { id: "p1-ar-4-13", file: "p1-ar.js", unit: "ملحق الكتاب: قصص الاستماع وقصص الحروف", title: "قصص الحروف" }
   ];
-  [["Hello, Friends!", ["Greetings", "Phonics: Tt", "Around my classroom", "Phonics: Ii"]],
-   ["In the Garden", ["In the garden", "Phonics: Ss", "Shapes and colors", "Phonics: Aa"]],
-   ["My Family", ["Who's in my family?", "Phonics: Nn and Pp", "Numbers 1 to 5", "Phonics: Hh and Dd"]],
-   ["My Body", ["Head to toe", "Phonics: Ee and Rr", "My five senses", "Phonics: Cc and Kk"]],
-   ["On the Farm", ["Welcome to the farm", "Phonics: Mm and Gg", "Numbers 6 to 10", "Phonics: Oo and Ff"]],
-   ["In the Jungle", ["Welcome to the jungle", "Phonics: Bb and Ll", "My pets", "Phonics: Jj and Uu"]]
-  ].forEach(([u, ls], k) => ls.forEach((t, i) => add1("p1/english", `p1-en-${k + 1}-${i + 1}`, i % 2 ? "p1-en-ph.js" : `p1-en-u${k + 1}.js`, `Unit ${k + 1}: ${u}`, t)));
+  LESSONS["p1/english"] = [
+    { id: "p1-en-1-1", file: "p1-en.js", unit: "Unit 1: Welcome to My School", title: "Greetings" },
+    { id: "p1-en-1-2", file: "p1-en.js", unit: "Unit 1: Welcome to My School", title: "Phonics: Tt" },
+    { id: "p1-en-1-3", file: "p1-en.js", unit: "Unit 1: Welcome to My School", title: "Around My Classroom" },
+    { id: "p1-en-1-4", file: "p1-en.js", unit: "Unit 1: Welcome to My School", title: "Phonics: Ii" },
+    { id: "p1-en-2-1", file: "p1-en.js", unit: "Unit 2: The Garden of Colors and Shapes", title: "In the Garden" },
+    { id: "p1-en-2-2", file: "p1-en.js", unit: "Unit 2: The Garden of Colors and Shapes", title: "Phonics: Ss" },
+    { id: "p1-en-2-3", file: "p1-en.js", unit: "Unit 2: The Garden of Colors and Shapes", title: "Shapes and Colors" },
+    { id: "p1-en-2-4", file: "p1-en.js", unit: "Unit 2: The Garden of Colors and Shapes", title: "Phonics: Aa" },
+    { id: "p1-en-3-1", file: "p1-en.js", unit: "Unit 3: I Love My Family", title: "Who's in My Family?" },
+    { id: "p1-en-3-2", file: "p1-en.js", unit: "Unit 3: I Love My Family", title: "Phonics: Nn and Pp" },
+    { id: "p1-en-3-3", file: "p1-en.js", unit: "Unit 3: I Love My Family", title: "Numbers From 1 to 5" },
+    { id: "p1-en-3-4", file: "p1-en.js", unit: "Unit 3: I Love My Family", title: "Phonics: Hh and Dd" },
+    { id: "p1-en-3-5", file: "p1-en.js", unit: "Unit 3: I Love My Family", title: "Review 1" },
+    { id: "p1-en-4-1", file: "p1-en.js", unit: "Unit 4: My Body and My Senses", title: "Head to Toe" },
+    { id: "p1-en-4-2", file: "p1-en.js", unit: "Unit 4: My Body and My Senses", title: "Phonics: Rr and Ee" },
+    { id: "p1-en-4-3", file: "p1-en.js", unit: "Unit 4: My Body and My Senses", title: "My 5 senses" },
+    { id: "p1-en-4-4", file: "p1-en.js", unit: "Unit 4: My Body and My Senses", title: "Phonics: Cc and Kk" },
+    { id: "p1-en-5-1", file: "p1-en.js", unit: "Unit 5: On the Farm", title: "Welcome to the Farm" },
+    { id: "p1-en-5-2", file: "p1-en.js", unit: "Unit 5: On the Farm", title: "Phonics: Mm and Gg" },
+    { id: "p1-en-5-3", file: "p1-en.js", unit: "Unit 5: On the Farm", title: "Numbers From 6 to 10" },
+    { id: "p1-en-5-4", file: "p1-en.js", unit: "Unit 5: On the Farm", title: "Phonics: Oo and Ff" },
+    { id: "p1-en-6-1", file: "p1-en.js", unit: "Unit 6: Animals Around Me", title: "Welcome to the Jungle" },
+    { id: "p1-en-6-2", file: "p1-en.js", unit: "Unit 6: Animals Around Me", title: "Phonics: Bb and Ll" },
+    { id: "p1-en-6-3", file: "p1-en.js", unit: "Unit 6: Animals Around Me", title: "My Pets" },
+    { id: "p1-en-6-4", file: "p1-en.js", unit: "Unit 6: Animals Around Me", title: "Phonics: Uu and Jj" },
+    { id: "p1-en-6-5", file: "p1-en.js", unit: "Unit 6: Animals Around Me", title: "Review 2" }
+  ];
 })();
 
 // ===================== تربية دينية إسلامية – الصف الأول الابتدائي (الترم الأول) =====================
