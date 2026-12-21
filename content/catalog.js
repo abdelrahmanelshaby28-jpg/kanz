@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222au";
+window.BUILD = "20261222av";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -727,23 +727,93 @@ const LESSONS = {
 
 // ===================== الصف الأول الابتدائي (الفصل الدراسي الأول) =====================
 (() => {
-  const P1_READY = new Set(["p1-math-u1.js", "p1-math-u2.js", "p1-math-u3.js", "p1-math-u4.js", "p1-math-u5.js", "p1-math-u6.js", "p1-math-u7.js", "p1-math-u8.js", "p1-math-u9.js", "p1-ar.js", "p1-en.js"]);
+  const P1_READY = new Set(["p1-math-ar.js", "p1-math-en.js", "p1-ar.js", "p1-en.js"]);
   // add1(key, id, file, unit, title) — كل درس يحدد ملفه
   const add1 = (key, id, file, unit, title) => { LESSONS[key] = LESSONS[key] || []; LESSONS[key].push(Object.assign({ id, unit, title }, P1_READY.has(file) ? { file } : {})); };
-  [["الأعداد حتى ١٠", "Numbers to 10", [["الأعداد من 1 إلى 5", "Numbers 1 to 5"], ["تكوين الأعداد حتى 5", "Making numbers to 5"], ["الأعداد من 6 إلى 10", "Numbers 6 to 10"], ["تكوين الأعداد من 6 إلى 10", "Making numbers 6 to 10"], ["الصفر ومقارنة الأعداد", "Zero and comparing numbers"]]],
-   ["الموقع", "Position", [["أعلى وأسفل وفوق وتحت", "Above, below, on and under"], ["يمين ويسار وأمام وخلف", "Right, left, in front of and behind"]]],
-   ["الجمع", "Addition", [["معنى الجمع: جزء وجزء وكل", "Adding: part, part, whole"], ["الجمع مع الصفر وعلى خط الأعداد", "Adding zero and on a number line"]]],
-   ["الطرح", "Subtraction", [["معنى الطرح", "What subtraction means"], ["الطرح للمقارنة (كم الفرق؟)", "Subtracting to compare"]]],
-   ["مقارنة الأطوال", "Comparing lengths", [["أيهما أطول؟", "Which is longer?"], ["القياس بوحدات غير قياسية", "Measuring with non-standard units"]]],
-   ["تمثيل البيانات", "Data", [["التمثيل بالصور", "Picture graphs"], ["قراءة البيانات ومقارنتها", "Reading and comparing data"]]],
-   ["الأعداد حتى ٢٠", "Numbers to 20", [["الأعداد من 11 إلى 20", "Numbers 11 to 20"], ["خط الأعداد", "The number line"], ["الجمع والطرح حتى 20", "Adding and subtracting to 20"]]],
-   ["الوقت", "Time", [["الساعة ونصف الساعة", "O'clock and half past"]]],
-   ["العمليات على ثلاثة أعداد", "Three numbers", [["جمع ثلاثة أعداد", "Adding three numbers"]]]
-  ].forEach(([ua, ue, ls], k) => ls.forEach((l, i) => {
-    const f = `p1-math-u${k + 1}.js`;
-    add1("p1/math", `p1-math-${k + 1}-${i + 1}`, f, `الوحدة ${k + 1}: ${ua}`, l[0]);
-    add1("p1/math_en", `p1-me-${k + 1}-${i + 1}`, f, `Unit ${k + 1}: ${ue}`, l[1]);
-  }));
+  LESSONS["p1/math"] = [
+    { id: "p1-math-1-1", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "كم العدد؟" },
+    { id: "p1-math-1-2", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "الأعداد من ١ إلى ٥" },
+    { id: "p1-math-1-3", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "هيا نعد! (من ١ إلى ٥)" },
+    { id: "p1-math-1-4", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "ما مكونات العدد ٥؟" },
+    { id: "p1-math-1-5", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "الأعداد من ٦ إلى ١٠" },
+    { id: "p1-math-1-6", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "هيا نعد! (من ٦ إلى ١٠)" },
+    { id: "p1-math-1-7", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "ما مكونات العدد ٦؟" },
+    { id: "p1-math-1-8", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "ما مكونات العدد ٧؟" },
+    { id: "p1-math-1-9", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "ما مكونات العدد ٨؟" },
+    { id: "p1-math-1-10", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "ما مكونات العدد ٩؟" },
+    { id: "p1-math-1-11", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "ما مكونات العدد ١٠؟" },
+    { id: "p1-math-1-12", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "هيا نقارن الأعداد" },
+    { id: "p1-math-1-13", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "العدد صفر" },
+    { id: "p1-math-2-1", file: "p1-math-ar.js", unit: "الفصل ٢: ما هو الموقع؟", title: "حدد الموقع" },
+    { id: "p1-math-2-2", file: "p1-math-ar.js", unit: "الفصل ٢: ما هو الموقع؟", title: "أين هو؟" },
+    { id: "p1-math-3-1", file: "p1-math-ar.js", unit: "الفصل ٣: الجمع", title: "الجمع (الجزء الأول)" },
+    { id: "p1-math-3-2", file: "p1-math-ar.js", unit: "الفصل ٣: الجمع", title: "الجمع (الجزء الثاني)" },
+    { id: "p1-math-3-3", file: "p1-math-ar.js", unit: "الفصل ٣: الجمع", title: "الجمع مع العدد صفر \"٠\"" },
+    { id: "p1-math-3-4", file: "p1-math-ar.js", unit: "الفصل ٣: الجمع", title: "قصص الجمع" },
+    { id: "p1-math-4-1", file: "p1-math-ar.js", unit: "الفصل ٤: الطرح", title: "الطرح (الجزء الأول)" },
+    { id: "p1-math-4-2", file: "p1-math-ar.js", unit: "الفصل ٤: الطرح", title: "الطرح (الجزء الثاني)" },
+    { id: "p1-math-4-3", file: "p1-math-ar.js", unit: "الفصل ٤: الطرح", title: "الطرح مع العدد صفر \"٠\"" },
+    { id: "p1-math-4-4", file: "p1-math-ar.js", unit: "الفصل ٤: الطرح", title: "ما الفرق؟" },
+    { id: "p1-math-4-5", file: "p1-math-ar.js", unit: "الفصل ٤: الطرح", title: "قصص الطرح" },
+    { id: "p1-math-5-1", file: "p1-math-ar.js", unit: "الفصل ٥: مقارنة الأطوال", title: "أيهما أطول؟" },
+    { id: "p1-math-5-2", file: "p1-math-ar.js", unit: "الفصل ٥: مقارنة الأطوال", title: "كيف يمكننا القياس؟" },
+    { id: "p1-math-5-3", file: "p1-math-ar.js", unit: "الفصل ٥: مقارنة الأطوال", title: "هيا نقارن الأطوال" },
+    { id: "p1-math-6-1", file: "p1-math-ar.js", unit: "الفصل ٦: تمثيل البيانات", title: "تمثيل البيانات بالصور" },
+    { id: "p1-math-6-2", file: "p1-math-ar.js", unit: "الفصل ٦: تمثيل البيانات", title: "ما نتعلمه من النتائج" },
+    { id: "p1-math-6-3", file: "p1-math-ar.js", unit: "الفصل ٦: تمثيل البيانات", title: "هيا نقارن النتائج" },
+    { id: "p1-math-7-1", file: "p1-math-ar.js", unit: "الفصل ٧: الأعداد الأكبر من ١٠", title: "الأعداد حتى ٢٠" },
+    { id: "p1-math-7-2", file: "p1-math-ar.js", unit: "الفصل ٧: الأعداد الأكبر من ١٠", title: "عشرة وعدد ما (من ١ إلى ١٠)" },
+    { id: "p1-math-7-3", file: "p1-math-ar.js", unit: "الفصل ٧: الأعداد الأكبر من ١٠", title: "خط الأعداد" },
+    { id: "p1-math-7-4", file: "p1-math-ar.js", unit: "الفصل ٧: الأعداد الأكبر من ١٠", title: "جمع وطرح الأعداد (الجزء الأول)" },
+    { id: "p1-math-7-5", file: "p1-math-ar.js", unit: "الفصل ٧: الأعداد الأكبر من ١٠", title: "جمع وطرح الأعداد (الجزء الثاني)" },
+    { id: "p1-math-7-6", file: "p1-math-ar.js", unit: "الفصل ٧: الأعداد الأكبر من ١٠", title: "الأعداد الأكبر من ٢٠" },
+    { id: "p1-math-8-1", file: "p1-math-ar.js", unit: "الفصل ٨: قراءة الساعة", title: "قراءة الوقت على الساعة" },
+    { id: "p1-math-9-1", file: "p1-math-ar.js", unit: "الفصل ٩: العمليات التي تتضمن ٣ أعداد", title: "جمع ثلاثة أعداد" },
+    { id: "p1-math-9-2", file: "p1-math-ar.js", unit: "الفصل ٩: العمليات التي تتضمن ٣ أعداد", title: "طرح ثلاثة أعداد" },
+    { id: "p1-math-9-3", file: "p1-math-ar.js", unit: "الفصل ٩: العمليات التي تتضمن ٣ أعداد", title: "الحساب باستخدام ثلاثة أعداد" }
+  ];
+  LESSONS["p1/math_en"] = [
+    { id: "p1-me-1-1", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "How Many?" },
+    { id: "p1-me-1-2", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "Numbers from 1 to 5" },
+    { id: "p1-me-1-3", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "Let's Count! (from 1 to 5)" },
+    { id: "p1-me-1-4", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "What Makes 5?" },
+    { id: "p1-me-1-5", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "Numbers from 6 to 10" },
+    { id: "p1-me-1-6", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "Let's Count! (from 6 to 10)" },
+    { id: "p1-me-1-7", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "What Makes 6?" },
+    { id: "p1-me-1-8", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "What Makes 7?" },
+    { id: "p1-me-1-9", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "What Makes 8?" },
+    { id: "p1-me-1-10", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "What Makes 9?" },
+    { id: "p1-me-1-11", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "What Makes 10?" },
+    { id: "p1-me-1-12", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "Let's Compare Numbers" },
+    { id: "p1-me-1-13", file: "p1-math-en.js", unit: "Chapter 1: Numbers up to 10", title: "The Number Zero" },
+    { id: "p1-me-2-1", file: "p1-math-en.js", unit: "Chapter 2: What's the Position?", title: "What's the Position?" },
+    { id: "p1-me-2-2", file: "p1-math-en.js", unit: "Chapter 2: What's the Position?", title: "Where Is It?" },
+    { id: "p1-me-3-1", file: "p1-math-en.js", unit: "Chapter 3: Addition", title: "Addition (Part 1)" },
+    { id: "p1-me-3-2", file: "p1-math-en.js", unit: "Chapter 3: Addition", title: "Addition (Part 2)" },
+    { id: "p1-me-3-3", file: "p1-math-en.js", unit: "Chapter 3: Addition", title: "Addition with Zero \"0\"" },
+    { id: "p1-me-3-4", file: "p1-math-en.js", unit: "Chapter 3: Addition", title: "Making Addition Stories" },
+    { id: "p1-me-4-1", file: "p1-math-en.js", unit: "Chapter 4: Subtraction", title: "Subtraction (Part 1)" },
+    { id: "p1-me-4-2", file: "p1-math-en.js", unit: "Chapter 4: Subtraction", title: "Subtraction (Part 2)" },
+    { id: "p1-me-4-3", file: "p1-math-en.js", unit: "Chapter 4: Subtraction", title: "Subtraction with Zero \"0\"" },
+    { id: "p1-me-4-4", file: "p1-math-en.js", unit: "Chapter 4: Subtraction", title: "What Is the Difference?" },
+    { id: "p1-me-4-5", file: "p1-math-en.js", unit: "Chapter 4: Subtraction", title: "Making Subtraction Stories" },
+    { id: "p1-me-5-1", file: "p1-math-en.js", unit: "Chapter 5: Comparing Lengths", title: "Which One Is Longer?" },
+    { id: "p1-me-5-2", file: "p1-math-en.js", unit: "Chapter 5: Comparing Lengths", title: "How Can We Measure?" },
+    { id: "p1-me-5-3", file: "p1-math-en.js", unit: "Chapter 5: Comparing Lengths", title: "Let's Compare Lengths" },
+    { id: "p1-me-6-1", file: "p1-math-en.js", unit: "Chapter 6: Representing Data", title: "Representing Data with Pictures" },
+    { id: "p1-me-6-2", file: "p1-math-en.js", unit: "Chapter 6: Representing Data", title: "What We Learn from Results" },
+    { id: "p1-me-6-3", file: "p1-math-en.js", unit: "Chapter 6: Representing Data", title: "Let's Compare Results" },
+    { id: "p1-me-7-1", file: "p1-math-en.js", unit: "Chapter 7: Numbers Greater than 10", title: "Numbers up to 20" },
+    { id: "p1-me-7-2", file: "p1-math-en.js", unit: "Chapter 7: Numbers Greater than 10", title: "Ten and Some Number (from 1 to 10)" },
+    { id: "p1-me-7-3", file: "p1-math-en.js", unit: "Chapter 7: Numbers Greater than 10", title: "Number Line" },
+    { id: "p1-me-7-4", file: "p1-math-en.js", unit: "Chapter 7: Numbers Greater than 10", title: "Adding and Subtracting Numbers (Part 1)" },
+    { id: "p1-me-7-5", file: "p1-math-en.js", unit: "Chapter 7: Numbers Greater than 10", title: "Adding and Subtracting Numbers (Part 2)" },
+    { id: "p1-me-7-6", file: "p1-math-en.js", unit: "Chapter 7: Numbers Greater than 10", title: "Numbers Greater than 20" },
+    { id: "p1-me-8-1", file: "p1-math-en.js", unit: "Chapter 8: Reading the Clock", title: "Telling Time on a Clock" },
+    { id: "p1-me-9-1", file: "p1-math-en.js", unit: "Chapter 9: Operations with 3 Numbers", title: "Adding Three Numbers" },
+    { id: "p1-me-9-2", file: "p1-math-en.js", unit: "Chapter 9: Operations with 3 Numbers", title: "Subtracting Three Numbers" },
+    { id: "p1-me-9-3", file: "p1-math-en.js", unit: "Chapter 9: Operations with 3 Numbers", title: "Calculating with Three Numbers" }
+  ];
   LESSONS["p1/arabic"] = [
     { id: "p1-ar-1-1", file: "p1-ar.js", unit: "قبل الوحدة: آداب الفصل والتهيئة", title: "آداب الفصل" },
     { id: "p1-ar-1-2", file: "p1-ar.js", unit: "قبل الوحدة: آداب الفصل والتهيئة", title: "التهيئة" },
