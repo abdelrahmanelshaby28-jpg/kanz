@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221r";
+window.BUILD = "20261221s";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1100,7 +1100,7 @@ LESSONS["p4/religion"] = [
 
 // ===================== الصف الثالث الإعدادي (الفصل الدراسي الأول) =====================
 (() => {
-  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-math-u1b.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js"]);
+  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-math-u1b.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-sci-u2b.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign({ id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M3_READY.has(file) ? { file } : {})));
@@ -1165,6 +1165,38 @@ LESSONS["p4/religion"] = [
     add("m3/science", "m3-sci", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
     add("m3/science_en", "m3-scie", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
   });
+  // علوم ثالثة إعدادي: إضافة درس الدوائر الكهربية (الوحدة 2 كما في الكتاب)
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m3/science"] = [
+      L("m3-sci-1-1", "m3-sci-u1.js", "الوحدة 1: التفاعلات الكيميائية وأثرها على البيئة", "أنواع التفاعلات الكيميائية"),
+      L("m3-sci-1-2", "m3-sci-u1.js", "الوحدة 1: التفاعلات الكيميائية وأثرها على البيئة", "تفاعلات الاحتراق والتلوث البيئي"),
+      L("m3-sci-1-3", "m3-sci-u1.js", "الوحدة 1: التفاعلات الكيميائية وأثرها على البيئة", "التدخين وأضراره"),
+      L("m3-sci-2-1", "m3-sci-u2.js", "الوحدة 2: الكهربية", "التيار الكهربي"),
+      L("m3-sci-2-4", "m3-sci-u2b.js", "الوحدة 2: الكهربية", "الدوائر الكهربية"),
+      L("m3-sci-2-2", "m3-sci-u2.js", "الوحدة 2: الكهربية", "المقاومة الكهربية وقانون أوم"),
+      L("m3-sci-2-3", "m3-sci-u2.js", "الوحدة 2: الكهربية", "القوى الكهربية والمغناطيسية"),
+      L("m3-sci-3-1", "m3-sci-u3.js", "الوحدة 3: تنوع الصفات في الكائنات الحية", "الوراثة وتنوع الصفات"),
+      L("m3-sci-3-2", "m3-sci-u3.js", "الوحدة 3: تنوع الصفات في الكائنات الحية", "الانتخاب الطبيعي والانتخاب الصناعي"),
+      L("m3-sci-4-1", "m3-sci-u4.js", "الوحدة 4: تأريخ كوكب الأرض", "السجل الحفري والزمن الجيولوجي")
+    ];
+  })();
+  // Science (لغات) ثالثة إعدادي: إضافة درس Electric circuits
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m3/science_en"] = [
+      L("m3-scie-1-1", "m3-sci-u1.js", "Unit 1: Chemical Reactions and the Environment", "Types of chemical reactions"),
+      L("m3-scie-1-2", "m3-sci-u1.js", "Unit 1: Chemical Reactions and the Environment", "Combustion reactions and pollution"),
+      L("m3-scie-1-3", "m3-sci-u1.js", "Unit 1: Chemical Reactions and the Environment", "Smoking and its hazards"),
+      L("m3-scie-2-1", "m3-sci-u2.js", "Unit 2: Electricity", "The electric current"),
+      L("m3-scie-2-4", "m3-sci-u2b.js", "Unit 2: Electricity", "Electric circuits"),
+      L("m3-scie-2-2", "m3-sci-u2.js", "Unit 2: Electricity", "Electrical resistance and Ohm's law"),
+      L("m3-scie-2-3", "m3-sci-u2.js", "Unit 2: Electricity", "Electric and magnetic forces"),
+      L("m3-scie-3-1", "m3-sci-u3.js", "Unit 3: Variation of Traits in Living Organisms", "Heredity and variation of traits"),
+      L("m3-scie-3-2", "m3-sci-u3.js", "Unit 3: Variation of Traits in Living Organisms", "Natural and artificial selection"),
+      L("m3-scie-4-1", "m3-sci-u4.js", "Unit 4: Dating Planet Earth", "The fossil record and geological time")
+    ];
+  })();
   [["قيم تحمي شبابنا", ["الاستماع: آداب التعامل مع الوالدين", "القراءة: أغلى من الذهب", "القواعد: اسم الفاعل", "الكتابة: النص الإقناعي", "القراءة: الصداقة", "القواعد: اسم المفعول", "النص الشعري: تحية للشباب"]],
    ["نحو تفكير سليم", ["الاستماع: ثمرة القراءة", "القراءة: أفضل النعم", "القواعد: صيغ المبالغة", "الإملاء: الهمزة المتوسطة", "القراءة: خير جليس", "القواعد: اسم المكان", "النص الشعري: تاج الفضائل"]],
    ["أنا والمستقبل", ["الاستماع: بناء المستقبل في عصر الآلة", "القراءة: حرفتك بين يديك", "القواعد: اسم الزمان", "القراءة: مستقبل مصر في الزراعة", "القواعد: اسم الآلة", "الإملاء: الهمزة المتطرفة", "النص الشعري: اصنع بيدك مجدك"]]
