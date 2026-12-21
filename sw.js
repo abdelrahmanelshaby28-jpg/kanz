@@ -119,6 +119,7 @@ const FILES = [
  "content/lessons/m3-soc-u4.js",
  "content/lessons/m3-soc-u4b.js",
  "content/lessons/p1-ar.js",
+ "content/lessons/p1-en.js",
  "content/lessons/p1-math-u1.js",
  "content/lessons/p1-math-u2.js",
  "content/lessons/p1-math-u3.js",
