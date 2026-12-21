@@ -1,5 +1,60 @@
 /* كي جي 1 – التربية الدينية الإسلامية (ملف واحد لكل الدروس) */
 (() => {
+
+  /* تفسير لكل سؤال: جملة قصيرة تقول لماذا الإجابة صحيحة، مشتقة من نص السؤال وإجابته */
+  (() => {
+    const g = (typeof window !== "undefined") ? window : globalThis;
+    const inner = g.registerLesson;
+    const SHAPE = { "دائرة": "الدائرة شكل مستدير ليس له أركان.", "مربع": "المربع له أربعة أضلاع متساوية.", "مستطيل": "المستطيل له أربعة أضلاع، ضلعان منها أطول.", "مثلث": "المثلث له ثلاثة أضلاع.", "circle": "A circle is round and has no corners.", "square": "A square has four equal sides.", "rectangle": "A rectangle has four sides, two longer than the other two.", "triangle": "A triangle has three sides." };
+    const COL = { "أحمر": "الأحمر|الحمراء", "أزرق": "الأزرق|الزرقاء", "أصفر": "الأصفر|الصفراء", "أخضر": "الأخضر|الخضراء", "برتقالي": "البرتقالي|البرتقالية", "بنفسجي": "البنفسجي|البنفسجية", "وردي": "الوردي|الوردية", "بني": "البني|البنية", "أسود": "الأسود|السوداء", "أبيض": "الأبيض|البيضاء" };
+    const COLE = { red: "red", blue: "blue", yellow: "yellow", green: "green", orange: "orange", purple: "purple", pink: "pink", brown: "brown", black: "black", white: "white" };
+    const fem = w => /[ةه]$/.test(String(w).trim());
+    const explain = q => {
+      const t = String(q.q || ""), a = String((q.o && q.o[0]) || ""), en = /[a-z]/i.test(t);
+      if (q.t !== undefined) return q.t ? "المقارنة صحيحة." : "المقارنة غير صحيحة، والعكس هو الصحيح.";
+      if (/أول آية/.test(t)) return `${a} هي أول آية في السورة.`;
+      if (/آخر آية/.test(t)) return `${a} هي آخر آية في السورة.`;
+      if (!/<svg/i.test(a)) { for (const k in SHAPE) if (a.indexOf(k) >= 0) return SHAPE[k]; }
+      if (/لون|color/i.test(t) && !/<svg/i.test(a)) return en ? `Its color is ${a}.` : `لون هذا الشكل ${a}.`;
+      if (/أين |where|^Find the/i.test(t)) {
+        for (const k in SHAPE) {
+          const q2 = t.toLowerCase();
+          if (k.length > 2 && q2.indexOf(k.toLowerCase()) >= 0) {
+            let col = "", cole = "";
+            for (const c in COL) if (q2.indexOf(c) >= 0) { col = " " + COL[c].split("|")[fem(k) ? 1 : 0]; break; }
+            for (const c in COLE) if (q2.indexOf(c) >= 0) { cole = " " + COLE[c]; break; }
+            const head = en ? `This is the${cole} ${k}. ` : `${fem(k) ? "هذه هي" : "هذا هو"} ال${k}${col}. `;
+            return head + SHAPE[k];
+          }
+        }
+      }
+      const named = /<svg/i.test(a) ? "" : a;
+      const cmp = (ar, en2) => en ? (named ? `${named} is the ${en2}.` : `This is the ${en2} one.`) : (named ? `${named} ${fem(named) ? "هي" : "هو"} ${ar}.` : `هذا هو ${ar} بين المعروض.`);
+      if (/أثقل|heaviest|heavier/i.test(t)) return cmp("الأثقل", "heaviest");
+      if (/أخفّ|أخف|lightest|lighter/i.test(t)) return cmp("الأخفّ", "lightest");
+      if (/أصغر|smaller|smallest/i.test(t)) return cmp("الأصغر", "smallest");
+      if (/أكبر|bigger|biggest|largest/i.test(t)) return cmp("الأكبر", "biggest");
+      if (/أطول|tallest|longest/i.test(t)) return en ? "This is the tallest one." : "هذا هو الأطول بين المعروض.";
+      if (/أقصر|shortest/i.test(t)) return en ? "This is the shortest one." : "هذا هو الأقصر بين المعروض.";
+      if (/مختلف|different/i.test(t)) return en ? "The others are the same kind; this one is different." : "بقية الأشكال من نوع واحد، وهذا هو المختلف.";
+      if (/أكثر|أقل|more|fewer/i.test(t)) return en ? "This group has the number the question asks for." : "هذه هي المجموعة التي فيها العدد المطلوب في السؤال.";
+      if (/يتكرر|repeats/i.test(t)) return en ? `The repeating part is ${a}.` : `الجزء الذي يتكرر هو ${a}.`;
+      if (/يأتي بعد|comes next/i.test(t)) return en ? "The pattern repeats in order, so this one comes next." : "النمط يتكرر بالترتيب، فهذا هو التالي.";
+      if (/صوت|sound/i.test(t)) return en ? `${a} makes this sound.` : `هذا الصوت يصدره ${a}.`;
+      if (/في هذا الصف/.test(t)) return `نبدأ من اليمين، وهذه هي الصورة ${/الأخيرة/.test(t) ? "الأخيرة" : "الأولى"} في الصف.`;
+      if (/نستيقظ|wake/i.test(t)) return "في الصباح نستيقظ ونبدأ يومنا.";
+      if (/ننام|sleep/i.test(t)) return "في الليل ننام ونستريح.";
+      if (/﴿/.test(a)) return `${a} هي الآية التي يسأل عنها السؤال.`;
+      return "";
+    };
+    g.registerLesson = d => {
+      (d.levels || []).forEach(lv => (lv.questions || []).forEach(q => {
+        if (q && !q.e) q.e = explain(q);
+      }));
+      inner(d);
+    };
+  })();
+
   let seed = 3;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
