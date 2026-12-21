@@ -2590,4 +2590,148 @@
     terms: [{ t: "twelve", d: "12" }, { t: "eleven", d: "11" }, { t: "match", d: "join the two that go together" }]
   });
 
+  // ===== KG2 English Term 2 – end-of-term Review pages, printed 106-109 (PDF = printed + 4) =====
+  unitLesson({
+    id: "kg2-en-t2end1", title: "Term 2 End-of-Term Review: Beginning Letters", names: UT2,
+    intro: "Match each picture to its beginning letter, then circle the picture that matches the letter. ✏️",
+    letters: ["Z", "N", "E"],
+    vocab: [["zoo", "🦁"], ["nuts", "🥜"], ["eggs", "🥚"], ["truck", "🚚"], ["yo-yo", "🪀"], ["alligator", "🐊"], ["box", "📦"], ["hippo", "🦛"], ["igloo", "🧊"], ["match", "🔗"]],
+    sentences: [
+      ["Match each picture to its beginning letter: zoo → ...... . 🦁", "z", "z-o-o."],
+      ["Match each picture to its beginning letter: nuts → ...... . 🥜", "n", "n-u-t-s."],
+      ["Match each picture to its beginning letter: eggs → ...... . 🥚", "e", "e-g-g-s."],
+      ["Circle the picture that matches the letter t: the ...... . 🚚", "truck", "t-r-u-c-k."],
+      ["Circle the picture that matches the letter a: the ...... . 🐊", "alligator", "a-l-l-i-g-a-t-o-r."],
+      ["Circle the picture that matches the letter h: the ...... . 🦛", "hippo", "h-i-p-p-o."],
+      ["An ...... starts with the letter i. 🧊", "igloo", "i-g-l-o-o."],
+      ["A ...... starts with the letter b. 📦", "box", "b-o-x."],
+      ["A ...... starts with the letter y. 🪀", "yo-yo", "y-o-y-o."]
+    ],
+    facts: [
+      ["The page asks you to match each picture to its beginning letter.", true, "Read the page."],
+      ["The page asks you to circle the picture that matches the letter.", true, "Read the page."],
+      ["zoo starts with the letter z.", true, "z-o-o."],
+      ["nuts start with the letter n.", true, "n-u-t-s."],
+      ["eggs start with the letter e.", true, "e-g-g-s."],
+      ["truck starts with the letter t.", true, "t-r-u-c-k."],
+      ["alligator starts with the letter a.", true, "a-l-l-i-g-a-t-o-r."],
+      ["hippo starts with the letter h.", true, "h-i-p-p-o."],
+      ["The yo-yo is the picture for the letter t.", false, "The truck is the picture for t."],
+      ["The box is the picture for the letter a.", false, "The alligator is the picture for a."],
+      ["The igloo is the picture for the letter h.", false, "The hippo is the picture for h."],
+      ["zoo starts with the letter s.", false, "It starts with z."],
+      ["eggs start with the letter n.", false, "They start with e."]
+    ],
+    sections: [
+      { icon: "🔤", h: "Review (page 106)", html: `<p><b>Match each picture to its beginning letter:</b> zoo → z · nuts → n · eggs → e.</p><p><b>Circle the picture that matches the letter:</b> t (truck · yo-yo) · a (alligator · box) · h (hippo · igloo).</p>` }
+    ],
+    terms: [{ t: "beginning letter", d: "the first letter of a word" }, { t: "match", d: "join the two that go together" }, { t: "zoo", d: "where wild animals live" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2end2", title: "Term 2 End-of-Term Review: Count and Circle", names: UT2,
+    intro: "Count the butterflies, circle the correct number, then connect the dots from 1 to 20. 🔢",
+    letters: ["B", "C", "N"],
+    vocab: [["count", "🔢"], ["circle", "⭕"], ["butterflies", "🦋"], ["dots", "•"], ["number", "🔢"], ["thirteen", "13"], ["fifteen", "15"], ["seventeen", "17"], ["twenty", "20"], ["connect", "✏️"]],
+    sentences: [
+      ["Count and circle the correct ...... . 🔢", "number", "Read the page."],
+      ["The first group: circle 13 or ...... . 🦋", "12", "Read the page."],
+      ["The second group: circle 15 or ...... . 🦋", "19", "Read the page."],
+      ["The third group: circle 17 or ...... . 🦋", "16", "Read the page."],
+      ["Connect the ...... from 1 to 20. ✏️", "dots", "Read the page."],
+      ["Connect the dots from 1 to ...... . 🔢", "20", "Read the page."],
+      ["Count the ...... in each group. 🦋", "butterflies", "Read the page."],
+      ["...... the correct number. ⭕", "Circle", "Read the page."]
+    ],
+    facts: [
+      ["The page asks you to count and circle the correct number.", true, "Read the page."],
+      ["The page asks you to connect the dots from 1 to 20.", true, "Read the page."],
+      ["The page shows three groups of butterflies.", true, "Look at the page."],
+      ["The first group asks you to choose between 13 and 12.", true, "Read the page."],
+      ["The second group asks you to choose between 15 and 19.", true, "Read the page."],
+      ["The third group asks you to choose between 17 and 16.", true, "Read the page."],
+      ["13 is more than 12.", true, "Yes."],
+      ["19 is less than 15.", false, "19 is more than 15."],
+      ["17 is more than 16.", true, "Yes."],
+      ["The page asks you to connect the dots from 1 to 12.", false, "From 1 to 20."],
+      ["There are 20 numbers to join.", true, "Yes."],
+      ["Joining the dots makes a picture.", true, "Yes."],
+      ["The page asks you to write the numbers.", false, "It asks you to circle them."]
+    ],
+    sections: [
+      { icon: "🔢", h: "Review (page 107)", html: `<p><b>Count and circle the correct number:</b> (13 - 12) · (15 - 19) · (17 - 16).</p><p><b>Connect the dots from 1 to 20.</b></p>` }
+    ],
+    terms: [{ t: "count", d: "say the numbers in order" }, { t: "connect", d: "join one to the next" }, { t: "twenty", d: "20" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2end3", title: "Term 2 End-of-Term Review: Count and Match", names: UT2,
+    intro: "Count the vans, the trees and the bricks, then match them to 14, 11 and 18. 🚐",
+    letters: ["V", "T", "B"],
+    vocab: [["vans", "🚐"], ["trees", "🌳"], ["bricks", "🧱"], ["count", "🔢"], ["match", "🔗"], ["fourteen", "14"], ["eleven", "11"], ["eighteen", "18"], ["groups", "👀"], ["numbers", "🔢"]],
+    sentences: [
+      ["Count and ...... : vans, trees and bricks. 🔗", "match", "Read the page."],
+      ["Count the ...... . 🚐", "vans", "Read the page."],
+      ["Count the ...... . 🌳", "trees", "Read the page."],
+      ["Count the ...... . 🧱", "bricks", "Read the page."],
+      ["The numbers on the page are 14, 11 and ...... . 🔢", "18", "Read the page."],
+      ["14 is ...... . 🔢", "fourteen", "14 is fourteen."],
+      ["11 is ...... . 🔢", "eleven", "11 is eleven."],
+      ["18 is ...... . 🔢", "eighteen", "18 is eighteen."]
+    ],
+    facts: [
+      ["The page asks you to count and match.", true, "Read the page."],
+      ["The page shows vans, trees and bricks.", true, "Look at the page."],
+      ["The numbers printed on the page are 14, 11 and 18.", true, "Look at the page."],
+      ["14 comes after 13.", true, "Yes."],
+      ["18 is more than 14.", true, "Yes."],
+      ["11 is more than 14.", false, "11 is less than 14."],
+      ["The page asks you to count cars.", false, "It shows vans."],
+      ["There are three groups of pictures.", true, "Yes."],
+      ["14 is less than 18.", true, "Yes."],
+      ["11 is the smallest of the three numbers.", true, "Yes."],
+      ["18 is the smallest of the three numbers.", false, "11 is the smallest."],
+      ["The page asks you to write the numbers.", false, "It asks you to count and match."],
+      ["\"vans\" starts with V.", true, "v-a-n-s."]
+    ],
+    sections: [
+      { icon: "🚐", h: "Review (page 108)", html: `<p><b>Count and match:</b> the vans · the trees · the bricks, to the numbers <b>14 · 11 · 18</b>.</p>` }
+    ],
+    terms: [{ t: "fourteen", d: "14" }, { t: "eleven", d: "11" }, { t: "eighteen", d: "18" }]
+  });
+  unitLesson({
+    id: "kg2-en-t2end4", title: "Term 2 End-of-Term Review: Who Am I?", names: UT2,
+    intro: "Colour the correct box, then listen and match each job to the right person. 🧑‍🚒",
+    letters: ["V", "C", "F"],
+    vocab: [["vegetable", "🥕"], ["healthy", "💪"], ["carrot", "🥕"], ["orange", "🍊"], ["chicken", "🍗"], ["firefighter", "🧑‍🚒"], ["police officer", "👮"], ["teacher", "🧑‍🏫"], ["fire station", "🚒"], ["school", "🏫"]],
+    sentences: [
+      ["The carrot is a ...... . 🥕", "vegetable", "The page says so."],
+      ["The orange is a ...... . 🍊", "fruit", "An orange is a fruit."],
+      ["...... is healthy. 🍗", "Chicken", "The page says so."],
+      ["I work at the fire station. I put out fire. I am a ...... . 🧑‍🚒", "firefighter", "Read the page."],
+      ["I work at the police station. I keep people safe. I am a ...... . 👮", "police officer", "Read the page."],
+      ["I work at the school. I teach students to read and write. I am a ...... . 🧑‍🏫", "teacher", "Read the page."],
+      ["Look, listen, and colour the correct ...... . ✅", "box", "Read the page."],
+      ["Who am I? Listen and ...... . 🔗", "match", "Read the page."]
+    ],
+    facts: [
+      ["The page says: the carrot is a vegetable.", true, "Read the page."],
+      ["The page says: the orange is a vegetable.", false, "An orange is a fruit."],
+      ["The page says: chicken is healthy.", true, "Read the page."],
+      ["The firefighter works at the fire station and puts out fire.", true, "Read the page."],
+      ["The police officer works at the police station and keeps people safe.", true, "Read the page."],
+      ["The teacher works at the school and teaches students to read and write.", true, "Read the page."],
+      ["The teacher puts out fire.", false, "The firefighter does."],
+      ["The firefighter teaches students to read and write.", false, "The teacher does."],
+      ["The police officer works at the school.", false, "At the police station."],
+      ["The page asks you to colour the correct box.", true, "Read the page."],
+      ["The page asks: who am I? Listen and match.", true, "Read the page."],
+      ["A carrot is a fruit.", false, "It is a vegetable."],
+      ["An orange is a fruit.", true, "Yes."]
+    ],
+    sections: [
+      { icon: "✅", h: "Review (page 109) — look, listen, and colour the correct box", html: `<p>The carrot is a vegetable. ✓ / ✗<br>The orange is a vegetable. ✓ / ✗<br>Chicken is healthy. ✓ / ✗</p>` },
+      { icon: "👮", h: "Who am I? Listen and match", html: `<p><b>"I work at the fire station. I put out fire."</b><br><b>"I work at the police station. I keep people safe."</b><br><b>"I work at the school. I teach students to read and write."</b></p>` }
+    ],
+    terms: [{ t: "vegetable", d: "carrot, cucumber, potato" }, { t: "healthy", d: "good for your body" }, { t: "police officer", d: "keeps people safe" }]
+  });
+
 })();

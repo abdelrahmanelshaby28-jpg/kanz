@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222af";
+window.BUILD = "20261222ag";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -566,6 +566,10 @@ const LESSONS = {
     { id: "kg2-en-bm8", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Count and Circle" },
     { id: "kg2-en-bm9", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Count and Match" },
     { id: "kg2-en-bm10", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Actions and Clothes" },
+    { id: "kg2-en-t2end1", file: "kg2-en.js", unit: "Term 2: End-of-Term Review (from the book)", title: "End-of-Term Review: Beginning Letters" },
+    { id: "kg2-en-t2end2", file: "kg2-en.js", unit: "Term 2: End-of-Term Review (from the book)", title: "End-of-Term Review: Count and Circle" },
+    { id: "kg2-en-t2end3", file: "kg2-en.js", unit: "Term 2: End-of-Term Review (from the book)", title: "End-of-Term Review: Count and Match" },
+    { id: "kg2-en-t2end4", file: "kg2-en.js", unit: "Term 2: End-of-Term Review (from the book)", title: "End-of-Term Review: Who Am I?" },
     { id: "kg2-en-5", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Colors" },
     { id: "kg2-en-6", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Animals" },
     { id: "kg2-en-1", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters A to F" },
