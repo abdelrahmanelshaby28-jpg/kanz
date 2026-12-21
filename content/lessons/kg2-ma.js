@@ -221,20 +221,20 @@
     K.forEach(k => CL.forEach(c => {
       P[0].push(C((en ? "What is this shape? " : "ما اسم هذا الشكل؟ ") + draw(k, c), [nm(k), ...K.filter(x => x !== k).map(nm)], en ? `It is a ${nm(k)}.` : `هذا ${nm(k)}.`));
       const others = K.filter(x => x !== k).map((x, i) => draw(x, CL[(CL.indexOf(c) + i + 1) % CL.length]));
-      P[1].push(C(en ? `Find the ${cn(c)} ${nm(k)}:` : `أين ${nm(k) === "دائرة" ? "الدائرة" : "ال" + nm(k)} ال${cn(c)}${nm(k) === "دائرة" ? "اء" : ""}؟`, [draw(k, c), ...others], ""));
-      P[5].push(C((en ? "What color is this shape? " : "ما لون هذا الشكل؟ ") + draw(k, c), [cn(c), ...shuf(CL.filter(x => x !== c)).slice(0, 3).map(cn)], ""));
+      P[1].push(C(en ? `Find the ${cn(c)} ${nm(k)}:` : `أين ${nm(k) === "دائرة" ? "الدائرة" : "ال" + nm(k)} ال${cn(c)}${nm(k) === "دائرة" ? "اء" : ""}؟`, [draw(k, c), ...others], en ? `It is the ${cn(c)} ${nm(k)}.` : `الشكل المطلوب هو ${nm(k)} بلون ${cn(c)}.`));
+      P[5].push(C((en ? "What color is this shape? " : "ما لون هذا الشكل؟ ") + draw(k, c), [cn(c), ...shuf(CL.filter(x => x !== c)).slice(0, 3).map(cn)], en ? `The color is ${cn(c)}.` : `لونه ${cn(c)}.`));
     }));
     // fix Arabic feminine color names for the circle
     P[1].forEach(q => { q.q = q.q.replace("الأحمراء", "الحمراء").replace("الأخضراء", "الخضراء").replace("الأزرقاء", "الزرقاء").replace("الأصفراء", "الصفراء").replace("البرتقالياء", "البرتقالية").replace("البنفسجياء", "البنفسجية"); });
-    K.forEach(k => SHP[k].obj.forEach(o => P[2].push(C((en ? "This thing looks like which shape? " : "هذا الشيء يشبه أيّ شكل؟ ") + `<span style="font-size:1.6em">${o}</span>`, [nm(k), ...K.filter(x => x !== k).map(nm)], ""))));
+    K.forEach(k => SHP[k].obj.forEach(o => P[2].push(C((en ? "This thing looks like which shape? " : "هذا الشيء يشبه أيّ شكل؟ ") + `<span style="font-size:1.6em">${o}</span>`, [nm(k), ...K.filter(x => x !== k).map(nm)], en ? `It looks like a ${nm(k)}.` : `هذا الشيء يشبه ${nm(k)}.`))));
     K.forEach(k => {
       P[3].push(C(en ? `How many sides does a ${nm(k)} have?` : `كم ضلعًا لل${nm(k) === "دائرة" ? "دائرة" : nm(k)}؟`, nOpts(SHP[k].s, 0, 5).map(D), k === "circle" ? (en ? "A circle has no straight sides." : "الدائرة ليس لها أضلاع مستقيمة.") : D(SHP[k].s)));
       P[3].push(C(en ? `How many corners does a ${nm(k)} have?` : `كم ركنًا لل${nm(k)}؟`, nOpts(SHP[k].s, 0, 5).map(D), k === "circle" ? (en ? "A circle has no corners: it is round." : "الدائرة ليس لها أركان، فهي مستديرة.") : D(SHP[k].s)));
     });
-    P[3].push(C(en ? "Which shape is round with no corners?" : "أيّ شكل مستدير ليس له أركان؟", ["circle", "square", "triangle", "rectangle"].map(k => nm(k === "rectangle" ? "rect" : k)), ""));
-    P[3].push(C(en ? "Which shape has 3 sides?" : `أيّ شكل له ${D(3)} أضلاع؟`, [nm("triangle"), nm("square"), nm("rect"), nm("circle")], ""));
-    P[3].push(C(en ? "Which shape has 4 equal sides?" : "أيّ شكل له ٤ أضلاع متساوية؟", [nm("square"), nm("rect"), nm("triangle"), nm("circle")], ""));
-    P[3].push(C(en ? "Which shape has 2 long sides and 2 short sides?" : "أيّ شكل له ضلعان طويلان وضلعان قصيران؟", [nm("rect"), nm("square"), nm("triangle"), nm("circle")], ""));
+    P[3].push(C(en ? "Which shape is round with no corners?" : "أيّ شكل مستدير ليس له أركان؟", ["circle", "square", "triangle", "rectangle"].map(k => nm(k === "rectangle" ? "rect" : k)), en ? "The circle is round and has no corners." : "الدائرة مستديرة وليس لها أركان."));
+    P[3].push(C(en ? "Which shape has 3 sides?" : `أيّ شكل له ${D(3)} أضلاع؟`, [nm("triangle"), nm("square"), nm("rect"), nm("circle")], en ? "A triangle has 3 sides." : "المثلث له ثلاثة أضلاع."));
+    P[3].push(C(en ? "Which shape has 4 equal sides?" : "أيّ شكل له ٤ أضلاع متساوية؟", [nm("square"), nm("rect"), nm("triangle"), nm("circle")], en ? "A square has 4 equal sides." : "المربع له أربعة أضلاع متساوية."));
+    P[3].push(C(en ? "Which shape has 2 long sides and 2 short sides?" : "أيّ شكل له ضلعان طويلان وضلعان قصيران؟", [nm("rect"), nm("square"), nm("triangle"), nm("circle")], en ? "A rectangle has 2 long sides and 2 short sides." : "المستطيل له ضلعان طويلان وضلعان قصيران."));
     // counting shapes
     K.forEach((k, i) => [2, 3, 4, 5].forEach((n, j) => {
       const c = CL[(i + j) % CL.length];
@@ -248,7 +248,7 @@
     // odd one out
     K.forEach(k => CL.slice(0, 4).forEach((c, j) => {
       const o = K[(K.indexOf(k) + 1 + j % 3) % 4];
-      P[8].push(C(en ? "Which shape is different? " : "أيّ شكل مختلف عن الباقي؟ ", [draw(o, c), draw(k, c), draw(k, CL[(CL.indexOf(c) + 1) % 6]), draw(k, CL[(CL.indexOf(c) + 2) % 6])], ""));
+      P[8].push(C(en ? "Which shape is different? " : "أيّ شكل مختلف عن الباقي؟ ", [draw(o, c), draw(k, c), draw(k, CL[(CL.indexOf(c) + 1) % 6]), draw(k, CL[(CL.indexOf(c) + 2) % 6])], en ? `The different shape is the ${nm(o)}.` : `الشكل المختلف هو ${nm(o)}.`));
     }));
     // make the odd-one-out stems distinct
     P[8].forEach((q, i) => q.q += ` (${D(i + 1)})`);
@@ -290,7 +290,7 @@
       if (j % 2 === 0) {
         const alts = TPL.filter((_, k) => k !== ti).map(([, v]) => v.map(k => tr[k]).join(""));
         const uniqAlts = [...new Set(alts)].filter(a => a !== u.map(k => tr[k]).join(""));
-        P[6].push(C((en ? "Which part repeats? " : "ما الجزء الذي يتكرر؟ ") + seq.join(" "), [u.map(k => tr[k]).join(""), ...uniqAlts].slice(0, 4), ""));
+        P[6].push(C((en ? "Which part repeats? " : "ما الجزء الذي يتكرر؟ ") + seq.join(" "), [u.map(k => tr[k]).join(""), ...uniqAlts].slice(0, 4), (en ? `The part that repeats is: ${u.map(k => tr[k]).join("")}` : `الجزء المتكرر هو: ${u.map(k => tr[k]).join("")}`)));
       }
       // true / false
       if (j % 2 === 1) {
@@ -310,7 +310,7 @@
     for (let i = 0; i < 12; i++) {
       const a = [K[i % 4], CL[i % 6]], b = [K[(i + 1) % 4], CL[(i + 2) % 6]];
       const seq = [a, b, a, b, a].map(x => draw(x[0], x[1])).join(" ");
-      P[9].push(C((en ? "What comes next? " : "ماذا يأتي بعد ذلك؟ ") + seq, [draw(b[0], b[1]), draw(a[0], a[1]), draw(K[(i + 2) % 4], CL[(i + 4) % 6]), draw(b[0], CL[(i + 5) % 6])], ""));
+      P[9].push(C((en ? "What comes next? " : "ماذا يأتي بعد ذلك؟ ") + seq, [draw(b[0], b[1]), draw(a[0], a[1]), draw(K[(i + 2) % 4], CL[(i + 4) % 6]), draw(b[0], CL[(i + 5) % 6])], (en ? `The answer is ${a[0]} ${a[1]}.` : `الإجابة هي ${a[0]} ${a[1]}.`)));
     }
     const names = en ? ["AB patterns", "AAB and ABB", "ABC patterns", "AABB patterns", "Find the missing one", "Missing in the middle", "Which part repeats?", "True or false?", "Number patterns", "Shape patterns"]
                      : ["نمط أ ب", "نمط أ أ ب و أ ب ب", "نمط أ ب ج", "نمط أ أ ب ب", "أكمل الناقص", "الناقص في الوسط", "ما الذي يتكرر؟", "صح أم خطأ؟", "أنماط الأعداد", "أنماط الأشكال"];
@@ -360,8 +360,8 @@
     P[6].push(C("ما الكلمة التي تعني اليوم الذي بعد اليوم؟", ["غدًا", "أمس", "الآن", "ليلًا"], "غدًا = اليوم الذي بعد اليوم."));
     P[6].push(C("ما الكلمة التي تعني اليوم الذي قبل اليوم؟", ["أمس", "غدًا", "صباحًا", "بعد غد"], "أمس = اليوم الذي قبل اليوم."));
     P[6].push(C("أيّ هذه يأتي في السنة مرة واحدة؟", ["شهر يناير", "يوم السبت", "يوم الأحد", "يوم الاثنين"], "كل يوم من أيام الأسبوع يأتي كل أسبوع، أما يناير فمرة في السنة."));
-    P[6].push(C("نستيقظ ونذهب إلى الروضة في:", ["الصباح", "منتصف الليل", "آخر الليل", "وقت النوم"], ""));
-    P[6].push(C("ننام في:", ["الليل", "الصباح الباكر بعد الاستيقاظ", "الظهر في الروضة", "وقت الفطار"], ""));
+    P[6].push(C("نستيقظ ونذهب إلى الروضة في:", ["الصباح", "منتصف الليل", "آخر الليل", "وقت النوم"], "نستيقظ في الصباح ونذهب إلى الروضة في الصباح."));
+    P[6].push(C("ننام في:", ["الليل", "الصباح الباكر بعد الاستيقاظ", "الظهر في الروضة", "وقت الفطار"], "ننام في الليل."));
     for (let k = 1; k <= 3; k++) DAYS.forEach((d, i) => { if ((i + k) % 2) P[8].push(C(`إذا كان اليوم ${d}، فبعد ${D(k + 1)} ${k + 1 === 2 ? "يومين" : "أيام"} يكون:`, o4(DAYS, DAYS[(i + k + 1) % 7]), `نعدّ: ${Array.from({ length: k + 2 }, (_, j) => DAYS[(i + j) % 7]).join(" ← ")}.`)); });
     MON.forEach((m, i) => { if (i < 10) P[9].push(T(`شهر ${MON[i + 1]} يأتي بعد شهر ${i % 2 ? m : MON[i + 2]}.`, i % 2 === 1, `بعد ${m} يأتي ${MON[i + 1]}.`)); });
     DAYS.forEach((d, i) => P[9].push(T(`يوم ${DAYS[(i + 1) % 7]} يأتي بعد يوم ${i % 2 ? d : DAYS[(i + 2) % 7]}.`, i % 2 === 1, `بعد ${d} يأتي ${DAYS[(i + 1) % 7]}.`)));
