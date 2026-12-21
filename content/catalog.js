@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ba";
+window.BUILD = "20261222bb";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -953,7 +953,7 @@ LESSONS["p2/religion"] = [
 
 // ===================== الصف الثاني الابتدائي (الفصل الدراسي الأول) =====================
 (() => {
-  const P2_READY = new Set(["p2-mar-u1.js", "p2-mar-u2.js", "p2-mar-u3.js", "p2-mar-u4.js", "p2-mar-u5.js", "p2-mar-u6.js", "p2-mar-u7.js", "p2-mar-u8.js", "p2-mar-u9.js", "p2-me-u1.js", "p2-me-u2.js", "p2-me-u3.js", "p2-me-u4.js", "p2-me-u5.js", "p2-me-u6.js", "p2-me-u7.js", "p2-me-u8.js", "p2-me-u9.js", "p2-math-u1.js", "p2-math-u2.js", "p2-math-u3.js", "p2-math-u4.js", "p2-math-u5.js", "p2-math-u6.js", "p2-math-u7.js", "p2-math-u8.js", "p2-math-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
+  const P2_READY = new Set(["p2-mar-u1.js", "p2-mar-u2.js", "p2-mar-u3.js", "p2-mar-u4.js", "p2-mar-u5.js", "p2-mar-u6.js", "p2-mar-u7.js", "p2-mar-u8.js", "p2-mar-u9.js", "p2-me-u1.js", "p2-me-u2.js", "p2-me-u3.js", "p2-me-u4.js", "p2-me-u5.js", "p2-me-u6.js", "p2-me-u7.js", "p2-me-u8.js", "p2-me-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign(
