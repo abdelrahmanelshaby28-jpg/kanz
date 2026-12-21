@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222bb";
+window.BUILD = "20261222bc";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -928,32 +928,35 @@ LESSONS["p1/religion"] = [
 // ===================== تربية دينية إسلامية – الصف الثاني الابتدائي (الترم الأول) =====================
 // دروس كتاب الوزارة 2026/2027 بالترتيب: 3 وحدات (التوكل على الله – من نعم الله – الشكر لله)
 LESSONS["p2/religion"] = [
-  { id: "p2-rel-1",  file: "p2-rel-a.js", unit: "الوحدة 1: التوكُّل على الله", title: "الله تعالى (السميع)" },
-  { id: "p2-rel-2",  file: "p2-rel-a.js", unit: "الوحدة 1: التوكُّل على الله", title: "سورة القدر" },
-  { id: "p2-rel-3",  file: "p2-rel-a.js", unit: "الوحدة 1: التوكُّل على الله", title: "سورة البينة" },
-  { id: "p2-rel-4",  file: "p2-rel-a.js", unit: "الوحدة 1: التوكُّل على الله", title: "الأذان" },
-  { id: "p2-rel-5",  file: "p2-rel-a.js", unit: "الوحدة 1: التوكُّل على الله", title: "نزول الوحي على النبي ﷺ" },
-  { id: "p2-rel-6",  file: "p2-rel-b.js", unit: "الوحدة 1: التوكُّل على الله", title: "نبي الله شعيب" },
-  { id: "p2-rel-7",  file: "p2-rel-b.js", unit: "الوحدة 1: التوكُّل على الله", title: "التوكل على الله" },
-  { id: "p2-rel-8",  file: "p2-rel-b.js", unit: "الوحدة 2: مَن نِعَمِ الله", title: "الله تعالى (البصير)" },
-  { id: "p2-rel-9",  file: "p2-rel-b.js", unit: "الوحدة 2: مَن نِعَمِ الله", title: "سورة التين" },
-  { id: "p2-rel-10", file: "p2-rel-b.js", unit: "الوحدة 2: مَن نِعَمِ الله", title: "سورة العلق" },
-  { id: "p2-rel-11", file: "p2-rel-c.js", unit: "الوحدة 2: مَن نِعَمِ الله", title: "الإقامة" },
-  { id: "p2-rel-12", file: "p2-rel-c.js", unit: "الوحدة 2: مَن نِعَمِ الله", title: "بداية الدعوة (الدعوة السرية)" },
-  { id: "p2-rel-13", file: "p2-rel-c.js", unit: "الوحدة 2: مَن نِعَمِ الله", title: "نبي الله موسى" },
-  { id: "p2-rel-14", file: "p2-rel-c.js", unit: "الوحدة 2: مَن نِعَمِ الله", title: "قصة الأمانة في الحفاظ على الجسم والعقل" },
-  { id: "p2-rel-15", file: "p2-rel-c.js", unit: "الوحدة 3: الشُّكْر لله", title: "الله تعالى (الشكور)" },
-  { id: "p2-rel-16", file: "p2-rel-d.js", unit: "الوحدة 3: الشُّكْر لله", title: "سورة الشرح" },
-  { id: "p2-rel-17", file: "p2-rel-d.js", unit: "الوحدة 3: الشُّكْر لله", title: "سورة الضحى" },
-  { id: "p2-rel-18", file: "p2-rel-d.js", unit: "الوحدة 3: الشُّكْر لله", title: "صلاة الجماعة" },
-  { id: "p2-rel-19", file: "p2-rel-e.js", unit: "الوحدة 3: الشُّكْر لله", title: "الدعوة الجهرية" },
-  { id: "p2-rel-20", file: "p2-rel-e.js", unit: "الوحدة 3: الشُّكْر لله", title: "نبي الله داود" },
-  { id: "p2-rel-21", file: "p2-rel-e.js", unit: "الوحدة 3: الشُّكْر لله", title: "قصة في السرّاء والضرّاء" }
+  { id: "p2-rel-1", file: "p2-rel-u1.js", unit: "الوحدة 1: التوكُّل على الله", title: "الله تعالى (السميع)" },
+  { id: "p2-rel-2", file: "p2-rel-u1.js", unit: "الوحدة 1: التوكُّل على الله", title: "سورة القدر (تلاوة وحفظ وتفسير)" },
+  { id: "p2-rel-3", file: "p2-rel-u1.js", unit: "الوحدة 1: التوكُّل على الله", title: "من سور التلاوة والحفظ (سورة البيّنة)" },
+  { id: "p2-rel-4", file: "p2-rel-u1.js", unit: "الوحدة 1: التوكُّل على الله", title: "الأذان" },
+  { id: "p2-rel-5", file: "p2-rel-u1.js", unit: "الوحدة 1: التوكُّل على الله", title: "نزول الوحي على النبي ﷺ" },
+  { id: "p2-rel-6", file: "p2-rel-u1.js", unit: "الوحدة 1: التوكُّل على الله", title: "نبي الله شعيب ﷺ" },
+  { id: "p2-rel-7", file: "p2-rel-u1.js", unit: "الوحدة 1: التوكُّل على الله", title: "التوكّل على الله (تعالى)" },
+  { id: "p2-rel-8", file: "p2-rel-u1.js", unit: "الوحدة 1: التوكُّل على الله", title: "مراجعة على الوحدة الأولى" },
+  { id: "p2-rel-9", file: "p2-rel-u2.js", unit: "الوحدة 2: مِن نِعَم الله", title: "الله تعالى (البصير)" },
+  { id: "p2-rel-10", file: "p2-rel-u2.js", unit: "الوحدة 2: مِن نِعَم الله", title: "سورة التين (تلاوة وحفظ وتفسير)" },
+  { id: "p2-rel-11", file: "p2-rel-u2.js", unit: "الوحدة 2: مِن نِعَم الله", title: "من سور التلاوة والحفظ (سورة العلق)" },
+  { id: "p2-rel-12", file: "p2-rel-u2.js", unit: "الوحدة 2: مِن نِعَم الله", title: "الإقامة" },
+  { id: "p2-rel-13", file: "p2-rel-u2.js", unit: "الوحدة 2: مِن نِعَم الله", title: "بداية الدعوة (الدعوة السرّية)" },
+  { id: "p2-rel-14", file: "p2-rel-u2.js", unit: "الوحدة 2: مِن نِعَم الله", title: "نبي الله موسى ﷺ" },
+  { id: "p2-rel-15", file: "p2-rel-u2.js", unit: "الوحدة 2: مِن نِعَم الله", title: "قصة (الأمانة في الحفاظ على الجسم والعقل)" },
+  { id: "p2-rel-16", file: "p2-rel-u2.js", unit: "الوحدة 2: مِن نِعَم الله", title: "مراجعة على الوحدة الثانية" },
+  { id: "p2-rel-17", file: "p2-rel-u3.js", unit: "الوحدة 3: الشُّكْر لله", title: "الله تعالى (الشكور)" },
+  { id: "p2-rel-18", file: "p2-rel-u3.js", unit: "الوحدة 3: الشُّكْر لله", title: "سورة الشرح (تلاوة وحفظ وتفسير)" },
+  { id: "p2-rel-19", file: "p2-rel-u3.js", unit: "الوحدة 3: الشُّكْر لله", title: "من سور التلاوة والحفظ (سورة الضحى)" },
+  { id: "p2-rel-20", file: "p2-rel-u3.js", unit: "الوحدة 3: الشُّكْر لله", title: "صلاة الجماعة" },
+  { id: "p2-rel-21", file: "p2-rel-u3.js", unit: "الوحدة 3: الشُّكْر لله", title: "الدعوة الجهرية" },
+  { id: "p2-rel-22", file: "p2-rel-u3.js", unit: "الوحدة 3: الشُّكْر لله", title: "نبي الله داود ﷺ" },
+  { id: "p2-rel-23", file: "p2-rel-u3.js", unit: "الوحدة 3: الشُّكْر لله", title: "قصة في السرّاء والضرّاء" },
+  { id: "p2-rel-24", file: "p2-rel-u3.js", unit: "الوحدة 3: الشُّكْر لله", title: "مراجعة على الوحدة الثالثة" }
 ];
 
 // ===================== الصف الثاني الابتدائي (الفصل الدراسي الأول) =====================
 (() => {
-  const P2_READY = new Set(["p2-mar-u1.js", "p2-mar-u2.js", "p2-mar-u3.js", "p2-mar-u4.js", "p2-mar-u5.js", "p2-mar-u6.js", "p2-mar-u7.js", "p2-mar-u8.js", "p2-mar-u9.js", "p2-me-u1.js", "p2-me-u2.js", "p2-me-u3.js", "p2-me-u4.js", "p2-me-u5.js", "p2-me-u6.js", "p2-me-u7.js", "p2-me-u8.js", "p2-me-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
+  const P2_READY = new Set(["p2-mar-u1.js", "p2-mar-u2.js", "p2-mar-u3.js", "p2-mar-u4.js", "p2-mar-u5.js", "p2-mar-u6.js", "p2-mar-u7.js", "p2-mar-u8.js", "p2-mar-u9.js", "p2-me-u1.js", "p2-me-u2.js", "p2-me-u3.js", "p2-me-u4.js", "p2-me-u5.js", "p2-me-u6.js", "p2-me-u7.js", "p2-me-u8.js", "p2-me-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js", "p2-rel-u1.js", "p2-rel-u2.js", "p2-rel-u3.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign(
