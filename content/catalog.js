@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222bd";
+window.BUILD = "20261222be";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -659,18 +659,32 @@ const LESSONS = {
     { id: "p3-ar-51", file: "p3-ar-u3.js", unit: "الوحدة 3: أُحِبُّ بَلَدِي", title: "اقرأ مع الأسرة: الأسد المتميّز" }
   ],
   "p3/english": [
-    { id: "p3-en-1-1", file: "p3-en-1-1.js", unit: "Unit 1: Let's Learn Together!", title: "Lesson 1: Greetings and Introductions" },
-    { id: "p3-en-1-2", file: "p3-en-1-2.js", unit: "Unit 1: Let's Learn Together!", title: "Lesson 2: Classroom Rules" },
-    { id: "p3-en-1-3", file: "p3-en-1-3.js", unit: "Unit 1: Let's Learn Together!", title: "Lesson 3: Describing People" },
-    { id: "p3-en-1-4", file: "p3-en-1-4.js", unit: "Unit 1: Let's Learn Together!", title: "Lesson 4: Daily Routines" },
-    { id: "p3-en-2-1", file: "p3-en-2-1.js", unit: "Unit 2: My Family and I", title: "Lesson 1: Meet My Family" },
-    { id: "p3-en-2-2", file: "p3-en-2-2.js", unit: "Unit 2: My Family and I", title: "Lesson 2: Family Traditions and Celebrations" },
-    { id: "p3-en-2-3", file: "p3-en-2-3.js", unit: "Unit 2: My Family and I", title: "Lesson 3: My Family Helps Me Grow" },
-    { id: "p3-en-2-4", file: "p3-en-2-4.js", unit: "Unit 2: My Family and I", title: "Lesson 4: Jobs in My Family" },
-    { id: "p3-en-3-1", file: "p3-en-3-1.js", unit: "Unit 3: New Adventures", title: "Lesson 1: Places Around Me" },
-    { id: "p3-en-3-2", file: "p3-en-3-2.js", unit: "Unit 3: New Adventures", title: "Lesson 2: Egypt's Landmarks" },
-    { id: "p3-en-3-3", file: "p3-en-3-3.js", unit: "Unit 3: New Adventures", title: "Lesson 3: Map It Out" },
-    { id: "p3-en-3-4", file: "p3-en-3-4.js", unit: "Unit 3: New Adventures", title: "Lesson 4: A School Trip to the Zoo" }
+    { id: "p3-en-1", file: "p3-en-u1.js", unit: "Unit 1: Let's Learn Together!", title: "Greetings and Introductions" },
+    { id: "p3-en-2", file: "p3-en-u1.js", unit: "Unit 1: Let's Learn Together!", title: "Classroom Rules" },
+    { id: "p3-en-3", file: "p3-en-u1.js", unit: "Unit 1: Let's Learn Together!", title: "Describing People" },
+    { id: "p3-en-4", file: "p3-en-u1.js", unit: "Unit 1: Let's Learn Together!", title: "Daily Routines" },
+    { id: "p3-en-5", file: "p3-en-u2.js", unit: "Unit 2: My Family and I", title: "Meet My Family" },
+    { id: "p3-en-6", file: "p3-en-u2.js", unit: "Unit 2: My Family and I", title: "Family Traditions and Celebrations" },
+    { id: "p3-en-7", file: "p3-en-u2.js", unit: "Unit 2: My Family and I", title: "My Family Helps Me Grow" },
+    { id: "p3-en-8", file: "p3-en-u2.js", unit: "Unit 2: My Family and I", title: "Jobs in My Family" },
+    { id: "p3-en-9", file: "p3-en-u3.js", unit: "Unit 3: New Adventures", title: "Places Around Me" },
+    { id: "p3-en-10", file: "p3-en-u3.js", unit: "Unit 3: New Adventures", title: "Egypt's Landmarks" },
+    { id: "p3-en-11", file: "p3-en-u3.js", unit: "Unit 3: New Adventures", title: "Map It Out" },
+    { id: "p3-en-12", file: "p3-en-u3.js", unit: "Unit 3: New Adventures", title: "A School Trip to the Zoo" },
+    { id: "p3-en-13", file: "p3-en-u3.js", unit: "Unit 3: New Adventures", title: "Review 1 — Let's Review Units 1, 2, and 3" },
+    { id: "p3-en-14", file: "p3-en-u4.js", unit: "Unit 4: Let's Tell Stories!", title: "How We Feel" },
+    { id: "p3-en-15", file: "p3-en-u4.js", unit: "Unit 4: Let's Tell Stories!", title: "A Helping Hand" },
+    { id: "p3-en-16", file: "p3-en-u4.js", unit: "Unit 4: Let's Tell Stories!", title: "A Big Win" },
+    { id: "p3-en-17", file: "p3-en-u5.js", unit: "Unit 5: Together Is Better", title: "Teamwork & Chores" },
+    { id: "p3-en-18", file: "p3-en-u5.js", unit: "Unit 5: Together Is Better", title: "Teamwork at School" },
+    { id: "p3-en-19", file: "p3-en-u5.js", unit: "Unit 5: Together Is Better", title: "Teamwork in Sports" },
+    { id: "p3-en-20", file: "p3-en-u5.js", unit: "Unit 5: Together Is Better", title: "I Help My Community!" },
+    { id: "p3-en-21", file: "p3-en-u6.js", unit: "Unit 6: Dare to Dream", title: "My Goal, My Dream" },
+    { id: "p3-en-22", file: "p3-en-u6.js", unit: "Unit 6: Dare to Dream", title: "A Day To Remember" },
+    { id: "p3-en-23", file: "p3-en-u6.js", unit: "Unit 6: Dare to Dream", title: "I Did It!" },
+    { id: "p3-en-24", file: "p3-en-u6.js", unit: "Unit 6: Dare to Dream", title: "Helping Others Succeed" },
+    { id: "p3-en-25", file: "p3-en-u6.js", unit: "Review 2: Units 4, 5, and 6", title: "Review 2 — Let's Review Units 4, 5, and 6" },
+    { id: "p3-en-26", file: "p3-en-u6.js", unit: "Glossary", title: "Glossary of Words and Phrases" }
   ],
   "p3/math": [
     { id: "p3-math-1-1", file: "p3-math-1-1.js", unit: "الفصل 1: قواعد الضرب", title: "خواص الضرب (الجزء الأول)" },
