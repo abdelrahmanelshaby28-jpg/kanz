@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261128c";
+window.BUILD = "20261221a";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -490,6 +490,32 @@ const LESSONS = {
   ].forEach(([u, ls], k) => ls.forEach((t, i) => add1("p1/english", `p1-en-${k + 1}-${i + 1}`, i % 2 ? "p1-en-ph.js" : `p1-en-u${k + 1}.js`, `Unit ${k + 1}: ${u}`, t)));
 })();
 
+// ===================== تربية دينية إسلامية – الصف الأول الابتدائي (الترم الأول) =====================
+// دروس كتاب الوزارة 2026/2027 بالترتيب: 3 وحدات (الله ربي – لماذا خلقنا الله؟ – الله معنا)
+LESSONS["p1/religion"] = [
+  { id: "p1-rel-1",  file: "p1-rel-a.js", unit: "الوحدة 1: الله ربي", title: "الله تعالى (الخالق)" },
+  { id: "p1-rel-2",  file: "p1-rel-a.js", unit: "الوحدة 1: الله ربي", title: "سورة الفاتحة" },
+  { id: "p1-rel-3",  file: "p1-rel-a.js", unit: "الوحدة 1: الله ربي", title: "سور التلاوة والحفظ: الإخلاص والفلق والناس" },
+  { id: "p1-rel-4",  file: "p1-rel-a.js", unit: "الوحدة 1: الله ربي", title: "أركان الإسلام" },
+  { id: "p1-rel-5",  file: "p1-rel-a.js", unit: "الوحدة 1: الله ربي", title: "مولد النبي ﷺ" },
+  { id: "p1-rel-6",  file: "p1-rel-b.js", unit: "الوحدة 1: الله ربي", title: "أبو البشر آدم عليه السلام" },
+  { id: "p1-rel-7",  file: "p1-rel-b.js", unit: "الوحدة 1: الله ربي", title: "إلقاء السلام" },
+  { id: "p1-rel-8",  file: "p1-rel-b.js", unit: "الوحدة 2: لماذا خلقنا الله؟", title: "لماذا خلقنا الله تعالى؟" },
+  { id: "p1-rel-9",  file: "p1-rel-b.js", unit: "الوحدة 2: لماذا خلقنا الله؟", title: "سورة المسد" },
+  { id: "p1-rel-10", file: "p1-rel-b.js", unit: "الوحدة 2: لماذا خلقنا الله؟", title: "سور التلاوة والحفظ: النصر والكافرون" },
+  { id: "p1-rel-11", file: "p1-rel-c.js", unit: "الوحدة 2: لماذا خلقنا الله؟", title: "الطهارة والوضوء" },
+  { id: "p1-rel-12", file: "p1-rel-c.js", unit: "الوحدة 2: لماذا خلقنا الله؟", title: "طفولة النبي ﷺ" },
+  { id: "p1-rel-13", file: "p1-rel-c.js", unit: "الوحدة 2: لماذا خلقنا الله؟", title: "نبي الله إدريس عليه السلام" },
+  { id: "p1-rel-14", file: "p1-rel-c.js", unit: "الوحدة 2: لماذا خلقنا الله؟", title: "قصة إتقان العمل" },
+  { id: "p1-rel-15", file: "p1-rel-c.js", unit: "الوحدة 3: الله معنا", title: "الله تعالى (الواحد)" },
+  { id: "p1-rel-16", file: "p1-rel-d.js", unit: "الوحدة 3: الله معنا", title: "سورة قريش" },
+  { id: "p1-rel-17", file: "p1-rel-d.js", unit: "الوحدة 3: الله معنا", title: "سور التلاوة والحفظ: الماعون والكوثر" },
+  { id: "p1-rel-18", file: "p1-rel-d.js", unit: "الوحدة 3: الله معنا", title: "الصلاة" },
+  { id: "p1-rel-19", file: "p1-rel-e.js", unit: "الوحدة 3: الله معنا", title: "طفولة النبي ﷺ (تابع)" },
+  { id: "p1-rel-20", file: "p1-rel-e.js", unit: "الوحدة 3: الله معنا", title: "نبي الله نوح عليه السلام" },
+  { id: "p1-rel-21", file: "p1-rel-e.js", unit: "الوحدة 3: الله معنا", title: "قصة الصدق والأمانة" }
+];
+
 // ===================== الصف الثاني الابتدائي (الفصل الدراسي الأول) =====================
 (() => {
   const P2_READY = new Set(["p2-math-u1.js", "p2-math-u2.js", "p2-math-u3.js", "p2-math-u4.js", "p2-math-u5.js", "p2-math-u6.js", "p2-math-u7.js", "p2-math-u8.js", "p2-math-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
@@ -765,7 +791,6 @@ const LESSONS = {
 const LOWER   = ["arabic", "english", "math", "math_en", "religion"];
 const UPPER   = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
 const PREP    = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
-const SECOND  = ["arabic", "english", "french", "math", "physics", "chemistry", "biology", "history", "programming"];
 
 function grade(id, n, name, subs) {
   return {
@@ -793,10 +818,5 @@ window.CATALOG = [
     grade("m1", 1, "الصف الأول الإعدادي", PREP),
     grade("m2", 2, "الصف الثاني الإعدادي", PREP),
     grade("m3", 3, "الصف الثالث الإعدادي", PREP)
-  ]},
-  { name: "المرحلة الثانوية", icon: "🎓", grades: [
-    grade("s1", 1, "الصف الأول الثانوي", SECOND),
-    grade("s2", 2, "الصف الثاني الثانوي (بكالوريا)", SECOND),
-    grade("s3", 3, "الصف الثالث الثانوي", SECOND)
   ]}
 ];
