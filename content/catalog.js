@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222aa";
+window.BUILD = "20261222ab";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -519,7 +519,10 @@ const LESSONS = {
     { id: "kg2-en-r2", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 2 Review" },
     { id: "kg2-en-r3", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 3 Review" },
     { id: "kg2-en-r4", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 4 Review" },
+    { id: "kg2-en-u1story", file: "kg2-en.js", unit: "Term 1: Unit 1 Story and Song (from the book)", title: "Let's Learn With a Story! (Jad and his friend) + Action Verbs Song" },
+    { id: "kg2-en-manners1", file: "kg2-en.js", unit: "Term 1: Manners Thread (from the book)", title: "Lesson 3: Listen, Learn, and Sing!" },
     { id: "kg2-en-num1", file: "kg2-en.js", unit: "Term 1: Numbers (from the book)", title: "Numbers 1-10: Numbers Are Fun!" },
+    { id: "kg2-en-num2", file: "kg2-en.js", unit: "Term 1: Numbers (from the book)", title: "Numbers 3-10: Numbers Are Fun!" },
     { id: "kg2-en-bm1", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "It's Practice Time!" },
     { id: "kg2-en-bm2", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Gamila and Omneya: My Daily Routine" },
     { id: "kg2-en-bm3", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Story Questions: When Do We…?" },

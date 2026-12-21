@@ -276,7 +276,7 @@
       ["Playing with friends is fun.", true, "Yes!"]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Jj and Kk", html: "<p><b>Jj</b> — juice, jump, jacket<br><b>Kk</b> — kite, kick, key</p><p>Trace Jj and Kk, then circle the pictures that start with them.</p>" },
+      { icon: "🔤", h: "Letters in this unit: Jj and Kk", html: "<p><b>Jj</b> — jump, juice, <b>Jad</b><br><b>Kk</b> — kick, kite, <b>Karma</b></p><p>Trace Jj and Kk, then circle the pictures that start with them.</p>" },
       { icon: "🏃", h: "Action words", html: "<p style='font-size:1.2em'>🚶 walk · 🏃 run · 🤸 jump · 🦘 skip · 🦵 kick · 🤾 throw · 🧤 catch · 🎈 play</p>" },
       { icon: "💬", h: "Say it", html: "<p>I can <b>jump</b>.<br>I can <b>run</b>.<br>I can <b>kick</b> the ball.<br>I can <b>throw</b> the ball.<br>I can <b>catch</b> the ball.<br>I <b>play</b> with my friends.</p>" },
       { icon: "🔤", h: "Letters J and K", html: "<p><b>J j</b> — juice 🧃, jeans 👖, jacket 🧥<br><b>K k</b> — key 🔑, king 🤴, koala 🐨</p>" }
@@ -313,7 +313,7 @@
       ["Trousers are a colour.", false, "Trousers are clothes."]
     ],
     sections: [
-      { icon: "🔤", h: "Letters in this unit: Dd, Mm, Gg", html: "<p><b>Dd</b> — dress, dog, doll<br><b>Mm</b> — mother, moon, milk<br><b>Gg</b> — girl, goat, glasses</p>" },
+      { icon: "🔤", h: "Letters in this unit: Dd, Mm, Gg", html: "<p><b>Dd</b> — <b>Dina</b>, dress, donkey<br><b>Mm</b> — <b>Mazen</b>, mug, mommy<br><b>Gg</b> — guitar, grass, <b>Gamila</b></p>" },
       { icon: "👕", h: "Clothes", html: "<p style='font-size:1.2em'>👕 T-shirt · 👗 dress · 👖 trousers · 🩳 shorts · 🧢 cap · 👟 shoes · 🧦 socks · 🧥 jacket</p>" },
       { icon: "🎨", h: "Colours", html: "<p>red · yellow · green · blue<br>I have a <b>yellow</b> T-shirt. My dress is <b>red</b>.</p>" },
       { icon: "🔤", h: "Letters D, M, G", html: "<p><b>D d</b> — dog 🐶, duck 🦆, door 🚪<br><b>M m</b> — moon 🌙, milk 🥛, monkey 🐒<br><b>G g</b> — goat 🐐, grapes 🍇, gift 🎁</p>" }
@@ -1539,6 +1539,123 @@
       { icon: "✏️", h: "Follow the Arrows, Make the Numbers!", html: "<p>Listen to your teacher, start at the dot, and use your finger to follow the arrows.</p>" }
     ],
     terms: [{ t: "count", d: "say the numbers one by one" }, { t: "trace", d: "go over the dotted number" }, { t: "how many", d: "the question we ask to count" }]
+  });
+
+
+  unitLesson({
+    id: "kg2-en-u1story", title: "Let's Learn With a Story! (Unit 1)", names: UFM,
+    intro: "Listen and act out the dialog with a friend: Jad and his friend play together. 🪁",
+    letters: ["J", "K", "L"],
+    vocab: [["Jad", "👦"], ["jump", "🦘"], ["run", "🏃"], ["skip", "🪢"], ["walk", "🚶"], ["kick", "⚽"], ["throw", "🤾"], ["catch", "🤲"], ["play", "🎈"], ["friends", "🧒🧒"]],
+    sentences: [
+      ["Look, ...... ! I can jump! 👦", "Jad", "The girl calls her friend Jad."],
+      ["Wow! I can ...... ! 🏃", "run", "Picture 1."],
+      ["Okay! Now let's ...... ! 🪢", "skip", "Picture 2."],
+      ["Let's ...... together. 🚶", "walk", "Picture 2."],
+      ["Look! I can ...... the ball. ⚽", "kick", "Picture 3."],
+      ["Nice! I can ...... the ball. 🤾", "throw", "Picture 3."],
+      ["...... it! 🤲", "Catch", "Picture 4."],
+      ["I can ...... ! 🤲", "catch", "Picture 4."],
+      ["Yay! I ...... with my friends! 🎈", "play", "Picture 5."],
+      ["Me too! I love to ...... ! 🎈", "play", "Picture 5."]
+    ],
+    facts: [
+      ["The girl says: Look, Jad! I can jump!", true, "Picture 1."],
+      ["Jad says: Wow! I can run!", true, "Picture 1."],
+      ["They skip together.", true, "Picture 2."],
+      ["They walk together.", true, "Picture 2."],
+      ["The girl can kick the ball.", true, "Picture 3."],
+      ["Jad can throw the ball.", true, "Picture 3."],
+      ["Jad can catch the ball.", true, "Picture 4."],
+      ["The girl says: Yay! I play with my friends!", true, "Picture 5."],
+      ["Jad says: I love to play!", true, "Picture 5."],
+      ["The page says: listen and act out the dialog with a friend.", true, "Read the page."],
+      ["The story has five pictures.", true, "Count them: 1 to 5."],
+      ["\"Jad\" starts with J.", true, "J-a-d."]
+    ],
+    sections: [
+      { icon: "📖", h: "Let's Learn With a Story! — listen and act out the dialog with a friend", html: "<p>1 — <b>Look, Jad! I can jump!</b> / <b>Wow! I can run!</b><br>2 — <b>Okay! Now let's skip!</b> / <b>Let's walk together.</b><br>3 — <b>Look! I can kick the ball.</b> / <b>Nice! I can throw the ball.</b><br>4 — <b>Catch it!</b> / <b>I can catch!</b><br>5 — <b>Yay! I play with my friends!</b> / <b>Me too! I love to play!</b></p>" },
+      { icon: "🎵", h: "Sing and Chant with Me! — Action Verbs Song (page 29)", html: "<p>Act out the verbs as you sing!<br><b>I can walk, I can run,<br>I can jump and skip for fun!<br>I can kick, I can play,<br>I can throw and catch all day!</b></p>" }
+    ],
+    terms: [{ t: "dialog", d: "two people talking" }, { t: "act out", d: "show it with your body" }, { t: "together", d: "with each other" }]
+  });
+  unitLesson({
+    id: "kg2-en-manners1", title: "Lesson 3: Listen, Learn, and Sing! (Manners)", names: UFM,
+    intro: "When we play together, we should take turns, say nice words, and play safely. 🌟",
+    letters: ["T", "S", "N"],
+    vocab: [["take turns", "🔄"], ["nice words", "💬"], ["play safely", "🛡️"], ["good job", "👍"], ["thank you", "🙏"], ["kind", "💛"], ["fair", "⚖️"], ["care", "🤗"], ["manners", "🌟"], ["friend", "🧒"]],
+    sentences: [
+      ["When we play together, we should take ...... . 🔄", "turns", "Take turns."],
+      ["When we play together, we should say ...... words. 💬", "nice", "Say nice words."],
+      ["When we play together, we should play ...... . 🛡️", "safely", "Play safely."],
+      ["Good ...... ! 👍", "job", "We say: Good job!"],
+      ["...... you. 🙏", "Thank", "We say: Thank you."],
+      ["When I play, I'm kind and ...... . ⚖️", "fair", "The song says: kind and fair."],
+      ["I take turns and show I ...... . 🤗", "care", "The song says: show I care."],
+      ["I can play and have some ...... . 🎈", "fun", "The song says: have some fun."],
+      ["Did you wait for your ...... ? 🔄", "turn", "The page asks this."],
+      ["Did you say ...... words? 💬", "kind", "The page asks this."]
+    ],
+    facts: [
+      ["When we play together, we should take turns.", true, "The book says so."],
+      ["When we play together, we should say nice words.", true, "The book says so."],
+      ["When we play together, we should play safely.", true, "The book says so."],
+      ["The page says: Good job. / Thank you.", true, "Read the page."],
+      ["The song says: I can jump, I can run.", true, "Read the song."],
+      ["The song says: I'm kind and fair.", true, "Read the song."],
+      ["The song says: I take turns and show I care.", true, "Read the song."],
+      ["The page asks: Did you wait for your turn?", true, "Read the page."],
+      ["The page asks: Did you play safely?", true, "Read the page."],
+      ["The page asks: Did you say kind words?", true, "Read the page."],
+      ["If you coloured all 3 smiley faces, you deserve the Manners Medal.", true, "Read the page."],
+      ["Pushing a friend is playing safely.", false, "That is not safe."],
+      ["Taking a toy from a friend is taking turns.", false, "Taking turns means waiting."]
+    ],
+    sections: [
+      { icon: "🌟", h: "Lesson 3: Listen, Learn, and Sing! — listen, repeat, and discuss", html: "<p><b>When we play together, we should take turns.</b> (Good job. / Thank you.)<br><b>When we play together, we should say nice words.</b><br><b>When we play together, we should play safely.</b></p><p>Song: <b>I can jump, I can run, I can play and have some fun. When I play, I'm kind and fair, I take turns and show I care.</b></p>" },
+      { icon: "😊", h: "It's Practice Time! (page 26)", html: "<p>Circle the smiley face for the good actions. Colour the smiley faces if you did the following: <b>Did you wait for your turn? · Did you play safely? · Did you say kind words?</b></p><p>If you coloured all 3 smiley faces, you deserve the <b>Manners Medal</b> — colour it.</p><p>Discuss with your teacher: <b>What did you do to be a good friend today?</b></p>" }
+    ],
+    terms: [{ t: "take turns", d: "I go, then you go" }, { t: "safely", d: "so nobody gets hurt" }, { t: "manners", d: "the kind way we behave" }]
+  });
+  const UNUM2 = ["Numbers 3-5", "Numbers 6-8", "Numbers 9-10", "Count and circle", "Colour the number", "Count and match", "Which is more?", "Number words", "Count the pictures", "Big challenge"];
+  unitLesson({
+    id: "kg2-en-num2", title: "Numbers 3-10: Numbers Are Fun!", names: UNUM2,
+    intro: "Count then circle the number. Colour only 3 mugs, only 4 mugs. Point, count, and match. 🔢",
+    letters: ["T", "F", "N"],
+    vocab: [["three", "3️⃣"], ["four", "4️⃣"], ["five", "5️⃣"], ["six", "6️⃣"], ["seven", "7️⃣"], ["eight", "8️⃣"], ["nine", "9️⃣"], ["ten", "🔟"], ["shirts", "👕"], ["shorts", "🩳"], ["caps", "🧢"], ["mugs", "☕"], ["camel", "🐪"], ["cats", "🐱"]],
+    sentences: [
+      ["I can see ...... t-shirts. 👕👕👕", "3", "Count them: three."],
+      ["I can see ...... shorts. 🩳🩳🩳🩳", "4", "Count them: four."],
+      ["I can see ...... caps. 🧢🧢🧢🧢🧢", "5", "Count them: five."],
+      ["Colour only ...... mugs. ☕☕☕", "3", "The page says: colour only 3 mugs."],
+      ["Colour only ...... mugs. ☕☕☕☕", "4", "The page says: colour only 4 mugs."],
+      ["I can see ...... camels. 🐪", "9", "The page shows 9 camels."],
+      ["I can see ...... glasses of water. 🥛", "10", "The page shows 10 glasses."],
+      ["I can see ...... cats. 🐱", "9", "The page shows 9 cats."],
+      ["I can see ...... leaves. 🍂", "10", "The page shows 10 leaves."],
+      ["Point, count, then ...... . ✏️", "trace", "The page says: point, count, then trace."]
+    ],
+    facts: [
+      ["The page shows 3 t-shirts.", true, "Count then circle the number."],
+      ["The page shows 4 shorts.", true, "Count then circle the number."],
+      ["The page shows 5 caps.", true, "Count then circle the number."],
+      ["The page says: colour only 3 mugs.", true, "Read the page."],
+      ["The page says: colour only 4 mugs.", true, "Read the page."],
+      ["The page shows 9 camels.", true, "Count and match."],
+      ["The page shows 10 glasses of water.", true, "Count and match."],
+      ["The page shows 9 cats and 10 leaves.", true, "Numbers Are Fun."],
+      ["The page says: point, count, and match.", true, "Read the page."],
+      ["3 comes after 2.", true, "Count: 2, 3."],
+      ["6 comes before 5.", false, "5 comes before 6."],
+      ["8 is more than 7.", true, "Yes."],
+      ["10 is less than 9.", false, "10 is more than 9."],
+      ["The number after 9 is 10.", true, "Count: 9, 10."]
+    ],
+    sections: [
+      { icon: "👕", h: "Numbers Are Fun — look, count, and say (pages 43 and 93)", html: "<p><b>3</b> t-shirts · <b>4</b> shorts · <b>5</b> caps<br><b>9</b> cats · <b>10</b> leaves</p>" },
+      { icon: "✏️", h: "It's Practice Time! — count then circle the number (page 45) and point, count, and match (page 95)", html: "<p>Count then circle the number: <b>4</b> t-shirts (2/4) · <b>5</b> caps (5/1) · <b>3</b> shorts (4/3).</p><p>Colour only <b>3</b> mugs. Colour only <b>4</b> mugs. (page 46)</p><p>Point, count, and match: <b>9</b> camels · <b>10</b> glasses of water.</p><p>Point, count, then trace <b>9</b> (nine suns) and <b>10</b> (ten watches), then follow the arrows and make the numbers. (page 94)</p>" }
+    ],
+    terms: [{ t: "count", d: "say the numbers one by one" }, { t: "match", d: "join the number to the pictures" }, { t: "circle", d: "draw a ring around it" }]
   });
 
 })();
