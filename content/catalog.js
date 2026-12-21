@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222c";
+window.BUILD = "20261222d";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -352,6 +352,12 @@ const LESSONS = {
     { id: "kg1-en-12", file: "kg1-en-b.js", unit: "Review units 1–4", title: "Review units 1–4" },
     { id: "kg1-en-7", file: "kg1-en-l.js", unit: "Letters (Tt – Mm)", title: "Letters A, C, D, E, H, I, K" },
     { id: "kg1-en-8", file: "kg1-en-l.js", unit: "Letters (Tt – Mm)", title: "Letters L, M, N, P, R, S, T, U" },
+    // الترم الثاني (English KG1 Term 2، 96 صفحة): In My Home! / Let's Move Around! / Meet the Birds Around Us! / Under the Sea! + Review
+    { id: "kg1-en-13", file: "kg1-en-u2.js", unit: "Term 2 – Unit 1: In My Home!", title: "Unit 1: In My Home!" },
+    { id: "kg1-en-14", file: "kg1-en-u2.js", unit: "Term 2 – Unit 2: Let's Move Around!", title: "Unit 2: Let's Move Around!" },
+    { id: "kg1-en-15", file: "kg1-en-u2.js", unit: "Term 2 – Unit 3: Meet the Birds Around Us!", title: "Unit 3: Meet the Birds Around Us!" },
+    { id: "kg1-en-16", file: "kg1-en-u2.js", unit: "Term 2 – Unit 4: Under the Sea!", title: "Unit 4: Under the Sea!" },
+    { id: "kg1-en-17", file: "kg1-en-u2.js", unit: "Term 2 – Review units 1–4", title: "Review units 1–4 (Term 2)" },
     // إثراء: دروس قائمة مش في كتاب KG1 الترم الأول — اتنقلت هنا زي ما هي، ما اتحذفتش
     { id: "kg1-en-3", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Let's play!" },
     { id: "kg1-en-5", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Animals on the farm" },
