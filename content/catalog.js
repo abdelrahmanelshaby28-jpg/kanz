@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221n";
+window.BUILD = "20261221o";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1113,6 +1113,35 @@ LESSONS["p4/religion"] = [
    ["Design Thinking", ["What is design thinking?", "Solving problems step by step", "Our design project"]],
    ["Why Do We Like Stories?", ["The power of stories", "Story elements", "Telling my own story"]]
   ].forEach(([u, ls], k) => add("m3/english", "m3-en", `m3-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  // إنجليزي ثالثة إعدادي: المضارع التام معلومًا ومجهولًا (U1)، الشرط الثالث (U2)، الكلام المنقول (U6) + المراجعتان
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m3/english"] = [
+      L("m3-en-1-1", "m3-en-u1.js", "Unit 1: Personal Identity", "Who am I?"),
+      L("m3-en-1-2", "m3-en-u1.js", "Unit 1: Personal Identity", "Self-confidence"),
+      L("m3-en-1-3", "m3-en-u1.js", "Unit 1: Personal Identity", "Writing about myself"),
+      L("m3-en-1-4", "m3-en-u1b.js", "Unit 1: Personal Identity", "Grammar: Present Perfect, active and passive"),
+      L("m3-en-2-1", "m3-en-u2.js", "Unit 2: Communication with Family and Friends", "Talking with family"),
+      L("m3-en-2-2", "m3-en-u2.js", "Unit 2: Communication with Family and Friends", "Good friends"),
+      L("m3-en-2-3", "m3-en-u2.js", "Unit 2: Communication with Family and Friends", "Polite conversations"),
+      L("m3-en-2-4", "m3-en-u2b.js", "Unit 2: Communication with Family and Friends", "Grammar: Third Conditional"),
+      L("m3-en-3-1", "m3-en-u3.js", "Unit 3: AI", "What is artificial intelligence?"),
+      L("m3-en-3-2", "m3-en-u3.js", "Unit 3: AI", "AI in our daily life"),
+      L("m3-en-3-3", "m3-en-u3.js", "Unit 3: AI", "The future of AI"),
+      L("m3-en-3-4", "m3-en-u3b.js", "Unit 3: AI", "Review 1: Units 1-3"),
+      L("m3-en-4-1", "m3-en-u4.js", "Unit 4: Screen Time", "How much screen time?"),
+      L("m3-en-4-2", "m3-en-u4.js", "Unit 4: Screen Time", "Healthy digital habits"),
+      L("m3-en-4-3", "m3-en-u4.js", "Unit 4: Screen Time", "Better ways to spend free time"),
+      L("m3-en-5-1", "m3-en-u5.js", "Unit 5: Design Thinking", "What is design thinking?"),
+      L("m3-en-5-2", "m3-en-u5.js", "Unit 5: Design Thinking", "Solving problems step by step"),
+      L("m3-en-5-3", "m3-en-u5.js", "Unit 5: Design Thinking", "Our design project"),
+      L("m3-en-6-1", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "The power of stories"),
+      L("m3-en-6-2", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Story elements"),
+      L("m3-en-6-3", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Telling my own story"),
+      L("m3-en-6-4", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Grammar: Reported Speech"),
+      L("m3-en-6-5", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Review 2: Units 4-6")
+    ];
+  })();
   [["الملامح الطبيعية والحضارية لقارات العالم الجديد", ["موقع ومظاهر سطح قارات العالم الجديد", "الحضارات القديمة في الأمريكتين"]],
    ["مصر في عصر محمد علي وخلفائه", ["تولية محمد علي حكم مصر وتثبيت دعائم حكمه", "محمد علي وبناء الدولة الحديثة في مصر", "مصر في عصر خلفاء محمد علي"]],
    ["النظم البيئية في قارات العالم الجديد", ["نظم الغابات والحشائش في قارات العالم الجديد", "النظم البيئية الصحراوية والمائية", "التغير المناخي وتأثيره على النظم البيئية"]],
