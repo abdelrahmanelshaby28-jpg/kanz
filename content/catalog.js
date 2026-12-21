@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222az";
+window.BUILD = "20261222ba";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -953,7 +953,7 @@ LESSONS["p2/religion"] = [
 
 // ===================== الصف الثاني الابتدائي (الفصل الدراسي الأول) =====================
 (() => {
-  const P2_READY = new Set(["p2-mar-u1.js", "p2-mar-u2.js", "p2-mar-u3.js", "p2-mar-u4.js", "p2-mar-u5.js", "p2-mar-u6.js", "p2-mar-u7.js", "p2-mar-u8.js", "p2-mar-u9.js", "p2-math-u1.js", "p2-math-u2.js", "p2-math-u3.js", "p2-math-u4.js", "p2-math-u5.js", "p2-math-u6.js", "p2-math-u7.js", "p2-math-u8.js", "p2-math-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
+  const P2_READY = new Set(["p2-mar-u1.js", "p2-mar-u2.js", "p2-mar-u3.js", "p2-mar-u4.js", "p2-mar-u5.js", "p2-mar-u6.js", "p2-mar-u7.js", "p2-mar-u8.js", "p2-mar-u9.js", "p2-me-u1.js", "p2-me-u2.js", "p2-me-u3.js", "p2-me-u4.js", "p2-me-u5.js", "p2-me-u6.js", "p2-me-u7.js", "p2-me-u8.js", "p2-me-u9.js", "p2-math-u1.js", "p2-math-u2.js", "p2-math-u3.js", "p2-math-u4.js", "p2-math-u5.js", "p2-math-u6.js", "p2-math-u7.js", "p2-math-u8.js", "p2-math-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign(
@@ -1002,19 +1002,49 @@ LESSONS["p2/religion"] = [
   { id: "p2-mar-9-1", file: "p2-mar-u9.js", unit: "الفصل 9: طرق الحساب الذهني", title: "طرق الحساب الذهني (الجزء ١)" },
   { id: "p2-mar-9-2", file: "p2-mar-u9.js", unit: "الفصل 9: طرق الحساب الذهني", title: "طرق الحساب الذهني (الجزء ٢)" }
   ];
-  [["الجداول والرسوم البيانية", "Tables and graphs", [["الجداول والرسوم البيانية", "Tables and graphs"]]],
-   ["الجمع الرأسي", "Vertical addition", [["الجمع الرأسي بدون إعادة تجميع", "Adding without regrouping"], ["الجمع الرأسي مع إعادة التجميع", "Adding with regrouping"]]],
-   ["الطرح الرأسي", "Vertical subtraction", [["الطرح الرأسي بدون استلاف", "Subtracting without regrouping"], ["الطرح الرأسي مع الاستلاف", "Subtracting with regrouping"]]],
-   ["الوقت والمدة الزمنية", "Time", [["قراءة الساعة", "Telling time"], ["المدة الزمنية", "How long does it take?"]]],
-   ["وحدات الطول", "Length", [["وحدات الطول: السنتيمتر والمتر", "Length: centimeters and meters"]]],
-   ["أعداد حتى 1000", "Numbers to 1,000", [["القيمة المكانية حتى 1000", "Place value to 1,000"], ["صور كتابة العدد", "Forms of numbers"], ["مقارنة الأعداد وترتيبها", "Comparing and ordering numbers"]]],
-   ["وحدات السعة", "Capacity", [["وحدات السعة: اللتر والملليلتر", "Capacity: liters and milliliters"]]],
-   ["الجمع والطرح لأعداد من 3 أرقام", "Adding and subtracting 3-digit numbers", [["جمع أعداد من 3 أرقام", "Adding 3-digit numbers"], ["طرح أعداد من 3 أرقام", "Subtracting 3-digit numbers"]]],
-   ["طرق الحساب الذهني", "Mental math", [["طرق الحساب الذهني", "Mental math strategies"]]]
-  ].forEach(([ua, ue, ls], k) => {
-    const f = `p2-math-u${k + 1}.js`;
-    add("p2/math_en", "p2-me", f, k + 1, `Chapter ${k + 1}: ${ue}`, ls.map(l => l[1]));
-  });
+  LESSONS["p2/math_en"] = [
+  { id: "p2-me-1-1", file: "p2-me-u1.js", unit: "Chapter 1: Graphs and Charts", title: "Graphs and Charts" },
+  { id: "p2-me-1-2", file: "p2-me-u1.js", unit: "Chapter 1: Graphs and Charts", title: "Let's Read Graphs and Charts" },
+  { id: "p2-me-1-3", file: "p2-me-u1.js", unit: "Chapter 1: Graphs and Charts", title: "Let's Compare Graphs" },
+  { id: "p2-me-2-1", file: "p2-me-u2.js", unit: "Chapter 2: Vertical Addition", title: "Vertical Addition (Part 1)" },
+  { id: "p2-me-2-2", file: "p2-me-u2.js", unit: "Chapter 2: Vertical Addition", title: "Vertical Addition (Part 2)" },
+  { id: "p2-me-2-3", file: "p2-me-u2.js", unit: "Chapter 2: Vertical Addition", title: "Vertical Addition (Part 3)" },
+  { id: "p2-me-2-4", file: "p2-me-u2.js", unit: "Chapter 2: Vertical Addition", title: "Vertical Addition (Part 4)" },
+  { id: "p2-me-2-5", file: "p2-me-u2.js", unit: "Chapter 2: Vertical Addition", title: "Vertical Addition (Part 5)" },
+  { id: "p2-me-3-1", file: "p2-me-u3.js", unit: "Chapter 3: Vertical Subtraction", title: "Vertical Subtraction (Part 1)" },
+  { id: "p2-me-3-2", file: "p2-me-u3.js", unit: "Chapter 3: Vertical Subtraction", title: "Vertical Subtraction (Part 2)" },
+  { id: "p2-me-3-3", file: "p2-me-u3.js", unit: "Chapter 3: Vertical Subtraction", title: "Vertical Subtraction (Part 3)" },
+  { id: "p2-me-3-4", file: "p2-me-u3.js", unit: "Chapter 3: Vertical Subtraction", title: "Vertical Subtraction (Part 4)" },
+  { id: "p2-me-3-5", file: "p2-me-u3.js", unit: "Chapter 3: Vertical Subtraction", title: "The relation between the subtraction and the addition" },
+  { id: "p2-me-4-1", file: "p2-me-u4.js", unit: "Chapter 4: Time and Duration", title: "Time and Duration (Part 1)" },
+  { id: "p2-me-4-2", file: "p2-me-u4.js", unit: "Chapter 4: Time and Duration", title: "Time and Duration (Part 2)" },
+  { id: "p2-me-5-1", file: "p2-me-u5.js", unit: "Chapter 5: Units of Length", title: "Units of Length (Part 1)" },
+  { id: "p2-me-5-2", file: "p2-me-u5.js", unit: "Chapter 5: Units of Length", title: "Units of Length (Part 2)" },
+  { id: "p2-me-5-3", file: "p2-me-u5.js", unit: "Chapter 5: Units of Length", title: "Units of Length (Part 3)" },
+  { id: "p2-me-5-4", file: "p2-me-u5.js", unit: "Chapter 5: Units of Length", title: "How to Draw Straight Line" },
+  { id: "p2-me-5-5", file: "p2-me-u5.js", unit: "Chapter 5: Units of Length", title: "Calculating Lengths" },
+  { id: "p2-me-6-1", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 1)" },
+  { id: "p2-me-6-2", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 2)" },
+  { id: "p2-me-6-3", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 3)" },
+  { id: "p2-me-6-4", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 4)" },
+  { id: "p2-me-6-5", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 5)" },
+  { id: "p2-me-6-6", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 6)" },
+  { id: "p2-me-6-7", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 7)" },
+  { id: "p2-me-6-8", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 8)" },
+  { id: "p2-me-6-9", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 9)" },
+  { id: "p2-me-6-10", file: "p2-me-u6.js", unit: "Chapter 6: Numbers Bigger Than 100", title: "Numbers Bigger Than 100 (Part 10)" },
+  { id: "p2-me-7-1", file: "p2-me-u7.js", unit: "Chapter 7: Units of Capacity", title: "Deciliter (dL) and Capacity" },
+  { id: "p2-me-7-2", file: "p2-me-u7.js", unit: "Chapter 7: Units of Capacity", title: "Liter (L) and Capacity" },
+  { id: "p2-me-7-3", file: "p2-me-u7.js", unit: "Chapter 7: Units of Capacity", title: "Milliliter (mL) and Capacity" },
+  { id: "p2-me-8-1", file: "p2-me-u8.js", unit: "Chapter 8: Vertical Addition and Subtraction", title: "Vertical Addition and Subtraction (Part 1)" },
+  { id: "p2-me-8-2", file: "p2-me-u8.js", unit: "Chapter 8: Vertical Addition and Subtraction", title: "Vertical Addition and Subtraction (Part 2)" },
+  { id: "p2-me-8-3", file: "p2-me-u8.js", unit: "Chapter 8: Vertical Addition and Subtraction", title: "Vertical Addition and Subtraction (Part 3)" },
+  { id: "p2-me-8-4", file: "p2-me-u8.js", unit: "Chapter 8: Vertical Addition and Subtraction", title: "Vertical Addition and Subtraction (Part 4)" },
+  { id: "p2-me-8-5", file: "p2-me-u8.js", unit: "Chapter 8: Vertical Addition and Subtraction", title: "Vertical Addition and Subtraction (Part 5)" },
+  { id: "p2-me-8-6", file: "p2-me-u8.js", unit: "Chapter 8: Vertical Addition and Subtraction", title: "Vertical Addition and Subtraction (Part 6)" },
+  { id: "p2-me-9-1", file: "p2-me-u9.js", unit: "Chapter 9: Mental Math Strategies", title: "Mental Math Strategies (Part 1)" },
+  { id: "p2-me-9-2", file: "p2-me-u9.js", unit: "Chapter 9: Mental Math Strategies", title: "Mental Math Strategies (Part 2)" }
+  ];
   LESSONS["p2/arabic"] = [
   { id: "p2-ar-1", file: "p2-ar-u1.js", unit: "تمهيد: مراجعة على ما سبق", title: "مراجعة على ما سبق" },
   { id: "p2-ar-2", file: "p2-ar-u1.js", unit: "الوحدة 1: المعاملة الطيبة", title: "يوم جميل" },
