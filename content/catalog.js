@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222d";
+window.BUILD = "20261222e";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -459,6 +459,13 @@ const LESSONS = {
     { id: "kg2-en-2", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters G to L" },
     { id: "kg2-en-3", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters M to R" },
     { id: "kg2-en-4", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters S to Z" }
+  ],
+  "kg2/discovery": [
+    { id: "kg2-dis-1", file: "kg2-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "المحور الأول – الفصل الأول: اعرفني" },
+    { id: "kg2-dis-2", file: "kg2-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "المحور الأول – الفصل الثاني: لوحة الفصل" },
+    { id: "kg2-dis-3", file: "kg2-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "المحور الأول – الفصل الثالث: قدمان وأربعة مخالب" },
+    { id: "kg2-dis-4", file: "kg2-dis-u1.js", unit: "المحور الثاني: العالم من حولي", title: "المحور الثاني – الفصل الأول: عالمنا الطبيعي" },
+    { id: "kg2-dis-5", file: "kg2-dis-u1.js", unit: "المحور الثاني: العالم من حولي", title: "المحور الثاني – الفصل الثاني: عالم من صنع الإنسان" }
   ],
   "kg2/religion": [
     { id: "kg2-rel-1", file: "kg2-rel.js", unit: "الآداب والعبادات", title: "تحية الإسلام وآداب الاستئذان" },
@@ -1446,7 +1453,7 @@ function grade(id, n, name, subs) {
   };
 }
 
-const KG = ["arabic", "english", "math", "math_en", "religion"];
+const KG = ["arabic", "english", "math", "math_en", "discovery", "religion"];
 const KG1 = ["arabic", "english", "math", "math_en", "discovery", "religion"];
 
 window.CATALOG = [
