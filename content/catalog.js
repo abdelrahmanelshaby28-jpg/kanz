@@ -6,10 +6,11 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221y";
+window.BUILD = "20261221z";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
+  discovery:  { name: "اكتشف",                icon: "🔍" },
   english:    { name: "اللغة الإنجليزية",     icon: "🔤" },
   math:       { name: "الرياضيات",            icon: "➗" },
   math_en:    { name: "Math (لغات)",          icon: "📐" },
@@ -318,6 +319,15 @@ const LESSONS = {
     { id: "kg1-en-3", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Let's play!" },
     { id: "kg1-en-5", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Animals on the farm" },
     { id: "kg1-en-6", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "My body and my family" }
+  ],
+  "kg1/discovery": [
+    // كتاب اكتشف KG1، الترم الأول: المحور الأول ص 2–16، المحور الثاني ص 17–32
+    { id: "kg1-dis-1", file: "kg1-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "المحور الأول – الفصل الأول: صورتي الشخصية" },
+    { id: "kg1-dis-2", file: "kg1-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "المحور الأول – الفصل الثاني: الأمهات والآباء" },
+    { id: "kg1-dis-3", file: "kg1-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "المحور الأول – الفصل الثالث: مدرستي" },
+    { id: "kg1-dis-4", file: "kg1-dis-u1.js", unit: "المحور الثاني: العالم من حولي", title: "المحور الثاني – الفصل الأول: صغار الكائنات" },
+    { id: "kg1-dis-5", file: "kg1-dis-u1.js", unit: "المحور الثاني: العالم من حولي", title: "المحور الثاني – الفصل الثاني: كيف أعتني؟" },
+    { id: "kg1-dis-6", file: "kg1-dis-u1.js", unit: "المحور الثاني: العالم من حولي", title: "المحور الثاني – الفصل الثالث: أين أجد الماء؟" }
   ],
   "kg1/religion": [
     { id: "kg1-rel-1", file: "kg1-rel.js", unit: "العقيدة", title: "الله خالقنا" },
@@ -1382,10 +1392,11 @@ function grade(id, n, name, subs) {
 }
 
 const KG = ["arabic", "english", "math", "math_en", "religion"];
+const KG1 = ["arabic", "english", "math", "math_en", "discovery", "religion"];
 
 window.CATALOG = [
   { name: "رياض الأطفال", icon: "🧸", grades: [
-    grade("kg1", 1, "كي جي 1", KG),
+    grade("kg1", 1, "كي جي 1", KG1),
     grade("kg2", 2, "كي جي 2", KG)
   ]},
   { name: "المرحلة الابتدائية", icon: "🎒", grades: [
