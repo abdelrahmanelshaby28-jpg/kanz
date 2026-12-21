@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221l";
+window.BUILD = "20261221m";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -745,6 +745,33 @@ LESSONS["m3/religion"] = [
    ["Future Dreams", ["Discover your future", "An interview with a scientist", "My plan for a future career"]],
    ["Global Citizens", ["Being a global citizen", "Ocean circle: protecting our oceans", "Let's make a difference"]]
   ].forEach(([u, ls], k) => add("m1/english", "m1-en", `m1-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  // ترتيب إنجليزي أولى إعدادي كما في كتاب الوزارة 2026/2027 + المضارع المستمر (U2) ومراجعتا الوحدات
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m1/english"] = [
+      L("m1-en-1-1", "m1-en-u1.js", "Unit 1: Life in a Digital World", "A day in my digital life"),
+      L("m1-en-1-2", "m1-en-u1.js", "Unit 1: Life in a Digital World", "We use technology: digital devices"),
+      L("m1-en-1-3", "m1-en-u1.js", "Unit 1: Life in a Digital World", "An email to a friend"),
+      L("m1-en-2-1", "m1-en-u2.js", "Unit 2: Learning to Learn", "My learning journey"),
+      L("m1-en-2-2", "m1-en-u2.js", "Unit 2: Learning to Learn", "Learning challenges and solutions"),
+      L("m1-en-2-3", "m1-en-u2.js", "Unit 2: Learning to Learn", "Learning together and my learning plan"),
+      L("m1-en-2-4", "m1-en-u2b.js", "Unit 2: Learning to Learn", "Grammar: Present Continuous"),
+      L("m1-en-3-1", "m1-en-u3.js", "Unit 3: Role Models", "An Egyptian hero"),
+      L("m1-en-3-2", "m1-en-u3.js", "Unit 3: Role Models", "Heroes and great thinkers"),
+      L("m1-en-3-3", "m1-en-u3.js", "Unit 3: Role Models", "A hero who made a difference: Dr. Mohamed Ghoneim"),
+      L("m1-en-3-4", "m1-en-u3b.js", "Unit 3: Role Models", "Review 1: Units 1-3"),
+      L("m1-en-4-1", "m1-en-u4.js", "Unit 4: Smart Choices", "Think before you choose"),
+      L("m1-en-4-2", "m1-en-u4.js", "Unit 4: Smart Choices", "Decisions and consequences"),
+      L("m1-en-4-3", "m1-en-u4.js", "Unit 4: Smart Choices", "Asking for and giving advice"),
+      L("m1-en-5-1", "m1-en-u5.js", "Unit 5: Future Dreams", "Discover your future"),
+      L("m1-en-5-2", "m1-en-u5.js", "Unit 5: Future Dreams", "An interview with a scientist"),
+      L("m1-en-5-3", "m1-en-u5.js", "Unit 5: Future Dreams", "My plan for a future career"),
+      L("m1-en-6-1", "m1-en-u6.js", "Unit 6: Global Citizens", "Being a global citizen"),
+      L("m1-en-6-2", "m1-en-u6.js", "Unit 6: Global Citizens", "Ocean circle: protecting our oceans"),
+      L("m1-en-6-3", "m1-en-u6.js", "Unit 6: Global Citizens", "Let's make a difference"),
+      L("m1-en-6-4", "m1-en-u6b.js", "Unit 6: Global Citizens", "Review 2: Units 4-6")
+    ];
+  })();
   [["قارة أفريقيا", ["قارة أفريقيا: الموقع والكشوف الجغرافية", "مظاهر سطح قارة أفريقيا", "نهر النيل والحضارات القديمة في أفريقيا"]],
    ["مصر الفرعونية", ["عصر الدولة القديمة (عصر بناة الأهرام)", "عصر الدولة الوسطى (عصر الرخاء الاقتصادي)", "عصر الدولة الحديثة (عصر المجد الحربي)"]],
    ["النظم البيئية في أفريقيا", ["نظم الغابات في أفريقيا", "نظم الحشائش والصحاري الحارة", "النظم البيئية المائية في أفريقيا"]],
