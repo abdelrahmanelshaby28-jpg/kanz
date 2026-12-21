@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221p";
+window.BUILD = "20261221q";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -690,7 +690,7 @@ LESSONS["m3/religion"] = [
 ];
 // ===================== الصف الأول الإعدادي (الفصل الدراسي الأول) =====================
 (() => {
-  const M1_READY = new Set(["m1-math-u1.js", "m1-math-u2.js", "m1-math-u3.js", "m1-math-u4.js", "m1-sci-u1.js", "m1-sci-u2.js", "m1-sci-u3.js", "m1-sci-u4.js", "m1-ar-u1.js", "m1-ar-u2.js", "m1-ar-u3.js", "m1-en-u1.js", "m1-en-u2.js", "m1-en-u3.js", "m1-en-u4.js", "m1-en-u5.js", "m1-en-u6.js", "m1-soc-u1.js", "m1-soc-u2.js", "m1-soc-u3.js", "m1-soc-u4.js"]);
+  const M1_READY = new Set(["m1-math-u1.js", "m1-math-u2.js", "m1-math-u3.js", "m1-math-u4.js", "m1-math-u3b.js", "m1-sci-u1.js", "m1-sci-u2.js", "m1-sci-u3.js", "m1-sci-u4.js", "m1-ar-u1.js", "m1-ar-u2.js", "m1-ar-u3.js", "m1-en-u1.js", "m1-en-u2.js", "m1-en-u3.js", "m1-en-u4.js", "m1-en-u5.js", "m1-en-u6.js", "m1-soc-u1.js", "m1-soc-u2.js", "m1-soc-u3.js", "m1-soc-u4.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign({ id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M1_READY.has(file) ? { file } : {})));
@@ -704,6 +704,50 @@ LESSONS["m3/religion"] = [
     add("m1/math", "m1-math", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
     add("m1/math_en", "m1-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
   });
+  // رياضيات أولى إعدادي: إضافة درس المضلعات (الوحدة 3 كما في الكتاب)
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m1/math"] = [
+      L("m1-math-1-1", "m1-math-u1.js", "الوحدة 1: الأعداد", "التناسب"),
+      L("m1-math-1-2", "m1-math-u1.js", "الوحدة 1: الأعداد", "تطبيقات النسبة والتناسب"),
+      L("m1-math-1-3", "m1-math-u1.js", "الوحدة 1: الأعداد", "المجموعات والعمليات عليها"),
+      L("m1-math-1-4", "m1-math-u1.js", "الوحدة 1: الأعداد", "العمليات على الأعداد الصحيحة"),
+      L("m1-math-1-5", "m1-math-u1.js", "الوحدة 1: الأعداد", "العمليات على الأعداد النسبية"),
+      L("m1-math-2-1", "m1-math-u2.js", "الوحدة 2: الجبر", "التعابير والجمل الرياضية"),
+      L("m1-math-2-2", "m1-math-u2.js", "الوحدة 2: الجبر", "حل المعادلات الخطية"),
+      L("m1-math-3-1", "m1-math-u3.js", "الوحدة 3: الهندسة", "أنواع الزوايا والعلاقات بينها"),
+      L("m1-math-3-2", "m1-math-u3.js", "الوحدة 3: الهندسة", "التوازي"),
+      L("m1-math-3-3", "m1-math-u3.js", "الوحدة 3: الهندسة", "المثلث"),
+      L("m1-math-3-4", "m1-math-u3.js", "الوحدة 3: الهندسة", "الأشكال الرباعية"),
+      L("m1-math-3-6", "m1-math-u3b.js", "الوحدة 3: الهندسة", "المضلعات"),
+      L("m1-math-3-5", "m1-math-u3.js", "الوحدة 3: الهندسة", "المستوى الإحداثي"),
+      L("m1-math-4-1", "m1-math-u4.js", "الوحدة 4: الإحصاء", "جمع البيانات وتمثيلها"),
+      L("m1-math-4-2", "m1-math-u4.js", "الوحدة 4: الإحصاء", "الوسط الحسابي"),
+      L("m1-math-4-3", "m1-math-u4.js", "الوحدة 4: الإحصاء", "القطاعات الدائرية")
+    ];
+  })();
+  // Math (لغات) أولى إعدادي: إضافة درس Polygons
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m1/math_en"] = [
+      L("m1-me-1-1", "m1-math-u1.js", "Unit 1: Numbers", "Proportion"),
+      L("m1-me-1-2", "m1-math-u1.js", "Unit 1: Numbers", "Applications of ratio and proportion"),
+      L("m1-me-1-3", "m1-math-u1.js", "Unit 1: Numbers", "Sets and operations on sets"),
+      L("m1-me-1-4", "m1-math-u1.js", "Unit 1: Numbers", "Operations on integers"),
+      L("m1-me-1-5", "m1-math-u1.js", "Unit 1: Numbers", "Operations on rational numbers"),
+      L("m1-me-2-1", "m1-math-u2.js", "Unit 2: Algebra", "Expressions and number sentences"),
+      L("m1-me-2-2", "m1-math-u2.js", "Unit 2: Algebra", "Solving linear equations"),
+      L("m1-me-3-1", "m1-math-u3.js", "Unit 3: Geometry", "Types of angles and angle relationships"),
+      L("m1-me-3-2", "m1-math-u3.js", "Unit 3: Geometry", "Parallel lines"),
+      L("m1-me-3-3", "m1-math-u3.js", "Unit 3: Geometry", "The triangle"),
+      L("m1-me-3-4", "m1-math-u3.js", "Unit 3: Geometry", "Quadrilaterals"),
+      L("m1-me-3-6", "m1-math-u3b.js", "Unit 3: Geometry", "Polygons"),
+      L("m1-me-3-5", "m1-math-u3.js", "Unit 3: Geometry", "The coordinate plane"),
+      L("m1-me-4-1", "m1-math-u4.js", "Unit 4: Statistics", "Collecting and representing data"),
+      L("m1-me-4-2", "m1-math-u4.js", "Unit 4: Statistics", "The mean"),
+      L("m1-me-4-3", "m1-math-u4.js", "Unit 4: Statistics", "Pie charts")
+    ];
+  })();
   [["المادة", "Matter", [["تركيب الذرة", "The structure of the atom"], ["الجدول الدوري لتصنيف العناصر", "The periodic table"], ["المادة وخصائصها", "Matter and its properties"], ["الروابط الكيميائية", "Chemical bonds"]]],
    ["القوى", "Forces", [["القوة الكهربية", "Electric force"], ["القوة المغناطيسية", "Magnetic force"], ["قوى الجاذبية", "Gravity"]]],
    ["الكائنات الحية", "Living Things", [["الخلايا والحياة", "Cells and life"], ["الصفات العامة للكائنات الحية", "Characteristics of living things"], ["الميكروبات", "Microbes"]]],
