@@ -276,6 +276,7 @@
       ["Playing with friends is fun.", true, "Yes!"]
     ],
     sections: [
+      { icon: "🔤", h: "Letters in this unit: Jj and Kk", html: "<p><b>Jj</b> — juice, jump, jacket<br><b>Kk</b> — kite, kick, key</p><p>Trace Jj and Kk, then circle the pictures that start with them.</p>" },
       { icon: "🏃", h: "Action words", html: "<p style='font-size:1.2em'>🚶 walk · 🏃 run · 🤸 jump · 🦘 skip · 🦵 kick · 🤾 throw · 🧤 catch · 🎈 play</p>" },
       { icon: "💬", h: "Say it", html: "<p>I can <b>jump</b>.<br>I can <b>run</b>.<br>I can <b>kick</b> the ball.<br>I can <b>throw</b> the ball.<br>I can <b>catch</b> the ball.<br>I <b>play</b> with my friends.</p>" },
       { icon: "🔤", h: "Letters J and K", html: "<p><b>J j</b> — juice 🧃, jeans 👖, jacket 🧥<br><b>K k</b> — key 🔑, king 🤴, koala 🐨</p>" }
@@ -312,6 +313,7 @@
       ["Trousers are a colour.", false, "Trousers are clothes."]
     ],
     sections: [
+      { icon: "🔤", h: "Letters in this unit: Dd, Mm, Gg", html: "<p><b>Dd</b> — dress, dog, doll<br><b>Mm</b> — mother, moon, milk<br><b>Gg</b> — girl, goat, glasses</p>" },
       { icon: "👕", h: "Clothes", html: "<p style='font-size:1.2em'>👕 T-shirt · 👗 dress · 👖 trousers · 🩳 shorts · 🧢 cap · 👟 shoes · 🧦 socks · 🧥 jacket</p>" },
       { icon: "🎨", h: "Colours", html: "<p>red · yellow · green · blue<br>I have a <b>yellow</b> T-shirt. My dress is <b>red</b>.</p>" },
       { icon: "🔤", h: "Letters D, M, G", html: "<p><b>D d</b> — dog 🐶, duck 🦆, door 🚪<br><b>M m</b> — moon 🌙, milk 🥛, monkey 🐒<br><b>G g</b> — goat 🐐, grapes 🍇, gift 🎁</p>" }
@@ -349,6 +351,7 @@
       ["Yesterday means the day before today.", true, "Yes."]
     ],
     sections: [
+      { icon: "🔤", h: "Letters in this unit: Oo, Bb, Ff, Ee", html: "<p><b>Oo</b> — orange, ox<br><b>Bb</b> — ball, bag, book<br><b>Ff</b> — father, fish, foot<br><b>Ee</b> — eyes, ears, egg</p>" },
       { icon: "📅", h: "Days of the week", html: "<p style='font-size:1.15em'>Saturday · Sunday · Monday · Tuesday · Wednesday · Thursday · Friday</p>" },
       { icon: "💬", h: "Say it", html: "<p>What day is it?<br>Today is <b>Sunday</b>.<br>Tomorrow is <b>Monday</b>.<br>I go to the park on <b>Friday</b>.</p>" },
       { icon: "🔤", h: "Letters O, B, F, L", html: "<p><b>O o</b> — orange 🍊, owl 🦉, octopus 🐙<br><b>B b</b> — ball ⚽, banana 🍌, bear 🐻<br><b>F f</b> — fish 🐟, frog 🐸, flower 🌸<br><b>L l</b> — lion 🦁, lemon 🍋, leaf 🍃</p>" }
@@ -385,6 +388,7 @@
       ["We eat healthy food.", true, "Good for us."]
     ],
     sections: [
+      { icon: "🔤", h: "Letters in this unit: Ww, Rr, Cc, Uu", html: "<p><b>Ww</b> — window, water, watch<br><b>Rr</b> — run, red, rabbit<br><b>Cc</b> — cat, car, cup<br><b>Uu</b> — umbrella, up</p>" },
       { icon: "🌅", h: "My day", html: "<p>🌅 morning · ☀️ noon · 🌙 night<br>🥣 breakfast · 🍱 lunch · 🍽️ dinner</p>" },
       { icon: "💬", h: "Say it", html: "<p>I <b>get up</b> in the morning.<br>I <b>go to school</b>.<br>I <b>have breakfast</b>.<br>I <b>go to bed</b> at night.</p>" },
       { icon: "🔤", h: "Letters W, C, R, U", html: "<p><b>W w</b> — watch ⌚, whale 🐋, wolf 🐺<br><b>C c</b> — cat 🐱, car 🚗, cake 🎂<br><b>R r</b> — rabbit 🐰, rose 🌹, rain 🌧️<br><b>U u</b> — umbrella ☂️, unicorn 🦄, up ⬆️</p>" }
@@ -1287,6 +1291,254 @@
       { icon: "🔢", h: "Count and circle the correct number", html: "<p>Stars: <b>11</b> ( 11 – 12 )<br>Circles: <b>12</b> ( 11 – 12 )</p>" }
     ],
     terms: [{ t: "trace", d: "go over the dotted line" }, { t: "match", d: "join the two that belong together" }, { t: "count", d: "say how many" }]
+  });
+
+
+  // ===== KG2 English Term 1 – front matter (book folios 1-4; PDF = folio + 4) =====
+  const UFM = ["Words", "Sentences", "True or false?", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Mixed practice", "Big challenge"];
+  unitLesson({
+    id: "kg2-en-fm1", title: "Remember With Me!", names: UFM,
+    intro: "Trace the lines and the shapes: square, circle, triangle and heart. ✏️",
+    letters: ["S", "C", "T"],
+    vocab: [["square", "🟦"], ["circle", "⭕"], ["triangle", "🔺"], ["heart", "❤️"], ["line", "➖"], ["dot", "⚫"], ["trace", "✏️"], ["bee", "🐝"], ["tiger", "🐯"]],
+    sentences: [
+      ["This shape is a ...... . 🟦", "square", "A square has four sides."],
+      ["This shape is a ...... . ⭕", "circle", "A circle is round."],
+      ["This shape is a ...... . 🔺", "triangle", "A triangle has three sides."],
+      ["This shape is a ...... . ❤️", "heart", "It looks like a heart."],
+      ["Start from the ...... . ⚫", "dot", "The page says: start from the dot."],
+      ["We ...... the lines with our pencil. ✏️", "trace", "Go over the dotted line."],
+      ["The bee flies on the ...... line. 🐝", "wavy", "The first line is wavy."],
+      ["The tiger walks on the ...... line. 🐯", "zigzag", "The second line is zigzag."]
+    ],
+    facts: [
+      ["A square has four sides.", true, "Count them: four."],
+      ["A circle is round.", true, "It has no corners."],
+      ["A triangle has three sides.", true, "Count them: three."],
+      ["A heart is a shape on the page.", true, "The fourth shape."],
+      ["The page says: start from the dot.", true, "Read the page."],
+      ["A square is round.", false, "A circle is round."],
+      ["A triangle has four sides.", false, "It has three."],
+      ["There are four shapes to trace.", true, "Square, circle, triangle, heart."],
+      ["\"square\" starts with S.", true, "s-q-u-a-r-e."],
+      ["\"circle\" starts with C.", true, "c-i-r-c-l-e."],
+      ["\"triangle\" starts with T.", true, "t-r-i-a-n-g-l-e."],
+      ["\"heart\" starts with H.", true, "h-e-a-r-t."]
+    ],
+    sections: [
+      { icon: "✏️", h: "Trace the following lines: Start from the dot.", html: "<p>A <b>wavy</b> line with a bee 🐝, then a <b>zigzag</b> line with a tiger 🐯.</p>" },
+      { icon: "🔷", h: "Trace the following shapes: Start from the dot.", html: "<p><b>square</b> · <b>circle</b> · <b>triangle</b> · <b>heart</b></p>" }
+    ],
+    terms: [{ t: "trace", d: "go over the dotted line" }, { t: "shape", d: "square, circle, triangle, heart" }, { t: "dot", d: "the small round mark where you start" }]
+  });
+  unitLesson({
+    id: "kg2-en-fm2", title: "Greetings", names: UFM,
+    intro: "Listen, repeat, and act out the greetings. 👋",
+    letters: ["H", "G", "N"],
+    vocab: [["hello", "👋"], ["good morning", "🌅"], ["goodbye", "👋"], ["name", "📛"], ["boy", "👦"], ["girl", "👧"], ["friends", "🧒🧒"], ["Nour", "🙋"], ["school", "🏫"]],
+    sentences: [
+      ["...... ! 👋", "Hello", "We say hello."],
+      ["Good ...... ! 🌅", "morning", "Good morning!"],
+      ["What is your ...... ? 📛", "name", "What is your name?"],
+      ["My ...... is Nour.", "name", "My name is Nour."],
+      ["I'm a ...... . 👦", "boy", "I'm a boy."],
+      ["I'm a ...... . 👧", "girl", "I'm a girl."],
+      ["We are ...... . 🧒🧒", "friends", "We are friends."],
+      ["...... ! 👋", "Goodbye", "We say goodbye when we leave."]
+    ],
+    facts: [
+      ["We say hello when we meet someone.", true, "The first picture."],
+      ["Good morning is a greeting.", true, "The first picture."],
+      ["The page asks: What is your name?", true, "Read the page."],
+      ["The child in the picture says: My name is Nour.", true, "Read the page."],
+      ["I'm a boy. / I'm a girl.", true, "Both are on the page."],
+      ["We are friends.", true, "The fourth picture."],
+      ["We say goodbye when we leave.", true, "The last picture."],
+      ["We say goodbye when we meet someone.", false, "We say hello."],
+      ["The page has five pictures.", true, "Count them: 5."],
+      ["\"hello\" starts with H.", true, "h-e-l-l-o."],
+      ["\"goodbye\" starts with G.", true, "g-o-o-d-b-y-e."],
+      ["\"Nour\" starts with N.", true, "N-o-u-r."]
+    ],
+    sections: [
+      { icon: "👋", h: "Listen, repeat, and act out", html: "<p><b>Hello.</b> / <b>Good morning.</b><br><b>What is your name?</b> / <b>My name is Nour.</b><br><b>I'm a boy.</b> / <b>I'm a girl.</b><br><b>We are friends.</b><br><b>Goodbye.</b></p>" }
+    ],
+    terms: [{ t: "greeting", d: "words we say when we meet" }, { t: "name", d: "what people call you" }, { t: "goodbye", d: "what we say when we leave" }]
+  });
+  unitLesson({
+    id: "kg2-en-fm3", title: "My School, My Classroom", names: UFM,
+    intro: "Point, say, then colour: school, classroom, board, desk, teacher, chair. 🏫",
+    letters: ["S", "C", "B"],
+    vocab: [["school", "🏫"], ["classroom", "🚪"], ["board", "📋"], ["desk", "🪑"], ["chair", "🪑"], ["teacher", "🧑‍🏫"], ["pupils", "🧒"], ["door", "🚪"], ["window", "🪟"]],
+    sentences: [
+      ["This is my ...... . 🏫", "school", "The big building."],
+      ["This is my ...... . 🚪", "classroom", "The room where we learn."],
+      ["The ...... is on the wall. 📋", "board", "We write on the board."],
+      ["I sit at my ...... . 🪑", "desk", "My desk is for writing."],
+      ["I sit on my ...... . 🪑", "chair", "The chair is for sitting."],
+      ["The ...... helps us learn. 🧑‍🏫", "teacher", "The teacher teaches."],
+      ["We ...... the picture. 🖍️", "colour", "The page says: point, say, then colour."],
+      ["We ...... at the board. 👀", "look", "Look at the board."]
+    ],
+    facts: [
+      ["We learn in the classroom.", true, "The page shows it."],
+      ["The teacher is in the classroom.", true, "The page shows her."],
+      ["We write on the board.", true, "Yes."],
+      ["A chair is for sitting.", true, "Yes."],
+      ["A desk is for sitting on.", false, "A chair is for sitting; a desk is for working."],
+      ["The page says: point, say, then colour.", true, "Read the page."],
+      ["The classroom has pupils in it.", true, "The picture shows pupils."],
+      ["\"school\" starts with S.", true, "s-c-h-o-o-l."],
+      ["\"classroom\" starts with C.", true, "c-l-a-s-s-r-o-o-m."],
+      ["\"board\" starts with B.", true, "b-o-a-r-d."],
+      ["\"teacher\" starts with T.", true, "t-e-a-c-h-e-r."],
+      ["\"chair\" starts with C.", true, "c-h-a-i-r."]
+    ],
+    sections: [
+      { icon: "🏫", h: "Point, say, then color", html: "<p><b>school</b> — the building.<br><b>classroom</b>, <b>board</b>, <b>desk</b>, <b>teacher</b>, <b>chair</b> — inside it.</p>" }
+    ],
+    terms: [{ t: "classroom", d: "the room where we learn" }, { t: "board", d: "where the teacher writes" }, { t: "desk", d: "the table you write on" }]
+  });
+  unitLesson({
+    id: "kg2-en-fm4", title: "My School Bag!", names: UFM,
+    intro: "Match the objects that belong in your school bag. 🎒",
+    letters: ["C", "E", "P"],
+    vocab: [["crayons", "🖍️"], ["eraser", "🧽"], ["pencil", "✏️"], ["books", "📚"], ["bag", "🎒"], ["dog", "🐶"], ["tree", "🌳"], ["school bag", "🎒"], ["match", "🔗"]],
+    sentences: [
+      ["...... go in my school bag. 🖍️", "Crayons", "Crayons belong in the bag."],
+      ["An ...... goes in my school bag. 🧽", "eraser", "An eraser belongs in the bag."],
+      ["A ...... goes in my school bag. ✏️", "pencil", "A pencil belongs in the bag."],
+      ["My ...... go in my school bag. 📚", "books", "Books belong in the bag."],
+      ["A ...... does not go in my school bag. 🐶", "dog", "A dog stays at home."],
+      ["A ...... does not go in my school bag. 🌳", "tree", "A tree stays outside."],
+      ["We ...... the objects to the bag. 🔗", "match", "The page says: match."],
+      ["This is my ...... . 🎒", "school bag", "We carry our things in it."]
+    ],
+    facts: [
+      ["Crayons belong in the school bag.", true, "Match them."],
+      ["An eraser belongs in the school bag.", true, "Match it."],
+      ["A pencil belongs in the school bag.", true, "Match it."],
+      ["Books belong in the school bag.", true, "Match them."],
+      ["A dog belongs in the school bag.", false, "A dog is not for school."],
+      ["A tree belongs in the school bag.", false, "A tree stays outside."],
+      ["The page says: match the objects that belong in your school bag.", true, "Read the page."],
+      ["There are six pictures to match.", true, "Crayons, eraser, dog, pencil, tree, books."],
+      ["\"crayons\" starts with C.", true, "c-r-a-y-o-n-s."],
+      ["\"eraser\" starts with E.", true, "e-r-a-s-e-r."],
+      ["\"pencil\" starts with P.", true, "p-e-n-c-i-l."],
+      ["\"books\" starts with B.", true, "b-o-o-k-s."]
+    ],
+    sections: [
+      { icon: "🎒", h: "Match the objects that belong in your school bag", html: "<p>In the bag: <b>crayons</b>, <b>eraser</b>, <b>pencil</b>, <b>books</b>.<br>Not in the bag: <b>dog</b>, <b>tree</b>.</p>" }
+    ],
+    terms: [{ t: "school bag", d: "the bag we carry to school" }, { t: "belong", d: "it goes here" }, { t: "match", d: "join the two that belong together" }]
+  });
+
+
+  unitLesson({
+    id: "kg2-en-fm5", title: "My Family", names: UFM,
+    intro: "Listen, point, and circle the picture: Who's this? 👨‍👩‍👧",
+    letters: ["F", "S", "M"],
+    vocab: [["family", "👨‍👩‍👧"], ["sister", "👧"], ["father", "👨"], ["mother", "👩"], ["grandfather", "👴"], ["grandmother", "👵"], ["brother", "👦"], ["this", "👉"], ["who", "❓"]],
+    sentences: [
+      ["Who's this? This is my ...... . 👧", "sister", "She is my sister."],
+      ["Who's this? This is my ...... . 👨", "father", "He is my father."],
+      ["Who's this? This is my ...... . 👩", "mother", "She is my mother."],
+      ["Who's this? This is my ...... . 👴", "grandfather", "He is my grandfather."],
+      ["This is my ...... . 👵", "grandmother", "She is my grandmother."],
+      ["...... is this? 👉", "Who", "We ask: Who's this?"],
+      ["...... is my mother. 👩", "This", "This is my mother."],
+      ["I love my ...... . 👨‍👩‍👧", "family", "We love our family."]
+    ],
+    facts: [
+      ["The page says: Listen, point, and circle the picture.", true, "Read the page."],
+      ["This is my sister.", true, "Picture 1."],
+      ["This is my father.", true, "Picture 2."],
+      ["This is my mother.", true, "Picture 3."],
+      ["This is my grandfather.", true, "Picture 4."],
+      ["My mother is a man.", false, "A mother is a woman."],
+      ["My grandfather is old.", true, "He is the oldest in the picture."],
+      ["A family has people in it.", true, "Yes."],
+      ["\"father\" starts with F.", true, "f-a-t-h-e-r."],
+      ["\"sister\" starts with S.", true, "s-i-s-t-e-r."],
+      ["\"mother\" starts with M.", true, "m-o-t-h-e-r."],
+      ["\"grandfather\" starts with G.", true, "g-r-a-n-d-f-a-t-h-e-r."]
+    ],
+    sections: [
+      { icon: "👨‍👩‍👧", h: "Listen, point, and circle the picture", html: "<p>1- Who's this? <b>This is my sister.</b><br>2- Who's this? <b>This is my father.</b><br>3- Who's this? <b>This is my mother.</b><br>4- Who's this? <b>This is my grandfather.</b></p>" }
+    ],
+    terms: [{ t: "family", d: "mother, father, sister, brother" }, { t: "sister", d: "a girl in your family" }, { t: "grandfather", d: "your father's or mother's father" }]
+  });
+  unitLesson({
+    id: "kg2-en-fm6", title: "My Body Parts", names: UFM,
+    intro: "Listen, point, and repeat: I have 1 head, 2 eyes, 1 mouth, 2 arms, 2 hands. These are my feet. 🧒",
+    letters: ["H", "E", "M"],
+    vocab: [["head", "🧠"], ["eyes", "👀"], ["mouth", "👄"], ["arms", "💪"], ["hands", "🤲"], ["feet", "🦶"], ["nose", "👃"], ["ears", "👂"], ["body", "🧒"]],
+    sentences: [
+      ["I have 1 ...... . 🧠", "head", "One head."],
+      ["I have 2 ...... . 👀", "eyes", "Two eyes."],
+      ["I have 1 ...... . 👄", "mouth", "One mouth."],
+      ["I have 2 ...... . 💪", "arms", "Two arms."],
+      ["I have 2 ...... . 🤲", "hands", "Two hands."],
+      ["These are my ...... . 🦶", "feet", "Two feet."],
+      ["I have one ...... . 👃", "nose", "One nose."],
+      ["I have two ...... . 👂", "ears", "Two ears."]
+    ],
+    facts: [
+      ["I have 1 head.", true, "The book says so."],
+      ["I have 2 eyes.", true, "The book says so."],
+      ["I have 1 mouth.", true, "The book says so."],
+      ["I have 2 arms.", true, "The book says so."],
+      ["I have 2 hands.", true, "The book says so."],
+      ["These are my feet.", true, "The last picture."],
+      ["I have 3 eyes.", false, "I have 2 eyes."],
+      ["I have 2 mouths.", false, "I have 1 mouth."],
+      ["The page says: listen, point, and repeat.", true, "Read the page."],
+      ["\"head\" starts with H.", true, "h-e-a-d."],
+      ["\"eyes\" starts with E.", true, "e-y-e-s."],
+      ["\"mouth\" starts with M.", true, "m-o-u-t-h."]
+    ],
+    sections: [
+      { icon: "🧒", h: "Listen, point, and repeat", html: "<p>I have <b>1 head</b>.<br>I have <b>2 eyes</b>.<br>I have <b>1 mouth</b>.<br>I have <b>2 arms</b>.<br>I have <b>2 hands</b>.<br><b>These are my feet.</b></p>" }
+    ],
+    terms: [{ t: "head", d: "the top part of the body" }, { t: "arms", d: "two of them, they help you hold" }, { t: "feet", d: "two of them, you stand on them" }]
+  });
+  const UNUM = ["Numbers 1-2", "Numbers 3-5", "Numbers 6-8", "Numbers 9-10", "Count and say", "How many?", "Which is more?", "Number words", "Count the pictures", "Big challenge"];
+  unitLesson({
+    id: "kg2-en-num1", title: "Numbers 1-10: Numbers Are Fun!", names: UNUM,
+    intro: "Look, count, and say. Point, count, then trace the numbers 1 to 10. 🔢",
+    letters: ["O", "T", "F"],
+    vocab: [["one", "1️⃣"], ["two", "2️⃣"], ["three", "3️⃣"], ["four", "4️⃣"], ["five", "5️⃣"], ["six", "6️⃣"], ["seven", "7️⃣"], ["eight", "8️⃣"], ["nine", "9️⃣"], ["ten", "🔟"]],
+    sentences: [
+      ["I can see ...... kite. 🪁", "1", "The page shows 1 kite."],
+      ["I can see ...... glasses of juice. 🥤🥤", "2", "The page shows 2 glasses."],
+      ["I can see ...... ball. ⚽", "1", "The page shows 1 ball."],
+      ["I can see ...... kites. 🪁🪁", "2", "The page shows 2 kites."],
+      ["Point, count, then ...... the number. ✏️", "trace", "The page says: point, count, then trace."],
+      ["Follow the arrows, make the ...... ! 🔢", "numbers", "Start at the dot and follow the arrows."],
+      ["Numbers are ...... ! 🔢", "fun", "The page is called Numbers Are Fun!"],
+      ["Look, ...... , and say. 👀", "count", "Look, count, and say."]
+    ],
+    facts: [
+      ["The page says: look, count, and say.", true, "Read the page."],
+      ["The page shows 1 kite.", true, "The first picture."],
+      ["The page shows 2 glasses of juice.", true, "The second picture."],
+      ["The page shows 2 kites.", true, "The second picture."],
+      ["The page says: point, count, then trace.", true, "Read the page."],
+      ["We start at the dot and follow the arrows.", true, "Read the page."],
+      ["3 comes after 2.", true, "Count: 1, 2, 3."],
+      ["5 comes before 4.", false, "4 comes before 5."],
+      ["Ten is more than one.", true, "Yes."],
+      ["The number after 9 is 10.", true, "Count: 9, 10."],
+      ["\"one\" starts with O.", true, "o-n-e."],
+      ["\"two\" starts with T.", true, "t-w-o."],
+      ["\"four\" starts with F.", true, "f-o-u-r."]
+    ],
+    sections: [
+      { icon: "🔢", h: "Numbers Are Fun! — look, count, and say", html: "<p><b>1</b> ball · <b>1</b> kite<br><b>2</b> balls · <b>2</b> kites<br>Then trace <b>1</b> and <b>2</b>: point, count, then trace.</p>" },
+      { icon: "✏️", h: "Follow the Arrows, Make the Numbers!", html: "<p>Listen to your teacher, start at the dot, and use your finger to follow the arrows.</p>" }
+    ],
+    terms: [{ t: "count", d: "say the numbers one by one" }, { t: "trace", d: "go over the dotted number" }, { t: "how many", d: "the question we ask to count" }]
   });
 
 })();

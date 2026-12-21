@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222z";
+window.BUILD = "20261222aa";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -495,10 +495,16 @@ const LESSONS = {
     { id: "kg2-me-6", file: "kg2-ma.js", unit: "Extra (not in the book)", title: "Patterns" }
   ],
   "kg2/english": [
-    { id: "kg2-en-u1", file: "kg2-en.js", unit: "Unit 1: Little Bodies, Big Moves!", title: "Actions and movement" },
-    { id: "kg2-en-u2", file: "kg2-en.js", unit: "Unit 2: Let's Get Dressed!", title: "Clothes and colours" },
-    { id: "kg2-en-u3", file: "kg2-en.js", unit: "Unit 3: My Week!", title: "Days of the week" },
-    { id: "kg2-en-u4", file: "kg2-en.js", unit: "Unit 4: My Busy Day!", title: "My day: morning to night" },
+    { id: "kg2-en-fm1", file: "kg2-en.js", unit: "Term 1: Front Matter (from the book)", title: "Remember With Me!" },
+    { id: "kg2-en-fm2", file: "kg2-en.js", unit: "Term 1: Front Matter (from the book)", title: "Greetings" },
+    { id: "kg2-en-fm3", file: "kg2-en.js", unit: "Term 1: Front Matter (from the book)", title: "My School, My Classroom" },
+    { id: "kg2-en-fm4", file: "kg2-en.js", unit: "Term 1: Front Matter (from the book)", title: "My School Bag!" },
+    { id: "kg2-en-fm5", file: "kg2-en.js", unit: "Term 1: Front Matter (from the book)", title: "My Family" },
+    { id: "kg2-en-fm6", file: "kg2-en.js", unit: "Term 1: Front Matter (from the book)", title: "My Body Parts" },
+    { id: "kg2-en-u1", file: "kg2-en.js", unit: "Unit 1: Little Bodies, Big Moves!", title: "Unit 1: Little Bodies, Big Moves!" },
+    { id: "kg2-en-u2", file: "kg2-en.js", unit: "Unit 2: Let's Get Dressed!", title: "Unit 2: Let's Get Dressed!" },
+    { id: "kg2-en-u3", file: "kg2-en.js", unit: "Unit 3: My Week!", title: "Unit 3: My Week!" },
+    { id: "kg2-en-u4", file: "kg2-en.js", unit: "Unit 4: My Busy Day!", title: "Unit 4: My Busy Day!" },
     { id: "kg2-en-review", file: "kg2-en.js", unit: "Review", title: "Review: Units 1 to 4" },
     { id: "kg2-en-t2u1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1: Let's Eat!" },
     { id: "kg2-en-t2story1", file: "kg2-en.js", unit: "Term 2: Unit 1", title: "Unit 1 Story: Hesham and Amina" },
@@ -513,6 +519,7 @@ const LESSONS = {
     { id: "kg2-en-r2", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 2 Review" },
     { id: "kg2-en-r3", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 3 Review" },
     { id: "kg2-en-r4", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 4 Review" },
+    { id: "kg2-en-num1", file: "kg2-en.js", unit: "Term 1: Numbers (from the book)", title: "Numbers 1-10: Numbers Are Fun!" },
     { id: "kg2-en-bm1", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "It's Practice Time!" },
     { id: "kg2-en-bm2", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Gamila and Omneya: My Daily Routine" },
     { id: "kg2-en-bm3", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Story Questions: When Do We…?" },
@@ -525,10 +532,10 @@ const LESSONS = {
     { id: "kg2-en-bm10", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Actions and Clothes" },
     { id: "kg2-en-5", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Colors" },
     { id: "kg2-en-6", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Animals" },
-    { id: "kg2-en-1", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters A to F" },
-    { id: "kg2-en-2", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters G to L" },
-    { id: "kg2-en-3", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters M to R" },
-    { id: "kg2-en-4", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters S to Z" }
+    { id: "kg2-en-1", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters A to F" },
+    { id: "kg2-en-2", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters G to L" },
+    { id: "kg2-en-3", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters M to R" },
+    { id: "kg2-en-4", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters S to Z" }
   ],
   "kg2/discovery": [
     { id: "kg2-dis-1", file: "kg2-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "المحور الأول – الفصل الأول: اعرفني" },
