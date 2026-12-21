@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222w";
+window.BUILD = "20261222x";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -357,7 +357,7 @@ const LESSONS = {
     { id: "kg1-en-2", file: "kg1-en.js", unit: "Unit 2: I Can Find it at School!", title: "My classroom" },
     { id: "kg1-en-9", file: "kg1-en-b.js", unit: "Unit 3: My Body, My Care!", title: "My Body, My Care!" },
     { id: "kg1-en-10", file: "kg1-en-b.js", unit: "Unit 4: My Family Picnic!", title: "My Family Picnic!" },
-    { id: "kg1-en-4", file: "kg1-en.js", unit: "Extra practice (Unit 4 words)", title: "Food words — extra practice (Unit 4)" },
+    { id: "kg1-en-4", file: "kg1-en.js", unit: "Extra practice (not in the book)", title: "Food words — extra practice" },
     { id: "kg1-en-11", file: "kg1-en-b.js", unit: "Colours: red, blue, yellow, green, orange", title: "Colours: red, blue, yellow, green, orange" },
     { id: "kg1-en-12", file: "kg1-en-b.js", unit: "Review units 1–4", title: "Review units 1–4" },
     { id: "kg1-en-7", file: "kg1-en-l.js", unit: "Letters and phonics", title: "Letters A, C, D, E, H, I, K" },

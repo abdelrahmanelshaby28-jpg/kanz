@@ -135,7 +135,7 @@
   ], [["run", "🏃 move very fast"], ["jump", "🦘 go up in the air"], ["climb", "🧗 go up using hands and feet"], ["slide", "🛝 a playground toy to slide down"], ["up", "⬆️ the opposite of down"]]);
 
   // ===== 4) Food I like =====
-  lesson(4, { title: "Food words — extra practice (Unit 4)", intro: "I like rice! Do you like eggs? Let's learn food words. 🍚🥚🥛",
+  lesson(4, { title: "Food words — extra practice", intro: "I like rice! Do you like eggs? Let's learn food words. 🍚🥚🥛",
     sections: [{ icon: "🍽️", h: "Food words", html: "<p>🍚 rice – 🥚 eggs – 🥛 milk – 🧀 cheese – 🍞 bread – 🍫 chocolate – 🍎 apple – 🍌 banana – 🍗 chicken – 🐟 fish – 🫘 beans – 🥣 yogurt</p>" },
       { icon: "🗣️", h: "Language", html: "<p>I like rice. 😋 / I don't like onions. 😖<br>Do you like milk? – <b>Yes, I do.</b> / <b>No, I don't.</b></p>" }] }, [
     [`What is this? ${pic("🍚")}`, "rice", "milk|bread|cheese", "🍚 is {}."],
