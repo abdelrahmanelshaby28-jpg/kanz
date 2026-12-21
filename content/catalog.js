@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222bi";
+window.BUILD = "20261222bj";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1701,13 +1701,12 @@ LESSONS["p4/religion"] = [
   [["أنا وحلمي", ["الدرس الأول (الاستماع): كلٌّ منا له حلم", "الدرس الثاني (القراءة): صندوق الأحلام", "القواعد النحوية: أنواع الكلمة – علامات الاسم", "القواعد الإملائية: دخول حروف (ف – ب – ك – ل) على الكلمة المعرّفة بـ(ال)", "التحدث: شارك حلمك", "الكتابة: رسالة شخصية", "تقييم درس صندوق الأحلام", "الدرس الثالث (القراءة): مَن أنا؟", "القواعد النحوية: المفرد والمثنى والجمع", "القواعد الإملائية: تطبيقات على دخول حروف (ف – ب – ك – ل) على الكلمة المعرّفة بـ(ال)", "التحدث: التحدي الكبير", "الكتابة: تطبيقات على كتابة الرسالة الشخصية", "تقييم درس مَن أنا؟", "الدرس الرابع (النص الشعري): اسلمي يا مصر", "تقييم الوحدة الأولى", "قصة للتوعية: تصرفاتنا مع الآخرين", "عودة للقراءة مع الأسرة: جسر الأمل"]],
    ["أخلاقي.. حياتي", ["الدرس الأول (الاستماع): قوة الأخلاق في حياتنا", "الدرس الثاني (القراءة): الغالي المجاني", "القواعد النحوية: الضمائر", "القواعد الإملائية: علامات الترقيم", "التحدث: موقف لطيف", "الكتابة: مناقشة فكرة", "تقييم درس الغالي المجاني", "فكّر قليلًا.. تربح كثيرًا", "القواعد النحوية: ركنا الجملة الاسمية (المبتدأ والخبر)", "القواعد الإملائية: تطبيقات على علامات الترقيم", "التحدث: التحكم في المشاعر", "الكتابة: تطبيقات على مناقشة فكرة", "تقييم درس فكّر قليلًا.. تربح كثيرًا", "النص الشعري: طريق السعادة", "تقييم الوحدة الثانية", "قصة للتوعية: احترام مشاعر الآخرين", "عودة للقراءة مع الأسرة: الكلمة التي غيرت كل شيء"]],
    ["رسالة من أطفال مصر", ["رسالة إلى أصدقاء الطبيعة", "رسالة الشجرة العجوز", "القواعد النحوية: المبتدأ والخبر المثنى", "القواعد الإملائية: حروف تُنطق ولا تُكتب", "التحدث: خطاب إلى الطبيعة", "الكتابة: تطبيقات على الرسالة الشخصية", "تقييم درس رسالة الشجرة العجوز", "أفعال صغيرة ونتائج كبيرة", "القواعد النحوية: المبتدأ والخبر جمع المذكر السالم", "القواعد الإملائية: تطبيقات على حروف تُنطق ولا تُكتب", "التحدث: أنا حارس البيئة", "الكتابة: تطبيقات على مناقشة فكرة", "تقييم درس أفعال صغيرة ونتائج كبيرة", "النص الشعري: في البستان", "تقييم الوحدة الثالثة", "قصة للتوعية: أحترم خصوصية زملائي", "عودة للقراءة مع الأسرة: درس لا يُنسى"]]].forEach(([u, ls], k) => add("p4/arabic", "p4-ar", `p4-ar-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
-  [["The Five Senses", ["What are the five senses?", "Healthy habits", "Story time: Goha's Great Meal", "Sequence words: think and create"]],
-   ["My Community", ["Helping the community", "Community problems and solutions", "Egypt: my culture", "A diary entry and a poster"]],
-   ["Animals in Our World", ["Let's meet the animals", "Taking care of animals", "Story time: The Old Lion and the Fox", "A research report and a collage"]],
-   ["Egypt My Homeland", ["Places in Egypt", "My city", "The world of big numbers", "Writing a blog and a leaflet"]],
-   ["A Day at Work", ["Different jobs", "Jobs I love", "Story time: The Lost House", "Writing non-fiction"]],
-   ["The Hundred Dresses", ["The story: the beginning", "The story: the middle", "The story: the end"]]
-  ].forEach(([u, ls], k) => add("p4/english", "p4-en", `p4-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  [["The Five Senses", ["What are the Five Senses?", "Healthy Habits", "Story Time: Goha's Great Meal", "Phonics and Writing: Sequence Words / Think and Create: A Presentation"]],
+   ["My Community", ["Helping the Community", "Community Problems and Solutions", "Egypt My Culture", "Writing: A Diary Entry / Think and Create: A Poster"]],
+   ["Animals In Our World", ["Let's Meet the Animals!", "Taking Care of Animals", "Story Time: \"The Old Lion and The Fox\"", "Writing: A Research Report — Endangered Animals / Think and Create: A Collage", "Review 1 — Units 1, 2 and 3"]],
+   ["Egypt My Homeland", ["\"Exploring Egypt with Ali!\"", "My City", "The World of Big Numbers", "Writing: A Blog / Think and Create: A Leaflet"]],
+   ["A Day At Work", ["Different Jobs / \"When I grow up...\"", "Jobs I Love!", "Story Time: \"The Last House\"", "Writing: Non-Fiction / Think and Create: Origami Art"]],
+   ["The Hundred Dresses", ["The story: the beginning + Story Vocabulary", "The story: the middle", "The story: the end — characters, setting, moral", "Review 2 — Units 4, 5 and 6", "Glossary of Words and Phrases"]]].forEach(([u, ls], k) => add("p4/english", "p4-en", `p4-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
   [["اتجاهاتنا ترسم خطواتنا", ["الاتجاهات والشمس", "الخريطة وعناصرها", "تطور الخريطة"]],
    ["مدينتنا وحياتنا اليومية", ["القرية والمدينة", "نشأة مدينتنا وتطورها", "الخدمات والمرافق في مدينتنا", "مدينتنا في المستقبل", "أين تقع محافظتي؟"]],
    ["مصر وطني", ["مصر على خريطة العالم", "ثروات مصر الطبيعية والبشرية", "العلم المصري ورموز الوطن"]]
