@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221q";
+window.BUILD = "20261221r";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1100,7 +1100,7 @@ LESSONS["p4/religion"] = [
 
 // ===================== الصف الثالث الإعدادي (الفصل الدراسي الأول) =====================
 (() => {
-  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js"]);
+  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-math-u1b.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign({ id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M3_READY.has(file) ? { file } : {})));
@@ -1114,6 +1114,48 @@ LESSONS["p4/religion"] = [
     add("m3/math", "m3-math", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
     add("m3/math_en", "m3-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
   });
+  // رياضيات ثالثة إعدادي: إضافة درس المعادلات الأسية (الوحدة 1 كما في الكتاب)
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m3/math"] = [
+      L("m3-math-1-1", "m3-math-u1.js", "الوحدة 1: الأسس", "قوة القوة وقوانين الأسس"),
+      L("m3-math-1-2", "m3-math-u1b.js", "الوحدة 1: الأسس", "المعادلات الأسية"),
+      L("m3-math-2-1", "m3-math-u2.js", "الوحدة 2: الدوال", "الدالة التربيعية"),
+      L("m3-math-2-2", "m3-math-u2.js", "الوحدة 2: الدوال", "مجموعة أصفار الدالة كثيرة الحدود"),
+      L("m3-math-2-3", "m3-math-u2.js", "الوحدة 2: الدوال", "الدالة الكسرية الجبرية"),
+      L("m3-math-2-4", "m3-math-u2.js", "الوحدة 2: الدوال", "المجال المشترك وتساوي دالتين كسريتين"),
+      L("m3-math-2-5", "m3-math-u2.js", "الوحدة 2: الدوال", "العمليات على الدوال الكسرية الجبرية"),
+      L("m3-math-3-1", "m3-math-u3.js", "الوحدة 3: الهندسة وحساب المثلثات", "تشابه المضلعات"),
+      L("m3-math-3-2", "m3-math-u3.js", "الوحدة 3: الهندسة وحساب المثلثات", "تشابه المثلثات"),
+      L("m3-math-3-3", "m3-math-u3.js", "الوحدة 3: الهندسة وحساب المثلثات", "التمدد"),
+      L("m3-math-3-4", "m3-math-u3.js", "الوحدة 3: الهندسة وحساب المثلثات", "النسب المثلثية للزاوية الحادة"),
+      L("m3-math-3-5", "m3-math-u3.js", "الوحدة 3: الهندسة وحساب المثلثات", "النسب المثلثية لبعض الزوايا الخاصة"),
+      L("m3-math-3-6", "m3-math-u3.js", "الوحدة 3: الهندسة وحساب المثلثات", "العلاقة بين المستقيمات المتوازية والمتعامدة"),
+      L("m3-math-3-7", "m3-math-u3.js", "الوحدة 3: الهندسة وحساب المثلثات", "معادلة الخط المستقيم"),
+      L("m3-math-4-1", "m3-math-u4.js", "الوحدة 4: الإحصاء", "مقاييس التشتت")
+    ];
+  })();
+  // Math (لغات) ثالثة إعدادي: إضافة درس Exponential equations
+  (() => {
+    const L = (id, file, unit, title) => ({ id, file, unit, title });
+    LESSONS["m3/math_en"] = [
+      L("m3-me-1-1", "m3-math-u1.js", "Unit 1: Powers", "Power of powers and the laws of exponents"),
+      L("m3-me-1-2", "m3-math-u1b.js", "Unit 1: Powers", "Exponential equations"),
+      L("m3-me-2-1", "m3-math-u2.js", "Unit 2: Functions", "Quadratic functions"),
+      L("m3-me-2-2", "m3-math-u2.js", "Unit 2: Functions", "Set of real zeros of polynomial functions"),
+      L("m3-me-2-3", "m3-math-u2.js", "Unit 2: Functions", "Rational algebraic functions"),
+      L("m3-me-2-4", "m3-math-u2.js", "Unit 2: Functions", "Common domain and equivalent rational functions"),
+      L("m3-me-2-5", "m3-math-u2.js", "Unit 2: Functions", "Operations on rational algebraic functions"),
+      L("m3-me-3-1", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Similarity of polygons"),
+      L("m3-me-3-2", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Similarity of triangles"),
+      L("m3-me-3-3", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Dilation"),
+      L("m3-me-3-4", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Trigonometric ratios of acute angles"),
+      L("m3-me-3-5", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Trigonometric ratios of special angles"),
+      L("m3-me-3-6", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Parallel and perpendicular lines"),
+      L("m3-me-3-7", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Equation of a straight line"),
+      L("m3-me-4-1", "m3-math-u4.js", "Unit 4: Statistics", "Measures of dispersion")
+    ];
+  })();
   [["التفاعلات الكيميائية وأثرها على البيئة", "Chemical Reactions and the Environment", [["أنواع التفاعلات الكيميائية", "Types of chemical reactions"], ["تفاعلات الاحتراق والتلوث البيئي", "Combustion reactions and pollution"], ["التدخين وأضراره", "Smoking and its hazards"]]],
    ["الكهربية", "Electricity", [["التيار الكهربي", "The electric current"], ["المقاومة الكهربية وقانون أوم", "Electrical resistance and Ohm's law"], ["القوى الكهربية والمغناطيسية", "Electric and magnetic forces"]]],
    ["تنوع الصفات في الكائنات الحية", "Variation of Traits in Living Organisms", [["الوراثة وتنوع الصفات", "Heredity and variation of traits"], ["الانتخاب الطبيعي والانتخاب الصناعي", "Natural and artificial selection"]]],
