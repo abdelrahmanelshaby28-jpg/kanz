@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222j";
+window.BUILD = "20261222k";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -266,6 +266,7 @@ const LESSONS = {
     { id: "kg1-ar-39", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "مراجعة الوحدة الثالثة" },
     { id: "kg1-ar-40", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "أنا أعبر وأنا تعلمت (الوحدة الثالثة)" },
     { id: "kg1-ar-77", file: "kg1-ar-story94.js", unit: "قصص استماع الوحدات", title: "قصص استماع الوحدات: رحلة أرنوب في الطبيعة" },
+    { id: "kg1-ar-78", file: "kg1-rev2.js", unit: "مراجعة الحروف", title: "مراجعة الحروف: أنطق وأضع دائرة" },
     // الترم الثاني (كتاب الترم الثاني، 112 صفحة): أنا ونظافتي 10–41، الحيوانات 43–74، حواسي 76–105
     { id: "kg1-ar-42", file: "kg1-ar-u4.js", unit: "الترم الثاني – الوحدة الأولى: أنا ونظافتي", title: "أنا أغسل يدي" },
     { id: "kg1-ar-43", file: "kg1-ar-u4.js", unit: "الترم الثاني – الوحدة الأولى: أنا ونظافتي", title: "حرف الراء ( ر )" },
@@ -370,6 +371,10 @@ const LESSONS = {
     // maths and projects the book carries inside units 1-4: one number and one shape per unit
     { id: "kg1-en-18", file: "kg1-en-t1x.js", unit: "Numbers and shapes (Units 1–4)", title: "Numbers 1–5" },
     { id: "kg1-en-19", file: "kg1-en-t1x.js", unit: "Numbers and shapes (Units 1–4)", title: "Shapes: circle, square, star, heart, triangle" },
+    // مراجعات نهاية الكتاب: صفحتا المراجعة ٩٢ و٩٣، وصفحة العرض والتحدث ٨٨
+    { id: "kg1-en-20", file: "kg1-rev2.js", unit: "Review pages", title: "Review: circle the correct letter" },
+    { id: "kg1-en-21", file: "kg1-rev2.js", unit: "Review pages", title: "Review: count and circle the number" },
+    { id: "kg1-en-22", file: "kg1-rev2.js", unit: "Show and Tell", title: "Show and Tell: this is my family tree" },
     // إثراء: دروس قائمة مش في كتاب KG1 الترم الأول — اتنقلت هنا زي ما هي، ما اتحذفتش
     { id: "kg1-en-3", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Let's play!" },
     { id: "kg1-en-5", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Animals on the farm" },
