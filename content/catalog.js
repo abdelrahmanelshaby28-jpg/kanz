@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ar";
+window.BUILD = "20261222as";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -575,7 +575,8 @@ const LESSONS = {
     { id: "kg2-en-1", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters A to F" },
     { id: "kg2-en-2", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters G to L" },
     { id: "kg2-en-3", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters M to R" },
-    { id: "kg2-en-4", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters S to Z" }
+    { id: "kg2-en-4", file: "kg2-en.js", unit: "Extra: alphabet revision (not in the book)", title: "Letters S to Z" },
+    { id: "kg2-en-t2u4ask", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Extra — not in the book: Unit 4 Story Questions (Sara and Zein)" }
   ],
   "kg2/discovery": [
     { id: "kg2-dis-1", file: "kg2-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "المحور الأول – الفصل الأول: اعرفني" },

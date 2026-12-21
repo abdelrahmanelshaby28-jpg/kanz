@@ -2743,4 +2743,50 @@
     terms: [{ t: "vegetable", d: "carrot, cucumber, potato" }, { t: "healthy", d: "good for your body" }, { t: "police officer", d: "keeps people safe" }]
   });
 
+  // ===== Extra (not in the book): Unit 4 story questions — ours, built on the book's story at printed 102 =====
+  unitLesson({
+    id: "kg2-en-t2u4ask", title: "Extra — not in the book: Unit 4 Story Questions (Sara and Zein)", names: UT2,
+    intro: "These questions are ours, not the book's: the book prints no questions page after the Unit 4 story. They only ask about the story on page 102. 🏖️",
+    letters: ["S", "B"],
+    vocab: [["summer", "☀️"], ["weather", "🌤️"], ["hot", "🔥"], ["beach", "🏖️"], ["happy", "😊"], ["sea", "🌊"], ["sand", "🏝️"], ["bucket", "🪣"], ["sandcastle", "🏰"], ["seashell", "🐚"], ["swim", "🏊"], ["play", "🎈"]],
+    sentences: [
+      ["It was ...... and the weather was hot. ☀️", "summer", "The story begins: It was summer and the weather was hot."],
+      ["Sara and Zein were at the ...... . 🏖️", "beach", "They were at the beach."],
+      ["They were very ...... . 😊", "happy", "The story says they were very happy."],
+      ["Let's swim in the ...... , said Sara. 🌊", "sea", "Sara said: Let's swim in the sea."],
+      ["And we can play in the ...... , said Zein. 🏝️", "sand", "Zein said: And we can play in the sand."],
+      ["Sara had a ...... . 🪣", "bucket", "Sara had a bucket."],
+      ["Let's build a big sand ...... ! she said. 🏰", "castle", "Sara said: Let's build a big sand castle!"],
+      ["Wow! Look, I found a ...... , said Zein. 🐚", "seashell", "Zein found a seashell."],
+      ["We can put the seashell on our ...... , said Sara. 🏰", "sandcastle", "Sara said they can put it on their sandcastle."],
+      ["They played and ...... . 😄", "laughed", "The story says: They played and laughed."],
+      ["It's so much fun. I love ...... ! said Zein. ☀️", "summer", "Zein said: I love summer!"]
+    ],
+    facts: [
+      ["It was summer and the weather was hot.", true, "Page 102 says so."],
+      ["Sara and Zein were at the beach.", true, "Page 102 says so."],
+      ["They were very happy.", true, "Page 102 says so."],
+      ["Sara said: Let's swim in the sea.", true, "Page 102 says so."],
+      ["Zein said: And we can play in the sand.", true, "Page 102 says so."],
+      ["Sara had a bucket.", true, "Page 102 says so."],
+      ["Sara wanted to build a big sand castle.", true, "Page 102 says so."],
+      ["Zein found a seashell.", true, "Page 102 says so."],
+      ["Sara said they can put the seashell on their sandcastle.", true, "Page 102 says so."],
+      ["They played and laughed.", true, "Page 102 says so."],
+      ["Zein said: It's so much fun. I love summer!", true, "Page 102 says so."],
+      ["It was winter and the weather was cold.", false, "It was summer and hot."],
+      ["Sara and Zein were at school.", false, "They were at the beach."],
+      ["Zein had a bucket.", false, "Sara had the bucket."],
+      ["Sara found the seashell.", false, "Zein found the seashell."],
+      ["They were sad at the beach.", false, "They were very happy."],
+      ["It was summer and the weather was cold.", false, "In the story it is hot."],
+      ["Sara wanted to swim in the sand.", false, "She wanted to swim in the sea."]
+    ],
+    sections: [
+      { icon: "✏️", h: "These questions are ours, not the book's", html: "<p>The book prints the Unit 4 story on page 102 and no questions page after it. This lesson is our own practice on that story: every question below comes from what page 102 says, and nothing is borrowed from the other units' questions pages.</p>" },
+      { icon: "📖", h: "The story the questions come from (page 102)", html: "<p><b>It was summer and the weather was hot. Sara and Zein were at the beach. They were very happy.</b><br>\"Let's swim in the sea,\" said Sara. \"Yes! And we can play in the sand,\" said Zein.<br>Sara had a bucket. \"Let's build a big sand castle!\" she said.<br>\"Wow! Look, I found a seashell,\" said Zein. \"Nice! We can put the seashell on our sandcastle,\" said Sara.<br>They played and laughed. \"It's so much fun. I love summer!\" said Zein.</p>" }
+    ],
+    terms: [{ t: "sandcastle", d: "a castle built from sand" }, { t: "bucket", d: "you carry water or sand in it" }, { t: "seashell", d: "a shell from the sea" }]
+  });
+
 })();
