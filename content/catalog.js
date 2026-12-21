@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ay";
+window.BUILD = "20261222az";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -953,12 +953,55 @@ LESSONS["p2/religion"] = [
 
 // ===================== الصف الثاني الابتدائي (الفصل الدراسي الأول) =====================
 (() => {
-  const P2_READY = new Set(["p2-math-u1.js", "p2-math-u2.js", "p2-math-u3.js", "p2-math-u4.js", "p2-math-u5.js", "p2-math-u6.js", "p2-math-u7.js", "p2-math-u8.js", "p2-math-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
+  const P2_READY = new Set(["p2-mar-u1.js", "p2-mar-u2.js", "p2-mar-u3.js", "p2-mar-u4.js", "p2-mar-u5.js", "p2-mar-u6.js", "p2-mar-u7.js", "p2-mar-u8.js", "p2-mar-u9.js", "p2-math-u1.js", "p2-math-u2.js", "p2-math-u3.js", "p2-math-u4.js", "p2-math-u5.js", "p2-math-u6.js", "p2-math-u7.js", "p2-math-u8.js", "p2-math-u9.js", "p2-ar-u1.js", "p2-ar-u2.js", "p2-ar-u3.js", "p2-en-u1.js", "p2-en-u2.js", "p2-en-u3.js", "p2-en-u4.js", "p2-en-u5.js", "p2-en-u6.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign(
       { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, P2_READY.has(file) ? { file } : {})));
   };
+  LESSONS["p2/math"] = [
+  { id: "p2-mar-1-1", file: "p2-mar-u1.js", unit: "الفصل 1: الرسوم البيانية والجداول", title: "الرسوم البيانية والجداول" },
+  { id: "p2-mar-1-2", file: "p2-mar-u1.js", unit: "الفصل 1: الرسوم البيانية والجداول", title: "هيا نقرأ الرسوم البيانية والجداول" },
+  { id: "p2-mar-1-3", file: "p2-mar-u1.js", unit: "الفصل 1: الرسوم البيانية والجداول", title: "هيا نقارن بين الرسوم البيانية" },
+  { id: "p2-mar-2-1", file: "p2-mar-u2.js", unit: "الفصل 2: الجمع الرأسي", title: "الجمع الرأسي (الجزء الأول)" },
+  { id: "p2-mar-2-2", file: "p2-mar-u2.js", unit: "الفصل 2: الجمع الرأسي", title: "الجمع الرأسي (الجزء الثاني)" },
+  { id: "p2-mar-2-3", file: "p2-mar-u2.js", unit: "الفصل 2: الجمع الرأسي", title: "الجمع الرأسي (الجزء الثالث)" },
+  { id: "p2-mar-2-4", file: "p2-mar-u2.js", unit: "الفصل 2: الجمع الرأسي", title: "الجمع الرأسي (الجزء الرابع)" },
+  { id: "p2-mar-2-5", file: "p2-mar-u2.js", unit: "الفصل 2: الجمع الرأسي", title: "الجمع الرأسي (الجزء الخامس)" },
+  { id: "p2-mar-3-1", file: "p2-mar-u3.js", unit: "الفصل 3: الطرح الرأسي", title: "الطرح الرأسي (الجزء الأول)" },
+  { id: "p2-mar-3-2", file: "p2-mar-u3.js", unit: "الفصل 3: الطرح الرأسي", title: "الطرح الرأسي (الجزء الثاني)" },
+  { id: "p2-mar-3-3", file: "p2-mar-u3.js", unit: "الفصل 3: الطرح الرأسي", title: "الطرح الرأسي (الجزء الثالث)" },
+  { id: "p2-mar-3-4", file: "p2-mar-u3.js", unit: "الفصل 3: الطرح الرأسي", title: "الطرح الرأسي (الجزء الرابع)" },
+  { id: "p2-mar-3-5", file: "p2-mar-u3.js", unit: "الفصل 3: الطرح الرأسي", title: "العلاقة بين الطرح والجمع" },
+  { id: "p2-mar-4-1", file: "p2-mar-u4.js", unit: "الفصل 4: الوقت والمدة الزمنية", title: "الوقت والمدة الزمنية (الجزء الأول)" },
+  { id: "p2-mar-4-2", file: "p2-mar-u4.js", unit: "الفصل 4: الوقت والمدة الزمنية", title: "الوقت والمدة الزمنية (الجزء الثاني)" },
+  { id: "p2-mar-5-1", file: "p2-mar-u5.js", unit: "الفصل 5: وحدات الطول", title: "وحدات الطول (الجزء الأول)" },
+  { id: "p2-mar-5-2", file: "p2-mar-u5.js", unit: "الفصل 5: وحدات الطول", title: "وحدات الطول (الجزء الثاني)" },
+  { id: "p2-mar-5-3", file: "p2-mar-u5.js", unit: "الفصل 5: وحدات الطول", title: "وحدات الطول (الجزء الثالث)" },
+  { id: "p2-mar-5-4", file: "p2-mar-u5.js", unit: "الفصل 5: وحدات الطول", title: "كيف ترسم خطًا مستقيمًا" },
+  { id: "p2-mar-5-5", file: "p2-mar-u5.js", unit: "الفصل 5: وحدات الطول", title: "حساب الأطوال" },
+  { id: "p2-mar-6-1", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء الأول)" },
+  { id: "p2-mar-6-2", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء الثاني)" },
+  { id: "p2-mar-6-3", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء الثالث)" },
+  { id: "p2-mar-6-4", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء الرابع)" },
+  { id: "p2-mar-6-5", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء الخامس)" },
+  { id: "p2-mar-6-6", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء السادس)" },
+  { id: "p2-mar-6-7", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء السابع)" },
+  { id: "p2-mar-6-8", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء الثامن)" },
+  { id: "p2-mar-6-9", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء التاسع)" },
+  { id: "p2-mar-6-10", file: "p2-mar-u6.js", unit: "الفصل 6: أعداد أكبر من ١٠٠", title: "أعداد أكبر من ١٠٠ (الجزء العاشر)" },
+  { id: "p2-mar-7-1", file: "p2-mar-u7.js", unit: "الفصل 7: وحدات السعة", title: "الديسيلتر (دل) والسعة" },
+  { id: "p2-mar-7-2", file: "p2-mar-u7.js", unit: "الفصل 7: وحدات السعة", title: "اللتر (ل) والسعة" },
+  { id: "p2-mar-7-3", file: "p2-mar-u7.js", unit: "الفصل 7: وحدات السعة", title: "المليلتر (مل) والسعة" },
+  { id: "p2-mar-8-1", file: "p2-mar-u8.js", unit: "الفصل 8: الجمع والطرح بالطريقة الرأسية", title: "الجمع والطرح بالطريقة الرأسية (الجزء ١)" },
+  { id: "p2-mar-8-2", file: "p2-mar-u8.js", unit: "الفصل 8: الجمع والطرح بالطريقة الرأسية", title: "الجمع والطرح بالطريقة الرأسية (الجزء ٢)" },
+  { id: "p2-mar-8-3", file: "p2-mar-u8.js", unit: "الفصل 8: الجمع والطرح بالطريقة الرأسية", title: "الجمع والطرح بالطريقة الرأسية (الجزء ٣)" },
+  { id: "p2-mar-8-4", file: "p2-mar-u8.js", unit: "الفصل 8: الجمع والطرح بالطريقة الرأسية", title: "الجمع والطرح بالطريقة الرأسية (الجزء ٤)" },
+  { id: "p2-mar-8-5", file: "p2-mar-u8.js", unit: "الفصل 8: الجمع والطرح بالطريقة الرأسية", title: "الجمع والطرح بالطريقة الرأسية (الجزء ٥)" },
+  { id: "p2-mar-8-6", file: "p2-mar-u8.js", unit: "الفصل 8: الجمع والطرح بالطريقة الرأسية", title: "الجمع والطرح بالطريقة الرأسية (الجزء ٦)" },
+  { id: "p2-mar-9-1", file: "p2-mar-u9.js", unit: "الفصل 9: طرق الحساب الذهني", title: "طرق الحساب الذهني (الجزء ١)" },
+  { id: "p2-mar-9-2", file: "p2-mar-u9.js", unit: "الفصل 9: طرق الحساب الذهني", title: "طرق الحساب الذهني (الجزء ٢)" }
+  ];
   [["الجداول والرسوم البيانية", "Tables and graphs", [["الجداول والرسوم البيانية", "Tables and graphs"]]],
    ["الجمع الرأسي", "Vertical addition", [["الجمع الرأسي بدون إعادة تجميع", "Adding without regrouping"], ["الجمع الرأسي مع إعادة التجميع", "Adding with regrouping"]]],
    ["الطرح الرأسي", "Vertical subtraction", [["الطرح الرأسي بدون استلاف", "Subtracting without regrouping"], ["الطرح الرأسي مع الاستلاف", "Subtracting with regrouping"]]],
@@ -970,7 +1013,6 @@ LESSONS["p2/religion"] = [
    ["طرق الحساب الذهني", "Mental math", [["طرق الحساب الذهني", "Mental math strategies"]]]
   ].forEach(([ua, ue, ls], k) => {
     const f = `p2-math-u${k + 1}.js`;
-    add("p2/math", "p2-math", f, k + 1, `الفصل ${k + 1}: ${ua}`, ls.map(l => l[0]));
     add("p2/math_en", "p2-me", f, k + 1, `Chapter ${k + 1}: ${ue}`, ls.map(l => l[1]));
   });
   LESSONS["p2/arabic"] = [
