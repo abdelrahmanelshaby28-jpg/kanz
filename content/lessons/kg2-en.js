@@ -782,4 +782,364 @@
     terms: [{ t: "routine", d: "the things we do every day in order" }, { t: "order", d: "what comes first, next and last" }, { t: "count", d: "say how many" }]
   });
 
+
+  // ===== KG2 English Term 1 – back matter, part 1 (book folios 102-107; PDF = folio + 4) =====
+  const UBM = ["Words", "Sentences", "True or false?", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Mixed practice", "Big challenge"];
+  unitLesson({
+    id: "kg2-en-bm1", title: "It's Practice Time!", names: UBM,
+    intro: "It's practice time! Good actions, the daily routine, and the Routine Champion Medal. 🏅",
+    letters: ["B", "C", "E"],
+    vocab: [["brush", "🪥"], ["teeth", "🦷"], ["clean", "🧹"], ["room", "🛏️"], ["healthy", "🥗"], ["eat", "🍽️"], ["medal", "🏅"], ["smiley", "🙂"], ["toys", "🧸"], ["routine", "📅"]],
+    sentences: [
+      ["Did you ...... your teeth? 🪥", "brush", "Did you brush your teeth?"],
+      ["Did you ...... healthy? 🥗", "eat", "Did you eat healthy?"],
+      ["Did you ...... your room? 🧹", "clean", "Did you clean your room?"],
+      ["I ...... my teeth every morning.", "brush", "Good action!"],
+      ["I ...... my toys in the box.", "clean", "A clean room is a good action."],
+      ["A ...... of vegetables is healthy. 🥗", "plate", "Vegetables are healthy."],
+      ["If you did all three, you get the Routine Champion ...... . 🏅", "Medal", "The page says so."],
+      ["A ...... face means a good action. 🙂", "smiley", "Smiley = good."]
+    ],
+    facts: [
+      ["Brushing your teeth is a good action.", true, "The page circles the smiley."],
+      ["A messy room is a good action.", false, "Clean your room."],
+      ["Eating healthy food is a good action.", true, "The page circles the smiley."],
+      ["Cleaning your room is a good action.", true, "The page says so."],
+      ["The page asks: Did you brush your teeth?", true, "Read the page."],
+      ["The page asks: Did you eat healthy?", true, "Read the page."],
+      ["The page asks: Did you clean your room?", true, "Read the page."],
+      ["The medal on the page is called the Routine Champion Medal.", true, "Read the medal."],
+      ["We should eat sweets all day.", false, "Eat healthy food."],
+      ["Knowing what to do each day helps us.", true, "That is the page's question."],
+      ["\"brush\" starts with B.", true, "b-r-u-s-h."],
+      ["\"clean\" starts with C.", true, "c-l-e-a-n."]
+    ],
+    sections: [
+      { icon: "🙂", h: "Circle the smiley face for the good actions", html: "<p>1. A girl <b>brushing her teeth</b>.<br>2. A <b>messy room</b> with toys on the floor.<br>3. A boy <b>eating a healthy meal</b>.</p>" },
+      { icon: "🖍️", h: "Color the smiley faces", html: "<p>Did you <b>brush your teeth</b>? Did you <b>eat healthy</b>? Did you <b>clean your room</b>?</p><p>If you colored all 3 smiley faces, you deserve the <b>Routine Champion Medal</b> — color it. 🏅</p>" },
+      { icon: "💬", h: "Discuss with your teacher", html: "<p><b>Why is it important to know what to do each day?</b></p>" }
+    ],
+    terms: [{ t: "routine", d: "what we do every day, in order" }, { t: "healthy", d: "good for your body" }, { t: "medal", d: "a prize you wear" }]
+  });
+  unitLesson({
+    id: "kg2-en-bm2", title: "Gamila and Omneya: My Daily Routine", names: UBM,
+    intro: "Listen to Gamila and Omneya talk about their daily routine. 🗣️",
+    letters: ["G", "O", "S"],
+    vocab: [["morning", "🌅"], ["noon", "☀️"], ["night", "🌙"], ["breakfast", "🥣"], ["lunch", "🍽️"], ["dinner", "🍲"], ["school", "🏫"], ["bed", "🛏️"], ["routine", "📅"], ["after", "➡️"]],
+    sentences: [
+      ["Good ...... , Omneya! 🌅", "morning", "Gamila says: Good morning, Omneya!"],
+      ["Tell me about your daily ...... .", "routine", "Gamila asks about the routine."],
+      ["I get up in the ...... . 🌅", "morning", "Omneya gets up in the morning."],
+      ["Me too! I have ...... . 🥣", "breakfast", "Gamila has breakfast too."],
+      ["Then, I go to ...... . 🏫", "school", "Omneya goes to school."],
+      ["At ...... , I have lunch. ☀️", "noon", "Omneya has lunch at noon."],
+      ["At ...... , I have dinner. 🌙", "night", "Gamila has dinner at night."],
+      ["What do you do ...... dinner?", "after", "Omneya asks: what do you do after dinner?"],
+      ["I go to ...... . 🛏️", "bed", "Gamila goes to bed."]
+    ],
+    facts: [
+      ["Gamila says good morning first.", true, "Read the story."],
+      ["Omneya gets up in the morning.", true, "Read the story."],
+      ["Gamila has breakfast.", true, "She says: Me too! I have breakfast."],
+      ["Omneya goes to school.", true, "Read the story."],
+      ["Omneya has lunch at noon.", true, "Read the story."],
+      ["Gamila has dinner at night.", true, "Read the story."],
+      ["Gamila goes to bed after dinner.", true, "The last line."],
+      ["Omneya has dinner at noon.", false, "She has lunch at noon."],
+      ["The two girls talk about their daily routine.", true, "That is the title."],
+      ["Gamila goes to school.", true, "She says: I go to school too!"],
+      ["\"morning\" starts with M.", true, "m-o-r-n-i-n-g."],
+      ["\"school\" starts with S.", true, "s-c-h-o-o-l."]
+    ],
+    sections: [
+      { icon: "🗣️", h: "The story — read it out loud", html: "<p><b>Gamila:</b> Good morning, Omneya!<br><b>Omneya:</b> Good morning, Gamila!<br><b>Gamila:</b> Tell me about your daily routine.<br><b>Omneya:</b> I get up in the morning.<br><b>Gamila:</b> Me too! I have breakfast.<br><b>Omneya:</b> Then, I go to school.<br><b>Gamila:</b> I go to school too!<br><b>Omneya:</b> At noon, I have lunch.<br><b>Gamila:</b> At night, I have dinner.<br><b>Omneya:</b> What do you do after dinner?<br><b>Gamila:</b> I go to bed.</p>" },
+      { icon: "👂", h: "Listen and talk", html: "<p>The page says: <b>Listen and talk about your daily routine.</b></p>" }
+    ],
+    terms: [{ t: "routine", d: "what we do every day, in order" }, { t: "noon", d: "the middle of the day" }, { t: "after", d: "later than" }]
+  });
+  unitLesson({
+    id: "kg2-en-bm3", title: "Story Questions: When Do We…?", names: UBM,
+    intro: "Think back to the story. Listen and circle the correct answer. 👂",
+    letters: ["B", "L", "D"],
+    vocab: [["breakfast", "🥣"], ["lunch", "🍽️"], ["dinner", "🍲"], ["morning", "🌅"], ["noon", "☀️"], ["night", "🌙"], ["bed", "🛏️"], ["school", "🏫"]],
+    sentences: [
+      ["We have breakfast in the ...... . 🥣", "morning", "Breakfast is in the morning."],
+      ["We have lunch at ...... . 🍽️", "noon", "Lunch is at noon."],
+      ["We have dinner at ...... . 🍲", "night", "Dinner is at night."],
+      ["In the morning, we go to ...... . 🏫", "school", "In the morning we go to school."],
+      ["At night, we go to ...... . 🛏️", "bed", "At night we go to bed."],
+      ["We have ...... in the middle of the day.", "lunch", "Lunch is at noon."],
+      ["We have ...... in the evening.", "dinner", "Dinner is at night."],
+      ["We ...... up in the morning.", "get", "I get up in the morning."]
+    ],
+    facts: [
+      ["We have breakfast in the morning.", true, "The page circles morning."],
+      ["We have lunch at noon.", true, "The page circles noon."],
+      ["We have dinner at night.", true, "The page circles night."],
+      ["In the morning, we go to school.", true, "The page circles school."],
+      ["We have breakfast at night.", false, "Breakfast is in the morning."],
+      ["We have lunch in the morning.", false, "Lunch is at noon."],
+      ["We go to bed in the morning.", false, "We go to bed at night."],
+      ["The page has four questions.", true, "Count them: 1, 2, 3, 4."],
+      ["\"breakfast\" starts with B.", true, "b-r-e-a-k-f-a-s-t."],
+      ["\"lunch\" starts with L.", true, "l-u-n-c-h."],
+      ["\"dinner\" starts with D.", true, "d-i-n-n-e-r."],
+      ["\"noon\" starts with N.", true, "n-o-o-n."]
+    ],
+    sections: [
+      { icon: "1️⃣", h: "1- We have breakfast in the .......... .", html: "<p>( <b>morning</b> – night )</p>" },
+      { icon: "2️⃣", h: "2- We have lunch at .......... .", html: "<p>( morning – <b>noon</b> )</p>" },
+      { icon: "3️⃣", h: "3- We have dinner at .......... .", html: "<p>( <b>night</b> – noon )</p>" },
+      { icon: "4️⃣", h: "4- In the morning, we go to .......... .", html: "<p>( bed – <b>school</b> )</p>" }
+    ],
+    terms: [{ t: "noon", d: "the middle of the day" }, { t: "morning", d: "the start of the day" }, { t: "night", d: "the dark part of the day" }]
+  });
+  unitLesson({
+    id: "kg2-en-bm4", title: "My Day Song", names: UBM,
+    intro: "Sing and clap! Act out the actions as you sing My Day Song. 🎵",
+    letters: ["S", "B", "C"],
+    vocab: [["get up", "🌅"], ["cup", "🥛"], ["breakfast", "🥣"], ["school", "🏫"], ["learn", "📚"], ["play", "⚽"], ["lunch", "🍽️"], ["dinner", "🍲"], ["bed", "🛏️"], ["winner", "🏆"]],
+    sentences: [
+      ["In the morning, I get ...... . 🌅", "up", "In the morning, I get up."],
+      ["Have my breakfast, drink from my ...... . 🥛", "cup", "Drink from my cup."],
+      ["I go to school, I ...... and play. 📚", "learn", "I learn and play."],
+      ["Then have ...... in the middle of the day. 🍽️", "lunch", "Lunch in the middle of the day."],
+      ["Night is when I have my ...... . 🍲", "dinner", "Dinner at night."],
+      ["Then go to bed — I'm a ...... ! 🏆", "winner", "The song ends with I'm a winner!"],
+      ["In the morning, I get up and have my ...... . 🥣", "breakfast", "Breakfast in the morning."],
+      ["I go to ...... , I learn and play. 🏫", "school", "I go to school."]
+    ],
+    facts: [
+      ["The song is called My Day Song.", true, "The page says so."],
+      ["In the morning, I get up.", true, "The first line."],
+      ["I drink from my cup at breakfast.", true, "The second line."],
+      ["I go to school, I learn and play.", true, "The third line."],
+      ["I have lunch in the middle of the day.", true, "The fourth line."],
+      ["Night is when I have my dinner.", true, "The fifth line."],
+      ["The song ends: Then go to bed — I'm a winner!", true, "The last line."],
+      ["The song says I have dinner in the morning.", false, "Dinner is at night."],
+      ["The page says: Act out the actions as you sing.", true, "Read the page."],
+      ["\"school\" starts with S.", true, "s-c-h-o-o-l."],
+      ["\"cup\" starts with C.", true, "c-u-p."],
+      ["\"bed\" starts with B.", true, "b-e-d."]
+    ],
+    sections: [
+      { icon: "🎵", h: "My Day Song — the words", html: "<p>In the morning, I get up,<br>Have my breakfast, drink from my cup.<br>I go to school, I learn and play,<br>Then have lunch in the middle of the day.<br>Night is when I have my dinner,<br>Then go to bed — I'm a winner!</p>" },
+      { icon: "🙌", h: "Sing and clap", html: "<p>The page says: <b>Act out the actions as you sing!</b></p>" }
+    ],
+    terms: [{ t: "winner", d: "the one who wins" }, { t: "middle of the day", d: "noon" }, { t: "get up", d: "leave your bed in the morning" }]
+  });
+  unitLesson({
+    id: "kg2-en-bm5", title: "Review: Colours and Meals", names: UBM,
+    intro: "Use the right colour for each picture, and match the meal to the time. 🖍️",
+    letters: ["R", "Y", "G"],
+    vocab: [["red", "🔴"], ["yellow", "🟡"], ["green", "🟢"], ["sun", "☀️"], ["apple", "🍎"], ["grass", "🌿"], ["breakfast", "🥣"], ["lunch", "🍽️"], ["dinner", "🍲"], ["noon", "☀️"]],
+    sentences: [
+      ["The sun is ...... . ☀️", "yellow", "The sun is yellow."],
+      ["The apple is ...... . 🍎", "red", "The apple is red."],
+      ["The grass is ...... . 🌿", "green", "The grass is green."],
+      ["We have breakfast in the ...... . 🌅", "morning", "Breakfast → morning."],
+      ["We have lunch at ...... . ☀️", "noon", "Lunch → noon."],
+      ["We have dinner at ...... . 🌙", "night", "Dinner → night."],
+      ["The colour of the crayon for grass is ...... . 🟢", "green", "Grass is green."],
+      ["The colour of the crayon for the apple is ...... . 🔴", "red", "An apple is red."]
+    ],
+    facts: [
+      ["The page shows three crayons: red, yellow and green.", true, "Read the page."],
+      ["The sun is yellow.", true, "Colour it yellow."],
+      ["The apple is red.", true, "Colour it red."],
+      ["The grass is green.", true, "Colour it green."],
+      ["Breakfast is in the morning.", true, "Match breakfast to morning."],
+      ["Lunch is at noon.", true, "Match lunch to noon."],
+      ["Dinner is at night.", true, "Match dinner to night."],
+      ["The grass is red.", false, "Grass is green."],
+      ["The page has three meals to match.", true, "Breakfast, lunch, dinner."],
+      ["\"red\" starts with R.", true, "r-e-d."],
+      ["\"yellow\" starts with Y.", true, "y-e-l-l-o-w."],
+      ["\"green\" starts with G.", true, "g-r-e-e-n."]
+    ],
+    sections: [
+      { icon: "🖍️", h: "Use the right colour for each picture", html: "<p>Crayons on the page: <b style='color:#d32f2f'>red</b>, <b style='color:#c9a227'>yellow</b>, <b style='color:#2e7d32'>green</b>.<br>Pictures: the <b>sun</b>, an <b>apple</b>, the <b>grass</b>.</p>" },
+      { icon: "🍽️", h: "Match the meal to the time", html: "<p><b>breakfast</b> → morning · <b>lunch</b> → noon · <b>dinner</b> → night</p>" }
+    ],
+    terms: [{ t: "meal", d: "breakfast, lunch or dinner" }, { t: "noon", d: "the middle of the day" }, { t: "match", d: "join the two that belong together" }]
+  });
+
+
+  // ===== KG2 English Term 1 – back matter, part 2 (book folios 108-112; PDF = folio + 4) =====
+  unitLesson({
+    id: "kg2-en-bm6", title: "Review: Beginning Letters", names: UBM,
+    intro: "Circle the correct beginning letter for each picture. 🔤",
+    letters: ["K", "J", "D", "M"],
+    vocab: [["kite", "🪁"], ["juice", "🧃"], ["donkey", "🫏"], ["mug", "☕"], ["grass", "🌿"], ["orange", "🍊"], ["bed", "🛏️"], ["letter", "🔤"]],
+    sentences: [
+      ["\"......\" is for kite. 🪁", "k", "Kite starts with k."],
+      ["\"......\" is for juice. 🧃", "j", "Juice starts with j."],
+      ["\"......\" is for donkey. 🫏", "d", "Donkey starts with d."],
+      ["\"......\" is for mug. ☕", "m", "Mug starts with m."],
+      ["\"......\" is for grass. 🌿", "g", "Grass starts with g."],
+      ["\"......\" is for orange. 🍊", "o", "Orange starts with o."],
+      ["\"......\" is for bed. 🛏️", "b", "Bed starts with b."],
+      ["We circle the correct beginning ...... . 🔤", "letter", "That is what the page asks."]
+    ],
+    facts: [
+      ["kite starts with k.", true, "k-i-t-e."],
+      ["juice starts with j.", true, "j-u-i-c-e."],
+      ["donkey starts with d.", true, "d-o-n-k-e-y."],
+      ["mug starts with m.", true, "m-u-g."],
+      ["grass starts with g.", true, "g-r-a-s-s."],
+      ["orange starts with o.", true, "o-r-a-n-g-e."],
+      ["bed starts with b.", true, "b-e-d."],
+      ["kite starts with j.", false, "It starts with k."],
+      ["juice starts with d.", false, "It starts with j."],
+      ["donkey starts with m.", false, "It starts with d."],
+      ["The page has seven pictures.", true, "Count them: 7."],
+      ["\"mug\" starts with g.", false, "It starts with m."]
+    ],
+    sections: [
+      { icon: "🔤", h: "Circle the correct beginning letter", html: "<p>kite ( j – <b>k</b> )<br>juice ( d – <b>j</b> )<br>donkey ( m – <b>d</b> )<br>mug ( g – <b>m</b> )<br>grass ( f – <b>g</b> )<br>orange ( l – <b>o</b> )<br>bed ( <b>b</b> – f )</p>" }
+    ],
+    terms: [{ t: "beginning letter", d: "the first letter of a word" }, { t: "circle", d: "draw a ring around it" }]
+  });
+  unitLesson({
+    id: "kg2-en-bm7", title: "Review: Match the Letter", names: UBM,
+    intro: "Match each picture to its beginning letter, then circle the picture that matches the letter. 🔤",
+    letters: ["F", "W", "L", "C"],
+    vocab: [["watch", "⌚"], ["leaf", "🍃"], ["flag", "🇪🇬"], ["lamp", "💡"], ["camel", "🐪"], ["flower", "🌺"], ["rabbit", "🐰"], ["umbrella", "☂️"], ["bus", "🚌"], ["letter", "🔤"]],
+    sentences: [
+      ["The watch starts with ...... . ⌚", "w", "w-a-t-c-h."],
+      ["The leaf starts with ...... . 🍃", "l", "l-e-a-f."],
+      ["The flag starts with ...... . 🇪🇬", "f", "f-l-a-g."],
+      ["c is for ...... . 🐪", "camel", "Camel starts with c."],
+      ["r is for ...... . 🐰", "rabbit", "Rabbit starts with r."],
+      ["u is for ...... . ☂️", "umbrella", "Umbrella starts with u."],
+      ["The bus starts with ...... . 🚌", "b", "b-u-s."],
+      ["The lamp starts with ...... . 💡", "l", "l-a-m-p."]
+    ],
+    facts: [
+      ["The watch starts with w.", true, "w-a-t-c-h."],
+      ["The leaf starts with l.", true, "l-e-a-f."],
+      ["The flag starts with f.", true, "f-l-a-g."],
+      ["camel starts with c.", true, "c-a-m-e-l."],
+      ["rabbit starts with r.", true, "r-a-b-b-i-t."],
+      ["umbrella starts with u.", true, "u-m-b-r-e-l-l-a."],
+      ["The lamp starts with c.", false, "It starts with l."],
+      ["The bus starts with u.", false, "It starts with b."],
+      ["On the page, c matches the camel.", true, "Circle the camel."],
+      ["On the page, r matches the rabbit.", true, "Circle the rabbit."],
+      ["On the page, u matches the umbrella.", true, "Circle the umbrella."],
+      ["The flower starts with r.", false, "It starts with f."]
+    ],
+    sections: [
+      { icon: "🔗", h: "Match each picture to its beginning letter", html: "<p><b>watch</b> → w · <b>leaf</b> → l · <b>flag</b> → f</p>" },
+      { icon: "⭕", h: "Circle the picture that matches the letter", html: "<p><b>c</b> — lamp or <b>camel</b><br><b>r</b> — flower or <b>rabbit</b><br><b>u</b> — <b>umbrella</b> or school bus</p>" }
+    ],
+    terms: [{ t: "beginning letter", d: "the first letter of a word" }, { t: "match", d: "join the two that belong together" }]
+  });
+  unitLesson({
+    id: "kg2-en-bm8", title: "Review: Count and Circle", names: UBM,
+    intro: "Count the stars and circle the correct number, then draw the circles. ⭐",
+    letters: ["S", "C", "D"],
+    vocab: [["star", "⭐"], ["circle", "⭕"], ["draw", "✏️"], ["count", "🔢"], ["three", "3️⃣"], ["one", "1️⃣"], ["five", "5️⃣"], ["two", "2️⃣"], ["four", "4️⃣"]],
+    sentences: [
+      ["There are ...... stars in the first group. ⭐", "three", "Count them: three."],
+      ["There is ...... star in the middle. ⭐", "one", "Count it: one."],
+      ["There are ...... stars in the last group. ⭐", "five", "Count them: five."],
+      ["Draw ...... circles. ⭕", "two", "The page says: Draw 2 circles."],
+      ["Draw ...... circles. ⭕", "four", "The page says: Draw 4 circles."],
+      ["...... stars are more than one star.", "Three", "3 > 1."],
+      ["Five stars are ...... than three stars.", "more", "5 > 3."],
+      ["One star is ...... than five stars.", "fewer", "1 < 5."]
+    ],
+    facts: [
+      ["The first group has three stars.", true, "Count them."],
+      ["The middle group has one star.", true, "Count it."],
+      ["The last group has five stars.", true, "Count them."],
+      ["The page asks you to draw 2 circles.", true, "Read the page."],
+      ["The page asks you to draw 4 circles.", true, "Read the page."],
+      ["The first group has two stars.", false, "It has three."],
+      ["The last group has four stars.", false, "It has five."],
+      ["Five is more than three.", true, "5 > 3."],
+      ["Three is fewer than five.", true, "3 < 5."],
+      ["\"star\" starts with S.", true, "s-t-a-r."],
+      ["\"circle\" starts with C.", true, "c-i-r-c-l-e."],
+      ["\"draw\" starts with D.", true, "d-r-a-w."]
+    ],
+    sections: [
+      { icon: "⭐", h: "Count and circle the correct number", html: "<p>Group 1: <b>3</b> stars ( 3 – 2 )<br>Group 2: <b>1</b> star ( 1 – 4 )<br>Group 3: <b>5</b> stars ( 5 – 2 )</p>" },
+      { icon: "✏️", h: "Draw", html: "<p>Draw <b>2</b> circles.<br>Draw <b>4</b> circles.</p>" }
+    ],
+    terms: [{ t: "count", d: "say how many" }, { t: "more", d: "a bigger number" }, { t: "fewer", d: "a smaller number" }]
+  });
+  unitLesson({
+    id: "kg2-en-bm9", title: "Review: Count and Match", names: UBM,
+    intro: "Count the clouds and match them to the number, then colour 7 and 10 clouds. ☁️",
+    letters: ["C", "T", "S"],
+    vocab: [["cloud", "☁️"], ["six", "6️⃣"], ["seven", "7️⃣"], ["eight", "8️⃣"], ["nine", "9️⃣"], ["ten", "🔟"], ["colour", "🖍️"], ["match", "🔗"]],
+    sentences: [
+      ["The first group has ...... clouds. ☁️", "eight", "Count them: eight."],
+      ["The second group has ...... clouds. ☁️", "ten", "Count them: ten."],
+      ["The third group has ...... clouds. ☁️", "six", "Count them: six."],
+      ["Colour ...... clouds. ☁️", "seven", "The page says: Color 7 clouds."],
+      ["Colour ...... clouds. ☁️", "ten", "The page says: Color 10 clouds."],
+      ["Ten is more than ...... .", "eight", "10 > 8."],
+      ["Six is fewer than ...... .", "ten", "6 < 10."],
+      ["There are ...... numbers to match: 10, 6 and 8.", "three", "Count them: three."]
+    ],
+    facts: [
+      ["The first group has eight clouds.", true, "Count them."],
+      ["The second group has ten clouds.", true, "Count them."],
+      ["The third group has six clouds.", true, "Count them."],
+      ["The page asks you to colour 7 clouds.", true, "Read the page."],
+      ["The page asks you to colour 10 clouds.", true, "Read the page."],
+      ["The numbers on the page are 10, 6 and 8.", true, "Read the page."],
+      ["The first group has ten clouds.", false, "It has eight."],
+      ["Ten is fewer than six.", false, "10 is more than 6."],
+      ["Eight is more than six.", true, "8 > 6."],
+      ["\"cloud\" starts with C.", true, "c-l-o-u-d."],
+      ["\"ten\" starts with T.", true, "t-e-n."],
+      ["\"six\" starts with S.", true, "s-i-x."]
+    ],
+    sections: [
+      { icon: "☁️", h: "Count and match", html: "<p>Group 1: <b>8</b> clouds → 8<br>Group 2: <b>10</b> clouds → 10<br>Group 3: <b>6</b> clouds → 6</p>" },
+      { icon: "🖍️", h: "Colour", html: "<p>Colour <b>7</b> clouds. Colour <b>10</b> clouds.</p>" }
+    ],
+    terms: [{ t: "match", d: "join the two that belong together" }, { t: "colour", d: "use your crayon" }, { t: "count", d: "say how many" }]
+  });
+  unitLesson({
+    id: "kg2-en-bm10", title: "Review: Actions and Clothes", names: UBM,
+    intro: "Look at the picture and circle the thumbs up or thumbs down, then match the clothes to the body. 👍",
+    letters: ["S", "K", "J", "C"],
+    vocab: [["kick", "🦵"], ["skip", "🪢"], ["jump", "🤸"], ["walk", "🚶"], ["sock", "🧦"], ["cap", "🧢"], ["foot", "🦶"], ["head", "🧑"], ["thumbs up", "👍"], ["thumbs down", "👎"]],
+    sentences: [
+      ["The boy can ...... the ball. 🦵", "kick", "He is kicking the ball."],
+      ["The girl can ...... with a rope. 🪢", "skip", "She is skipping."],
+      ["The boy is ...... with his teddy. 🚶", "walking", "He is walking, not jumping."],
+      ["A ...... goes on your foot. 🧦", "sock", "A sock goes on the foot."],
+      ["A ...... goes on your head. 🧢", "cap", "A cap goes on the head."],
+      ["The page asks you to circle the ...... up or down. 👍", "thumbs", "Read the page."],
+      ["The boy kicks the ...... . ⚽", "ball", "He kicks the ball."],
+      ["The girl skips with a ...... . 🪢", "rope", "She skips with a rope."]
+    ],
+    facts: [
+      ["The first picture shows a boy kicking the ball.", true, "So: thumbs up."],
+      ["The second picture shows a girl skipping.", true, "So: thumbs up."],
+      ["The third picture shows a boy walking with a teddy.", true, "The sentence says he can jump, but he is walking."],
+      ["A sock goes on the foot.", true, "Match sock to foot."],
+      ["A cap goes on the head.", true, "Match cap to head."],
+      ["A sock goes on the head.", false, "A sock goes on the foot."],
+      ["A cap goes on the foot.", false, "A cap goes on the head."],
+      ["The girl in the second picture is skipping with a rope.", true, "Look at the page."],
+      ["The first picture shows a boy sleeping.", false, "He is kicking the ball."],
+      ["\"sock\" starts with S.", true, "s-o-c-k."],
+      ["\"cap\" starts with C.", true, "c-a-p."],
+      ["\"head\" starts with H.", true, "h-e-a-d."]
+    ],
+    sections: [
+      { icon: "👍", h: "Look at the picture and circle", html: "<p>The boy can kick the ball. — 👍<br>The girl can skip. — 👍<br>The boy can jump. — the picture shows him walking with his teddy 👎</p>" },
+      { icon: "🧦", h: "Match the clothing item to the body part", html: "<p><b>sock</b> → foot · <b>cap</b> → head</p>" }
+    ],
+    terms: [{ t: "thumbs up", d: "yes, that is right" }, { t: "thumbs down", d: "no, that is not right" }, { t: "body part", d: "head, foot, hand…" }]
+  });
+
 })();

@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222u";
+window.BUILD = "20261222v";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -509,6 +509,16 @@ const LESSONS = {
     { id: "kg2-en-r2", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 2 Review" },
     { id: "kg2-en-r3", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 3 Review" },
     { id: "kg2-en-r4", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 4 Review" },
+    { id: "kg2-en-bm1", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "It's Practice Time!" },
+    { id: "kg2-en-bm2", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Gamila and Omneya: My Daily Routine" },
+    { id: "kg2-en-bm3", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Story Questions: When Do We…?" },
+    { id: "kg2-en-bm4", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "My Day Song" },
+    { id: "kg2-en-bm5", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Colours and Meals" },
+    { id: "kg2-en-bm6", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Beginning Letters" },
+    { id: "kg2-en-bm7", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Match the Letter" },
+    { id: "kg2-en-bm8", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Count and Circle" },
+    { id: "kg2-en-bm9", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Count and Match" },
+    { id: "kg2-en-bm10", file: "kg2-en.js", unit: "Term 1: Back Matter (from the book)", title: "Review: Actions and Clothes" },
     { id: "kg2-en-5", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Colors" },
     { id: "kg2-en-6", file: "kg2-en.js", unit: "Extra (not in the book)", title: "Animals" },
     { id: "kg2-en-1", file: "kg2-en.js", unit: "Letters practice (extra)", title: "Letters A to F" },
