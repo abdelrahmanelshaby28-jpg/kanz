@@ -195,6 +195,7 @@
             <div class="big">${s.icon}</div>
             <h3>${s.name}</h3>
             <small>${ready(s) ? ready(s) + " درس" : "قريبًا"}</small>
+            ${s.label ? `<small class="own">${s.label}</small>` : ""}
           </a>`).join("")}
       </div>`;
   }
@@ -208,6 +209,7 @@
       ${crumbs([["الرئيسية", "#/"], [g.name, "#/g/" + g.id], [s.name]])}
       <h1 class="page-title">${s.icon} ${s.name}</h1>
       <p class="lead">${g.name}</p>
+      ${s.label ? `<p class="lead">${s.label}</p>` : ""}
       ${s.lessons.length ? s.lessons.map((l, i) => {
         const got = Object.values(p[l.id] || {}).reduce((n, sc) => n + starCount(sc, 10), 0);
         const head = l.unit && l.unit !== (s.lessons[i - 1] || {}).unit ? `<h2 class="unit">${l.unit}</h2>` : "";

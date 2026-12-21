@@ -154,3 +154,6 @@ h2.unit { font-size: 21px; margin: 28px 0 12px; color: var(--primary-dark); }
   .qtext { font-size: 20px; }
   .brand { font-size: 22px; }
 }
+
+/* لافتة المادة: دروس من إعداد كنز */
+.card .own{display:block;margin-top:4px;font-size:11px;line-height:1.5;color:#6c3ce9;font-weight:600}

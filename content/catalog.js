@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ap";
+window.BUILD = "20261222aq";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1569,20 +1569,23 @@ const LOWER   = ["arabic", "english", "math", "math_en", "religion"];
 const UPPER   = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
 const PREP    = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
 
-function grade(id, n, name, subs) {
+function grade(id, n, name, subs, labels) {
   return {
     id, n, name,
-    subjects: subs.map(s => ({ id: s, ...SUBJECTS[s], lessons: LESSONS[id + "/" + s] || [] }))
+    subjects: subs.map(s => ({ id: s, ...SUBJECTS[s], lessons: LESSONS[id + "/" + s] || [],
+      ...((labels && labels[s]) ? { label: labels[s] } : {}) }))
   };
 }
 
 const KG = ["arabic", "english", "math", "math_en", "discovery", "religion"];
 const KG1 = ["arabic", "english", "math", "math_en", "discovery", "religion"];
+// دروس الدين في كي جي من إعداد كنز، مش من منهج الوزارة — اللافتة بتظهر جنب اسم المادة
+const KG_OWN = { religion: "من إعداد كنز، مش من منهج الوزارة" };
 
 window.CATALOG = [
   { name: "رياض الأطفال", icon: "🧸", grades: [
-    grade("kg1", 1, "كي جي 1", KG1),
-    grade("kg2", 2, "كي جي 2", KG)
+    grade("kg1", 1, "كي جي 1", KG1, KG_OWN),
+    grade("kg2", 2, "كي جي 2", KG, KG_OWN)
   ]},
   { name: "المرحلة الابتدائية", icon: "🎒", grades: [
     grade("p1", 1, "الصف الأول الابتدائي", LOWER),
