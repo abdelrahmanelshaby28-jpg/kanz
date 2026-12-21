@@ -134,7 +134,7 @@
     K.forEach((c, i) => {
       P[0].push(C(`What color is this? ${sw(c, 0)}`, o4(c), `It is ${c}.`));
       P[1].push(C(`What color is this square? ${sw(c, 1)}`, o4(c), `It is ${c}.`));
-      P[2].push(C(`Find ${c}:`, [sw(c, i % 2), ...shuf(K.filter(k => k !== c)).slice(0, 3).map(k => sw(k, i % 2))], ""));
+      P[2].push(C(`Find ${c}:`, [sw(c, i % 2), ...shuf(K.filter(k => k !== c)).slice(0, 3).map(k => sw(k, i % 2))], `This is ${c}.`));
       const w = K[(i + 3) % K.length];
       P[6].push(T(`This is ${c}: ${sw(c, 0)}`, true, "True."));
       P[6].push(T(`This is ${w}: ${sw(c, 1)}`, false, `False: it is ${c}.`));
@@ -143,8 +143,8 @@
       P[3 + (i % 2)].push(C(`What color is ${n}? <span style="font-size:1.6em">${e}</span>`, o4(c), `${n[0].toUpperCase() + n.slice(1)} is ${c}.`));
       P[5].push(T(`${n[0].toUpperCase() + n.slice(1)} ${e} is ${i % 2 ? c : K[(K.indexOf(c) + 2) % K.length]}.`, i % 2 === 1, `It is ${c}.`));
     });
-    K.forEach(c => { const own = OBJ.filter(o => o[2] === c); if (own.length) P[7].push(C(`Which one is ${c}?`, [own[0][0] + " " + own[0][1], ...shuf(OBJ.filter(o => o[2] !== c)).slice(0, 3).map(o => o[0] + " " + o[1])], "")); });
-    K.forEach(c => { const own = OBJ.filter(o => o[2] === c); if (own.length > 1) P[7].push(C(`Find another ${c} thing:`, [own[1][0] + " " + own[1][1], ...shuf(OBJ.filter(o => o[2] !== c)).slice(0, 3).map(o => o[0] + " " + o[1])], "")); });
+    K.forEach(c => { const own = OBJ.filter(o => o[2] === c); if (own.length) P[7].push(C(`Which one is ${c}?`, [own[0][0] + " " + own[0][1], ...shuf(OBJ.filter(o => o[2] !== c)).slice(0, 3).map(o => o[0] + " " + o[1])], `The ${own[0][0]} is ${c}.`)); });
+    K.forEach(c => { const own = OBJ.filter(o => o[2] === c); if (own.length > 1) P[7].push(C(`Find another ${c} thing:`, [own[1][0] + " " + own[1][1], ...shuf(OBJ.filter(o => o[2] !== c)).slice(0, 3).map(o => o[0] + " " + o[1])], `The ${own[1][0]} is ${c} too.`)); });
     [["red", "yellow", "orange"], ["blue", "yellow", "green"], ["red", "blue", "purple"], ["red", "white", "pink"], ["black", "white", "gray"]].forEach(([a, b, r]) => {
       P[8].push(C(`Mix ${a} and ${b}. What color do you get? ${sw(a, 0)} + ${sw(b, 0)}`, [r, ...shuf(K.filter(k => k !== r && k !== a && k !== b)).slice(0, 3)], `${a} + ${b} = ${r}`));
       P[8].push(T(`${a} and ${b} make ${r}.`, true, "True."));
@@ -172,10 +172,10 @@
     const o4 = (arr, ans) => [ans, ...shuf([...new Set(arr)].filter(x => x !== ans)).slice(0, 3)];
     A.forEach(([n, e, home, snd, baby, legs], i) => {
       P[i % 2].push(C(`What animal is this? <span style="font-size:1.8em">${e}</span>`, o4(names, n), `It is a ${n}.`));
-      P[2].push(C(`Find the ${n}:`, [e, ...shuf(A.filter(a => a[0] !== n).map(a => a[1])).slice(0, 3)], ""));
+      P[2].push(C(`Find the ${n}:`, [e, ...shuf(A.filter(a => a[0] !== n).map(a => a[1])).slice(0, 3)], `The ${n} is ${e}.`));
       if (snd) P[3].push(C(`What does the ${n} ${e} say?`, o4(A.map(a => a[3]).filter(Boolean), snd), `The ${n} says "${snd}".`));
-      if (snd) P[7].push(C(`Which animal says "${snd}"?`, [n + " " + e, ...shuf(A.filter(a => a[3] && a[3] !== snd).map(a => a[0] + " " + a[1])).slice(0, 3)], ""));
-      P[4].push(C(`Where does the ${n} ${e} live?`, o4(["on a farm", "in the sea", "in the wild", "at home (pet)", "in a pond", "in the desert", "in a garden"], { farm: "on a farm", sea: "in the sea", wild: "in the wild", pet: "at home (pet)", pond: "in a pond", desert: "in the desert", garden: "in a garden" }[home]), ""));
+      if (snd) P[7].push(C(`Which animal says "${snd}"?`, [n + " " + e, ...shuf(A.filter(a => a[3] && a[3] !== snd).map(a => a[0] + " " + a[1])).slice(0, 3)], `The ${n} says "${snd}".`));
+      P[4].push(C(`Where does the ${n} ${e} live?`, o4(["on a farm", "in the sea", "in the wild", "at home (pet)", "in a pond", "in the desert", "in a garden"], { farm: "on a farm", sea: "in the sea", wild: "in the wild", pet: "at home (pet)", pond: "in a pond", desert: "in the desert", garden: "in a garden" }[home]), `The ${n} lives ${({ farm: "on a farm", sea: "in the sea", wild: "in the wild", pet: "at home (pet)", pond: "in a pond", desert: "in the desert", garden: "in a garden" })[home]}.`));
       if (["kitten", "puppy", "lamb", "chick", "duckling", "piglet", "cub", "foal", "tadpole", "bunny", "owlet"].includes(baby) && !(baby === "chick" && n === "bird") && !(baby === "cub" && n !== "lion") && !(baby === "foal" && n !== "horse"))
         P[5].push(C(`A baby ${n} ${e} is called a…`, o4(["kitten", "puppy", "lamb", "chick", "duckling", "piglet", "cub", "foal", "tadpole", "bunny", "owlet"], baby), `A baby ${n} is a ${baby}.`));
       if (legs !== 10) P[6].push(C(`How many legs does a ${n} ${e} have?`, [legs, ...[0, 2, 4, 6, 8].filter(x => x !== legs).slice(0, 3)].map(String), `A ${n} has ${legs} legs.`));
@@ -183,7 +183,7 @@
       P[8].push(T(`This is a ${i % 2 ? n : wrong}: ${e}`, i % 2 === 1, `It is a ${n}.`));
     });
     [["The fish can swim. 🐟", true], ["The bird can fly. 🐦", true], ["The elephant is very small. 🐘", false], ["The giraffe has a long neck. 🦒", true], ["The snake has four legs. 🐍", false], ["The cow gives us milk. 🐄", true], ["The hen gives us eggs. 🐔", true], ["The fish lives in the desert. 🐟", false], ["The rabbit has long ears. 🐰", true], ["The camel lives in the sea. 🐪", false], ["The bee makes honey. 🐝", true], ["The lion is a pet at home. 🦁", false], ["The zebra has stripes. 🦓", true], ["The monkey likes bananas. 🐒", true], ["The whale is a tiny animal. 🐋", false]].forEach(([s, t]) => P[9].push(T(s, t, t ? "True." : "False.")));
-    [["Which animal can fly?", "bird 🐦", ["cow 🐄", "fish 🐟", "pig 🐷"]], ["Which animal gives us milk?", "cow 🐄", ["lion 🦁", "frog 🐸", "snake 🐍"]], ["Which animal gives us eggs?", "hen 🐔", ["dog 🐶", "horse 🐎", "monkey 🐒"]], ["Which animal has a long neck?", "giraffe 🦒", ["pig 🐷", "cat 🐱", "duck 🦆"]], ["Which animal makes honey?", "bee 🐝", ["ant 🐜", "fish 🐟", "goat 🐐"]], ["Which animal is the biggest?", "elephant 🐘", ["mouse 🐭", "cat 🐱", "rabbit 🐰"]], ["Which animal lives in water?", "fish 🐟", ["camel 🐪", "lion 🦁", "hen 🐔"]], ["Which animal has 8 arms?", "octopus 🐙", ["crab 🦀", "whale 🐋", "frog 🐸"]]].forEach(([q, a, w]) => P[9].push(C(q, [a, ...w], "")));
+    [["Which animal can fly?", "bird 🐦", ["cow 🐄", "fish 🐟", "pig 🐷"], "A bird has wings."], ["Which animal gives us milk?", "cow 🐄", ["lion 🦁", "frog 🐸", "snake 🐍"], "The cow gives us milk."], ["Which animal gives us eggs?", "hen 🐔", ["dog 🐶", "horse 🐎", "monkey 🐒"], "The hen gives us eggs."], ["Which animal has a long neck?", "giraffe 🦒", ["pig 🐷", "cat 🐱", "duck 🦆"], "The giraffe has a very long neck."], ["Which animal makes honey?", "bee 🐝", ["ant 🐜", "fish 🐟", "goat 🐐"], "The bee makes honey."], ["Which animal is the biggest?", "elephant 🐘", ["mouse 🐭", "cat 🐱", "rabbit 🐰"], "The elephant is the biggest land animal."], ["Which animal lives in water?", "fish 🐟", ["camel 🐪", "lion 🦁", "hen 🐔"], "The fish lives in water."], ["Which animal has 8 arms?", "octopus 🐙", ["crab 🦀", "whale 🐋", "frog 🐸"], "The octopus has eight arms."]].forEach(([q, a, w, ex]) => P[9].push(C(q, [a, ...w], ex)));
     registerLesson({
       id: "kg2-en-6", lang: "en", title: "Animals",
       intro: "Moo! Woof! Roar! Let's meet animals from the farm, the wild, the sea and our homes. 🐾",
@@ -632,6 +632,154 @@
       { icon: "🔢", h: "Numbers 11 to 20", html: "<p><b>11 12 13 14 15 16 17 18 19 20</b></p>" }
     ],
     terms: [{ t: "review", d: "go over what we learned again" }, { t: "healthy", d: "good for your body" }, { t: "astronaut", d: "a person who travels to space" }]
+  });
+
+
+  // ===== KG2 English Term 1 – the four unit reviews (book folios 30, 56, 82, 105; PDF = folio + 4) =====
+  const UNR = ["Words", "Sentences", "True or false?", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Mixed practice", "Big challenge"];
+  unitLesson({
+    id: "kg2-en-r1", title: "Unit 1 Review", names: UNR,
+    intro: "Unit 1 review: trace and match the letters K and J, circle what you can do, and colour the numbers 1 and 2. ✏️",
+    letters: ["J", "K"],
+    vocab: [["run", "🏃"], ["jump", "🤸"], ["kick", "🦵"], ["throw", "🤾"], ["skip", "🪢"], ["walk", "🚶"], ["play", "⚽"], ["catch", "🧤"]],
+    sentences: [
+      ["I can ...... the ball. 🦵", "kick", "I can kick the ball."],
+      ["I can ...... the ball. 🤾", "throw", "I can throw the ball."],
+      ["I can ...... the ball. 🧤", "catch", "I can catch the ball."],
+      ["I can ...... with a rope. 🪢", "skip", "I can skip with a rope."],
+      ["I can ...... high. 🤸", "jump", "I can jump high."],
+      ["I can ...... fast. 🏃", "run", "I can run fast."],
+      ["We colour number 1 with ...... .", "red", "Number 1 is red."],
+      ["We colour number 2 with ...... .", "blue", "Number 2 is blue."]
+    ],
+    facts: [
+      ["\"K\" is for kite.", true, "K-kite."],
+      ["\"J\" is for juice.", true, "J-juice."],
+      ["\"J\" is for jump.", true, "j-u-m-p."],
+      ["\"K\" is for kick.", true, "k-i-c-k."],
+      ["We colour number 1 with red.", true, "The page says so."],
+      ["We colour number 2 with blue.", true, "The page says so."],
+      ["The page has four circles with the number 1.", true, "Count them: four."],
+      ["The page has six circles with the number 2.", true, "Count them: six."],
+      ["I can fly like a bird.", false, "People cannot fly."],
+      ["We take turns when we play.", true, "Good manners."],
+      ["\"run\" starts with J.", false, "It starts with R."],
+      ["\"skip\" starts with K.", false, "It starts with S."]
+    ],
+    sections: [
+      { icon: "✏️", h: "Trace, match, and color", html: "<p><b>K k</b> — the boy jumping and running.<br><b>J j</b> — the girl kicking the football.</p>" },
+      { icon: "⭕", h: "Circle what you can do", html: "<p>The page shows children <b>skipping</b>, <b>kicking</b>, <b>running</b>, <b>throwing</b> and <b>jumping</b>. Circle what you can do.</p>" },
+      { icon: "🎨", h: "Colour the numbers", html: "<p>Colour number <b>1</b> with <b style='color:#d32f2f'>red</b> and number <b>2</b> with <b style='color:#1565c0'>blue</b>. There are four 1s and six 2s on the page.</p>" }
+    ],
+    terms: [{ t: "trace", d: "go over the dotted line" }, { t: "match", d: "join the two that belong together" }, { t: "review", d: "go over what we learned" }]
+  });
+  unitLesson({
+    id: "kg2-en-r2", title: "Unit 2 Review", names: UNR,
+    intro: "Unit 2 review: trace D, M and G, circle the clothes, and count the balloons. ✏️",
+    letters: ["D", "M", "G"],
+    vocab: [["donkey", "🫏"], ["mother", "👩"], ["guitar", "🎸"], ["trousers", "👖"], ["dress", "👗"], ["shorts", "🩳"], ["T-shirt", "👕"], ["chair", "🪑"], ["car", "🚗"], ["butterfly", "🦋"], ["balloon", "🎈"]],
+    sentences: [
+      ["\"D\" is for ...... . 🫏", "donkey", "D-donkey."],
+      ["\"M\" is for ...... . 👩", "mother", "M-mother."],
+      ["\"G\" is for ...... . 🎸", "guitar", "G-guitar."],
+      ["A ...... is a clothing item. 👗", "dress", "A dress is clothing."],
+      ["...... are clothing items. 👖", "Trousers", "Trousers are clothing."],
+      ["A ...... is a clothing item. 👕", "T-shirt", "A T-shirt is clothing."],
+      ["A ...... is not clothing. 🚗", "car", "A car is not clothing."],
+      ["A ...... is not clothing. 🦋", "butterfly", "A butterfly is not clothing."]
+    ],
+    facts: [
+      ["Trousers, a dress, shorts and a T-shirt are clothing.", true, "Circle those on the page."],
+      ["A chair is clothing.", false, "A chair is furniture."],
+      ["A car is clothing.", false, "A car is not clothing."],
+      ["\"donkey\" starts with D.", true, "d-o-n-k-e-y."],
+      ["\"mother\" starts with M.", true, "m-o-t-h-e-r."],
+      ["\"guitar\" starts with G.", true, "g-u-i-t-a-r."],
+      ["\"dress\" starts with D.", true, "d-r-e-s-s."],
+      ["\"shorts\" starts with S.", true, "s-h-o-r-t-s."],
+      ["The first box of balloons has three balloons.", true, "Count them: three."],
+      ["The second box has five balloons.", true, "Count them: five."],
+      ["The third box has four balloons.", true, "Count them: four."],
+      ["The dotted numbers on the page are in the same order as the boxes.", false, "No: the numbers are 4, 3, 5 but the boxes hold 3, 5, 4."]
+    ],
+    sections: [
+      { icon: "✏️", h: "Trace, match, and color", html: "<p><b>D d</b> — the donkey.<br><b>M m</b> — the mother and her baby.<br><b>G g</b> — the guitar.</p>" },
+      { icon: "⭕", h: "Circle the clothing items", html: "<p>On the page: trousers, a chair, a dress, a car, shorts, a butterfly and a T-shirt. The clothing items are <b>trousers</b>, <b>dress</b>, <b>shorts</b> and <b>T-shirt</b>.</p>" },
+      { icon: "🎈", h: "Count, match, and trace", html: "<p>The boxes hold <b>3</b>, <b>5</b> and <b>4</b> balloons. The dotted numbers below are <b>4</b>, <b>3</b> and <b>5</b> — the book prints them out of order, so match each box to its own number.</p>" }
+    ],
+    terms: [{ t: "clothing", d: "the things we wear" }, { t: "count", d: "say how many" }, { t: "match", d: "join the two that belong together" }]
+  });
+  unitLesson({
+    id: "kg2-en-r3", title: "Unit 3 Review", names: UNR,
+    intro: "Unit 3 review: trace O, B, F and E, colour the days of the week rocket, and count the circles. ✏️",
+    letters: ["O", "B", "F", "E"],
+    vocab: [["orange", "🍊"], ["flower", "🌸"], ["house", "🏠"], ["lamp", "💡"], ["rocket", "🚀"], ["days", "📅"], ["circle", "⭕"], ["six", "6️⃣"], ["seven", "7️⃣"], ["eight", "8️⃣"]],
+    sentences: [
+      ["\"O\" is for ...... . 🍊", "orange", "O-orange."],
+      ["\"F\" is for ...... . 🌸", "flower", "F-flower."],
+      ["\"B\" is for ...... . 🏠", "house", "Hmm — the house is on the B line, but \"house\" starts with H."],
+      ["The rocket has the days of the ...... . 📅", "week", "The days of the week."],
+      ["The first group has ...... circles. ⭕", "six", "Count them: six."],
+      ["The second group has ...... circles. ⭕", "seven", "Count them: seven."],
+      ["The third group has ...... circles. ⭕", "eight", "Count them: eight."],
+      ["\"E\" is for ...... .", "elephant", "E-elephant."]
+    ],
+    facts: [
+      ["\"orange\" starts with O.", true, "o-r-a-n-g-e."],
+      ["\"flower\" starts with F.", true, "f-l-o-w-e-r."],
+      ["\"elephant\" starts with E.", true, "e-l-e-p-h-a-n-t."],
+      ["\"ball\" starts with B.", true, "b-a-l-l."],
+      ["The rocket on the page has the days of the week.", true, "The page says so."],
+      ["The first group of circles is six.", true, "Count them."],
+      ["The second group is seven.", true, "Count them."],
+      ["The third group is eight.", true, "Count them."],
+      ["There are seven days in a week.", true, "Sunday to Saturday."],
+      ["\"house\" starts with B.", false, "It starts with H."],
+      ["The page has four pictures: a house, an orange, a lamp and a flower.", true, "That is what is drawn."],
+      ["None of the four pictures on the page starts with B.", true, "True as printed: house, orange, lamp, flower."]
+    ],
+    sections: [
+      { icon: "✏️", h: "Trace, match, and color", html: "<p>Letters: <b>O o</b>, <b>B b</b>, <b>F f</b>, <b>E e</b>.<br>Pictures: a <b>house</b>, an <b>orange</b>, a <b>lamp</b>, a <b>flower</b>.</p><p>Two matches are clear: <b>O o — orange</b> and <b>F f — flower</b>.</p>" },
+      { icon: "🚀", h: "Colour the days of the week rocket", html: "<p>The rocket carries the seven days of the week.</p>" },
+      { icon: "⭕", h: "Count and circle the correct number", html: "<p>Three groups of circles: <b>6</b>, <b>7</b> and <b>8</b>. Circle the number that matches each group.</p>" }
+    ],
+    terms: [{ t: "week", d: "seven days" }, { t: "match", d: "join the two that belong together" }, { t: "count", d: "say how many" }]
+  });
+  unitLesson({
+    id: "kg2-en-r4", title: "Unit 4 Review", names: UNR,
+    intro: "Unit 4 review: trace W, R, C and U, put the day in order, and count the leaves and the flowers. ✏️",
+    letters: ["W", "R", "C", "U"],
+    vocab: [["watch", "⌚"], ["umbrella", "☂️"], ["cat", "🐱"], ["ruler", "📏"], ["wake up", "🌅"], ["breakfast", "🥣"], ["school", "🏫"], ["leaves", "🍃"], ["flowers", "🌺"]],
+    sentences: [
+      ["\"W\" is for ...... . ⌚", "watch", "W-watch."],
+      ["\"U\" is for ...... . ☂️", "umbrella", "U-umbrella."],
+      ["\"C\" is for ...... . 🐱", "cat", "C-cat."],
+      ["In the morning we ...... . 🌅", "wake up", "First we wake up."],
+      ["Then we have ...... . 🥣", "breakfast", "Then breakfast."],
+      ["Then we go to ...... . 🏫", "school", "Then school."],
+      ["There are ...... leaves on the page. 🍃", "ten", "Count them: ten."],
+      ["There are ...... flowers on the page. 🌺", "nine", "Count them: nine."]
+    ],
+    facts: [
+      ["\"watch\" starts with W.", true, "w-a-t-c-h."],
+      ["\"umbrella\" starts with U.", true, "u-m-b-r-e-l-l-a."],
+      ["\"cat\" starts with C.", true, "c-a-t."],
+      ["\"ruler\" starts with R.", true, "r-u-l-e-r."],
+      ["We wake up first, then we have breakfast, then we go to school.", true, "That is the right order."],
+      ["We go to school before we wake up.", false, "First we wake up."],
+      ["The page has ten leaves.", true, "Count them: ten."],
+      ["The page has nine flowers.", true, "Count them: nine."],
+      ["Ten is more than nine.", true, "10 > 9."],
+      ["\"rabbit\" starts with R.", true, "r-a-b-b-i-t."],
+      ["\"window\" starts with W.", true, "w-i-n-d-o-w."],
+      ["\"bus\" starts with C.", false, "It starts with B."]
+    ],
+    sections: [
+      { icon: "✏️", h: "Trace, match, and color", html: "<p><b>W w</b> — the watch ⌚.<br><b>R r</b> — the strip on the page.<br><b>C c</b> — the cat 🐱.<br><b>U u</b> — the umbrella ☂️.</p>" },
+      { icon: "🌅", h: "Arrange the daily routine", html: "<p>The page numbers the pictures 1, 2, 3: going to school, waking up, having breakfast. The right order of the day is <b>wake up → breakfast → school</b>.</p>" },
+      { icon: "🍃", h: "Count, match, and trace", html: "<p><b>10</b> leaves and <b>9</b> flowers. Trace the matching numbers.</p>" }
+    ],
+    terms: [{ t: "routine", d: "the things we do every day in order" }, { t: "order", d: "what comes first, next and last" }, { t: "count", d: "say how many" }]
   });
 
 })();
