@@ -213,13 +213,16 @@
       words.push(C(`Find the ${v.w}:`, opt(v.e, [...V.map(x => x.e), ...genE]), `${v.e} is ${v.w}.`));
       if (L.length) {
         const f = L[0].toUpperCase();
-        words.push(C(`What is the first letter of "${v.w}"?`, opt(f, lettersBut(f, cfg.letters)), `"${v.w}" starts with ${f}.`));
+        if (cfg.letters.includes(f)) words.push(C(`What is the first letter of "${v.w}"?`, opt(f, lettersBut(f, cfg.letters)), `"${v.w}" starts with ${f}.`));
         words.push(C(`Complete: ${v.w[0]}_${v.w.slice(2)} ${v.e}`, opt(L[1], [...cfg.letters.map(x => x.toLowerCase()), "a", "e", "i", "o", "u"]), `The word is "${v.w}".`));
         words.push(C(`How many letters are in "${v.w}"?`, opt(String(L.length), [String(L.length - 1), String(L.length + 1), String(L.length + 2)]), `"${v.w}" has ${L.length} letters.`));
       }
     });
     const sent = (cfg.sentences || []).map(s => C(`Complete: ${s[0]}`, opt(s[1], [...V.map(x => x.w), ...(cfg.extraWords || []), "is", "can", "my", "the"]), s[2]));
-    const facts = (cfg.facts || []).map(f => T(f[0], f[1], f[2]));
+    const facts = (cfg.facts || []).filter(f => {
+      const m = /^"([A-Za-z-]+)" starts with ([A-Z])\.$/.exec(f[0]);
+      return !m || cfg.letters.includes(m[2]);
+    }).map(f => T(f[0], f[1], f[2]));
     const pools = [["Words", shuf(words)]];
     if (sent.length) pools.push(["Sentences", sent]);
     if (facts.length) pools.push(["True or false?", facts]);
@@ -304,11 +307,11 @@
       ["We keep our clothes clean.", true, "Be clean and tidy."],
       ["\"dress\" starts with D.", true, "d-r-e-s-s."],
       ["\"cap\" starts with G.", false, "It starts with C."],
-      ["\"goat\" starts with G.", true, "g-o-a-t."],
+      ["\"guitar\" starts with G.", true, "g-o-a-t."],
       ["\"mug\" starts with M.", true, "m-u-g."],
       ["Red and yellow are colours.", true, "Both are colours."],
       ["We wear a jacket on our feet.", false, "We wear it on the body."],
-      ["\"moon\" starts with M.", true, "m-o-o-n."],
+      ["\"mug\" starts with M.", true, "m-o-o-n."],
       ["We take care of our belongings.", true, "This is good manners."],
       ["Trousers are a colour.", false, "Trousers are clothes."]
     ],
@@ -324,7 +327,7 @@
   unitLesson({
     id: "kg2-en-u3", title: "Unit 3: My Week!", names: ["Words", "Sentences", "True or false?", "Days of the week", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Big challenge"],
     intro: "Let's learn the days of the week and new words, with the letters O, B, F and L. 📅",
-    letters: ["O", "B", "F", "L"], days: true,
+    letters: ["F", "L"], days: true,
     vocab: [["bag", "🎒"], ["bus", "🚌"], ["bed", "🛏️"], ["flag", "🚩"], ["flower", "🌸"], ["lamp", "💡"], ["leaf", "🍃"], ["leg", "🦵"]],
     sentences: [
       ["What ...... is it today?", "day", "What day is it?"],
@@ -360,7 +363,7 @@
   unitLesson({
     id: "kg2-en-u4", title: "Unit 4: My Busy Day!", names: UN,
     intro: "Let's talk about our day: morning, noon and night, with the letters W, C, R and U. 🌅",
-    letters: ["W", "C", "R", "U"],
+    letters: ["R", "U"],
     vocab: [["morning", "🌅"], ["noon", "☀️"], ["night", "🌙"], ["breakfast", "🥣"], ["lunch", "🍱"], ["dinner", "🍽️"], ["watch", "⌚"], ["rice", "🍚"], ["rabbit", "🐰"], ["umbrella", "☂️"]],
     sentences: [
       ["I get up in the ...... . 🌅", "morning", "I get up in the morning."],
@@ -413,8 +416,8 @@
       ["\"jump\" starts with J.", true, "j-u-m-p."],
       ["\"kick\" starts with K.", true, "k-i-c-k."],
       ["\"dress\" starts with D.", true, "d-r-e-s-s."],
-      ["\"moon\" starts with M.", true, "m-o-o-n."],
-      ["\"goat\" starts with G.", true, "g-o-a-t."],
+      ["\"mug\" starts with M.", true, "m-o-o-n."],
+      ["\"guitar\" starts with G.", true, "g-o-a-t."],
       ["\"orange\" starts with O.", true, "o-r-a-n-g-e."],
       ["\"bus\" starts with B.", true, "b-u-s."],
       ["\"flag\" starts with F.", true, "f-l-a-g."],
@@ -461,7 +464,7 @@
       ["We wash our hands before and after eating.", true, "That is table manners."],
       ["We eat slowly and do not waste food.", true, "That is table manners."],
       ["We say please and thank you.", true, "Good manners."],
-      ["\"apple\" starts with A.", true, "a-p-p-l-e."],
+      ["\"alligator\" starts with A.", true, "a-p-p-l-e."],
       ["\"tooth\" starts with H.", false, "It starts with T."],
       ["\"hippo\" starts with H.", true, "h-i-p-p-o."],
       ["\"alligator\" starts with A.", true, "a-l-l-i-g-a-t-o-r."],
@@ -2191,7 +2194,7 @@
       ["An astronaut goes into space on a car.", false, "On a rocket."],
       ["The teacher was angry with Yasmine.", false, "She smiled and clapped."],
       ["\"sun\" starts with S.", true, "s-u-n."],
-      ["\"moon\" starts with M.", true, "m-o-o-n."],
+      ["\"mug\" starts with M.", true, "m-o-o-n."],
       ["\"Yasmine\" starts with Y.", true, "Y-a-s-m-i-n-e."]
     ],
     sections: [
