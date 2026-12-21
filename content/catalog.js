@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ax";
+window.BUILD = "20261222ay";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1024,13 +1024,35 @@ LESSONS["p2/religion"] = [
   { id: "p2-ar-48", file: "p2-ar-u3.js", unit: "الوحدة 3: الرياضة والتكنولوجيا", title: "تقييم الوحدة الثالثة" },
   { id: "p2-ar-49", file: "p2-ar-u3.js", unit: "الوحدة 3: الرياضة والتكنولوجيا", title: "اقرأ مع الأسرة: هيا نلعب" }
   ];
-  [["Let's Get Started", ["Around the classroom", "Our classroom objects"]],
-   ["Colors, Shapes and Numbers", ["Shapes and colors around us", "Numbers and counting"]],
-   ["Classroom Actions and Routines", ["Classroom actions", "Class routines"]],
-   ["Everyday Life", ["All about me", "Me and my family"]],
-   ["My Home", ["What's in my home?", "Where things are in my home"]],
-   ["Rooms at Home", ["Rooms at home", "Actions at home"]]
-  ].forEach(([u, ls], k) => add("p2/english", "p2-en", `p2-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  LESSONS["p2/english"] = [
+  { id: "p2-en-1", file: "p2-en-u1.js", unit: "Unit 1: Let's Get Started!", title: "Classroom Greetings" },
+  { id: "p2-en-2", file: "p2-en-u1.js", unit: "Unit 1: Let's Get Started!", title: "Around the Classroom" },
+  { id: "p2-en-3", file: "p2-en-u1.js", unit: "Unit 1: Let's Get Started!", title: "Our Classroom Objects" },
+  { id: "p2-en-4", file: "p2-en-u1.js", unit: "Unit 1: Let's Get Started!", title: "Let's Write Together!" },
+  { id: "p2-en-5", file: "p2-en-u2.js", unit: "Unit 2: Colors, Shapes, and Numbers", title: "Colors and Shapes" },
+  { id: "p2-en-6", file: "p2-en-u2.js", unit: "Unit 2: Colors, Shapes, and Numbers", title: "Shapes and Colors Around Us" },
+  { id: "p2-en-7", file: "p2-en-u2.js", unit: "Unit 2: Colors, Shapes, and Numbers", title: "Numbers and Counting" },
+  { id: "p2-en-8", file: "p2-en-u2.js", unit: "Unit 2: Colors, Shapes, and Numbers", title: "Let's Count Together" },
+  { id: "p2-en-9", file: "p2-en-u3.js", unit: "Unit 3: Classroom Actions & Routines", title: "Classroom Actions" },
+  { id: "p2-en-10", file: "p2-en-u3.js", unit: "Unit 3: Classroom Actions & Routines", title: "Let's Talk about Class Routines" },
+  { id: "p2-en-11", file: "p2-en-u3.js", unit: "Unit 3: Classroom Actions & Routines", title: "All About Our Classroom" },
+  { id: "p2-en-12", file: "p2-en-u3.js", unit: "Unit 3: Classroom Actions & Routines", title: "Writing About Our Class" },
+  { id: "p2-en-13", file: "p2-en-u3.js", unit: "Review: Let's Review Units 1, 2, and 3", title: "Let's Review Units 1, 2, and 3" },
+  { id: "p2-en-14", file: "p2-en-u4.js", unit: "Unit 4: Everyday Life", title: "My Family" },
+  { id: "p2-en-15", file: "p2-en-u4.js", unit: "Unit 4: Everyday Life", title: "All About Me" },
+  { id: "p2-en-16", file: "p2-en-u4.js", unit: "Unit 4: Everyday Life", title: "My life at Home" },
+  { id: "p2-en-17", file: "p2-en-u4.js", unit: "Unit 4: Everyday Life", title: "Me and My Family" },
+  { id: "p2-en-18", file: "p2-en-u5.js", unit: "Unit 5: My Home", title: "Inside My Home" },
+  { id: "p2-en-19", file: "p2-en-u5.js", unit: "Unit 5: My Home", title: "What's in My Home?" },
+  { id: "p2-en-20", file: "p2-en-u5.js", unit: "Unit 5: My Home", title: "My Favorite Room" },
+  { id: "p2-en-21", file: "p2-en-u5.js", unit: "Unit 5: My Home", title: "Actions At Home" },
+  { id: "p2-en-22", file: "p2-en-u6.js", unit: "Unit 6: Rooms at Home", title: "My Home" },
+  { id: "p2-en-23", file: "p2-en-u6.js", unit: "Unit 6: Rooms at Home", title: "Let's Talk About Our Home!" },
+  { id: "p2-en-24", file: "p2-en-u6.js", unit: "Unit 6: Rooms at Home", title: "Where Things Are in My House!" },
+  { id: "p2-en-25", file: "p2-en-u6.js", unit: "Unit 6: Rooms at Home", title: "I Can Read and Write About My Home!" },
+  { id: "p2-en-26", file: "p2-en-u6.js", unit: "Review: Let's Review Units 4, 5, and 6", title: "Let's Review Units 4, 5, and 6" },
+  { id: "p2-en-27", file: "p2-en-u6.js", unit: "Glossary", title: "Glossary of Words and Phrases" }
+  ];
 })();
 
 // ===================== تربية دينية إسلامية – الصف الأول الإعدادي (الترم الأول) =====================
