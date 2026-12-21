@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222h";
+window.BUILD = "20261222i";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -325,7 +325,11 @@ const LESSONS = {
     { id: "kg1-ma-10", file: "kg1-ma-b.js", unit: "الصفر وتكوين العشرة", title: "العدد صفر" },
     { id: "kg1-ma-11", file: "kg1-ma-b.js", unit: "الصفر وتكوين العشرة", title: "تكوين العدد ١٠ وإطار الخانات العشر" },
     { id: "kg1-ma-12", file: "kg1-ma-b.js", unit: "خط الأعداد", title: "خط الأعداد" },
-    { id: "kg1-ma-9", file: "kg1-ma.js", unit: "إثراء (خارج الكراس)", title: "أيام الأسبوع وشهور السنة" }
+    { id: "kg1-ma-9", file: "kg1-ma.js", unit: "إثراء (خارج الكراس)", title: "أيام الأسبوع وشهور السنة" },
+    // الترم الثاني: من كراس اكتشف الترم الثاني (الدروس ٦٤–٨٢)
+    { id: "kg1-ma-13", file: "kg1-ma-t2.js", unit: "Term 2 – الجمع على خط الأعداد", title: "الجمع على خط الأعداد (١–٥)" },
+    { id: "kg1-ma-14", file: "kg1-ma-t2.js", unit: "Term 2 – مسائل الطرح اللفظية", title: "مسائل الطرح اللفظية" },
+    { id: "kg1-ma-15", file: "kg1-ma-t2.js", unit: "Term 2 – تكوين العدد ١٠", title: "تكوين العدد ١٠ وإطار الخانات العشر" },
   ],
   "kg1/math_en": [
     { id: "kg1-me-1", file: "kg1-ma.js", unit: "Numbers", title: "Numbers 1 to 3" },
@@ -339,7 +343,11 @@ const LESSONS = {
     { id: "kg1-me-9", file: "kg1-ma-b.js", unit: "Zero and making ten", title: "Zero" },
     { id: "kg1-me-10", file: "kg1-ma-b.js", unit: "Zero and making ten", title: "Making 10 and the ten-frame" },
     { id: "kg1-me-11", file: "kg1-ma-b.js", unit: "The number line", title: "The number line" },
-    { id: "kg1-me-12", file: "kg1-ma-b.js", unit: "Enrichment (not in the book)", title: "Days of the week" }
+    { id: "kg1-me-12", file: "kg1-ma-b.js", unit: "Enrichment (not in the book)", title: "Days of the week" },
+    // Term 2: from the KG1 Term 2 Discover workbook (dars 64-82)
+    { id: "kg1-me-13", file: "kg1-ma-t2.js", unit: "Term 2 – Number line", title: "Adding on the number line (1–5)" },
+    { id: "kg1-me-14", file: "kg1-ma-t2.js", unit: "Term 2 – Subtraction stories", title: "Subtraction stories" },
+    { id: "kg1-me-15", file: "kg1-ma-t2.js", unit: "Term 2 – Making 10", title: "Making 10 and the ten-frame" },
   ],
   "kg1/english": [
     // ترتيب كتاب الوزارة KG1 English ترم أول: 4 وحدات + Review (فهرس الكتاب ص 3–4)
