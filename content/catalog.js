@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221z";
+window.BUILD = "20261222a";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -398,12 +398,17 @@ const LESSONS = {
     { id: "kg2-me-6", file: "kg2-ma.js", unit: "Shapes and patterns", title: "Patterns" }
   ],
   "kg2/english": [
-    { id: "kg2-en-1", file: "kg2-en.js", unit: "Letters", title: "Letters A to F" },
-    { id: "kg2-en-2", file: "kg2-en.js", unit: "Letters", title: "Letters G to L" },
-    { id: "kg2-en-3", file: "kg2-en.js", unit: "Letters", title: "Letters M to R" },
-    { id: "kg2-en-4", file: "kg2-en.js", unit: "Letters", title: "Letters S to Z" },
-    { id: "kg2-en-5", file: "kg2-en.js", unit: "Words", title: "Colors" },
-    { id: "kg2-en-6", file: "kg2-en.js", unit: "Words", title: "Animals" }
+    { id: "kg2-en-u1", file: "kg2-en.js", unit: "Units 1-4", title: "Unit 1: Little Bodies, Big Moves!" },
+    { id: "kg2-en-u2", file: "kg2-en.js", unit: "Units 1-4", title: "Unit 2: Let's Get Dressed!" },
+    { id: "kg2-en-u3", file: "kg2-en.js", unit: "Units 1-4", title: "Unit 3: My Week!" },
+    { id: "kg2-en-u4", file: "kg2-en.js", unit: "Units 1-4", title: "Unit 4: My Busy Day!" },
+    { id: "kg2-en-review", file: "kg2-en.js", unit: "Units 1-4", title: "Review: Units 1 to 4" },
+    { id: "kg2-en-5", file: "kg2-en.js", unit: "Extra", title: "Colors" },
+    { id: "kg2-en-6", file: "kg2-en.js", unit: "Extra", title: "Animals" },
+    { id: "kg2-en-1", file: "kg2-en.js", unit: "Letters practice", title: "Letters A to F" },
+    { id: "kg2-en-2", file: "kg2-en.js", unit: "Letters practice", title: "Letters G to L" },
+    { id: "kg2-en-3", file: "kg2-en.js", unit: "Letters practice", title: "Letters M to R" },
+    { id: "kg2-en-4", file: "kg2-en.js", unit: "Letters practice", title: "Letters S to Z" }
   ],
   "kg2/religion": [
     { id: "kg2-rel-1", file: "kg2-rel.js", unit: "الآداب والعبادات", title: "تحية الإسلام وآداب الاستئذان" },

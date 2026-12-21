@@ -52,7 +52,7 @@
       return [
         C(`Which is the small letter of ${x}?`, [lo, ...lows], `${x} ${lo}`),
         C(`Which is the capital letter of ${lo}?`, [x, ...lettersBut(x, ls)], `${lo} ${x}`),
-        C(`Find the letter ${x}:`, [x, ...lettersBut(x, ls)], ""),
+        C(`Find the letter ${x}:`, [x, ...lettersBut(x, ls)], `This is ${x} ${lo}.`),
         T(`${x} and ${lo} are the same letter.`, true, `${x} ${lo}`),
         T(`${x} and ${lows[0]} are the same letter.`, false, `The small letter of ${x} is ${lo}.`)
       ];
@@ -83,8 +83,8 @@
     ["Which is different?", (x) => {
       const own = W[x].filter(w => !w[2]);
       if (own.length < 3) return [];
-      return [C(`Which word does NOT start with ${x}?`, [wd(shuf(wordsNot(x))[0]), ...shuf(own).slice(0, 3).map(wd)], ""),
-              C(`Three pictures start with ${x}. Which one does not?`, [wd(shuf(wordsNot(x))[0]), ...shuf(own).slice(0, 3).map(wd)], "")];
+      return [C(`Which word does NOT start with ${x}?`, [wd(shuf(wordsNot(x))[0]), ...shuf(own).slice(0, 3).map(wd)], `The other words start with ${x}.`),
+              C(`Three pictures start with ${x}. Which one does not?`, [wd(shuf(wordsNot(x))[0]), ...shuf(own).slice(0, 3).map(wd)], `The different picture does not start with ${x}.`)];
     }]
   ];
 
@@ -198,4 +198,241 @@
       levels: build(P.map(shuf), ["What animal is it?", "Name the animal", "Find the animal", "Animal sounds", "Where do they live?", "Animal babies", "Count the legs", "Who says that?", "True or false?", "Big challenge"])
     });
   })();
+  // ===== Book units (KG2 Term 1) =====
+  const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const opt = (right, pool) => { const out = [right]; shuf(pool).forEach(x => { if (out.length < 4 && x && !out.includes(x)) out.push(x); }); return out; };
+  const ltr = w => (w.match(/[a-zA-Z]/g) || []);
+  function unitPools(cfg) {
+    const V = cfg.vocab.map(v => Array.isArray(v) ? { w: v[0], e: v[1] } : v);
+    const genW = AB.flatMap(l => W[l]).map(w => w[0]);
+    const genE = AB.flatMap(l => W[l]).map(w => w[1]);
+    const words = [];
+    V.forEach(v => {
+      const L = ltr(v.w);
+      words.push(C(`What is this? <span style="font-size:1.6em">${v.e}</span>`, opt(v.w, [...V.map(x => x.w), ...genW]), `It is ${v.w}.`));
+      words.push(C(`Find the ${v.w}:`, opt(v.e, [...V.map(x => x.e), ...genE]), `${v.e} is ${v.w}.`));
+      if (L.length) {
+        const f = L[0].toUpperCase();
+        words.push(C(`What is the first letter of "${v.w}"?`, opt(f, lettersBut(f, cfg.letters)), `"${v.w}" starts with ${f}.`));
+        words.push(C(`Complete: ${v.w[0]}_${v.w.slice(2)} ${v.e}`, opt(L[1], [...cfg.letters.map(x => x.toLowerCase()), "a", "e", "i", "o", "u"]), `The word is "${v.w}".`));
+        words.push(C(`How many letters are in "${v.w}"?`, opt(String(L.length), [String(L.length - 1), String(L.length + 1), String(L.length + 2)]), `"${v.w}" has ${L.length} letters.`));
+      }
+    });
+    const sent = (cfg.sentences || []).map(s => C(`Complete: ${s[0]}`, opt(s[1], [...V.map(x => x.w), ...(cfg.extraWords || []), "is", "can", "my", "the"]), s[2]));
+    const facts = (cfg.facts || []).map(f => T(f[0], f[1], f[2]));
+    const pools = [["Words", shuf(words)]];
+    if (sent.length) pools.push(["Sentences", sent]);
+    if (facts.length) pools.push(["True or false?", facts]);
+    if (cfg.days) {
+      const D = [];
+      DAYS.forEach((d, i) => {
+        D.push(C(`Which day comes after ${d}?`, opt(DAYS[(i + 1) % 7], DAYS.filter(x => x !== DAYS[(i + 1) % 7])), `${d} then ${DAYS[(i + 1) % 7]}.`));
+        D.push(C(`Which day comes before ${d}?`, opt(DAYS[(i + 6) % 7], DAYS.filter(x => x !== DAYS[(i + 6) % 7])), `${DAYS[(i + 6) % 7]} then ${d}.`));
+      });
+      D.push(C(`How many days are in a week?`, ["7", "5", "6", "10"], "A week has 7 days."));
+      D.push(C(`Which day is the first day of the week?`, ["Saturday", "Sunday", "Monday", "Friday"], "In Egypt the week starts on Saturday."));
+      pools.push(["Days of the week", shuf(D)]);
+    }
+    cfg.letters.forEach(x => POOLS.forEach(([n, g]) => pools.push([n, shuf(g(x, cfg.letters))])));
+    return pools.filter(p => p[1] && p[1].length);
+  }
+  function unitLesson(cfg) {
+    seed = 500 + cfg.id.length * 19;
+    registerLesson({
+      id: cfg.id, title: cfg.title, lang: "en", intro: cfg.intro,
+      sections: cfg.sections, terms: cfg.terms,
+      levels: build(unitPools(cfg).map(p => p[1]), cfg.names)
+    });
+  }
+
+  const UN = ["Words", "Sentences", "True or false?", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Mixed practice", "Big challenge"];
+  unitLesson({
+    id: "kg2-en-u1", title: "Unit 1: Little Bodies, Big Moves!", names: UN,
+    intro: "Let's move our bodies! We will learn action words and the letters J and K. 🏃",
+    letters: ["J", "K"],
+    vocab: [["walk", "🚶"], ["run", "🏃"], ["jump", "🤸"], ["skip", "🦘"], ["kick", "🦵"], ["throw", "🤾"], ["catch", "🧤"], ["play", "🎈"]],
+    sentences: [
+      ["I can ...... . 🏃", "run", "I can run."],
+      ["I can ...... high. 🤸", "jump", "I can jump."],
+      ["I can ...... the ball. 🦵", "kick", "I can kick the ball."],
+      ["I can ...... the ball. 🤾", "throw", "I can throw the ball."],
+      ["I can ...... the ball. 🧤", "catch", "I can catch the ball."],
+      ["I ...... with my friends. 🎈", "play", "I play with my friends."],
+      ["I ...... to school. 🚶", "walk", "I walk to school."],
+      ["We take ...... when we play.", "turns", "We take turns when we play."]
+    ],
+    facts: [
+      ["I can jump.", true, "Jumping is an action."],
+      ["I can fly like a bird.", false, "People cannot fly."],
+      ["We take turns when we play.", true, "Taking turns is good manners."],
+      ["I kick the ball with my foot.", true, "We kick with a foot."],
+      ["I catch the ball with my hands.", true, "We catch with hands."],
+      ["We play safely.", true, "Play safely, no pushing."],
+      ["\"run\" starts with R.", true, "r-u-n."],
+      ["\"jump\" starts with K.", false, "It starts with J."],
+      ["\"kick\" starts with K.", true, "k-i-c-k."],
+      ["\"juice\" starts with J.", true, "j-u-i-c-e."],
+      ["I throw the ball with my nose.", false, "We throw with our hands."],
+      ["Playing with friends is fun.", true, "Yes!"]
+    ],
+    sections: [
+      { icon: "🏃", h: "Action words", html: "<p style='font-size:1.2em'>🚶 walk · 🏃 run · 🤸 jump · 🦘 skip · 🦵 kick · 🤾 throw · 🧤 catch · 🎈 play</p>" },
+      { icon: "💬", h: "Say it", html: "<p>I can <b>jump</b>.<br>I can <b>run</b>.<br>I can <b>kick</b> the ball.<br>I can <b>throw</b> the ball.<br>I can <b>catch</b> the ball.<br>I <b>play</b> with my friends.</p>" },
+      { icon: "🔤", h: "Letters J and K", html: "<p><b>J j</b> — juice 🧃, jeans 👖, jacket 🧥<br><b>K k</b> — key 🔑, king 🤴, koala 🐨</p>" }
+    ],
+    terms: [{ t: "jump", d: "go up in the air" }, { t: "catch", d: "take the ball with your hands" }, { t: "take turns", d: "wait and let others play too" }]
+  });
+  unitLesson({
+    id: "kg2-en-u2", title: "Unit 2: Let's Get Dressed!", names: UN,
+    intro: "Let's learn clothes and colours, with the letters D, M and G. 👕",
+    letters: ["D", "M", "G"],
+    vocab: [["T-shirt", "👕"], ["dress", "👗"], ["trousers", "👖"], ["shorts", "🩳"], ["cap", "🧢"], ["shoes", "👟"], ["socks", "🧦"], ["jacket", "🧥"]],
+    sentences: [
+      ["I have a yellow ...... . 👕", "T-shirt", "I have a yellow T-shirt."],
+      ["My ...... is red. 👗", "dress", "My dress is red."],
+      ["I put on my ...... . 👟", "shoes", "I put on my shoes."],
+      ["My ...... are blue. 🧦", "socks", "My socks are blue."],
+      ["I wear a ...... on my head. 🧢", "cap", "I wear a cap."],
+      ["I wear a ...... when it is cold. 🧥", "jacket", "I wear a jacket."],
+      ["My ...... are green. 👖", "trousers", "My trousers are green."],
+      ["I take care of my ...... .", "clothes", "I take care of my clothes."]
+    ],
+    facts: [
+      ["A cap goes on your head.", true, "We wear a cap on the head."],
+      ["Shoes go on your hands.", false, "Shoes go on your feet."],
+      ["We keep our clothes clean.", true, "Be clean and tidy."],
+      ["\"dress\" starts with D.", true, "d-r-e-s-s."],
+      ["\"cap\" starts with G.", false, "It starts with C."],
+      ["\"goat\" starts with G.", true, "g-o-a-t."],
+      ["\"mug\" starts with M.", true, "m-u-g."],
+      ["Red and yellow are colours.", true, "Both are colours."],
+      ["We wear a jacket on our feet.", false, "We wear it on the body."],
+      ["\"moon\" starts with M.", true, "m-o-o-n."],
+      ["We take care of our belongings.", true, "This is good manners."],
+      ["Trousers are a colour.", false, "Trousers are clothes."]
+    ],
+    sections: [
+      { icon: "👕", h: "Clothes", html: "<p style='font-size:1.2em'>👕 T-shirt · 👗 dress · 👖 trousers · 🩳 shorts · 🧢 cap · 👟 shoes · 🧦 socks · 🧥 jacket</p>" },
+      { icon: "🎨", h: "Colours", html: "<p>red · yellow · green · blue<br>I have a <b>yellow</b> T-shirt. My dress is <b>red</b>.</p>" },
+      { icon: "🔤", h: "Letters D, M, G", html: "<p><b>D d</b> — dog 🐶, duck 🦆, door 🚪<br><b>M m</b> — moon 🌙, milk 🥛, monkey 🐒<br><b>G g</b> — goat 🐐, grapes 🍇, gift 🎁</p>" }
+    ],
+    terms: [{ t: "clothes", d: "what we wear" }, { t: "cap", d: "a hat we wear on the head" }, { t: "tidy", d: "clean and in order" }]
+  });
+
+  unitLesson({
+    id: "kg2-en-u3", title: "Unit 3: My Week!", names: ["Words", "Sentences", "True or false?", "Days of the week", "Letters", "First sound", "Find the picture", "Missing letter", "ABC order", "Big challenge"],
+    intro: "Let's learn the days of the week and new words, with the letters O, B, F and L. 📅",
+    letters: ["O", "B", "F", "L"], days: true,
+    vocab: [["bag", "🎒"], ["bus", "🚌"], ["bed", "🛏️"], ["flag", "🚩"], ["flower", "🌸"], ["lamp", "💡"], ["leaf", "🍃"], ["leg", "🦵"]],
+    sentences: [
+      ["What ...... is it today?", "day", "What day is it?"],
+      ["...... is Sunday.", "Today", "Today is Sunday."],
+      ["...... is Monday.", "Tomorrow", "Tomorrow is Monday."],
+      ["...... was Saturday.", "Yesterday", "Yesterday was Saturday."],
+      ["I go to the park on ...... .", "Friday", "I go to the park on Friday."],
+      ["I carry my ...... to school. 🎒", "bag", "I carry my bag."],
+      ["I go to school by ...... . 🚌", "bus", "I go to school by bus."],
+      ["I sleep in my ...... . 🛏️", "bed", "I sleep in my bed."]
+    ],
+    facts: [
+      ["Sunday is a day of the week.", true, "Yes."],
+      ["There are 7 days in a week.", true, "Saturday to Friday."],
+      ["Monday comes after Sunday.", true, "Sunday then Monday."],
+      ["Friday comes before Thursday.", false, "Friday comes after Thursday."],
+      ["\"orange\" starts with O.", true, "o-r-a-n-g-e."],
+      ["\"bus\" starts with B.", true, "b-u-s."],
+      ["\"flag\" starts with F.", true, "f-l-a-g."],
+      ["\"leaf\" starts with L.", true, "l-e-a-f."],
+      ["\"bag\" starts with L.", false, "It starts with B."],
+      ["We go to school every day.", true, "On school days."],
+      ["A bus is a colour.", false, "A bus is a vehicle."],
+      ["Yesterday means the day before today.", true, "Yes."]
+    ],
+    sections: [
+      { icon: "📅", h: "Days of the week", html: "<p style='font-size:1.15em'>Saturday · Sunday · Monday · Tuesday · Wednesday · Thursday · Friday</p>" },
+      { icon: "💬", h: "Say it", html: "<p>What day is it?<br>Today is <b>Sunday</b>.<br>Tomorrow is <b>Monday</b>.<br>I go to the park on <b>Friday</b>.</p>" },
+      { icon: "🔤", h: "Letters O, B, F, L", html: "<p><b>O o</b> — orange 🍊, owl 🦉, octopus 🐙<br><b>B b</b> — ball ⚽, banana 🍌, bear 🐻<br><b>F f</b> — fish 🐟, frog 🐸, flower 🌸<br><b>L l</b> — lion 🦁, lemon 🍋, leaf 🍃</p>" }
+    ],
+    terms: [{ t: "today", d: "this day now" }, { t: "tomorrow", d: "the day after today" }, { t: "yesterday", d: "the day before today" }]
+  });
+  unitLesson({
+    id: "kg2-en-u4", title: "Unit 4: My Busy Day!", names: UN,
+    intro: "Let's talk about our day: morning, noon and night, with the letters W, C, R and U. 🌅",
+    letters: ["W", "C", "R", "U"],
+    vocab: [["morning", "🌅"], ["noon", "☀️"], ["night", "🌙"], ["breakfast", "🥣"], ["lunch", "🍱"], ["dinner", "🍽️"], ["watch", "⌚"], ["rice", "🍚"], ["rabbit", "🐰"], ["umbrella", "☂️"]],
+    sentences: [
+      ["I get up in the ...... . 🌅", "morning", "I get up in the morning."],
+      ["I have ...... in the morning. 🥣", "breakfast", "I have breakfast in the morning."],
+      ["I have ...... at noon. 🍱", "lunch", "I have lunch at noon."],
+      ["I have ...... at night. 🍽️", "dinner", "I have dinner at night."],
+      ["I go to ...... at night. 🌙", "bed", "I go to bed at night."],
+      ["I ...... TV in the evening.", "watch", "I watch TV."],
+      ["I eat ...... with chicken. 🍚", "rice", "I eat rice."],
+      ["I take my ...... when it rains. ☂️", "umbrella", "I take my umbrella."]
+    ],
+    facts: [
+      ["We have breakfast in the morning.", true, "Yes."],
+      ["We have lunch at noon.", true, "Yes."],
+      ["We have dinner in the morning.", false, "Dinner is at night."],
+      ["The sun is up at night.", false, "The sun is up in the day."],
+      ["\"watch\" starts with W.", true, "w-a-t-c-h."],
+      ["\"cat\" starts with C.", true, "c-a-t."],
+      ["\"rabbit\" starts with R.", true, "r-a-b-b-i-t."],
+      ["\"umbrella\" starts with U.", true, "u-m-b-r-e-l-l-a."],
+      ["\"rice\" starts with R.", true, "r-i-c-e."],
+      ["We brush our teeth at night.", true, "Good habit."],
+      ["A watch tells us the time.", true, "Yes."],
+      ["We eat healthy food.", true, "Good for us."]
+    ],
+    sections: [
+      { icon: "🌅", h: "My day", html: "<p>🌅 morning · ☀️ noon · 🌙 night<br>🥣 breakfast · 🍱 lunch · 🍽️ dinner</p>" },
+      { icon: "💬", h: "Say it", html: "<p>I <b>get up</b> in the morning.<br>I <b>go to school</b>.<br>I <b>have breakfast</b>.<br>I <b>go to bed</b> at night.</p>" },
+      { icon: "🔤", h: "Letters W, C, R, U", html: "<p><b>W w</b> — watch ⌚, whale 🐋, wolf 🐺<br><b>C c</b> — cat 🐱, car 🚗, cake 🎂<br><b>R r</b> — rabbit 🐰, rose 🌹, rain 🌧️<br><b>U u</b> — umbrella ☂️, unicorn 🦄, up ⬆️</p>" }
+    ],
+    terms: [{ t: "breakfast", d: "the first meal of the day" }, { t: "noon", d: "the middle of the day" }, { t: "healthy", d: "good for your body" }]
+  });
+
+  unitLesson({
+    id: "kg2-en-review", title: "Review: Units 1 to 4", names: ["Words", "Sentences", "True or false?", "Days of the week", "Letters J to U", "First sound", "Find the picture", "Missing letter", "ABC order", "Big challenge"],
+    intro: "Let's review Units 1 to 4: actions, clothes, days and my day! 🏆",
+    letters: ["J", "K", "D", "M", "G", "O", "B", "F", "L", "W", "C", "R", "U"], days: true,
+    vocab: [["jump", "🤸"], ["kick", "🦵"], ["T-shirt", "👕"], ["shoes", "👟"], ["cap", "🧢"], ["bus", "🚌"], ["flag", "🚩"], ["breakfast", "🥣"], ["night", "🌙"], ["umbrella", "☂️"]],
+    sentences: [
+      ["I can ...... high. 🤸", "jump", "I can jump."],
+      ["I have a yellow ...... . 👕", "T-shirt", "I have a yellow T-shirt."],
+      ["I go to school by ...... . 🚌", "bus", "I go to school by bus."],
+      ["I have ...... in the morning. 🥣", "breakfast", "I have breakfast in the morning."],
+      ["What ...... is it today?", "day", "What day is it?"],
+      ["Today is ...... .", "Sunday", "Today is Sunday."],
+      ["I put on my ...... . 👟", "shoes", "I put on my shoes."],
+      ["I go to ...... at night. 🌙", "bed", "I go to bed at night."]
+    ],
+    facts: [
+      ["\"jump\" starts with J.", true, "j-u-m-p."],
+      ["\"kick\" starts with K.", true, "k-i-c-k."],
+      ["\"dress\" starts with D.", true, "d-r-e-s-s."],
+      ["\"moon\" starts with M.", true, "m-o-o-n."],
+      ["\"goat\" starts with G.", true, "g-o-a-t."],
+      ["\"orange\" starts with O.", true, "o-r-a-n-g-e."],
+      ["\"bus\" starts with B.", true, "b-u-s."],
+      ["\"flag\" starts with F.", true, "f-l-a-g."],
+      ["\"leaf\" starts with L.", true, "l-e-a-f."],
+      ["\"watch\" starts with W.", true, "w-a-t-c-h."],
+      ["\"cat\" starts with C.", true, "c-a-t."],
+      ["\"rabbit\" starts with R.", true, "r-a-b-b-i-t."],
+      ["\"umbrella\" starts with U.", true, "u-m-b-r-e-l-l-a."],
+      ["There are 7 days in a week.", true, "Saturday to Friday."],
+      ["We have breakfast at night.", false, "Breakfast is in the morning."],
+      ["Shoes go on your hands.", false, "Shoes go on your feet."]
+    ],
+    sections: [
+      { icon: "🏃", h: "Unit 1: actions", html: "<p>walk · run · jump · skip · kick · throw · catch · play</p>" },
+      { icon: "👕", h: "Unit 2: clothes and colours", html: "<p>T-shirt · dress · trousers · shorts · cap · shoes · socks · jacket<br>red · yellow · green · blue</p>" },
+      { icon: "📅", h: "Unit 3: my week", html: "<p>Saturday · Sunday · Monday · Tuesday · Wednesday · Thursday · Friday<br>today · tomorrow · yesterday</p>" },
+      { icon: "🌅", h: "Unit 4: my day", html: "<p>morning · noon · night · breakfast · lunch · dinner<br>I get up. I go to school. I go to bed.</p>" },
+      { icon: "🔤", h: "Our letters", html: "<p style='font-size:1.4em;letter-spacing:.2em'>J K D M G O B F L W C R U</p>" }
+    ],
+    terms: [{ t: "actions", d: "walk, run, jump, kick, throw, catch" }, { t: "clothes", d: "T-shirt, dress, shoes, cap" }, { t: "days", d: "Saturday to Friday" }]
+  });
+
 })();
