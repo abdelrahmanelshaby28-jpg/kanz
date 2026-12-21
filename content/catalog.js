@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222g";
+window.BUILD = "20261222h";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -358,6 +358,9 @@ const LESSONS = {
     { id: "kg1-en-15", file: "kg1-en-u2.js", unit: "Term 2 – Unit 3: Meet the Birds Around Us!", title: "Unit 3: Meet the Birds Around Us!" },
     { id: "kg1-en-16", file: "kg1-en-u2.js", unit: "Term 2 – Unit 4: Under the Sea!", title: "Unit 4: Under the Sea!" },
     { id: "kg1-en-17", file: "kg1-en-u2.js", unit: "Term 2 – Review units 1–4", title: "Review units 1–4 (Term 2)" },
+    // maths and projects the book carries inside units 1-4: one number and one shape per unit
+    { id: "kg1-en-18", file: "kg1-en-t1x.js", unit: "Numbers and shapes (Units 1–4)", title: "Numbers 1–5" },
+    { id: "kg1-en-19", file: "kg1-en-t1x.js", unit: "Numbers and shapes (Units 1–4)", title: "Shapes: circle, square, star, heart, triangle" },
     // إثراء: دروس قائمة مش في كتاب KG1 الترم الأول — اتنقلت هنا زي ما هي، ما اتحذفتش
     { id: "kg1-en-3", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Let's play!" },
     { id: "kg1-en-5", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Animals on the farm" },
