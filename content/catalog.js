@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221w";
+window.BUILD = "20261221x";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -248,7 +248,7 @@ const LESSONS = {
     { id: "kg1-ar-23", file: "kg1-ar-b.js", unit: "الوحدة الثانية: أنا وأسرتي", title: "حرف الجيم ( ج )" },
     { id: "kg1-ar-24", file: "kg1-ar-b.js", unit: "الوحدة الثانية: أنا وأسرتي", title: "أغنية: أسرتي" },
     { id: "kg1-ar-25", file: "kg1-ar-b.js", unit: "الوحدة الثانية: أنا وأسرتي", title: "حرف الدال ( د )" },
-    { id: "kg1-ar-26", file: "kg1-ar-b.js", unit: "الوحدة الثانية: أنا وأسرتي", title: "أنا أعبر وأنا تعلمت" },
+    { id: "kg1-ar-26", file: "kg1-ar-b.js", unit: "الوحدة الثانية: أنا وأسرتي", title: "أنا أعبر وأنا تعلمت (الوحدة الثانية)" },
     { id: "kg1-ar-27", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "قصة الاستماع: رحلة أرنوب في الطبيعة" },
     { id: "kg1-ar-28", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "الدرس الأول: الزهور الجميلة وألوانها" },
     { id: "kg1-ar-29", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "حرف الخاء ( خ )" },
@@ -262,7 +262,7 @@ const LESSONS = {
     { id: "kg1-ar-37", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "حرف النون ( ن )" },
     { id: "kg1-ar-38", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "أغنية: انظر حولك" },
     { id: "kg1-ar-39", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "مراجعة الوحدة الثالثة" },
-    { id: "kg1-ar-40", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "أنا أعبر وأنا تعلمت" },
+    { id: "kg1-ar-40", file: "kg1-ar-b.js", unit: "الوحدة الثالثة: الطبيعة من حولي", title: "أنا أعبر وأنا تعلمت (الوحدة الثالثة)" },
     // الترم الثاني: بقية الحروف (دروس الحروف القائمة، اتنقلت هنا زي ما هي — نفس المعرّفات)
     { id: "kg1-ar-2", file: "kg1-ar.js", unit: "الترم الثاني: الحروف", title: "الحروف (أ – ب – ت – ث)" },
     { id: "kg1-ar-3", file: "kg1-ar.js", unit: "الترم الثاني: الحروف", title: "الحروف (ج – ح – خ)" },
@@ -275,6 +275,7 @@ const LESSONS = {
     { id: "kg1-ar-10", file: "kg1-ar.js", unit: "الترم الثاني: مراجعة", title: "مراجعة الحروف وترتيبها" }
   ],
   "kg1/math": [
+    // ترتيب كراس الرياضيات في كتاب اكتشف KG1 (ص 33–38)
     { id: "kg1-ma-1", file: "kg1-ma.js", unit: "الأعداد", title: "الأعداد ١ و ٢ و ٣" },
     { id: "kg1-ma-2", file: "kg1-ma.js", unit: "الأعداد", title: "العددان ٤ و ٥" },
     { id: "kg1-ma-3", file: "kg1-ma.js", unit: "الأشكال", title: "الأشكال الهندسية" },
@@ -283,26 +284,40 @@ const LESSONS = {
     { id: "kg1-ma-6", file: "kg1-ma.js", unit: "المقارنة", title: "كبير وصغير – طويل وقصير – ثقيل وخفيف" },
     { id: "kg1-ma-7", file: "kg1-ma.js", unit: "الأنماط", title: "الأنماط" },
     { id: "kg1-ma-8", file: "kg1-ma.js", unit: "الجمع", title: "الجمع: نضمّ مجموعتين" },
-    { id: "kg1-ma-9", file: "kg1-ma.js", unit: "الزمن", title: "أيام الأسبوع وشهور السنة" }
+    { id: "kg1-ma-10", file: "kg1-ma-b.js", unit: "الصفر وتكوين العشرة", title: "العدد صفر" },
+    { id: "kg1-ma-11", file: "kg1-ma-b.js", unit: "الصفر وتكوين العشرة", title: "تكوين العدد ١٠ وإطار الخانات العشر" },
+    { id: "kg1-ma-12", file: "kg1-ma-b.js", unit: "خط الأعداد", title: "خط الأعداد" },
+    { id: "kg1-ma-9", file: "kg1-ma.js", unit: "إثراء (خارج الكراس)", title: "أيام الأسبوع وشهور السنة" }
   ],
   "kg1/math_en": [
     { id: "kg1-me-1", file: "kg1-ma.js", unit: "Numbers", title: "Numbers 1 to 3" },
     { id: "kg1-me-2", file: "kg1-ma.js", unit: "Numbers", title: "Numbers 4 and 5" },
     { id: "kg1-me-3", file: "kg1-ma.js", unit: "Numbers", title: "Numbers 6 to 10" },
-    { id: "kg1-me-4", file: "kg1-ma.js", unit: "Shapes and sizes", title: "Shapes" },
+    { id: "kg1-me-4", file: "kg1-ma.js", unit: "Shapes", title: "Shapes" },
     { id: "kg1-me-5", file: "kg1-ma.js", unit: "Shapes and sizes", title: "Big and small, long and short" },
-    { id: "kg1-me-6", file: "kg1-ma.js", unit: "Patterns and adding", title: "Patterns" },
-    { id: "kg1-me-7", file: "kg1-ma.js", unit: "Patterns and adding", title: "Adding" }
+    { id: "kg1-me-6", file: "kg1-ma.js", unit: "Patterns", title: "Patterns" },
+    { id: "kg1-me-7", file: "kg1-ma.js", unit: "Adding", title: "Adding" },
+    { id: "kg1-me-8", file: "kg1-ma-b.js", unit: "Shapes and sizes", title: "Heavy and light" },
+    { id: "kg1-me-9", file: "kg1-ma-b.js", unit: "Zero and making ten", title: "Zero" },
+    { id: "kg1-me-10", file: "kg1-ma-b.js", unit: "Zero and making ten", title: "Making 10 and the ten-frame" },
+    { id: "kg1-me-11", file: "kg1-ma-b.js", unit: "The number line", title: "The number line" },
+    { id: "kg1-me-12", file: "kg1-ma-b.js", unit: "Enrichment (not in the book)", title: "Days of the week" }
   ],
   "kg1/english": [
-    { id: "kg1-en-1", file: "kg1-en.js", unit: "Me and my world", title: "Hello! Greetings and feelings" },
-    { id: "kg1-en-2", file: "kg1-en.js", unit: "Me and my world", title: "My classroom" },
-    { id: "kg1-en-3", file: "kg1-en.js", unit: "Me and my world", title: "Let's play!" },
-    { id: "kg1-en-4", file: "kg1-en.js", unit: "Me and my world", title: "Food I like" },
-    { id: "kg1-en-5", file: "kg1-en.js", unit: "Me and my world", title: "Animals on the farm" },
-    { id: "kg1-en-6", file: "kg1-en.js", unit: "Me and my world", title: "My body and my family" },
-    { id: "kg1-en-7", file: "kg1-en-l.js", unit: "Letters", title: "Letters A, C, D, E, H, I, K" },
-    { id: "kg1-en-8", file: "kg1-en-l.js", unit: "Letters", title: "Letters L, M, N, P, R, S, T, U" }
+    // ترتيب كتاب الوزارة KG1 English ترم أول: 4 وحدات + Review (فهرس الكتاب ص 3–4)
+    { id: "kg1-en-1", file: "kg1-en.js", unit: "Unit 1: Meet and Greet!", title: "Hello! Greetings and feelings" },
+    { id: "kg1-en-2", file: "kg1-en.js", unit: "Unit 2: I Can Find it at School!", title: "My classroom" },
+    { id: "kg1-en-9", file: "kg1-en-b.js", unit: "Unit 3: My Body, My Care!", title: "My Body, My Care!" },
+    { id: "kg1-en-10", file: "kg1-en-b.js", unit: "Unit 4: My Family Picnic!", title: "My Family Picnic!" },
+    { id: "kg1-en-4", file: "kg1-en.js", unit: "Unit 4: My Family Picnic!", title: "Food I like" },
+    { id: "kg1-en-11", file: "kg1-en-b.js", unit: "Colours: red, blue, yellow, green, orange", title: "Colours: red, blue, yellow, green, orange" },
+    { id: "kg1-en-12", file: "kg1-en-b.js", unit: "Review units 1–4", title: "Review units 1–4" },
+    { id: "kg1-en-7", file: "kg1-en-l.js", unit: "Letters (Tt – Mm)", title: "Letters A, C, D, E, H, I, K" },
+    { id: "kg1-en-8", file: "kg1-en-l.js", unit: "Letters (Tt – Mm)", title: "Letters L, M, N, P, R, S, T, U" },
+    // إثراء: دروس قائمة مش في كتاب KG1 الترم الأول — اتنقلت هنا زي ما هي، ما اتحذفتش
+    { id: "kg1-en-3", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Let's play!" },
+    { id: "kg1-en-5", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Animals on the farm" },
+    { id: "kg1-en-6", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "My body and my family" }
   ],
   "kg1/religion": [
     { id: "kg1-rel-1", file: "kg1-rel.js", unit: "العقيدة", title: "الله خالقنا" },
