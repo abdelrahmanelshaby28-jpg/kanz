@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222bk";
+window.BUILD = "20261222bl";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1661,27 +1661,25 @@ LESSONS["p4/religion"] = [
 // ===================== الصف الرابع الابتدائي (الفصل الدراسي الأول) =====================
 // ملف واحد لكل وحدة يسجّل كل دروسها. الملفات المكتوبة فقط تُضاف إلى P4_READY، والباقي يظهر «قريبًا».
 (() => {
-  const P4_READY = new Set(["p4-math-u1.js", "p4-math-u2.js", "p4-math-u3.js", "p4-math-u4.js", "p4-math-u5.js", "p4-math-u6.js", "p4-math-u7.js", "p4-math-u8.js", "p4-sci-ch1.js", "p4-sci-ch2.js", "p4-sci-ch3.js", "p4-sci-ch4.js", "p4-sci-ch5.js", "p4-sci-ch6.js", "p4-sci-ch7.js", "p4-sci-ch8.js", "p4-soc-u1.js", "p4-soc-u2.js", "p4-soc-u3.js", "p4-ar-u1.js", "p4-ar-u2.js", "p4-ar-u3.js", "p4-en-u1.js", "p4-en-u2.js", "p4-en-u3.js", "p4-en-u4.js", "p4-en-u5.js", "p4-en-u6.js", "p4-mathar-u1.js", "p4-mathar-u2.js", "p4-mathar-u3.js", "p4-mathar-u4.js", "p4-mathar-u5.js", "p4-mathar-u6.js", "p4-mathar-u7.js", "p4-mathar-u8.js"]);
+  const P4_READY = new Set(["p4-math-u1.js", "p4-math-u2.js", "p4-math-u3.js", "p4-math-u4.js", "p4-math-u5.js", "p4-math-u6.js", "p4-math-u7.js", "p4-math-u8.js", "p4-sci-ch1.js", "p4-sci-ch2.js", "p4-sci-ch3.js", "p4-sci-ch4.js", "p4-sci-ch5.js", "p4-sci-ch6.js", "p4-sci-ch7.js", "p4-sci-ch8.js", "p4-soc-u1.js", "p4-soc-u2.js", "p4-soc-u3.js", "p4-ar-u1.js", "p4-ar-u2.js", "p4-ar-u3.js", "p4-en-u1.js", "p4-en-u2.js", "p4-en-u3.js", "p4-en-u4.js", "p4-en-u5.js", "p4-en-u6.js", "p4-mathar-u1.js", "p4-mathar-u2.js", "p4-mathar-u3.js", "p4-mathar-u4.js", "p4-mathar-u5.js", "p4-mathar-u6.js", "p4-mathar-u7.js", "p4-mathar-u8.js", "p4-mathen-u1.js", "p4-mathen-u2.js", "p4-mathen-u3.js", "p4-mathen-u4.js", "p4-mathen-u5.js", "p4-mathen-u6.js", "p4-mathen-u7.js", "p4-mathen-u8.js"]);
   // add("p4/math", "p4-math", "p4-math-u1.js", "الوحدة 1: ...", ["درس", ...]) → ids p4-math-1-1, p4-math-1-2 ...
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign(
       { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, P4_READY.has(file) ? { file } : {})));
   };
-  const MATH = [
-    ["القيمة المكانية والأعداد الكبيرة", "Place value and large numbers", [["القيمة المكانية حتى عشرات الملايين", "Place value to ten millions"], ["صور كتابة العدد", "Forms of writing numbers"], ["مقارنة الأعداد وترتيبها", "Comparing and ordering numbers"], ["تقريب الأعداد", "Rounding numbers"]]],
-    ["الجمع والطرح", "Addition and subtraction", [["خواص الجمع", "Properties of addition"], ["جمع الأعداد الكبيرة والتقدير", "Adding large numbers and estimating"], ["طرح الأعداد الكبيرة", "Subtracting large numbers"], ["إيجاد العدد المجهول", "Finding the unknown number"], ["مسائل متعددة الخطوات", "Multi-step word problems"]]],
-    ["القياس", "Measurement", [["وحدات الطول", "Units of length"], ["الكتلة والسعة", "Mass and capacity"], ["وحدات الزمن", "Units of time"], ["الزمن المنقضي", "Elapsed time"], ["مسائل القياس", "Measurement word problems"]]],
-    ["المحيط والمساحة", "Perimeter and area", [["المحيط", "Perimeter"], ["المساحة", "Area"], ["مسائل المحيط والمساحة", "Perimeter and area problems"]]],
-    ["الضرب: المقارنة والخواص", "Multiplication: comparison and properties", [["المقارنة الضربية", "Multiplicative comparison"], ["الضرب في 10 و100 و1000", "Multiplying by 10, 100 and 1,000"], ["خواص الضرب", "Properties of multiplication"]]],
-    ["العوامل والمضاعفات", "Factors and multiples", [["العوامل", "Factors"], ["الأعداد الأولية وغير الأولية", "Prime and composite numbers"], ["المضاعفات", "Multiples"], ["الأنماط العددية", "Number patterns"], ["العوامل والمضاعفات المشتركة", "Common factors and multiples"]]],
-    ["الضرب والقسمة", "Multiplication and division", [["الضرب في عدد من رقم واحد", "Multiplying by a 1-digit number"], ["ضرب عدد من رقمين في عدد من رقمين", "Multiplying 2-digit by 2-digit numbers"], ["القسمة وباقي القسمة", "Division and remainders"], ["القسمة على عدد من رقم واحد", "Dividing by a 1-digit number"], ["مسائل الضرب والقسمة", "Multiplication and division word problems"]]],
-    ["ترتيب العمليات", "Order of operations", [["ترتيب العمليات الحسابية", "Order of operations"]]]
+  // p4/math_en — Mathematics (English) from the Ministry book: 50 lessons in 8 units
+  const MATH_EN = [
+    ["Unit 1: Place Value", ["Big Numbers", "Changing Place Values", "Many Forms to Write Numbers", "Composing and Decomposing", "Comparing Big Numbers", "Comparing Numbers in Multiple Forms", "Descending and Ascending Numbers", "Rounding Rules"]],
+    ["Unit 2: Addition and Subtraction Strategies", ["Properties of Addition", "Addition with Regrouping", "Subtraction with Regrouping", "Bar Models, Variables, and Story Problems", "Solving Multistep Story Problems with Addition and Subtraction"]],
+    ["Unit 3: Concepts of Measurement", ["Measuring length", "Measuring Mass", "Units of Capacity", "Units of Measuring Time", "Elapsed Time", "Applications of measurement 1", "Applications of measurement 2"]],
+    ["Unit 4: Area and Perimeter", ["Finding perimeter", "Finding area", "Unknown Dimensions", "Complex Shapes"]],
+    ["Unit 5: Multiplication as a Relationship", ["Multiplicative Comparison", "Creating Multiplicative Comparison Equations", "Solving Multiplicative Comparison Equations", "Commutative Property of Multiplication", "Identity Property and the Zero Property", "Associative Property of Multiplication", "Applying Patterns in Multiplication"]],
+    ["Unit 6: Factors and Multiples", ["Identifying Factors of Whole Numbers", "Prime and Composite Numbers", "Greatest Common Factor G.C.F", "Identifying Multiples of Whole Numbers", "Common Multiples", "Relationships between Factors and Multiples"]],
+    ["Unit 7: Multiplication and Division: Computation and Relationships", ["The Area Model Strategy", "The Distributive Property", "The Partial Products Algorithm", "multiply by a one-digit number", "multiply a two-digit number by a multiple of 10", "Exploring Remainders", "Patterns in Division", "The Area Model and Division", "The Partial Quotients Algorithm", "The Standard Division Algorithm", "Division and Multiplication"]],
+    ["Unit 8: Order of Operations", ["Order of Operations", "The Order of Operations and Story Problems"]]
   ];
-  MATH.forEach(([ua, ue, ls], k) => {
-    const f = `p4-math-u${k + 1}.js`;
-    add("p4/math_en", "p4-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
-  });
+  MATH_EN.forEach(([unit, titles], k) => add("p4/math_en", "p4-me", `p4-mathen-u${k + 1}.js`, k + 1, unit, titles));
   // p4/math — الرياضيات (عربي) من كتاب الوزارة: 50 درسًا في 8 وحدات
   const MATH_AR = [
     ["الوحدة 1: القيمة المكانية", ["الأعداد الكبيرة", "تغيير القِيم المكانية", "صيغ متنوعة لكتابة الأعداد", "تكوين الأعداد وتحليلها", "مقارنة الأعداد الكبيرة", "مقارنة الأعداد في صيغ مختلفة", "ترتيب الأعداد تنازليًا وتصاعديًا", "قواعد التقريب"]],
