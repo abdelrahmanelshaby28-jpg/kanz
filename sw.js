@@ -17,6 +17,7 @@ const FILES = [
  "content/lessons/kg1-ar-u4.js",
  "content/lessons/kg1-ar.js",
  "content/lessons/kg1-dis-u1.js",
+ "content/lessons/kg1-dis-u2.js",
  "content/lessons/kg1-en-b.js",
  "content/lessons/kg1-en-l.js",
  "content/lessons/kg1-en-t1x.js",
