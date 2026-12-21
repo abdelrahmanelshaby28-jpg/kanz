@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222y";
+window.BUILD = "20261222z";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -357,7 +357,6 @@ const LESSONS = {
     { id: "kg1-en-2", file: "kg1-en.js", unit: "Unit 2: I Can Find it at School!", title: "My classroom" },
     { id: "kg1-en-9", file: "kg1-en-b.js", unit: "Unit 3: My Body, My Care!", title: "My Body, My Care!" },
     { id: "kg1-en-10", file: "kg1-en-b.js", unit: "Unit 4: My Family Picnic!", title: "My Family Picnic!" },
-    { id: "kg1-en-4", file: "kg1-en.js", unit: "Extra practice (not in the book)", title: "Food words — extra practice" },
     { id: "kg1-en-11", file: "kg1-en-b.js", unit: "Colours: red, blue, yellow, green, orange", title: "Colours: red, blue, yellow, green, orange" },
     { id: "kg1-en-12", file: "kg1-en-b.js", unit: "Review units 1–4", title: "Review units 1–4" },
     { id: "kg1-en-7", file: "kg1-en-l.js", unit: "Letters and phonics", title: "Letters A, C, D, E, H, I, K" },
@@ -378,7 +377,8 @@ const LESSONS = {
     // إثراء: دروس قائمة مش في كتاب KG1 الترم الأول — اتنقلت هنا زي ما هي، ما اتحذفتش
     { id: "kg1-en-3", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Let's play!" },
     { id: "kg1-en-5", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "Animals on the farm" },
-    { id: "kg1-en-6", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "My body and my family" }
+    { id: "kg1-en-6", file: "kg1-en.js", unit: "Enrichment (not in the book)", title: "My body and my family" },
+    { id: "kg1-en-4", file: "kg1-en.js", unit: "Extra practice (not in the book)", title: "Food words — extra practice" }
   ],
   "kg1/discovery": [
     // كتاب اكتشف KG1، الترم الأول: المحور الأول ص 2–16، المحور الثاني ص 17–32
