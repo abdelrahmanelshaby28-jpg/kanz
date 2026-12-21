@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261221t";
+window.BUILD = "20261221u";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1159,7 +1159,7 @@ LESSONS["p4/religion"] = [
   [["التفاعلات الكيميائية وأثرها على البيئة", "Chemical Reactions and the Environment", [["أنواع التفاعلات الكيميائية", "Types of chemical reactions"], ["تفاعلات الاحتراق والتلوث البيئي", "Combustion reactions and pollution"], ["التدخين وأضراره", "Smoking and its hazards"]]],
    ["الكهربية", "Electricity", [["التيار الكهربي", "The electric current"], ["المقاومة الكهربية وقانون أوم", "Electrical resistance and Ohm's law"], ["القوى الكهربية والمغناطيسية", "Electric and magnetic forces"]]],
    ["تنوع الصفات في الكائنات الحية", "Variation of Traits in Living Organisms", [["الوراثة وتنوع الصفات", "Heredity and variation of traits"], ["الانتخاب الطبيعي والانتخاب الصناعي", "Natural and artificial selection"]]],
-   ["تأريخ كوكب الأرض", "Dating Planet Earth", [["السجل الحفري والزمن الجيولوجي", "The fossil record and geological time"]]]
+   ["تاريخ كوكب الأرض", "Dating Planet Earth", [["السجل الحفري", "The fossil record"], ["الأزمنة الجيولوجية", "Geological time"]]]
   ].forEach(([ua, ue, ls], k) => {
     const f = `m3-sci-u${k + 1}.js`;
     add("m3/science", "m3-sci", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
@@ -1178,7 +1178,8 @@ LESSONS["p4/religion"] = [
       L("m3-sci-2-3", "m3-sci-u2.js", "الوحدة 2: الكهربية", "القوى الكهربية والمغناطيسية"),
       L("m3-sci-3-1", "m3-sci-u3.js", "الوحدة 3: تنوع الصفات في الكائنات الحية", "الوراثة وتنوع الصفات"),
       L("m3-sci-3-2", "m3-sci-u3.js", "الوحدة 3: تنوع الصفات في الكائنات الحية", "الانتخاب الطبيعي والانتخاب الصناعي"),
-      L("m3-sci-4-1", "m3-sci-u4.js", "الوحدة 4: تأريخ كوكب الأرض", "السجل الحفري والزمن الجيولوجي")
+      L("m3-sci-4-1", "m3-sci-u4.js", "الوحدة 4: تاريخ كوكب الأرض", "السجل الحفري"),
+      L("m3-sci-4-2", "m3-sci-u4.js", "الوحدة 4: تاريخ كوكب الأرض", "الأزمنة الجيولوجية")
     ];
   })();
   // Science (لغات) ثالثة إعدادي: إضافة درس Electric circuits
@@ -1194,7 +1195,8 @@ LESSONS["p4/religion"] = [
       L("m3-scie-2-3", "m3-sci-u2.js", "Unit 2: Electricity", "Electric and magnetic forces"),
       L("m3-scie-3-1", "m3-sci-u3.js", "Unit 3: Variation of Traits in Living Organisms", "Heredity and variation of traits"),
       L("m3-scie-3-2", "m3-sci-u3.js", "Unit 3: Variation of Traits in Living Organisms", "Natural and artificial selection"),
-      L("m3-scie-4-1", "m3-sci-u4.js", "Unit 4: Dating Planet Earth", "The fossil record and geological time")
+      L("m3-scie-4-1", "m3-sci-u4.js", "Unit 4: Dating Planet Earth", "The fossil record"),
+      L("m3-scie-4-2", "m3-sci-u4.js", "Unit 4: Dating Planet Earth", "Geological time")
     ];
   })();
   [["قيم تحمي شبابنا", ["الاستماع: آداب التعامل مع الوالدين", "القراءة: أغلى من الذهب", "القواعد: اسم الفاعل", "الكتابة: النص الإقناعي", "القراءة: الصداقة", "القواعد: اسم المفعول", "النص الشعري: تحية للشباب"]],
