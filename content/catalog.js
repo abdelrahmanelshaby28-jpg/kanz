@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ce";
+window.BUILD = "20261222cf";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1592,16 +1592,55 @@ LESSONS["p5/religion"] = [
     titles.forEach((t, i) => LESSONS[key].push(Object.assign(
       { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, P5_READY.has(file) ? { file } : {})));
   };
-  [["الكسور العشرية: الجمع والطرح", "Decimals: adding and subtracting", [["القيمة المكانية حتى الأجزاء من ألف", "Place value to thousandths"], ["صور كتابة الكسر العشري", "Forms of decimals"], ["مقارنة الكسور العشرية وترتيبها", "Comparing and ordering decimals"], ["تقريب الكسور العشرية", "Rounding decimals"], ["جمع الكسور العشرية والتقدير", "Adding decimals and estimating"], ["طرح الكسور العشرية والتقدير", "Subtracting decimals and estimating"], ["مسائل الجمع والطرح", "Word problems"]]],
-   ["الجبر ونظرية الأعداد", "Algebra and number theory", [["المتغيرات والمعادلات", "Variables and equations"], ["حل معادلات الجمع والطرح", "Solving addition and subtraction equations"], ["التحليل إلى العوامل الأولية", "Prime factorization"], ["العامل المشترك الأكبر والمضاعف المشترك الأصغر", "GCF and LCM"]]],
-   ["ضرب الأعداد الصحيحة", "Multiplying whole numbers", [["الضرب باستخدام نموذج المساحة", "Multiplying with the area model"], ["ضرب أعداد متعددة الأرقام", "Multiplying multi-digit numbers"]]],
-   ["القسمة على عدد من رقمين", "Dividing by 2-digit numbers", [["القسمة على عدد من رقمين", "Dividing by a 2-digit number"], ["التقدير والتحقق في القسمة", "Estimating and checking division"]]],
-   ["ضرب وقسمة الكسور العشرية", "Multiplying and dividing decimals", [["الضرب في 10 و100 و0.1 و0.01", "Multiplying by 10, 100, 0.1 and 0.01"], ["ضرب كسر عشري في عدد صحيح", "Multiplying a decimal by a whole number"], ["ضرب كسرين عشريين", "Multiplying two decimals"], ["تحويل وحدات القياس المترية", "Converting metric units"], ["القسمة على 10 و100 و0.1", "Dividing by 10, 100 and 0.1"], ["قسمة كسر عشري على عدد صحيح", "Dividing a decimal by a whole number"]]],
-   ["ترتيب العمليات", "Order of operations", [["ترتيب العمليات مع الكسور العشرية", "Order of operations with decimals"]]]
-  ].forEach(([ua, ue, ls], k) => {
-    const f = `p5-math-u${k + 1}.js`;
-    add("p5/math_en", "p5-me", f, k + 1, `Unit ${k + 1}: ${ue}`, ls.map(l => l[1]));
-  });
+    // p5/math_en — Mathematics (English) — Grade 5 — 46 lessons from the Ministry of Education book, in book order
+  LESSONS["p5/math_en"] = [
+    { id: "p5-me-1-1", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Decimals to the Thousandths Place" },
+    { id: "p5-me-1-8", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Place Value Shuffle" },
+    { id: "p5-me-1-2", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Composing and Decomposing Decimals" },
+    { id: "p5-me-1-3", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Comparing Decimals" },
+    { id: "p5-me-1-4", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Rounding Decimals" },
+    { id: "p5-me-1-5", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Estimating Decimal Sums" },
+    { id: "p5-me-1-9", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Modeling Decimal Addition" },
+    { id: "p5-me-1-10", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Modeling Decimals Subtraction" },
+    { id: "p5-me-1-6", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Estimating Decimal Differences" },
+    { id: "p5-me-1-11", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Subtracting to the Thousandths Place" },
+    { id: "p5-me-1-7", file: "p5-math-u1.js", unit: "Unit 1: Decimal Place Value and Computation", title: "Decimal Story Problems" },
+    { id: "p5-me-2-1", file: "p5-math-u2.js", unit: "Unit 2: Number Relationships", title: "Expressions, Equations, and Variables" },
+    { id: "p5-me-2-2", file: "p5-math-u2.js", unit: "Unit 2: Number Relationships", title: "Variables in Equations" },
+    { id: "p5-me-2-5", file: "p5-math-u2.js", unit: "Unit 2: Number Relationships", title: "Telling Stories with Numbers" },
+    { id: "p5-me-2-3", file: "p5-math-u2.js", unit: "Unit 2: Number Relationships", title: "Prime Factorization" },
+    { id: "p5-me-2-4", file: "p5-math-u2.js", unit: "Unit 2: Number Relationships", title: "Greatest Common Factors (G.C.F)" },
+    { id: "p5-me-2-6", file: "p5-math-u2.js", unit: "Unit 2: Number Relationships", title: "Identifying Multiples" },
+    { id: "p5-me-2-7", file: "p5-math-u2.js", unit: "Unit 2: Number Relationships", title: "Least Common Multiple (L.C.M)" },
+    { id: "p5-me-2-8", file: "p5-math-u2.js", unit: "Unit 2: Number Relationships", title: "Factors or Multiples?" },
+    { id: "p5-me-3-1", file: "p5-math-u3.js", unit: "Unit 3: Multiplication with Whole Numbers", title: "Using the Area Model to Multiply" },
+    { id: "p5-me-3-3", file: "p5-math-u3.js", unit: "Unit 3: Multiplication with Whole Numbers", title: "The Distributive Property of Multiplication" },
+    { id: "p5-me-3-4", file: "p5-math-u3.js", unit: "Unit 3: Multiplication with Whole Numbers", title: "Multiplying by a 2-digit number using the algorithm" },
+    { id: "p5-me-3-2", file: "p5-math-u3.js", unit: "Unit 3: Multiplication with Whole Numbers", title: "Multiplying Multi-Digit Numbers" },
+    { id: "p5-me-3-5", file: "p5-math-u3.js", unit: "Unit 3: Multiplication with Whole Numbers", title: "Multiplication Problems in the Real World" },
+    { id: "p5-me-4-3", file: "p5-math-u4.js", unit: "Unit 4: Division with Whole Numbers", title: "Dividing Using Area Model" },
+    { id: "p5-me-4-2", file: "p5-math-u4.js", unit: "Unit 4: Division with Whole Numbers", title: "Estimating Quotients" },
+    { id: "p5-me-4-1", file: "p5-math-u4.js", unit: "Unit 4: Division with Whole Numbers", title: "Using the division algorithm" },
+    { id: "p5-me-4-4", file: "p5-math-u4.js", unit: "Unit 4: Division with Whole Numbers", title: "The relation between division and multiplication" },
+    { id: "p5-me-4-5", file: "p5-math-u4.js", unit: "Unit 4: Division with Whole Numbers", title: "Multistep Story Problems" },
+    { id: "p5-me-5-1", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Multiplying by Powers of Ten" },
+    { id: "p5-me-5-2", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Multiplying Decimals by Whole Numbers" },
+    { id: "p5-me-5-3", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Multiplying Tenths by Tenths" },
+    { id: "p5-me-5-7", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Multiply decimals using the area model" },
+    { id: "p5-me-5-8", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Multiplying Decimals through the Hundredths Place" },
+    { id: "p5-me-5-9", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Multiplying Decimals through the Thousandths Place" },
+    { id: "p5-me-5-4", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Decimals and the Metric System" },
+    { id: "p5-me-5-10", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Measurement, Decimals, and Powers of Ten" },
+    { id: "p5-me-5-11", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Solving Multistep Story Problems" },
+    { id: "p5-me-5-5", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Dividing by Powers of Ten" },
+    { id: "p5-me-5-12", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Patterns and Relationships in Powers of Ten" },
+    { id: "p5-me-5-6", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Dividing Decimals by Whole Numbers" },
+    { id: "p5-me-5-13", file: "p5-math-u5.js", unit: "Unit 5: Multiplication and Division with Decimals", title: "Dividing Decimals by Decimals" },
+    { id: "p5-me-6-1", file: "p5-math-u6.js", unit: "Unit 6: Numerical Expressions and Patterns", title: "Ordering of Mathematical Operations" },
+    { id: "p5-me-6-2", file: "p5-math-u6.js", unit: "Unit 6: Numerical Expressions and Patterns", title: "Numerical Expressions with Parentheses" },
+    { id: "p5-me-6-3", file: "p5-math-u6.js", unit: "Unit 6: Numerical Expressions and Patterns", title: "Writing Expressions to Represent Scenarios" },
+    { id: "p5-me-6-4", file: "p5-math-u6.js", unit: "Unit 6: Numerical Expressions and Patterns", title: "Identifying Numerical Patterns" },
+  ];
   // p5/math — الرياضيات (عربي) — الصف الخامس — 46 درسًا من كتاب الوزارة بالترتيب
   LESSONS["p5/math"] = [
     { id: "p5-math-1-1", file: "p5-mathar-u1.js", unit: "الوحدة 1: القيمة المكانية للأعداد العشرية وحسابها", title: "الكسور العشرية حتى جزء من الألف" },
