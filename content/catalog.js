@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ck";
+window.BUILD = "20261222cl";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1879,21 +1879,22 @@ LESSONS["p4/religion"] = [
   (() => {
     const L = (id, file, unit, title) => ({ id, file, unit, title });
     LESSONS["m3/math_en"] = [
-      L("m3-me-1-1", "m3-math-u1.js", "Unit 1: Powers", "Power of powers and the laws of exponents"),
-      L("m3-me-1-2", "m3-math-u1b.js", "Unit 1: Powers", "Exponential equations"),
-      L("m3-me-2-1", "m3-math-u2.js", "Unit 2: Functions", "Quadratic functions"),
-      L("m3-me-2-2", "m3-math-u2.js", "Unit 2: Functions", "Set of Real Zeros of Polynomial Functions"),
-      L("m3-me-2-3", "m3-math-u2.js", "Unit 2: Functions", "Rational algebraic functions"),
-      L("m3-me-2-4", "m3-math-u2.js", "Unit 2: Functions", "Common domain and equivalent rational algebraic functions"),
-      L("m3-me-2-5", "m3-math-u2.js", "Unit 2: Functions", "Operations on rational algebraic fractions"),
-      L("m3-me-3-1", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Similarity of polygons"),
-      L("m3-me-3-2", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Similarity of triangles"),
-      L("m3-me-3-3", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Dilation"),
-      L("m3-me-3-4", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Trigonometric ratios of an acute angle"),
-      L("m3-me-3-5", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Trigonometric ratios of some special angles"),
-      L("m3-me-3-6", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "The relation between the slopes of two parallel and perpendicular straight lines"),
-      L("m3-me-3-7", "m3-math-u3.js", "Unit 3: Geometry and Trigonometry", "Equation of the straight line"),
-      L("m3-me-4-1", "m3-math-u4.js", "Unit 4: Statistics", "Measures of dispersion")
+      L("m3-me-1-1", "m3-math-u1.js", "Unit 1: Numbers and Operations on Them", "1-1 Powers of Powers"),
+      L("m3-me-1-2", "m3-math-u1b.js", "Unit 1: Numbers and Operations on Them", "1-2 Exponential Equations"),
+      L("m3-me-2-1", "m3-math-u2.js", "Unit 2: Algebra", "2-1 Quadratic Function"),
+      L("m3-me-2-2", "m3-math-u2.js", "Unit 2: Algebra", "2-2 Set of Real Zeros of Polynomial Functions"),
+      L("m3-me-2-3", "m3-math-u2.js", "Unit 2: Algebra", "2-3 Rational Algebraic Functions"),
+      L("m3-me-2-4", "m3-math-u2.js", "Unit 2: Algebra", "2-4 Common Domain and Equivalent Rational Algebraic Functions"),
+      L("m3-me-2-5", "m3-math-u2.js", "Unit 2: Algebra", "2-5 Operations on Rational Algebraic Fractions"),
+      L("m3-me-3-1", "m3-math-u3.js", "Unit 3: Geometry", "3-1 Similarity of Polygons"),
+      L("m3-me-3-2", "m3-math-u3.js", "Unit 3: Geometry", "3-2 Similarity of Triangles"),
+      L("m3-me-3-3", "m3-math-u3.js", "Unit 3: Geometry", "3-3 Dilation"),
+      L("m3-me-3-4", "m3-math-u3.js", "Unit 3: Geometry", "3-4 Trigonometric Ratios of an Acute Angle"),
+      L("m3-me-3-5", "m3-math-u3.js", "Unit 3: Geometry", "3-5 Trigonometric Ratios of Some Special Angles"),
+      L("m3-me-3-6", "m3-math-u3.js", "Unit 3: Geometry", "3-6 The Relation between the Slopes of two Parallel and Perpendicular Straight Lines"),
+      L("m3-me-3-7", "m3-math-u3.js", "Unit 3: Geometry", "3-7 Equation of the Straight Line"),
+      L("m3-me-4-1", "m3-math-u4.js", "Unit 4: Statistics", "4-1 Measures of Dispersion")
+    
     ];
   })();
   [["التفاعلات الكيميائية وأثرها على البيئة", "Chemical Reactions and the Environment", [["أنواع التفاعلات الكيميائية", "Types of chemical reactions"], ["تفاعلات الاحتراق والتلوث البيئي", "Combustion reactions and pollution"], ["التدخين وأضراره", "Smoking and its hazards"]]],
