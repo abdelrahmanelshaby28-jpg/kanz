@@ -59,21 +59,6 @@
   const MATH = /[A-Za-z0-9\u0660-\u0669\u00B2\u00B3\u00B9\u02B0-\u02FF\u1D00-\u1DBF\u2070-\u209F\u0370-\u03FF\u2190-\u21FF+\-−–×÷*/^=<>≤≥().,:%|°′\[\]{}!?'" ]+/g;
   const HAS_MATH = /[A-Za-z0-9\u00B2\u00B3\u00B9\u2070-\u207F\u2090-\u209C\u1D00-\u1DBF\u0370-\u03FF]/;
   const count = (s, c) => s.split(c).length - 1;
-  // حروف عربية (بدون أرقام هندية U+0660-0669 ولا علامات ترقيم): تعبير فيه حرف عربي لا يُقلب
-  const AR_LETTER = /[\u0621-\u064A\u066E-\u06D3\u06FA-\u06FF]/;
-  // في كروم هذا، الأرقام الهندية (٣ ٥) تبقى من اليمين لليسار داخل dir=ltr + isolate،
-  // فينقلب التعبير ويصير ٣ < ٥ معروضًا ٥ < ٣. bidi-override يفرض الترتيب الصحيح
-  // لأي تعبير بلا حروف عربية فيه علامة مقارنة أو أرقام هندية.
-  function fixBidi(root) {
-    if (!root) return;
-    root.querySelectorAll('[dir="ltr"]').forEach(el => {
-      if (el.closest("svg")) return;
-      const t = el.textContent || "";
-      if (AR_LETTER.test(t)) return;
-      if (!/[<>\u2264\u2265\u2260]/.test(t) && !/[\u0660-\u0669\u06F0-\u06F9]/.test(t)) return;
-      el.style.unicodeBidi = "bidi-override";
-    });
-  }
   function terms(d) {
     const list = Array.isArray(d && d.terms) ? d.terms : [];
     return list.map(t => {
@@ -111,7 +96,6 @@
         if (start > last) frag.append(t.slice(last, start));
         const b = document.createElement("bdi");
         b.dir = "ltr";
-        b.style.unicodeBidi = AR_LETTER.test(s) ? "isolate" : "bidi-override";
         b.textContent = s;
         frag.append(b);
         last = start + s.length;
@@ -300,7 +284,6 @@
       </div>
       </div>`;
     if (d.lang !== "en") fixMath(app);
-    fixBidi(app);
   }
 
   async function quizView(lid, lvl) {
@@ -332,7 +315,6 @@
           <div id="fb"></div>
         </div>`;
       if (d.lang !== "en") fixMath(app);
-      fixBidi(app);
       const btns = [...app.querySelectorAll(".opt")];
       btns.forEach(b => b.onclick = () => {
         const pick = opts[+b.dataset.k];
@@ -345,7 +327,6 @@
           </div>
           <button class="btn" id="next">${last ? L(d).result : L(d).next}</button>`;
         if (d.lang !== "en") fixMath(document.getElementById("fb"));
-        fixBidi(document.getElementById("fb"));
         const nx = document.getElementById("next");
         nx.onclick = () => { i++; last ? finish() : ask(); };
         nx.focus();
