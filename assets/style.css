@@ -105,6 +105,10 @@ h2.unit { font-size: 21px; margin: 28px 0 12px; color: var(--primary-dark); }
 .block th, .block td { border: 2px solid var(--line); padding: 8px 10px; text-align: start; }
 .block th { background: #f6f0ff; }
 .table-wrap { overflow-x: auto; }
+/* التعبيرات الرياضية داخل الشرح العربي: معزولة دائمًا LTR */
+span.m { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+/* سطر مرجع الصفحة في نهاية كل قسم شرح */
+.block p.pg { color: #6b6b6b; font-size: 14px; margin: 8px 0 0; }
 .diagram { max-width: 520px; margin: 14px auto; text-align: center; }
 .diagram svg { width: 100%; height: auto; display: block; }
 .diagram text { fill: var(--ink); }
