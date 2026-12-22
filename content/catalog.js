@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222br";
+window.BUILD = "20261222bs";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -794,6 +794,7 @@ const LESSONS = {
   const P1_READY = new Set(["p1-math-ar.js", "p1-math-en.js", "p1-ar.js", "p1-en.js", "p1-rel.js"]);
   // add1(key, id, file, unit, title) — كل درس يحدد ملفه
   const add1 = (key, id, file, unit, title) => { LESSONS[key] = LESSONS[key] || []; LESSONS[key].push(Object.assign({ id, unit, title }, P1_READY.has(file) ? { file } : {})); };
+  // p1/math — الرياضيات (عربي) — الصف الأول — 40 درسًا من كتاب الوزارة بالترتيب
   LESSONS["p1/math"] = [
     { id: "p1-math-1-1", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "كم العدد؟" },
     { id: "p1-math-1-2", file: "p1-math-ar.js", unit: "الفصل ١: الأعداد حتى ١٠", title: "الأعداد من ١ إلى ٥" },
