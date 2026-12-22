@@ -65,7 +65,13 @@
       if (Array.isArray(t)) return [t[0] == null ? "" : t[0], t[1] == null ? "" : t[1]];
       if (t && typeof t === "object") return [t.t || t.w || t.word || t.term || "", t.d || t.m || t.def || t.definition || ""];
       return [t == null ? "" : String(t), ""];
-    }).filter(pair => pair[0] || pair[1]);
+    }).filter(pair => pair[0] || pair[1]).map(([w, m]) => {
+      // رمز مقارنة وحده (>, <, ≥ …) داخل بطاقة كلمة مهمة ينقلب في السياق العربي،
+      // فيُعزل داخل bdi ltr حتى يظهر كما هو مع اسمه.
+      const bare = w && !/<(span|bdi)/i.test(w) && !/[\u0621-\u064A\u066E-\u06D3\u06FA-\u06FF]/.test(w) &&
+        !/\s/.test(w) && /[<>=≠≤≥±]/.test(w);
+      return [bare ? `<bdi dir="ltr">${w}</bdi>` : w, m];
+    });
   }
 
   function fixMath(root) {
