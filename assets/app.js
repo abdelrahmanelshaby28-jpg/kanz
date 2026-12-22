@@ -276,7 +276,7 @@
           return `
           <a class="card level" href="#/l/${lid}/q/${i}">
             <div class="n">${L(d).level(i + 1)}</div>
-            <h3>${lv.name}</h3>
+            ${lv.name ? `<h3>${lv.name}</h3>` : ""}
             ${stars(b == null ? 0 : starCount(b, lv.questions.length))}
             <div><small>${b == null ? L(d).notStarted : L(d).best(b, lv.questions.length)}</small></div>
           </a>`;
@@ -307,7 +307,7 @@
         : shuffle(q.o.map((t, k) => ({ t, ok: k === 0 })));
       app.innerHTML = `
         <div class="quiz" ${dirAttr(d)}>
-          ${crumbs([[title, "#/l/" + lid], [`${L(d).level(lvl + 1)}: ${level.name}`]])}
+          ${crumbs([[title, "#/l/" + lid], [level.name ? `${L(d).level(lvl + 1)}: ${level.name}` : L(d).level(lvl + 1)]])}
           <div class="row" style="justify-content:space-between"><b>${L(d).qOf(i + 1, qs.length)}</b><b>✅ ${score}</b></div>
           <div class="bar"><i style="width:${(i / qs.length) * 100}%"></i></div>
           <p class="qtext">${q.q}</p>
