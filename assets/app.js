@@ -233,10 +233,12 @@
     if (!f) return notFound();
     let d;
     try { d = await loadLesson(f.l); } catch { return notFound(); }
+    // اسم الدرس من الفهرس (مطابق للكتاب)؛ عنوان الملف احتياطي فقط
+    const title = (f.l && f.l.title) || d.title;
     app.innerHTML = `
-      ${crumbs([["الرئيسية", "#/"], [f.g.name, "#/g/" + f.g.id], [f.s.name, `#/g/${f.g.id}/${f.s.id}`], [d.title]])}
+      ${crumbs([["الرئيسية", "#/"], [f.g.name, "#/g/" + f.g.id], [f.s.name, `#/g/${f.g.id}/${f.s.id}`], [title]])}
       <div ${dirAttr(d)}>
-      <h1 class="page-title">${d.title}</h1>
+      <h1 class="page-title">${title}</h1>
       <p class="lead">${d.intro}</p>
       ${d.sections.map(s => `<article class="block"><h2><span>${s.icon}</span>${s.h}</h2>${s.html}</article>`).join("")}
       <article class="block">
@@ -268,6 +270,7 @@
     try { d = await loadLesson(f.l); } catch { return notFound(); }
     const level = d.levels[lvl];
     if (!level) return notFound();
+    const title = (f.l && f.l.title) || d.title;
     const qs = level.questions;
     let i = 0, score = 0;
 
@@ -281,7 +284,7 @@
         : shuffle(q.o.map((t, k) => ({ t, ok: k === 0 })));
       app.innerHTML = `
         <div class="quiz" ${dirAttr(d)}>
-          ${crumbs([[d.title, "#/l/" + lid], [`${L(d).level(lvl + 1)}: ${level.name}`]])}
+          ${crumbs([[title, "#/l/" + lid], [`${L(d).level(lvl + 1)}: ${level.name}`]])}
           <div class="row" style="justify-content:space-between"><b>${L(d).qOf(i + 1, qs.length)}</b><b>✅ ${score}</b></div>
           <div class="bar"><i style="width:${(i / qs.length) * 100}%"></i></div>
           <p class="qtext">${q.q}</p>
