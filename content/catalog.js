@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222cr";
+window.BUILD = "20261222cs";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1347,44 +1347,46 @@ LESSONS["m3/religion"] = [
   (() => {
     const L = (id, file, unit, title) => ({ id, file, unit, title });
     LESSONS["m1/math"] = [
-      L("m1-math-1-1", "m1-math-u1.js", "الوحدة 1: الأعداد", "التناسب"),
-      L("m1-math-1-2", "m1-math-u1.js", "الوحدة 1: الأعداد", "تطبيقات النسبة والتناسب"),
-      L("m1-math-1-3", "m1-math-u1.js", "الوحدة 1: الأعداد", "المجموعات والعمليات عليها"),
-      L("m1-math-1-4", "m1-math-u1.js", "الوحدة 1: الأعداد", "العمليات على الأعداد الصحيحة"),
-      L("m1-math-1-5", "m1-math-u1.js", "الوحدة 1: الأعداد", "العمليات على الأعداد النسبية"),
-      L("m1-math-2-1", "m1-math-u2.js", "الوحدة 2: الجبر", "التعابير والجمل الرياضية"),
-      L("m1-math-2-2", "m1-math-u2.js", "الوحدة 2: الجبر", "حل المعادلات الخطية"),
-      L("m1-math-3-1", "m1-math-u3.js", "الوحدة 3: الهندسة", "أنواع الزوايا والعلاقات بينها"),
-      L("m1-math-3-2", "m1-math-u3.js", "الوحدة 3: الهندسة", "التوازي"),
-      L("m1-math-3-3", "m1-math-u3.js", "الوحدة 3: الهندسة", "المثلث"),
-      L("m1-math-3-4", "m1-math-u3.js", "الوحدة 3: الهندسة", "الأشكال الرباعية"),
-      L("m1-math-3-6", "m1-math-u3b.js", "الوحدة 3: الهندسة", "المضلعات"),
-      L("m1-math-3-5", "m1-math-u3.js", "الوحدة 3: الهندسة", "المستوى الإحداثي"),
-      L("m1-math-4-1", "m1-math-u4.js", "الوحدة 4: الإحصاء", "جمع البيانات وتمثيلها"),
-      L("m1-math-4-2", "m1-math-u4.js", "الوحدة 4: الإحصاء", "الوسط الحسابي"),
-      L("m1-math-4-3", "m1-math-u4.js", "الوحدة 4: الإحصاء", "القطاعات الدائرية")
+      L("m1-math-1-1", "m1-math-u1.js", "الوحدة 1: الأعداد والعمليات عليها", "1-1 التناسب"),
+      L("m1-math-1-2", "m1-math-u1.js", "الوحدة 1: الأعداد والعمليات عليها", "1-2 تطبيقات النسبة والتناسب"),
+      L("m1-math-1-3", "m1-math-u1.js", "الوحدة 1: الأعداد والعمليات عليها", "1-3 المجموعات والعمليات عليها"),
+      L("m1-math-1-4", "m1-math-u1.js", "الوحدة 1: الأعداد والعمليات عليها", "1-4 العمليات على الأعداد الصحيحة"),
+      L("m1-math-1-5", "m1-math-u1.js", "الوحدة 1: الأعداد والعمليات عليها", "1-5 العمليات على الأعداد النسبية"),
+      L("m1-math-2-1", "m1-math-u2.js", "الوحدة 2: الجبر", "2-1 التعبيرات والصيغ الرياضية"),
+      L("m1-math-2-2", "m1-math-u2.js", "الوحدة 2: الجبر", "2-2 المعادلات الخطية"),
+      L("m1-math-4-1", "m1-math-u4.js", "الوحدة 3: الإحصاء", "3-1 تنظيم البيانات"),
+      L("m1-math-4-2", "m1-math-u4.js", "الوحدة 3: الإحصاء", "3-2 الوسط الحسابي"),
+      L("m1-math-4-3", "m1-math-u4.js", "الوحدة 3: الإحصاء", "3-3 القطاعات الدائرية"),
+      L("m1-math-3-1", "m1-math-u3.js", "الوحدة 4: الهندسة والقياس", "4-1 أنواع الزوايا والعلاقات بين الزوايا"),
+      L("m1-math-3-2", "m1-math-u3.js", "الوحدة 4: الهندسة والقياس", "4-2 التوازي"),
+      L("m1-math-3-3", "m1-math-u3.js", "الوحدة 4: الهندسة والقياس", "4-3 المثلث"),
+      L("m1-math-3-4", "m1-math-u3.js", "الوحدة 4: الهندسة والقياس", "4-4 الأشكال الرباعية"),
+      L("m1-math-3-6", "m1-math-u3b.js", "الوحدة 4: الهندسة والقياس", "4-5 المضلعات"),
+      L("m1-math-3-5", "m1-math-u3.js", "الوحدة 4: الهندسة والقياس", "4-6 الإحداثيات")
+    
     ];
   })();
   // Math (لغات) أولى إعدادي: إضافة درس Polygons
   (() => {
     const L = (id, file, unit, title) => ({ id, file, unit, title });
     LESSONS["m1/math_en"] = [
-      L("m1-me-1-1", "m1-math-u1.js", "Unit 1: Numbers", "Proportion"),
-      L("m1-me-1-2", "m1-math-u1.js", "Unit 1: Numbers", "Applications of ratio and proportion"),
-      L("m1-me-1-3", "m1-math-u1.js", "Unit 1: Numbers", "Sets and operations on sets"),
-      L("m1-me-1-4", "m1-math-u1.js", "Unit 1: Numbers", "Operations on integers"),
-      L("m1-me-1-5", "m1-math-u1.js", "Unit 1: Numbers", "Operations on rational numbers"),
-      L("m1-me-2-1", "m1-math-u2.js", "Unit 2: Algebra", "Expressions and number sentences"),
-      L("m1-me-2-2", "m1-math-u2.js", "Unit 2: Algebra", "Solving linear equations"),
-      L("m1-me-3-1", "m1-math-u3.js", "Unit 3: Geometry", "Types of angles and angle relationships"),
-      L("m1-me-3-2", "m1-math-u3.js", "Unit 3: Geometry", "Parallel lines"),
-      L("m1-me-3-3", "m1-math-u3.js", "Unit 3: Geometry", "The triangle"),
-      L("m1-me-3-4", "m1-math-u3.js", "Unit 3: Geometry", "Quadrilaterals"),
-      L("m1-me-3-6", "m1-math-u3b.js", "Unit 3: Geometry", "Polygons"),
-      L("m1-me-3-5", "m1-math-u3.js", "Unit 3: Geometry", "The coordinate plane"),
-      L("m1-me-4-1", "m1-math-u4.js", "Unit 4: Statistics", "Collecting and representing data"),
-      L("m1-me-4-2", "m1-math-u4.js", "Unit 4: Statistics", "The mean"),
-      L("m1-me-4-3", "m1-math-u4.js", "Unit 4: Statistics", "Pie charts")
+      L("m1-me-1-1", "m1-math-u1.js", "Unit 1: Numbers and Their Operations", "1-1 Proportion"),
+      L("m1-me-1-2", "m1-math-u1.js", "Unit 1: Numbers and Their Operations", "1-2 Applications of Ratio and Proportion"),
+      L("m1-me-1-3", "m1-math-u1.js", "Unit 1: Numbers and Their Operations", "1-3 Sets and Their Operations"),
+      L("m1-me-1-4", "m1-math-u1.js", "Unit 1: Numbers and Their Operations", "1-4 Operations on Integers"),
+      L("m1-me-1-5", "m1-math-u1.js", "Unit 1: Numbers and Their Operations", "1-5 Operations on Rational Numbers"),
+      L("m1-me-2-1", "m1-math-u2.js", "Unit 2: Algebra", "2-1 Mathematical Expressions and Formulas"),
+      L("m1-me-2-2", "m1-math-u2.js", "Unit 2: Algebra", "2-2 Linear Equations"),
+      L("m1-me-4-1", "m1-math-u4.js", "Unit 3: Statistics", "3-1 Organizing Data"),
+      L("m1-me-4-2", "m1-math-u4.js", "Unit 3: Statistics", "3-2 Arithmetic Mean"),
+      L("m1-me-4-3", "m1-math-u4.js", "Unit 3: Statistics", "3-3 Pie Charts"),
+      L("m1-me-3-1", "m1-math-u3.js", "Unit 4: Geometry & Measurement", "4-1 Types of Angles and Relations between Angles"),
+      L("m1-me-3-2", "m1-math-u3.js", "Unit 4: Geometry & Measurement", "4-2 Parallelism"),
+      L("m1-me-3-3", "m1-math-u3.js", "Unit 4: Geometry & Measurement", "4-3 Triangle"),
+      L("m1-me-3-4", "m1-math-u3.js", "Unit 4: Geometry & Measurement", "4-4 Quadrilaterals"),
+      L("m1-me-3-6", "m1-math-u3b.js", "Unit 4: Geometry & Measurement", "4-5 Polygons"),
+      L("m1-me-3-5", "m1-math-u3.js", "Unit 4: Geometry & Measurement", "4-6 Coordinates")
+    
     ];
   })();
   [["المادة", "Matter", [["تركيب الذرة", "The structure of the atom"], ["الجدول الدوري لتصنيف العناصر", "The periodic table"], ["المادة وخصائصها", "Matter and its properties"], ["الروابط الكيميائية", "Chemical bonds"]]],
