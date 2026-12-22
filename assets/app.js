@@ -250,7 +250,11 @@
       <div ${dirAttr(d)}>
       <h1 class="page-title">${title}</h1>
       <p class="lead">${d.intro}</p>
-      ${d.sections.map(s => `<article class="block"><h2><span>${s.icon}</span>${s.h}</h2>${s.html}</article>`).join("")}
+      ${(d.sections || []).map(s => {
+        if (typeof s === "string") return `<article class="block"><h2>${s}</h2></article>`;
+        if (Array.isArray(s)) return `<article class="block"><h2>${s[0] || ""}</h2>${s.slice(1).filter(Boolean).join("")}</article>`;
+        return `<article class="block"><h2><span>${s.icon || ""}</span>${s.h || ""}</h2>${s.html || ""}</article>`;
+      }).join("")}
       <article class="block">
         <h2><span>🗝️</span>${L(d).terms}</h2>
         <div class="terms">${d.terms.map(t => `<div class="term"><b>${t.t}</b>${t.d}</div>`).join("")}</div>

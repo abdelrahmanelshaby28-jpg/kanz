@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222cq";
+window.BUILD = "20261222cr";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -165,29 +165,40 @@ const LESSONS = {
     { id: "p6-en-6-2", file: "p6-en-6-2.js", unit: "Unit 6: The Water Savers", title: "Unit 6 + Term Review: Grammar & Writing" }
   ],
   "p6/math_en": [
-    { id: "p6-me-1-1", file: "p6-me-1-1.js", unit: "Unit 1: Division, Factors, and Multiples", title: "Using Long Division in the Real World (Divisibility)" },
-    { id: "p6-me-1-2", file: "p6-me-1-2.js", unit: "Unit 1: Division, Factors, and Multiples", title: "Factorizing a Number to Its Prime Factors" },
-    { id: "p6-me-1-3", file: "p6-me-1-3.js", unit: "Unit 1: Division, Factors, and Multiples", title: "Writing Expressions Using the GCF" },
-    { id: "p6-me-1-4", file: "p6-me-1-4.js", unit: "Unit 1: Division, Factors, and Multiples", title: "Analyzing Least Common Multiples (LCM)" },
-    { id: "p6-me-2-1", file: "p6-me-2-1.js", unit: "Unit 2: Rational Numbers", title: "Using a Number Line to Describe Data and Compare Numbers" },
-    { id: "p6-me-2-2", file: "p6-me-2-2.js", unit: "Unit 2: Rational Numbers", title: "Analyzing Rational Numbers by Using Models" },
-    { id: "p6-me-2-3", file: "p6-me-2-3.js", unit: "Unit 2: Rational Numbers", title: "Comparing and Ordering Rational Numbers" },
-    { id: "p6-me-2-4", file: "p6-me-2-4.js", unit: "Unit 2: Rational Numbers", title: "Exploring and Comparing Absolute Value" },
-    { id: "p6-me-3-1", file: "p6-me-3-1.js", unit: "Unit 3: Algebraic Expressions", title: "Creating and Analyzing Mathematical Expressions" },
-    { id: "p6-me-3-2", file: "p6-me-3-2.js", unit: "Unit 3: Algebraic Expressions", title: "Writing Algebraic Expressions" },
-    { id: "p6-me-3-3", file: "p6-me-3-3.js", unit: "Unit 3: Algebraic Expressions", title: "Order of Operations, Exponents and Evaluating Expressions" },
-    { id: "p6-me-3-4", file: "p6-me-3-4.js", unit: "Unit 3: Algebraic Expressions", title: "Determining Equivalent Algebraic Expressions" },
-    { id: "p6-me-4-1", file: "p6-me-4-1.js", unit: "Unit 4: Equations and Inequalities", title: "Solving Algebraic Equations" },
-    { id: "p6-me-4-2", file: "p6-me-4-2.js", unit: "Unit 4: Equations and Inequalities", title: "Exploring and Solving Inequalities" },
-    { id: "p6-me-5-1", file: "p6-me-5-1.js", unit: "Unit 5: Dependent and Independent Variables", title: "The Relationship Between Dependent and Independent Variables" },
-    { id: "p6-me-5-2", file: "p6-me-5-2.js", unit: "Unit 5: Dependent and Independent Variables", title: "Analyzing the Relationship Between the Variables" },
-    { id: "p6-me-5-3", file: "p6-me-5-3.js", unit: "Unit 5: Dependent and Independent Variables", title: "Graph Representation of Dependent and Independent Variables" },
-    { id: "p6-me-6-1", file: "p6-me-6-1.js", unit: "Unit 6: Data Distributions", title: "Data and Statistical Questions" },
-    { id: "p6-me-6-2", file: "p6-me-6-2.js", unit: "Unit 6: Data Distributions", title: "Exploring the Histogram" },
-    { id: "p6-me-6-3", file: "p6-me-6-3.js", unit: "Unit 6: Data Distributions", title: "Exploring the Box Plot" },
-    { id: "p6-me-7-1", file: "p6-me-7-1.js", unit: "Unit 7: Measures of Central Tendency and Spread", title: "Interpreting the Arithmetic Mean" },
-    { id: "p6-me-7-2", file: "p6-me-7-2.js", unit: "Unit 7: Measures of Central Tendency and Spread", title: "Exploring Median, Mode, and Outliers" },
-    { id: "p6-me-7-3", file: "p6-me-7-3.js", unit: "Unit 7: Measures of Central Tendency and Spread", title: "Exploring the Range" }
+    { id: "p6-me-1-1", file: "p6-me-u1.js", unit: "Divisibility, Factors and Multiples", title: "Divisibility" },
+    { id: "p6-me-1-2", file: "p6-me-u1.js", unit: "Divisibility, Factors and Multiples", title: "Factorizing a number to its prime Factors" },
+    { id: "p6-me-1-3", file: "p6-me-u1.js", unit: "Divisibility, Factors and Multiples", title: "Writing Expressions Using the G.C.F." },
+    { id: "p6-me-1-4", file: "p6-me-u1.js", unit: "Divisibility, Factors and Multiples", title: "Analyzing Least Common Multiples" },
+    { id: "p6-me-2-1", file: "p6-me-u2.js", unit: "Rational Numbers", title: "Using a Number Line to Describe Data" },
+    { id: "p6-me-2-5", file: "p6-me-u2.js", unit: "Rational Numbers", title: "Using a Number Line and Symbols to Compare Numbers" },
+    { id: "p6-me-2-2", file: "p6-me-u2.js", unit: "Rational Numbers", title: "Analyzing Rational Numbers by Using Models" },
+    { id: "p6-me-2-3", file: "p6-me-u2.js", unit: "Rational Numbers", title: "Comparing and Ordering Rational Numbers" },
+    { id: "p6-me-2-4", file: "p6-me-u2.js", unit: "Rational Numbers", title: "Exploring Absolute Value" },
+    { id: "p6-me-2-6", file: "p6-me-u2.js", unit: "Rational Numbers", title: "Comparing Absolute Values" },
+    { id: "p6-me-3-1", file: "p6-me-u3.js", unit: "Algebraic Expressions", title: "Creating Mathematical Expressions" },
+    { id: "p6-me-3-5", file: "p6-me-u3.js", unit: "Algebraic Expressions", title: "Analyzing Mathematical Expressions" },
+    { id: "p6-me-3-2", file: "p6-me-u3.js", unit: "Algebraic Expressions", title: "Writing Algebraic Expressions" },
+    { id: "p6-me-3-3", file: "p6-me-u3.js", unit: "Algebraic Expressions", title: "Ordering of Operations and Exponents" },
+    { id: "p6-me-3-6", file: "p6-me-u3.js", unit: "Algebraic Expressions", title: "Evaluating Algebraic Expressions" },
+    { id: "p6-me-3-7", file: "p6-me-u3.js", unit: "Algebraic Expressions", title: "Applications on Algebraic Expressions" },
+    { id: "p6-me-3-4", file: "p6-me-u3.js", unit: "Algebraic Expressions", title: "Determining Equivalent Algebraic Expressions" },
+    { id: "p6-me-4-1", file: "p6-me-u4.js", unit: "Equations and Inequalities", title: "Solving Algebraic Equations" },
+    { id: "p6-me-4-2", file: "p6-me-u4.js", unit: "Equations and Inequalities", title: "Exploring Inequalities" },
+    { id: "p6-me-4-3", file: "p6-me-u4.js", unit: "Equations and Inequalities", title: "Solving Inequalities" },
+    { id: "p6-me-5-1", file: "p6-me-u5.js", unit: "Dependent and Independent Variables", title: "The Relationship Between Dependent and Independent Variables" },
+    { id: "p6-me-5-4", file: "p6-me-u5.js", unit: "Dependent and Independent Variables", title: "Applications on Dependent and Independent Variables" },
+    { id: "p6-me-5-2", file: "p6-me-u5.js", unit: "Dependent and Independent Variables", title: "Analyzing The Relationship Between Dependent and Independent Variables" },
+    { id: "p6-me-5-3", file: "p6-me-u5.js", unit: "Dependent and Independent Variables", title: "Graph Representation for Dependent and Independent Variables" },
+    { id: "p6-me-6-1", file: "p6-me-u6.js", unit: "Collecting and Representing Data", title: "Data and Statistical Questions" },
+    { id: "p6-me-6-2", file: "p6-me-u6.js", unit: "Collecting and Representing Data", title: "Exploring the Histogram" },
+    { id: "p6-me-6-4", file: "p6-me-u6.js", unit: "Collecting and Representing Data", title: "Representing Data Using Histograms" },
+    { id: "p6-me-6-3", file: "p6-me-u6.js", unit: "Collecting and Representing Data", title: "Exploring Box Plot" },
+    { id: "p6-me-6-5", file: "p6-me-u6.js", unit: "Collecting and Representing Data", title: "Applications on Data Representations" },
+    { id: "p6-me-7-4", file: "p6-me-u7.js", unit: "Measures of Central Tendency and Spread", title: "Exploring the Balance of Data Sets" },
+    { id: "p6-me-7-1", file: "p6-me-u7.js", unit: "Measures of Central Tendency and Spread", title: "Interpreting Mean" },
+    { id: "p6-me-7-2", file: "p6-me-u7.js", unit: "Measures of Central Tendency and Spread", title: "Exploring Median, Mode, and Outliers" },
+    { id: "p6-me-7-3", file: "p6-me-u7.js", unit: "Measures of Central Tendency and Spread", title: "Exploring The Range" }
+  
   ],
   "p6/ict": [
     { id: "p6-ict-1-1", file: "p6-ict-1-1.js", unit: "الوحدة 1: دور تكنولوجيا المعلومات في حياتنا", title: "شبكات الكمبيوتر" },
