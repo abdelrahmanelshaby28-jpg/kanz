@@ -177,3 +177,6 @@ h2.unit { font-size: 21px; margin: 28px 0 12px; color: var(--primary-dark); }
 .card-about h1 { margin: 0 0 14px; font-size: 30px; color: var(--primary); }
 .card-about p { margin: 0; font-size: 18px; line-height: 2; }
 .card-about .back { margin-top: 20px; }
+
+/* النص البرمجي/الصيغ داخل درس عربي: يُقرأ من اليسار لليمين ومعزول عن اتجاه السطر */
+code, kbd, samp { direction: ltr; unicode-bidi: isolate; }

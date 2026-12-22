@@ -54,7 +54,10 @@
   // يشمل الأعداد السالبة، الكسور 3/4، القيمة المطلقة |−3|، المتغير x، ورموز المقارنة المنفردة
   // (يشمل أيضًا الجذور √ ∛ و± وπ و∞ ورموز المجموعات والفترات المفتوحة مثل ]2, 5[ )
   // (وأيضًا الحروف الكبيرة A-Z ورموز الهندسة Δ ∠ ≡ ° والأسهم ⟹ والأرقام السفلية في الصيغ الكيميائية مثل H₂O)
-  const MATH = /[−-]?[0-9□(|\[\]a-zA-Z√∛±π∞Δ∠][0-9□×÷+\-−–=().,:\/<>≤≥|\[\]a-zA-Z⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉√∛±π∞∩∪∈∉⊂Δ∠≡⟹⟸→°′ ]*[0-9□)%|\]\[a-zA-Z⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉π∞°′]|[−-]?[0-9□a-zA-Zπ]|[<>≤≥]/g;
+  // التعبير الرياضي كوحدة واحدة: حروف لاتينية وأرقام ورموز ومسافات بينها،
+  // ثم يُعزل بـ<bdi dir="ltr"> حتى لا يقلب اتجاه السطر العربي ترتيبه.
+  const MATH = /[A-Za-z0-9\u0660-\u0669\u00B2\u00B3\u00B9\u02B0-\u02FF\u1D00-\u1DBF\u2070-\u209F\u0370-\u03FF\u2190-\u21FF+\-−–×÷*/^=<>≤≥().,:%|°′\[\]{}!?'" ]+/g;
+  const HAS_MATH = /[A-Za-z0-9\u00B2\u00B3\u00B9\u2070-\u207F\u2090-\u209C\u1D00-\u1DBF\u0370-\u03FF]/;
   const count = (s, c) => s.split(c).length - 1;
   function fixMath(root) {
     if (!root) return;
@@ -63,7 +66,7 @@
     while (w.nextNode()) if (!w.currentNode.parentNode.closest("svg, bdi, script, style")) nodes.push(w.currentNode);
     nodes.forEach(n => {
       const t = n.nodeValue;
-      if (!/[0-9□<>≤≥a-zA-Z√∛πΔ∠]/.test(t)) return;
+      if (!HAS_MATH.test(t)) return;
       const frag = document.createDocumentFragment();
       let last = 0, m;
       MATH.lastIndex = 0;
@@ -73,7 +76,7 @@
         while (s.endsWith(")") && count(s, ")") > count(s, "(")) s = s.slice(0, -1);
         while (s.startsWith("(") && count(s, "(") > count(s, ")")) { s = s.slice(1); start++; }
         s = s.replace(/^ +/, x => { start += x.length; return ""; });
-        if (!s) continue;
+        if (!s || !HAS_MATH.test(s)) continue;
         if (start > last) frag.append(t.slice(last, start));
         const b = document.createElement("bdi");
         b.dir = "ltr";
