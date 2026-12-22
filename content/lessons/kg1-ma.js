@@ -60,6 +60,10 @@
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const C = (q, o, e) => ({ q, o, e: e || "" });
   const T = (q, t, e) => ({ q, t, e: e || "" });
+  const relation = (lang, value) => {
+    const text = String(value);
+    return lang === "en" || !/[<>≤≥≠±]/.test(text) ? value : `<span class="m" dir="ltr">${text.replace(/</g, "&lt;").replace(/>/g, "&gt;")}</span>`;
+  };
   const EMO = ["🍎", "🍌", "🍓", "🍇", "⭐", "🌸", "🐟", "🐤", "🐞", "🎈", "⚽", "🚗", "🍪", "🦋", "🐱", "🌙", "🍋", "🐢", "🍩", "🐝"];
   const grp = (e, n) => { let s = ""; for (let i = 0; i < n; i++) s += e + ((i + 1) % 5 === 0 && i + 1 < n ? " " : ""); return s; };
 
@@ -178,8 +182,8 @@
     // 6 أكثر وأقل
     E.forEach((e, i) => {
       const a = F[i % F.length], b = nOpts(a, 1, Math.min(Math.max(hi, 4), 10))[1 + (i % 3)];
-      if (!big) P[5].push(T(L.more(grp(e, a), grp(e, b)), a > b, a > b ? L.ok : `${D(a)} < ${D(b)}`));
-      P[5].push(C(L.bigger(D(a), D(b)), [Math.max(a, b), Math.min(a, b), ...nOpts(a + b, 1, 20).filter(x => x !== a && x !== b).slice(0, 2)].map(D), `${D(Math.max(a, b))} > ${D(Math.min(a, b))}`));
+      if (!big) P[5].push(T(L.more(grp(e, a), grp(e, b)), a > b, a > b ? L.ok : relation(lang, `${D(a)} < ${D(b)}`)));
+      P[5].push(C(L.bigger(D(a), D(b)), [Math.max(a, b), Math.min(a, b), ...nOpts(a + b, 1, 20).filter(x => x !== a && x !== b).slice(0, 2)].map(D), relation(lang, `${D(Math.max(a, b))} > ${D(Math.min(a, b))}`)));
     });
     // 7 صح أم خطأ في العد
     E.forEach((e, i) => { const n = F[(i + 1) % F.length]; const m = i % 2 ? n : nOpts(n, 1, Math.max(hi, 5))[1]; P[6].push(T(L.isN(grp(e, n), D(m)), m === n, m === n ? L.ok : L.no(D(n)))); });
@@ -220,8 +224,8 @@
     const pairs = []; for (let a = 1; a <= hi; a++) for (let b = 1; b <= hi; b++) if (a !== b) pairs.push([a, b]);
     const pr = shuf(pairs);
     E.forEach((e, i) => { const n = 1 + Math.floor(rnd() * Math.min(hi, 10)); P[0].push(C(L.count(e, grp(e, n)), nOpts(n, 1, hi).map(D), L.eCount(D(n)))); });
-    pr.slice(0, 14).forEach(([a, b]) => P[1].push(C(L.bigger(D(a), D(b)), [Math.max(a, b), Math.min(a, b), ...nOpts(a, 1, hi).filter(x => x !== a && x !== b).slice(0, 2)].map(D), `${D(Math.max(a, b))} > ${D(Math.min(a, b))}`)));
-    pr.slice(14, 28).forEach(([a, b]) => P[2].push(C(L.smaller(D(a), D(b)), [Math.min(a, b), Math.max(a, b), ...nOpts(b, 1, hi).filter(x => x !== a && x !== b).slice(0, 2)].map(D), `${D(Math.min(a, b))} < ${D(Math.max(a, b))}`)));
+    pr.slice(0, 14).forEach(([a, b]) => P[1].push(C(L.bigger(D(a), D(b)), [Math.max(a, b), Math.min(a, b), ...nOpts(a, 1, hi).filter(x => x !== a && x !== b).slice(0, 2)].map(D), relation(lang, `${D(Math.max(a, b))} > ${D(Math.min(a, b))}`))));
+    pr.slice(14, 28).forEach(([a, b]) => P[2].push(C(L.smaller(D(a), D(b)), [Math.min(a, b), Math.max(a, b), ...nOpts(b, 1, hi).filter(x => x !== a && x !== b).slice(0, 2)].map(D), relation(lang, `${D(Math.min(a, b))} < ${D(Math.max(a, b))}`))));
     const sym = (a, b) => a > b ? ">" : a < b ? "<" : "=";
     pr.slice(28, 40).concat([[3, 3], [5, 5], [7, 7]]).forEach(([a, b]) => P[3].push(C((lang === "en" ? "Choose the sign: " : "اختر العلامة: ") + `${D(a)} □ ${D(b)}`, [sym(a, b), ...[">", "<", "="].filter(s => s !== sym(a, b)), "+"], lang === "en" ? `${D(a)} ${sym(a, b)} ${D(b)}` : `${D(a)} ${sym(a, b)} ${D(b)}`)));
     for (let k = 0; k < 12; k++) { const s = shuf(Array.from({ length: hi }, (_, i) => i + 1)).slice(0, 4); P[4].push(C(L.biggest(s.map(D).join(L.sep)), [Math.max(...s), ...s.filter(x => x !== Math.max(...s))].map(D), D(Math.max(...s)))); }
@@ -231,7 +235,7 @@
       const perms = [ok, [ok[1], ok[0], ok[2]], [ok[2], ok[1], ok[0]], [ok[0], ok[2], ok[1]]].map(p => p.map(D).join(L.sep));
       P[6].push(C(L.order(s.map(D).join(L.sep)), perms, perms[0]));
     }
-    pr.slice(40, 52).forEach(([a, b], i) => { const e = E[i % E.length]; P[7].push(T(L.more(grp(e, a), grp(e, b)), a > b, a > b ? L.ok : `${D(a)} < ${D(b)}`)); });
+    pr.slice(40, 52).forEach(([a, b], i) => { const e = E[i % E.length]; P[7].push(T(L.more(grp(e, a), grp(e, b)), a > b, a > b ? L.ok : relation(lang, `${D(a)} < ${D(b)}`))); });
     for (let n = 1; n < hi; n++) { P[8].push(C(L.after(D(n)), nOpts(n + 1, 1, hi).map(D), D(n + 1))); P[8].push(C(L.before(D(n + 1)), nOpts(n, 1, hi).map(D), D(n))); }
     for (let s = 1; s + 2 <= hi; s++) { const m = s % 3; P[9].push(C(L.missing([s, s + 1, s + 2].map((x, k) => k === m ? "□" : D(x)).join(L.sep)), nOpts(s + m, 1, hi).map(D), [s, s + 1, s + 2].map(D).join(L.sep))); }
     const names = lang === "en" ? ["Count it", "Which is bigger?", "Which is smaller?", "> < or =", "The biggest number", "The smallest number", "Put in order", "More or less?", "Before and after", "Big challenge"]
