@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222bp";
+window.BUILD = "20261222bq";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1620,12 +1620,12 @@ LESSONS["p5/religion"] = [
    ["فن التواصل", ["جسر التواصل", "لغة النصر", "إعراب المفعول به (جمع المؤنث السالم)", "الهمزة المتطرفة على السطر", "سحر اللغات", "اكتب يومياتك", "قيّم نفسك", "الرسالة عبر الزمن", "المفعول به (المثنى وجمع المذكر السالم)", "تطبيقات على (الهمزة المتطرفة على السطر)", "وسائل التواصل عبر العصور", "تطبيقات على كتابة اليوميات", "قيّم نفسك", "أخي الإنسان", "قيّم نفسك", "تقييم الوحدة الثانية", "ثقتي أقوى من السخرية", "السر أمانة"]],
    ["جمال الاختلاف", ["التنوع حياة", "كيف يصبح العالم أجمل؟", "المفعول لأجله", "الهمزة المتطرفة على الألف", "مهرجان الأطعمة التقليدية", "تطبيقات على الرسالة الرسمية", "قيّم نفسك", "حائر أمام محل الزهور", "إعراب ظرفَي الزمان والمكان", "تطبيقات على الهمزة المتطرفة على الألف", "الاختلاف قوة", "تطبيقات على كتابة اليوميات", "قيّم نفسك", "جمال التنوع", "قيّم نفسك", "تقييم الوحدة الثالثة", "الاختيار الصعب", "أصدقاء رغم الاختلاف"]]
   ].forEach(([u, ls], k) => add("p5/arabic", "p5-ar", `p5-ar-u${k + 1}.js`, k + 1, `الوحدة ${k + 1}: ${u}`, ls));
-  [["Food, Nature, and Culture", ["Egyptian food and nature", "Let's make a recipe", "Writing a flyer"]],
-   ["My Healthy Body", ["Healthy habits", "Sports and exercise", "Life savers in action"]],
-   ["When Nature Changes", ["Weather and seasons", "Natural events", "Once upon my imagination"]],
-   ["My Community", ["City and village life", "Egyptian villages", "The New Administrative Capital"]],
-   ["Our World, Our Resources", ["The gifts of nature", "Metals and minerals in our world", "Story: The little digger"]],
-   ["The Talking Earth", ["Our amazing Earth", "Protecting the Earth", "Review: Earth and us"]]
+  [["Food, Nature, and Culture", ["Life Along the Nile", "Food in the Hot Desert", "Story Time: The Giving Tree", "Let's Make a Recipe!", "Think and Create: A Flyer"]],
+   ["My Healthy Body", ["Sports for Better Health", "My Habits: Then and Now", "Heart and Blood", "Life Savers in Action", "Think and Create: A Poster"]],
+   ["When Nature Changes", ["Weather Wonders and Warnings!", "Extreme Weather in Ancient Egypt", "Story Time: The Two Frogs", "Writing: Once Upon My Imagination", "Think and Create: A Collage", "Review 1 — Units 1, 2 and 3"]],
+   ["My Community", ["Places in Our Community", "Egyptian Villages", "Multiply It with Words!", "Writing: The New Administrative Capital", "Think and Create: Research"]],
+   ["Our World, Our Resources", ["The Gifts of Nature", "Metals and Minerals in Our World", "Story Time: \"Just Watch!\"", "Writing: Who Am I?", "Think and Create: A Poster"]],
+   ["The Talking Earth", ["The Talking Earth: Story Vocabulary and Characters", "The Talking Earth: The Beginning", "The Talking Earth: The Middle", "The Talking Earth: The End and the Unit 6 Quick Review", "Review 2 — Units 4, 5 and 6", "Glossary of Words and Phrases"]]
   ].forEach(([u, ls], k) => add("p5/english", "p5-en", `p5-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
   [["أرض مصر", ["موقع مصر الفلكي", "مناخ مصر", "البيئات الطبيعية والأنشطة الاقتصادية"]],
    ["الحضارة المصرية القديمة", ["مصر قبل عصر الأسرات", "الدولة القديمة", "الدولة الوسطى", "الدولة الحديثة", "مصر في عصر البطالمة والرومان"]],
