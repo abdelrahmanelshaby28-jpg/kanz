@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222da";
+window.BUILD = "20261222db";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1048,7 +1048,7 @@ LESSONS["p2/religion"] = [
     titles.forEach((t, i) => LESSONS[key].push(Object.assign(
       { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, P2_READY.has(file) ? { file } : {})));
   };
-  LESSONS["p2/math"] = [
+LESSONS["p2/math"] = [
   { id: "p2-mar-1-1", file: "p2-mar-u1.js", unit: "الفصل 1: الرسوم البيانية والجداول", title: "الرسوم البيانية والجداول" },
   { id: "p2-mar-1-2", file: "p2-mar-u1.js", unit: "الفصل 1: الرسوم البيانية والجداول", title: "هيا نقرأ الرسوم البيانية والجداول" },
   { id: "p2-mar-1-3", file: "p2-mar-u1.js", unit: "الفصل 1: الرسوم البيانية والجداول", title: "هيا نقارن بين الرسوم البيانية" },
