@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222dn";
+window.BUILD = "20261222do";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1484,10 +1484,10 @@ LESSONS["m3/religion"] = [
     titles.forEach((t, i) => LESSONS[key].push(Object.assign(
       { id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M2_READY.has(file) ? { file } : {})));
   };
-  [["الأعداد الحقيقية", "Real numbers", [["الأعداد الحقيقية", "Real numbers"], ["الفترات والعمليات عليها", "Intervals and operations on them"], ["العمليات على الأعداد الحقيقية", "Operations on real numbers"], ["قوانين الجذور التربيعية والتكعيبية", "Laws of square and cube roots"], ["قوانين الأسس في الأعداد الحقيقية", "Laws of exponents in real numbers"]]],
-   ["الجبر: التحليل", "Algebra: factorization", [["التحليل بإخراج العامل المشترك الأكبر", "Factoring out the GCF"], ["تحليل المقدار الثلاثي", "Factoring trinomials"], ["تحليل الحالات الخاصة", "Factoring special cases"], ["التحليل بالتقسيم", "Factoring by grouping"]]],
-   ["الهندسة", "Geometry", [["التطابق", "Congruence"], ["نظرية فيثاغورث وعكسها", "Pythagoras' theorem and its converse"], ["تطبيقات التوازي", "Applications of parallel lines"], ["متوسطات المثلث", "Medians of a triangle"], ["المثلث المتساوي الساقين", "The isosceles triangle"], ["الزوايا الداخلة والخارجة للمضلعات", "Interior and exterior angles of polygons"]]],
-   ["الإحصاء", "Statistics", [["الجدول التكراري المتجمع الصاعد وتمثيله بيانيًا", "Ascending cumulative frequency tables and graphs"], ["مقاييس النزعة المركزية للجدول التكراري ذي المجموعات", "Measures of central tendency for grouped data"]]]
+  [["الأعداد والعمليات عليها", "Numbers and Their Operations", [["1-1 الأعداد الحقيقية", "1-1 Real Numbers"], ["1-2 الفترات والعمليات عليها", "1-2 Intervals and Their Operations"], ["1-3 العمليات على الأعداد الحقيقية", "1-3 Operations on Real Numbers"], ["1-4 قوانين الجذور التربيعية والتكعيبية", "1-4 Laws of Square and Cube Roots"], ["1-5 قوانين الأسس فى الأعداد الحقيقية", "1-5 Laws of Exponents in Real Numbers"]]],
+   ["الجبر", "Algebra", [["2-1 التحليل بإخراج العامل المشترك الأكبر", "2-1 Factorizing by Taking Out Greatest Common Factor GCF"], ["2-2 تحليل ثلاثية الحدود", "2-2 Factorizing Trinomial"], ["2-3 تحليل الحالات الخاصة", "2-3 Factorizing Special Cases"], ["2-4 التحليل بالتقسيم", "2-4 Factorizing by Grouping"]]],
+   ["الهندسة", "Geometry", [["3-1 التطابق", "3-1 Congruence"], ["3-2 نظرية فيثاغورس وعكسها", "3-2 Pythagoras' Theorem and Its Converse"], ["3-3 تطبيقات التوازى", "3-3 Applications of Parallelism"], ["3-4 متوسطات المثلث", "3-4 Medians of the Triangle"], ["3-5 المثلث المتساوى الساقين", "3-5 Isosceles Triangle"], ["3-6 الزوايا الداخلة والخارجة للمضلعات", "3-6 Interior and Exterior Angles of Polygons"]]],
+   ["الإحصاء", "Statistics", [["4-1 الجدول التكرارى المتجمع الصاعد وتمثيله بيانيًا", "4-1 Ascending Cumulative Frequency Table and Its Graphical Representation"], ["4-2 مقاييس النزعة المركزية للجدول التكرارى ذى المجموعات", "4-2 Measurements of Central Tendency of the Frequency Table with Intervals"]]]
   ].forEach(([ua, ue, ls], k) => {
     const f = `m2-math-u${k + 1}.js`;
     add("m2/math", "m2-math", f, k + 1, `الوحدة ${k + 1}: ${ua}`, ls.map(l => l[0]));
