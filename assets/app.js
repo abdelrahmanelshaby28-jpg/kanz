@@ -59,6 +59,15 @@
   const MATH = /[A-Za-z0-9\u0660-\u0669\u00B2\u00B3\u00B9\u02B0-\u02FF\u1D00-\u1DBF\u2070-\u209F\u0370-\u03FF\u2190-\u21FF+\-−–×÷*/^=<>≤≥().,:%|°′\[\]{}!?'" ]+/g;
   const HAS_MATH = /[A-Za-z0-9\u00B2\u00B3\u00B9\u2070-\u207F\u2090-\u209C\u1D00-\u1DBF\u0370-\u03FF]/;
   const count = (s, c) => s.split(c).length - 1;
+  function terms(d) {
+    const list = Array.isArray(d && d.terms) ? d.terms : [];
+    return list.map(t => {
+      if (Array.isArray(t)) return [t[0] == null ? "" : t[0], t[1] == null ? "" : t[1]];
+      if (t && typeof t === "object") return [t.t || t.w || t.word || t.term || "", t.d || t.m || t.def || t.definition || ""];
+      return [t == null ? "" : String(t), ""];
+    }).filter(pair => pair[0] || pair[1]);
+  }
+
   function fixMath(root) {
     if (!root) return;
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
@@ -255,10 +264,10 @@
         if (Array.isArray(s)) return `<article class="block"><h2>${s[0] || ""}</h2>${s.slice(1).filter(Boolean).join("")}</article>`;
         return `<article class="block"><h2><span>${s.icon || ""}</span>${s.h || ""}</h2>${s.html || ""}</article>`;
       }).join("")}
-      <article class="block">
+      ${terms(d).length ? `<article class="block">
         <h2><span>🗝️</span>${L(d).terms}</h2>
-        <div class="terms">${d.terms.map(t => `<div class="term"><b>${t.t}</b>${t.d}</div>`).join("")}</div>
-      </article>
+        <div class="terms">${terms(d).map(([w, m]) => `<div class="term"><b>${w}</b>${m ? `<span>${m}</span>` : ""}</div>`).join("")}</div>
+      </article>` : ""}
       <h2 class="sec" id="quiz">${L(d).quiz(d.levels.reduce((n, l) => n + l.questions.length, 0))}</h2>
       <p class="lead">${L(d).hint}</p>
       <div class="levels">
