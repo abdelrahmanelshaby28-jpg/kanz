@@ -54,10 +54,10 @@
   lesson(1, {
     ar: { title: "التيار الكهربي", intro: "التيار الكهربي سيل من الإلكترونات يسري في موصل مغلق. ⚡",
       sections: [{ icon: "⚡", h: "المفاهيم", html: "<ul><li><b>شدة التيار</b> I: كمية الشحنة المارة في مقطع موصل في الثانية: I = Q ÷ t، ووحدتها <b>الأمبير</b>، وتقاس بـ<b>الأميتر</b> الذي يوصل على التوالي.</li><li><b>فرق الجهد</b> V: الشغل المبذول لنقل وحدة الشحنات، ووحدته <b>الفولت</b>، ويقاس بـ<b>الفولتميتر</b> الذي يوصل على التوازي.</li><li>وحدة الشحنة: <b>الكولوم</b>.</li></ul>" },
-        { icon: "🔌", h: "الدائرة الكهربية", html: "<p>تتكون من: مصدر (بطارية)، أسلاك، مفتاح، ومستهلك (مصباح). تسري الإلكترونات من القطب السالب إلى الموجب، والاتجاه الاصطلاحي للتيار من الموجب إلى السالب.</p>" }] },
+        { icon: "🔌", h: "الدائرة الكهربية", html: "<p>تتكون من: مصدر (بطارية)، أسلاك، مفتاح، ومستهلك (مصباح). تسري الإلكترونات من القطب السالب إلى الموجب، والاتجاه الاصطلاحي للتيار من الموجب إلى السالب.</p><p class=\"pg\">📄 صفحة ٣٥</p>" }] },
     en: { title: "The electric current", intro: "An electric current is a flow of electrons through a closed conductor. ⚡",
       sections: [{ icon: "⚡", h: "Key ideas", html: "<ul><li><b>Current</b> I: charge passing a point per second: I = Q ÷ t, measured in <b>amperes</b> with an <b>ammeter</b> connected in series.</li><li><b>Potential difference</b> V: work done to move a unit charge, measured in <b>volts</b> with a <b>voltmeter</b> connected in parallel.</li><li>The unit of charge is the <b>coulomb</b>.</li></ul>" },
-        { icon: "🔌", h: "The circuit", html: "<p>A circuit has a source (battery), wires, a switch and a load (lamp). Electrons flow from negative to positive; conventional current flows from positive to negative.</p>" }] }
+        { icon: "🔌", h: "The circuit", html: "<p>A circuit has a source (battery), wires, a switch and a load (lamp). Electrons flow from negative to positive; conventional current flows from positive to negative.</p><p class=\"pg\">📄 Page 35</p>" }] }
   }, [
     [["التيار الكهربي سيل من:", "الإلكترونات", "البروتونات|النيوترونات|الذرات الكاملة", "التيار سيل من {}."], ["An electric current is a flow of:", "electrons", "protons|neutrons|whole atoms", "Current is a flow of {}."]],
     [["وحدة قياس شدة التيار:", "الأمبير", "الفولت|الأوم|الكولوم", "تقاس شدة التيار ب{}."], ["The unit of current:", "ampere", "volt|ohm|coulomb", "Current is measured in {}."]],
@@ -132,10 +132,10 @@
   lesson(3, {
     ar: { title: "القوى الكهربية والمغناطيسية", intro: "التيار الكهربي يولد مجالًا مغناطيسيًا، والمغناطيس المتحرك يولد تيارًا! 🧲⚡",
       sections: [{ icon: "🧲", h: "الأثر المغناطيسي للتيار", html: "<ul><li>اكتشف <b>أورستد</b> أن مرور التيار في سلك يحرف إبرة البوصلة، أي يولد مجالًا مغناطيسيًا.</li><li><b>المغناطيس الكهربي</b>: ملف حول قلب من الحديد المطاوع يمر به تيار، وتزداد قوته بزيادة شدة التيار وعدد اللفات.</li><li>من استخداماته: الأوناش لرفع الخردة، الجرس الكهربي، السماعات.</li></ul>" },
-        { icon: "⚙️", h: "المحرك والمولد", html: "<p><b>المحرك الكهربي</b> يحول الطاقة الكهربية إلى حركية. <b>المولد الكهربي</b> يحول الطاقة الحركية إلى كهربية بتحريك ملف داخل مجال مغناطيسي (الحث الكهرومغناطيسي) وقد اكتشفه <b>فاراداي</b>.</p>" }] },
+        { icon: "⚙️", h: "المحرك والمولد", html: "<p><b>المحرك الكهربي</b> يحول الطاقة الكهربية إلى حركية. <b>المولد الكهربي</b> يحول الطاقة الحركية إلى كهربية بتحريك ملف داخل مجال مغناطيسي (الحث الكهرومغناطيسي) وقد اكتشفه <b>فاراداي</b>.</p><p class=\"pg\">📄 صفحة ٥٤</p>" }] },
     en: { title: "Electric and magnetic forces", intro: "An electric current makes a magnetic field, and a moving magnet makes a current! 🧲⚡",
       sections: [{ icon: "🧲", h: "Magnetic effect of current", html: "<ul><li><b>Oersted</b> found that a current in a wire deflects a compass needle, so it makes a magnetic field.</li><li><b>Electromagnet</b>: a coil around a soft-iron core carrying a current; it gets stronger with more current and more turns.</li><li>Uses: cranes lifting scrap metal, electric bells, loudspeakers.</li></ul>" },
-        { icon: "⚙️", h: "Motor and generator", html: "<p>An <b>electric motor</b> changes electrical energy into kinetic energy. A <b>generator</b> changes kinetic energy into electrical energy by moving a coil in a magnetic field (electromagnetic induction), discovered by <b>Faraday</b>.</p>" }] }
+        { icon: "⚙️", h: "Motor and generator", html: "<p>An <b>electric motor</b> changes electrical energy into kinetic energy. A <b>generator</b> changes kinetic energy into electrical energy by moving a coil in a magnetic field (electromagnetic induction), discovered by <b>Faraday</b>.</p><p class=\"pg\">📄 Page 54</p>" }] }
   }, [
     [["العالم الذي اكتشف أن التيار يحرف إبرة البوصلة:", "أورستد", "نيوتن|أوم|داروين", "اكتشف {} الأثر المغناطيسي للتيار."], ["The scientist who found a current deflects a compass:", "Oersted", "Newton|Ohm|Darwin", "{} discovered it."]],
     [["مرور تيار في سلك يولد حوله:", "مجالًا مغناطيسيًا", "ضوءًا فقط|صوتًا|ماء", "التيار يولد {}."], ["A current in a wire produces around it:", "a magnetic field", "only light|sound|water", "Current produces {}."]],
