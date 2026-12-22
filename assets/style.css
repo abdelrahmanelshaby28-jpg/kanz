@@ -112,7 +112,7 @@ h2.unit { font-size: 21px; margin: 28px 0 12px; color: var(--primary-dark); }
 .terms { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .term { background: #f6f0ff; border-radius: 14px; padding: 12px 14px; }
 .term b { display: block; font-size: 18px; }
-.term span { display: block; margin-top: 6px; opacity: .85; }
+.term > span { display: block; margin-top: 6px; opacity: .85; }
 
 .levels { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
 .level { text-align: center; padding: 14px; }
