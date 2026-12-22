@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222dd";
+window.BUILD = "20261222de";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1665,7 +1665,7 @@ LESSONS["p5/religion"] = [
     { id: "p5-me-6-4", file: "p5-math-u6.js", unit: "Unit 6: Numerical Expressions and Patterns", title: "Identifying Numerical Patterns" },
   ];
   // p5/math — الرياضيات (عربي) — الصف الخامس — 46 درسًا من كتاب الوزارة بالترتيب
-  LESSONS["p5/math"] = [
+LESSONS["p5/math"] = [
     { id: "p5-math-1-1", file: "p5-mathar-u1.js", unit: "الوحدة 1: القيمة المكانية للأعداد العشرية وحسابها", title: "الكسور العشرية حتى جزء من الألف" },
     { id: "p5-math-1-2", file: "p5-mathar-u1.js", unit: "الوحدة 1: القيمة المكانية للأعداد العشرية وحسابها", title: "تغيير القيم المكانية" },
     { id: "p5-math-1-3", file: "p5-mathar-u1.js", unit: "الوحدة 1: القيمة المكانية للأعداد العشرية وحسابها", title: "تكوين الكسور العشرية وتحليلها" },
