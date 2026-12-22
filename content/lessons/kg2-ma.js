@@ -624,7 +624,7 @@
       P.push(IT2.map(([n, e], i) => { const k = 1 + i; return C(S.count(e, grp(e, k)), num(k), `عددها ${D(k)}.`); }));
       P.push([[2, 1], [3, 1], [4, 2], [5, 3], [6, 2], [7, 4], [8, 3], [9, 2], [10, 1], [10, 4]].map(([a, b]) => C(S.more(D(a), D(b)), [D(Math.max(a, b)), D(Math.min(a, b)), D(a + b), "متساويان"], `${D(Math.max(a, b))} أكثر.`)));
     }
-    registerLesson({ id, title, intro, terms, ...(T2SECTIONS[id] ? { sections: T2SECTIONS[id] } : {}), levels: build(P, NAMES2[lang]) });
+    registerLesson({ id, title, lang: lang === "en" ? "en" : undefined, intro, terms, ...(T2SECTIONS[id] ? { sections: T2SECTIONS[id] } : {}), levels: build(P, NAMES2[lang]) });
   }
   t2Lesson("add", "ar", "kg2-ma-16", "الجمع حتى ٢٠",
     "نجمع الأعداد حتى ٢٠: نجمع المجموعتين، ونعدّ على الأصابع، ونكتب الناتج. ➕",
