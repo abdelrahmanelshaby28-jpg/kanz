@@ -157,3 +157,23 @@ h2.unit { font-size: 21px; margin: 28px 0 12px; color: var(--primary-dark); }
 
 /* لافتة المادة: دروس من إعداد كنز */
 .card .own{display:block;margin-top:4px;font-size:11px;line-height:1.5;color:#6c3ce9;font-weight:600}
+
+/* تذييل الموقع: يظهر في كل صفحة (موجود في القالب المشترك) */
+.foot { padding: 26px 20px 34px; }
+.foot-line { margin: 4px 0; font-size: 14px; line-height: 1.9; }
+.foot-line bdi { color: var(--ink); font-weight: 600; }
+.foot-link {
+  display: inline-block; margin-top: 2px; font-weight: 700; color: var(--primary);
+  border-bottom: 2px solid var(--line);
+}
+.foot-link:hover { border-color: var(--primary); }
+
+/* صفحة «عن التطبيق» */
+.about { max-width: 720px; margin: 0 auto; padding: 28px 20px 8px; }
+.card-about {
+  background: var(--card); border: 2px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 26px 24px;
+}
+.card-about h1 { margin: 0 0 14px; font-size: 30px; color: var(--primary); }
+.card-about p { margin: 0; font-size: 18px; line-height: 2; }
+.card-about .back { margin-top: 20px; }
