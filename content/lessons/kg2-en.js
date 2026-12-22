@@ -782,7 +782,7 @@
       ["We go to school before we wake up.", false, "First we wake up."],
       ["The page has ten leaves.", true, "Count them: ten."],
       ["The page has nine flowers.", true, "Count them: nine."],
-      ["Ten is more than nine.", true, "10 > 9."],
+      ["Ten is more than nine.", true, "<span class=\"m\" dir=\"ltr\">10 &gt; 9</span>."],
       ["\"rabbit\" starts with R.", true, "r-a-b-b-i-t."],
       ["\"window\" starts with W.", true, "w-i-n-d-o-w."],
       ["\"bus\" starts with C.", false, "It starts with B."]
@@ -1060,9 +1060,9 @@
       ["There are ...... stars in the last group. ⭐", "five", "Count them: five."],
       ["Draw ...... circles. ⭕", "two", "The page says: Draw 2 circles."],
       ["Draw ...... circles. ⭕", "four", "The page says: Draw 4 circles."],
-      ["...... stars are more than one star.", "Three", "3 > 1."],
-      ["Five stars are ...... than three stars.", "more", "5 > 3."],
-      ["One star is ...... than five stars.", "fewer", "1 < 5."]
+      ["...... stars are more than one star.", "Three", "<span class=\"m\" dir=\"ltr\">3 &gt; 1</span>."],
+      ["Five stars are ...... than three stars.", "more", "<span class=\"m\" dir=\"ltr\">5 &gt; 3</span>."],
+      ["One star is ...... than five stars.", "fewer", "<span class=\"m\" dir=\"ltr\">1 &lt; 5</span>."]
     ],
     facts: [
       ["The first group has three stars.", true, "Count them."],
@@ -1072,8 +1072,8 @@
       ["The page asks you to draw 4 circles.", true, "Read the page."],
       ["The first group has two stars.", false, "It has three."],
       ["The last group has four stars.", false, "It has five."],
-      ["Five is more than three.", true, "5 > 3."],
-      ["Three is fewer than five.", true, "3 < 5."],
+      ["Five is more than three.", true, "<span class=\"m\" dir=\"ltr\">5 &gt; 3</span>."],
+      ["Three is fewer than five.", true, "<span class=\"m\" dir=\"ltr\">3 &lt; 5</span>."],
       ["\"star\" starts with S.", true, "s-t-a-r."],
       ["\"circle\" starts with C.", true, "c-i-r-c-l-e."],
       ["\"draw\" starts with D.", true, "d-r-a-w."]
@@ -1095,8 +1095,8 @@
       ["The third group has ...... clouds. ☁️", "six", "Count them: six."],
       ["Colour ...... clouds. ☁️", "seven", "The page says: Color 7 clouds."],
       ["Colour ...... clouds. ☁️", "ten", "The page says: Color 10 clouds."],
-      ["Ten is more than ...... .", "eight", "10 > 8."],
-      ["Six is fewer than ...... .", "ten", "6 < 10."],
+      ["Ten is more than ...... .", "eight", "<span class=\"m\" dir=\"ltr\">10 &gt; 8</span>."],
+      ["Six is fewer than ...... .", "ten", "<span class=\"m\" dir=\"ltr\">6 &lt; 10</span>."],
       ["There are ...... numbers to match: 10, 6 and 8.", "three", "Count them: three."]
     ],
     facts: [
@@ -1108,7 +1108,7 @@
       ["The numbers on the page are 10, 6 and 8.", true, "Read the page."],
       ["The first group has ten clouds.", false, "It has eight."],
       ["Ten is fewer than six.", false, "10 is more than 6."],
-      ["Eight is more than six.", true, "8 > 6."],
+      ["Eight is more than six.", true, "<span class=\"m\" dir=\"ltr\">8 &gt; 6</span>."],
       ["\"cloud\" starts with C.", true, "c-l-o-u-d."],
       ["\"ten\" starts with T.", true, "t-e-n."],
       ["\"six\" starts with S.", true, "s-i-x."]
@@ -1290,7 +1290,7 @@
       ["The page has twelve circles.", true, "Count them: 12."],
       ["The tooth starts with H.", false, "It starts with T."],
       ["The hippo starts with A.", false, "It starts with H."],
-      ["Twelve is more than eleven.", true, "12 > 11."],
+      ["Twelve is more than eleven.", true, "<span class=\"m\" dir=\"ltr\">12 &gt; 11</span>."],
       ["\"tooth\" starts with T.", true, "t-o-o-t-h."],
       ["\"apricot\" starts with A.", true, "a-p-r-i-c-o-t."]
     ],
