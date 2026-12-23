@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222he";
+window.BUILD = "20261222hf";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -2072,6 +2072,8 @@ LESSONS["p5/ict"] = [
 const LOWER   = ["arabic", "english", "math", "math_en", "religion"];
 const UPPER   = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
 const PREP    = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
+// المرحلة الثانوية — الصفوف مضافة الآن حتى يظهر رابط الصف قبل بناء دروسه
+const SEC     = ["arabic", "english", "french", "math", "science", "history", "religion"];
 
 function grade(id, n, name, subs, labels) {
   return {
@@ -2121,5 +2123,10 @@ window.CATALOG = [
     grade("m1", 1, "الصف الأول الإعدادي", PREP),
     grade("m2", 2, "الصف الثاني الإعدادي", PREP),
     grade("m3", 3, "الصف الثالث الإعدادي", PREP)
+  ]},
+  { name: "المرحلة الثانوية", icon: "🎓", grades: [
+    grade("s1", 1, "أولى ثانوي", SEC),
+    grade("s2", 2, "ثانية ثانوي", SEC),
+    grade("s3", 3, "ثالثة ثانوي", SEC)
   ]}
 ];
