@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"m3-sci-4-1":"صفحة ٨٥","m3-sci-4-2":"صفحة ٩٥","m3-scie-4-1":"Page 85","m3-scie-4-2":"Page 95"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* m3 (prep 3) science + science_en - unit 4 (built by tools/sciasm9.ps1) */
 (() => {
   // ---------- مولّد أسئلة من معلومات ثنائية اللغة ----------
@@ -57,14 +72,14 @@
         { icon: "🦴", h: "ما هي الحفرية؟", html: "<ul><li><b>الحفرية</b>: بقايا أو آثار كائن حي قديم محفوظة في الصخور، وأكثرها في <b>الصخور الرسوبية</b>.</li><li>الصخور الرسوبية تتكون من طبقات متراكمة فوق بعضها، وكل طبقة أحدث من التي تحتها.</li><li>الصخور النارية (البركانية) لا تحتوي حفريات عادة لأنها تتكون من صهر شديد الحرارة.</li><li>الحفريات التي تحفظ بقايا الجسم نفسه تسمى <b>حفريات حقيقية</b>.</li></ul>" },
         { icon: "🔍", h: "أنواع الحفريات", html: "<ul><li><b>التحجر</b>: استبدال المادة العضوية بمعادن مثل السيليكا وكربونات الكالسيوم، كالأخشاب المتحجرة.</li><li><b>القالب</b>: الفراغ الذي يتركه الكائن بعد تحلله في الصخر، و<b>الطابع</b>: امتلاء هذا الفراغ بالرواسب.</li><li><b>حفرية الأثر</b>: تسجل نشاط الكائن لا جسمه، مثل آثار الأقدام.</li><li><b>الكائن الكامل</b>: يُحفظ في وسط يمنع التحلل، كالجليد والكهرمان (صمغ أشجار متحجر)، وغالبًا تكون حشرات صغيرة.</li></ul>" },
         { icon: "📋", h: "شروط التحفر", html: "<p>لكي تتكون حفرية يجب أن يُدفن الكائن <b>سريعًا بعد موته</b> قبل أن تفتك به البكتيريا والفطريات، وأن تكون له <b>أجزاء صلبة</b> كالعظام والأصداف والأسنان. لذلك الأجزاء الرخوة تتحلل أولًا، والحفريات نادرة نسبيًا.</p>" },
-        { icon: "🌍", h: "أهمية الحفريات", html: "<ul><li>معرفة <b>البيئات القديمة</b> وتاريخ الحياة وتطورها وانقراضاتها.</li><li>الحفريات البحرية في صحراء مصر تدل على أن المنطقة كانت مغطاة بالبحر قديمًا.</li><li><b>النيموليت</b> في أحجار الأهرام حفريات كائنات بحرية دقيقة تدل على بيئة بحرية دافئة قديمة.</li><li>يدرسها <b>عالم الحفريات</b>، وعلم دراسة الحفريات يسمى <b>علم الحفريات</b>.</li></ul><p class=\"pg\">📄 صفحة ٨٥</p>" }
+        { icon: "🌍", h: "أهمية الحفريات", html: "<ul><li>معرفة <b>البيئات القديمة</b> وتاريخ الحياة وتطورها وانقراضاتها.</li><li>الحفريات البحرية في صحراء مصر تدل على أن المنطقة كانت مغطاة بالبحر قديمًا.</li><li><b>النيموليت</b> في أحجار الأهرام حفريات كائنات بحرية دقيقة تدل على بيئة بحرية دافئة قديمة.</li><li>يدرسها <b>عالم الحفريات</b>، وعلم دراسة الحفريات يسمى <b>علم الحفريات</b>.</li></ul>" }
       ] },
     en: { title: "The fossil record", intro: "Fossils are messages from the past that tell us the history of life on Earth. 🦴🐚",
       sections: [
         { icon: "🦴", h: "What is a fossil?", html: "<ul><li>A <b>fossil</b>: the remains or traces of an ancient organism preserved in rock, mostly in <b>sedimentary rock</b>.</li><li>Sedimentary rock forms in layers stacked on each other, and each layer is newer than the one below it.</li><li>Igneous (volcanic) rock usually holds no fossils because it forms from very hot melt.</li><li>Fossils that keep the body itself are called <b>body fossils</b>.</li></ul>" },
         { icon: "🔍", h: "Types of fossils", html: "<ul><li><b>Petrification</b>: organic matter replaced by minerals such as silica and calcium carbonate, like petrified wood.</li><li>A <b>mould</b> is the hollow an organism leaves in rock after it decays; a <b>cast</b> forms when that hollow fills with sediment.</li><li>A <b>trace fossil</b> records what the organism did, not its body, such as footprints.</li><li><b>Whole organisms</b> are kept where decay is blocked, such as ice and amber (fossilised tree resin), usually small insects.</li></ul>" },
         { icon: "📋", h: "Conditions for fossilisation", html: "<p>To become a fossil an organism must be <b>buried quickly after death</b> before bacteria and fungi break it down, and it needs <b>hard parts</b> such as bones, shells and teeth. Soft parts decay first, so fossils are fairly rare.</p>" },
-        { icon: "🌍", h: "Why fossils matter", html: "<ul><li>They tell us about <b>ancient environments</b> and the history and evolution of life, including extinctions.</li><li>Sea fossils in Egypt's desert show the area was once covered by sea.</li><li><b>Nummulites</b> in the stones of the pyramids are fossils of tiny sea organisms, showing an ancient warm sea.</li><li>They are studied by a <b>palaeontologist</b>, and the science itself is <b>palaeontology</b>.</li></ul><p class=\"pg\">📄 Page 85</p>" }
+        { icon: "🌍", h: "Why fossils matter", html: "<ul><li>They tell us about <b>ancient environments</b> and the history and evolution of life, including extinctions.</li><li>Sea fossils in Egypt's desert show the area was once covered by sea.</li><li><b>Nummulites</b> in the stones of the pyramids are fossils of tiny sea organisms, showing an ancient warm sea.</li><li>They are studied by a <b>palaeontologist</b>, and the science itself is <b>palaeontology</b>.</li></ul>" }
       ] }
   }, [
     [["بقايا أو آثار كائن قديم محفوظة في الصخور:", "الحفرية", "المعدن|البلورة|الرمل", "{} بقايا كائن قديم."], ["The remains or traces of an ancient organism in rock:", "a fossil", "a mineral|a crystal|sand", "{} is preserved in rock."]],
@@ -105,14 +120,14 @@
         { icon: "⏳", h: "مقياس الزمن الجيولوجي", html: "<p>قسّم العلماء عمر الأرض إلى <b>دهور</b>، ثم <b>أحقاب</b>، ثم <b>عصور</b>. <b>ما قبل الكمبري</b> أطول الأحقاب (بدأ بتكوّن الأرض وحتى ظهور الحياة الواضحة)، ثم حقب <b>الحياة القديمة</b>، فحقب <b>الحياة المتوسطة</b> (عصر الديناصورات)، ثم حقب <b>الحياة الحديثة</b> التي نعيش فيها.</p>" },
         { icon: "🪨", h: "العمر النسبي والعمر المطلق", html: "<ul><li><b>العمر النسبي</b>: ترتيب الأحداث بالنسبة لبعضها بدون رقم، ويعتمد على <b>تعاقب الطبقات</b>: الطبقة السفلى في الطبقات غير المضطربة هي الأقدم.</li><li><b>العمر المطلق</b>: رقم بالسنوات، ويعتمد على <b>التأريخ الإشعاعي</b>.</li><li><b>الأحفورة المرشدة</b>: حفرية تحدد عمر الطبقة التي توجد فيها (مثل النيموليت والأمونيت).</li></ul>" },
         { icon: "🧪", h: "التأريخ الإشعاعي", html: "<p>تعتمد على تحلل العناصر المشعة داخل الصخر. <b>نصف العمر</b>: الزمن اللازم لتحلل نصف كمية العنصر. الكربون-١٤ لتأريخ بقايا عضوية حديثة نسبيًا، واليورانيوم-٢٣٨ للصخور القديمة جدًا.</p>" },
-        { icon: "☄️", h: "الانقراض الجماعي", html: "<p><b>الانقراض الجماعي</b>: اختفاء أكثر من ٧٥٪ من الأنواع في فترة قصيرة. أشهرها انقراض الديناصورات في نهاية حقب الحياة المتوسطة (حوالي ٦٦ مليون سنة)، والسبب المرجح ارتطام كويكب كبير بالأرض.</p><p class=\"pg\">📄 صفحة ٩٥</p>" }
+        { icon: "☄️", h: "الانقراض الجماعي", html: "<p><b>الانقراض الجماعي</b>: اختفاء أكثر من ٧٥٪ من الأنواع في فترة قصيرة. أشهرها انقراض الديناصورات في نهاية حقب الحياة المتوسطة (حوالي ٦٦ مليون سنة)، والسبب المرجح ارتطام كويكب كبير بالأرض.</p>" }
       ] },
     en: { title: "Geological time", intro: "Earth is about 4.6 billion years old. How do we measure that with no witness? ⏳🪨",
       sections: [
         { icon: "⏳", h: "The geological time scale", html: "<p>Scientists divide Earth's history into <b>eons</b>, then <b>eras</b>, then <b>periods</b>. The <b>Precambrian</b> is the longest era (from Earth's formation until clear life appeared), then the <b>Palaeozoic</b>, the <b>Mesozoic</b> (age of dinosaurs), then the <b>Cenozoic</b>, the era we live in.</p>" },
         { icon: "🪨", h: "Relative and absolute age", html: "<ul><li><b>Relative age</b>: putting events in order without numbers, using <b>superposition</b>: in undisturbed layers the bottom layer is the oldest.</li><li><b>Absolute age</b>: a number in years, based on <b>radioactive dating</b>.</li><li>An <b>index fossil</b> is a fossil that dates the layer it lies in (like nummulites and ammonites).</li></ul>" },
         { icon: "🧪", h: "Radioactive dating", html: "<p>It relies on the decay of radioactive elements inside rock. A <b>half-life</b> is the time needed for half the amount of an element to decay. Carbon-14 dates fairly recent organic remains; uranium-238 dates very old rocks.</p>" },
-        { icon: "☄️", h: "Mass extinction", html: "<p>A <b>mass extinction</b> is the loss of more than 75% of species in a short time. The best known is the extinction of the dinosaurs at the end of the Mesozoic, about 66 million years ago, most likely caused by a large asteroid impact.</p><p class=\"pg\">📄 Page 95</p>" }
+        { icon: "☄️", h: "Mass extinction", html: "<p>A <b>mass extinction</b> is the loss of more than 75% of species in a short time. The best known is the extinction of the dinosaurs at the end of the Mesozoic, about 66 million years ago, most likely caused by a large asteroid impact.</p>" }
       ] }
   }, [
     [["عمر الأرض يقدر بحوالي:", "٤٫٦ مليار سنة", "٤٦٠٠ سنة|٤٦ مليون سنة|٤٫٦ ألف سنة", "عمر الأرض {}."], ["Earth's age is about:", "4.6 billion years", "4,600 years|46 million years|4,600 thousand years", "Earth is {} old."]],

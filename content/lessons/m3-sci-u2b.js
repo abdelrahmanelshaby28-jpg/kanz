@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"m3-sci-2-4":"صفحة ٤٦","m3-scie-2-4":"Page 46"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* m3 (prep 3) science + science_en - unit 2 addition: electric circuits */
 (() => {
   // ---------- مولّد أسئلة من معلومات ثنائية اللغة ----------
@@ -56,12 +71,12 @@
       sections: [{ icon: "🔌", h: "مكونات الدائرة", html: "<ul><li><b>مصدر</b> للطاقة (بطارية أو عمود).</li><li><b>أسلاك</b> موصلة.</li><li><b>مفتاح</b> يتحكم في مرور التيار.</li><li><b>مستهلك</b> (مصباح أو مقاومة).</li></ul><p>الدائرة <b>المغلقة</b> يمر فيها التيار، و<b>المفتوحة</b> لا يمر فيها تيار.</p>" },
         { icon: "➖", h: "التوصيل على التوالي", html: "<ul><li>المكونات في <b>مسار واحد</b>.</li><li>شدة التيار <b>واحدة</b> في جميع الأجزاء.</li><li>فرق الجهد الكلي = <b>مجموع</b> فروق الجهد.</li><li>المقاومة المكافئة = <b>مجموع</b> المقاومات: م = م١ + م٢ + …</li><li>إذا انقطع أحد المصابيح <b>انطفأ الجميع</b>.</li></ul>" },
         { icon: "🔀", h: "التوصيل على التوازي", html: "<ul><li>المكونات في <b>أكثر من مسار</b>.</li><li>فرق الجهد <b>واحد</b> على كل مسار.</li><li>شدة التيار الكلي = <b>مجموع</b> شدات التيار في المسارات.</li><li>المقاومة المكافئة <b>أقل من أصغر مقاومة</b>، ولمقاومتين: م = (م١ × م٢) ÷ (م١ + م٢).</li><li>إذا انقطع أحد المصابيح <b>يعمل الباقي</b>.</li></ul>" },
-        { icon: "🏠", h: "تطبيقات وأجهزة القياس", html: "<p>تُوصل <b>مصابيح المنازل على التوازي</b> حتى يعمل كل مصباح وحده. ويوصل <b>الأميتر على التوالي</b> لقياس شدة التيار، و<b>الفولتميتر على التوازي</b> لقياس فرق الجهد.</p><p class=\"pg\">📄 صفحة ٤٦</p>" }] },
+        { icon: "🏠", h: "تطبيقات وأجهزة القياس", html: "<p>تُوصل <b>مصابيح المنازل على التوازي</b> حتى يعمل كل مصباح وحده. ويوصل <b>الأميتر على التوالي</b> لقياس شدة التيار، و<b>الفولتميتر على التوازي</b> لقياس فرق الجهد.</p>" }] },
     en: { title: "Electric circuits", intro: "A circuit is a closed path for current. Connecting its parts in series or in parallel changes everything. 🔌💡",
       sections: [{ icon: "🔌", h: "Parts of a circuit", html: "<ul><li>A <b>source</b> of energy (a battery or cell).</li><li>Connecting <b>wires</b>.</li><li>A <b>switch</b> that controls the current.</li><li>A <b>load</b> (a lamp or a resistor).</li></ul><p>A <b>closed</b> circuit carries current; an <b>open</b> circuit does not.</p>" },
         { icon: "➖", h: "Series connection", html: "<ul><li>The parts are in <b>one path</b>.</li><li>The current is <b>the same</b> everywhere.</li><li>The total p.d. is the <b>sum</b> of the p.d.s.</li><li>Total resistance is the <b>sum</b>: R = R₁ + R₂ + …</li><li>If one lamp breaks, <b>all go out</b>.</li></ul>" },
         { icon: "🔀", h: "Parallel connection", html: "<ul><li>The parts are in <b>more than one branch</b>.</li><li>The p.d. is <b>the same</b> across each branch.</li><li>The total current is the <b>sum</b> of the branch currents.</li><li>Total resistance is <b>less than the smallest resistor</b>; for two: R = (R₁ × R₂) ÷ (R₁ + R₂).</li><li>If one lamp breaks, <b>the others keep working</b>.</li></ul>" },
-        { icon: "🏠", h: "Uses and meters", html: "<p><b>House lamps are connected in parallel</b> so each works on its own. The <b>ammeter</b> is connected in <b>series</b> to measure current, and the <b>voltmeter</b> in <b>parallel</b> to measure p.d.</p><p class=\"pg\">📄 Page 46</p>" }] }
+        { icon: "🏠", h: "Uses and meters", html: "<p><b>House lamps are connected in parallel</b> so each works on its own. The <b>ammeter</b> is connected in <b>series</b> to measure current, and the <b>voltmeter</b> in <b>parallel</b> to measure p.d.</p>" }] }
   }, [
     [["الدائرة الكهربية هي:", "مسار مغلق يمر فيه التيار", "مسار مفتوح|سلك منفصل|بطارية فقط", "الدائرة {}."], ["An electric circuit is:", "a closed path for current", "an open path|a single wire|only a battery", "A circuit is {}."]],
     [["من مكونات الدائرة الكهربية:", "المصدر والأسلاك والمفتاح والمستهلك", "الماء والهواء|العدسة والمرآة|المغناطيس فقط", "من مكوناتها {}."], ["The parts of a circuit include:", "a source, wires, a switch and a load", "water and air|a lens and a mirror|only a magnet", "They include {}."]],

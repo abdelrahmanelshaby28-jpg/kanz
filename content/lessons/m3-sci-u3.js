@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"m3-sci-3-1":"صفحة ٦٥","m3-sci-3-2":"صفحة ٧٥","m3-scie-3-1":"Page 65","m3-scie-3-2":"Page 75"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* m3 (prep 3) science + science_en - unit 3 (built by tools/sciasm9.ps1) */
 (() => {
   // ---------- مولّد أسئلة من معلومات ثنائية اللغة ----------
@@ -54,10 +69,10 @@
   lesson(1, {
     ar: { title: "الوراثة وتنوع الصفات", intro: "لماذا يشبه الأبناء آباءهم ولا يطابقونهم تمامًا؟ إنها الوراثة! 🧬",
       sections: [{ icon: "🧬", h: "المفاهيم الأساسية", html: "<ul><li><b>الوراثة</b>: انتقال الصفات من الآباء إلى الأبناء.</li><li><b>الجين</b>: جزء من DNA يحمل صفة، ويوجد على <b>الكروموسومات</b> داخل النواة.</li><li>لكل صفة <b>جينان</b> (واحد من كل أب).</li><li><b>الصفة السائدة</b> تظهر إذا وجد جين واحد منها (حرف كبير T)، و<b>المتنحية</b> لا تظهر إلا مع جينين متنحيين (tt).</li></ul>" },
-        { icon: "🌱", h: "تجارب مندل", html: "<p>أجرى <b>مندل</b> تجاربه على نبات <b>البازلاء</b>. عند تلقيح نبات طويل نقي (TT) مع قصير (tt) ظهر الجيل الأول كله طويلًا (Tt). وعند تلقيح أفراد الجيل الأول معًا ظهرت النسبة <b>3 : 1</b> (طويل : قصير).</p><p class=\"pg\">📄 صفحة ٦٥</p>" }] },
+        { icon: "🌱", h: "تجارب مندل", html: "<p>أجرى <b>مندل</b> تجاربه على نبات <b>البازلاء</b>. عند تلقيح نبات طويل نقي (TT) مع قصير (tt) ظهر الجيل الأول كله طويلًا (Tt). وعند تلقيح أفراد الجيل الأول معًا ظهرت النسبة <b>3 : 1</b> (طويل : قصير).</p>" }] },
     en: { title: "Heredity and variation of traits", intro: "Why do children look like their parents but not exactly the same? That's heredity! 🧬",
       sections: [{ icon: "🧬", h: "Key ideas", html: "<ul><li><b>Heredity</b>: passing traits from parents to offspring.</li><li><b>Gene</b>: a part of DNA that carries a trait, found on <b>chromosomes</b> in the nucleus.</li><li>Each trait has <b>two genes</b> (one from each parent).</li><li>A <b>dominant</b> trait shows with one gene (capital T); a <b>recessive</b> trait shows only with two recessive genes (tt).</li></ul>" },
-        { icon: "🌱", h: "Mendel's experiments", html: "<p><b>Mendel</b> worked with <b>pea plants</b>. Crossing a pure tall plant (TT) with a short one (tt) gave all tall offspring (Tt). Crossing the first generation together gave a <b>3 : 1</b> ratio (tall : short).</p><p class=\"pg\">📄 Page 65</p>" }] }
+        { icon: "🌱", h: "Mendel's experiments", html: "<p><b>Mendel</b> worked with <b>pea plants</b>. Crossing a pure tall plant (TT) with a short one (tt) gave all tall offspring (Tt). Crossing the first generation together gave a <b>3 : 1</b> ratio (tall : short).</p>" }] }
   }, [
     [["انتقال الصفات من الآباء إلى الأبناء:", "الوراثة", "التكاثر فقط|النمو|الهضم", "{} انتقال الصفات."], ["Passing traits from parents to offspring:", "heredity", "only reproduction|growth|digestion", "{} is passing on traits."]],
     [["الوحدة التي تحمل الصفة الوراثية:", "الجين", "الخلية كاملة|العضو|النسيج", "{} يحمل الصفة."], ["The unit that carries a trait:", "gene", "whole cell|organ|tissue", "A {} carries a trait."]],
@@ -93,10 +108,10 @@
   lesson(2, {
     ar: { title: "الانتخاب الطبيعي والانتخاب الصناعي", intro: "الطبيعة تختار الأصلح للبقاء، والإنسان يختار الصفات التي يريدها. 🦒🌾",
       sections: [{ icon: "🦒", h: "الانتخاب الطبيعي", html: "<p>فكرة <b>داروين</b>: الأفراد تختلف في صفاتها، وتنتج أعدادًا كبيرة، وتتنافس على الغذاء والمكان. الفرد الذي يحمل صفة تناسب بيئته <b>يبقى ويتكاثر</b> وينقل صفته للأبناء، ويسمى ذلك <b>البقاء للأصلح</b>. مثال: الثعلب الصحراوي له أذنان كبيرتان لطرد الحرارة، والقطبي أذناه صغيرتان لحفظ الحرارة.</p>" },
-        { icon: "🌾", h: "الانتخاب الصناعي", html: "<p>يختار <b>الإنسان</b> الأفراد ذات الصفات المرغوبة للتكاثر، مثل: أبقار تنتج لبنًا أكثر، قمح مقاوم للجفاف، سلالات الكلاب المختلفة. وهو أسرع من الانتخاب الطبيعي.</p><p class=\"pg\">📄 صفحة ٧٥</p>" }] },
+        { icon: "🌾", h: "الانتخاب الصناعي", html: "<p>يختار <b>الإنسان</b> الأفراد ذات الصفات المرغوبة للتكاثر، مثل: أبقار تنتج لبنًا أكثر، قمح مقاوم للجفاف، سلالات الكلاب المختلفة. وهو أسرع من الانتخاب الطبيعي.</p>" }] },
     en: { title: "Natural and artificial selection", intro: "Nature selects the fittest to survive, while humans select the traits they want. 🦒🌾",
       sections: [{ icon: "🦒", h: "Natural selection", html: "<p><b>Darwin</b>'s idea: individuals vary, produce many offspring and compete for food and space. An individual with a trait that suits its environment <b>survives and reproduces</b>, passing the trait on: <b>survival of the fittest</b>. Example: desert foxes have big ears to lose heat; Arctic foxes have small ears to keep heat.</p>" },
-        { icon: "🌾", h: "Artificial selection", html: "<p><b>Humans</b> choose individuals with desired traits to breed, e.g. cows that give more milk, drought-resistant wheat, different dog breeds. It is faster than natural selection.</p><p class=\"pg\">📄 Page 75</p>" }] }
+        { icon: "🌾", h: "Artificial selection", html: "<p><b>Humans</b> choose individuals with desired traits to breed, e.g. cows that give more milk, drought-resistant wheat, different dog breeds. It is faster than natural selection.</p>" }] }
   }, [
     [["صاحب نظرية الانتخاب الطبيعي:", "داروين", "مندل|أورستد|فاراداي", "صاحب الانتخاب الطبيعي {}."], ["The scientist behind natural selection:", "Darwin", "Mendel|Oersted|Faraday", "Natural selection is {}'s idea."]],
     [["في الانتخاب الطبيعي يبقى:", "الأصلح لبيئته", "الأكبر حجمًا دائمًا|الأضعف|الأسرع دائمًا", "يبقى {}."], ["In natural selection, the one that survives is:", "the best suited to its environment", "always the biggest|the weakest|always the fastest", "{} survives."]],
