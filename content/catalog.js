@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ev";
+window.BUILD = "20261222ew";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1570,8 +1570,8 @@ LESSONS["m3/religion"] = [
       L("m2-en-5-3", "m2-en-u5.js", "Unit 5: Around the World", "Travel writing"),
       L("m2-en-6-1", "m2-en-u6.js", "Unit 6: Young Innovators", "Turning ideas into impact"),
       L("m2-en-6-2", "m2-en-u6.js", "Unit 6: Young Innovators", "Inspiring young inventors"),
-      L("m2-en-6-3", "m2-en-u6.js", "Unit 6: Young Innovators", "An invention for my community"),
       L("m2-en-6-4", "m2-en-u6b.js", "Unit 6: Young Innovators", "Grammar: First and Second Conditionals"),
+      L("m2-en-6-3", "m2-en-u6.js", "Unit 6: Young Innovators", "An invention for my community"),
       L("m2-en-6-5", "m2-en-u6b.js", "Unit 6: Young Innovators", "Review 2: Units 4-6")
     ];
   })();
