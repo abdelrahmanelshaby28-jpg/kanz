@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p5-math-3-1":"صفحة ٦٥","p5-math-3-2":"صفحة ٦٨","p5-math-3-3":"صفحة ٧٢","p5-math-3-4":"صفحة ٧٥","p5-math-3-5":"صفحة ٧٨"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الخامس الابتدائي — الرياضيات (عربي) — الفصل الدراسي الأول — p5-math-u3.js
    الوحدة 3: ضرب الأعداد الصحيحة — من كتاب الوزارة Math_Ar_prim5_t1.pdf (142 صفحة؛ أرقام الصفحات هنا أرقام الصفحات المطبوعة).
    5 درسًا: ١٠٠ سؤال لكل درس، ١٠ مستويات × ١٠، أربعة اختيارات مختلفة، وشرح مع كل سؤال. */

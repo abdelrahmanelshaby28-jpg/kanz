@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p5-math-4-1":"صفحة ٨١","p5-math-4-2":"صفحة ٨٣","p5-math-4-3":"صفحة ٨٥","p5-math-4-4":"صفحة ٨٧","p5-math-4-5":"صفحة ٨٩"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الخامس الابتدائي — الرياضيات (عربي) — الفصل الدراسي الأول — p5-math-u4.js
    الوحدة 4: القسمة على أعداد صحيحة — من كتاب الوزارة Math_Ar_prim5_t1.pdf (142 صفحة؛ أرقام الصفحات هنا أرقام الصفحات المطبوعة).
    5 درسًا: ١٠٠ سؤال لكل درس، ١٠ مستويات × ١٠، أربعة اختيارات مختلفة، وشرح مع كل سؤال. */

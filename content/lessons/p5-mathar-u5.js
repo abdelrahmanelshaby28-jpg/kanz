@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p5-math-5-1":"صفحة ٩٢","p5-math-5-2":"صفحة ٩٥","p5-math-5-3":"صفحة ٩٧","p5-math-5-4":"صفحة ٩٩","p5-math-5-5":"صفحة ١٠١","p5-math-5-6":"صفحة ١٠٣","p5-math-5-7":"صفحة ١٠٥","p5-math-5-8":"صفحة ١٠٨","p5-math-5-9":"صفحة ١١٠","p5-math-5-10":"صفحة ١١٢","p5-math-5-11":"صفحة ١١٤","p5-math-5-12":"صفحة ١١٦","p5-math-5-13":"صفحة ١١٨"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الخامس الابتدائي — الرياضيات (عربي) — الفصل الدراسي الأول — p5-math-u5.js
    الوحدة 5: عمليتا الضرب والقسمة مع الكسور العشرية — من كتاب الوزارة Math_Ar_prim5_t1.pdf (142 صفحة؛ أرقام الصفحات هنا أرقام الصفحات المطبوعة).
    13 درسًا: ١٠٠ سؤال لكل درس، ١٠ مستويات × ١٠، أربعة اختيارات مختلفة، وشرح مع كل سؤال. */

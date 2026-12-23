@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p5-math-2-1":"صفحة ٤٤","p5-math-2-2":"صفحة ٤٧","p5-math-2-3":"صفحة ٤٩","p5-math-2-4":"صفحة ٥١","p5-math-2-5":"صفحة ٥٤","p5-math-2-6":"صفحة ٥٦","p5-math-2-7":"صفحة ٥٩","p5-math-2-8":"صفحة ٦٢"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الخامس الابتدائي — الرياضيات (عربي) — الفصل الدراسي الأول — p5-math-u2.js
    الوحدة 2: العلاقات بين الأعداد — من كتاب الوزارة Math_Ar_prim5_t1.pdf (142 صفحة؛ أرقام الصفحات هنا أرقام الصفحات المطبوعة).
    8 درسًا: ١٠٠ سؤال لكل درس، ١٠ مستويات × ١٠، أربعة اختيارات مختلفة، وشرح مع كل سؤال. */

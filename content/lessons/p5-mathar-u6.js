@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p5-math-6-1":"صفحة ١٢١","p5-math-6-2":"صفحة ١٢٣","p5-math-6-3":"صفحة ١٢٥","p5-math-6-4":"صفحة ١٢٧"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الخامس الابتدائي — الرياضيات (عربي) — الفصل الدراسي الأول — p5-math-u6.js
    الوحدة 6: التعبيرات العددية والأنماط — من كتاب الوزارة Math_Ar_prim5_t1.pdf (142 صفحة؛ أرقام الصفحات هنا أرقام الصفحات المطبوعة).
    4 درسًا: ١٠٠ سؤال لكل درس، ١٠ مستويات × ١٠، أربعة اختيارات مختلفة، وشرح مع كل سؤال. */

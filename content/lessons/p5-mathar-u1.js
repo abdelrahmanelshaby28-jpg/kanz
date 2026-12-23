@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p5-math-1-1":"صفحة ٣","p5-math-1-2":"صفحة ٧","p5-math-1-3":"صفحة ١١","p5-math-1-4":"صفحة ١٥","p5-math-1-5":"صفحة ١٧","p5-math-1-6":"صفحة ٢٠","p5-math-1-7":"صفحة ٢٢","p5-math-1-8":"صفحة ٢٩","p5-math-1-9":"صفحة ٣٤","p5-math-1-10":"صفحة ٣٧","p5-math-1-11":"صفحة ٤٠"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الخامس الابتدائي — الرياضيات (عربي) — الفصل الدراسي الأول — p5-math-u1.js
    الوحدة 1: القيمة المكانية للأعداد العشرية وحسابها — من كتاب الوزارة Math_Ar_prim5_t1.pdf (142 صفحة؛ أرقام الصفحات هنا أرقام الصفحات المطبوعة).
    11 درسًا: ١٠٠ سؤال لكل درس، ١٠ مستويات × ١٠، أربعة اختيارات مختلفة، وشرح مع كل سؤال. */
