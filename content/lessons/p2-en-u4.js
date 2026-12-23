@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p2-en-14":"Page 50","p2-en-15":"Page 53","p2-en-16":"Page 57","p2-en-17":"Page 60"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — Grade 2 — English — Term 1 — p2-en-u4.js
    4 lessons from the Egyptian Ministry of Education student book (printed pages 1-104).
    100 questions per lesson, 10 levels x 10, four distinct options, an explanation on every question. */
