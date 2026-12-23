@@ -30,17 +30,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261222ga">
+  <link rel="stylesheet" href="assets/style.css?v=20261222gb">
   <!-- إحصاء الزيارات: GoatCounter — بدون كوكيز، وبيعد كل صفحة درس لوحدها -->
   <script data-goatcounter="https://kanz-lessons.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="//gc.zgo.at/count.js"></script>
   <script>
     (function () {
+      var last = null, tries = 0;
       function send() {
-        if (!window.goatcounter || !window.goatcounter.count) return;
-        window.goatcounter.count({ path: location.pathname + (location.hash || "") , title: document.title });
+        if (!(window.goatcounter && window.goatcounter.count)) {
+          if (++tries < 25) setTimeout(send, 200);
+          return;
+        }
+        var p = location.pathname + (location.hash || "");
+        if (p === last) return;
+        last = p;
+        window.goatcounter.count({ path: p, title: document.title });
       }
-      window.addEventListener("hashchange", send);
-      window.addEventListener("load", send);
+      window.addEventListener("hashchange", function () { last = null; send(); });
+      send();
     })();
   </script>
 </head>
