@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdelrahmanelshaby28-jpg.github.io/kanz/sitemap.xml
