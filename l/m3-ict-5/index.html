@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شرح درس معالجة أخطاء مدخلات المستخدم — الصف الثالث الإعدادي · تكنولوجيا المعلومات | كنز</title>
+<meta name="description" content="المستخدم ممكن يكتب حروف مكان الرقم أو يسيب الخانة فاضية. لو البرنامج مش مستعد، هيقف بخطأ. تعالَ نتعلم try وexcept والتحقق من المدخلات.">
+<link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-5/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="كنز">
+<meta property="og:title" content="شرح درس معالجة أخطاء مدخلات المستخدم — الصف الثالث الإعدادي · تكنولوجيا المعلومات | كنز">
+<meta property="og:description" content="المستخدم ممكن يكتب حروف مكان الرقم أو يسيب الخانة فاضية. لو البرنامج مش مستعد، هيقف بخطأ. تعالَ نتعلم try وexcept والتحقق من المدخلات.">
+<meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+<meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-5/">
+<link rel="icon" href="/kanz/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/kanz/assets/static.css">
+</head>
+<body>
+<header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m3-ict-5">التطبيق</a></header>
+<main>
+<nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m3">الصف الثالث الإعدادي</a> › <a href="/kanz/#/g/m3/ict">تكنولوجيا المعلومات</a></nav>
+<h1>معالجة أخطاء مدخلات المستخدم</h1>
+<p class="intro">المستخدم ممكن يكتب حروف مكان الرقم أو يسيب الخانة فاضية. لو البرنامج مش مستعد، هيقف بخطأ. تعالَ نتعلم try وexcept والتحقق من المدخلات.</p>
+<section class="sec"><h2>⌨️ input() ترجع نصًّا</h2><p>الدالة <code>input()</code> تُرجع <b>نصًّا</b> دائمًا، حتى لو كتب المستخدم رقمًا.</p>
+      <pre><code>age = input("اكتب عمرك: ")
+print(type(age))   # str</code></pre>
+      <p>لذلك نحتاج <b>تحويلًا</b> إلى رقم.</p></section>
+<section class="sec"><h2>🔢 التحويل</h2><pre><code>age = int(input("اكتب عمرك: "))
+price = float(input("اكتب السعر: "))</code></pre>
+      <p>ولو كتب المستخدم نصًّا غير رقمي ⇒ <code>ValueError</code>.</p></section>
+<section class="sec"><h2>🛡️ try و except</h2><pre><code>try:
+    age = int(input("اكتب عمرك: "))
+    print("عمرك", age)
+except ValueError:
+    print("خطأ: اكتب رقمًا صحيحًا")</code></pre>
+      <p><b>try</b> فيها الكود المعرّض للخطأ، و<b>except</b> تعالج الخطأ بلا توقف البرنامج.</p></section>
+<section class="sec"><h2>🔁 التحقق والتكرار</h2><pre><code>while True:
+    try:
+        age = int(input("اكتب عمرك: "))
+        if age &gt; 0:
+            break
+        print("العمر يجب أن يكون أكبر من صفر")
+    except ValueError:
+        print("اكتب رقمًا صحيحًا")</code></pre>
+      <p>وهكذا نضمن <b>مدخلًا صحيحًا</b> قبل المتابعة.</p></section>
+<section class="sec"><h2>💡 أفضل الممارسات</h2><ul><li><b>رسالة واضحة</b> عند الخطأ.</li>
+      <li><b>التحقق</b> من النطاق (لا عمر سالب).</li>
+      <li><b>عدم</b> إظهار تفاصيل تقنية للمستخدم.</li>
+      <li><b>اختبار</b> بمدخلات خاطئة قبل التسليم.</li></ul></section>
+
+<section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">input() تُرجع…</p><ul class="opts"><li>نصًّا</li><li>قائمة</li><li>رقمًا</li><li>لا شيء</li></ul><details><summary>الإجابة والشرح</summary><p>نصًّا</p><p class="expl">معلومة.</p></details></li><li><p class="q">لتحويل النص إلى عدد صحيح نستخدم…</p><ul class="opts"><li>str()</li><li>لا شيء</li><li>float()</li><li>int()</li></ul><details><summary>الإجابة والشرح</summary><p>int()</p><p class="expl">دالة.</p></details></li><li><p class="q">لتحويل النص إلى عدد عشري نستخدم…</p><ul class="opts"><li>float()</li><li>لا شيء</li><li>str()</li><li>int()</li></ul><details><summary>الإجابة والشرح</summary><p>float()</p><p class="expl">دالة.</p></details></li><li><p class="q">الخطأ عند إدخال نص مكان رقم يُسمّى…</p><ul class="opts"><li>IndexError</li><li>لا شيء</li><li>ValueError</li><li>TypeError</li></ul><details><summary>الإجابة والشرح</summary><p>ValueError</p><p class="expl">خطأ.</p></details></li><li><p class="q">لمعالجة الخطأ نستخدم…</p><ul class="opts"><li>try/except</li><li>لا شيء</li><li>if فقط</li><li>لا ينطبق</li></ul><details><summary>الإجابة والشرح</summary><p>try/except</p><p class="expl">بنية.</p></details></li></ol></section>
+<p class="cta-wrap"><a class="cta" href="/kanz/#/l/m3-ict-5">حلّ الدرس كامل في التطبيق ←</a></p>
+<nav class="pager"><a rel="prev" href="/kanz/l/m3-ict-4/">→ الدرس السابق: الدوال ذات المعاملات</a><a rel="next" href="/kanz/l/m3-ict-6/">الدرس التالي: التنبؤ باستخدام نموذج الذكاء الاصطناعي ←</a></nav>
+</main>
+<footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
+</body>
+</html>

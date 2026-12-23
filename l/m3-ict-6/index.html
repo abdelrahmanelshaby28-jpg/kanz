@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شرح درس التنبؤ باستخدام نموذج الذكاء الاصطناعي — الصف الثالث الإعدادي · تكنولوجيا المعلومات | كنز</title>
+<meta name="description" content="النموذج الخطي أبسط نماذج التنبؤ: معادلة مستقيم. بتديه رقم، بيرجع لك توقع. تعالَ نكتبه في Python ونستخدمه ونعرف حدوده.">
+<link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-6/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="كنز">
+<meta property="og:title" content="شرح درس التنبؤ باستخدام نموذج الذكاء الاصطناعي — الصف الثالث الإعدادي · تكنولوجيا المعلومات | كنز">
+<meta property="og:description" content="النموذج الخطي أبسط نماذج التنبؤ: معادلة مستقيم. بتديه رقم، بيرجع لك توقع. تعالَ نكتبه في Python ونستخدمه ونعرف حدوده.">
+<meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+<meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-6/">
+<link rel="icon" href="/kanz/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/kanz/assets/static.css">
+</head>
+<body>
+<header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m3-ict-6">التطبيق</a></header>
+<main>
+<nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m3">الصف الثالث الإعدادي</a> › <a href="/kanz/#/g/m3/ict">تكنولوجيا المعلومات</a></nav>
+<h1>التنبؤ باستخدام نموذج الذكاء الاصطناعي</h1>
+<p class="intro">النموذج الخطي أبسط نماذج التنبؤ: معادلة مستقيم. بتديه رقم، بيرجع لك توقع. تعالَ نكتبه في Python ونستخدمه ونعرف حدوده.</p>
+<section class="sec"><h2>📈 المعادلة الخطية</h2><p><b>النموذج الخطي</b>: <code>y = m * x + b</code></p>
+      <ul><li><b>y</b>: القيمة المتوقعة.</li>
+      <li><b>x</b>: المدخل.</li>
+      <li><b>m</b>: الميل (مقدار التغيّر).</li>
+      <li><b>b</b>: الثابت (قيمة y عند x = 0).</li></ul>
+      <p>مثال: درجة متوقعة = 5 × ساعات الدراسة + 40.</p></section>
+<section class="sec"><h2>🐍 التنفيذ في Python</h2><pre><code>def predict(hours, m=5, b=40):
+    return m * hours + b
+
+print(predict(2))   # 50
+print(predict(6))   # 70</code></pre>
+      <p>الدالة <b>معاملات</b> لها قيم افتراضية، فتعمل مع أي عدد ساعات.</p></section>
+<section class="sec"><h2>🎯 قياس الدقة</h2><p>نقارن <b>التوقع</b> بالقيمة <b>الحقيقية</b>:</p>
+      <pre><code>real = 68
+pred = predict(6)
+error = abs(real - pred)
+print(error)   # 2</code></pre>
+      <p>وكلما قلّ <b>الخطأ</b> كان النموذج أفضل.</p></section>
+<section class="sec"><h2>⚠️ حدود النموذج الخطي</h2><ul><li>يفترض علاقة <b>مستقيمة</b> بين المدخل والمخرج.</li>
+      <li>لا يناسب العلاقات <b>المنحنية</b> أو المعقدة.</li>
+      <li>يحتاج بيانات <b>ممثّلة</b> للواقع.</li>
+      <li>التنبؤ خارج نطاق البيانات قد يكون <b>غير دقيق</b>.</li></ul></section>
+<section class="sec"><h2>💡 خطوات التنبؤ</h2><ol><li>حدّد <b>المدخل</b> والمخرج.</li>
+      <li>احصل على <b>بيانات</b> سابقة.</li>
+      <li>قدّر <b>m و b</b> من البيانات.</li>
+      <li><b>توقّع</b> ثم <b>قارن</b> بالواقع.</li></ol></section>
+
+<section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">النموذج الخطي معادلته…</p><ul class="opts"><li>y = m + x + b + x</li><li>لا شيء</li><li>y = x^2</li><li>y = m * x + b</li></ul><details><summary>الإجابة والشرح</summary><p>y = m * x + b</p><p class="expl">معادلة.</p></details></li><li><p class="q">m في النموذج الخطي تمثّل…</p><ul class="opts"><li>الميل</li><li>لا شيء</li><li>المخرج</li><li>الثابت</li></ul><details><summary>الإجابة والشرح</summary><p>الميل</p><p class="expl">مفهوم.</p></details></li><li><p class="q">b في النموذج الخطي تمثّل…</p><ul class="opts"><li>الميل</li><li>لا شيء</li><li>الثابت</li><li>المدخل</li></ul><details><summary>الإجابة والشرح</summary><p>الثابت</p><p class="expl">مفهوم.</p></details></li><li><p class="q">x في النموذج…</p><ul class="opts"><li>المدخل</li><li>لا شيء</li><li>المخرج</li><li>لا ينطبق</li></ul><details><summary>الإجابة والشرح</summary><p>المدخل</p><p class="expl">مفهوم.</p></details></li><li><p class="q">y في النموذج…</p><ul class="opts"><li>المدخل</li><li>لا ينطبق</li><li>لا شيء</li><li>القيمة المتوقعة</li></ul><details><summary>الإجابة والشرح</summary><p>القيمة المتوقعة</p><p class="expl">مفهوم.</p></details></li></ol></section>
+<p class="cta-wrap"><a class="cta" href="/kanz/#/l/m3-ict-6">حلّ الدرس كامل في التطبيق ←</a></p>
+<nav class="pager"><a rel="prev" href="/kanz/l/m3-ict-5/">→ الدرس السابق: معالجة أخطاء مدخلات المستخدم</a><a rel="next" href="/kanz/l/m3-ict-7/">الدرس التالي: الذكاء الاصطناعي وحقوق الملكية الفكرية ←</a></nav>
+</main>
+<footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
+</body>
+</html>

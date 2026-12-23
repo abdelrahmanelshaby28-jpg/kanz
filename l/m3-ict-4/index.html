@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شرح درس الدوال ذات المعاملات — الصف الثالث الإعدادي · تكنولوجيا المعلومات | كنز</title>
+<meta name="description" content="لو كررت نفس الكود كل مرة، هتتعب وتغلط. الدالة بتخليك تكتب الحل مرة وتستخدمه كثير. تعالَ نتعلم تعريف الدالة والمعاملات والقيمة المرجعة.">
+<link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-4/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="كنز">
+<meta property="og:title" content="شرح درس الدوال ذات المعاملات — الصف الثالث الإعدادي · تكنولوجيا المعلومات | كنز">
+<meta property="og:description" content="لو كررت نفس الكود كل مرة، هتتعب وتغلط. الدالة بتخليك تكتب الحل مرة وتستخدمه كثير. تعالَ نتعلم تعريف الدالة والمعاملات والقيمة المرجعة.">
+<meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+<meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-4/">
+<link rel="icon" href="/kanz/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/kanz/assets/static.css">
+</head>
+<body>
+<header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m3-ict-4">التطبيق</a></header>
+<main>
+<nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m3">الصف الثالث الإعدادي</a> › <a href="/kanz/#/g/m3/ict">تكنولوجيا المعلومات</a></nav>
+<h1>الدوال ذات المعاملات</h1>
+<p class="intro">لو كررت نفس الكود كل مرة، هتتعب وتغلط. الدالة بتخليك تكتب الحل مرة وتستخدمه كثير. تعالَ نتعلم تعريف الدالة والمعاملات والقيمة المرجعة.</p>
+<section class="sec"><h2>🧩 ما الدالة؟</h2><p><b>الدالة</b> (Function): <b>مجموعة أوامر</b> لها اسم، تُنفَّذ عند استدعائها.</p>
+      <pre><code>def greet():
+    print("مرحبًا")</code></pre>
+      <p>الاستدعاء: <code>greet()</code>.</p></section>
+<section class="sec"><h2>🎛️ المعاملات (Parameters)</h2><p><b>المعاملات</b>: قيم تُمرَّر للدالة لتغيير عملها.</p>
+      <pre><code>def greet(name):
+    print("مرحبًا", name)
+
+greet("Ahmed")</code></pre>
+      <p><b>name</b> معامل، و<b>"Ahmed"</b> وسيط (Argument) عند الاستدعاء.</p></section>
+<section class="sec"><h2>↩️ القيمة المرجعة return</h2><pre><code>def add(a, b):
+    return a + b
+
+result = add(3, 5)
+print(result)   # 8</code></pre>
+      <p><b>return</b> تُرجع قيمة تُستخدم لاحقًا، أما <b>print</b> فتُظهرها فقط.</p></section>
+<section class="sec"><h2>🧮 مثال: متوسط الدرجات</h2><pre><code>def average(marks):
+    total = 0
+    for m in marks:
+        total = total + m
+    return total / len(marks)
+
+print(average([80, 90, 100]))  # 90.0</code></pre>
+      <p>الدالة تعمل مع أي قائمة درجات ⇒ <b>عمومية</b>.</p></section>
+<section class="sec"><h2>⚠️ أخطاء شائعة</h2><ul><li>نسيان <b>return</b> فتكون النتيجة <code>None</code>.</li>
+      <li>عدد وسائط مختلف عن عدد المعاملات ⇒ <code>TypeError</code>.</li>
+      <li>استخدام متغيّر محلي خارج الدالة.</li>
+      <li>اسم دالة غير معبّر عن وظيفتها.</li></ul></section>
+
+<section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">الدالة هي…</p><ul class="opts"><li>متغير</li><li>لا شيء</li><li>مجموعة أوامر لها اسم تُنفَّذ عند الاستدعاء</li><li>قائمة</li></ul><details><summary>الإجابة والشرح</summary><p>مجموعة أوامر لها اسم تُنفَّذ عند الاستدعاء</p><p class="expl">تعريف.</p></details></li><li><p class="q">لتعريف دالة في Python نستخدم…</p><ul class="opts"><li>def</li><li>for</li><li>if</li><li>لا شيء</li></ul><details><summary>الإجابة والشرح</summary><p>def</p><p class="expl">معلومة.</p></details></li><li><p class="q">المعاملات هي…</p><ul class="opts"><li>نتائج الدالة</li><li>لا ينطبق</li><li>لا شيء</li><li>قيم تُمرَّر للدالة</li></ul><details><summary>الإجابة والشرح</summary><p>قيم تُمرَّر للدالة</p><p class="expl">تعريف.</p></details></li><li><p class="q">return تُستخدم لـ…</p><ul class="opts"><li>إرجاع قيمة</li><li>لا ينطبق</li><li>لا شيء</li><li>طباعة فقط</li></ul><details><summary>الإجابة والشرح</summary><p>إرجاع قيمة</p><p class="expl">معلومة.</p></details></li><li><p class="q">print داخل الدالة…</p><ul class="opts"><li>تُرجع قيمة</li><li>لا ينطبق</li><li>تُظهر النتيجة ولا تُرجعها</li><li>لا شيء</li></ul><details><summary>الإجابة والشرح</summary><p>تُظهر النتيجة ولا تُرجعها</p><p class="expl">معلومة.</p></details></li></ol></section>
+<p class="cta-wrap"><a class="cta" href="/kanz/#/l/m3-ict-4">حلّ الدرس كامل في التطبيق ←</a></p>
+<nav class="pager"><a rel="prev" href="/kanz/l/m3-ict-3/">→ الدرس السابق: السلاسل النصية Strings والقوائم Lists</a><a rel="next" href="/kanz/l/m3-ict-5/">الدرس التالي: معالجة أخطاء مدخلات المستخدم ←</a></nav>
+</main>
+<footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
+</body>
+</html>

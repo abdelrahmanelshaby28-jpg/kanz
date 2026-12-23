@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شرح درس السلاسل النصية Strings والقوائم Lists — الصف الثالث الإعدادي · تكنولوجيا المعلومات | كنز</title>
+<meta name="description" content="في Python النصوص بتتخزن في String، والمجموعات في List. وللتعامل معاهم قواعد مهمة: الفهرسة تبدأ من صفر، والتقطيع، والدوال الجاهزة. تعالَ نتعلمها بأمثلة.">
+<link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-3/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="كنز">
+<meta property="og:title" content="شرح درس السلاسل النصية Strings والقوائم Lists — الصف الثالث الإعدادي · تكنولوجيا المعلومات | كنز">
+<meta property="og:description" content="في Python النصوص بتتخزن في String، والمجموعات في List. وللتعامل معاهم قواعد مهمة: الفهرسة تبدأ من صفر، والتقطيع، والدوال الجاهزة. تعالَ نتعلمها بأمثلة.">
+<meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+<meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-3/">
+<link rel="icon" href="/kanz/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/kanz/assets/static.css">
+</head>
+<body>
+<header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m3-ict-3">التطبيق</a></header>
+<main>
+<nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m3">الصف الثالث الإعدادي</a> › <a href="/kanz/#/g/m3/ict">تكنولوجيا المعلومات</a></nav>
+<h1>السلاسل النصية Strings والقوائم Lists</h1>
+<p class="intro">في Python النصوص بتتخزن في String، والمجموعات في List. وللتعامل معاهم قواعد مهمة: الفهرسة تبدأ من صفر، والتقطيع، والدوال الجاهزة. تعالَ نتعلمها بأمثلة.</p>
+<section class="sec"><h2>🔤 السلسلة النصية String</h2><p><b>String</b>: سلسلة من الحروف بين علامتي تنصيص.</p>
+      <pre><code>name = "Ahmed"
+print(name[0])    # A
+print(name[-1])   # d
+print(len(name))  # 5</code></pre>
+      <p><b>الفهرسة تبدأ من 0</b>، و<b>-1</b> تعني آخر حرف.</p></section>
+<section class="sec"><h2>✂️ التقطيع والدوال</h2><pre><code>s = "Python"
+print(s[0:3])      # Pyt
+print(s.upper())   # PYTHON
+print(s.lower())   # python
+print(s.replace("P","J"))  # Jython
+print("th" in s)   # True</code></pre>
+      <p>التقطيع <code>s[start:end]</code> يأخذ من <b>start</b> حتى <b>قبل end</b>.</p></section>
+<section class="sec"><h2>📋 القوائم List</h2><p><b>List</b>: مجموعة عناصر بين <b>أقواس مربعة</b>، ويمكن تعديلها.</p>
+      <pre><code>marks = [80, 90, 75]
+marks.append(100)   # إضافة في النهاية
+print(marks[0])     # 80
+print(len(marks))   # 4
+marks[1] = 95       # تعديل</code></pre>
+      <p>ومن دوالها: <code>append</code> و<code>insert</code> و<code>remove</code> و<code>pop</code> و<code>sort</code>.</p></section>
+<section class="sec"><h2>🔁 المرور على العناصر</h2><pre><code>for m in marks:
+    print(m)
+
+total = 0
+for m in marks:
+    total = total + m
+print(total / len(marks))</code></pre>
+      <p>وهكذا نحسب <b>المتوسط</b> بلا تكرار يدوي.</p></section>
+<section class="sec"><h2>💡 أخطاء شائعة</h2><ul><li>الفهرسة من <b>1</b> بدل <b>0</b>.</li>
+      <li>تجاوز طول السلسلة ⇒ <code>IndexError</code>.</li>
+      <li>نسيان علامات التنصيص للنص.</li>
+      <li>استخدام دوال النص على قائمة أو العكس.</li></ul></section>
+
+<section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">String في Python هي…</p><ul class="opts"><li>سلسلة نصية بين تنصيص</li><li>لا شيء</li><li>دالة</li><li>قائمة أرقام</li></ul><details><summary>الإجابة والشرح</summary><p>سلسلة نصية بين تنصيص</p><p class="expl">تعريف.</p></details></li><li><p class="q">List في Python هي…</p><ul class="opts"><li>نص</li><li>لا شيء</li><li>مجموعة عناصر بين أقواس مربعة</li><li>دالة</li></ul><details><summary>الإجابة والشرح</summary><p>مجموعة عناصر بين أقواس مربعة</p><p class="expl">تعريف.</p></details></li><li><p class="q">الفهرسة في Python تبدأ من…</p><ul class="opts"><li>0</li><li>-1</li><li>1</li><li>لا شيء</li></ul><details><summary>الإجابة والشرح</summary><p>0</p><p class="expl">قاعدة.</p></details></li><li><p class="q">name[-1] تعني…</p><ul class="opts"><li>أول حرف</li><li>لا شيء</li><li>خطأ دائمًا</li><li>آخر حرف</li></ul><details><summary>الإجابة والشرح</summary><p>آخر حرف</p><p class="expl">مفهوم.</p></details></li><li><p class="q">len() تُرجع…</p><ul class="opts"><li>آخر عنصر</li><li>لا شيء</li><li>عدد العناصر أو الحروف</li><li>أول عنصر</li></ul><details><summary>الإجابة والشرح</summary><p>عدد العناصر أو الحروف</p><p class="expl">دالة.</p></details></li></ol></section>
+<p class="cta-wrap"><a class="cta" href="/kanz/#/l/m3-ict-3">حلّ الدرس كامل في التطبيق ←</a></p>
+<nav class="pager"><a rel="prev" href="/kanz/l/m3-ict-2/">→ الدرس السابق: خوارزميات الذكاء الاصطناعي</a><a rel="next" href="/kanz/l/m3-ict-4/">الدرس التالي: الدوال ذات المعاملات ←</a></nav>
+</main>
+<footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
+</body>
+</html>
