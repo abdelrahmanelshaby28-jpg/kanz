@@ -56,7 +56,7 @@
       "Ahmed Zewail was born in Damanhour in 1946. As a boy he loved science and spent hours doing small experiments at home.",
       "He studied chemistry at Alexandria University and then travelled to the USA to continue his studies. He worked very hard and discovered a way to watch chemical reactions in tiny parts of a second called femtoseconds.",
       "In 1999 he won the Nobel Prize in Chemistry. He never forgot Egypt and wanted young Egyptians to have a modern place to study science."]),
-      { icon: "🔤", h: "Grammar: past simple", html: "<p>Regular verbs add <b>-ed</b>: study → <b>studied</b>, travel → <b>travelled</b>, discover → <b>discovered</b>. Irregular verbs: be → <b>was/were</b>, win → <b>won</b>, spend → <b>spent</b>, forget → <b>forgot</b>.</p>" }] }, [
+      { icon: "🔤", h: "Grammar: past simple", html: "<p>Regular verbs add <b>-ed</b>: study → <b>studied</b>, travel → <b>travelled</b>, discover → <b>discovered</b>. Irregular verbs: be → <b>was/were</b>, win → <b>won</b>, spend → <b>spent</b>, forget → <b>forgot</b>.</p><p class=\"pg\">📄 Page 42</p>" }] }, [
     ["Ahmed Zewail was born in:", "Damanhour", "Aswan|Suez|Minya", "Zewail was born in {}."],
     ["Zewail was born in:", "1946", "1999|1973|1920", "He was born in {}."],
     ["As a boy Zewail loved:", "science", "football only|painting only|cooking", "As a boy he loved {}."],
@@ -93,7 +93,7 @@
       "Ibn al-Haytham was a great Arab thinker who lived about a thousand years ago. He studied light and explained how our eyes see. Many people call him the father of optics.",
       "Hypatia of Alexandria was a teacher of mathematics and astronomy. Students came from far away to listen to her.",
       "Today, firefighters and doctors are everyday heroes. They are brave, kind and ready to help others, even when it is dangerous."]),
-      { icon: "🔤", h: "Grammar: adjectives of character", html: "<p>We describe people with adjectives: <b>brave, kind, clever, patient, generous, determined, honest</b>. Pattern: <i>He was very clever.</i> / <i>She is a patient teacher.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: adjectives of character", html: "<p>We describe people with adjectives: <b>brave, kind, clever, patient, generous, determined, honest</b>. Pattern: <i>He was very clever.</i> / <i>She is a patient teacher.</i></p><p class=\"pg\">📄 Page 44</p>" }] }, [
     ["Ibn al-Haytham studied:", "light", "animals|music|money", "Ibn al-Haytham studied {}."],
     ["Ibn al-Haytham lived about ___ years ago.", "a thousand", "ten|fifty|a million", "He lived about {} years ago."],
     ["Ibn al-Haytham explained how our ___ see.", "eyes", "ears|hands|feet", "He explained how our {} see."],
@@ -130,7 +130,7 @@
       "Dr Mohamed Ghoneim is an Egyptian doctor who specialised in kidney diseases. He studied medicine and then worked at Mansoura University.",
       "He had a dream: to build a specialised centre for urology and kidneys in Egypt. With hard work and help from the community, the Urology and Nephrology Center in Mansoura opened in 1983.",
       "The center became famous around the world. It treats patients for free or at low cost, and it has trained many young doctors. Dr Ghoneim showed that one person's dream can make a big difference."]),
-      { icon: "🔤", h: "Grammar: so / because / but", html: "<p><b>because</b> gives a reason: <i>He worked hard because he had a dream.</i> <b>so</b> gives a result: <i>He had a dream, so he worked hard.</i> <b>but</b> shows contrast: <i>It was difficult, but he didn't give up.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: so / because / but", html: "<p><b>because</b> gives a reason: <i>He worked hard because he had a dream.</i> <b>so</b> gives a result: <i>He had a dream, so he worked hard.</i> <b>but</b> shows contrast: <i>It was difficult, but he didn't give up.</i></p><p class=\"pg\">📄 Page 50</p>" }] }, [
     ["Dr Ghoneim specialised in ___ diseases.", "kidney", "eye|skin|tooth", "He specialised in {} diseases."],
     ["Dr Ghoneim worked at ___ University.", "Mansoura", "Cairo|Assiut|Helwan", "He worked at {} University."],
     ["His dream was to build a specialised:", "centre for urology and kidneys", "football stadium|shopping mall|hotel", "He dreamed of building a {}."],

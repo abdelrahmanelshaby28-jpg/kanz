@@ -56,7 +56,7 @@
       "Salma is a visual learner. She remembers things best when she sees pictures, charts and mind maps.",
       "Her friend Ziad is an auditory learner. He likes to listen to explanations and podcasts, and he often reads his notes aloud.",
       "Their classmate Nour is a kinaesthetic learner. She learns by doing: building models, doing experiments and moving around. Their teacher says that good learners try different methods and find what works best for them."]),
-      { icon: "🔤", h: "Grammar: like / love / enjoy + -ing", html: "<p>After <b>like, love, enjoy, hate, prefer</b> we often use the -ing form: <i>She enjoys drawing mind maps.</i> <i>He loves listening to podcasts.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: like / love / enjoy + -ing", html: "<p>After <b>like, love, enjoy, hate, prefer</b> we often use the -ing form: <i>She enjoys drawing mind maps.</i> <i>He loves listening to podcasts.</i></p><p class=\"pg\">📄 Page 28</p>" }] }, [
     ["Salma remembers best when she:", "sees pictures and charts", "listens to music|moves around|sleeps", "Salma remembers best when she {}."],
     ["Salma is a ___ learner.", "visual", "auditory|kinaesthetic|lazy", "Salma is a {} learner."],
     ["Ziad is a ___ learner.", "auditory", "visual|kinaesthetic|silent", "Ziad is an {} learner."],
@@ -93,7 +93,7 @@
       "Problem: \"I can't concentrate when I study. My phone keeps buzzing.\" — Dr Hoda: You should put your phone in another room and study for 25 minutes, then take a 5-minute break.",
       "Problem: \"I get very nervous before tests.\" — Dr Hoda: You shouldn't stay up late. Revise a little every day, sleep well and take deep breaths.",
       "Problem: \"I forget new English words quickly.\" — Dr Hoda: Why don't you write each word on a flashcard and use it in a sentence? Review your cards every evening."]),
-      { icon: "🔤", h: "Grammar: should / shouldn't", html: "<p>We use <b>should + verb</b> to give advice: <i>You should sleep well.</i> Negative: <b>shouldn't</b>: <i>You shouldn't stay up late.</i> Another way: <b>Why don't you…?</b></p>" }] }, [
+      { icon: "🔤", h: "Grammar: should / shouldn't", html: "<p>We use <b>should + verb</b> to give advice: <i>You should sleep well.</i> Negative: <b>shouldn't</b>: <i>You shouldn't stay up late.</i> Another way: <b>Why don't you…?</b></p><p class=\"pg\">📄 Page 30</p>" }] }, [
     ["The first student can't concentrate because:", "the phone keeps buzzing", "the room is cold|the book is lost|the teacher is loud", "He can't concentrate because {}."],
     ["Dr Hoda advises putting the phone in:", "another room", "your pocket|your hand|the bed", "Put the phone in {}."],
     ["Study for ___ minutes, then take a break.", "25", "5|60|100", "Study for {} minutes."],
@@ -130,7 +130,7 @@
       "Hana wants to improve her English this term. She wrote a plan with three goals: read one short story every week, learn ten new words every day, and speak English with her study group on Thursdays.",
       "In the study group, each member has a role. One person is the leader, one takes notes, and one checks the time. They help each other and share ideas.",
       "At the end of every month, Hana will check her progress and change her plan if she needs to."]),
-      { icon: "🔤", h: "Grammar: going to / will for plans", html: "<p><b>be going to + verb</b> for plans: <i>I'm going to read a story every week.</i> <b>will + verb</b> for decisions and promises: <i>I will check my progress.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: going to / will for plans", html: "<p><b>be going to + verb</b> for plans: <i>I'm going to read a story every week.</i> <b>will + verb</b> for decisions and promises: <i>I will check my progress.</i></p><p class=\"pg\">📄 Page 32</p>" }] }, [
     ["Hana wants to improve her:", "English", "cooking|football|drawing", "Hana wants to improve her {}."],
     ["Hana's plan has ___ goals.", "three", "two|five|ten", "Her plan has {} goals."],
     ["Hana wants to read one short story every:", "week", "day|year|hour", "She reads a story every {}."],

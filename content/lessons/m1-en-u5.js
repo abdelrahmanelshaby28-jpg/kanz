@@ -56,7 +56,7 @@
       "Last Thursday our school had a career day. People with different jobs came to talk to us.",
       "A pilot explained that he flies planes to many countries, and he needs to be calm and good at maths. An architect showed us designs of buildings; she said architects must be creative and careful.",
       "A vet told us she looks after sick animals. My friend Yassin loves animals, so now he wants to be a vet. I'm good at computers, so I might become a software engineer."]),
-      { icon: "🔤", h: "Grammar: want to be / might / would like to", html: "<p><b>want to be / would like to be + job</b>: <i>I'd like to be an architect.</i> <b>might + verb</b> for possibility: <i>I might become an engineer.</i> Use <b>a/an</b> with jobs: <i>a pilot, an architect.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: want to be / might / would like to", html: "<p><b>want to be / would like to be + job</b>: <i>I'd like to be an architect.</i> <b>might + verb</b> for possibility: <i>I might become an engineer.</i> Use <b>a/an</b> with jobs: <i>a pilot, an architect.</i></p><p class=\"pg\">📄 Page 74</p>" }] }, [
     ["The school had a career day last:", "Thursday", "Monday|Saturday|Sunday", "Career day was last {}."],
     ["On career day, people came to talk about their:", "jobs", "holidays|pets|houses", "People talked about their {}."],
     ["The pilot flies:", "planes", "kites|trains|boats", "The pilot flies {}."],
@@ -94,7 +94,7 @@
       "Reporter: Why are coral reefs important?  Dr Mariam: They are home to thousands of kinds of fish, and they protect the coast from strong waves.",
       "Reporter: How did you become a scientist?  Dr Mariam: When I was a child, I went snorkelling in Hurghada and fell in love with the sea. I studied science at university and never stopped asking questions.",
       "Reporter: What advice do you have for young people?  Dr Mariam: Be curious, read a lot, and don't be afraid of making mistakes."]),
-      { icon: "🔤", h: "Grammar: question words", html: "<p><b>What</b> (thing), <b>Why</b> (reason), <b>How</b> (way), <b>When</b> (time), <b>Where</b> (place), <b>Who</b> (person). Past questions: <i>How <b>did</b> you <b>become</b>…?</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: question words", html: "<p><b>What</b> (thing), <b>Why</b> (reason), <b>How</b> (way), <b>When</b> (time), <b>Where</b> (place), <b>Who</b> (person). Past questions: <i>How <b>did</b> you <b>become</b>…?</i></p><p class=\"pg\">📄 Page 76</p>" }] }, [
     ["Dr Mariam is a:", "marine biologist", "pilot|chef|architect", "Dr Mariam is a {}."],
     ["Dr Mariam studies:", "coral reefs", "mountains|deserts|volcanoes", "She studies {}."],
     ["The coral reefs she studies are in the:", "Red Sea", "Mediterranean Sea only|Nile|Atlantic Ocean", "The reefs are in the {}."],
@@ -131,7 +131,7 @@
       "I want to be a doctor because I want to help people feel better. This is my plan.",
       "First, I'm going to work hard in science and maths at school. Next, I will volunteer at the hospital near my home in the summer to learn about the job.",
       "After that, I will study medicine at university for several years. Finally, I'd like to work in a village where people need more doctors. I know it will take a long time, but I'm ready."]),
-      { icon: "🔤", h: "Writing: sequencing words", html: "<p>Use <b>First, Next, Then, After that, Finally</b> to order steps. Give reasons with <b>because</b>. Use <b>going to / will</b> for future plans.</p>" }] }, [
+      { icon: "🔤", h: "Writing: sequencing words", html: "<p>Use <b>First, Next, Then, After that, Finally</b> to order steps. Give reasons with <b>because</b>. Use <b>going to / will</b> for future plans.</p><p class=\"pg\">📄 Page 78</p>" }] }, [
     ["Rania wants to be a:", "doctor", "pilot|vet|teacher", "Rania wants to be a {}."],
     ["Rania wants to be a doctor because she wants to:", "help people feel better", "become rich|travel the world|be famous", "She wants to {}."],
     ["First, Rania is going to work hard in science and:", "maths", "music|art|PE", "First she works hard in science and {}."],

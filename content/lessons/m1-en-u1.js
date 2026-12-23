@@ -56,7 +56,7 @@
       "Omar is thirteen and lives in Giza. His phone alarm wakes him up at six o'clock every morning. Before breakfast he checks the weather app.",
       "At school, his class uses tablets to watch science videos and answer quizzes. In the afternoon he does his homework on an online learning platform.",
       "In the evening Omar video-calls his cousin in Alexandria. He usually stops using screens one hour before bed, because his mother says it helps him sleep better."]),
-      { icon: "🔤", h: "Grammar: present simple for routines", html: "<p>We use the present simple for habits: <b>I check</b> / <b>he checks</b>. Adverbs of frequency: <b>always, usually, often, sometimes, never</b> come before the main verb: <i>He usually stops…</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: present simple for routines", html: "<p>We use the present simple for habits: <b>I check</b> / <b>he checks</b>. Adverbs of frequency: <b>always, usually, often, sometimes, never</b> come before the main verb: <i>He usually stops…</i></p><p class=\"pg\">📄 Page 14</p>" }] }, [
     ["Omar is ___ years old.", "thirteen", "ten|sixteen|twenty", "Omar is {} years old."],
     ["Omar lives in:", "Giza", "Aswan|Luxor|Port Said", "Omar lives in {}."],
     ["What wakes Omar up?", "his phone alarm", "his brother|a rooster|the radio", "Omar is woken up by {}."],
@@ -93,7 +93,7 @@
       "In Mona's home there are many digital devices. Her father uses a laptop for work, and her mother wears a smartwatch that counts her steps.",
       "Mona's little brother watches cartoons on a smart TV, while Mona prefers her tablet because it is light and she can read e-books on it.",
       "The family has one rule: devices must charge in the living room at night, not in the bedrooms. This keeps everyone safe and rested."]),
-      { icon: "🔤", h: "Grammar: comparatives", html: "<p>Short adjectives: <b>light → lighter</b>, <b>big → bigger</b>, <b>easy → easier</b>. Long adjectives: <b>more useful</b>, <b>more expensive</b>. Irregular: <b>good → better</b>, <b>bad → worse</b>. We use <b>than</b>: <i>A tablet is lighter than a laptop.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: comparatives", html: "<p>Short adjectives: <b>light → lighter</b>, <b>big → bigger</b>, <b>easy → easier</b>. Long adjectives: <b>more useful</b>, <b>more expensive</b>. Irregular: <b>good → better</b>, <b>bad → worse</b>. We use <b>than</b>: <i>A tablet is lighter than a laptop.</i></p><p class=\"pg\">📄 Page 16</p>" }] }, [
     ["Mona's father uses a ___ for work.", "laptop", "smartwatch|smart TV|game console", "Her father uses a {} for work."],
     ["Mona's mother's smartwatch counts her:", "steps", "money|books|friends", "The smartwatch counts her {}."],
     ["Mona's brother watches cartoons on:", "a smart TV", "a laptop|a radio|a smartwatch", "He watches cartoons on {}."],
@@ -131,7 +131,7 @@
       "Hi Karim, I hope you're well. I'm writing to tell you about my new robot club at school. We meet every Tuesday after lessons, and we are building a small robot that can pick up rubbish.",
       "Last week we programmed it to move forward and turn left. It was difficult but really exciting! Would you like to visit our club next month?",
       "Write back soon. Best wishes, Hany"]),
-      { icon: "✉️", h: "Parts of an email", html: "<ol><li><b>Subject line</b>: what the email is about.</li><li><b>Greeting</b>: Hi / Dear + name.</li><li><b>Opening</b>: I hope you're well.</li><li><b>Body</b>: your news.</li><li><b>Closing</b>: Write back soon.</li><li><b>Sign-off</b>: Best wishes / Love + your name.</li></ol>" }] }, [
+      { icon: "✉️", h: "Parts of an email", html: "<ol><li><b>Subject line</b>: what the email is about.</li><li><b>Greeting</b>: Hi / Dear + name.</li><li><b>Opening</b>: I hope you're well.</li><li><b>Body</b>: your news.</li><li><b>Closing</b>: Write back soon.</li><li><b>Sign-off</b>: Best wishes / Love + your name.</li></ol><p class=\"pg\">📄 Page 22</p>" }] }, [
     ["The subject of Hany's email is:", "My new robot club!", "My holiday|A birthday party|My new phone", "The subject is {}."],
     ["Hany is writing to:", "Karim", "his teacher|his mother|the robot club", "Hany is writing to {}."],
     ["The robot club meets every:", "Tuesday", "Friday|Sunday|day", "The club meets every {}."],
