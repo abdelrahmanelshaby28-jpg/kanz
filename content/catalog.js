@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222fm";
+window.BUILD = "20261222fn";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1451,8 +1451,8 @@ LESSONS["m3/religion"] = [
       L("m1-en-1-3", "m1-en-u1.js", "Unit 1: Life in a Digital World", "An email to a friend"),
       L("m1-en-2-1", "m1-en-u2.js", "Unit 2: Learning to Learn", "My learning journey"),
       L("m1-en-2-2", "m1-en-u2.js", "Unit 2: Learning to Learn", "Learning challenges and solutions"),
-      L("m1-en-2-3", "m1-en-u2.js", "Unit 2: Learning to Learn", "Learning together and my learning plan"),
       L("m1-en-2-4", "m1-en-u2b.js", "Unit 2: Learning to Learn", "Grammar: Present Continuous"),
+      L("m1-en-2-3", "m1-en-u2.js", "Unit 2: Learning to Learn", "Learning together and my learning plan"),
       L("m1-en-3-1", "m1-en-u3.js", "Unit 3: Role Models", "An Egyptian hero"),
       L("m1-en-3-2", "m1-en-u3.js", "Unit 3: Role Models", "Heroes and great thinkers"),
       L("m1-en-3-3", "m1-en-u3.js", "Unit 3: Role Models", "A hero who made a difference: Dr. Mohamed Ghoneim"),
