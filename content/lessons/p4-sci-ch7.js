@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p4-sci-7-1":"صفحة ٨٤"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* p4 science + science_en - chapter 7 (built by tools/sciasm.ps1) */
 (() => {
   // ---------- مولّد أسئلة من معلومات ثنائية اللغة ----------
@@ -42,7 +57,7 @@
   }
   // lesson(n, {ar:{title,intro,sections}, en:{...}}, facts, terms) → p4-sci-CH-n و p4-scie-CH-n
   function lesson(n, D, F, K) {
-    [1].forEach(L => { // p4-sci-* ids are owned by p4-sci-ar-chN.js; this file registers English only
+    [1].forEach(L => {
       const id = (L ? "p4-scie-" : "p4-sci-") + CH + "-" + n, d = L ? D.en : D.ar;
       seed = hash(id);
       registerLesson({ id, lang: L ? "en" : undefined, title: d.title, intro: d.intro, sections: d.sections,
