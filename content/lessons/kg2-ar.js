@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"kg2-ar-adab":"صفحة ٥","kg2-ar-1":"صفحة ٦","kg2-ar-story1":"صفحة ١٢","kg2-ar-u1l1":"صفحة ١٣","kg2-ar-u1l2":"صفحة ١٨","kg2-ar-u1l3":"صفحة ٢٣","kg2-ar-u1l4":"صفحة ٢٨","kg2-ar-u1l5":"صفحة ٣٣","kg2-ar-song1":"صفحة ٣٨","kg2-ar-exp1":"صفحة ٤٢","kg2-ar-story2":"صفحة ٤٥","kg2-ar-u2l1":"صفحة ٤٦","kg2-ar-u2l2":"صفحة ٥١","kg2-ar-u2l3":"صفحة ٥٦","kg2-ar-u2l4":"صفحة ٦١","kg2-ar-u2l5":"صفحة ٦٦","kg2-ar-song2":"صفحة ٧١","kg2-ar-exp2":"صفحة ٧٥","kg2-ar-story3":"صفحة ٧٨","kg2-ar-u3l1":"صفحة ٧٩","kg2-ar-u3l2":"صفحة ٨٤","kg2-ar-u3l3":"صفحة ٨٩","kg2-ar-u3l4":"صفحة ٩٤","kg2-ar-u3l5":"صفحة ٩٩","kg2-ar-song3":"صفحة ١٠٤","kg2-ar-rev105":"صفحة ١٠٥","kg2-ar-exp3":"صفحة ١٠٧","kg2-ar-2":"صفحة ١٥","kg2-ar-3":"صفحة ٢٥","kg2-ar-4":"صفحة ٣٥","kg2-ar-5":"صفحة ٤٨","kg2-ar-6":"صفحة ٥٨","kg2-ar-7":"صفحة ٦٨","kg2-ar-8":"صفحة ٨١","kg2-ar-9":"صفحة ٩١","kg2-ar-10":"صفحة ١٠٥"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* كي جي 2 – اللغة العربية: الحركات وحروف الفصل الدراسي الأول (ملف واحد لكل الدروس) */
 (() => {
   const FA = "َ", KA = "ِ", DA = "ُ", SU = "ْ";
