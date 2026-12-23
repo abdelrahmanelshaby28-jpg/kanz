@@ -184,7 +184,7 @@
 
   /* ---------- الصفحات ---------- */
   function home() {
-    const total = CAT.flatMap(s => s.grades).flatMap(g => g.subjects).reduce((n, s) => n + ready(s), 0);
+    const total = CAT.flatMap(s => s.grades).flatMap(g => g.subjects).filter(s => !s.hidden).reduce((n, s) => n + ready(s), 0);
     app.innerHTML = `
       <section class="hero">
         <h1>اتعلّم، العب، وجمّع نجوم!</h1>
@@ -202,7 +202,7 @@
             <a class="card" href="#/g/${g.id}">
               <div class="num">${g.n}</div>
               <h3>${g.name}</h3>
-              <small>${g.subjects.reduce((n, s) => n + ready(s), 0)} درس</small>
+              <small>${g.subjects.filter(s => !s.hidden).reduce((n, s) => n + ready(s), 0)} درس</small>
             </a>`).join("")}
         </div>`).join("")}`;
   }
@@ -215,7 +215,7 @@
       <h1 class="page-title">${g.name}</h1>
       <p class="lead">اختر المادة اللي عايز تذاكرها.</p>
       <div class="grid">
-        ${g.subjects.map(s => `
+        ${g.subjects.filter(s => !s.hidden).map(s => `
           <a class="card ${ready(s) ? "" : "soon"}" href="#/g/${g.id}/${s.id}">
             <div class="big">${s.icon}</div>
             <h3>${s.name}</h3>

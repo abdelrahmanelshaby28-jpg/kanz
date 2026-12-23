@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ib";
+window.BUILD = "20261222ic";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -2212,6 +2212,16 @@ LESSONS["s1/integrated_science"] = [
   { id: "s1-is-6-1", file: "s1-is-6-1.js", unit: "الوحدة 1: النظام البيئي المائي", title: "التكيفات البيولوجية للكائنات الحية في البيئة المائية" }
 ];
 
+// ===================== p6 science (new syllabus) — يُبنى على دفعات، مخفي عن الطلبة حتى يكتمل =====================
+LESSONS["p6/science2"] = [
+  { id: "p6-sci2-1-1", file: "p6-sci2-1-1.js", unit: "1 الأنظمة", title: "ما الخلية؟ — وحدات بناء الكائنات الحية" },
+  { id: "p6-sci2-1-2", file: "p6-sci2-1-2.js", unit: "1 الأنظمة", title: "تاريخ الخلية والميكروسكوب" },
+  { id: "p6-sci2-1-3", file: "p6-sci2-1-3.js", unit: "1 الأنظمة", title: "مكونات الخلية ووظائفها" },
+  { id: "p6-sci2-1-4", file: "p6-sci2-1-4.js", unit: "1 الأنظمة", title: "الخلية النباتية والخلية الحيوانية" },
+  { id: "p6-sci2-1-5", file: "p6-sci2-1-5.js", unit: "1 الأنظمة", title: "مدينة كنموذج للخلية" },
+  { id: "p6-sci2-1-6", file: "p6-sci2-1-6.js", unit: "1 الأنظمة", title: "الخلية كنظام: مراجعة وأدلة" }
+];
+
 window.CATALOG = [
   { name: "رياض الأطفال", icon: "🧸", grades: [
     grade("kg1", 1, "كي جي 1", KG1, KG_OWN),
@@ -2236,3 +2246,9 @@ window.CATALOG = [
     grade("s3", 3, "ثالثة ثانوي", SEC)
   ]}
 ];
+
+// صف سادس: مادة العلوم الجديدة مخفية عن الشبكة ويمكن عرضها بالرابط فقط حتى تكتمل الدفعات
+(function () {
+  const p6 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "p6");
+  if (p6) p6.subjects.push({ id: "science2", name: "العلوم — نسخة جديدة", icon: "🔬", lessons: LESSONS["p6/science2"] || [], hidden: true });
+})();
