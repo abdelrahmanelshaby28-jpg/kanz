@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p2-ar-1":"صفحة ٦","p2-ar-2":"صفحة ٩","p2-ar-3":"صفحة ١١","p2-ar-4":"صفحة ١٧","p2-ar-5":"صفحة ١٩","p2-ar-6":"صفحة ٢٠","p2-ar-7":"صفحة ٢١","p2-ar-8":"صفحة ٢٢","p2-ar-9":"صفحة ٢٤","p2-ar-10":"صفحة ٣٠","p2-ar-11":"صفحة ٣٢","p2-ar-12":"صفحة ٣٣","p2-ar-13":"صفحة ٣٤","p2-ar-14":"صفحة ٣٥","p2-ar-15":"صفحة ٣٧","p2-ar-16":"صفحة ٤١","p2-ar-17":"صفحة ٤٣"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الثاني الابتدائي — اللغة العربية (الفصل الدراسي الأول)
    p2-ar-u1.js: الدروس 1 - 17 من كتاب الوزارة Arabic_prim2_t1.pdf (120 صفحة).
    100 سؤال لكل درس: ١٠ مستويات × ١٠، أربع إجابات مختلفة، وشرح مع كل سؤال. */
