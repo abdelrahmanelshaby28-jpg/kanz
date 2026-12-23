@@ -53,7 +53,7 @@
   // ===== 1) Have you ever explored the world? (present perfect) =====
   lesson(1, { title: "Have you ever explored the world?", intro: "Talk about your experiences with the present perfect: Have you ever been to Japan? 🌍✈️",
     sections: [{ icon: "✈️", h: "Present perfect", html: "<p>have / has + <b>past participle</b>.</p><ul><li>Experiences: <i>I <b>have visited</b> Luxor. Have you <b>ever</b> been to Morocco? I have <b>never</b> seen snow.</i></li><li>Recent actions: <i>She <b>has just</b> arrived. I <b>have already</b> packed. Have you finished <b>yet</b>?</i></li><li><b>for</b> + period (for two years), <b>since</b> + start point (since 2020).</li></ul>" },
-      { icon: "🗾", h: "Countries and cultures", html: "<p><b>Japan</b>: Mount Fuji, sushi, bullet trains. <b>Morocco</b>: Marrakesh markets, tagine, the Atlas Mountains. <b>Italy</b>: Rome, pizza, the Colosseum. Travelling helps us learn about <b>cultures</b> and <b>traditions</b>.</p>" }] }, [
+      { icon: "🗾", h: "Countries and cultures", html: "<p><b>Japan</b>: Mount Fuji, sushi, bullet trains. <b>Morocco</b>: Marrakesh markets, tagine, the Atlas Mountains. <b>Italy</b>: Rome, pizza, the Colosseum. Travelling helps us learn about <b>cultures</b> and <b>traditions</b>.</p><p class=\"pg\">📄 Page 73</p>" }] }, [
     ["Present perfect = have/has + :", "past participle", "verb-ing|base verb|past simple", "The present perfect is have/has + {}."],
     ["\"I ___ Luxor twice.\" (visit)", "have visited", "has visited|visited twice yesterday|am visiting", "I {} Luxor twice."],
     ["\"___ you ever been to Morocco?\"", "Have", "Has|Did|Are", "{} you ever been to Morocco?"],
@@ -90,7 +90,7 @@
       "Our tour started at the Cairo Tower, where we enjoyed the best view of the city. Then we went to the Grand Egyptian Museum, the largest archaeological museum in the world.",
       "In the afternoon, we walked through Khan el-Khalili, one of the oldest markets in the Middle East. It was busier and noisier than the museum, but it was more colourful too.",
       "We ended the day with a felucca ride on the Nile. It was the most relaxing part of the trip."]),
-      { icon: "📏", h: "Comparatives and superlatives", html: "<ul><li>Short adjectives: big → <b>bigger</b> → <b>the biggest</b>; hot → hotter → the hottest; busy → busier → the busiest.</li><li>Long adjectives: <b>more</b> beautiful → <b>the most</b> beautiful.</li><li>Irregular: good → better → <b>the best</b>; bad → worse → <b>the worst</b>; far → farther → the farthest.</li><li><b>as … as</b> for equality: <i>Alexandria is not as big as Cairo.</i></li></ul>" }] }, [
+      { icon: "📏", h: "Comparatives and superlatives", html: "<ul><li>Short adjectives: big → <b>bigger</b> → <b>the biggest</b>; hot → hotter → the hottest; busy → busier → the busiest.</li><li>Long adjectives: <b>more</b> beautiful → <b>the most</b> beautiful.</li><li>Irregular: good → better → <b>the best</b>; bad → worse → <b>the worst</b>; far → farther → the farthest.</li><li><b>as … as</b> for equality: <i>Alexandria is not as big as Cairo.</i></li></ul><p class=\"pg\">📄 Page 75</p>" }] }, [
     ["Where did the tour start?", "at the Cairo Tower", "at the museum|at the market|on a felucca", "The tour started {}."],
     ["The Grand Egyptian Museum is the ___ archaeological museum in the world.", "largest", "smallest|oldest|newest only", "It is the {} archaeological museum."],
     ["Khan el-Khalili is one of the ___ markets in the Middle East.", "oldest", "newest|smallest|quietest", "Khan el-Khalili is one of the {} markets."],
@@ -128,7 +128,7 @@
       "Greetings from Siwa Oasis! We arrived yesterday after a long drive through the Western Desert. The oasis is greener than I expected, with thousands of palm trees and salty lakes where you can float like a cork.",
       "This morning we visited the old Shali fortress, which is made of mud and salt. Tomorrow we are going to watch the sunset at Fatnas Island. I have already tasted the sweetest dates of my life!",
       "See you soon,<br>Laila"]),
-      { icon: "🧳", h: "Tips for travel writing", html: "<ul><li>Start with a greeting and where you are.</li><li>Describe places with <b>adjectives</b> and the five senses.</li><li>Mix tenses: past (what you did), present perfect (experiences so far), future (plans).</li><li>Add a feeling or opinion.</li><li>End with a closing: <i>See you soon / Best wishes</i>.</li></ul>" }] }, [
+      { icon: "🧳", h: "Tips for travel writing", html: "<ul><li>Start with a greeting and where you are.</li><li>Describe places with <b>adjectives</b> and the five senses.</li><li>Mix tenses: past (what you did), present perfect (experiences so far), future (plans).</li><li>Add a feeling or opinion.</li><li>End with a closing: <i>See you soon / Best wishes</i>.</li></ul><p class=\"pg\">📄 Page 77</p>" }] }, [
     ["Who is the postcard to?", "Grandma", "a teacher|a friend called Siwa|a hotel", "The postcard is to {}."],
     ["Where is Laila?", "Siwa Oasis", "Aswan|Alexandria|Sharm el-Sheikh", "Laila is in {}."],
     ["They drove through the:", "Western Desert", "Sinai mountains|Nile Delta|Eastern Desert", "They drove through the {}."],

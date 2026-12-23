@@ -53,7 +53,7 @@
   // ===== 1) Turning ideas into impact =====
   lesson(1, { title: "Turning ideas into impact", intro: "Every invention starts as an idea. How do innovators turn ideas into something that changes lives? 💡🚀",
     sections: [{ icon: "💡", h: "The design process", html: "<ol><li><b>Identify</b> a problem.</li><li><b>Research</b> it: ask people, read, observe.</li><li><b>Brainstorm</b> many ideas.</li><li><b>Design</b> and build a <b>prototype</b> (a first model).</li><li><b>Test</b> it and get <b>feedback</b>.</li><li><b>Improve</b> it and try again.</li></ol>" },
-      { icon: "❓", h: "Wh- questions", html: "<p>Use question words to research a problem: <b>What</b> is the problem? <b>Who</b> does it affect? <b>Where/When</b> does it happen? <b>Why</b> does it happen? <b>How often</b> do you…? <b>How</b> can we solve it?</p>" }] }, [
+      { icon: "❓", h: "Wh- questions", html: "<p>Use question words to research a problem: <b>What</b> is the problem? <b>Who</b> does it affect? <b>Where/When</b> does it happen? <b>Why</b> does it happen? <b>How often</b> do you…? <b>How</b> can we solve it?</p><p class=\"pg\">📄 Page 88</p>" }] }, [
     ["The first step in the design process is to:", "identify a problem", "sell the product|test the prototype|celebrate", "The first step is to {}."],
     ["Thinking of many ideas quickly is called:", "brainstorming", "testing|selling|copying", "Thinking of many ideas is {}."],
     ["A first model of an invention is a:", "prototype", "patent|poster|price", "A first model is a {}."],
@@ -91,7 +91,7 @@
       "In Egypt, a team of school students built a small robot that sorts plastic and paper for recycling. They tested it at school and improved it after every test.",
       "What do these inventors have in common? They noticed a problem around them, they were curious, and they never gave up after mistakes.",
       "You don't need a big laboratory to invent. You need a notebook, an open mind and the courage to try."]),
-      { icon: "🔤", h: "Vocabulary", html: "<p><b>dryer</b>, <b>messy / tidy</b>, <b>device</b>, <b>invent / invention / inventor</b>, <b>sort</b>, <b>recycle</b>, <b>laboratory</b>, <b>open-minded</b>.</p>" }] }, [
+      { icon: "🔤", h: "Vocabulary", html: "<p><b>dryer</b>, <b>messy / tidy</b>, <b>device</b>, <b>invent / invention / inventor</b>, <b>sort</b>, <b>recycle</b>, <b>laboratory</b>, <b>open-minded</b>.</p><p class=\"pg\">📄 Page 90</p>" }] }, [
     ["The girl in the USA designed an app that finds:", "clean water sources", "cheap clothes|video games|lost pets", "The app finds {}."],
     ["The boy in Kenya invented lights that scare away:", "lions", "birds|mosquitoes|elephants", "The lights scare away {}."],
     ["The lights protected his family's:", "cows", "crops only|car|house only", "The lights protected the {}."],
@@ -129,7 +129,7 @@
       "My bin would use a camera and sensors to recognise each type of waste and open the right compartment automatically. A small screen would show how much waste the street has recycled each week.",
       "To make it real, I would first research recycling in my city, then design a prototype with my classmates, test it at school and improve it.",
       "I believe this invention would keep our streets cleaner, save resources and encourage everyone to recycle."]),
-      { icon: "🧩", h: "Paragraph plan", html: "<ol><li>The problem in your community.</li><li>Your invention and how it works.</li><li>The steps to make it real.</li><li>Its impact on the community.</li></ol><p>Useful language: <i>I want to… / It would… / First…, then…, finally… / I believe…</i></p>" }] }, [
+      { icon: "🧩", h: "Paragraph plan", html: "<ol><li>The problem in your community.</li><li>Your invention and how it works.</li><li>The steps to make it real.</li><li>Its impact on the community.</li></ol><p>Useful language: <i>I want to… / It would… / First…, then…, finally… / I believe…</i></p><p class=\"pg\">📄 Page 92</p>" }] }, [
     ["What does the writer want to invent?", "a smart recycling bin", "a flying car|a robot teacher|a solar lamp", "The writer wants to invent {}."],
     ["The problem is that people throw ___ together.", "plastic, paper and food waste", "books and pens|clothes and shoes|toys and games", "People throw {} together."],
     ["The bin would use a camera and:", "sensors", "magnets only|speakers only|wheels only", "The bin would use a camera and {}."],
