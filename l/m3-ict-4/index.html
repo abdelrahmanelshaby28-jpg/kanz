@@ -22,32 +22,32 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m3">الصف الثالث الإعدادي</a> › <a href="/kanz/#/g/m3/ict">تكنولوجيا المعلومات</a></nav>
 <h1>الدوال ذات المعاملات</h1>
 <p class="intro">لو كررت نفس الكود كل مرة، هتتعب وتغلط. الدالة بتخليك تكتب الحل مرة وتستخدمه كثير. تعالَ نتعلم تعريف الدالة والمعاملات والقيمة المرجعة.</p>
-<section class="sec"><h2>🧩 ما الدالة؟</h2><p><b>الدالة</b> (Function): <b>مجموعة أوامر</b> لها اسم، تُنفَّذ عند استدعائها.</p>
-      <pre><code>def greet():
-    print("مرحبًا")</code></pre>
-      <p>الاستدعاء: <code>greet()</code>.</p></section>
-<section class="sec"><h2>🎛️ المعاملات (Parameters)</h2><p><b>المعاملات</b>: قيم تُمرَّر للدالة لتغيير عملها.</p>
-      <pre><code>def greet(name):
-    print("مرحبًا", name)
+<section class="sec"><h2>🧩 ما الدالة؟</h2><p>الدالة (<bdi>Function</bdi>): مجموعة أوامر لها اسم، تُنفَّذ عند استدعائها.</p>
+      <pre><code><bdi>def greet</bdi>():
+    <bdi>print</bdi>("مرحبًا")</code></pre>
+      <p>الاستدعاء: <code><bdi>greet</bdi>()</code>.</p></section>
+<section class="sec"><h2>🎛️ المعاملات (Parameters)</h2><p>المعاملات: قيم تُمرَّر للدالة لتغيير عملها.</p>
+      <pre><code><bdi>def greet</bdi>(<bdi>name</bdi>):
+    <bdi>print</bdi>("مرحبًا", <bdi>name</bdi>)
 
-greet("Ahmed")</code></pre>
-      <p><b>name</b> معامل، و<b>"Ahmed"</b> وسيط (Argument) عند الاستدعاء.</p></section>
-<section class="sec"><h2>↩️ القيمة المرجعة return</h2><pre><code>def add(a, b):
-    return a + b
+<bdi>greet</bdi>("<bdi>Ahmed</bdi>")</code></pre>
+      <p><bdi>name</bdi> معامل، و"<bdi>Ahmed</bdi>" وسيط (<bdi>Argument</bdi>) عند الاستدعاء.</p></section>
+<section class="sec"><h2>↩️ القيمة المرجعة return</h2><pre><code><bdi>def add</bdi>(<bdi>a</bdi>, <bdi>b</bdi>):
+    <bdi>return a</bdi> + <bdi>b</bdi>
 
-result = add(3, 5)
-print(result)   # 8</code></pre>
-      <p><b>return</b> تُرجع قيمة تُستخدم لاحقًا، أما <b>print</b> فتُظهرها فقط.</p></section>
-<section class="sec"><h2>🧮 مثال: متوسط الدرجات</h2><pre><code>def average(marks):
-    total = 0
-    for m in marks:
-        total = total + m
-    return total / len(marks)
+<bdi>result</bdi> = <bdi>add</bdi>(<bdi>3</bdi>, <bdi>5</bdi>)
+<bdi>print</bdi>(<bdi>result</bdi>)   # <bdi>8</bdi></code></pre>
+      <p><bdi>return</bdi> تُرجع قيمة تُستخدم لاحقًا، أما <bdi>print</bdi> فتُظهرها فقط.</p></section>
+<section class="sec"><h2>🧮 مثال: متوسط الدرجات</h2><pre><code><bdi>def average</bdi>(<bdi>marks</bdi>):
+    <bdi>total</bdi> = <bdi>0</bdi>
+    <bdi>for m in marks</bdi>:
+        <bdi>total</bdi> = <bdi>total</bdi> + <bdi>m</bdi>
+    <bdi>return total</bdi> / <bdi>len</bdi>(<bdi>marks</bdi>)
 
-print(average([80, 90, 100]))  # 90.0</code></pre>
-      <p>الدالة تعمل مع أي قائمة درجات ⇒ <b>عمومية</b>.</p></section>
-<section class="sec"><h2>⚠️ أخطاء شائعة</h2><ul><li>نسيان <b>return</b> فتكون النتيجة <code>None</code>.</li>
-      <li>عدد وسائط مختلف عن عدد المعاملات ⇒ <code>TypeError</code>.</li>
+<bdi>print</bdi>(<bdi>average</bdi>([<bdi>80</bdi>, <bdi>90</bdi>, <bdi>100</bdi>]))  # <bdi>90.0</bdi></code></pre>
+      <p>الدالة تعمل مع أي قائمة درجات ⇒ عمومية.</p></section>
+<section class="sec"><h2>⚠️ أخطاء شائعة</h2><ul><li>نسيان <bdi>return</bdi> فتكون النتيجة <code><bdi>None</bdi></code>.</li>
+      <li>عدد وسائط مختلف عن عدد المعاملات ⇒ <code><bdi>TypeError</bdi></code>.</li>
       <li>استخدام متغيّر محلي خارج الدالة.</li>
       <li>اسم دالة غير معبّر عن وظيفتها.</li></ul></section>
 

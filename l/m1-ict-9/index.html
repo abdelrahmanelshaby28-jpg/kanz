@@ -22,27 +22,27 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m1">الصف الأول الإعدادي</a> › <a href="/kanz/#/g/m1/ict">تكنولوجيا المعلومات</a></nav>
 <h1>النماذج والاستعلامات Forms &amp; Queries</h1>
 <p class="intro">لو كل مرة تدخل بيانات طالب لازم تفتح الجدول وتلف بين الأعمدة، هتغلط. النموذج بيسهّل الإدخال، والاستعلام بيطلع لك المعلومة بشرط. تعالَ نتعلمهم.</p>
-<section class="sec"><h2>📝 ما النموذج؟</h2><p><b>النموذج</b> (Form): <b>واجهة</b> لإدخال البيانات أو عرضها بطريقة سهلة، بدل التعامل المباشر مع الجدول.</p>
-      <p><b>فائدته:</b> تقليل الأخطاء، تسريع الإدخال، وإظهار الحقول المطلوبة فقط.</p></section>
+<section class="sec"><h2>📝 ما النموذج؟</h2><p>النموذج (<bdi>Form</bdi>): واجهة لإدخال البيانات أو عرضها بطريقة سهلة، بدل التعامل المباشر مع الجدول.</p>
+      <p>فائدته: تقليل الأخطاء، تسريع الإدخال، وإظهار الحقول المطلوبة فقط.</p></section>
 <section class="sec"><h2>🧱 عناصر النموذج</h2><div class="table-wrap"><table>
       <tr><th>العنصر</th><th>الاستخدام</th></tr>
-      <tr><td><b>حقل نص</b></td><td>كتابة الاسم.</td></tr>
-      <tr><td><b>قائمة منسدلة</b></td><td>اختيار الفصل من قائمة.</td></tr>
-      <tr><td><b>زر اختيار</b> (Radio)</td><td>اختيار واحد من عدة.</td></tr>
-      <tr><td><b>خانة اختيار</b> (Checkbox)</td><td>اختيار أكثر من واحد.</td></tr>
-      <tr><td><b>زر أمر</b> (Button)</td><td>حفظ أو إلغاء أو بحث.</td></tr>
+      <tr><td>حقل نص</td><td>كتابة الاسم.</td></tr>
+      <tr><td>قائمة منسدلة</td><td>اختيار الفصل من قائمة.</td></tr>
+      <tr><td>زر اختيار (<bdi>Radio</bdi>)</td><td>اختيار واحد من عدة.</td></tr>
+      <tr><td>خانة اختيار (<bdi>Checkbox</bdi>)</td><td>اختيار أكثر من واحد.</td></tr>
+      <tr><td>زر أمر (<bdi>Button</bdi>)</td><td>حفظ أو إلغاء أو بحث.</td></tr>
     </table></div></section>
-<section class="sec"><h2>🔎 ما الاستعلام؟</h2><p><b>الاستعلام</b> (Query): أداة <b>لاستخراج</b> بيانات من جدول أو أكثر <b>بشرط</b> معيّن.</p>
-      <p>أمثلة: طلاب الصف الأول، الطلاب الحاصلون على أكثر من 90، الغائبون أكثر من 3 أيام.</p>
-      <p>ويُعرض الناتج في <b>ورقة نتائج</b>، ويمكن حفظه أو تحويله إلى <b>تقرير</b>.</p></section>
-<section class="sec"><h2>🧮 المعايير (Criteria)</h2><ul><li><b>=</b> يساوي: الفصل = «1/2».</li>
-      <li><span class="m" dir="ltr"><b>&gt;</b></span> أكبر من: <span class="m" dir="ltr">الدرجة &gt; 90</span>.</li>
-      <li><span class="m" dir="ltr"><b>&lt;</b></span> أصغر من: <span class="m" dir="ltr">الغياب &lt; 3</span>.</li>
-      <li><b>و (AND)</b>: الفصل = «1/2» <b>و</b> <span class="m" dir="ltr">الدرجة &gt; 90</span>.</li>
-      <li><b>أو (OR)</b>: الفصل = «1/2» <b>أو</b> الفصل = «1/3».</li></ul>
-      <p>وكلما كان الشرط <b>دقيقًا</b> كان الناتج <b>أقرب</b> للمطلوب.</p></section>
-<section class="sec"><h2>📄 التقرير</h2><p><b>التقرير</b> (Report): عرض <b>منسّق</b> لبيانات جدول أو نتيجة استعلام، للطباعة أو المشاركة.</p>
-      <p>ويتضمّن عادة <b>عنوانًا</b> و<b>تاريخًا</b> و<b>عناوين الأعمدة</b>.</p></section>
+<section class="sec"><h2>🔎 ما الاستعلام؟</h2><p>الاستعلام (<bdi>Query</bdi>): أداة لاستخراج بيانات من جدول أو أكثر بشرط معيّن.</p>
+      <p>أمثلة: طلاب الصف الأول، الطلاب الحاصلون على أكثر من <bdi>90</bdi>، الغائبون أكثر من <bdi>3</bdi> أيام.</p>
+      <p>ويُعرض الناتج في ورقة نتائج، ويمكن حفظه أو تحويله إلى تقرير.</p></section>
+<section class="sec"><h2>🧮 المعايير (Criteria)</h2><ul><li>= يساوي: الفصل = «<bdi>1</bdi>/<bdi>2</bdi>».</li>
+      <li><span class="m" dir="ltr">&gt;</span> أكبر من: <span class="m" dir="ltr">الدرجة &gt; <bdi>90</bdi></span>.</li>
+      <li><span class="m" dir="ltr">&lt;</span> أصغر من: <span class="m" dir="ltr">الغياب &lt; <bdi>3</bdi></span>.</li>
+      <li>و (<bdi>AND</bdi>): الفصل = «<bdi>1</bdi>/<bdi>2</bdi>» و <span class="m" dir="ltr">الدرجة &gt; <bdi>90</bdi></span>.</li>
+      <li>أو (<bdi>OR</bdi>): الفصل = «<bdi>1</bdi>/<bdi>2</bdi>» أو الفصل = «<bdi>1</bdi>/<bdi>3</bdi>».</li></ul>
+      <p>وكلما كان الشرط دقيقًا كان الناتج أقرب للمطلوب.</p></section>
+<section class="sec"><h2>📄 التقرير</h2><p>التقرير (<bdi>Report</bdi>): عرض منسّق لبيانات جدول أو نتيجة استعلام، للطباعة أو المشاركة.</p>
+      <p>ويتضمّن عادة عنوانًا وتاريخًا وعناوين الأعمدة.</p></section>
 
 <section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">النموذج (Form) هو…</p><ul class="opts"><li>استعلام</li><li>تقرير</li><li>واجهة لإدخال البيانات أو عرضها</li><li>جدول بيانات</li></ul><details><summary>الإجابة والشرح</summary><p>واجهة لإدخال البيانات أو عرضها</p><p class="expl">تعريف.</p></details></li><li><p class="q">الاستعلام (Query) هو…</p><ul class="opts"><li>طباعة</li><li>استخراج بيانات بشرط</li><li>إدخال بيانات</li><li>تصميم جدول</li></ul><details><summary>الإجابة والشرح</summary><p>استخراج بيانات بشرط</p><p class="expl">تعريف.</p></details></li><li><p class="q">من فوائد النموذج…</p><ul class="opts"><li>تقليل أخطاء الإدخال</li><li>لا فائدة</li><li>زيادة التكرار</li><li>حذف البيانات</li></ul><details><summary>الإجابة والشرح</summary><p>تقليل أخطاء الإدخال</p><p class="expl">فائدة.</p></details></li><li><p class="q">القائمة المنسدلة تُستخدم لـ…</p><ul class="opts"><li>كتابة نص طويل</li><li>طباعة</li><li>حذف سجل</li><li>اختيار قيمة من قائمة</li></ul><details><summary>الإجابة والشرح</summary><p>اختيار قيمة من قائمة</p><p class="expl">عنصر.</p></details></li><li><p class="q">خانة الاختيار (Checkbox) تسمح بـ…</p><ul class="opts"><li>كتابة نص</li><li>لا شيء</li><li>اختيار أكثر من واحد</li><li>اختيار واحد فقط</li></ul><details><summary>الإجابة والشرح</summary><p>اختيار أكثر من واحد</p><p class="expl">عنصر.</p></details></li></ol></section>
 <p class="cta-wrap"><a class="cta" href="/kanz/#/l/m1-ict-9">حلّ الدرس كامل في التطبيق ←</a></p>

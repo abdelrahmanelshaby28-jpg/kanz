@@ -21,37 +21,37 @@
 <main>
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m3">الصف الثالث الإعدادي</a> › <a href="/kanz/#/g/m3/ict">تكنولوجيا المعلومات</a></nav>
 <h1>السلاسل النصية Strings والقوائم Lists</h1>
-<p class="intro">في Python النصوص بتتخزن في String، والمجموعات في List. وللتعامل معاهم قواعد مهمة: الفهرسة تبدأ من صفر، والتقطيع، والدوال الجاهزة. تعالَ نتعلمها بأمثلة.</p>
-<section class="sec"><h2>🔤 السلسلة النصية String</h2><p><b>String</b>: سلسلة من الحروف بين علامتي تنصيص.</p>
-      <pre><code>name = "Ahmed"
-print(name[0])    # A
-print(name[-1])   # d
-print(len(name))  # 5</code></pre>
-      <p><b>الفهرسة تبدأ من 0</b>، و<b>-1</b> تعني آخر حرف.</p></section>
-<section class="sec"><h2>✂️ التقطيع والدوال</h2><pre><code>s = "Python"
-print(s[0:3])      # Pyt
-print(s.upper())   # PYTHON
-print(s.lower())   # python
-print(s.replace("P","J"))  # Jython
-print("th" in s)   # True</code></pre>
-      <p>التقطيع <code>s[start:end]</code> يأخذ من <b>start</b> حتى <b>قبل end</b>.</p></section>
-<section class="sec"><h2>📋 القوائم List</h2><p><b>List</b>: مجموعة عناصر بين <b>أقواس مربعة</b>، ويمكن تعديلها.</p>
-      <pre><code>marks = [80, 90, 75]
-marks.append(100)   # إضافة في النهاية
-print(marks[0])     # 80
-print(len(marks))   # 4
-marks[1] = 95       # تعديل</code></pre>
-      <p>ومن دوالها: <code>append</code> و<code>insert</code> و<code>remove</code> و<code>pop</code> و<code>sort</code>.</p></section>
-<section class="sec"><h2>🔁 المرور على العناصر</h2><pre><code>for m in marks:
-    print(m)
+<p class="intro">في <bdi>Python</bdi> النصوص بتتخزن في <bdi>String</bdi>، والمجموعات في <bdi>List.</bdi> وللتعامل معاهم قواعد مهمة: الفهرسة تبدأ من صفر، والتقطيع، والدوال الجاهزة. تعالَ نتعلمها بأمثلة.</p>
+<section class="sec"><h2>🔤 السلسلة النصية String</h2><p><bdi>String</bdi>: سلسلة من الحروف بين علامتي تنصيص.</p>
+      <pre><code><bdi>name</bdi> = "<bdi>Ahmed</bdi>"
+<bdi>print</bdi>(<bdi>name</bdi>[<bdi>0</bdi>])    # <bdi>A</bdi>
+<bdi>print</bdi>(<bdi>name</bdi>[-<bdi>1</bdi>])   # <bdi>d</bdi>
+<bdi>print</bdi>(<bdi>len</bdi>(<bdi>name</bdi>))  # <bdi>5</bdi></code></pre>
+      <p>الفهرسة تبدأ من <bdi>0</bdi>، و-<bdi>1</bdi> تعني آخر حرف.</p></section>
+<section class="sec"><h2>✂️ التقطيع والدوال</h2><pre><code><bdi>s</bdi> = "<bdi>Python</bdi>"
+<bdi>print</bdi>(<bdi>s</bdi>[<bdi>0:3</bdi>])      # <bdi>Pyt</bdi>
+<bdi>print</bdi>(<bdi>s.upper</bdi>())   # <bdi>PYTHON</bdi>
+<bdi>print</bdi>(<bdi>s.lower</bdi>())   # <bdi>python</bdi>
+<bdi>print</bdi>(<bdi>s.replace</bdi>("<bdi>P</bdi>","<bdi>J</bdi>"))  # <bdi>Jython</bdi>
+<bdi>print</bdi>("<bdi>th</bdi>" <bdi>in s</bdi>)   # <bdi>True</bdi></code></pre>
+      <p>التقطيع <code><bdi>s</bdi>[<bdi>start</bdi>:<bdi>end</bdi>]</code> يأخذ من <bdi>start</bdi> حتى قبل <bdi>end.</bdi></p></section>
+<section class="sec"><h2>📋 القوائم List</h2><p><bdi>List</bdi>: مجموعة عناصر بين أقواس مربعة، ويمكن تعديلها.</p>
+      <pre><code><bdi>marks</bdi> = [<bdi>80</bdi>, <bdi>90</bdi>, <bdi>75</bdi>]
+<bdi>marks.append</bdi>(<bdi>100</bdi>)   # إضافة في النهاية
+<bdi>print</bdi>(<bdi>marks</bdi>[<bdi>0</bdi>])     # <bdi>80</bdi>
+<bdi>print</bdi>(<bdi>len</bdi>(<bdi>marks</bdi>))   # <bdi>4</bdi>
+<bdi>marks</bdi>[<bdi>1</bdi>] = <bdi>95</bdi>       # تعديل</code></pre>
+      <p>ومن دوالها: <code><bdi>append</bdi></code> و<code><bdi>insert</bdi></code> و<code><bdi>remove</bdi></code> و<code><bdi>pop</bdi></code> و<code><bdi>sort</bdi></code>.</p></section>
+<section class="sec"><h2>🔁 المرور على العناصر</h2><pre><code><bdi>for m in marks</bdi>:
+    <bdi>print</bdi>(<bdi>m</bdi>)
 
-total = 0
-for m in marks:
-    total = total + m
-print(total / len(marks))</code></pre>
-      <p>وهكذا نحسب <b>المتوسط</b> بلا تكرار يدوي.</p></section>
-<section class="sec"><h2>💡 أخطاء شائعة</h2><ul><li>الفهرسة من <b>1</b> بدل <b>0</b>.</li>
-      <li>تجاوز طول السلسلة ⇒ <code>IndexError</code>.</li>
+<bdi>total</bdi> = <bdi>0</bdi>
+<bdi>for m in marks</bdi>:
+    <bdi>total</bdi> = <bdi>total</bdi> + <bdi>m</bdi>
+<bdi>print</bdi>(<bdi>total</bdi> / <bdi>len</bdi>(<bdi>marks</bdi>))</code></pre>
+      <p>وهكذا نحسب المتوسط بلا تكرار يدوي.</p></section>
+<section class="sec"><h2>💡 أخطاء شائعة</h2><ul><li>الفهرسة من <bdi>1</bdi> بدل <bdi>0</bdi>.</li>
+      <li>تجاوز طول السلسلة ⇒ <code><bdi>IndexError</bdi></code>.</li>
       <li>نسيان علامات التنصيص للنص.</li>
       <li>استخدام دوال النص على قائمة أو العكس.</li></ul></section>
 
