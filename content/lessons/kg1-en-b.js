@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"kg1-en-9":"Page 37","kg1-en-10":"Page 63","kg1-en-11":"Page 12","kg1-en-12":"Page 90"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* KG1 – English: Unit 3 (My Body, My Care!), Unit 4 (My Family Picnic!), Colours, Review units 1–4
    Built from the ministry KG1 English book (Term 1), contents grid: vocabulary, phonics, math and
    everyday skills per unit, plus the Review page. */

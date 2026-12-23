@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"kg1-en-20":"Page 92","kg1-en-21":"Page 93","kg1-en-22":"Page 88"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* مراجعات نهاية الكتاب: صفحة ٩١ عربي، وصفحتا ٩٢ و٩٣ إنجليزي، وصفحة Show and Tell.
    مبني على صفحات كتاب الوزارة: نشاطا ص ٩١، «Circle the correct letter then trace» ص ٩٢،
    «Count and circle the number» ص ٩٣، و«This is my family tree» ص ٨٨. */
