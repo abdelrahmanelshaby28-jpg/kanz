@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222hi";
+window.BUILD = "20261222hj";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -24,7 +24,8 @@ const SUBJECTS = {
   chemistry:  { name: "الكيمياء",             icon: "⚗️" },
   biology:    { name: "الأحياء",              icon: "🧬" },
   history:    { name: "التاريخ",              icon: "🏛️" },
-  programming:{ name: "البرمجة والذكاء الاصطناعي", icon: "🤖" }
+  programming:{ name: "البرمجة والذكاء الاصطناعي", icon: "🤖" },
+  philosophy: { name: "الفلسفة والمنطق",     icon: "🧠" }
 };
 
 // الدروس المتاحة: "معرّف الصف/معرّف المادة": [ دروس ]
@@ -2074,6 +2075,7 @@ const UPPER   = ["arabic", "english", "math", "math_en", "science", "science_en"
 const PREP    = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
 // المرحلة الثانوية — الصفوف مضافة الآن حتى يظهر رابط الصف قبل بناء دروسه
 const SEC     = ["arabic", "english", "french", "math", "science", "history", "religion"];
+const SEC1    = SEC.concat(["philosophy"]);
 
 function grade(id, n, name, subs, labels) {
   return {
@@ -2118,6 +2120,15 @@ LESSONS["s1/arabic"] = [
   { id: "s1-ar-1-8", file: "s1-ar-1-8.js", unit: "الوحدة 1", title: "الأدب: النثر في العصر الجاهلي" }
 ];
 
+// ===================== أولى ثانوي — الفلسفة والمنطق (الفصل الأول) =====================
+LESSONS["s1/philosophy"] = [
+  { id: "s1-ph-1-1", file: "s1-ph-1-1.js", unit: "الفصل الأول: التفكير الإنساني", title: "التفكير الإنساني: معناه وتطبيقاته" },
+  { id: "s1-ph-1-2", file: "s1-ph-1-2.js", unit: "الفصل الأول: التفكير الإنساني", title: "أساليب التفكير الإنساني" },
+  { id: "s1-ph-1-3", file: "s1-ph-1-3.js", unit: "الفصل الأول: التفكير الإنساني", title: "الفلسفة والدين والعلم" },
+  { id: "s1-ph-1-4", file: "s1-ph-1-4.js", unit: "الفصل الأول: التفكير الإنساني", title: "التفكير الناقد والتفكير الإبداعي" },
+  { id: "s1-ph-1-5", file: "s1-ph-1-5.js", unit: "الفصل الأول: التفكير الإنساني", title: "مراجعة الفصل الأول: التفكير الإنساني" }
+];
+
 window.CATALOG = [
   { name: "رياض الأطفال", icon: "🧸", grades: [
     grade("kg1", 1, "كي جي 1", KG1, KG_OWN),
@@ -2137,7 +2148,7 @@ window.CATALOG = [
     grade("m3", 3, "الصف الثالث الإعدادي", PREP)
   ]},
   { name: "المرحلة الثانوية", icon: "🎓", grades: [
-    grade("s1", 1, "أولى ثانوي", SEC),
+    grade("s1", 1, "أولى ثانوي", SEC1),
     grade("s2", 2, "ثانية ثانوي", SEC),
     grade("s3", 3, "ثالثة ثانوي", SEC)
   ]}
