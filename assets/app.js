@@ -188,7 +188,8 @@
     });
   }
 
-  const crumbs = parts => `<div class="crumbs">${parts.map(([t, h]) => (h ? `<a href="${h}">${t}</a>` : t)).join(" ‹ ")}</div>`;
+  // كل جزء من المسار معزول، عشان عنوان لاتيني زي «Unité 1 … comment ?» ميقفزش علامته للبداية
+  const crumbs = parts => `<div class="crumbs">${parts.map(([t, h]) => (h ? `<a href="${h}"><bdi>${t}</bdi></a>` : `<bdi>${t}</bdi>`)).join(" ‹ ")}</div>`;
   const notFound = () => { app.innerHTML = `<div class="empty"><div class="big">🧭</div><p>الصفحة غير موجودة.</p><a class="btn" href="#/">الرئيسية</a></div>`; };
 
   /* ---------- الصفحات ---------- */
