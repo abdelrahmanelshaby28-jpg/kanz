@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ip";
+window.BUILD = "20261222iq";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -2515,4 +2515,158 @@ LESSONS["p6/science"] = LESSONS["p6/science2"];
   const s1 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s1");
   const en = s1 && s1.subjects.find(x => x.id === "english");
   if (en) en.lessons = rows;
+})();
+
+// أولى ثانوي — اللغة الفرنسية، الترم الأول (24 درسًا، 100 سؤال لكل درس)
+(function () {
+  const rows = [
+    {
+      "id": "s1-fr-1-1",
+      "file": "s1-fr-1-1.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Leçon 1 : Voyager autrement, comment ?"
+    },
+    {
+      "id": "s1-fr-1-2",
+      "file": "s1-fr-1-2.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Leçon 2 : Le tourisme, chance ou danger ?"
+    },
+    {
+      "id": "s1-fr-1-3",
+      "file": "s1-fr-1-3.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Leçon 3 : Voyager sans détruire, est-ce possible ?"
+    },
+    {
+      "id": "s1-fr-1-4",
+      "file": "s1-fr-1-4.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Leçon 4 : Le voyage de demain !"
+    },
+    {
+      "id": "s1-fr-1-5",
+      "file": "s1-fr-1-5.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Point de culture : Ibn Battouta et Sylvain Tesson"
+    },
+    {
+      "id": "s1-fr-1-6",
+      "file": "s1-fr-1-6.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Projet final : Le Guide Voyage Éco-responsable 2050"
+    },
+    {
+      "id": "s1-fr-2-1",
+      "file": "s1-fr-2-1.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Leçon 1 : Pratiquer un sport"
+    },
+    {
+      "id": "s1-fr-2-2",
+      "file": "s1-fr-2-2.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Leçon 2 : Alimentation et santé"
+    },
+    {
+      "id": "s1-fr-2-3",
+      "file": "s1-fr-2-3.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Leçon 3 : Sport et performance"
+    },
+    {
+      "id": "s1-fr-2-4",
+      "file": "s1-fr-2-4.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Leçon 4 : Équilibre de vie"
+    },
+    {
+      "id": "s1-fr-2-5",
+      "file": "s1-fr-2-5.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Point de culture : Colette et Maylis de Kerangal"
+    },
+    {
+      "id": "s1-fr-2-6",
+      "file": "s1-fr-2-6.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Projet final : Mon Programme Vie Saine – Défi 30 jours"
+    },
+    {
+      "id": "s1-fr-3-1",
+      "file": "s1-fr-3-1.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Leçon 1 : Mode et image de soi"
+    },
+    {
+      "id": "s1-fr-3-2",
+      "file": "s1-fr-3-2.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Leçon 2 : Consommation et argent"
+    },
+    {
+      "id": "s1-fr-3-3",
+      "file": "s1-fr-3-3.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Leçon 3 : Consommer autrement"
+    },
+    {
+      "id": "s1-fr-3-4",
+      "file": "s1-fr-3-4.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Leçon 4 : Choisir son mode de vie"
+    },
+    {
+      "id": "s1-fr-3-5",
+      "file": "s1-fr-3-5.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Point de culture : Balzac et Annie Ernaux"
+    },
+    {
+      "id": "s1-fr-3-6",
+      "file": "s1-fr-3-6.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Projet final : Campagne Consommer autrement"
+    },
+    {
+      "id": "s1-fr-4-1",
+      "file": "s1-fr-4-1.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 1 : L'art moderne et contemporain"
+    },
+    {
+      "id": "s1-fr-4-2",
+      "file": "s1-fr-4-2.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 2 : Le cinéma"
+    },
+    {
+      "id": "s1-fr-4-3",
+      "file": "s1-fr-4-3.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 3 : Le théâtre"
+    },
+    {
+      "id": "s1-fr-4-4",
+      "file": "s1-fr-4-4.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 4 : Créer et diffuser son art"
+    },
+    {
+      "id": "s1-fr-4-5",
+      "file": "s1-fr-4-5.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Point de culture : Molière et Yasmina Reza"
+    },
+    {
+      "id": "s1-fr-4-6",
+      "file": "s1-fr-4-6.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Projet final : Mini-exposition ou court-métrage Art & Expression"
+    }
+  ];
+  LESSONS["s1/french"] = rows;
+  const s1 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s1");
+  const fr = s1 && s1.subjects.find(x => x.id === "french");
+  if (fr) fr.lessons = rows;
 })();

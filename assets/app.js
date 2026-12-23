@@ -47,8 +47,17 @@
     next: "Next question →", result: "See result →", nextLevel: "Next level →", again: "Try again", back: "Back to lesson",
     msgs: ["Try again, you can do it 💪", "Good start! Review the lesson and try again", "Well done! Almost at the top", "Excellent! You are a champion 🏆"]
   };
-  const L = d => (d.lang === "en" ? EN : AR);
-  const dirAttr = d => (d.lang === "en" ? 'dir="ltr" lang="en"' : "");
+  const FR = {
+    terms: "Mots clés", quiz: n => `🎯 Le défi des ${n} questions`,
+    hint: "Chaque niveau compte 10 questions. 9 bonnes réponses ou plus pour gagner 3 étoiles !",
+    level: i => `Niveau ${i}`, notStarted: "Pas commencé", best: (b, n) => `Meilleur score ${b} / ${n}`,
+    qOf: (i, n) => `Question ${i} sur ${n}`, yes: "✔️ Vrai", no: "✖️ Faux",
+    right: "🎉 Bonne réponse !", wrong: "💡 Pas tout à fait… voici pourquoi",
+    next: "Question suivante →", result: "Voir le résultat →", nextLevel: "Niveau suivant →", again: "Recommencer", back: "Retour à la leçon",
+    msgs: ["Essaie encore, tu peux le faire 💪", "Bon début ! Relis la leçon et réessaie", "Bravo ! Tu y es presque", "Excellent ! Tu es un champion 🏆"]
+  };
+  const L = d => (d.lang === "en" ? EN : d.lang === "fr" ? FR : AR);
+  const dirAttr = d => (!d.lang || d.lang === "ar" ? "" : `dir="ltr" lang="${d.lang}"`);
 
   // في الدروس العربية: التعبيرات الرياضية (مثل 12 + 18 = 6 × (2 + 3)) تُعرض من اليسار لليمين
   // يشمل الأعداد السالبة، الكسور 3/4، القيمة المطلقة |−3|، المتغير x، ورموز المقارنة المنفردة
