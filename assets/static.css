@@ -48,6 +48,7 @@ h1{font-size:26px;line-height:1.5;font-weight:700;margin:6px 0 10px;text-align:s
   white-space:nowrap;margin-inline-start:.35em;
 }
 bdi{unicode-bidi:isolate}
+bdi.nb{white-space:nowrap}
 .sec table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.8;display:block;overflow-x:auto;max-width:100%}
 .sec th,.sec td{border:1px solid var(--line);padding:8px 10px;text-align:start}
 .sec th{font-weight:700}
