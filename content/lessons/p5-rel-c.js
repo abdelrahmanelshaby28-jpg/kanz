@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p5-rel-9":"٤٣","p5-rel-10":"٤٨","p5-rel-11":"٥١","p5-rel-12":"٥٥"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { s[i].html += '<p class="pg">📄 صفحة ' + PG[o.id] + '</p>'; break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* الصف الثاني الابتدائي – التربية الدينية الإسلامية (الترم الأول)
    الدروس 1–5: الله السميع – سورة القدر – سورة البينة – الأذان – نزول الوحي
    المصدر: كتاب الوزارة 2026/2027. نص الآيات من مصحف المدينة (الرسم العثماني المبسّط). */
