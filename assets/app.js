@@ -326,7 +326,7 @@
       app.innerHTML = `
         <div class="quiz" ${dirAttr(d)}>
           ${crumbs([[title, "#/l/" + lid], [level.name ? `${L(d).level(lvl + 1)}: ${level.name}` : L(d).level(lvl + 1)]])}
-          <div class="row" style="justify-content:space-between"><b>${L(d).qOf(i + 1, qs.length)}</b><b>✅ ${score}</b></div>
+          <div class="row" style="justify-content:space-between"><b>${L(d).qOf(i + 1, qs.length)}</b><b id="score">✅ ${score}</b></div>
           <div class="bar"><i style="width:${(i / qs.length) * 100}%"></i></div>
           <p class="qtext">${q.q}</p>
           <div class="opts">${opts.map((o, k) => `<button class="opt" data-k="${k}">${o.t}</button>`).join("")}</div>
@@ -338,6 +338,8 @@
         const pick = opts[+b.dataset.k];
         btns.forEach((x, k) => { x.disabled = true; if (opts[k].ok) x.classList.add("right"); });
         if (pick.ok) score++; else b.classList.add("wrong");
+        const scoreEl = document.getElementById("score");
+        if (scoreEl) scoreEl.textContent = "✅ " + score;
         const last = i === qs.length - 1;
         document.getElementById("fb").innerHTML = `
           <div class="fb ${pick.ok ? "ok" : "no"}">
