@@ -289,7 +289,19 @@
         }).join("")}
       </div>
       </div>`;
+    wrapTables(app);
     if (d.lang !== "en") fixMath(app);
+  }
+
+  // جداول الشرح تُلفّ بحاوية تتمرر أفقيًا بدل ما تخرج عن الصفحة على الموبايل
+  function wrapTables(root) {
+    root.querySelectorAll(".block table").forEach(t => {
+      if (t.closest(".table-wrap")) return;
+      const w = document.createElement("div");
+      w.className = "table-wrap";
+      t.replaceWith(w);
+      w.append(t);
+    });
   }
 
   async function quizView(lid, lvl) {

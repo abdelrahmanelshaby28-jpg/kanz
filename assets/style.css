@@ -105,6 +105,21 @@ h2.unit { font-size: 21px; margin: 28px 0 12px; color: var(--primary-dark); }
 .block th, .block td { border: 2px solid var(--line); padding: 8px 10px; text-align: start; }
 .block th { background: #f6f0ff; }
 .table-wrap { overflow-x: auto; }
+/* الجداول داخل الشرح: تمرير أفقي داخل الحاوية بدل كسر الصفحة على الموبايل */
+.table-wrap { max-width: 100%; -webkit-overflow-scrolling: touch; }
+.table-wrap table { margin-top: 0; }
+/* الاقتباس المنسوب: خط هادي على اليمين، مزاح للداخل، وسطر النسبة مقروء */
+.block blockquote {
+  margin: 14px 0; padding: 10px 16px; background: #faf6ff;
+  border-inline-start: 4px solid var(--primary); border-radius: 12px;
+  color: var(--ink);
+}
+.block blockquote p { margin: 0 0 6px; }
+.block blockquote p:last-child { margin-bottom: 0; }
+.block blockquote cite, .block blockquote footer, .block blockquote .src {
+  display: block; margin-top: 8px; font-style: normal;
+  font-size: 15px; color: var(--muted);
+}
 /* التعبيرات الرياضية داخل الشرح العربي: معزولة دائمًا LTR */
 span.m { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 /* سطر مرجع الصفحة في نهاية كل قسم شرح */
