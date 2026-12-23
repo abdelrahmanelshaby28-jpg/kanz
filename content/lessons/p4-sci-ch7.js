@@ -42,7 +42,7 @@
   }
   // lesson(n, {ar:{title,intro,sections}, en:{...}}, facts, terms) → p4-sci-CH-n و p4-scie-CH-n
   function lesson(n, D, F, K) {
-    [0, 1].forEach(L => {
+    [1].forEach(L => { // p4-sci-* ids are owned by p4-sci-ar-chN.js; this file registers English only
       const id = (L ? "p4-scie-" : "p4-sci-") + CH + "-" + n, d = L ? D.en : D.ar;
       seed = hash(id);
       registerLesson({ id, lang: L ? "en" : undefined, title: d.title, intro: d.intro, sections: d.sections,
