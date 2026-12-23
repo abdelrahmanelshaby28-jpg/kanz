@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222fd";
+window.BUILD = "20261222fe";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -2022,12 +2022,12 @@ LESSONS["p5/ict"] = [
     LESSONS["m3/english"] = [
       L("m3-en-1-1", "m3-en-u1.js", "Unit 1: Personal Identity", "Who am I?"),
       L("m3-en-1-2", "m3-en-u1.js", "Unit 1: Personal Identity", "Self-confidence"),
-      L("m3-en-1-3", "m3-en-u1.js", "Unit 1: Personal Identity", "Writing about myself"),
       L("m3-en-1-4", "m3-en-u1b.js", "Unit 1: Personal Identity", "Grammar: Present Perfect, active and passive"),
+      L("m3-en-1-3", "m3-en-u1.js", "Unit 1: Personal Identity", "Writing about myself"),
       L("m3-en-2-1", "m3-en-u2.js", "Unit 2: Communication with Family and Friends", "Talking with family"),
       L("m3-en-2-2", "m3-en-u2.js", "Unit 2: Communication with Family and Friends", "Good friends"),
-      L("m3-en-2-3", "m3-en-u2.js", "Unit 2: Communication with Family and Friends", "Polite conversations"),
       L("m3-en-2-4", "m3-en-u2b.js", "Unit 2: Communication with Family and Friends", "Grammar: Third Conditional"),
+      L("m3-en-2-3", "m3-en-u2.js", "Unit 2: Communication with Family and Friends", "Polite conversations"),
       L("m3-en-3-1", "m3-en-u3.js", "Unit 3: AI", "What is artificial intelligence?"),
       L("m3-en-3-2", "m3-en-u3.js", "Unit 3: AI", "AI in our daily life"),
       L("m3-en-3-3", "m3-en-u3.js", "Unit 3: AI", "The future of AI"),
@@ -2040,8 +2040,8 @@ LESSONS["p5/ict"] = [
       L("m3-en-5-3", "m3-en-u5.js", "Unit 5: Design Thinking", "Our design project"),
       L("m3-en-6-1", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "The power of stories"),
       L("m3-en-6-2", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Story elements"),
-      L("m3-en-6-3", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Telling my own story"),
       L("m3-en-6-4", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Grammar: Reported Speech"),
+      L("m3-en-6-3", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Telling my own story"),
       L("m3-en-6-5", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Review 2: Units 4-6")
     ];
   })();
