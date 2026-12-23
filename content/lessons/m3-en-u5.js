@@ -56,7 +56,7 @@
       "Design thinking is a problem-solving method used by engineers, designers and businesses. It starts with people, not products.",
       "It has five stages: empathise (understand the users' feelings and needs), define (state the problem clearly), ideate (brainstorm many ideas), prototype (build a simple model) and test (try it with users and improve it).",
       "The process is not always in a straight line. Designers often go back to earlier stages when they learn something new. Mistakes are seen as chances to learn."]),
-      { icon: "🔤", h: "Grammar: sequencing and purpose", html: "<p>Sequence: <i>First, … Then, … After that, … Finally, …</i> Purpose: <b>to + verb</b> / <b>so that</b>: <i>We test the model <b>to</b> find problems. We ask users questions <b>so that</b> we understand their needs.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: sequencing and purpose", html: "<p>Sequence: <i>First, … Then, … After that, … Finally, …</i> Purpose: <b>to + verb</b> / <b>so that</b>: <i>We test the model <b>to</b> find problems. We ask users questions <b>so that</b> we understand their needs.</i></p><p class=\"pg\">📄 Page 73</p>" }] }, [
     ["Design thinking is a method for:", "solving problems", "playing music|cooking food|drawing only", "Design thinking is for {}."],
     ["Design thinking starts with:", "people", "products|money|machines", "It starts with {}."],
     ["The number of stages in design thinking:", "five", "three|seven|ten", "There are {} stages."],
@@ -93,7 +93,7 @@
       "In Mr Atef's class, students complained that the classroom became hot very quickly in the afternoon. \"Yes, it becomes hot very quickly,\" Mr Atef agreed.",
       "The students interviewed classmates and found that the sun shone directly through the large windows. They defined the problem: \"How might we keep our classroom cool without using more electricity?\"",
       "They brainstormed ideas: curtains, plants, painting the roof white and reflective window film. They made a cardboard model and tested it with a lamp and a thermometer. The model with white paint and plants stayed coolest, so they presented it to the head teacher."]),
-      { icon: "🔤", h: "Grammar: past simple and past continuous", html: "<p>Past continuous for background actions: <i>The sun <b>was shining</b> through the windows.</i> Past simple for completed actions: <i>They <b>made</b> a model.</i> Together: <i>While they <b>were testing</b> the model, the lamp <b>broke</b>.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: past simple and past continuous", html: "<p>Past continuous for background actions: <i>The sun <b>was shining</b> through the windows.</i> Past simple for completed actions: <i>They <b>made</b> a model.</i> Together: <i>While they <b>were testing</b> the model, the lamp <b>broke</b>.</i></p><p class=\"pg\">📄 Page 75</p>" }] }, [
     ["The problem in the class was that the classroom became:", "hot", "dark|noisy|cold", "The classroom became {}."],
     ["The classroom became hot in the:", "afternoon", "early morning|night|winter only", "It became hot in the {}."],
     ["The students found that the sun shone through the large:", "windows", "doors|lights|desks", "The sun shone through the {}."],
@@ -131,7 +131,7 @@
       "Users: We interviewed 30 students. Most said they forgot because they were busy, and some didn't like the taste of warm water.",
       "Idea and prototype: We designed a bottle with a light that flashes every hour and a cover that keeps water cool. Our prototype was made from a recycled bottle, a small timer and cloth.",
       "Testing and improvement: Ten students used it for a week. They drank more water, but said the light was too bright, so we made it softer."]),
-      { icon: "🧩", h: "Writing a project report", html: "<p>Sections: <b>Problem → Users → Ideas → Prototype → Testing → Improvements → Conclusion</b>. Use clear headings, numbers and results. Use the past simple to report what you did.</p>" }] }, [
+      { icon: "🧩", h: "Writing a project report", html: "<p>Sections: <b>Problem → Users → Ideas → Prototype → Testing → Improvements → Conclusion</b>. Use clear headings, numbers and results. Use the past simple to report what you did.</p><p class=\"pg\">📄 Page 77</p>" }] }, [
     ["The problem was that students forget to drink enough:", "water", "milk|juice|tea", "Students forget to drink enough {}."],
     ["The problem is worse in:", "summer", "winter|spring only|autumn only", "It is worse in {}."],
     ["The team interviewed ___ students.", "30", "3|300|10", "They interviewed {} students."],

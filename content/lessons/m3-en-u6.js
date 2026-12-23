@@ -56,7 +56,7 @@
       "Long before writing was invented, people sat around fires and told stories. Stories helped them remember history, teach lessons and share values with their children.",
       "Scientists say that when we hear a story, our brains become more active than when we read simple facts. We imagine the scenes, feel the characters' emotions and remember the message longer.",
       "That is why teachers, leaders and advertisers use stories. In Egypt, grandparents have always told folk tales that teach children to be honest, brave and kind."]),
-      { icon: "🔤", h: "Grammar: relative clauses", html: "<p><b>who</b> for people, <b>which</b> for things, <b>where</b> for places: <i>Grandparents <b>who</b> tell stories… Folk tales <b>which</b> teach values… The village <b>where</b> she grew up…</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: relative clauses", html: "<p><b>who</b> for people, <b>which</b> for things, <b>where</b> for places: <i>Grandparents <b>who</b> tell stories… Folk tales <b>which</b> teach values… The village <b>where</b> she grew up…</i></p><p class=\"pg\">📄 Page 86</p>" }] }, [
     ["Long ago, people told stories around:", "fires", "computers|televisions|cars", "People told stories around {}."],
     ["Stories helped people remember:", "history", "phone numbers|passwords|prices", "Stories helped them remember {}."],
     ["When we hear a story our brains become:", "more active", "less active|asleep|empty", "Our brains become {}."],
@@ -93,7 +93,7 @@
       "On a windy evening in old Cairo, a young boy named Ziad found an old key near the Khan el-Khalili market. An elderly lady was crying nearby because she had lost the key to her shop.",
       "Ziad had a choice: keep the beautiful key or find its owner. He decided to ask the shopkeepers until he reached the lady.",
       "The lady's sons lived far from their mother, so she was alone. To thank Ziad, she gave him a small lantern and invited him to visit her shop every week. They became good friends."]),
-      { icon: "🎭", h: "Story elements", html: "<ul><li><b>Characters</b>: Ziad, the elderly lady.</li><li><b>Setting</b>: old Cairo, a windy evening.</li><li><b>Plot</b>: the events in order.</li><li><b>Conflict</b>: the problem or choice (keep the key or return it).</li><li><b>Climax</b>: the most exciting point.</li><li><b>Resolution</b>: how the problem ends.</li><li><b>Theme</b>: the big idea (honesty).</li></ul>" }] }, [
+      { icon: "🎭", h: "Story elements", html: "<ul><li><b>Characters</b>: Ziad, the elderly lady.</li><li><b>Setting</b>: old Cairo, a windy evening.</li><li><b>Plot</b>: the events in order.</li><li><b>Conflict</b>: the problem or choice (keep the key or return it).</li><li><b>Climax</b>: the most exciting point.</li><li><b>Resolution</b>: how the problem ends.</li><li><b>Theme</b>: the big idea (honesty).</li></ul><p class=\"pg\">📄 Page 88</p>" }] }, [
     ["The story takes place in:", "old Cairo", "Alexandria|Aswan|London", "The story is set in {}."],
     ["The time of the story is a ___ evening.", "windy", "snowy|sunny|rainy", "It was a {} evening."],
     ["Ziad found an old:", "key", "coin|ring|map", "Ziad found an old {}."],
@@ -130,7 +130,7 @@
       "I will never forget the day I travelled alone by train from Cairo to Alexandria to visit my aunt. I was thirteen and very nervous.",
       "When I got on the train, I realised I had left my ticket at home! My heart was beating fast. Then a kind ticket inspector listened to me, called my father and let me pay again on the train.",
       "When I arrived, my aunt hugged me and laughed. That day I learnt to check my bag twice, and I also learnt that asking for help is a strength, not a weakness."]),
-      { icon: "🧩", h: "Planning a narrative", html: "<ol><li><b>Beginning</b>: introduce when, where and who.</li><li><b>Middle</b>: the problem and what happened.</li><li><b>Climax</b>: the most exciting moment.</li><li><b>End</b>: how it was solved and what you learnt.</li></ol><p>Use time words (<i>when, then, suddenly, finally</i>), feelings and the first person (<i>I</i>).</p>" }] }, [
+      { icon: "🧩", h: "Planning a narrative", html: "<ol><li><b>Beginning</b>: introduce when, where and who.</li><li><b>Middle</b>: the problem and what happened.</li><li><b>Climax</b>: the most exciting moment.</li><li><b>End</b>: how it was solved and what you learnt.</li></ol><p>Use time words (<i>when, then, suddenly, finally</i>), feelings and the first person (<i>I</i>).</p><p class=\"pg\">📄 Page 90</p>" }] }, [
     ["The writer travelled by train from Cairo to:", "Alexandria", "Aswan|Luxor|Port Said", "The writer travelled to {}."],
     ["The writer was going to visit his:", "aunt", "uncle|grandfather|teacher", "He was visiting his {}."],
     ["The writer was ___ years old.", "thirteen", "ten|sixteen|eighteen", "He was {} years old."],

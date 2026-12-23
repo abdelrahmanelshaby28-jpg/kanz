@@ -56,7 +56,7 @@
       "Mr Sherif's Grade 9 class did a survey about screen time. They found that the average student spends about six hours a day on screens, including two hours for schoolwork.",
       "Most of the time was spent on social media and video games. Students who used screens late at night said they felt tired in the morning and found it hard to concentrate.",
       "Health experts advise teenagers to have no more than two hours of free screen time a day, to take a break every 30 minutes, and to stop using screens an hour before bed."]),
-      { icon: "🔤", h: "Grammar: quantifiers and comparatives with time", html: "<p><i>too much</i> screen time, <i>too many</i> hours, <i>not enough</i> sleep. <i>More than / less than / no more than</i> two hours.</p>" }] }, [
+      { icon: "🔤", h: "Grammar: quantifiers and comparatives with time", html: "<p><i>too much</i> screen time, <i>too many</i> hours, <i>not enough</i> sleep. <i>More than / less than / no more than</i> two hours.</p><p class=\"pg\">📄 Page 60</p>" }] }, [
     ["The class did a survey about:", "screen time", "school meals|sports|homework only", "The survey was about {}."],
     ["The class is in Grade:", "9", "5|7|11", "The class is in Grade {}."],
     ["The average student spends about ___ hours a day on screens.", "six", "two|ten|one", "Students spend about {} hours."],
@@ -93,7 +93,7 @@
       "Looking at screens for a long time can cause eye strain, headaches and neck pain. Eye doctors recommend the 20-20-20 rule: every 20 minutes, look at something 20 feet (about 6 metres) away for 20 seconds.",
       "Good posture is also important. Sit up straight, keep the screen at eye level and don't hold your phone too close to your face.",
       "Online, be kind and careful: never share your password, think before you post, and tell an adult if someone bullies you. Remember that once something is online, it can be very difficult to delete."]),
-      { icon: "🔤", h: "Grammar: imperatives and must / mustn't", html: "<p>Imperatives give instructions: <i>Sit up straight. Don't share your password.</i> <b>must</b> = necessary: <i>You must protect your data.</i> <b>mustn't</b> = not allowed: <i>You mustn't bully others.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: imperatives and must / mustn't", html: "<p>Imperatives give instructions: <i>Sit up straight. Don't share your password.</i> <b>must</b> = necessary: <i>You must protect your data.</i> <b>mustn't</b> = not allowed: <i>You mustn't bully others.</i></p><p class=\"pg\">📄 Page 62</p>" }] }, [
     ["Looking at screens for a long time can cause eye:", "strain", "colour change|growth|sight improvement", "It can cause eye {}."],
     ["Long screen use can also cause headaches and ___ pain.", "neck", "tooth|foot|ear", "It can cause {} pain."],
     ["In the 20-20-20 rule, every 20 minutes you look at something:", "20 feet away", "20 cm away|on your phone|on the ceiling only", "You look at something {}."],
@@ -130,7 +130,7 @@
       "Ali decided to take a one-week challenge: only one hour of free screen time a day. At first he felt bored and didn't know what to do.",
       "Then he started reading a mystery novel, joined his cousins for football in the evenings and helped his grandmother in her small garden. He even learnt to cook a simple dish.",
       "By the end of the week Ali felt more relaxed, slept better and had more interesting things to talk about. \"Spare time is precious,\" he said. \"I want to use it in ways that make me grow.\""]),
-      { icon: "🔤", h: "Grammar: adjectives with -ed and -ing", html: "<p><b>-ed</b> adjectives describe feelings: <i>I was bored / interested / relaxed.</i> <b>-ing</b> adjectives describe the thing that causes the feeling: <i>The film was boring / interesting / relaxing.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: adjectives with -ed and -ing", html: "<p><b>-ed</b> adjectives describe feelings: <i>I was bored / interested / relaxed.</i> <b>-ing</b> adjectives describe the thing that causes the feeling: <i>The film was boring / interesting / relaxing.</i></p><p class=\"pg\">📄 Page 64</p>" }] }, [
     ["Ali's challenge lasted:", "one week", "one day|one month|one year", "The challenge lasted {}."],
     ["During the challenge Ali allowed himself ___ of free screen time a day.", "one hour", "five hours|no time at all|ten minutes", "He allowed {} a day."],
     ["At first Ali felt:", "bored", "excited|angry|sick", "At first he felt {}."],

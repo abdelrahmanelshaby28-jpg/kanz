@@ -56,7 +56,7 @@
       "In the Hassan family, everyone used to eat dinner in front of their phones. Nobody talked, and small problems turned into big arguments.",
       "Last year, the parents suggested a new rule: no phones at the dinner table. At first the children complained, but soon they started sharing stories about their day, telling jokes and asking for advice.",
       "Mrs Hassan says, \"When we listen to each other, we understand each other.\" Now the family also has a weekly meeting on Fridays to plan trips and solve problems together."]),
-      { icon: "🔤", h: "Grammar: should / ought to / had better", html: "<p>For advice: <i>You <b>should</b> listen carefully. You <b>ought to</b> respect your parents' opinion.</i> Strong advice or warning: <i>You <b>had better</b> apologise.</i> All are followed by the base verb (ought <b>to</b> + verb).</p>" }] }, [
+      { icon: "🔤", h: "Grammar: should / ought to / had better", html: "<p>For advice: <i>You <b>should</b> listen carefully. You <b>ought to</b> respect your parents' opinion.</i> Strong advice or warning: <i>You <b>had better</b> apologise.</i> All are followed by the base verb (ought <b>to</b> + verb).</p><p class=\"pg\">📄 Page 28</p>" }] }, [
     ["Before the new rule, the Hassan family ate dinner in front of their:", "phones", "books|windows|TV only", "They ate in front of their {}."],
     ["Without talking, small problems turned into big:", "arguments", "parties|trips|gifts", "Small problems became big {}."],
     ["The new rule was:", "no phones at the dinner table", "no dinner on Fridays|phones only at dinner|no talking", "The rule was {}."],
@@ -93,7 +93,7 @@
       "Salma and Nada have been best friends since primary school. They don't always agree, but they always respect each other.",
       "Last term Nada broke her leg and couldn't come to school for a month. Salma visited her every afternoon, brought her the lessons and explained the hard parts of maths.",
       "When Nada returned, she had passed all her tests. \"A friend in need is a friend indeed,\" she told Salma. \"Thanks for being there for me.\""]),
-      { icon: "🔤", h: "Grammar: present perfect with for / since", html: "<p><b>have/has + past participle</b> for situations that started in the past and continue now. <b>for</b> + a period (for three years), <b>since</b> + a starting point (since 2020, since primary school): <i>They have been friends since primary school.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: present perfect with for / since", html: "<p><b>have/has + past participle</b> for situations that started in the past and continue now. <b>for</b> + a period (for three years), <b>since</b> + a starting point (since 2020, since primary school): <i>They have been friends since primary school.</i></p><p class=\"pg\">📄 Page 30</p>" }] }, [
     ["Salma and Nada have been friends since:", "primary school", "last week|university|yesterday", "They have been friends since {}."],
     ["Even when they disagree, they always:", "respect each other", "shout|stop talking|fight", "They always {}."],
     ["Nada couldn't come to school because she:", "broke her leg", "moved abroad|was on holiday|lost her bag", "Nada couldn't come because she {}."],
@@ -131,7 +131,7 @@
       "Salma: Good morning. Could I make an appointment with Dr Fathy, please?",
       "Receptionist: Certainly. Would Tuesday at 4 pm suit you?  Salma: I'm afraid I'm busy then. Is Wednesday possible?",
       "Receptionist: Yes, Wednesday at 5 pm is free.  Salma: That's perfect. Thank you very much.  Receptionist: You're welcome. See you on Wednesday."]),
-      { icon: "💬", h: "Useful polite phrases", html: "<p><b>Requests</b>: Could I…? Would you mind + -ing? Can you…, please?</p><p><b>Offers</b>: Would you like…? Shall I…?</p><p><b>Refusing politely</b>: I'm afraid… / I'm sorry, but…</p><p><b>Accepting</b>: That's perfect. / Sure. / Certainly.</p>" }] }, [
+      { icon: "💬", h: "Useful polite phrases", html: "<p><b>Requests</b>: Could I…? Would you mind + -ing? Can you…, please?</p><p><b>Offers</b>: Would you like…? Shall I…?</p><p><b>Refusing politely</b>: I'm afraid… / I'm sorry, but…</p><p><b>Accepting</b>: That's perfect. / Sure. / Certainly.</p><p class=\"pg\">📄 Page 32</p>" }] }, [
     ["Salma is calling a:", "clinic", "restaurant|school|bank", "Salma is calling a {}."],
     ["Salma wants to make an appointment with:", "Dr Fathy", "Dr Hoda|a dentist named Ali|the manager", "She wants to see {}."],
     ["The receptionist first suggests:", "Tuesday at 4 pm", "Monday at 9 am|Friday at noon|Sunday at 6 pm", "The first suggestion is {}."],

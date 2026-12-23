@@ -56,7 +56,7 @@
       "Artificial intelligence, or AI, is a branch of computer science. It helps computers learn from large amounts of data, recognise patterns and make decisions.",
       "For example, an AI system can be trained with thousands of photos of cats until it can recognise a cat in a new photo. This process is called machine learning.",
       "AI is very good at fast calculations and repeating tasks, but it does not have feelings or common sense like humans. That is why people must check AI's answers and use it responsibly."]),
-      { icon: "🔤", h: "Grammar: passive voice (present simple)", html: "<p><b>am/is/are + past participle</b> when the action is more important than who does it: <i>AI <b>is used</b> in hospitals. Data <b>is collected</b> from many sources.</i> Add <b>by</b> to show the doer: <i>Robots are controlled by computers.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: passive voice (present simple)", html: "<p><b>am/is/are + past participle</b> when the action is more important than who does it: <i>AI <b>is used</b> in hospitals. Data <b>is collected</b> from many sources.</i> Add <b>by</b> to show the doer: <i>Robots are controlled by computers.</i></p><p class=\"pg\">📄 Page 42</p>" }] }, [
     ["AI stands for:", "artificial intelligence", "automatic internet|active information|advanced industry", "AI stands for {}."],
     ["AI is a branch of:", "computer science", "biology|history|geography", "AI is part of {}."],
     ["AI helps computers learn from large amounts of:", "data", "food|sand|water", "AI learns from {}."],
@@ -93,7 +93,7 @@
       "Heba wakes up and asks a voice assistant about the weather. On her way to school, a map app uses AI to find the fastest route and avoid traffic.",
       "At school, a learning app suggests exercises that match Heba's level. In the afternoon, her grandfather has a video consultation with a doctor, who uses an AI tool to study his X-ray more quickly. Even doctors use technology for remote treatment.",
       "In the evening, Heba's streaming app recommends films she might like. AI makes life easier, but Heba knows she must protect her personal data and not believe everything she sees online."]),
-      { icon: "🔤", h: "Grammar: passive voice (past simple)", html: "<p><b>was/were + past participle</b>: <i>The X-ray <b>was studied</b> by an AI tool. The films <b>were recommended</b> by the app.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: passive voice (past simple)", html: "<p><b>was/were + past participle</b>: <i>The X-ray <b>was studied</b> by an AI tool. The films <b>were recommended</b> by the app.</i></p><p class=\"pg\">📄 Page 44</p>" }] }, [
     ["Heba asks a voice assistant about the:", "weather", "news only|homework answers|football scores", "She asks about the {}."],
     ["The map app uses AI to find the:", "fastest route", "longest road|nearest shop only|oldest street", "It finds the {}."],
     ["The map app helps Heba avoid:", "traffic", "school|friends|rain", "It helps her avoid {}."],
@@ -130,7 +130,7 @@
       "Experts believe AI will change many jobs in the next twenty years. Some tasks, like data entry, will be done by machines, but new jobs, like AI trainers and robot technicians, will be created.",
       "AI may help scientists discover new medicines, predict natural disasters and reduce energy waste. However, there are risks: fake videos, loss of privacy and people depending too much on machines.",
       "To prepare for this future, students should develop skills that machines cannot easily copy, such as creativity, critical thinking and teamwork."]),
-      { icon: "🔤", h: "Grammar: future passive and will", html: "<p><b>will be + past participle</b>: <i>Some tasks <b>will be done</b> by machines. New jobs <b>will be created</b>.</i> Predictions: <i>AI <b>will</b> change many jobs. It <b>may</b> help scientists.</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: future passive and will", html: "<p><b>will be + past participle</b>: <i>Some tasks <b>will be done</b> by machines. New jobs <b>will be created</b>.</i> Predictions: <i>AI <b>will</b> change many jobs. It <b>may</b> help scientists.</i></p><p class=\"pg\">📄 Page 46</p>" }] }, [
     ["Experts believe AI will change many jobs in the next ___ years.", "twenty", "two|hundred|five", "AI will change jobs in the next {} years."],
     ["A task that machines will do, according to the text:", "data entry", "teamwork|creative writing|caring for children", "Machines will do {}."],
     ["New jobs mentioned include AI trainers and robot:", "technicians", "teachers only|farmers|singers", "New jobs include robot {}."],

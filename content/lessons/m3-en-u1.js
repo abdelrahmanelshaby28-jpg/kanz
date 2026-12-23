@@ -56,7 +56,7 @@
       "Personal identity is the set of things that make you who you are. Some parts are given to you, like your name, your family and your nationality. Other parts you choose, like your hobbies, your friends and your goals.",
       "Yara, a 15-year-old from Ismailia, describes herself like this: \"I'm Egyptian, I'm a daughter and a big sister, I'm a basketball player and I want to be an engineer. Most of all, I value honesty.\"",
       "Our identity can change and grow as we learn new things, but our core values usually stay with us."]),
-      { icon: "🔤", h: "Grammar: present simple vs present continuous", html: "<p><b>Present simple</b> for facts and habits: <i>I live in Ismailia. She plays basketball.</i> <b>Present continuous</b> for actions happening now or temporary situations: <i>I'm learning Spanish this year.</i> Stative verbs (know, like, believe, belong) are not usually used in the continuous.</p>" }] }, [
+      { icon: "🔤", h: "Grammar: present simple vs present continuous", html: "<p><b>Present simple</b> for facts and habits: <i>I live in Ismailia. She plays basketball.</i> <b>Present continuous</b> for actions happening now or temporary situations: <i>I'm learning Spanish this year.</i> Stative verbs (know, like, believe, belong) are not usually used in the continuous.</p><p class=\"pg\">📄 Page 14</p>" }] }, [
     ["Personal identity is the set of things that make you:", "who you are", "rich|famous|tired", "Identity is what makes you {}."],
     ["Parts of identity that are given to you include your:", "name and nationality", "hobbies only|goals only|friends only", "Given parts include your {}."],
     ["Parts of identity you choose include your:", "hobbies and goals", "nationality|date of birth|parents", "You choose your {}."],
@@ -94,7 +94,7 @@
       "His teacher gave him some tips: prepare well, practise in front of a mirror, focus on your message and remember that mistakes are part of learning. Omar started with short talks to his family, then to a few friends.",
       "Last month he gave a five-minute speech about recycling at the school assembly. His hands were shaking at first, but he kept going and everyone clapped. Now Omar says, \"Confidence is not about being perfect; it's about trying.\"",
       "People who lack self-confidence may miss opportunities, avoid new experiences and feel stressed."]),
-      { icon: "🔤", h: "Grammar: used to", html: "<p><b>used to + verb</b> for past habits or states that are no longer true: <i>Omar used to be shy.</i> Negative: <i>He didn't use to speak in class.</i> Question: <i>Did you use to …?</i></p>" }] }, [
+      { icon: "🔤", h: "Grammar: used to", html: "<p><b>used to + verb</b> for past habits or states that are no longer true: <i>Omar used to be shy.</i> Negative: <i>He didn't use to speak in class.</i> Question: <i>Did you use to …?</i></p><p class=\"pg\">📄 Page 16</p>" }] }, [
     ["Omar used to be very:", "shy", "loud|rude|lazy", "Omar used to be {}."],
     ["Omar was afraid people would:", "laugh at him", "clap for him|ignore the teacher|leave school", "He feared people would {}."],
     ["One tip was to practise in front of a:", "mirror", "TV|window|door", "Practise in front of a {}."],
@@ -131,7 +131,7 @@
       "My name is Karim Adel and I'm fourteen years old. I live in Mansoura with my parents and my younger brother.",
       "I'm a curious and hard-working person. I'm interested in robotics and I'm a member of my school's science club. In my free time I enjoy reading adventure stories and cycling with my friends.",
       "My biggest strength is that I never give up, but I need to improve my time management. In the future, I hope to study computer engineering and design robots that help people with disabilities."]),
-      { icon: "🧩", h: "Structure", html: "<ol><li>Introduction: name, age, where you live.</li><li>Personality and interests.</li><li>Strengths and things to improve.</li><li>Future goals.</li></ol><p>Useful phrases: <i>I'm interested in…, I'm good at…, In my free time…, I hope to…, My biggest strength is…</i></p>" }] }, [
+      { icon: "🧩", h: "Structure", html: "<ol><li>Introduction: name, age, where you live.</li><li>Personality and interests.</li><li>Strengths and things to improve.</li><li>Future goals.</li></ol><p>Useful phrases: <i>I'm interested in…, I'm good at…, In my free time…, I hope to…, My biggest strength is…</i></p><p class=\"pg\">📄 Page 18</p>" }] }, [
     ["Karim is ___ years old.", "fourteen", "twelve|sixteen|ten", "Karim is {} years old."],
     ["Karim lives in:", "Mansoura", "Cairo|Aswan|Suez", "Karim lives in {}."],
     ["Karim has a younger:", "brother", "sister|cousin|uncle", "Karim has a younger {}."],
