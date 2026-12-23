@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p3-ar-35":"صفحة ٨٤","p3-ar-36":"صفحة ٨٦","p3-ar-37":"صفحة ٩٢","p3-ar-38":"صفحة ٩٤","p3-ar-39":"صفحة ٩٥","p3-ar-40":"صفحة ٩٦","p3-ar-41":"صفحة ٩٧","p3-ar-42":"صفحة ٩٩","p3-ar-43":"صفحة ١٠٥","p3-ar-44":"صفحة ١٠٧","p3-ar-45":"صفحة ١٠٨","p3-ar-46":"صفحة ١٠٩","p3-ar-47":"صفحة ١١٠","p3-ar-48":"صفحة ١١٢","p3-ar-49":"صفحة ١١٦","p3-ar-50":"صفحة ١١٨","p3-ar-51":"صفحة ١٢٠"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الثالث الابتدائي — اللغة العربية (الفصل الدراسي الأول)
    p3-ar-u3.js: الوحدة 3 — أُحِبُّ بَلَدِي — من كتاب الوزارة Arabic_language_prim3_t1.pdf (١٢٨ صفحة).
    ١٠٠ سؤال لكل درس: ١٠ مستويات × ١٠، أربع إجابات مختلفة، وشرح مع كل سؤال. */

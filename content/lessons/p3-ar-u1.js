@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p3-ar-1":"صفحة ٧","p3-ar-2":"صفحة ٩","p3-ar-3":"صفحة ١٥","p3-ar-4":"صفحة ١٧","p3-ar-5":"صفحة ١٨","p3-ar-6":"صفحة ١٩","p3-ar-7":"صفحة ٢٠","p3-ar-8":"صفحة ٢٢","p3-ar-9":"صفحة ٢٨","p3-ar-10":"صفحة ٢٩","p3-ar-11":"صفحة ٣٠","p3-ar-12":"صفحة ٣١","p3-ar-13":"صفحة ٣٢","p3-ar-14":"صفحة ٣٤","p3-ar-15":"صفحة ٣٨","p3-ar-16":"صفحة ٤٠","p3-ar-17":"صفحة ٤٢"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الثالث الابتدائي — اللغة العربية (الفصل الدراسي الأول)
    p3-ar-u1.js: الوحدة 1 — العمل والأمل — من كتاب الوزارة Arabic_language_prim3_t1.pdf (١٢٨ صفحة).
    ١٠٠ سؤال لكل درس: ١٠ مستويات × ١٠، أربع إجابات مختلفة، وشرح مع كل سؤال. */

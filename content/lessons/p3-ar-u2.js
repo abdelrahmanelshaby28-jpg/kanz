@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p3-ar-18":"صفحة ٤٥","p3-ar-19":"صفحة ٤٧","p3-ar-20":"صفحة ٥٣","p3-ar-21":"صفحة ٥٥","p3-ar-22":"صفحة ٥٦","p3-ar-23":"صفحة ٥٧","p3-ar-24":"صفحة ٥٨","p3-ar-25":"صفحة ٦٠","p3-ar-26":"صفحة ٦٦","p3-ar-27":"صفحة ٦٨","p3-ar-28":"صفحة ٦٩","p3-ar-29":"صفحة ٧٠","p3-ar-30":"صفحة ٧١","p3-ar-31":"صفحة ٧٣","p3-ar-32":"صفحة ٧٧","p3-ar-33":"صفحة ٧٩","p3-ar-34":"صفحة ٨١"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — الصف الثالث الابتدائي — اللغة العربية (الفصل الدراسي الأول)
    p3-ar-u2.js: الوحدة 2 — صفاتي الجميلة — من كتاب الوزارة Arabic_language_prim3_t1.pdf (١٢٨ صفحة).
    ١٠٠ سؤال لكل درس: ١٠ مستويات × ١٠، أربع إجابات مختلفة، وشرح مع كل سؤال. */
