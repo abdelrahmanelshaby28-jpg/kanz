@@ -188,10 +188,10 @@
     app.innerHTML = `
       <section class="hero">
         <h1>اتعلّم، العب، وجمّع نجوم!</h1>
-        <p>شرح بسيط وممتع لكل درس، وبعده 100 سؤال وإجابة على 10 مستويات تثبّت المعلومة.</p>
+        <p>شرح بسيط وممتع لكل درس، وبعده أسئلة وإجابة على مستويات تثبّت المعلومة.</p>
         <div class="chips">
           <span class="chip">📘 ${total} درس متاح</span>
-          <span class="chip">🎯 100 سؤال لكل درس</span>
+          <span class="chip">🎯 أسئلة بعد كل درس</span>
           <span class="chip">🆕 دروس جديدة باستمرار</span>
         </div>
       </section>

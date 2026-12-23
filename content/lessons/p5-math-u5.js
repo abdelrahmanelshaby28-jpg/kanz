@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p5-me-5-1":"Page 92","p5-me-5-2":"Page 95","p5-me-5-3":"Page 98","p5-me-5-7":"Page 99","p5-me-5-8":"Page 101","p5-me-5-9":"Page 103","p5-me-5-4":"Page 105","p5-me-5-10":"Page 108","p5-me-5-11":"Page 110","p5-me-5-5":"Page 112","p5-me-5-12":"Page 114","p5-me-5-6":"Page 116","p5-me-5-13":"Page 118"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 /* Kanz — Grade 5 — Mathematics (English) — Term 1 — p5-math-u5.js
    13 lessons from the Egyptian Ministry of Education student book (printed pages 1-131).
    100 questions per lesson, 10 levels x 10, four distinct options, an explanation on every question. */
