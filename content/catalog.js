@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222hy";
+window.BUILD = "20261222hz";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -25,7 +25,8 @@ const SUBJECTS = {
   biology:    { name: "الأحياء",              icon: "🧬" },
   history:    { name: "التاريخ",              icon: "🏛️" },
   programming:{ name: "البرمجة والذكاء الاصطناعي", icon: "🤖" },
-  philosophy: { name: "الفلسفة والمنطق",     icon: "🧠" }
+  philosophy: { name: "الفلسفة والمنطق",     icon: "🧠" },
+  integrated_science: { name: "العلوم المتكاملة", icon: "🌊" }
 };
 
 // الدروس المتاحة: "معرّف الصف/معرّف المادة": [ دروس ]
@@ -2075,7 +2076,7 @@ const UPPER   = ["arabic", "english", "math", "math_en", "science", "science_en"
 const PREP    = ["arabic", "english", "math", "math_en", "science", "science_en", "social", "religion", "ict"];
 // المرحلة الثانوية — الصفوف مضافة الآن حتى يظهر رابط الصف قبل بناء دروسه
 const SEC     = ["arabic", "english", "french", "math", "science", "history", "religion"];
-const SEC1    = SEC.concat(["philosophy"]);
+const SEC1    = SEC.filter(x => x !== "science").concat(["integrated_science", "philosophy"]);
 
 function grade(id, n, name, subs, labels) {
   return {
@@ -2199,6 +2200,16 @@ LESSONS["s1/math"] = [
   { id: "s1-ma-4-4", file: "s1-ma-4-4.js", unit: "الوحدة 4: حساب المثلثات", title: "حساب المثلثات: الزوايا المتنسبة" },
   { id: "s1-ma-4-5", file: "s1-ma-4-5.js", unit: "الوحدة 4: حساب المثلثات", title: "حساب المثلثات: التمثيل البياني للدوال المثلثية" },
   { id: "s1-ma-4-6", file: "s1-ma-4-6.js", unit: "الوحدة 4: حساب المثلثات", title: "حساب المثلثات: إيجاد قياس زاوية بمعلومية إحدى نسبها المثلثية" }
+];
+
+// ===================== أولى ثانوي — العلوم المتكاملة (الوحدة 1) =====================
+LESSONS["s1/integrated_science"] = [
+  { id: "s1-is-1-1", file: "s1-is-1-1.js", unit: "الوحدة 1: النظام البيئي المائي", title: "الغلاف المائي على كوكب الأرض" },
+  { id: "s1-is-2-1", file: "s1-is-2-1.js", unit: "الوحدة 1: النظام البيئي المائي", title: "الخواص الكيميائية للماء" },
+  { id: "s1-is-3-1", file: "s1-is-3-1.js", unit: "الوحدة 1: النظام البيئي المائي", title: "الخواص الفيزيائية للماء" },
+  { id: "s1-is-4-1", file: "s1-is-4-1.js", unit: "الوحدة 1: النظام البيئي المائي", title: "المحاليل المائية وخواصها" },
+  { id: "s1-is-5-1", file: "s1-is-5-1.js", unit: "الوحدة 1: النظام البيئي المائي", title: "الأهمية البيولوجية للماء" },
+  { id: "s1-is-6-1", file: "s1-is-6-1.js", unit: "الوحدة 1: النظام البيئي المائي", title: "التكيفات البيولوجية للكائنات الحية في البيئة المائية" }
 ];
 
 window.CATALOG = [
