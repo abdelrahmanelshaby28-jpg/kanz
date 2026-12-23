@@ -2,7 +2,7 @@
 (() => {
   const g = (typeof window !== "undefined") ? window : globalThis;
   const inner = g.registerLesson;
-  const PG = {"p2-mar-7-1":"صفحة ١٠١","p2-mar-7-2":"صفحة ١٠٣","p2-mar-7-3":"صفحة ١٠٥"};
+  const PG = {"p2-mar-7-1":"صفحة ١٠٠","p2-mar-7-2":"صفحة ١٠٢","p2-mar-7-3":"صفحة ١٠٤"};
   g.registerLesson = function (o) {
     if (o && PG[o.id]) {
       const s = o.sections || [];
