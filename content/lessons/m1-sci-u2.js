@@ -54,10 +54,10 @@
   lesson(1, {
     ar: { title: "القوة الكهربية", intro: "لماذا يجذب البالون المدلوك شعرك؟ إنها القوة الكهربية بين الشحنات! ⚡🎈",
       sections: [{ icon: "⚡", h: "الشحنات", html: "<ul><li>توجد شحنات <b>موجبة</b> و<b>سالبة</b>.</li><li>الشحنات <b>المتشابهة تتنافر</b>، و<b>المختلفة تتجاذب</b>.</li><li>عند دلك ساق بلاستيكية بقطعة صوف تنتقل الإلكترونات فتصبح إحداهما سالبة والأخرى موجبة (التكهرب بالدلك).</li></ul>" },
-        { icon: "🌩️", h: "الكهربية الساكنة", html: "<p>تراكم الشحنات على سطح الجسم يسمى <b>الكهربية الساكنة</b>، ومن أمثلتها <b>البرق</b>. نكشف عن الشحنة بـ<b>الكشاف الكهربي</b>. تزداد القوة الكهربية بزيادة الشحنات وتقل بزيادة المسافة بينها. نحمي المباني من البرق بـ<b>مانعة الصواعق</b>.</p>" }] },
+        { icon: "🌩️", h: "الكهربية الساكنة", html: "<p>تراكم الشحنات على سطح الجسم يسمى <b>الكهربية الساكنة</b>، ومن أمثلتها <b>البرق</b>. نكشف عن الشحنة بـ<b>الكشاف الكهربي</b>. تزداد القوة الكهربية بزيادة الشحنات وتقل بزيادة المسافة بينها. نحمي المباني من البرق بـ<b>مانعة الصواعق</b>.</p><p class=\"pg\">📄 صفحة ٣٣</p>" }] },
     en: { title: "Electric force", intro: "Why does a rubbed balloon pull your hair? It's the electric force between charges! ⚡🎈",
       sections: [{ icon: "⚡", h: "Charges", html: "<ul><li>There are <b>positive</b> and <b>negative</b> charges.</li><li><b>Like charges repel</b>; <b>unlike charges attract</b>.</li><li>Rubbing a plastic rod with wool moves electrons, so one becomes negative and the other positive (charging by friction).</li></ul>" },
-        { icon: "🌩️", h: "Static electricity", html: "<p>Charge building up on a surface is <b>static electricity</b>; <b>lightning</b> is an example. We detect charge with an <b>electroscope</b>. The force gets stronger with more charge and weaker with more distance. A <b>lightning conductor</b> protects buildings.</p>" }] }
+        { icon: "🌩️", h: "Static electricity", html: "<p>Charge building up on a surface is <b>static electricity</b>; <b>lightning</b> is an example. We detect charge with an <b>electroscope</b>. The force gets stronger with more charge and weaker with more distance. A <b>lightning conductor</b> protects buildings.</p><p class=\"pg\">📄 Page 33</p>" }] }
   }, [
     [["الشحنات المتشابهة:", "تتنافر", "تتجاذب|لا تتأثر|تختفي", "الشحنات المتشابهة {}."], ["Like charges:", "repel", "attract|are not affected|vanish", "Like charges {}."]],
     [["الشحنات المختلفة:", "تتجاذب", "تتنافر|تتعادل دائمًا|تختفي", "الشحنات المختلفة {}."], ["Unlike charges:", "attract", "repel|always cancel|vanish", "Unlike charges {}."]],
@@ -93,10 +93,10 @@
   lesson(2, {
     ar: { title: "القوة المغناطيسية", intro: "المغناطيس يجذب الحديد ويشير إلى الشمال! هيا نكتشف القوة المغناطيسية. 🧲🧭",
       sections: [{ icon: "🧲", h: "المغناطيس", html: "<ul><li>لكل مغناطيس قطبان: <b>شمالي</b> و<b>جنوبي</b>، وتتركز قوة الجذب عندهما.</li><li>الأقطاب المتشابهة تتنافر، والمختلفة تتجاذب.</li><li>يجذب المغناطيس المواد <b>المغناطيسية</b> مثل الحديد والنيكل والكوبالت، ولا يجذب الخشب والبلاستيك والنحاس.</li></ul>" },
-        { icon: "🧭", h: "المجال المغناطيسي", html: "<p>المنطقة حول المغناطيس التي تظهر فيها قوته تسمى <b>المجال المغناطيسي</b>، ونراها بـ<b>برادة الحديد</b>. الأرض مغناطيس كبير، لذلك تشير <b>البوصلة</b> إلى الشمال. يمكن صنع مغناطيس كهربي بلف سلك حول مسمار حديد وتوصيله ببطارية.</p>" }] },
+        { icon: "🧭", h: "المجال المغناطيسي", html: "<p>المنطقة حول المغناطيس التي تظهر فيها قوته تسمى <b>المجال المغناطيسي</b>، ونراها بـ<b>برادة الحديد</b>. الأرض مغناطيس كبير، لذلك تشير <b>البوصلة</b> إلى الشمال. يمكن صنع مغناطيس كهربي بلف سلك حول مسمار حديد وتوصيله ببطارية.</p><p class=\"pg\">📄 صفحة ٤١</p>" }] },
     en: { title: "Magnetic force", intro: "A magnet pulls iron and points north! Let's explore magnetic force. 🧲🧭",
       sections: [{ icon: "🧲", h: "Magnets", html: "<ul><li>Every magnet has two poles: <b>north</b> and <b>south</b>, where its pull is strongest.</li><li>Like poles repel; unlike poles attract.</li><li>Magnets attract <b>magnetic</b> materials like iron, nickel and cobalt, but not wood, plastic or copper.</li></ul>" },
-        { icon: "🧭", h: "The magnetic field", html: "<p>The area around a magnet where its force acts is the <b>magnetic field</b>; iron filings show it. Earth is a giant magnet, so a <b>compass</b> points north. Wrapping wire around an iron nail and connecting a battery makes an electromagnet.</p>" }] }
+        { icon: "🧭", h: "The magnetic field", html: "<p>The area around a magnet where its force acts is the <b>magnetic field</b>; iron filings show it. Earth is a giant magnet, so a <b>compass</b> points north. Wrapping wire around an iron nail and connecting a battery makes an electromagnet.</p><p class=\"pg\">📄 Page 41</p>" }] }
   }, [
     [["عدد أقطاب المغناطيس:", "قطبان", "قطب واحد|ثلاثة أقطاب|أربعة أقطاب", "للمغناطيس {}."], ["The number of poles on a magnet:", "two", "one|three|four", "A magnet has {} poles."]],
     [["القطبان المتشابهان:", "يتنافران", "يتجاذبان|لا يتأثران|يندمجان", "القطبان المتشابهان {}."], ["Like poles:", "repel", "attract|are not affected|merge", "Like poles {}."]],
@@ -132,10 +132,10 @@
   lesson(3, {
     ar: { title: "قوى الجاذبية", intro: "لماذا تسقط التفاحة على الأرض؟ ولماذا يدور القمر حول الأرض؟ إنها الجاذبية! 🍎🌍",
       sections: [{ icon: "🍎", h: "الجاذبية", html: "<ul><li>كل جسمين في الكون يجذب كل منهما الآخر، وهي <b>قوة الجاذبية</b> (نيوتن).</li><li>تزداد بزيادة <b>الكتلة</b> وتقل بزيادة <b>المسافة</b>.</li><li>الجاذبية تجعل الأجسام تسقط نحو الأرض، وتبقي القمر في مداره حول الأرض والكواكب حول الشمس.</li></ul>" },
-        { icon: "⚖️", h: "الكتلة والوزن", html: "<p><b>الكتلة</b>: كمية المادة في الجسم، لا تتغير بتغير المكان (بالكيلوجرام). <b>الوزن</b>: قوة جذب الأرض للجسم، يتغير بتغير المكان (بالنيوتن). جاذبية القمر = سدس جاذبية الأرض تقريبًا، لذلك وزنك على القمر أقل.</p>" }] },
+        { icon: "⚖️", h: "الكتلة والوزن", html: "<p><b>الكتلة</b>: كمية المادة في الجسم، لا تتغير بتغير المكان (بالكيلوجرام). <b>الوزن</b>: قوة جذب الأرض للجسم، يتغير بتغير المكان (بالنيوتن). جاذبية القمر = سدس جاذبية الأرض تقريبًا، لذلك وزنك على القمر أقل.</p><p class=\"pg\">📄 صفحة ٤٧</p>" }] },
     en: { title: "Gravity", intro: "Why does an apple fall to the ground? Why does the Moon go around Earth? It's gravity! 🍎🌍",
       sections: [{ icon: "🍎", h: "Gravity", html: "<ul><li>Every two objects in the universe pull on each other: this is <b>gravity</b> (Newton).</li><li>It increases with more <b>mass</b> and decreases with more <b>distance</b>.</li><li>Gravity makes things fall to Earth, keeps the Moon in orbit around Earth and the planets around the Sun.</li></ul>" },
-        { icon: "⚖️", h: "Mass and weight", html: "<p><b>Mass</b>: the amount of matter in an object; it stays the same anywhere (kilograms). <b>Weight</b>: the pull of gravity on an object; it changes from place to place (newtons). The Moon's gravity is about one sixth of Earth's, so you weigh less there.</p>" }] }
+        { icon: "⚖️", h: "Mass and weight", html: "<p><b>Mass</b>: the amount of matter in an object; it stays the same anywhere (kilograms). <b>Weight</b>: the pull of gravity on an object; it changes from place to place (newtons). The Moon's gravity is about one sixth of Earth's, so you weigh less there.</p><p class=\"pg\">📄 Page 47</p>" }] }
   }, [
     [["القوة التي تجعل الأجسام تسقط نحو الأرض:", "الجاذبية", "الاحتكاك|المغناطيسية|الطفو", "{} تجعل الأجسام تسقط."], ["The force that makes things fall to Earth:", "gravity", "friction|magnetism|buoyancy", "{} makes things fall."]],
     [["العالم الذي وضع قانون الجاذبية:", "نيوتن", "أينشتاين|جاليليو|بور", "وضع {} قانون الجاذبية."], ["The scientist who described the law of gravity:", "Newton", "Einstein|Galileo|Bohr", "{} described gravity."]],
