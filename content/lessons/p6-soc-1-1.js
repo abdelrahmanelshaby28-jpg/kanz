@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p6-soc-1-1":"٨"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { if (s[i].html.indexOf('class="pg"') < 0) { s[i].html += '<p class="pg">📄 صفحة ' + PG[o.id] + '</p>'; } break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 {
   // مخطط الحدود الطبيعية للوطن العربي في الجهات الأربع
   const bordersSVG = `<div class="diagram"><svg viewBox="0 0 520 300" role="img" aria-label="الحدود الطبيعية للوطن العربي: شمالًا البحر المتوسط وجبال طوروس، وشرقًا جبال كردستان وزاجروس والخليج العربي وخليج عمان، وجنوبًا المحيط الهندي وبحر العرب والصحراء الكبرى، وغربًا المحيط الأطلنطي">
