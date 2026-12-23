@@ -57,7 +57,7 @@
       "Some information is private: your full address, phone number, school name and passwords. Never share it with strangers online.",
       "Use strong passwords with letters, numbers and symbols, and don't use the same password everywhere. Think before you click on links or download files.",
       "Remember: be kind online. A good digital footprint can help you in the future, but a bad one can hurt you."]),
-      { icon: "🛡️", h: "Online safety tips", html: "<ul><li>Keep personal information <b>private</b>.</li><li>Use <b>strong passwords</b> and keep them secret.</li><li>Check <b>privacy settings</b>.</li><li>Tell a trusted adult if something online worries you.</li><li>Be respectful — no <b>cyberbullying</b>.</li></ul>" }] }, [
+      { icon: "🛡️", h: "Online safety tips", html: "<ul><li>Keep personal information <b>private</b>.</li><li>Use <b>strong passwords</b> and keep them secret.</li><li>Check <b>privacy settings</b>.</li><li>Tell a trusted adult if something online worries you.</li><li>Be respectful — no <b>cyberbullying</b>.</li></ul><p class=\"pg\">📄 Page 28</p>" }] }, [
     ["The trace you leave online is your:", "digital footprint", "fingerprint|shoe size|email address only", "The trace you leave online is your {}."],
     ["A digital footprint can stay online for:", "years", "a minute|one day only|never", "A digital footprint can stay online for {}."],
     ["Information you should keep private:", "your password", "your favourite colour|the weather|a book title", "You should keep {} private."],
@@ -91,7 +91,7 @@
   // ===== 2) The passive voice =====
   lesson(2, { title: "The passive voice", intro: "Sometimes the action is more important than who did it. Then we use the passive voice! 🔄",
     sections: [{ icon: "🔄", h: "Present simple passive", html: "<p>am / is / are + <b>past participle</b>.</p><p>Active: <i>Teachers <b>explain</b> the lessons.</i> → Passive: <i>The lessons <b>are explained</b> (by teachers).</i></p><p>Active: <i>People <b>speak</b> English in many countries.</i> → Passive: <i>English <b>is spoken</b> in many countries.</i></p>" },
-      { icon: "⏪", h: "Past simple passive", html: "<p>was / were + past participle: <i>The phone <b>was invented</b> in 1876. The pyramids <b>were built</b> thousands of years ago.</i></p><p>We use <b>by</b> only when the doer is important.</p>" }] }, [
+      { icon: "⏪", h: "Past simple passive", html: "<p>was / were + past participle: <i>The phone <b>was invented</b> in 1876. The pyramids <b>were built</b> thousands of years ago.</i></p><p>We use <b>by</b> only when the doer is important.</p><p class=\"pg\">📄 Page 30</p>" }] }, [
     ["Present simple passive = am/is/are + :", "past participle", "verb-ing|infinitive|past simple only", "The present passive is am/is/are + {}."],
     ["Past simple passive = was/were + :", "past participle", "verb-ing|infinitive|base form", "The past passive is was/were + {}."],
     ["\"Strong passwords ___ to protect our information.\" (use)", "are used", "is used|use|are using", "Strong passwords {} to protect our information."],
@@ -129,7 +129,7 @@
       "Salma loved science. She collected an old solar panel, a battery and some LED lights from broken toys, and she started to build a lamp.",
       "Her first two tries failed — the light was too weak. Some neighbours laughed, but her grandmother said, \"Every mistake teaches you something.\"",
       "On the third try, the lamp shone brightly all night. Soon Salma was helped by her teacher to make ten more lamps for families in the village. She learned that patience and creativity can solve real problems."]),
-      { icon: "✍️", h: "Summary tips", html: "<p>Who? Where? What was the problem? What happened? How did it end? Answer these in about five sentences, using your own words.</p>" }] }, [
+      { icon: "✍️", h: "Summary tips", html: "<p>Who? Where? What was the problem? What happened? How did it end? Answer these in about five sentences, using your own words.</p><p class=\"pg\">📄 Page 32</p>" }] }, [
     ["Where did Salma live?", "in a village", "in a big city|on a ship|in a desert camp", "Salma lived {}."],
     ["What was the problem in the village?", "The electricity often went off at night.", "There was no school.|There were no children.|It never got dark.", "The problem: {}"],
     ["Who couldn't do his homework in the dark?", "her little brother", "her father|her teacher|her neighbour", "{} couldn't do his homework in the dark."],

@@ -57,7 +57,7 @@
       "His teacher suggested small steps: first he read a short paragraph to a friend, then to a small group, and finally to the whole class.",
       "He practised in front of a mirror, prepared notes and took deep breaths before speaking.",
       "By the end of the term, Youssef gave a five-minute talk about the Suez Canal. Everyone clapped. He learned that challenges become smaller when we face them step by step."]),
-      { icon: "🧭", h: "How to overcome a challenge", html: "<ul><li>Name the problem clearly.</li><li>Break it into small steps.</li><li>Practise and be patient.</li><li>Ask for help and advice.</li><li>Learn from mistakes — don't give up!</li></ul><p>Words: <b>challenge, overcome, determination, perseverance, confidence, goal</b>.</p>" }] }, [
+      { icon: "🧭", h: "How to overcome a challenge", html: "<ul><li>Name the problem clearly.</li><li>Break it into small steps.</li><li>Practise and be patient.</li><li>Ask for help and advice.</li><li>Learn from mistakes — don't give up!</li></ul><p>Words: <b>challenge, overcome, determination, perseverance, confidence, goal</b>.</p><p class=\"pg\">📄 Page 42</p>" }] }, [
     ["What was Youssef afraid of?", "speaking in front of the class", "swimming|the dark|dogs", "Youssef was afraid of {}."],
     ["When he spoke, his voice:", "shook", "sang|disappeared forever|got louder", "His voice {}."],
     ["Who suggested small steps?", "his teacher", "his brother|a doctor|a neighbour", "{} suggested small steps."],
@@ -91,7 +91,7 @@
   // ===== 2) While, when, as and during =====
   lesson(2, { title: "While, when, as and during", intro: "Tell what was happening when something else happened — with the past continuous and time linkers! ⏳",
     sections: [{ icon: "⏳", h: "Past continuous", html: "<p>was / were + verb-ing: an action in progress in the past. <i>I <b>was studying</b> at 8 o'clock.</i></p><p>A longer action interrupted by a shorter one: <i>I <b>was studying</b> <b>when</b> my father <b>came</b> home.</i></p>" },
-      { icon: "🔗", h: "Linkers", html: "<ul><li><b>while / as</b> + past continuous (long action): <i>While I was going home, I met a friend.</i></li><li><b>when</b> + past simple (short action): <i>I was reading when the phone rang.</i></li><li><b>during</b> + noun: <i>During my visit to Paris, I studied French.</i></li></ul>" }] }, [
+      { icon: "🔗", h: "Linkers", html: "<ul><li><b>while / as</b> + past continuous (long action): <i>While I was going home, I met a friend.</i></li><li><b>when</b> + past simple (short action): <i>I was reading when the phone rang.</i></li><li><b>during</b> + noun: <i>During my visit to Paris, I studied French.</i></li></ul><p class=\"pg\">📄 Page 44</p>" }] }, [
     ["Past continuous = was/were + :", "verb-ing", "past participle|base verb|to + verb", "The past continuous is was/were + {}."],
     ["\"I ___ English when my father came home.\" (study)", "was studying", "studied|am studying|were studying", "I {} English when my father came home."],
     ["\"They ___ football at 5 p.m. yesterday.\" (play)", "were playing", "was playing|played at|are playing", "They {} football at 5 p.m. yesterday."],
@@ -127,7 +127,7 @@
     sections: [story("Model paragraph (written by Kanz)", [
       "<b>A Story I Read and Its Lessons</b>",
       "Last month I read a story called \"The Brave Little Fisherman\". It is about a boy called Karim who lived by the Red Sea. One day, a storm hit while his father was fishing. Karim did not panic. He used a radio to call the coast guard, who rescued his father. The story taught me three lessons. First, staying calm helps us think clearly. Second, knowing how to ask for help is a strength, not a weakness. Finally, courage does not mean having no fear; it means acting wisely in spite of it. I would recommend this story to every teenager."]),
-      { icon: "🧩", h: "Paragraph plan", html: "<ol><li><b>Topic sentence</b>: the title and what the story is about.</li><li><b>Supporting sentences</b>: main events and characters.</li><li><b>The lessons</b>: first, second, finally.</li><li><b>Concluding sentence</b>: your opinion or recommendation.</li></ol><p>Count your words (about 100), check spelling and punctuation.</p>" }] }, [
+      { icon: "🧩", h: "Paragraph plan", html: "<ol><li><b>Topic sentence</b>: the title and what the story is about.</li><li><b>Supporting sentences</b>: main events and characters.</li><li><b>The lessons</b>: first, second, finally.</li><li><b>Concluding sentence</b>: your opinion or recommendation.</li></ol><p>Count your words (about 100), check spelling and punctuation.</p><p class=\"pg\">📄 Page 46</p>" }] }, [
     ["What is the title of the story in the model?", "The Brave Little Fisherman", "The Lost Boat|Karim and the Pyramid|The Red Sea Monster", "The title is \"{}\"."],
     ["The main character is:", "Karim", "Youssef|Salma|Omar", "The main character is {}."],
     ["Karim lived by the:", "Red Sea", "Nile Delta|Mediterranean only|Western Desert", "Karim lived by the {}."],

@@ -57,7 +57,7 @@
       "Some sculptures were made of smooth stone, others of metal or wood. One large painting showed fishermen on Lake Nasser at sunset.",
       "A guide explained that every artwork has a message. Artists use colour, shape and materials to share feelings and ideas.",
       "Noor learned that creativity is an important life skill — not just for artists, but for scientists, engineers and everyone."]),
-      { icon: "🎨", h: "Art words", html: "<p><b>gallery</b> (a place to show art), <b>exhibition</b>, <b>painting</b>, <b>sculpture</b>, <b>sculptor</b>, <b>portrait</b>, <b>landscape</b>, <b>artwork</b>, <b>canvas</b>, <b>brush</b>, <b>creativity</b>, <b>imagination</b>.</p>" }] }, [
+      { icon: "🎨", h: "Art words", html: "<p><b>gallery</b> (a place to show art), <b>exhibition</b>, <b>painting</b>, <b>sculpture</b>, <b>sculptor</b>, <b>portrait</b>, <b>landscape</b>, <b>artwork</b>, <b>canvas</b>, <b>brush</b>, <b>creativity</b>, <b>imagination</b>.</p><p class=\"pg\">📄 Page 59</p>" }] }, [
     ["Where did Noor see the art?", "in a gallery in Zamalek", "in a museum in Aswan|at the beach|at school only", "Noor saw the art {}."],
     ["The gallery was filled with colourful paintings and:", "sculptures", "cars|animals|books only", "The gallery had paintings and {}."],
     ["Some sculptures were made of:", "smooth stone", "paper|ice|sugar", "Some sculptures were made of {}."],
@@ -90,7 +90,7 @@
 
   // ===== 2) Although, because and but =====
   lesson(2, { title: "Although, because and but", intro: "Join ideas that show contrast and reason with although, because, but and despite! 🔗",
-    sections: [{ icon: "🔗", h: "Linking words", html: "<ul><li><b>because</b> (reason): <i>He didn't win the race <b>because</b> he hurt his knee.</i></li><li><b>but</b> (contrast, middle of the sentence): <i>He is rich, <b>but</b> he is unhappy.</i></li><li><b>although</b> (contrast + subject + verb): <i><b>Although</b> she woke up early, she missed the bus.</i></li><li><b>despite / in spite of</b> + noun or verb-ing: <i><b>Despite</b> the rain, we went out. <b>In spite of</b> studying hard, he failed.</i></li><li><b>so</b> (result): <i>It was late, <b>so</b> we went home.</i></li></ul>" }] }, [
+    sections: [{ icon: "🔗", h: "Linking words", html: "<ul><li><b>because</b> (reason): <i>He didn't win the race <b>because</b> he hurt his knee.</i></li><li><b>but</b> (contrast, middle of the sentence): <i>He is rich, <b>but</b> he is unhappy.</i></li><li><b>although</b> (contrast + subject + verb): <i><b>Although</b> she woke up early, she missed the bus.</i></li><li><b>despite / in spite of</b> + noun or verb-ing: <i><b>Despite</b> the rain, we went out. <b>In spite of</b> studying hard, he failed.</i></li><li><b>so</b> (result): <i>It was late, <b>so</b> we went home.</i></li></ul><p class=\"pg\">📄 Page 61</p>" }] }, [
     ["\"She passed the final exam ___ she studied hard.\"", "because", "although|but|despite", "She passed the exam {} she studied hard."],
     ["\"He is rich, ___ he is unhappy.\"", "but", "because|so|despite", "He is rich, {} he is unhappy."],
     ["\"___ she woke up early, she didn't catch the bus.\"", "Although", "Because|So|Despite of", "{} she woke up early, she didn't catch the bus."],
@@ -128,7 +128,7 @@
       "On the island they found a cave with strange drawings of boats and stars. Whenever they shouted, the cave answered with long echoes. Mona noticed that the drawings showed the stars of the north.",
       "Although they were scared, they worked together: Tarek fixed the engine with tools from the boat, Adam collected water, and Mona used the stars to find the way back at night.",
       "When they reached the shore, they told their families everything. They learned that friendship grows stronger through cooperation."]),
-      { icon: "🧩", h: "Parts of an adventure story", html: "<ul><li><b>Setting</b>: where and when.</li><li><b>Characters</b>: who.</li><li><b>Problem</b>: something goes wrong.</li><li><b>Rising action</b>: the characters try to solve it.</li><li><b>Climax</b>: the most exciting moment.</li><li><b>Resolution</b>: how it ends.</li></ul>" }] }, [
+      { icon: "🧩", h: "Parts of an adventure story", html: "<ul><li><b>Setting</b>: where and when.</li><li><b>Characters</b>: who.</li><li><b>Problem</b>: something goes wrong.</li><li><b>Rising action</b>: the characters try to solve it.</li><li><b>Climax</b>: the most exciting moment.</li><li><b>Resolution</b>: how it ends.</li></ul><p class=\"pg\">📄 Page 63</p>" }] }, [
     ["How many friends are in the story?", "three", "two|four|five", "There are {} friends."],
     ["Where were the friends sailing?", "near the Red Sea coast", "on the Nile in Cairo|in the Atlantic|on Lake Nasser", "They were sailing {}."],
     ["What stopped working?", "the boat's engine", "their phones|the radio only|the sail", "{} stopped working."],

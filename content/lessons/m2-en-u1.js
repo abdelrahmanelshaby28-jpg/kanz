@@ -57,7 +57,7 @@
       "Many of them learn to swipe a screen before they can read. They watch short videos, play online games and talk to voice assistants.",
       "Experts say Gen Alpha are creative, curious and fast learners. But they also need to balance screen time with outdoor play, reading and real conversations.",
       "Parents and teachers are trying to help them use technology wisely, not let it control their lives."]),
-      { icon: "🔤", h: "Useful words", html: "<p><b>generation</b>, <b>digital native</b>, <b>screen time</b>, <b>balance</b>, <b>creative</b>, <b>curious</b>, <b>voice assistant</b>, <b>represent</b>.</p>" }] }, [
+      { icon: "🔤", h: "Useful words", html: "<p><b>generation</b>, <b>digital native</b>, <b>screen time</b>, <b>balance</b>, <b>creative</b>, <b>curious</b>, <b>voice assistant</b>, <b>represent</b>.</p><p class=\"pg\">📄 Page 14</p>" }] }, [
     ["Gen Alpha were born from around:", "2010 to the mid-2020s", "1980 to 1995|1946 to 1964|1997 to 2009", "Gen Alpha were born from around {}."],
     ["Gen Alpha are the children of:", "Millennials", "Baby Boomers|Gen Alpha|their grandparents only", "Gen Alpha are the children of {}."],
     ["Many Gen Alpha children learn to ___ before they can read.", "swipe a screen", "drive a car|write novels|cook dinner", "Many learn to {} before they can read."],
@@ -91,7 +91,7 @@
   // ===== 2) Gen Alpha's digital life (present simple vs present continuous) =====
   lesson(2, { title: "Gen Alpha's digital life", intro: "We use the present simple for habits and the present continuous for things happening now. ⏰📱",
     sections: [{ icon: "⏰", h: "Present simple", html: "<p>Habits, routines and facts: <i>She <b>checks</b> her messages every morning. Gen Alpha <b>use</b> tablets at school.</i></p><p>Time words: <b>always, usually, often, every day, on Fridays</b>.</p>" },
-      { icon: "▶️", h: "Present continuous", html: "<p>Actions happening now or around now: am / is / are + verb-ing. <i>He <b>is watching</b> a video now. They <b>are playing</b> tennis this week.</i></p><p>Time words: <b>now, at the moment, right now, this week, Look!, Listen!</b></p><p>Also for fixed future plans: <i>I <b>am travelling</b> next week.</i></p>" }] }, [
+      { icon: "▶️", h: "Present continuous", html: "<p>Actions happening now or around now: am / is / are + verb-ing. <i>He <b>is watching</b> a video now. They <b>are playing</b> tennis this week.</i></p><p>Time words: <b>now, at the moment, right now, this week, Look!, Listen!</b></p><p>Also for fixed future plans: <i>I <b>am travelling</b> next week.</i></p><p class=\"pg\">📄 Page 16</p>" }] }, [
     ["\"My mom always ___ our rooms on Friday.\"", "cleans", "is cleaning|clean|cleaning", "My mom always {} our rooms on Friday."],
     ["\"My mom ___ our rooms now.\"", "is cleaning", "cleans|clean|cleaned", "My mom {} our rooms now."],
     ["\"Ali ___ his homework every day.\"", "does", "is doing|do|doing", "Ali {} his homework every day."],
@@ -129,7 +129,7 @@
       "Older siblings from Gen Z can teach Gen Alpha online safety and good habits. In return, Gen Alpha often discover new apps and tools first.",
       "Grandparents also join the bridge: children help them make video calls, and grandparents share stories, values and life experience.",
       "When generations learn from each other, technology brings families closer instead of pushing them apart."]),
-      { icon: "✍️", h: "How to write a five-sentence summary", html: "<ol><li>Read the text twice and find the <b>main idea</b>.</li><li>Sentence 1: the topic. Sentences 2–4: the key points. Sentence 5: the conclusion.</li><li>Use <b>your own words</b>; don't copy whole sentences.</li><li>Leave out small details, examples and opinions.</li><li>Use linking words: <i>first, also, in addition, finally</i>.</li></ol>" }] }, [
+      { icon: "✍️", h: "How to write a five-sentence summary", html: "<ol><li>Read the text twice and find the <b>main idea</b>.</li><li>Sentence 1: the topic. Sentences 2–4: the key points. Sentence 5: the conclusion.</li><li>Use <b>your own words</b>; don't copy whole sentences.</li><li>Leave out small details, examples and opinions.</li><li>Use linking words: <i>first, also, in addition, finally</i>.</li></ol><p class=\"pg\">📄 Page 18</p>" }] }, [
     ["Gen Z were born around:", "1997 to 2009", "2010 to 2025|1946 to 1964|1980 to 1996", "Gen Z were born around {}."],
     ["Gen Z can teach Gen Alpha:", "online safety and good habits", "how to stop using phones forever|nothing|only games", "Gen Z can teach Gen Alpha {}."],
     ["Gen Alpha often discover ___ first.", "new apps and tools", "old books|radio stations|typewriters", "Gen Alpha often discover {} first."],
