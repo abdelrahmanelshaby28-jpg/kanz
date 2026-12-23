@@ -96,12 +96,14 @@
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/p6/science_en/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/p6/social/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/arabic/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/christian/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/english/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/french/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/history/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/integrated_science/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/math/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/philosophy/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/g/s1/religion/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/kg1-ar-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/kg1-ar-10/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/kg1-ar-11/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
@@ -2153,6 +2155,25 @@
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-ar-3-4/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-ar-3-5/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-ar-3-6/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-1-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-1-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-1-3/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-1-4/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-1-5/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-1-6/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-2-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-2-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-2-3/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-christ-2-4/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-1-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-1-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-1-3/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-2-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-2-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-2-3/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-3-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-3-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-deen-3-3/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-en-1-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-en-1-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-en-1-3/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
@@ -2224,6 +2245,10 @@
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-hist-2-6/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-hist-3-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-hist-3-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-hist-4-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-hist-4-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-hist-4-3/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-hist-4-4/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-is-1-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-is-1-2/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s1-is-10-1/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
