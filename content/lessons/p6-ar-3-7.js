@@ -1,3 +1,18 @@
+/* page markers (kanz page-reference pass) */
+(() => {
+  const g = (typeof window !== "undefined") ? window : globalThis;
+  const inner = g.registerLesson;
+  const PG = {"p6-ar-3-7":"١٣٣"};
+  g.registerLesson = function (o) {
+    if (o && PG[o.id]) {
+      const s = o.sections || [];
+      for (let i = s.length - 1; i >= 0; i--) {
+        if (s[i] && s[i].html) { s[i].html += '<p class="pg">📄 صفحة ' + PG[o.id] + '</p>'; break; }
+      }
+    }
+    return inner.apply(this, arguments);
+  };
+})();
 registerLesson({
   id: "p6-ar-3-7",
   title: "النص الشعري: سعادة الأوطان",
