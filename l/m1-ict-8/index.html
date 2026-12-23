@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شرح درس تصميم قواعد البيانات Databases Design — الصف الأول الإعدادي · تكنولوجيا المعلومات | كنز</title>
+<meta name="description" content="لو جمعت أسماء الطلاب ودرجاتهم في كشكول، مش هتقدر تلاقي المعلومة بسرعة، ولا تعمل إحصائية بسهولة. قاعدة البيانات بتحل ده. تعالَ نعرف الجدول والحقل والسجل وا…">
+<link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m1-ict-8/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="كنز">
+<meta property="og:title" content="شرح درس تصميم قواعد البيانات Databases Design — الصف الأول الإعدادي · تكنولوجيا المعلومات | كنز">
+<meta property="og:description" content="لو جمعت أسماء الطلاب ودرجاتهم في كشكول، مش هتقدر تلاقي المعلومة بسرعة، ولا تعمل إحصائية بسهولة. قاعدة البيانات بتحل ده. تعالَ نعرف الجدول والحقل والسجل وا…">
+<meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+<meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m1-ict-8/">
+<link rel="icon" href="/kanz/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/kanz/assets/static.css">
+</head>
+<body>
+<header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m1-ict-8">التطبيق</a></header>
+<main>
+<nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m1">الصف الأول الإعدادي</a> › <a href="/kanz/#/g/m1/ict">تكنولوجيا المعلومات</a></nav>
+<h1>تصميم قواعد البيانات Databases Design</h1>
+<p class="intro">لو جمعت أسماء الطلاب ودرجاتهم في كشكول، مش هتقدر تلاقي المعلومة بسرعة، ولا تعمل إحصائية بسهولة. قاعدة البيانات بتحل ده. تعالَ نعرف الجدول والحقل والسجل والمفتاح الأساسي وخطوات التصميم.</p>
+<section class="sec"><h2>🗄️ ما قاعدة البيانات؟</h2><p><b>قاعدة البيانات</b> (Database): مجموعة <b>منظّمة</b> من البيانات المترابطة، تُخزَّن وتُدار بحيث يسهل <b>البحث</b> و<b>التعديل</b> و<b>الاستخراج</b>.</p>
+      <p>مثال: بيانات طلاب المدرسة: الأسماء، الفصول، الدرجات، الحضور.</p></section>
+<section class="sec"><h2>📊 الجدول والحقل والسجل</h2><div class="table-wrap"><table>
+      <tr><th>المصطلح</th><th>المعنى</th><th>مثال</th></tr>
+      <tr><td><b>الجدول</b> (Table)</td><td>موضوع واحد يُجمَع في صفوف وأعمدة.</td><td>جدول الطلاب.</td></tr>
+      <tr><td><b>الحقل</b> (Field)</td><td>عمود يصف صفة واحدة.</td><td>الاسم، الفصل، الدرجة.</td></tr>
+      <tr><td><b>السجل</b> (Record)</td><td>صف يمثّل بيانات عنصر واحد.</td><td>بيانات طالب واحد.</td></tr>
+    </table></div></section>
+<section class="sec"><h2>🔑 المفاتيح</h2><p><b>المفتاح الأساسي</b> (Primary Key): حقل <b>فريد</b> لا يتكرّر، يميّز كل سجل، مثل <b>رقم الطالب</b>.</p>
+      <p><b>المفتاح الأجنبي</b> (Foreign Key): حقل يربط جدولًا بجدول آخر، مثل رقم الفصل في جدول الطلاب ليربطه بجدول الفصول.</p>
+      <p>ولا يصح استخدام <b>الاسم</b> مفتاحًا أساسيًّا لأنه قد يتكرّر.</p></section>
+<section class="sec"><h2>🔤 أنواع البيانات</h2><ul><li><b>نص</b> (Text): الأسماء والعناوين.</li>
+      <li><b>رقم</b> (Number): الدرجات والأعمار.</li>
+      <li><b>تاريخ</b> (Date): تاريخ الميلاد والحضور.</li>
+      <li><b>منطقي</b> (Yes/No): حاضر/غائب.</li></ul>
+      <p>اختيار النوع الصحيح يمنع الأخطاء ويحسّن البحث.</p></section>
+<section class="sec"><h2>🧭 خطوات التصميم</h2><ol><li><b>تحديد الغرض</b>: لماذا نُنشئ القاعدة؟</li>
+      <li><b>تحديد الكيانات</b>: الطلاب، المعلمون، الحضور.</li>
+      <li><b>تحديد الحقول</b> لكل جدول.</li>
+      <li><b>اختيار أنواع البيانات</b>.</li>
+      <li><b>تحديد المفتاح الأساسي</b>.</li>
+      <li><b>تحديد العلاقات</b> بين الجداول.</li>
+      <li><b>تجنّب التكرار</b> وتنظيم البيانات.</li></ol></section>
+
+<section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">قاعدة البيانات هي…</p><ul class="opts"><li>ملف نصي عشوائي</li><li>شبكة</li><li>برنامج رسم</li><li>مجموعة منظمة من البيانات المترابطة</li></ul><details><summary>الإجابة والشرح</summary><p>مجموعة منظمة من البيانات المترابطة</p><p class="expl">تعريف.</p></details></li><li><p class="q">الجدول يمثّل…</p><ul class="opts"><li>مجلدًا</li><li>جهازًا</li><li>موضوعًا واحدًا بصفوف وأعمدة</li><li>ملفًا</li></ul><details><summary>الإجابة والشرح</summary><p>موضوعًا واحدًا بصفوف وأعمدة</p><p class="expl">تعريف.</p></details></li><li><p class="q">الحقل هو…</p><ul class="opts"><li>قاعدة</li><li>عمود يصف صفة واحدة</li><li>صف كامل</li><li>جدول</li></ul><details><summary>الإجابة والشرح</summary><p>عمود يصف صفة واحدة</p><p class="expl">تعريف.</p></details></li><li><p class="q">السجل هو…</p><ul class="opts"><li>صف يمثّل بيانات عنصر واحد</li><li>عمود</li><li>جدول</li><li>مفتاح</li></ul><details><summary>الإجابة والشرح</summary><p>صف يمثّل بيانات عنصر واحد</p><p class="expl">تعريف.</p></details></li><li><p class="q">المفتاح الأساسي…</p><ul class="opts"><li>حقل متكرر</li><li>جدول آخر</li><li>عمود فارغ</li><li>حقل فريد يميّز كل سجل</li></ul><details><summary>الإجابة والشرح</summary><p>حقل فريد يميّز كل سجل</p><p class="expl">تعريف.</p></details></li></ol></section>
+<p class="cta-wrap"><a class="cta" href="/kanz/#/l/m1-ict-8">حلّ الدرس كامل في التطبيق ←</a></p>
+<nav class="pager"><a rel="prev" href="/kanz/l/m1-ict-7/">→ الدرس السابق: جوجل ميت وإدارة مشروعك</a><a rel="next" href="/kanz/l/m1-ict-9/">الدرس التالي: النماذج والاستعلامات Forms &amp; Queries ←</a></nav>
+</main>
+<footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شرح درس تنسيق صفحات الويب — الصف الثاني الإعدادي · تكنولوجيا المعلومات | كنز</title>
+<meta name="description" content="أي صفحة ويب مبنية من حاجتين: هيكل (HTML) وشكل (CSS). الهيكل بيقول إيه العناصر الموجودة، والـ CSS بيقول شكلها إيه. تعالَ نتعلم الوسوم الأساسية والتنسيق.">
+<link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m2-ict-6/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="كنز">
+<meta property="og:title" content="شرح درس تنسيق صفحات الويب — الصف الثاني الإعدادي · تكنولوجيا المعلومات | كنز">
+<meta property="og:description" content="أي صفحة ويب مبنية من حاجتين: هيكل (HTML) وشكل (CSS). الهيكل بيقول إيه العناصر الموجودة، والـ CSS بيقول شكلها إيه. تعالَ نتعلم الوسوم الأساسية والتنسيق.">
+<meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+<meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m2-ict-6/">
+<link rel="icon" href="/kanz/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/kanz/assets/static.css">
+</head>
+<body>
+<header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m2-ict-6">التطبيق</a></header>
+<main>
+<nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/#/g/m2">الصف الثاني الإعدادي</a> › <a href="/kanz/#/g/m2/ict">تكنولوجيا المعلومات</a></nav>
+<h1>تنسيق صفحات الويب</h1>
+<p class="intro">أي صفحة ويب مبنية من حاجتين: هيكل (HTML) وشكل (CSS). الهيكل بيقول إيه العناصر الموجودة، والـ CSS بيقول شكلها إيه. تعالَ نتعلم الوسوم الأساسية والتنسيق.</p>
+<section class="sec"><h2>🏗️ HTML: هيكل الصفحة</h2><p><b>HTML</b>: لغة توصيف تُحدّد <b>هيكل</b> الصفحة وعناصرها.</p>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+ &lt;head&gt;
+  &lt;title&gt;صفحتي&lt;/title&gt;
+ &lt;/head&gt;
+ &lt;body&gt;
+  &lt;h1&gt;مرحبًا&lt;/h1&gt;
+  &lt;p&gt;هذه صفحتي الأولى.&lt;/p&gt;
+ &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      <p><b>head</b>: معلومات عن الصفحة (العنوان). <b>body</b>: المحتوى الظاهر.</p></section>
+<section class="sec"><h2>🔖 وسوم شائعة</h2><div class="table-wrap"><table>
+      <tr><th>الوسم</th><th>الوظيفة</th></tr>
+      <tr><td><b>&lt;h1&gt;…&lt;h6&gt;</b></td><td>عناوين بدرجات أهمية.</td></tr>
+      <tr><td><b>&lt;p&gt;</b></td><td>فقرة نصية.</td></tr>
+      <tr><td><b>&lt;a href="…"&gt;</b></td><td>رابط.</td></tr>
+      <tr><td><b>&lt;img src="…" alt="…"&gt;</b></td><td>صورة مع نص بديل.</td></tr>
+      <tr><td><b>&lt;ul&gt; / &lt;ol&gt; / &lt;li&gt;</b></td><td>قوائم نقطية/مرقّمة.</td></tr>
+      <tr><td><b>&lt;table&gt; / &lt;tr&gt; / &lt;th&gt; / &lt;td&gt;</b></td><td>جدول: صفوف وخلايا وعناوين.</td></tr>
+    </table></div></section>
+<section class="sec"><h2>🎨 CSS: التنسيق</h2><p><b>CSS</b>: لغة <b>تنسيق</b> العناصر: الألوان والخطوط والمسافات والحدود.</p>
+      <p><b>طرق الإضافة:</b> <b>خارجي</b> بملف <code>style.css</code> وربطه بـ <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>، أو <b>داخلي</b> في <code>&lt;style&gt;</code>، أو <b>مباشر</b> بخاصية <code>style</code>.</p>
+      <p><b>المحددات:</b> عنصر <code>p</code>، صنف <code>.title</code>، معرّف <code>#header</code>.</p></section>
+<section class="sec"><h2>🧾 خصائص CSS الأساسية</h2><div class="table-wrap"><table>
+      <tr><th>الخاصية</th><th>الأثر</th></tr>
+      <tr><td><b>color</b></td><td>لون النص.</td></tr>
+      <tr><td><b>background-color</b></td><td>لون الخلفية.</td></tr>
+      <tr><td><b>font-size</b></td><td>حجم الخط.</td></tr>
+      <tr><td><b>text-align</b></td><td>محاذاة النص.</td></tr>
+      <tr><td><b>margin / padding</b></td><td>مسافة خارجية / داخلية.</td></tr>
+      <tr><td><b>border</b></td><td>حدود العنصر.</td></tr>
+    </table></div></section>
+<section class="sec"><h2>📱 التجاوب</h2><p>لضبط العرض على الموبايل نضيف في <b>head</b>:</p>
+      <pre><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code></pre>
+      <p>ثم نستخدم <b>استعلام وسائط</b> مثل <code>@media (max-width: 600px)</code> لتغيير التنسيق على الشاشات الصغيرة.</p></section>
+
+<section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">HTML لغة…</p><ul class="opts"><li>توصيف لبناء هيكل الصفحة</li><li>برمجة حسابية</li><li>تنسيق ألوان فقط</li><li>لا شيء</li></ul><details><summary>الإجابة والشرح</summary><p>توصيف لبناء هيكل الصفحة</p><p class="expl">تعريف.</p></details></li><li><p class="q">CSS لغة…</p><ul class="opts"><li>بناء الهيكل</li><li>قواعد بيانات</li><li>لا شيء</li><li>تنسيق شكل العناصر</li></ul><details><summary>الإجابة والشرح</summary><p>تنسيق شكل العناصر</p><p class="expl">تعريف.</p></details></li><li><p class="q">الوسم h1 يُستخدم لـ…</p><ul class="opts"><li>عنوان رئيسي</li><li>جدول</li><li>لا شيء</li><li>فقرة</li></ul><details><summary>الإجابة والشرح</summary><p>عنوان رئيسي</p><p class="expl">وظيفة.</p></details></li><li><p class="q">الوسم p يُستخدم لـ…</p><ul class="opts"><li>صورة</li><li>فقرة نصية</li><li>لا شيء</li><li>رابط</li></ul><details><summary>الإجابة والشرح</summary><p>فقرة نصية</p><p class="expl">وظيفة.</p></details></li><li><p class="q">الوسم a يُستخدم لـ…</p><ul class="opts"><li>جدول</li><li>صورة</li><li>رابط</li><li>لا شيء</li></ul><details><summary>الإجابة والشرح</summary><p>رابط</p><p class="expl">وظيفة.</p></details></li></ol></section>
+<p class="cta-wrap"><a class="cta" href="/kanz/#/l/m2-ict-6">حلّ الدرس كامل في التطبيق ←</a></p>
+<nav class="pager"><a rel="prev" href="/kanz/l/m2-ict-5/">→ الدرس السابق: مبادئ تصميم واجهات احترافية شيقة للمواقع الإلكترونية</a><a rel="next" href="/kanz/l/m2-ict-7/">الدرس التالي: مشروعي الرقمي لمدرستي ←</a></nav>
+</main>
+<footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
+</body>
+</html>
