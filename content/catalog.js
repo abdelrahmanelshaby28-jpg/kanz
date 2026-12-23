@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ih";
+window.BUILD = "20261222ii";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -2272,7 +2272,13 @@ window.CATALOG = [
 ];
 
 // صف سادس: مادة العلوم الجديدة مخفية عن الشبكة ويمكن عرضها بالرابط فقط حتى تكتمل الدفعات
+// السواب: مادة العلوم للسادس الابتدائي بقت على المنهج الجديد (30 درسًا).
+// القائمة القديمة (p6-sci-*) سايبينها هنا للرجوع في كوميت واحد لو احتجنا.
+LESSONS["p6/science_old"] = LESSONS["p6/science"];
+LESSONS["p6/science"] = LESSONS["p6/science2"];
+// الفهرس بيتبني بالمراجع، فبنبدّل قائمة المادة نفسها بعد بناء الفهرس
 (function () {
   const p6 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "p6");
-  if (p6) p6.subjects.push({ id: "science2", name: "العلوم — نسخة جديدة", icon: "🔬", lessons: LESSONS["p6/science2"] || [], hidden: true });
+  const sci = p6 && p6.subjects.find(s => s.id === "science");
+  if (sci) sci.lessons = LESSONS["p6/science2"] || sci.lessons;
 })();
