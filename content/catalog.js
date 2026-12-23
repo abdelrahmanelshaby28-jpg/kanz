@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222io";
+window.BUILD = "20261222ip";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -2289,4 +2289,230 @@ LESSONS["p6/science"] = LESSONS["p6/science2"];
   const p6 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "p6");
   const sci = p6 && p6.subjects.find(s => s.id === "science");
   if (sci) sci.lessons = LESSONS["p6/science2"] || sci.lessons;
+})();
+
+// أولى ثانوي — اللغة الإنجليزية، الترم الأول (36 درسًا، 100 سؤال لكل درس)
+(function () {
+  const rows = [
+    {
+      "id": "s1-en-1-1",
+      "file": "s1-en-1-1.js",
+      "unit": "Unit 1",
+      "title": "Unit 1 – Lesson 1: Taking Pride in Our Beloved Egypt"
+    },
+    {
+      "id": "s1-en-1-2",
+      "file": "s1-en-1-2.js",
+      "unit": "Unit 1",
+      "title": "Unit 1 – Lesson 2: Moments That Shaped Us"
+    },
+    {
+      "id": "s1-en-1-3",
+      "file": "s1-en-1-3.js",
+      "unit": "Unit 1",
+      "title": "Unit 1 – Lesson 3: Now Starts Long Ago"
+    },
+    {
+      "id": "s1-en-1-4",
+      "file": "s1-en-1-4.js",
+      "unit": "Unit 1",
+      "title": "Unit 1 – Lesson 4: Where Pride Begins"
+    },
+    {
+      "id": "s1-en-1-5",
+      "file": "s1-en-1-5.js",
+      "unit": "Unit 1",
+      "title": "Unit 1 – Lesson 5: An Essay about Technology"
+    },
+    {
+      "id": "s1-en-2-1",
+      "file": "s1-en-2-1.js",
+      "unit": "Unit 2",
+      "title": "Unit 2 – Lesson 1: The Warm Bread"
+    },
+    {
+      "id": "s1-en-2-2",
+      "file": "s1-en-2-2.js",
+      "unit": "Unit 2",
+      "title": "Unit 2 – Lesson 2: Planting Trees, Growing Myself"
+    },
+    {
+      "id": "s1-en-2-3",
+      "file": "s1-en-2-3.js",
+      "unit": "Unit 2",
+      "title": "Unit 2 – Lesson 3: Voluntary Work"
+    },
+    {
+      "id": "s1-en-2-4",
+      "file": "s1-en-2-4.js",
+      "unit": "Unit 2",
+      "title": "Unit 2 – Lesson 4: Serving the Community in Times of Danger"
+    },
+    {
+      "id": "s1-en-2-5",
+      "file": "s1-en-2-5.js",
+      "unit": "Unit 2",
+      "title": "Unit 2 – Lesson 5: Show, Don't Just Tell"
+    },
+    {
+      "id": "s1-en-3-1",
+      "file": "s1-en-3-1.js",
+      "unit": "Unit 3",
+      "title": "Unit 3 – Lesson 1: When Appearances Lie"
+    },
+    {
+      "id": "s1-en-3-2",
+      "file": "s1-en-3-2.js",
+      "unit": "Unit 3",
+      "title": "Unit 3 – Lesson 2: Wise Choices in a World Full of Traps"
+    },
+    {
+      "id": "s1-en-3-3",
+      "file": "s1-en-3-3.js",
+      "unit": "Unit 3",
+      "title": "Unit 3 – Lesson 3: Fake Appearance"
+    },
+    {
+      "id": "s1-en-3-4",
+      "file": "s1-en-3-4.js",
+      "unit": "Unit 3",
+      "title": "Unit 3 – Lesson 4: The Truth Trap"
+    },
+    {
+      "id": "s1-en-3-5",
+      "file": "s1-en-3-5.js",
+      "unit": "Unit 3",
+      "title": "Unit 3 – Lesson 5: Essay Writing Development Plan"
+    },
+    {
+      "id": "s1-en-4-1",
+      "file": "s1-en-4-1.js",
+      "unit": "Unit 4",
+      "title": "Unit 4 – Lesson 1: Go Green"
+    },
+    {
+      "id": "s1-en-4-2",
+      "file": "s1-en-4-2.js",
+      "unit": "Unit 4",
+      "title": "Unit 4 – Lesson 2: One Bag at a Time"
+    },
+    {
+      "id": "s1-en-4-3",
+      "file": "s1-en-4-3.js",
+      "unit": "Unit 4",
+      "title": "Unit 4 – Lesson 3: Small Actions Can Make a Difference"
+    },
+    {
+      "id": "s1-en-4-4",
+      "file": "s1-en-4-4.js",
+      "unit": "Unit 4",
+      "title": "Unit 4 – Lesson 4: Helping Our Community"
+    },
+    {
+      "id": "s1-en-4-5",
+      "file": "s1-en-4-5.js",
+      "unit": "Unit 4",
+      "title": "Unit 4 – Lesson 5: Formal Email Writing"
+    },
+    {
+      "id": "s1-en-5-1",
+      "file": "s1-en-5-1.js",
+      "unit": "Unit 5",
+      "title": "Unit 5 – Lesson 1: Why Learning a Foreign Language Matters"
+    },
+    {
+      "id": "s1-en-5-2",
+      "file": "s1-en-5-2.js",
+      "unit": "Unit 5",
+      "title": "Unit 5 – Lesson 2: My Journey as a Multilingual"
+    },
+    {
+      "id": "s1-en-5-3",
+      "file": "s1-en-5-3.js",
+      "unit": "Unit 5",
+      "title": "Unit 5 – Lesson 3: Modern Technology and Learning Foreign Languages"
+    },
+    {
+      "id": "s1-en-5-4",
+      "file": "s1-en-5-4.js",
+      "unit": "Unit 5",
+      "title": "Unit 5 – Lesson 4: Ramy’s Journey with English"
+    },
+    {
+      "id": "s1-en-5-5",
+      "file": "s1-en-5-5.js",
+      "unit": "Unit 5",
+      "title": "Unit 5 – Lesson 5: Informal Email"
+    },
+    {
+      "id": "s1-en-6-1",
+      "file": "s1-en-6-1.js",
+      "unit": "Unit 6",
+      "title": "Unit 6 – Lesson 1: The Modern Job Hunt"
+    },
+    {
+      "id": "s1-en-6-2",
+      "file": "s1-en-6-2.js",
+      "unit": "Unit 6",
+      "title": "Unit 6 – Lesson 2: Job Interview"
+    },
+    {
+      "id": "s1-en-6-3",
+      "file": "s1-en-6-3.js",
+      "unit": "Unit 6",
+      "title": "Unit 6 – Lesson 3: Career Decisions"
+    },
+    {
+      "id": "s1-en-6-4",
+      "file": "s1-en-6-4.js",
+      "unit": "Unit 6",
+      "title": "Unit 6 – Lesson 4: My Resume"
+    },
+    {
+      "id": "s1-en-6-5",
+      "file": "s1-en-6-5.js",
+      "unit": "Unit 6",
+      "title": "Unit 6 – Lesson 5: Curriculum Vitae (CV)"
+    },
+    {
+      "id": "s1-en-7-1",
+      "file": "s1-en-7-1.js",
+      "unit": "Unit 7: The Old Man and the Sea",
+      "title": "Unit 7 – Chapter 1: The Old Man and His Luck"
+    },
+    {
+      "id": "s1-en-7-2",
+      "file": "s1-en-7-2.js",
+      "unit": "Unit 7: The Old Man and the Sea",
+      "title": "Unit 7 – Chapter 2: Preparing for the Great Day"
+    },
+    {
+      "id": "s1-en-7-3",
+      "file": "s1-en-7-3.js",
+      "unit": "Unit 7: The Old Man and the Sea",
+      "title": "Unit 7 – Chapter 3: The Big Fish Bites"
+    },
+    {
+      "id": "s1-en-7-4",
+      "file": "s1-en-7-4.js",
+      "unit": "Unit 7: The Old Man and the Sea",
+      "title": "Unit 7 – Chapter 4: A Battle of Strength and Will"
+    },
+    {
+      "id": "s1-en-7-5",
+      "file": "s1-en-7-5.js",
+      "unit": "Unit 7: The Old Man and the Sea",
+      "title": "Unit 7 – Chapter 5: The Great Marlin Revealed"
+    },
+    {
+      "id": "s1-en-7-6",
+      "file": "s1-en-7-6.js",
+      "unit": "Unit 7: The Old Man and the Sea",
+      "title": "Unit 7 – Chapter 6: The Sharks Arrive"
+    }
+  ];
+  LESSONS["s1/english"] = rows;
+  const s1 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s1");
+  const en = s1 && s1.subjects.find(x => x.id === "english");
+  if (en) en.lessons = rows;
 })();
