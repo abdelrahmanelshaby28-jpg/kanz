@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261222hm">
+  <link rel="stylesheet" href="assets/style.css?v=20261222hn">
   <!-- إحصاء الزيارات: GoatCounter — بدون كوكيز، وبيعد كل صفحة درس لوحدها -->
   <script data-goatcounter="https://kanz-lessons.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="//gc.zgo.at/count.js"></script>
   <script>
@@ -68,12 +68,30 @@
     <p class="foot-line"><a class="foot-link" href="about.html">عن التطبيق</a></p>
   </footer>
   <!-- غيّر رقم v هنا وقيمة BUILD في catalog.js مع كل تحديث حتى لا يعرض المتصفح نسخة قديمة -->
-  <script src="content/catalog.js?v=20261222hm"></script>
-  <script src="assets/app.js?v=20261222hm"></script>
+  <script src="content/catalog.js?v=20261222hn"></script>
+  <script src="assets/app.js?v=20261222hn"></script>
   <script>
     // يعمل التطبيق بدون إنترنت بعد أول فتح (لا يعمل داخل الإطارات أو من ملف محلي)
     if ("serviceWorker" in navigator && location.protocol !== "file:") {
-      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+      // النسخة الجديدة تتفعّل على طول، والصفحة تتحدّث لوحدها مرة واحدة لما تتحول للنسخة الجديدة
+      const hadController = !!navigator.serviceWorker.controller;
+      let reloading = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (!hadController || reloading) return;
+        reloading = true;
+        location.reload();
+      });
+      window.addEventListener("load", async () => {
+        try {
+          const reg = await navigator.serviceWorker.register("sw.js", { updateViaCache: "none" });
+          reg.update();
+          if (reg.waiting) reg.waiting.postMessage({ type: "SKIP_WAITING" });
+        } catch (e) {}
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState !== "visible") return;
+        navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {});
+      });
     }
   </script>
 </body>
