@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261224kh";
+window.BUILD = "20261224ki";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -2068,9 +2068,9 @@ LESSONS["p5/ict"] = [
   [["Personal Identity", ["Who am I?", "Self-confidence", "Writing about myself"]],
    ["Communication with Family and Friends", ["Talking with family", "Good friends", "Polite conversations"]],
    ["AI", ["What is artificial intelligence?", "AI in our daily life", "The future of AI"]],
-   ["Screen Time", ["How much screen time?", "Healthy digital habits", "Better ways to spend free time"]],
+   ["Screen Time", ["How much screen time?", "Egypt's Smart Future", "Better ways to spend free time"]],
    ["Design Thinking", ["What is design thinking?", "Solving problems step by step", "Our design project"]],
-   ["Why Do We Like Stories?", ["The power of stories", "Story elements", "Telling my own story"]]
+   ["Why Do We Like Stories?", ["The power of stories", "The Story That Helped Me", "Elements of A Story"]]
   ].forEach(([u, ls], k) => add("m3/english", "m3-en", `m3-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
   // إنجليزي ثالثة إعدادي: المضارع التام معلومًا ومجهولًا (U1)، الشرط الثالث (U2)، الكلام المنقول (U6) + المراجعتان
   (() => {
@@ -2089,15 +2089,15 @@ LESSONS["p5/ict"] = [
       L("m3-en-3-3", "m3-en-u3.js", "Unit 3: AI", "The future of AI"),
       L("m3-en-3-4", "m3-en-u3b.js", "Unit 3: AI", "Review 1: Units 1-3"),
       L("m3-en-4-1", "m3-en-u4.js", "Unit 4: Screen Time", "How much screen time?"),
-      L("m3-en-4-2", "m3-en-u4.js", "Unit 4: Screen Time", "Healthy digital habits"),
+      L("m3-en-4-2", "m3-en-u4.js", "Unit 4: Screen Time", "Egypt's Smart Future"),
       L("m3-en-4-3", "m3-en-u4.js", "Unit 4: Screen Time", "Better ways to spend free time"),
       L("m3-en-5-1", "m3-en-u5.js", "Unit 5: Design Thinking", "What is design thinking?"),
       L("m3-en-5-2", "m3-en-u5.js", "Unit 5: Design Thinking", "Solving problems step by step"),
       L("m3-en-5-3", "m3-en-u5.js", "Unit 5: Design Thinking", "Our design project"),
       L("m3-en-6-1", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "The power of stories"),
-      L("m3-en-6-2", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Story elements"),
+      L("m3-en-6-2", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "The Story That Helped Me"),
       L("m3-en-6-4", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Grammar: Reported Speech"),
-      L("m3-en-6-3", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Telling my own story"),
+      L("m3-en-6-3", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Elements of A Story"),
       L("m3-en-6-5", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Review 2: Units 4-6")
     ];
   })();
