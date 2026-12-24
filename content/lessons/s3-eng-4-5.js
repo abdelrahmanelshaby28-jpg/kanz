@@ -22,6 +22,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, pp. 66–67: Ocean Legends and Storytelling",
    "html": "<p>From the book, pages 66–67:</p><p>Many years ago, in a quiet fishing village, people spoke of a strange legend.</p><p>One summer evening, young Elias was out fishing alone.</p><p>He followed the sound.</p><p>Elias stared, unable to move.</p><p>“Go home,” the sea woman whispered. “The sea is angry tonight.”</p><p>As he sailed away, the storm slowly faded.</p><p>The next day, no one believed his story. But Elias never forgot the voice.</p><p>He became a wise sailor, always respectful of the ocean.</p><p>They say if you listen carefully on stormy nights, you can still hear the sea woman’s song.</p><p>Story structure: Beginning (Where? When?) — set the time and place; Middle — main events and the encounter; Ending — resolution.</p><p>Writing tip: use past simple and past continuous, linking words (then, suddenly, after that, while, finally, in the end), and dialogue with quotation marks.</p><p class=\"pg\">📄 صفحة ٦٧</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Sentences behind the questions",
+   "html": "\n      <ul>\n        <li>The sea was <b>calm</b>, but suddenly <b>dark</b> <b>clouds</b> gathered.</li>\n        <li>They say a sea woman <b>lived</b> in the <b>deepest</b> <b>part</b> of the ocean.</li>\n        <li>While he was <b>sailing</b> home, the storm broke.</li>\n        <li>The sea woman sat on a <b>rock</b> while Elias stared at <b>her</b>.</li>\n        <li>By the time he <b>reached</b> the <b>shore</b>, the <b>sky</b> was <b>clear</b> <b>again</b>.</li>\n        <li>Suddenly he <b>heard</b> <b>singing</b>. It was <b>soft</b> and <b>sweet</b>.</li>\n        <li>He followed the sound. Then he <b>saw</b> a <b>glowing</b> <b>figure</b>.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٦٧</p>"
   }
  ],
  "terms": [

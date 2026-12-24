@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, pp. 47–50: Review 1 (Units 1–3)",
    "html": "<p>From the book, pages 47–50 (Review 1):</p><p>Modern devices are essential because they streamline communication, provide instant access to information, and automate complex tasks, significantly enhancing productivity and quality of life.</p><p>We can protect our future by embracing sustainable practices, reducing pollution, conserving natural resources, and taking action against climate change.</p><p>Machines increase efficiency and accuracy in tasks, reducing human effort and error during industrial processes and daily life activities.</p><p>Vocabulary (Review 1): rewarding = fulfilling / satisfying; efficiency = productivity / effectiveness; sophisticated = advanced / complex; mitigate = lessen / reduce; automated is the antonym of manual / hand-operated.</p><p>Grammar (Review 1): passive of “They have built a new hospital” is “A new hospital has been built.”</p><p>Reported speech: “I am tired,” he said. → He said that he was tired.</p><p>Reported request: She asked me to open the window.</p><p>The ward is cleaned every morning.</p><p>Review 1 covers Units 1–3, including “Inside the World of Care”.</p><p class=\"pg\">📄 صفحة ٤٨</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Words and sentences behind the questions",
+   "html": "\n      <ul>\n        <li>A <b>piece</b> of <b>equipment</b> that <b>helps</b> you <b>lift</b> <b>heavy</b> <b>things</b> = a lever.</li>\n        <li>The <b>range</b> or <b>extent</b> of a <b>subject</b> = scope.</li>\n        <li>In reported speech, <b>today</b> usually becomes that day.</li>\n        <li>That mustn't be his bag — it's <b>too</b> <b>small</b>.</li>\n        <li>He must be at <b>home</b>; the <b>lights</b> are off.</li>\n        <li>You should <b>see</b> a <b>doctor</b> if the <b>pain</b> <b>continues</b>. (advice)</li>\n        <li>This <b>machine</b> washes the <b>clothes</b> <b>automatically</b>.</li>\n        <li>We can protect our future by <b>adopting</b> sustainable practices.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٤٨</p>"
   }
  ],
  "terms": [

@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, pp. 27–28: Technical Support Call",
    "html": "<p>From the book, pages 27–28:</p><p>The printer problem was caused by a loose cable.</p><p>The printer was showing as “offline.”</p><p>The customer had to download new printer drivers to fix the problem.</p><p>The technician asked Rania to check the printer settings.</p><p>The manager asked us to finish the report with urgency because the client was waiting.</p><p>The computer will not work if the correct drivers are not installed.</p><p>The IT team is trying to troubleshoot the network problem.</p><p>The website was offline yesterday for maintenance.</p><p>The software needs to be updated to the latest version.</p><p>Vocabulary: drivers = software that helps devices work; version = one form of something; right-click = press the right mouse button; troubleshoot = fix problems step by step; urgency = importance requiring rapid action; cables = wires used to connect devices; offline = not connected to the network.</p><p>Role-play phrases: Hello, I need help with… / Can you check…? / It’s not working because… / Please try… / What should I do? / That should solve the issue.</p><p class=\"pg\">📄 صفحة ٢٧</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Sentences and word families behind the questions",
+   "html": "\n      <ul>\n        <li><b>She</b> told me that the printer was <b>fixed</b>.</li>\n        <li>The noun from <b>urgent</b> is urgency.</li>\n        <li><b>restart</b> = to start again.</li>\n        <li>Not to + <b>infinitive</b> is used to report a negative instruction.</li>\n        <li>\"I am working on the printer <b>now</b>,\" he said. → He said he was working on the printer then.</li>\n        <li>\"<b>Where</b> is the technician?\" → She asked where the technician was.</li>\n        <li><b>تشخيص المشكلة وإصلاحها</b> = troubleshooting.</li>\n        <li>In reported speech <b>today</b> becomes that day.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٢٧</p>"
   }
  ],
  "terms": [

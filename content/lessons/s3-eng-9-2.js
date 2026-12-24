@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, pp. 194–195: Misconception",
    "html": "<p>From the book, pages 40–41:</p><p>Listening: Black holes may help galaxies stay together. The event horizon is the edge of a black hole.</p><p>Match: invisible = something that cannot be seen; trapdoor = a secret or hidden door; horizon = the line where the earth or the sky seem to meet.</p><p>Main idea: Black holes are both mysterious and important.</p><p>“Myth or Fact?”: Student A: I heard black holes swallow everything in space. Is that true? Student B: That’s a myth! They only pull in things that get very close. For example, if the Sun became a black hole, Earth would stay in orbit.</p><p>Student A: Oh, I see. So, they’re like vacuum cleaners? Student B: Exactly!</p><p>Myth examples: Black holes can swallow the whole galaxy. We can see black holes directly with telescopes.</p><p>Black holes are dark, so they don’t give off any energy.</p><p>Light cannot escape from black holes; no light escapes from them.</p><p>Passive: Black holes are studied by scientists. A new galaxy was discovered.</p><p>Black holes are described as mysterious objects.</p><p class=\"pg\">📄 صفحة ٤١</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Words and sentences behind the questions",
+   "html": "\n      <ul>\n        <li><b>gravity</b> pulls nearby objects towards a mass.</li>\n        <li>Myth: If a <b>star</b> <b>turns</b> <b>into</b> a black hole it <b>pulls</b> <b>harder</b>. Fact: the pull depends on mass, not on being a black hole.</li>\n        <li><b>detect</b> = to find or notice something that is not obvious.</li>\n        <li>A <b>scientist</b> is a person who studies the physical world by experiment and observation.</li>\n        <li>Scientists <b>detect</b> black holes <b>indirectly</b>. This is a passive/indirect observation.</li>\n        <li>Active: The <b>scientist</b> described the event horizon.</li>\n        <li><b>People</b> <b>believe</b> black holes exist. → Passive that keeps the meaning: Black holes are believed to exist.</li>\n        <li>The noun from <b>misconceive</b> is misconception.</li>\n        <li>The adjective from <b>mystery</b> is mysterious.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٤١</p>"
   }
  ],
  "terms": [

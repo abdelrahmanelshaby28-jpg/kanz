@@ -22,6 +22,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 34: For or Against?",
    "html": "<p>From the book, page 34:</p><p>An argumentative essay is a type of writing where you give your claim on a topic and support it with reasons and evidence; you also mention the opposite claim and explain why your claim is stronger.</p><p>Structure: 1. Introduction (background and claim). 2. Body paragraph 1 (first reason with examples). 3. Body paragraph 2 (second reason with facts). 4. Opposing view (mention the opposite side and say why you disagree). 5. Conclusion (restate the claim and summarize).</p><p>Phrases: stating your claim (I believe that…, In my opinion…); supporting (Firstly,…, Another reason is…, For example,…); introducing the other side (Some people say that…, On the other hand,…); refuting (However, I disagree because…); concluding (In conclusion,…).</p><p>Example sentence starters: “I believe that students should not use phones in class.” / “Firstly, phones can distract students from the teacher.” / “On the other hand, some people think phones are useful for learning.” / “In conclusion, phones can be helpful but are often a distraction.”</p><p class=\"pg\">📄 صفحة ٣٥</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Sentences and linking words behind the questions",
+   "html": "\n      <ul>\n        <li>Firstly, students can <b>quickly</b> <b>access</b> <b>information</b>.</li>\n        <li>Secondly, they can <b>look</b> up a word they <b>don</b>'t <b>know</b>.</li>\n        <li>However, <b>smartphones</b> can be a <b>major</b> distraction.</li>\n        <li>Moreover, students may be <b>tempted</b> to use them for <b>games</b>.</li>\n        <li>In conclusion, a <b>balance</b> must be <b>found</b>.</li>\n        <li>This may be true, but the <b>benefits</b> are <b>greater</b>.</li>\n        <li>If phones are <b>used</b> <b>wisely</b>, they support learning.</li>\n        <li>The linking word meaning <b>لأن</b> is because.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٣٥</p>"
   }
  ],
  "terms": [

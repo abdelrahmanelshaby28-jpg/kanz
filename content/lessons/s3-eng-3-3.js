@@ -17,6 +17,11 @@ registerLesson({
    "icon": "🔎",
    "h": "Modals of deduction",
    "html": "\n      <p><b>Present deduction:</b> <b>must</b> + base verb = 95–100% sure it's true — <b>may / could / might</b> + base verb = 30–50% possibility — <b>can't</b> + base verb = 95–100% sure it's NOT true.</p>\n      <p><b>Past deduction:</b> <b>must have</b> + past participle = we are near certain it happened — <b>may have / might have</b> + p.p. = we are uncertain — <b>can't have</b> + p.p. = we are certain it did not happen.</p>\n      <p><b>Blame or regret:</b> <b>should have</b> + p.p. / <b>shouldn't have</b> + p.p. — <i>You <b>should have finished</b> this task 3 hours ago. / Fishermen <b>should have prepared</b> earlier. / The state <b>should have invested</b> in sea walls many years ago.</i></p>\n      <p class=\"pg\">📄 صفحة ٤٢</p>\n    "
+  },
+  {
+   "icon": "📝",
+   "h": "Sentences behind the questions",
+   "html": "\n      <ul>\n        <li><b>She</b> must be at <b>home</b>; <b>her</b> <b>lights</b> are <b>off</b>. (deduction about the present)</li>\n        <li><b>They</b> must be <b>tired</b> <b>after</b> <b>walking</b> all <b>day</b> in the <b>heat</b>.</li>\n        <li><b>They</b> must have <b>heard</b> the <b>announcement</b> — they <b>didn</b>'t <b>show</b> up.</li>\n        <li><b>She</b> may have <b>forgotten</b> about the <b>meeting</b>. It's <b>likely</b>.</li>\n        <li>The <b>garden</b> <b>looks</b> <b>wet</b>. It must have <b>rained</b> <b>last</b> <b>night</b>.</li>\n        <li>You <b>look</b> <b>tired</b>. You should go to <b>bed</b> earlier.</li>\n        <li><b>She</b> should talk to <b>her</b> <b>teacher</b> more carefully. (advice, present)</li>\n        <li>You should eat more <b>vegetables</b>. They're <b>good</b> for you. (advice, present)</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٤١</p>"
   }
  ],
  "terms": [

@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 16: Emergency Call",
    "html": "<p>From the book, page 16:</p><p>Vocabulary: collapse = fall down suddenly, usually because of illness or weakness; grab = take or hold something quickly and strongly; chest = the front part of the body between the neck and the stomach; pulse = the regular beating of the heart that you can feel on your wrist or neck; CPR = an emergency procedure that uses chest compressions to help someone whose heart has stopped; consciousness = the state of being awake and aware of what is happening around you; paramedics = medical professionals who give emergency care and take people to hospital by ambulance.</p><p>Emergency call: call an ambulance; give the operator the patient’s details and stay calm.</p><p class=\"pg\">📄 صفحة ١٧</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Words behind the questions",
+   "html": "\n      <ul>\n        <li><b>resuscitate</b> = to bring someone back to life or consciousness.</li>\n        <li><b>compression</b> is the noun from the verb compress.</li>\n        <li>The opposite of <b>unconscious</b> is conscious.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ١٧</p>"
   }
  ],
  "terms": [
