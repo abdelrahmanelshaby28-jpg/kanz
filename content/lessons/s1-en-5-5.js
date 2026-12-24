@@ -6,7 +6,7 @@ registerLesson({
   sections: [
     { icon: "💬", h: "The Informal Template", html: `<p><b>Subject:</b> Friendly subject line</p><p><b>Hi [First Name],</b></p><p>How are you? I just wanted to [state your purpose casually].</p><p>[Add details in a relaxed, friendly tone. Use contractions if needed.]</p><p><b>Talk to you soon!</b><br/>[Your Name]</p>` },
     { icon: "🧭", h: "Informal Email Features", html: `<p><b>Greeting:</b> Hi Sara, / Hello John, (friendly, casual). <b>Language:</b> contractions (I'll, can't). <b>Purpose:</b> chatting, inviting a friend, sharing news. <b>Closing:</b> Best wishes, / See you soon, / Love,</p><p>Style check from the book: "Dear Mr. Ashraf" = Formal. "Hi Rokaya" = Informal. "Kind regards" = Formal. "See you soon" = Informal.</p>` },
-    { icon: "✍️", h: "Writing Task", html: `<p>Write an informal email of about 120-150 words to your friend inviting them to a weekend trip.</p><p class="pg">📄 صفحة ٧٩</p>` }
+    { icon: "✍️", h: "Writing Task", html: `<p>Write an informal email of about 120-150 words to your friend inviting them to a weekend trip.</p><p class="pg">📄 صفحة ٧٣</p>` }
   ],
   terms: [
     { t: "informal email", d: "بريد غير رسمي: لغة ودية مع الأصدقاء." },
