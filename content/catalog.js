@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222ja";
+window.BUILD = "20261222jb";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -3353,4 +3353,111 @@ LESSONS["p6/science"] = LESSONS["p6/science2"];
   const mi = s2.subjects.findIndex(x => x.id === "math");
   const ai = s2.subjects.findIndex(x => x.id === "applied_math");
   if (mi >= 0 && ai > mi + 1) { const [c] = s2.subjects.splice(ai, 1); s2.subjects.splice(mi + 1, 0, c); }
+})();
+
+// ===== s2 general maths (arts-side book) =====
+(function(){
+  const rows = [
+    {
+      "id": "s2-gen-1-1",
+      "file": "s2-gen-1-1.js",
+      "unit": "الوحدة الأولى",
+      "title": "رياضيات عامة – الوحدة الأولى: الدوال الحقيقية"
+    },
+    {
+      "id": "s2-gen-1-2",
+      "file": "s2-gen-1-2.js",
+      "unit": "الوحدة الأولى",
+      "title": "رياضيات عامة – الوحدة الأولى: اطراد الدوال"
+    },
+    {
+      "id": "s2-gen-1-3",
+      "file": "s2-gen-1-3.js",
+      "unit": "الوحدة الأولى",
+      "title": "رياضيات عامة – الوحدة الأولى: الدوال الزوجية والدوال الفردية"
+    },
+    {
+      "id": "s2-gen-1-4",
+      "file": "s2-gen-1-4.js",
+      "unit": "الوحدة الأولى",
+      "title": "رياضيات عامة – الوحدة الأولى: التمثيل البياني للدوال والتحويلات الهندسية"
+    },
+    {
+      "id": "s2-gen-1-5",
+      "file": "s2-gen-1-5.js",
+      "unit": "الوحدة الأولى",
+      "title": "رياضيات عامة – الوحدة الأولى: حل معادلات ومتباينات القيمة المطلقة"
+    },
+    {
+      "id": "s2-gen-2-1",
+      "file": "s2-gen-2-1.js",
+      "unit": "الوحدة الثانية",
+      "title": "رياضيات عامة – الوحدة الثانية: الأسس الكسرية"
+    },
+    {
+      "id": "s2-gen-2-2",
+      "file": "s2-gen-2-2.js",
+      "unit": "الوحدة الثانية",
+      "title": "رياضيات عامة – الوحدة الثانية: الدالة الأسية وتطبيقاتها"
+    },
+    {
+      "id": "s2-gen-2-3",
+      "file": "s2-gen-2-3.js",
+      "unit": "الوحدة الثانية",
+      "title": "رياضيات عامة – الوحدة الثانية: حل المعادلات الأسية"
+    },
+    {
+      "id": "s2-gen-2-4",
+      "file": "s2-gen-2-4.js",
+      "unit": "الوحدة الثانية",
+      "title": "رياضيات عامة – الوحدة الثانية: الدالة اللوغاريتمية وتمثيلها البياني"
+    },
+    {
+      "id": "s2-gen-2-5",
+      "file": "s2-gen-2-5.js",
+      "unit": "الوحدة الثانية",
+      "title": "رياضيات عامة – الوحدة الثانية: بعض خواص اللوغاريتمات"
+    },
+    {
+      "id": "s2-gen-3-1",
+      "file": "s2-gen-3-1.js",
+      "unit": "الوحدة الثالثة",
+      "title": "رياضيات عامة – الوحدة الثالثة: مقدمة في النهايات"
+    },
+    {
+      "id": "s2-gen-3-2",
+      "file": "s2-gen-3-2.js",
+      "unit": "الوحدة الثالثة",
+      "title": "رياضيات عامة – الوحدة الثالثة: إيجاد نهاية الدالة جبريًا"
+    },
+    {
+      "id": "s2-gen-3-3",
+      "file": "s2-gen-3-3.js",
+      "unit": "الوحدة الثالثة",
+      "title": "رياضيات عامة – الوحدة الثالثة: نهاية دالة عند اللانهاية"
+    },
+    {
+      "id": "s2-gen-4-1",
+      "file": "s2-gen-4-1.js",
+      "unit": "الوحدة الرابعة",
+      "title": "رياضيات عامة – الوحدة الرابعة: قانون (قاعدة) الجيب"
+    },
+    {
+      "id": "s2-gen-4-2",
+      "file": "s2-gen-4-2.js",
+      "unit": "الوحدة الرابعة",
+      "title": "رياضيات عامة – الوحدة الرابعة: قانون (قاعدة) جيب التمام"
+    }
+  ];
+  LESSONS["s2/general_math"] = rows;
+  const s2 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s2");
+  if (!s2) return;
+  let sub = s2.subjects.find(x => x.id === "general_math");
+  if (!sub) { sub = { id: "general_math", name: "رياضيات عامة", icon: "📈", lessons: [] }; s2.subjects.push(sub); }
+  sub.name = "رياضيات عامة"; sub.icon = "📈";
+  sub.lessons = rows;
+  sub.note = "الوحدات: الأولى الدوال، والثانية الأسس والدوال الأسية واللوغاريتمات، والثالثة النهايات، والرابعة قانونا الجيب وجيب التمام.";
+  const ai = s2.subjects.findIndex(x => x.id === "applied_math");
+  const gi = s2.subjects.findIndex(x => x.id === "general_math");
+  if (ai >= 0 && gi > ai + 1) { const [c] = s2.subjects.splice(gi, 1); s2.subjects.splice(ai + 1, 0, c); }
 })();
