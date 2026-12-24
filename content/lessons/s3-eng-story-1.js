@@ -22,6 +22,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, pp. 111–115: The Arrival at Marseilles",
    "html": "<p>From the book, pages 5–9 (Chapter 1):</p><p>The wind pushed the sails, the sea sparkled in the sunlight, and sailors hurried across the deck.</p><p>On the voyage, the ship’s captain had fallen gravely ill.</p><p>Edmond, young and ambitious, had taken command.</p><p>He navigated storms, negotiated with traders, and brought the ship safely home with its cargo untouched.</p><p>“Serve me faithfully, and you shall rise even higher.”</p><p>He stood silently, his fists clenched, his eyes burning with jealousy.</p><p>During the voyage, Edmond had been promoted above him.</p><p>“Captain Dantès… we shall see how long that lasts.”</p><p>“From now on, you will want for nothing,” he promised.</p><p>“Nothing can take it from us.”</p><p>But fate had other plans.</p><p>Mercédès whispered, “I wish this happiness could last forever.”</p><p>Edmond discovered a painful truth: his father had lived in poverty while he was away.</p><p class=\"pg\">📄 صفحة ١٠–١١</p><p>Fernand’s heart was filled with anger and envy.</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Words and sentences behind the questions",
+   "html": "\n      <ul>\n        <li><b>anchored</b> = held firmly in place.</li>\n        <li><b>insufferable</b> = too unpleasant to bear.</li>\n        <li><b>exiled</b> = forced to live away from your country.</li>\n        <li>\"His <b>bright</b> <b>future</b> was <b>slipping</b> <b>into</b> <b>darkness</b>\" suggests that his good prospects were turning into ruin.</li>\n        <li>\"The <b>accusation</b> was false, but it was <b>dangerous</b>\" means a lie can still destroy a life.</li>\n        <li>\"While Edmond <b>celebrated</b>, Danglars and Fernand <b>met</b> <b>secretly</b>.\" The two clauses contrast celebration with conspiracy.</li>\n        <li>\"He had <b>done</b> nothing <b>wrong</b>, <b>yet</b> <b>strong</b> <b>hands</b> <b>seized</b> him.\" <b>yet</b> introduces contrast.</li>\n        <li>\"As the ship <b>neared</b> the <b>dock</b>, a <b>small</b> crowd <b>gathered</b>.\" <b>As</b> here means when/while.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ١٠–١١</p>"
   }
  ],
  "terms": [

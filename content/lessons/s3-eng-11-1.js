@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 69: The Many Kinds of Literature",
    "html": "<p>From the book, page 69:</p><p>Literature comes in many forms, each offering readers a different window into human experience.</p><p>Novels are long, detailed works of fiction that take readers on a journey.</p><p>They often explore characters’ inner thoughts and personal struggles.</p><p>Poetry uses rhythm, imagery, and carefully chosen words to capture emotions.</p><p>A short poem can express a deep feeling that might take many pages of prose to explain.</p><p>Drama is written to be performed. Through dialog and action, plays bring stories to life on stage.</p><p>Folktales are traditional stories passed from one generation to another.</p><p>They often carry lessons or morals, teaching values like honesty, kindness, or bravery.</p><p>Vocabulary: prose = writing in ordinary language, not verse; novel = a long work of fiction; conflict = the difficulties a character faces; wisdom = good judgement gained through experience; folktales = stories passed down through generations.</p><p class=\"pg\">📄 صفحة ٧٠</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Collocations and word families behind the questions",
+   "html": "\n      <ul>\n        <li>Verbs that collocate with <b>ideas</b>: share ideas, develop ideas.</li>\n        <li>Adverbs that collocate with <b>think</b>: think carefully, think positively.</li>\n        <li><b>root</b> = the base or origin of something.</li>\n        <li>The noun from <b>imagine</b> is imagination.</li>\n        <li>The noun from <b>perform</b> is performance.</li>\n        <li>The noun from <b>entertain</b> is entertainment.</li>\n        <li>The adjective from <b>culture</b> is cultural.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٧٠</p>"
   }
  ],
  "terms": [
