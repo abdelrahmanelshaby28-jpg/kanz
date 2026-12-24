@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 39: An Interview with a Meteorologist",
    "html": "<p>From the book, page 39:</p><p>Weather expressions: scorching hot – very hot; boiling – extremely hot; baking – very sunny and hot; freezing cold – very cold; chilly – a little cold; pouring with rain – raining heavily; humid – hot and wet; stormy – with strong winds and rain; foggy – with thick mist; overcast – cloudy and grey.</p><p>Listening: What does a meteorologist do? How far ahead can the weather be predicted? Has Egypt’s weather changed much in the last ten years?</p><p class=\"pg\">📄 صفحة ٤٠</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Practice sentences behind the questions",
+   "html": "\n      <ul>\n        <li>The adjective from <b>optimism</b> is optimistic.</li>\n        <li>The adjective from <b>humidity</b> is humid.</li>\n        <li>It has been pouring with rain all <b>night</b>.</li>\n        <li>If we don't <b>take</b> <b>action</b>, the weather will get <b>worse</b>.</li>\n        <li>Egypt had a very hot <b>summer</b> last <b>year</b>. (past simple of <b>have</b>)</li>\n        <li>The weather has been <b>changing</b> in the last ten years.</li>\n        <li>What is the weather <b>like</b> in <b>summer</b> in Egypt?</li>\n        <li>Collocations with <b>wind</b>: strong wind, gusty wind.</li>\n        <li>Collocations with <b>storm</b>: heavy storm, violent storm.</li>\n        <li>Temperatures will be <b>around</b> 35 <b>degrees</b>.</li>\n        <li>The forecast predicts thunderstorms for the <b>north</b>.</li>\n        <li><b>مطر غزير</b> = heavy rain.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٤٠</p>"
   }
  ],
  "terms": [
