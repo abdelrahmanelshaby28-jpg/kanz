@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222jd";
+window.BUILD = "20261222je";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -3597,4 +3597,117 @@ LESSONS["p6/science"] = LESSONS["p6/science2"];
   const gi = s2.subjects.findIndex(x => x.id === "general_math");
   const pi = s2.subjects.findIndex(x => x.id === "physics");
   if (gi >= 0 && pi > gi + 1) { const [c] = s2.subjects.splice(pi, 1); s2.subjects.splice(gi + 1, 0, c); }
+})();
+
+// ===== s2 chemistry =====
+(function(){
+  const rows = [
+    {
+      "id": "s2-chem-1-1",
+      "file": "s2-chem-1-1.js",
+      "unit": "الباب الأول",
+      "title": "كيمياء – الباب الأول: المول وعدد أفوجادرو والكتلة المولية"
+    },
+    {
+      "id": "s2-chem-1-2",
+      "file": "s2-chem-1-2.js",
+      "unit": "الباب الأول",
+      "title": "كيمياء – الباب الأول: الحجم المولي للغازات وفرض أفوجادرو"
+    },
+    {
+      "id": "s2-chem-1-3",
+      "file": "s2-chem-1-3.js",
+      "unit": "الباب الأول",
+      "title": "كيمياء – الباب الأول: الحساب الكيميائي من المعادلة الموزونة"
+    },
+    {
+      "id": "s2-chem-1-4",
+      "file": "s2-chem-1-4.js",
+      "unit": "الباب الأول",
+      "title": "كيمياء – الباب الأول: العامل المحدد للتفاعل"
+    },
+    {
+      "id": "s2-chem-1-5",
+      "file": "s2-chem-1-5.js",
+      "unit": "الباب الأول",
+      "title": "كيمياء – الباب الأول: الصيغة الأولية والصيغة الجزيئية"
+    },
+    {
+      "id": "s2-chem-1-6",
+      "file": "s2-chem-1-6.js",
+      "unit": "الباب الأول",
+      "title": "كيمياء – الباب الأول: المولارية وتخفيف المحاليل"
+    },
+    {
+      "id": "s2-chem-1-7",
+      "file": "s2-chem-1-7.js",
+      "unit": "الباب الأول",
+      "title": "كيمياء – الباب الأول: تقويم الباب وتدريبات شاملة"
+    },
+    {
+      "id": "s2-chem-2-1",
+      "file": "s2-chem-2-1.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: محاولات العلماء ونموذج طومسون"
+    },
+    {
+      "id": "s2-chem-2-2",
+      "file": "s2-chem-2-2.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: تجربة رذرفورد ونموذجه للذرة"
+    },
+    {
+      "id": "s2-chem-2-3",
+      "file": "s2-chem-2-3.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: طيف الانبعاث الخطي للذرات"
+    },
+    {
+      "id": "s2-chem-2-4",
+      "file": "s2-chem-2-4.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: نموذج بور وفروضه"
+    },
+    {
+      "id": "s2-chem-2-5",
+      "file": "s2-chem-2-5.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: قصور نموذج بور وأسس النظرية الذرية الحديثة"
+    },
+    {
+      "id": "s2-chem-2-6",
+      "file": "s2-chem-2-6.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: السحابة الإلكترونية والأوربيتال وعدد الكم الرئيسي"
+    },
+    {
+      "id": "s2-chem-2-7",
+      "file": "s2-chem-2-7.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: أعداد الكم الثانوي والمغناطيسي والمغزلي"
+    },
+    {
+      "id": "s2-chem-2-8",
+      "file": "s2-chem-2-8.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: قواعد التوزيع الإلكتروني"
+    },
+    {
+      "id": "s2-chem-2-9",
+      "file": "s2-chem-2-9.js",
+      "unit": "الباب الثاني",
+      "title": "كيمياء – الباب الثاني: تقويم الباب الثاني"
+    }
+  ];
+  LESSONS["s2/chemistry"] = rows;
+  const s2 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s2");
+  if (!s2) return;
+  let sub = s2.subjects.find(x => x.id === "chemistry");
+  if (!sub) { sub = { id: "chemistry", name: "الكيمياء", icon: "⚗️", lessons: [] }; s2.subjects.push(sub); }
+  sub.name = "الكيمياء"; sub.icon = "⚗️";
+  sub.lessons = rows;
+  sub.note = "البابان: الأول الحساب الكيميائي (المول والمحاليل)، والثاني التركيب الذري وأطياف الانبعاث.";
+  const pi = s2.subjects.findIndex(x => x.id === "physics");
+  const ci = s2.subjects.findIndex(x => x.id === "chemistry");
+  if (pi >= 0 && ci > pi + 1) { const [c] = s2.subjects.splice(ci, 1); s2.subjects.splice(pi + 1, 0, c); }
 })();
