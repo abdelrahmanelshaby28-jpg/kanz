@@ -90,12 +90,12 @@
 
   // ===== 2) Although, because and but =====
   lesson(2, { title: "Although, because and but", intro: "Join ideas that show contrast and reason with although, because, but and despite! 🔗",
-    sections: [{ icon: "🔗", h: "Linking words", html: "<ul><li><b>because</b> (reason): <i>He didn't win the race <b>because</b> he hurt his knee.</i></li><li><b>but</b> (contrast, middle of the sentence): <i>He is rich, <b>but</b> he is unhappy.</i></li><li><b>although</b> (contrast + subject + verb): <i><b>Although</b> she woke up early, she missed the bus.</i></li><li><b>despite / in spite of</b> + noun or verb-ing: <i><b>Despite</b> the rain, we went out. <b>In spite of</b> studying hard, he failed.</i></li><li><b>so</b> (result): <i>It was late, <b>so</b> we went home.</i></li></ul><p class=\"pg\">📄 Page 61</p>" }] }, [
+    sections: [{ icon: "🔗", h: "Linking words", html: "<ul><li><b>because</b> (reason): <i>He didn't win the race <b>because</b> he hurt his knee.</i></li><li><b>but</b> (contrast, middle of the sentence): <i>He is rich, <b>but</b> he is unhappy.</i></li><li><b>although</b> (contrast + subject + verb): <i><b>Although</b> she woke up early, she missed the bus.</i></li><li><b>despite / in spite of</b> + noun or verb-ing: <i><b>Despite</b> the rain, we went out. <b>In spite of</b> studying hard, he failed.</i></li><li><b>so</b> (result): <i>It was late, <b>so</b> we went home.</i></li></ul><p class=\"pg\">📄 Page 61</p>" }, { icon: "📘", h: "Language in Use — page 62", html: "<p><b>Language in Use</b> — page 62:</p><p>5) Fill in the spaces using because, so, but, or although: 1. I failed my first test, so I didn\'t give up. 2. Although he was afraid of speaking, he still gave the presentation. 3. He showed great effort, so the teacher was proud of him. 4. I was nervous because it was my first time on stage. 5. She got high marks although the exam was difficult.</p><p>6) Choose the correct answer from a, b, c or d: 1. I felt tired because I went to bed early. 2. Rahma was smiling although she isn\'t feeling well. 3. Omar didn\'t study, so he failed the test. 4. Malik wanted to go out although it was raining.</p><p>7) Join the two sentences using the words in the box below: but, Although, because, so: 1. I was hungry. I made a sandwich. 2. Basem felt sick. He went to school. 3. Rodayna stayed home. She was unwell. 4. They were nervous. They behaved quietly.</p><p><b>Tip</b> — Connectors: use connectors to show cause, result, or contrast. Cause: I didn\'t give up because I believed in myself. Result: I worked hard, so I improved my skills. Contrast: I was tired, but I kept trying. Although I was tired, I kept trying. I kept trying although I was tired.</p>" }] }, [
     ["\"She passed the final exam ___ she studied hard.\"", "because", "although|but|despite", "She passed the exam {} she studied hard."],
     ["\"He is rich, ___ he is unhappy.\"", "but", "because|so|despite", "He is rich, {} he is unhappy."],
     ["\"___ she woke up early, she didn't catch the bus.\"", "Although", "Because|So|Despite of", "{} she woke up early, she didn't catch the bus."],
     ["\"He didn't win the race ___ he hurt his knee.\"", "because", "although|but|despite", "He didn't win the race {} he hurt his knee."],
-    ["\"___ the rain, we went to the park.\"", "Despite", "Although|Because|But", "{} the rain, we went to the park."],
+    ["\"___ he was afraid of speaking, he still gave the presentation.\"", "Although", "Despite|Because|But", "{} he was afraid of speaking, he still gave the presentation."],
     ["\"It was late, ___ we went home.\"", "so", "although|despite|because of", "It was late, {} we went home."],
     ["\"because\" shows:", "reason", "contrast|time|place", "Because shows {}."],
     ["\"although\" shows:", "contrast", "reason|result|place", "Although shows {}."],
@@ -104,15 +104,15 @@
     ["\"although\" is followed by:", "a subject and a verb", "only a noun|verb-ing only|nothing", "Although is followed by {}."],
     ["Rewrite with although: \"He is rich, but he is unhappy.\"", "Although he is rich, he is unhappy.", "Although he is rich, but he is unhappy.|Although rich he unhappy.|Although he is unhappy, he is rich.", "Rewrite: {}"],
     ["Rewrite with because: \"He didn't win the race. He hurt his knee.\"", "He didn't win the race because he hurt his knee.", "He hurt his knee because he didn't win the race.|Because he didn't win, he hurt his knee.|He didn't win the race but he hurt his knee.", "Rewrite: {}"],
-    ["Rewrite with despite: \"Although it was cold, we swam.\"", "Despite the cold, we swam.", "Despite it was cold, we swam.|Despite of cold we swam.|Despite we swam, it was cold.", "Rewrite: {}"],
+    ["Rewrite with despite: \"Although I was tired, I kept trying.\"", "Despite being tired, I kept trying.", "Despite I was tired, I kept trying.|Despite of tired I kept trying.|Despite I kept trying, I was tired.", "Rewrite: {}"],
     ["\"In spite ___ studying hard, he failed.\"", "of", "to|for|with", "In spite {} studying hard, he failed."],
-    ["\"I stayed at home ___ I was ill.\"", "because", "although|but|despite", "I stayed at home {} I was ill."],
+    ["\"I was nervous ___ it was my first time on stage.\"", "because", "although|but|despite", "I was nervous {} it was my first time on stage."],
     ["\"The museum was crowded, ___ we enjoyed it.\"", "but", "because|so|despite", "The museum was crowded, {} we enjoyed it."],
     ["\"___ being tired, she finished her painting.\"", "Despite", "Although|Because|So", "{} being tired, she finished her painting."],
-    ["\"The film was boring, ___ we left early.\"", "so", "although|despite|because of", "The film was boring, {} we left early."],
+    ["\"I felt tired, ___ I went to bed early.\"", "so", "although|despite|because of", "I felt tired, {} I went to bed early."],
     ["Which sentence is correct?", "Although it rained, we played.", "Although it rained, but we played.|Despite it rained, we played.|Although of the rain, we played.", "Correct: {}"],
     ["\"because of\" is followed by:", "a noun", "a subject and verb|nothing|to + verb", "Because of is followed by {}."],
-    ["\"The match was cancelled ___ the storm.\"", "because of", "because|although|but", "The match was cancelled {} the storm."]
+    ["\"She got high marks ___ the exam was difficult.\"", "although", "because|so|because of", "She got high marks {} the exam was difficult."]
   ], [
     ["because", "linker that gives a reason"],
     ["although", "linker for contrast + subject + verb"],
