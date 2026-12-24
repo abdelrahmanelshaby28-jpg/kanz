@@ -53,17 +53,17 @@
   // ===== 1) Have you ever explored the world? (present perfect) =====
   lesson(1, { title: "Have you ever explored the world?", intro: "Talk about your experiences with the present perfect: Have you ever been to Japan? 🌍✈️",
     sections: [{ icon: "✈️", h: "Present perfect", html: "<p>have / has + <b>past participle</b>.</p><ul><li>Experiences: <i>I <b>have visited</b> Luxor. Have you <b>ever</b> been to Morocco? I have <b>never</b> seen snow.</i></li><li>Recent actions: <i>She <b>has just</b> arrived. I <b>have already</b> packed. Have you finished <b>yet</b>?</i></li><li><b>for</b> + period (for two years), <b>since</b> + start point (since 2020).</li></ul>" },
-      { icon: "🗾", h: "Countries and cultures", html: "<p><b>Japan</b>: Mount Fuji, sushi, bullet trains. <b>Morocco</b>: Marrakesh markets, tagine, the Atlas Mountains. <b>Italy</b>: Rome, pizza, the Colosseum. Travelling helps us learn about <b>cultures</b> and <b>traditions</b>.</p><p class=\"pg\">📄 Page 73</p>" }] }, [
+      { icon: "🗾", h: "Countries and cultures", html: "<p><b>Japan</b>: Mount Fuji, sushi, bullet trains. <b>Morocco</b>: Marrakesh markets, tagine, the Atlas Mountains. <b>Italy</b>: Rome, pizza, the Colosseum. Travelling helps us learn about <b>cultures</b> and <b>traditions</b>.</p><p class=\"pg\">📄 Page 73</p>" }, { icon: "🌍", h: "Reading — page 73", html: "<p><b>A Blogger's Journey (Japan and Morocco)</b> — By Rokaya: Travel Blogger</p><p>Last year, I traveled across two amazing countries in two different continents, Asia and Africa. I visited Japan and Morocco, and both were full of rich culture and unforgettable experiences.</p><p>In Japan, I explored Tokyo, the capital city. It's one of the most organized places I've ever seen. The population is large, and the people are polite and respectful. I joined a tea ceremony, a beautiful tradition that shows calmness and kindness.</p><p>Then I went to Morocco. I stayed in Marrakech, a colorful city full of life. The population is smaller than Tokyo's, but the energy in the streets was stronger. People speak Arabic and French. I visited old markets and ate traditional food like tagine. Each country has a special landmark. In Japan, I saw Mount Fuji: quiet, powerful, and more impressive than any mountain I've visited before. In Morocco, I visited the Koutoubia Mosque, a tall and beautiful building in the city center.</p><p>Have you ever explored two countries with such different cultures? This travel experience taught me how big and interesting our world is, and how much we can learn when we're curious and open to new traditions.</p>" }] }, [
     ["Present perfect = have/has + :", "past participle", "verb-ing|base verb|past simple", "The present perfect is have/has + {}."],
-    ["\"I ___ Luxor twice.\" (visit)", "have visited", "has visited|visited twice yesterday|am visiting", "I {} Luxor twice."],
+    ["\"Rokaya has visited ___ continents.\"", "two", "three|four|one", "Rokaya has visited {} continents."],
     ["\"___ you ever been to Morocco?\"", "Have", "Has|Did|Are", "{} you ever been to Morocco?"],
     ["\"She has ___ seen snow.\" (0 times)", "never", "ever|yet|since", "She has {} seen snow."],
     ["\"He has ___ arrived. He's still taking off his coat.\"", "just", "yet|ever|since", "He has {} arrived."],
-    ["\"Have you finished your homework ___?\"", "yet", "already|just|ever since", "Have you finished your homework {}?"],
-    ["\"I have ___ packed my bag. I'm ready!\"", "already", "yet|ever|never", "I have {} packed my bag."],
-    ["\"They have lived in Cairo ___ ten years.\"", "for", "since|ago|yet", "They have lived in Cairo {} ten years."],
-    ["\"They have lived in Cairo ___ 2015.\"", "since", "for|ago|during", "They have lived in Cairo {} 2015."],
-    ["\"My sister ___ to Italy.\" (be)", "has been", "have been|has be|is been", "My sister {} to Italy."],
+    ["\"Have you ever ___ Japan?\" (visit)", "visited", "visit|visiting|visits", "Have you ever {} Japan?"],
+    ["\"I have never ___ Mount Fuji before.\" (see)", "seen", "saw|see|seeing", "I have never {} Mount Fuji before."],
+    ["\"I have visited Japan ___ ten years.\"", "for", "since|ago|yet", "I have visited Japan {} ten years."],
+    ["\"I have visited Japan ___ 2015.\"", "since", "for|ago|during", "I have visited Japan {} 2015."],
+    ["\"Rokaya ___ to Japan and Morocco.\" (travel)", "has travelled", "have travelled|has travel|is travelling", "Rokaya {} to Japan and Morocco."],
     ["The past participle of \"eat\" is:", "eaten", "ate|eated|eating", "The past participle of eat is {}."],
     ["The past participle of \"fly\" is:", "flown", "flew|flied|flying", "The past participle of fly is {}."],
     ["The past participle of \"go\" is:", "gone", "went|goed|going", "The past participle of go is {}."],
@@ -74,7 +74,7 @@
     ["The ways of life and beliefs of a group of people are their:", "culture", "climate|currency|capital", "Ways of life and beliefs are a people's {}."],
     ["Customs passed down for a long time are:", "traditions", "inventions|accidents|predictions", "Old customs are {}."],
     ["\"Has he ever ___ sushi?\" (try)", "tried", "try|tries|trying", "Has he ever {} sushi?"],
-    ["\"We ___ the pyramids many times.\" (see)", "have seen", "has seen|saw many times yesterday|are seeing", "We {} the pyramids many times."],
+    ["\"I ___ two amazing countries.\" (visit)", "have visited", "has visited|visited yesterday|am visiting", "I {} two amazing countries."],
     ["To travel to discover new places is to:", "explore", "ignore|stay|forget", "To discover new places is to {}."]
   ], [
     ["present perfect", "have/has + past participle"],

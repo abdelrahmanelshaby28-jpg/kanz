@@ -128,7 +128,7 @@
       "<b>A Story I Read and Its Lessons</b>",
       "Last month I read a story called \"The Brave Little Fisherman\". It is about a boy called Karim who lived by the Red Sea. One day, a storm hit while his father was fishing. Karim did not panic. He used a radio to call the coast guard, who rescued his father. The story taught me three lessons. First, staying calm helps us think clearly. Second, knowing how to ask for help is a strength, not a weakness. Finally, courage does not mean having no fear; it means acting wisely in spite of it. I would recommend this story to every teenager."]),
       { icon: "🧩", h: "Paragraph plan", html: "<ol><li><b>Topic sentence</b>: the title and what the story is about.</li><li><b>Supporting sentences</b>: main events and characters.</li><li><b>The lessons</b>: first, second, finally.</li><li><b>Concluding sentence</b>: your opinion or recommendation.</li></ol><p>Count your words (about 100), check spelling and punctuation.</p><p class=\"pg\">📄 Page 46</p>" }] }, [
-    ["What is the title of the story in the model?", "The Brave Little Fisherman", "The Lost Boat|Karim and the Pyramid|The Red Sea Monster", "The title is \"{}\"."],
+    ["What is the title of the story in the model?", "The Brave Little Fisherman", "A Story I Read and Its Lessons|Karim and the Pyramid|The Red Sea Monster", "The title is \"{}\"."],
     ["The main character is:", "Karim", "Youssef|Salma|Omar", "The main character is {}."],
     ["Karim lived by the:", "Red Sea", "Nile Delta|Mediterranean only|Western Desert", "Karim lived by the {}."],
     ["What happened while his father was fishing?", "a storm hit", "he caught a whale|he got lost in the desert|nothing", "While his father was fishing, {}."],
@@ -144,7 +144,7 @@
     ["Linking words used for the lessons:", "first, second, finally", "but, so, or|although, because|who, which", "The lessons use {}."],
     ["\"I would recommend this story\" shows the writer's:", "opinion", "address|age|teacher", "This shows the writer's {}."],
     ["\"Panic\" means to:", "suddenly feel very frightened", "relax|laugh|sleep", "To panic means to {}."],
-    ["\"Rescue\" means to:", "save someone from danger", "lose|ignore|catch", "To rescue means to {}."],
+    ["\"Panic\" means to:", "feel sudden fear and lose calm", "lose|ignore|catch", "To panic means to {}."],
     ["\"In spite of\" has the same meaning as:", "despite", "because of|thanks to|so that", "In spite of means {}."],
     ["After writing we should check:", "spelling and punctuation", "the weather|our shoes|the clock only", "After writing we check {}."],
     ["\"while his father was fishing\" uses the:", "past continuous", "present simple|future|passive", "This phrase uses the {}."],
