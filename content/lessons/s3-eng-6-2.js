@@ -1,0 +1,150 @@
+registerLesson({
+  id: "s3-eng-6-2",
+  title: "English – Unit 6, Lesson 2: The Power of Socializing",
+  intro: "Unit 6 — Lesson 2 (pp.86–87). لماذا يُفيدنا الخروج مع الأصدقاء؟ الجسم يُفرز <b>هرمونات</b> تُقلّل التوتّر، والعلاقات القوية تُقوّي <b>جهاز المناعة</b> وتُقلّل الاكتئاب والقلق، وتُحسّن مهارات التواصل. المهم <b>نوعية</b> الصداقة لا كمّيتها، والتواصل وجهًا لوجه أقوى من الافتراضي.",
+  sections: [
+    { icon: "🫂", h: "How socializing helps us", html: `
+      <p>عندما نختلط بالناس تُفرز أجسامنا <b>هرمونات</b> تُقلّل التوتّر. التفاعل الاجتماعي المنتظم <b>يقوّي</b> جهاز المناعة، ومن لديه صداقات قوية تنخفض لديه نسب <b>الاكتئاب</b> و<b>القلق</b>.</p>
+      <p>والاختلاط يساعد على تطوير مهارات <b>التواصل</b> وبناء الثقة بالنفس، ويرفع مستوى <b>الرفاهية</b> (well-being): الشعور بالراحة والصحة والسعادة.</p>
+      <p class="pg">📄 صفحة ٨٦</p>
+    ` },
+    { icon: "🤝", h: "Quality over quantity", html: `
+      <p><b>النوعية أهم من الكمية</b>: قليل من الأصدقاء المقرّبين أفضل من كثير من العلاقات <b>السطحية</b> (superficial). والتفاعل <b>وجهًا لوجه</b> أقوى من التواصل الرقمي وحده، وإن كانت الروابط الإلكترونية قد تقدّم بعض الدعم.</p>
+      <p class="pg">📄 صفحة ٨٧</p>
+    ` }
+  ],
+  terms: [
+    { t: "socializing", d: "الاختلاط الاجتماعي." },
+    { t: "hormones", d: "هرمونات: رسائل كيميائية تنظّم وظائف الجسم." },
+    { t: "strengthen", d: "يقوّي." },
+    { t: "maintain", d: "يحافظ على." },
+    { t: "depression", d: "اكتئاب." },
+    { t: "anxiety", d: "قلق." },
+    { t: "superficially", d: "سطحيًا/في المظهر فقط." },
+    { t: "well-being", d: "الرفاهية: الراحة والصحة والسعادة." },
+    { t: "immune system", d: "جهاز المناعة." },
+    { t: "close friends", d: "أصدقاء مقرّبون." }
+  ],
+  levels: [
+    { name: "Listening: main ideas", questions: [
+      { q: "How does socializing help us, according to the lesson?", o: ["it reduces stress and improves health and mood", "it only entertains us", "it makes us tired", "it replaces exercise"], e: "يقلّل التوتّر ويحسّن الصحة." },
+      { q: "What does our body release when we socialize?", o: ["hormones that reduce stress", "extra sugar", "more water", "less oxygen"], e: "هرمونات تُقلّل التوتّر." },
+      { q: "What does regular social interaction strengthen?", o: ["the immune system", "the bones only", "the eyesight", "the memory only"], e: "جهاز المناعة." },
+      { q: "What do people with strong friendships have lower rates of?", o: ["depression and anxiety", "sleep and rest", "exercise and diet", "work and study"], e: "الاكتئاب والقلق." },
+      { q: "Which is better according to the lesson?", o: ["a few close friends", "many superficial friends", "no friends at all", "only online contacts"], e: "قليل من الأصدقاء المقرّبين." },
+      { q: "What does socializing help develop?", o: ["better communication skills", "stronger muscles", "better handwriting", "higher prices"], e: "مهارات التواصل." },
+      { q: "What does the speaker encourage people to do?", o: ["accept social invitations", "refuse all invitations", "stay home more", "avoid new people"], e: "قبول الدعوات الاجتماعية." },
+      { q: "What is meant by «well-being»?", o: ["the state of being comfortable, healthy and happy", "the state of being rich", "the state of being busy", "the state of being famous"], e: "الرفاهية." },
+      { q: "Which kind of interaction is described as particularly powerful?", o: ["face-to-face interaction", "text messaging only", "watching videos alone", "reading alone"], e: "التفاعل وجهًا لوجه." },
+      { q: "What is the main message of the lesson?", o: ["socializing is good for body and mind", "socializing wastes time", "only online friends matter", "friends are not important"], e: "الاختلاط مفيد للجسم والعقل." }
+    ] },
+    { name: "True or false?", questions: [
+      { q: "Socializing only benefits our mental health.", t: false, e: "خطأ: يفيد الصحة الجسدية أيضًا." },
+      { q: "People with friends tend to live longer.", t: true, e: "صحيح." },
+      { q: "Socializing makes people more confident.", t: true, e: "صحيح." },
+      { q: "Having many superficial friends is better than having few close ones.", t: false, e: "خطأ: النوعية أهم." },
+      { q: "Online connections cannot provide any support.", t: false, e: "خطأ: قد تقدّم بعض الدعم." },
+      { q: "The speaker encourages people to accept social invitations.", t: true, e: "صحيح." },
+      { q: "Socializing can reduce stress.", t: true, e: "صحيح." },
+      { q: "Friendships have no effect on the immune system.", t: false, e: "خطأ: تقوّيه." },
+      { q: "Close friendships are linked to lower anxiety.", t: true, e: "صحيح." },
+      { q: "Face-to-face interaction is described as powerful.", t: true, e: "صحيح." }
+    ] },
+    { name: "Vocabulary: match the meanings", questions: [
+      { q: "What does «socializing» mean?", o: ["the action of mixing socially with others", "the act of working alone", "the habit of sleeping early", "the skill of writing fast"], e: "الاختلاط الاجتماعي." },
+      { q: "What are «hormones»?", o: ["chemical messengers that regulate bodily functions", "small bones in the ear", "types of food", "kinds of medicine"], e: "هرمونات." },
+      { q: "What does «strengthen» mean?", o: ["make something stronger", "make something weaker", "measure something", "hide something"], e: "يقوّي." },
+      { q: "What does «maintain» mean?", o: ["keep something in good condition", "destroy something", "buy something new", "forget something"], e: "يحافظ على." },
+      { q: "What does «depression» mean?", o: ["a mood disorder with sadness and loss of interest", "a physical injury", "a kind of exercise", "a happy feeling"], e: "اكتئاب." },
+      { q: "What does «anxiety» mean?", o: ["a feeling of worry about an uncertain outcome", "a feeling of complete calm", "a kind of friendship", "a type of hormone"], e: "قلق." },
+      { q: "What does «superficially» mean?", o: ["as to the outer appearance only", "in great depth", "very seriously", "completely honestly"], e: "سطحيًا." },
+      { q: "What does «well-being» mean?", o: ["the state of being comfortable, healthy or happy", "the state of being wealthy", "the state of being famous", "the state of being busy"], e: "الرفاهية." },
+      { q: "What is the «immune system»?", o: ["the body's system that fights illness", "the system of roads", "a computer program", "a school subject"], e: "جهاز المناعة." },
+      { q: "A «superficial» friendship is one that is ...", o: ["not deep or sincere", "very strong", "very old", "very rare"], e: "سطحية." }
+    ] },
+    { name: "Fill in the blanks", questions: [
+      { q: "When we socialize, our bodies release ... that reduce stress.", o: ["hormones", "vitamins", "bacteria", "sugars"], e: "هرمونات." },
+      { q: "Regular social interaction can strengthen our ... system.", o: ["immune", "nervous only", "digestive", "skeletal"], e: "جهاز المناعة." },
+      { q: "People with strong friendships have lower rates of ... and anxiety.", o: ["depression", "happiness", "energy", "confidence"], e: "اكتئاب." },
+      { q: "Socializing helps develop better ... skills.", o: ["communication", "driving", "cooking", "swimming"], e: "مهارات التواصل." },
+      { q: "... matters more than quantity in friendships.", o: ["Quality", "Quantity", "Distance", "Money"], e: "النوعية أهم." },
+      { q: "... interaction is particularly powerful.", o: ["Face-to-face", "Online only", "Written", "Silent"], e: "وجهًا لوجه." },
+      { q: "Spending time with friends can ... stress.", o: ["reduce", "increase", "create", "copy"], e: "يقلّل التوتّر." },
+      { q: "Friendship can ... our confidence.", o: ["build", "destroy", "hide", "sell"], e: "تبني الثقة." },
+      { q: "Socializing improves our sense of ...", o: ["well-being", "direction", "smell", "distance"], e: "الرفاهية." },
+      { q: "People who feel ... often benefit from talking to friends.", o: ["anxious", "hungry", "late", "cold"], e: "القلق." }
+    ] },
+    { name: "Choose the correct word", questions: [
+      { q: "Doctors recommend regular exercise to help you ... good health.", o: ["maintain", "detain", "trap", "accept"], e: "maintain: يحافظ على." },
+      { q: "She seemed friendly, but I think she was only interested ... in our problems.", o: ["superficially", "significantly", "socially", "mentally"], e: "superficially: سطحيًا." },
+      { q: "Meeting new people and making friends is an important part of ... at university.", o: ["socializing", "personalizing", "maintaining", "releasing"], e: "socializing." },
+      { q: "Before the exam, many students feel nervous and suffer from feelings of ...", o: ["anxiety", "socializing", "expression", "dependence"], e: "anxiety: قلق." },
+      { q: "After losing his job, he experienced deep sadness and was diagnosed with ...", o: ["depression", "strength", "connection", "harmony"], e: "depression: اكتئاب." },
+      { q: "Good friends can ... your confidence.", o: ["strengthen", "weaken", "measure", "hide"], e: "strengthen: يقوّي." },
+      { q: "Her ... improved after she joined a sports club.", o: ["well-being", "address", "salary", "homework"], e: "well-being: رفاهية." },
+      { q: "The body releases ... during pleasant social contact.", o: ["hormones", "minerals only", "batteries", "prices"], e: "هرمونات." },
+      { q: "A ... friendship is based on trust and time.", o: ["close", "superficial", "distant", "rare"], e: "close: مقرّبة." },
+      { q: "He ... a good relationship with his neighbours.", o: ["maintains", "detains", "traps", "refuses"], e: "maintains: يحافظ على." }
+    ] },
+    { name: "Health benefits in detail", questions: [
+      { q: "Which physical benefit does the lesson mention?", o: ["a stronger immune system", "faster running speed", "better eyesight", "taller height"], e: "تقوية المناعة." },
+      { q: "Which mental benefit does the lesson mention?", o: ["less anxiety and depression", "better memory of numbers", "faster reading", "louder voice"], e: "أقلّ قلقًا واكتئابًا." },
+      { q: "Why do hormones released during socializing matter?", o: ["they reduce stress", "they increase stress", "they stop digestion", "they cause sleep"], e: "تُقلّل التوتّر." },
+      { q: "What does a strong friendship give a person in hard times?", o: ["support", "money", "fame", "silence"], e: "الدعم." },
+      { q: "Which group is likely to live longer, according to the lesson?", o: ["people with friends", "people who avoid everyone", "people who work alone", "people who never talk"], e: "من لديهم أصدقاء." },
+      { q: "How does socializing affect confidence?", o: ["it builds it", "it destroys it", "it has no effect", "it makes it worse"], e: "تبني الثقة." },
+      { q: "What is a sign of good well-being?", o: ["feeling comfortable, healthy and happy", "owning many things", "working without rest", "avoiding people"], e: "الراحة والصحة والسعادة." },
+      { q: "Why is face-to-face contact powerful?", o: ["it gives real presence, tone and emotion", "it is faster to type", "it needs no words", "it costs nothing"], e: "حضور حقيقي ونبرة ومشاعر." },
+      { q: "What can loneliness do, according to the lesson's logic?", o: ["increase stress and sadness", "improve health", "strengthen immunity", "raise confidence"], e: "يزيد التوتّر والحزن." },
+      { q: "Which habit best follows the lesson's advice?", o: ["accepting an invitation to meet friends", "refusing every invitation", "staying online all night alone", "avoiding all conversation"], e: "قبول الدعوات." }
+    ] },
+    { name: "Quality over quantity", questions: [
+      { q: "Which is more valuable according to the lesson?", o: ["one close friend", "ten superficial friends", "no friends", "many online contacts only"], e: "صديق مقرّب واحد." },
+      { q: "What does «superficial» friendship lack?", o: ["depth and sincerity", "phone numbers", "shared school", "time together"], e: "العمق والصدق." },
+      { q: "What do close friendships need to grow?", o: ["time, trust and honesty", "money and gifts", "many followers", "loud parties"], e: "وقت وثقة وصدق." },
+      { q: "What can online connections do, according to the lesson?", o: ["provide some support", "replace all friendships", "cause all depression", "strengthen nothing at all"], e: "تقدّم بعض الدعم." },
+      { q: "Why is face-to-face time stronger than chatting online?", o: ["it includes body language and shared activity", "it uses fewer words", "it is always shorter", "it needs no trust"], e: "لغة الجسد والنشاط المشترك." },
+      { q: "Which sentence best expresses the lesson's idea about friends?", o: ["A few true friends are worth more than many shallow ones.", "The more friends, the better.", "Friends are only for fun.", "Online friends are not real people."], e: "قليل من الأصدقاء الحقيقيين أفضل." },
+      { q: "What should you do if a friendship is only superficial?", o: ["invest in closer relationships instead", "collect more such friends", "ignore all people", "trust them with secrets"], e: "الاستثمار في علاقات أعمق." },
+      { q: "How can students build close friendships at university?", o: ["by joining activities and spending real time together", "by following many accounts", "by studying alone always", "by avoiding group work"], e: "الأنشطة والوقت الحقيقي." },
+      { q: "Which quality matters most in a close friend?", o: ["reliability", "wealth", "fame", "appearance"], e: "الموثوقية." },
+      { q: "What does «support» mean in this lesson?", o: ["help and encouragement in hard times", "money paid monthly", "a chair for the back", "a type of medicine"], e: "الدعم والتشجيع." }
+    ] },
+    { name: "Role-play: convincing a friend", questions: [
+      { q: "In the role-play, Student A says ...", o: ["«I'm too busy to hang out with friends.»", "«I love socializing every day.»", "«Friends are the best medicine.»", "«Let's invite everyone.»"], e: "غير مقتنع بالاختلاط." },
+      { q: "What should Student B use to convince Student A?", o: ["information from the listening", "personal insults", "loud shouting", "silence"], e: "معلومات من الاستماع." },
+      { q: "Which argument is strongest for Student B?", o: ["socializing releases hormones that reduce stress", "socializing is fashionable", "everyone does it", "it fills the calendar"], e: "حجّة علمية." },
+      { q: "Which sentence politely disagrees?", o: ["I see your point, but research shows friendships improve health.", "You are wrong.", "That's stupid.", "Nobody agrees with you."], e: "اعتراض مهذّب بدليل." },
+      { q: "Which sentence offers a compromise to a busy friend?", o: ["How about a short coffee once a week?", "You must come every day.", "Then never come.", "Forget your work."], e: "حلّ وسط." },
+      { q: "What tone works best when convincing someone?", o: ["friendly and evidence-based", "angry and loud", "sarcastic", "silent"], e: "ودّي ومبني على دليل." },
+      { q: "Which benefit would convince a stressed student most?", o: ["lower stress and anxiety", "more homework", "fewer friends", "longer lectures"], e: "تقليل التوتّر." },
+      { q: "What does Student A need to hear about time?", o: ["short, regular meetings are enough", "only long trips count", "socializing takes all day", "friends need daily hours"], e: "لقاءات قصيرة منتظمة." },
+      { q: "How should Student B end the role-play?", o: ["with a concrete invitation", "with an insult", "by changing the topic", "by walking away"], e: "بدعوة عملية." },
+      { q: "Which reply shows Student A is partly convinced?", o: ["Maybe you're right. Let's try coffee on Thursday.", "Never.", "I refuse to listen.", "That is nonsense."], e: "اقتناع جزئي." }
+    ] },
+    { name: "Word forms and prepositions", questions: [
+      { q: "The adjective from «socialize» is ...", o: ["social", "socially", "society only", "socializing only"], e: "social." },
+      { q: "The noun from «anxious» is ...", o: ["anxiety", "anxiously", "anxiousness only", "anxieties only"], e: "anxiety." },
+      { q: "The adjective from «depression» is ...", o: ["depressed", "depressing only", "depressingly", "depress"], e: "depressed: مكتئب." },
+      { q: "The noun from «strong» is ...", o: ["strength", "strongly", "stronger", "strengthen"], e: "strength." },
+      { q: "Socializing is good ... our health.", o: ["for", "to", "at", "of"], e: "good for." },
+      { q: "She is interested ... making new friends.", o: ["in", "on", "at", "for"], e: "interested in." },
+      { q: "Friendship can protect us ... stress.", o: ["from", "of", "to", "with"], e: "protect from." },
+      { q: "He suffers ... anxiety before exams.", o: ["from", "of", "with", "at"], e: "suffer from." },
+      { q: "Regular contact contributes ... better well-being.", o: ["to", "for", "at", "on"], e: "contribute to." },
+      { q: "They depend ... each other in hard times.", o: ["on", "in", "at", "of"], e: "depend on." }
+    ] },
+    { name: "Revision", questions: [
+      { q: "In the revision: what does the body release during social contact?", o: ["stress-reducing hormones", "extra sugar", "bacteria", "salt"], e: "هرمونات تُقلّل التوتّر." },
+      { q: "In the revision: which word means «keep in good condition»?", o: ["maintain", "detain", "trap", "accept"], e: "maintain." },
+      { q: "In the revision: what is more important in friendship?", o: ["quality", "quantity", "distance", "wealth"], e: "النوعية." },
+      { q: "In the revision: which two problems do strong friendships reduce?", o: ["depression and anxiety", "hunger and thirst", "noise and light", "work and study"], e: "الاكتئاب والقلق." },
+      { q: "In the revision: which type of interaction is strongest?", o: ["face-to-face", "text only", "email only", "no contact"], e: "وجهًا لوجه." },
+      { q: "In the revision: what does «superficially» mean?", o: ["on the surface only", "very deeply", "very honestly", "very slowly"], e: "سطحيًا." },
+      { q: "In the revision: what does «well-being» include?", o: ["comfort, health and happiness", "wealth and fame", "speed and strength", "silence and solitude"], e: "الراحة والصحة والسعادة." },
+      { q: "In the revision: what does the speaker encourage?", o: ["accepting social invitations", "refusing invitations", "working alone", "avoiding friends"], e: "قبول الدعوات." },
+      { q: "In the revision: which is a benefit of socializing for students?", o: ["better communication skills", "worse attendance", "less sleep", "more anxiety"], e: "مهارات تواصل أفضل." },
+      { q: "In the revision: Lesson 2 belongs to the unit ...", o: ["Let's Hang Out!", "Marine Life", "From Muscles to Mindset", "Peoples' Hospitality"], e: "الوحدة ٦." }
+    ] }
+  ]
+});

@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222jm";
+window.BUILD = "20261222jn";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -4774,4 +4774,474 @@ LESSONS["p6/science"] = LESSONS["p6/science2"];
   const ei = s2.subjects.findIndex(x => x.id === "english");
   const fi = s2.subjects.findIndex(x => x.id === "french");
   if (ei >= 0 && fi > ei + 1) { const [c] = s2.subjects.splice(fi, 1); s2.subjects.splice(ei + 1, 0, c); }
+})();
+
+// ===== s3 English =====
+(function(){
+  const rows = [
+    {
+      "id": "s3-eng-1-1",
+      "file": "s3-eng-1-1.js",
+      "unit": "Unit 1",
+      "title": "English – Unit 1, Lesson 1: A Day in My Hospital"
+    },
+    {
+      "id": "s3-eng-1-2",
+      "file": "s3-eng-1-2.js",
+      "unit": "Unit 1",
+      "title": "English – Unit 1, Lesson 2: Emergency Call"
+    },
+    {
+      "id": "s3-eng-1-3",
+      "file": "s3-eng-1-3.js",
+      "unit": "Unit 1",
+      "title": "English – Unit 1, Lesson 3: Tired Hands, Caring Hearts (Present Perfect)"
+    },
+    {
+      "id": "s3-eng-1-4",
+      "file": "s3-eng-1-4.js",
+      "unit": "Unit 1",
+      "title": "English – Unit 1, Lesson 4: Beyond the White Coat"
+    },
+    {
+      "id": "s3-eng-1-5",
+      "file": "s3-eng-1-5.js",
+      "unit": "Unit 1",
+      "title": "English – Unit 1, Lesson 5: My Blog Post"
+    },
+    {
+      "id": "s3-eng-2-1",
+      "file": "s3-eng-2-1.js",
+      "unit": "Unit 2",
+      "title": "English – Unit 2, Lesson 1: Machines in Egypt: Past and Present"
+    },
+    {
+      "id": "s3-eng-2-2",
+      "file": "s3-eng-2-2.js",
+      "unit": "Unit 2",
+      "title": "English – Unit 2, Lesson 2: Technical Support Call"
+    },
+    {
+      "id": "s3-eng-2-3",
+      "file": "s3-eng-2-3.js",
+      "unit": "Unit 2",
+      "title": "English – Unit 2, Lesson 3: The Role of Machines (Reported Speech)"
+    },
+    {
+      "id": "s3-eng-2-4",
+      "file": "s3-eng-2-4.js",
+      "unit": "Unit 2",
+      "title": "English – Unit 2, Lesson 4: Our Machine-Driven World"
+    },
+    {
+      "id": "s3-eng-2-5",
+      "file": "s3-eng-2-5.js",
+      "unit": "Unit 2",
+      "title": "English – Unit 2, Lesson 5: For or Against? (Argumentative Essay)"
+    },
+    {
+      "id": "s3-eng-3-1",
+      "file": "s3-eng-3-1.js",
+      "unit": "Unit 3",
+      "title": "English – Unit 3, Lesson 1: Global Climate Justice and Activism"
+    },
+    {
+      "id": "s3-eng-3-2",
+      "file": "s3-eng-3-2.js",
+      "unit": "Unit 3",
+      "title": "English – Unit 3, Lesson 2: An Interview with a Meteorologist"
+    },
+    {
+      "id": "s3-eng-3-3",
+      "file": "s3-eng-3-3.js",
+      "unit": "Unit 3",
+      "title": "English – Unit 3, Lesson 3: Climate Change and Coastal Cities (Modals of Deduction)"
+    },
+    {
+      "id": "s3-eng-3-4",
+      "file": "s3-eng-3-4.js",
+      "unit": "Unit 3",
+      "title": "English – Unit 3, Lesson 4: Global Climate (Sea Level Rise)"
+    },
+    {
+      "id": "s3-eng-3-5",
+      "file": "s3-eng-3-5.js",
+      "unit": "Unit 3",
+      "title": "English – Unit 3, Lesson 5: How to Help Our Environment (Persuasive Writing)"
+    },
+    {
+      "id": "s3-eng-r1",
+      "file": "s3-eng-r1.js",
+      "unit": "Review 1",
+      "title": "English – Review 1 (Units 1–3)"
+    },
+    {
+      "id": "s3-eng-4-1",
+      "file": "s3-eng-4-1.js",
+      "unit": "Unit 4",
+      "title": "English – Unit 4, Lesson 1: A Colorful Underwater City (Coral Reefs)"
+    },
+    {
+      "id": "s3-eng-4-2",
+      "file": "s3-eng-4-2.js",
+      "unit": "Unit 4",
+      "title": "English – Unit 4, Lesson 2: The Ocean's Gentle Giants (Whales)"
+    },
+    {
+      "id": "s3-eng-4-3",
+      "file": "s3-eng-4-3.js",
+      "unit": "Unit 4",
+      "title": "English – Unit 4, Lesson 3: The Underwater World (Compound Adjectives)"
+    },
+    {
+      "id": "s3-eng-4-4",
+      "file": "s3-eng-4-4.js",
+      "unit": "Unit 4",
+      "title": "English – Unit 4, Lesson 4: Into the Depth of the Ocean"
+    },
+    {
+      "id": "s3-eng-4-5",
+      "file": "s3-eng-4-5.js",
+      "unit": "Unit 4",
+      "title": "English – Unit 4, Lesson 5: Ocean Legends and Storytelling"
+    },
+    {
+      "id": "s3-eng-5-1",
+      "file": "s3-eng-5-1.js",
+      "unit": "Unit 5",
+      "title": "English – Unit 5, Lesson 1: Discover Your Future!"
+    },
+    {
+      "id": "s3-eng-5-2",
+      "file": "s3-eng-5-2.js",
+      "unit": "Unit 5",
+      "title": "English – Unit 5, Lesson 2: Skills for the Future"
+    },
+    {
+      "id": "s3-eng-5-3",
+      "file": "s3-eng-5-3.js",
+      "unit": "Unit 5",
+      "title": "English – Unit 5, Lesson 3: The Rapid Change in Technology (Causative Verbs)"
+    },
+    {
+      "id": "s3-eng-5-4",
+      "file": "s3-eng-5-4.js",
+      "unit": "Unit 5",
+      "title": "English – Unit 5, Lesson 4: The Power of Human Connection"
+    },
+    {
+      "id": "s3-eng-5-5",
+      "file": "s3-eng-5-5.js",
+      "unit": "Unit 5",
+      "title": "English – Unit 5, Lesson 5: Life in the Year 2050: My AI Assistant"
+    },
+    {
+      "id": "s3-eng-6-1",
+      "file": "s3-eng-6-1.js",
+      "unit": "Unit 6",
+      "title": "English – Unit 6, Lesson 1: An Embarrassing Moment"
+    },
+    {
+      "id": "s3-eng-6-2",
+      "file": "s3-eng-6-2.js",
+      "unit": "Unit 6",
+      "title": "English – Unit 6, Lesson 2: The Power of Socializing"
+    },
+    {
+      "id": "s3-eng-6-3",
+      "file": "s3-eng-6-3.js",
+      "unit": "Unit 6",
+      "title": "English – Unit 6, Lesson 3: A Beautiful Day with Friends (Reported Questions)"
+    },
+    {
+      "id": "s3-eng-6-4",
+      "file": "s3-eng-6-4.js",
+      "unit": "Unit 6",
+      "title": "English – Unit 6, Lesson 4: Why Hanging Out Matters"
+    },
+    {
+      "id": "s3-eng-6-5",
+      "file": "s3-eng-6-5.js",
+      "unit": "Unit 6",
+      "title": "English – Unit 6, Lesson 5: Tell the World What You Saw! (Writing a Review)"
+    },
+    {
+      "id": "s3-eng-r2",
+      "file": "s3-eng-r2.js",
+      "unit": "Review 2",
+      "title": "English – Review 2 (Units 4–6)"
+    },
+    {
+      "id": "s3-eng-7-1",
+      "file": "s3-eng-7-1.js",
+      "unit": "Unit 7",
+      "title": "English – Unit 7, Lesson 1: Airport Adventures"
+    },
+    {
+      "id": "s3-eng-7-2",
+      "file": "s3-eng-7-2.js",
+      "unit": "Unit 7",
+      "title": "English – Unit 7, Lesson 2: Airport Announcements"
+    },
+    {
+      "id": "s3-eng-7-3",
+      "file": "s3-eng-7-3.js",
+      "unit": "Unit 7",
+      "title": "English – Unit 7, Lesson 3: Paris or Berlin? (Past Perfect & Past Perfect Continuous)"
+    },
+    {
+      "id": "s3-eng-7-4",
+      "file": "s3-eng-7-4.js",
+      "unit": "Unit 7",
+      "title": "English – Unit 7, Lesson 4: A New Experience"
+    },
+    {
+      "id": "s3-eng-7-5",
+      "file": "s3-eng-7-5.js",
+      "unit": "Unit 7",
+      "title": "English – Unit 7, Lesson 5: An Expository Essay"
+    },
+    {
+      "id": "s3-eng-8-1",
+      "file": "s3-eng-8-1.js",
+      "unit": "Unit 8",
+      "title": "English – Unit 8, Lesson 1: The Crossroads of Civilizations"
+    },
+    {
+      "id": "s3-eng-8-2",
+      "file": "s3-eng-8-2.js",
+      "unit": "Unit 8",
+      "title": "English – Unit 8, Lesson 2: \"I Am Hammurabi, King of Babylon\""
+    },
+    {
+      "id": "s3-eng-8-3",
+      "file": "s3-eng-8-3.js",
+      "unit": "Unit 8",
+      "title": "English – Unit 8, Lesson 3: A Tourist Diary (Active and Passive Voice)"
+    },
+    {
+      "id": "s3-eng-8-4",
+      "file": "s3-eng-8-4.js",
+      "unit": "Unit 8",
+      "title": "English – Unit 8, Lesson 4: Ancient China: The Middle Kingdom"
+    },
+    {
+      "id": "s3-eng-8-5",
+      "file": "s3-eng-8-5.js",
+      "unit": "Unit 8",
+      "title": "English – Unit 8, Lesson 5: A Descriptive Essay"
+    },
+    {
+      "id": "s3-eng-9-1",
+      "file": "s3-eng-9-1.js",
+      "unit": "Unit 9",
+      "title": "English – Unit 9, Lesson 1: A Journey to a Black Hole"
+    },
+    {
+      "id": "s3-eng-9-2",
+      "file": "s3-eng-9-2.js",
+      "unit": "Unit 9",
+      "title": "English – Unit 9, Lesson 2: Misconception"
+    },
+    {
+      "id": "s3-eng-9-3",
+      "file": "s3-eng-9-3.js",
+      "unit": "Unit 9",
+      "title": "English – Unit 9, Lesson 3: Universe's Mysteries (Infinitive and Gerund)"
+    },
+    {
+      "id": "s3-eng-9-4",
+      "file": "s3-eng-9-4.js",
+      "unit": "Unit 9",
+      "title": "English – Unit 9, Lesson 4: The Mystery of Black Holes"
+    },
+    {
+      "id": "s3-eng-9-5",
+      "file": "s3-eng-9-5.js",
+      "unit": "Unit 9",
+      "title": "English – Unit 9, Lesson 5: A Mystery Story"
+    },
+    {
+      "id": "s3-eng-r3",
+      "file": "s3-eng-r3.js",
+      "unit": "Review 3",
+      "title": "English – Review 3"
+    },
+    {
+      "id": "s3-eng-10-1",
+      "file": "s3-eng-10-1.js",
+      "unit": "Unit 10",
+      "title": "English – Unit 10, Lesson 1: Expressions of Kindness Around the World"
+    },
+    {
+      "id": "s3-eng-10-2",
+      "file": "s3-eng-10-2.js",
+      "unit": "Unit 10",
+      "title": "English – Unit 10, Lesson 2: Hospitality Stories"
+    },
+    {
+      "id": "s3-eng-10-3",
+      "file": "s3-eng-10-3.js",
+      "unit": "Unit 10",
+      "title": "English – Unit 10, Lesson 3: A Kind Stranger (Relative Pronouns)"
+    },
+    {
+      "id": "s3-eng-10-4",
+      "file": "s3-eng-10-4.js",
+      "unit": "Unit 10",
+      "title": "English – Unit 10, Lesson 4: Welcoming Strangers"
+    },
+    {
+      "id": "s3-eng-10-5",
+      "file": "s3-eng-10-5.js",
+      "unit": "Unit 10",
+      "title": "English – Unit 10, Lesson 5: A Diary"
+    },
+    {
+      "id": "s3-eng-11-1",
+      "file": "s3-eng-11-1.js",
+      "unit": "Unit 11",
+      "title": "English – Unit 11, Lesson 1: The Many Kinds of Literature"
+    },
+    {
+      "id": "s3-eng-11-2",
+      "file": "s3-eng-11-2.js",
+      "unit": "Unit 11",
+      "title": "English – Unit 11, Lesson 2: Voices in Literature"
+    },
+    {
+      "id": "s3-eng-11-3",
+      "file": "s3-eng-11-3.js",
+      "unit": "Unit 11",
+      "title": "English – Unit 11, Lesson 3: Comparing Works (Comparatives and Superlatives)"
+    },
+    {
+      "id": "s3-eng-11-4",
+      "file": "s3-eng-11-4.js",
+      "unit": "Unit 11",
+      "title": "English – Unit 11, Lesson 4: The Joy of Poetry"
+    },
+    {
+      "id": "s3-eng-11-5",
+      "file": "s3-eng-11-5.js",
+      "unit": "Unit 11",
+      "title": "English – Unit 11, Lesson 5: My First Poem"
+    },
+    {
+      "id": "s3-eng-12-1",
+      "file": "s3-eng-12-1.js",
+      "unit": "Unit 12",
+      "title": "English – Unit 12, Lesson 1: How Should Secondary Students Choose Their Universities?"
+    },
+    {
+      "id": "s3-eng-12-2",
+      "file": "s3-eng-12-2.js",
+      "unit": "Unit 12",
+      "title": "English – Unit 12, Lesson 2: Apprenticeships"
+    },
+    {
+      "id": "s3-eng-12-3",
+      "file": "s3-eng-12-3.js",
+      "unit": "Unit 12",
+      "title": "English – Unit 12, Lesson 3: University Life vs. School Life (Question Tags)"
+    },
+    {
+      "id": "s3-eng-12-4",
+      "file": "s3-eng-12-4.js",
+      "unit": "Unit 12",
+      "title": "English – Unit 12, Lesson 4: Real Paths, Real Passions"
+    },
+    {
+      "id": "s3-eng-12-5",
+      "file": "s3-eng-12-5.js",
+      "unit": "Unit 12",
+      "title": "English – Unit 12, Lesson 5: Writing a Biography"
+    },
+    {
+      "id": "s3-eng-r4",
+      "file": "s3-eng-r4.js",
+      "unit": "Review 4",
+      "title": "English – Review 4"
+    },
+    {
+      "id": "s3-eng-story-1",
+      "file": "s3-eng-story-1.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 1: The Arrival at Marseilles"
+    },
+    {
+      "id": "s3-eng-story-2",
+      "file": "s3-eng-story-2.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 2: A Treacherous Plot"
+    },
+    {
+      "id": "s3-eng-story-3",
+      "file": "s3-eng-story-3.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 3: Betrayal and Arrest"
+    },
+    {
+      "id": "s3-eng-story-4",
+      "file": "s3-eng-story-4.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 4: The Prison of Château d'If"
+    },
+    {
+      "id": "s3-eng-story-5",
+      "file": "s3-eng-story-5.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 5: A Ray of Hope"
+    },
+    {
+      "id": "s3-eng-story-6",
+      "file": "s3-eng-story-6.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 6: The Secret of the Treasure"
+    },
+    {
+      "id": "s3-eng-story-7",
+      "file": "s3-eng-story-7.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 7: Escape to Freedom"
+    },
+    {
+      "id": "s3-eng-story-8",
+      "file": "s3-eng-story-8.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 8: The Island of Monte Cristo"
+    },
+    {
+      "id": "s3-eng-story-9",
+      "file": "s3-eng-story-9.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 9: A New Identity"
+    },
+    {
+      "id": "s3-eng-story-10",
+      "file": "s3-eng-story-10.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 10: Justice and Revenge"
+    },
+    {
+      "id": "s3-eng-story-11",
+      "file": "s3-eng-story-11.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English: The Count of Monte Cristo, Chapter 11: The Fall of the Guilty"
+    },
+    {
+      "id": "s3-eng-story-12",
+      "file": "s3-eng-story-12.js",
+      "unit": "The Count of Monte Cristo",
+      "title": "English – The Count of Monte Cristo, Chapter 12: A New Dawn"
+    }
+  ];
+  LESSONS["s3/english"] = rows;
+  const s3 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s3");
+  if (!s3) return;
+  let sub = s3.subjects.find(x => x.id === "english");
+  if (!sub) { sub = { id: "english", name: "اللغة الإنجليزية", icon: "🔤", lessons: [] }; s3.subjects.push(sub); }
+  sub.name = "اللغة الإنجليزية"; sub.icon = "🔤";
+  sub.lessons = rows;
+  sub.note = "الوحدات من الأولى إلى الثانية عشرة بخمسة دروس لكل وحدة، وأربع مراجعات، ثم رواية The Count of Monte Cristo في اثني عشر فصلًا.";
 })();

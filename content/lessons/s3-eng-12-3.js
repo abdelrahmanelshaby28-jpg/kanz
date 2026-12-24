@@ -1,0 +1,152 @@
+registerLesson({
+  id: "s3-eng-12-3",
+  title: "English – Unit 12, Lesson 3: University Life vs. School Life (Question Tags)",
+  intro: "Unit 12 — Lesson 3 (pp.239–240). الفرق بين المدرسة والجامعة: في الجامعة <b>تُدير وقتك بنفسك</b>، والمحاضرات قد تضمّ مئات الطلاب، والأستاذ لا يعرف كل الأسماء، لكن <b>الحياة الاجتماعية أنوَع</b> (أندية وجمعيات). وقواعد الدرس: <b>question tags</b> للتحقّق من معلومة أو طلب الموافقة: جملة مثبتة ← tag منفي، وجملة منفية ← tag مثبت، بنفس الفعل المساعد.",
+  sections: [
+    { icon: "🏫", h: "School vs university", html: `
+      <p><b>School:</b> فصول أصغر، المعلّم يعرف الأسماء، والدراسة موجّهة، والتحضير للامتحانات.<br>
+      <b>University:</b> مسؤولية شخصية عن الوقت، محاضرات كبيرة، أساتذة لا يعرفون الجميع، وأندية وجمعيات وفرص للصداقات، وتحضير <b>للمهنة والحياة</b>.</p>
+      <p class="pg">📄 صفحة ٢٣٩</p>
+    ` },
+    { icon: "❓", h: "Question tags", html: `
+      <p>مثبت ← منفي: <i>You are a student, <b>aren't you?</b></i> · منفي ← مثبت: <i>She isn't here, <b>is she?</b></i><br>
+      نستخدم <b>نفس الفعل المساعد</b>؛ وإن لم يوجد نستخدم <b>do/does/did</b>: <i>He went to Cairo, <b>didn't he?</b></i><br>
+      حالات خاصة: <b>I am → aren't I?</b> · <b>Let's → shall we?</b> · <b>everyone → don't they?</b> · <b>الأمر → will you / won't you?</b></p>
+      <p class="pg">📄 صفحة ٢٤٠</p>
+    ` }
+  ],
+  terms: [
+    { t: "question tag", d: "سؤال ذيلي في نهاية الجملة." },
+    { t: "auxiliary verb", d: "فعل مساعد." },
+    { t: "lecture", d: "محاضرة." },
+    { t: "professor", d: "أستاذ جامعي." },
+    { t: "society", d: "جمعية/اتحاد طلابي." },
+    { t: "independent", d: "مستقل." },
+    { t: "rewarding", d: "مُجزٍ." },
+    { t: "manage time", d: "ينظّم وقته." },
+    { t: "diverse", d: "متنوّع." },
+    { t: "agreement", d: "موافقة." }
+  ],
+  levels: [
+    { name: "Listening (1)", questions: [
+      { q: "One difference in studying between school and university is that at university ...", o: ["students manage their own study time", "teachers check homework daily", "classes are smaller", "there are no exams"], e: "إدارة الوقت." },
+      { q: "Professors don't always know students' names because ...", o: ["lectures can have hundreds of students", "they are unfriendly", "students change names", "names are secret"], e: "المحاضرات كبيرة." },
+      { q: "Which opportunity outside the classroom does university life offer?", o: ["clubs and societies", "free holidays", "daily homework", "school uniforms"], e: "أندية وجمعيات." },
+      { q: "School mainly prepares students for ...", o: ["exams and further study", "jobs immediately", "travel only", "sport only"], e: "الامتحانات والدراسة." },
+      { q: "University mainly prepares students for ...", o: ["a career and independent life", "school exams", "childhood", "sport competitions"], e: "المهنة والحياة." },
+      { q: "At school, students are usually ...", o: ["guided by teachers", "completely independent", "never assessed", "always in large lecture halls"], e: "بإرشاد المعلّم." },
+      { q: "University social life is usually ...", o: ["more diverse", "less diverse", "the same", "non-existent"], e: "أنوَع." },
+      { q: "Which word describes the change from school to university?", o: ["rewarding", "impossible", "useless", "boring"], e: "مُجزٍ." },
+      { q: "A university lecture may include ...", o: ["hundreds of students", "five students", "only one student", "no teacher"], e: "مئات الطلاب." },
+      { q: "Which skill matters most at university?", o: ["managing your own time", "copying notes", "waiting for instructions", "memorising only"], e: "إدارة الوقت." }
+    ] },
+    { name: "Listening: true or false (2)", questions: [
+      { q: "At school, students manage their own study time.", t: false, e: "خطأ: في الجامعة." },
+      { q: "University lectures can have hundreds of students.", t: true, e: "صحيح." },
+      { q: "Social life at school is more diverse than at university.", t: false, e: "خطأ: الجامعة أنوَع." },
+      { q: "Joining clubs and societies can help students make friends.", t: true, e: "صحيح." },
+      { q: "The text says university life is easy from the beginning.", t: false, e: "خطأ: يحتاج تكيّفًا." },
+      { q: "University students are expected to be independent.", t: true, e: "صحيح." },
+      { q: "Professors at university usually know every student's name.", t: false, e: "خطأ: لا." },
+      { q: "University prepares students for a career.", t: true, e: "صحيح." },
+      { q: "School classes are usually smaller than university lectures.", t: true, e: "صحيح." },
+      { q: "Clubs are part of university life outside the classroom.", t: true, e: "صحيح." }
+    ] },
+    { name: "Tag questions: rules", questions: [
+      { q: "A positive sentence takes ...", o: ["a negative tag", "a positive tag", "no tag", "two tags"], e: "tag منفي." },
+      { q: "A negative sentence takes ...", o: ["a positive tag", "a negative tag", "no tag", "two tags"], e: "tag مثبت." },
+      { q: "The tag uses ...", o: ["the same auxiliary verb as the sentence", "always «do»", "always «is»", "a new verb"], e: "نفس الفعل المساعد." },
+      { q: "If the sentence has no auxiliary, the tag uses ...", o: ["do / does / did", "is / are / was", "have / has", "will / would"], e: "do/does/did." },
+      { q: "With «I am», the tag is ...", o: ["aren't I?", "amn't I?", "isn't I?", "don't I?"], e: "aren't I." },
+      { q: "With «Let's», the tag is ...", o: ["shall we?", "will we?", "do we?", "aren't we?"], e: "shall we." },
+      { q: "With «everyone», the tag pronoun is ...", o: ["they", "he", "it", "everyone"], e: "they." },
+      { q: "With an imperative, the tag is ...", o: ["will you / won't you", "do you", "shall we", "aren't you"], e: "will you." },
+      { q: "Question tags are used to ...", o: ["check information or ask for agreement", "give orders", "tell a story", "make a list"], e: "التحقّق والموافقة." },
+      { q: "Question tags make a sentence sound ...", o: ["more interactive and friendly", "more formal and cold", "longer only", "like a command"], e: "أكثر تفاعلًا." }
+    ] },
+    { name: "Complete the tag (3)", questions: [
+      { q: "Students at university need to be independent, ... ?", o: ["don't they", "do they", "aren't they", "needn't they"], e: "don't they." },
+      { q: "Professors don't always know students' names, ... ?", o: ["do they", "don't they", "are they", "isn't it"], e: "do they." },
+      { q: "University life can be exciting, ... ?", o: ["can't it", "can it", "isn't it", "doesn't it"], e: "can't it." },
+      { q: "At school, classes are smaller, ... ?", o: ["aren't they", "are they", "don't they", "isn't it"], e: "aren't they." },
+      { q: "The change from school to university is rewarding, ... ?", o: ["isn't it", "is it", "doesn't it", "aren't they"], e: "isn't it." },
+      { q: "You'll join a club this term, ... ?", o: ["won't you", "will you", "don't you", "aren't you"], e: "won't you." },
+      { q: "She hasn't decided her major yet, ... ?", o: ["has she", "hasn't she", "did she", "is she"], e: "has she." },
+      { q: "They were nervous on the first day, ... ?", o: ["weren't they", "were they", "didn't they", "aren't they"], e: "weren't they." },
+      { q: "Let's meet in the library, ... ?", o: ["shall we", "will we", "don't we", "aren't we"], e: "shall we." },
+      { q: "Everyone enjoyed the orientation week, ... ?", o: ["didn't they", "didn't he", "did it", "didn't everyone"], e: "didn't they." }
+    ] },
+    { name: "Choose the correct tag (4)", questions: [
+      { q: "She's a doctor, ... ?", o: ["isn't she", "is she", "doesn't she", "wasn't she"], e: "isn't she." },
+      { q: "You don't like coffee, ... ?", o: ["do you", "don't you", "aren't you", "did you"], e: "do you." },
+      { q: "They will come to the party, ... ?", o: ["won't they", "will they", "don't they", "didn't they"], e: "won't they." },
+      { q: "He went to Luxor last summer, ... ?", o: ["didn't he", "doesn't he", "isn't he", "won't he"], e: "didn't he." },
+      { q: "I'm your best friend, ... ?", o: ["aren't I", "didn't I", "don't I", "isn't I"], e: "aren't I." },
+      { q: "You can speak French, ... ?", o: ["can't you", "can you", "don't you", "aren't you"], e: "can't you." },
+      { q: "They aren't coming today, ... ?", o: ["are they", "aren't they", "do they", "will they"], e: "are they." },
+      { q: "She has finished her essay, ... ?", o: ["hasn't she", "has she", "doesn't she", "didn't she"], e: "hasn't she." },
+      { q: "We should study harder, ... ?", o: ["shouldn't we", "should we", "don't we", "aren't we"], e: "shouldn't we." },
+      { q: "Open the window, ... ?", o: ["will you", "do you", "shall we", "aren't you"], e: "will you." }
+    ] },
+    { name: "Find and correct the mistake (5)", questions: [
+      { q: "Correct: «Let's play together, don't we?»", o: ["Let's play together, shall we?", "Let's play together, don't we play?", "Let's play together, will we?", "Let's play together, do we?"], e: "shall we." },
+      { q: "Correct: «They don't play football, do we?»", o: ["They don't play football, do they?", "They don't play football, don't they?", "They don't play football, do we play?", "They don't play football, are they?"], e: "do they." },
+      { q: "Correct: «You are coming to the party, don't you?»", o: ["You are coming to the party, aren't you?", "You are coming to the party, don't you come?", "You are coming to the party, are you?", "You are coming to the party, didn't you?"], e: "aren't you." },
+      { q: "Correct: «He can swim well, can he?»", o: ["He can swim well, can't he?", "He can swim well, can he swim?", "He can swim well, doesn't he?", "He can swim well, isn't he?"], e: "can't he." },
+      { q: "Correct: «She is a student, doesn't she?»", o: ["She is a student, isn't she?", "She is a student, does she?", "She is a student, wasn't she?", "She is a student, isn't it?"], e: "isn't she." },
+      { q: "Correct: «They went home, don't they?»", o: ["They went home, didn't they?", "They went home, don't they go?", "They went home, did they?", "They went home, weren't they?"], e: "didn't they." },
+      { q: "Correct: «I am late, isn't I?»", o: ["I am late, aren't I?", "I am late, am I?", "I am late, don't I?", "I am late, isn't it?"], e: "aren't I." },
+      { q: "Correct: «You don't know him, don't you?»", o: ["You don't know him, do you?", "You don't know him, know you?", "You don't know him, aren't you?", "You don't know him, didn't you?"], e: "do you." },
+      { q: "Correct: «He has a car, hasn't he got?»", o: ["He has a car, hasn't he?", "He has a car, has he?", "He has a car, doesn't he has?", "He has a car, isn't he?"], e: "hasn't he." },
+      { q: "Correct: «Nobody came, did they not?»", o: ["Nobody came, did they?", "Nobody came, didn't they?", "Nobody came, did he?", "Nobody came, do they?"], e: "did they." }
+    ] },
+    { name: "School and university compared", questions: [
+      { q: "At school, teachers usually ...", o: ["check your work regularly", "never check anything", "give no feedback", "let you choose everything"], e: "متابعة منتظمة." },
+      { q: "At university, students must ...", o: ["plan their own study schedule", "wait for daily instructions", "wear uniforms", "ask permission to read"], e: "التخطيط الذاتي." },
+      { q: "Which sentence compares school and university correctly?", o: ["University classes are larger than school classes.", "University classes are larger that school classes.", "University classes are the largest than school classes.", "University classes are more large as school classes."], e: "larger than." },
+      { q: "Which sentence uses «whereas» correctly?", o: ["At school teachers guide you, whereas at university you guide yourself.", "At school teachers guide you, whereas at university you guide yourself too.", "At school teachers guide you, whereas because at university.", "At school teachers guide you whereas; at university."], e: "whereas." },
+      { q: "Which is a social opportunity at university?", o: ["joining a debating society", "doing homework alone", "sitting an exam", "copying notes"], e: "جمعية طلابية." },
+      { q: "Which is an academic difference?", o: ["lectures with hundreds of students", "clubs and societies", "living in a dorm", "eating in a cafeteria"], e: "فرق أكاديمي." },
+      { q: "Which sentence uses a tag correctly about school life?", o: ["School classes are smaller, aren't they?", "School classes are smaller, don't they?", "School classes are smaller, are they?", "School classes are smaller, isn't it?"], e: "aren't they." },
+      { q: "Which sentence uses a tag correctly about university life?", o: ["You'll have to manage your time, won't you?", "You'll have to manage your time, will you?", "You'll have to manage your time, don't you?", "You'll have to manage your time, haven't you?"], e: "won't you." },
+      { q: "What is the biggest change for new university students?", o: ["they must be responsible for their own learning", "they must wear a uniform", "they must go to bed early", "they must ask to speak"], e: "المسؤولية." },
+      { q: "Which sentence gives advice for the first term?", o: ["Join a club and plan your week carefully.", "Never ask questions.", "Skip all lectures.", "Study only before exams."], e: "نصيحة." }
+    ] },
+    { name: "Campus vocabulary", questions: [
+      { q: "A «lecture» is ...", o: ["a formal talk given to students", "a written exam", "a club meeting", "a sports match"], e: "محاضرة." },
+      { q: "A «campus» is ...", o: ["the grounds of a university", "a kind of exam", "a student's book", "a degree"], e: "حرم جامعي." },
+      { q: "A «society» at university is ...", o: ["a club with a shared interest", "a country", "a subject", "a building"], e: "جمعية." },
+      { q: "A «dormitory» is ...", o: ["a student residence", "a lecture hall", "a library", "a laboratory"], e: "سكن طلابي." },
+      { q: "A «tutor» is ...", o: ["a teacher who guides small groups", "a student leader", "a security guard", "a librarian only"], e: "معلّم مجموعات صغيرة." },
+      { q: "A «semester» is ...", o: ["half of an academic year", "a single class", "a holiday", "a degree"], e: "فصل دراسي." },
+      { q: "A «scholarship» is ...", o: ["money given to support study", "a library card", "a kind of exam", "a club"], e: "منحة." },
+      { q: "A «degree» is ...", o: ["a qualification from a university", "a class timetable", "a club membership", "a lecture"], e: "شهادة جامعية." },
+      { q: "A «cafeteria» is ...", o: ["a place to eat on campus", "a lecture hall", "a laboratory", "a library"], e: "كافتيريا." },
+      { q: "A «timetable» is ...", o: ["a schedule of classes", "a list of books", "a map", "a bill"], e: "جدول دراسي." }
+    ] },
+    { name: "More tag practice", questions: [
+      { q: "«It's cold today, ... ?»", o: ["isn't it", "is it", "doesn't it", "wasn't it"], e: "isn't it." },
+      { q: "«They didn't arrive, ... ?»", o: ["did they", "didn't they", "do they", "were they"], e: "did they." },
+      { q: "«You've seen this film, ... ?»", o: ["haven't you", "have you", "didn't you", "don't you"], e: "haven't you." },
+      { q: "«She won't be late, ... ?»", o: ["will she", "won't she", "is she", "does she"], e: "will she." },
+      { q: "«We must hurry, ... ?»", o: ["mustn't we", "must we", "don't we", "aren't we"], e: "mustn't we." },
+      { q: "«He hardly ever studies, ... ?»", o: ["does he", "doesn't he", "is he", "did he"], e: "does he (hardly = منفي)." },
+      { q: "«Let's not argue, ... ?»", o: ["shall we", "will we", "do we", "won't we"], e: "shall we." },
+      { q: "«Nobody told you, ... ?»", o: ["did they", "didn't they", "did he", "do they"], e: "did they." },
+      { q: "«You'd like some tea, ... ?»", o: ["wouldn't you", "would you", "don't you", "didn't you"], e: "wouldn't you." },
+      { q: "«She's been working hard, ... ?»", o: ["hasn't she", "has she", "isn't she", "doesn't she"], e: "hasn't she." }
+    ] },
+    { name: "Revision", questions: [
+      { q: "In the revision: who manages study time at university?", o: ["the students themselves", "the teachers", "the parents", "the government"], e: "الطلاب." },
+      { q: "In the revision: why don't professors know all names?", o: ["lectures can have hundreds of students", "they dislike students", "names change", "names are hidden"], e: "الأعداد الكبيرة." },
+      { q: "In the revision: a positive sentence takes ...", o: ["a negative tag", "a positive tag", "no tag", "two tags"], e: "tag منفي." },
+      { q: "In the revision: «I'm late, ... ?»", o: ["aren't I", "isn't I", "don't I", "amn't I"], e: "aren't I." },
+      { q: "In the revision: «Let's start, ... ?»", o: ["shall we", "will we", "do we", "aren't we"], e: "shall we." },
+      { q: "In the revision: «Everyone knows, ... ?»", o: ["don't they", "doesn't he", "don't it", "doesn't everyone"], e: "don't they." },
+      { q: "In the revision: «Close the door, ... ?»", o: ["will you", "do you", "shall we", "aren't you"], e: "will you." },
+      { q: "In the revision: what does university prepare students for?", o: ["a career and independent life", "school exams", "childhood", "nothing"], e: "المهنة والحياة." },
+      { q: "In the revision: what can clubs and societies do?", o: ["help students make friends", "replace lectures", "give degrees", "mark exams"], e: "تكوين صداقات." },
+      { q: "In the revision: Lesson 3 is called ...", o: ["University Life vs. School Life", "Apprenticeships", "Campus Life", "Study Habits"], e: "عنوان الدرس." }
+    ] }
+  ]
+});

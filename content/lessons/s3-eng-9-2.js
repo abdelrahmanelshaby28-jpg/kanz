@@ -1,0 +1,150 @@
+registerLesson({
+  id: "s3-eng-9-2",
+  title: "English – Unit 9, Lesson 2: Misconception",
+  intro: "Unit 9 — Lesson 2 (pp.194–195). هل يعرف العلماء كل شيء عن الثقوب السوداء؟ لا. الدرس يفرّق بين <b>الخرافة والحقيقة</b>: الثقوب السوداء لا تبتلع كل شيء في الفضاء، بل تسحب ما يقترب منها فقط، وقد تساعد في <b>تماسك المجرّات</b>. ولا نراها مباشرة لأنها <b>غير مرئية</b>، وحدّها هو <b>event horizon</b>. مع لغة المناقشة: <i>That's a myth!</i> و<i>Exactly!</i>",
+  sections: [
+    { icon: "🚫", h: "Myth or fact?", html: `
+      <p>الخرافة الشائعة: «الثقوب السوداء تبتلع كل شيء في الفضاء». الحقيقة: إنها تسحب فقط ما يقترب منها كثيرًا. ولو صارت الشمس ثقبًا أسود، لبقيت الأرض في <b>مدارها</b>.</p>
+      <p>ولا يستطيع العلماء رؤية الثقوب السوداء <b>مباشرة</b> بالتلسكوبات لأنها <b>غير مرئية</b> — فالضوء لا يفلت منها. لكنها مهمة: قد تساعد في <b>إبقاء المجرّات متماسكة</b>.</p>
+      <p class="pg">📄 صفحة ١٩٤–١٩٥</p>
+    ` },
+    { icon: "🗣️", h: "Talking about myths", html: `
+      <p>في الحوار: «سمعت أن الثقوب السوداء تبتلع كل شيء. هل هذا صحيح؟» — «هذه <b>خرافة</b>! إنها تسحب ما يقترب منها فقط. مثلاً لو صارت الشمس ثقبًا أسود لبقيت الأرض في مدارها». — «آه، فهمت. إذًا هي مثل المكنسة الكهربائية؟» — «<b>بالضبط</b>!»</p>
+      <p class="pg">📄 صفحة ١٩٥</p>
+    ` }
+  ],
+  terms: [
+    { t: "invisible", d: "غير مرئي." },
+    { t: "trapdoor", d: "باب خفيّ/فتحة أرضية." },
+    { t: "horizon", d: "الأفق/الحدّ الظاهر." },
+    { t: "misconception", d: "فهم خاطئ/اعتقاد خاطئ." },
+    { t: "myth", d: "خرافة." },
+    { t: "orbit", d: "مدار." },
+    { t: "galaxy", d: "مجرّة." },
+    { t: "telescope", d: "تلسكوب." },
+    { t: "evidence", d: "دليل." },
+    { t: "broadcast", d: "بثّ/برنامج إذاعي." }
+  ],
+  levels: [
+    { name: "Listening: comprehension", questions: [
+      { q: "Do scientists know everything about black holes?", o: ["no, they still find them mysterious", "yes, they know everything", "yes, they have visited them", "no, they do not study them"], e: "لا، ما زالت غامضة." },
+      { q: "Why do scientists find black holes mysterious?", o: ["they cannot see them directly and much is unknown", "they are very small", "they are close to earth", "they are made of water"], e: "لا يرونها مباشرة." },
+      { q: "What might black holes hide, according to the scientist?", o: ["secrets about how the universe works", "gold and jewels", "other planets' people", "nothing at all"], e: "أسرار عن الكون." },
+      { q: "What is the main idea of the broadcast?", o: ["black holes are both mysterious and important", "black holes are dangerous monsters", "scientists know everything about black holes", "black holes are easy to study"], e: "غامضة ومهمة معًا." },
+      { q: "What is the event horizon described as?", o: ["the edge of a black hole", "a place where stars are born", "a telescope used in space", "a galaxy"], e: "حدّ الثقب الأسود." },
+      { q: "Why are black holes important, according to the broadcast?", o: ["they keep galaxies together", "they destroy all light", "they create new planets", "they replace stars"], e: "تُبقي المجرّات متماسكة." },
+      { q: "Can light escape from a black hole?", o: ["no", "yes, always", "only at night", "only in space"], e: "لا." },
+      { q: "Can scientists see black holes directly with telescopes?", o: ["no", "yes, easily", "yes, with small telescopes", "only in winter"], e: "لا." },
+      { q: "What does the lesson warn against?", o: ["believing myths without evidence", "studying space", "asking questions", "reading science books"], e: "تصديق الخرافات بلا دليل." },
+      { q: "What kind of text is the lesson based on?", o: ["a broadcast about black holes", "a poem", "a shopping list", "a legal code"], e: "بثّ إذاعي." }
+    ] },
+    { name: "Vocabulary: match the meanings (a)", questions: [
+      { q: "What does «invisible» mean?", o: ["something that cannot be seen", "something very bright", "something very large", "something very close"], e: "غير مرئي." },
+      { q: "What is a «trapdoor»?", o: ["a secret or hidden door", "a large window", "a kind of telescope", "a space station"], e: "باب خفيّ." },
+      { q: "What does «horizon» mean?", o: ["the line where the earth or the sky seem to meet", "a kind of star", "a measurement of time", "a hidden room"], e: "الأفق/الحدّ." },
+      { q: "What is a «misconception»?", o: ["a wrong idea people believe", "a scientific fact", "a kind of question", "a new invention"], e: "فهم خاطئ." },
+      { q: "What is a «myth»?", o: ["a false belief or story", "a proven fact", "a type of telescope", "a space mission"], e: "خرافة." },
+      { q: "What is an «orbit»?", o: ["the path an object follows around another", "a kind of star", "a hole in space", "a measuring tool"], e: "مدار." },
+      { q: "What is a «telescope» used for?", o: ["observing distant objects in space", "measuring weight", "writing records", "sending signals only"], e: "رصد الأجسام البعيدة." },
+      { q: "What is «evidence»?", o: ["facts that support a claim", "a personal opinion", "a rumour", "a guess"], e: "دليل." },
+      { q: "What is a «broadcast»?", o: ["a radio or television programme", "a written law", "a kind of telescope", "a space mission"], e: "بثّ/برنامج." },
+      { q: "What does «gravity» do to nearby objects?", o: ["it pulls them towards the black hole", "it pushes them away", "it turns them into light", "it makes them invisible"], e: "تجذبها." }
+    ] },
+    { name: "True or false? (b)", questions: [
+      { q: "Light can escape from black holes.", t: false, e: "خطأ: لا يفلت." },
+      { q: "Black holes may help galaxies stay together.", t: true, e: "صحيح." },
+      { q: "Scientists can see black holes directly with telescopes.", t: false, e: "خطأ: لا يرونها مباشرة." },
+      { q: "The event horizon is the edge of a black hole.", t: true, e: "صحيح." },
+      { q: "Black holes swallow everything in space.", t: false, e: "خطأ: تسحب ما يقترب فقط." },
+      { q: "If the Sun became a black hole, Earth would leave its orbit at once.", t: false, e: "خطأ: تبقى في مدارها." },
+      { q: "Scientists still do not know everything about black holes.", t: true, e: "صحيح." },
+      { q: "Black holes can be seen only with very small telescopes.", t: false, e: "خطأ." },
+      { q: "Science needs evidence, not guesses.", t: true, e: "صحيح." },
+      { q: "Black holes are completely unimportant for galaxies.", t: false, e: "خطأ: مهمة لتماسكها." }
+    ] },
+    { name: "Choose the correct answer (c)", questions: [
+      { q: "What is the broadcast mainly about?", o: ["black holes are both mysterious and important", "black holes are dangerous monsters", "scientists know everything about them", "they are easy to study"], e: "غامضة ومهمة." },
+      { q: "The event horizon is described as ...", o: ["the edge of a black hole", "a place where stars are born", "a telescope in space", "a galaxy"], e: "حدّ الثقب الأسود." },
+      { q: "Why are black holes important?", o: ["they keep galaxies together", "they destroy all light", "they create new planets", "they replace stars"], e: "تماسك المجرّات." },
+      { q: "What happens to objects that get very close to a black hole?", o: ["they are pulled in", "they become stars", "they turn into light", "they stop moving"], e: "تُسحب." },
+      { q: "What does «That's a myth!» mean?", o: ["that belief is false", "that belief is true", "that belief is new", "that belief is scientific"], e: "اعتقاد خاطئ." },
+      { q: "Which is a fact, not a myth?", o: ["Light cannot escape a black hole.", "Black holes will eat the whole galaxy.", "We can photograph black holes with any camera.", "Black holes are doorways to other cities."], e: "حقيقة علمية." },
+      { q: "Why can we not see a black hole directly?", o: ["no light escapes it", "it is too bright", "it is behind the sun", "it is too small"], e: "لا يفلت منه الضوء." },
+      { q: "What does a scientist need before accepting a theory?", o: ["evidence", "a rumour", "a film", "an opinion"], e: "دليل." },
+      { q: "What did the scientist say black holes might hide?", o: ["secrets about the universe", "treasure", "other civilisations", "nothing"], e: "أسرار الكون." },
+      { q: "Which statement would a scientist accept?", o: ["Black holes pull in objects that come very close.", "Black holes are vacuum cleaners for the galaxy.", "Black holes can be seen with the naked eye.", "Black holes are made of dark water."], e: "عبارة علمية." }
+    ] },
+    { name: "Myths and facts", questions: [
+      { q: "Myth: «Black holes can swallow the whole galaxy.» Fact: ...", o: ["they only pull in objects that come very close", "they can swallow galaxies quickly", "they have no gravity", "they are made of dust"], e: "تسحب ما يقترب فقط." },
+      { q: "Myth: «We can see black holes directly with telescopes.» Fact: ...", o: ["they are invisible; we detect their effects", "they shine brightly", "they can be photographed easily", "they are very close"], e: "غير مرئية ونرصد آثارها." },
+      { q: "Myth: «Black holes are dark, so they give off no energy.» Fact: ...", o: ["the material around them can give off energy", "they give off no energy at all", "they are made of light", "they cool the universe"], e: "المادة حولها تُصدر طاقة." },
+      { q: "Myth: «If a star turns into a black hole it pulls harder.» Fact: ...", o: ["the gravity at the same distance stays the same", "it pulls much harder everywhere", "it stops pulling", "it becomes a planet"], e: "الجاذبية على المسافة نفسها لا تتغيّر." },
+      { q: "Why do myths spread easily?", o: ["they are simple and dramatic", "they are always scientific", "they are proved by evidence", "they are written by scientists"], e: "بسيطة ومثيرة." },
+      { q: "How can you check whether something is a myth?", o: ["look for evidence from reliable science sources", "ask a friend", "watch a film", "believe what sounds exciting"], e: "ابحث عن دليل علمي." },
+      { q: "Which word signals a myth in the dialogue?", o: ["«I heard...»", "«For example...»", "«Exactly!»", "«That's right.»"], e: "«سمعت أن…»." },
+      { q: "Which phrase corrects a wrong belief politely?", o: ["Actually, that's a myth. They only pull in things that get close.", "You are completely wrong.", "That is stupid.", "Nobody believes that."], e: "تصحيح مهذّب." },
+      { q: "What does the black hole myth about «vacuum cleaners» miss?", o: ["black holes only affect objects very close to them", "black holes do not exist", "black holes clean space", "black holes are small"], e: "تأثيرها محدود بالمسافة." },
+      { q: "Why is it important to separate myth from fact?", o: ["wrong beliefs lead to wrong conclusions", "myths are always harmful", "facts are boring", "scientists dislike stories"], e: "الاعتقاد الخاطئ يؤدي إلى نتيجة خاطئة." }
+    ] },
+    { name: "Discussion language", questions: [
+      { q: "Which phrase asks for confirmation?", o: ["Is that true?", "That is a fact.", "Exactly!", "I see."], e: "طلب تأكيد." },
+      { q: "Which phrase corrects a misunderstanding?", o: ["That's a myth!", "That's wonderful!", "That's my idea.", "That's enough."], e: "تصحيح." },
+      { q: "Which phrase shows you understood?", o: ["Oh, I see.", "I refuse.", "Say it again.", "Not at all."], e: "فهمت." },
+      { q: "Which phrase shows strong agreement?", o: ["Exactly!", "Maybe not.", "I doubt it.", "I disagree."], e: "موافقة قوية." },
+      { q: "Which phrase introduces an example?", o: ["For example, if the Sun became a black hole...", "In conclusion...", "However...", "Finally..."], e: "تقديم مثال." },
+      { q: "Which question invites a partner's opinion?", o: ["Do you think black holes are frightening or fascinating?", "Black holes are frightening.", "I know everything.", "Let's stop."], e: "سؤال مفتوح." },
+      { q: "Which phrase disagrees politely?", o: ["I'm not sure about that. The evidence suggests otherwise.", "You are wrong.", "That is nonsense.", "I won't listen."], e: "اعتراض مهذّب." },
+      { q: "Which phrase asks someone to explain more?", o: ["What do you mean by that?", "That's all.", "Goodbye.", "I don't care."], e: "طلب توضيح." },
+      { q: "Which reply keeps a discussion going?", o: ["That's interesting. Why do you think so?", "I don't want to talk.", "Whatever.", "End of discussion."], e: "استمرار النقاش." },
+      { q: "Why is evidence important in a discussion?", o: ["it makes the argument convincing", "it makes it longer", "it ends the discussion", "it hides the topic"], e: "تجعل الحجة مقنعة." }
+    ] },
+    { name: "Space vocabulary in context", questions: [
+      { q: "What does «the edge of a black hole» refer to?", o: ["the event horizon", "the orbit", "the galaxy", "the telescope"], e: "event horizon." },
+      { q: "What does «stay in orbit» mean?", o: ["keep moving around a larger object", "fall into the object", "fly away forever", "stop moving"], e: "البقاء في المدار." },
+      { q: "What does «detect» mean in science?", o: ["discover or notice something indirectly", "see clearly", "touch directly", "invent"], e: "يكتشف/يرصد." },
+      { q: "What does «directly» mean?", o: ["without anything in between", "after a long time", "by accident", "from far away only"], e: "مباشرة." },
+      { q: "What does «mysterious» mean?", o: ["difficult to understand or explain", "very simple", "very bright", "very common"], e: "غامض." },
+      { q: "What does «important for galaxies» mean in the lesson?", o: ["they help hold galaxies together", "they make galaxies brighter", "they colour galaxies", "they name galaxies"], e: "تماسك المجرّات." },
+      { q: "What is a «scientist» in this lesson?", o: ["a person who studies the universe with evidence", "a writer of stories", "a film maker", "a traveller"], e: "عالم يعتمد الدليل." },
+      { q: "What does «accept a theory» mean?", o: ["agree it is probably true after evidence", "repeat it loudly", "forget it", "hide it"], e: "قبول النظرية بعد الدليل." },
+      { q: "What does «no light escapes» mean?", o: ["light cannot get out", "light enters freely", "light is created inside", "light is very bright"], e: "الضوء لا يخرج." },
+      { q: "What does «hidden secrets of the universe» suggest?", o: ["things we do not yet know", "things everyone knows", "things written in books", "things invented by writers"], e: "أشياء لا نعرفها بعد." }
+    ] },
+    { name: "Passive voice in science writing", questions: [
+      { q: "«Black holes are hidden among the stars.» This is ...", o: ["passive", "active", "a question", "an imperative"], e: "مبني للمجهول." },
+      { q: "«Scientists detect black holes indirectly.» This is ...", o: ["active", "passive", "a question", "a command"], e: "مبني للمعلوم." },
+      { q: "Why is the passive common in science writing?", o: ["it focuses on the fact, not on who did it", "it is shorter", "it hides mistakes", "it avoids verbs"], e: "التركيز على الحقيقة." },
+      { q: "Change to passive: «Scientists study black holes.»", o: ["Black holes are studied by scientists.", "Black holes study scientists.", "Black holes were studying by scientists.", "Black holes is studied by scientists."], e: "are studied." },
+      { q: "Change to passive: «They discovered a new galaxy.»", o: ["A new galaxy was discovered.", "A new galaxy discovered.", "A new galaxy is discover.", "A new galaxy was discovering."], e: "was discovered." },
+      { q: "Change to active: «The event horizon was described by the scientist.»", o: ["The scientist described the event horizon.", "The scientist was described the event horizon.", "The event horizon described the scientist.", "The scientist describing the event horizon."], e: "مبني للمعلوم." },
+      { q: "Which sentence is passive?", o: ["The theory was tested with new evidence.", "Researchers tested the theory.", "They tested it again.", "New evidence supports it."], e: "was tested." },
+      { q: "Which sentence is active?", o: ["The broadcast explained black holes clearly.", "Black holes were explained clearly.", "Black holes are explained in the broadcast.", "The broadcast was listened to."], e: "مبني للمعلوم." },
+      { q: "Complete: «Black holes ... as mysterious objects.»", o: ["are described", "describe", "describing", "described"], e: "are described." },
+      { q: "Which passive sentence keeps the meaning of «People believe black holes are mysterious»?", o: ["Black holes are believed to be mysterious.", "Black holes believe people are mysterious.", "Black holes are believing mysterious.", "People are believed black holes."], e: "المعنى نفسه." }
+    ] },
+    { name: "Word forms and prepositions", questions: [
+      { q: "The noun from «invisible» is ...", o: ["invisibility", "invisibly", "invisible", "invision"], e: "invisibility." },
+      { q: "The noun from «misconceive» is ...", o: ["misconception", "misconceiving", "misconceived", "misconceiver"], e: "misconception." },
+      { q: "The adjective from «mystery» is ...", o: ["mysterious", "mysteriously", "mystified", "mystic only"], e: "mysterious." },
+      { q: "The noun from «discover» is ...", o: ["discovery", "discovering", "discovered", "discoverer only"], e: "discovery." },
+      { q: "Light cannot escape ... a black hole.", o: ["from", "of", "at", "on"], e: "escape from." },
+      { q: "Objects close ... a black hole are pulled in.", o: ["to", "of", "at", "on"], e: "close to." },
+      { q: "The Earth stays ... orbit around the Sun.", o: ["in", "on", "at", "for"], e: "in orbit." },
+      { q: "They depend ... evidence before accepting a theory.", o: ["on", "in", "at", "of"], e: "depend on." },
+      { q: "The scientist talked ... black holes for an hour.", o: ["about", "on to", "at", "for"], e: "talk about." },
+      { q: "Black holes are important ... keeping galaxies together.", o: ["for", "to", "at", "on"], e: "important for." }
+    ] },
+    { name: "Revision", questions: [
+      { q: "In the revision: what is a misconception?", o: ["a wrong idea that people believe", "a proven fact", "a scientific method", "a kind of telescope"], e: "فهم خاطئ." },
+      { q: "In the revision: do black holes swallow everything in space?", o: ["no, only what comes very close", "yes, everything", "yes, the whole galaxy", "no, they swallow nothing"], e: "لا، ما يقترب فقط." },
+      { q: "In the revision: why are black holes important?", o: ["they may keep galaxies together", "they destroy galaxies", "they create water", "they cool stars"], e: "تماسك المجرّات." },
+      { q: "In the revision: what is the event horizon?", o: ["the edge of a black hole", "the centre of a galaxy", "a space telescope", "a type of star"], e: "حدّ الثقب الأسود." },
+      { q: "In the revision: which word means «cannot be seen»?", o: ["invisible", "visible", "mysterious", "distant"], e: "invisible." },
+      { q: "In the revision: what do scientists need before accepting a theory?", o: ["evidence", "a rumour", "a story", "an opinion"], e: "دليل." },
+      { q: "In the revision: what happens to Earth if the Sun became a black hole?", o: ["it would stay in orbit", "it would fall in at once", "it would fly away", "it would explode"], e: "تبقى في مدارها." },
+      { q: "In the revision: which phrase corrects a myth politely?", o: ["Actually, that's a myth.", "You are wrong.", "That is stupid.", "Nonsense."], e: "تصحيح مهذّب." },
+      { q: "In the revision: which sentence is passive?", o: ["Black holes are detected indirectly.", "Scientists detect them indirectly.", "They study black holes.", "We cannot see them."], e: "are detected." },
+      { q: "In the revision: Lesson 2 belongs to the unit ...", o: ["The Universe's Mysteries", "A Journey Through Time", "At the Airport", "Marine Life"], e: "الوحدة ٩." }
+    ] }
+  ]
+});
