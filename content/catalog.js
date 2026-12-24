@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222jk";
+window.BUILD = "20261222jl";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -4577,4 +4577,195 @@ LESSONS["p6/science"] = LESSONS["p6/science2"];
   const si = s2.subjects.findIndex(x => x.id === "story");
   const ei = s2.subjects.findIndex(x => x.id === "english");
   if (si >= 0 && ei > si + 1) { const [c] = s2.subjects.splice(ei, 1); s2.subjects.splice(si + 1, 0, c); }
+})();
+
+// ===== s2 French =====
+(function(){
+  const rows = [
+    {
+      "id": "s2-fr-1-1",
+      "file": "s2-fr-1-1.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Leçon 1 : Femmes au foyer ?"
+    },
+    {
+      "id": "s2-fr-1-2",
+      "file": "s2-fr-1-2.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Leçon 2 : Le travail des femmes"
+    },
+    {
+      "id": "s2-fr-1-3",
+      "file": "s2-fr-1-3.js",
+      "unit": "Unité 1",
+      "title": "Unité 1 – Leçon 3 : L'expression de la durée"
+    },
+    {
+      "id": "s2-fr-2-1",
+      "file": "s2-fr-2-1.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Leçon 1 : Un ordinateur à la maison"
+    },
+    {
+      "id": "s2-fr-2-2",
+      "file": "s2-fr-2-2.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Leçon 2 : L'impatience et la concession"
+    },
+    {
+      "id": "s2-fr-2-3",
+      "file": "s2-fr-2-3.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Leçon 3 : Technologie"
+    },
+    {
+      "id": "s2-fr-2-4",
+      "file": "s2-fr-2-4.js",
+      "unit": "Unité 2",
+      "title": "Unité 2 – Leçon 4 : La condition (2) et l'hypothèse"
+    },
+    {
+      "id": "s2-fr-3-1",
+      "file": "s2-fr-3-1.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Leçon 1 : Lutte antipollution"
+    },
+    {
+      "id": "s2-fr-3-2",
+      "file": "s2-fr-3-2.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Leçon 2 : Le soutien et le reproche"
+    },
+    {
+      "id": "s2-fr-3-3",
+      "file": "s2-fr-3-3.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Leçon 3 : Ne touchez pas à nos îles !"
+    },
+    {
+      "id": "s2-fr-3-4",
+      "file": "s2-fr-3-4.js",
+      "unit": "Unité 3",
+      "title": "Unité 3 – Leçon 4 : Le règlement de l'île de Bréhat"
+    },
+    {
+      "id": "s2-fr-4-1",
+      "file": "s2-fr-4-1.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 1 : Espace non-fumeurs"
+    },
+    {
+      "id": "s2-fr-4-2",
+      "file": "s2-fr-4-2.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 2 : Radio-Santé (M. Prévôt)"
+    },
+    {
+      "id": "s2-fr-4-3",
+      "file": "s2-fr-4-3.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 3 : La cause (2 et 3) et la permission"
+    },
+    {
+      "id": "s2-fr-4-4",
+      "file": "s2-fr-4-4.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 4 : Arrêter de fumer ? (courrier des lecteurs)"
+    },
+    {
+      "id": "s2-fr-4-5",
+      "file": "s2-fr-4-5.js",
+      "unit": "Unité 4",
+      "title": "Unité 4 – Leçon 5 : La conséquence et les conseils (À vous !)"
+    },
+    {
+      "id": "s2-fr-5-1",
+      "file": "s2-fr-5-1.js",
+      "unit": "Unité 5",
+      "title": "Unité 5 – Leçon 1 : Les bonnes affaires !"
+    },
+    {
+      "id": "s2-fr-5-2",
+      "file": "s2-fr-5-2.js",
+      "unit": "Unité 5",
+      "title": "Unité 5 – Leçon 2 : La menace, l'incompréhension et le sondage"
+    },
+    {
+      "id": "s2-fr-5-3",
+      "file": "s2-fr-5-3.js",
+      "unit": "Unité 5",
+      "title": "Unité 5 – Leçon 3 : Le but (1), « en » + participe présent et l'étonnement"
+    },
+    {
+      "id": "s2-fr-5-4",
+      "file": "s2-fr-5-4.js",
+      "unit": "Unité 5",
+      "title": "Unité 5 – Leçon 4 : Promotions fantômes (courrier des lecteurs)"
+    },
+    {
+      "id": "s2-fr-5-5",
+      "file": "s2-fr-5-5.js",
+      "unit": "Unité 5",
+      "title": "Unité 5 – Leçon 5 : Le gérondif (2) et écrire pour se plaindre"
+    },
+    {
+      "id": "s2-fr-6-1",
+      "file": "s2-fr-6-1.js",
+      "unit": "Unité 6",
+      "title": "Unité 6 – Leçon 1 : Apprendre les langues étrangères"
+    },
+    {
+      "id": "s2-fr-6-2",
+      "file": "s2-fr-6-2.js",
+      "unit": "Unité 6",
+      "title": "Unité 6 – Leçon 2 : Le regret, l'exaspération et les annonces"
+    },
+    {
+      "id": "s2-fr-6-3",
+      "file": "s2-fr-6-3.js",
+      "unit": "Unité 6",
+      "title": "Unité 6 – Leçon 3 : La concession, la concession conditionnelle et le doute"
+    },
+    {
+      "id": "s2-fr-6-4",
+      "file": "s2-fr-6-4.js",
+      "unit": "Unité 6",
+      "title": "Unité 6 – Leçon 4 : Les langues autrement et les propositions participiales"
+    },
+    {
+      "id": "s2-fr-b1-1",
+      "file": "s2-fr-b1-1.js",
+      "unit": "Bilan 1",
+      "title": "Bilan 1 – Partie 1 : Révision de grammaire (unités 1 à 3)"
+    },
+    {
+      "id": "s2-fr-b1-2",
+      "file": "s2-fr-b1-2.js",
+      "unit": "Bilan 1",
+      "title": "Bilan 1 – Partie 2 : Lire un document (Allô-Mamie / Le Caire sans voitures)"
+    },
+    {
+      "id": "s2-fr-b2-1",
+      "file": "s2-fr-b2-1.js",
+      "unit": "Bilan 2",
+      "title": "Bilan 2 – Partie 1 : La concession et le document « Cinquante chanteurs contre le sida »"
+    },
+    {
+      "id": "s2-fr-b2-2",
+      "file": "s2-fr-b2-2.js",
+      "unit": "Bilan 2",
+      "title": "Bilan 2 – Partie 2 : La publicité « Aide et Action », la lettre et le débat"
+    }
+  ];
+  LESSONS["s2/french"] = rows;
+  const s2 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s2");
+  if (!s2) return;
+  let sub = s2.subjects.find(x => x.id === "french");
+  if (!sub) { sub = { id: "french", name: "اللغة الفرنسية", icon: "🥐", lessons: [] }; s2.subjects.push(sub); }
+  sub.name = "اللغة الفرنسية"; sub.icon = "🥐";
+  sub.lessons = rows;
+  sub.note = "كتاب Champion 2: ست وحدات (عمل المرأة، الحاسوب والتقنية، البيئة، الصحة والتدخين، التسوق، تعلم اللغات) ووحدتا Bilan بمراجعة وأوراق قراءة.";
+  const ei = s2.subjects.findIndex(x => x.id === "english");
+  const fi = s2.subjects.findIndex(x => x.id === "french");
+  if (ei >= 0 && fi > ei + 1) { const [c] = s2.subjects.splice(fi, 1); s2.subjects.splice(ei + 1, 0, c); }
 })();
