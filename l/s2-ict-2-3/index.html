@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شرح درس تكنولوجيا المعلومات والاتصالات – الوحدة الثانية: العلاقات بين الجداول وتطبيق MySQL — ثانية ثانوي · تكنولوجيا المعلومات والاتصالات | كنز</title>
+<meta name="description" content="نتعرف على أنواع العلاقات في قواعد البيانات: علاقة رأس برأس One to One، وعلاقة رأس بأطراف One to Many، وعلاقة أطراف بأطراف Many to Many، وعلى الحقل الأجنبي…">
+<link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s2-ict-2-3/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="كنز">
+<meta property="og:title" content="شرح درس تكنولوجيا المعلومات والاتصالات – الوحدة الثانية: العلاقات بين الجداول وتطبيق MySQL — ثانية ثانوي · تكنولوجيا المعلومات والاتصالات | كنز">
+<meta property="og:description" content="نتعرف على أنواع العلاقات في قواعد البيانات: علاقة رأس برأس One to One، وعلاقة رأس بأطراف One to Many، وعلاقة أطراف بأطراف Many to Many، وعلى الحقل الأجنبي…">
+<meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+<meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s2-ict-2-3/">
+<link rel="icon" href="/kanz/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/kanz/assets/static.css">
+</head>
+<body>
+<header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/s2-ict-2-3">التطبيق</a></header>
+<main>
+<nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s2/">ثانية ثانوي</a> › <a href="/kanz/g/s2/ict/">تكنولوجيا المعلومات والاتصالات</a></nav>
+<h1>تكنولوجيا المعلومات والاتصالات – الوحدة الثانية: العلاقات بين الجداول وتطبيق MySQL</h1>
+<p class="intro">نتعرف على أنواع العلاقات في قواعد البيانات: <bdi class="nb">علاقة رأس برأس One to One</bdi><bdi class="nb">، وعلاقة رأس بأطراف One to Many</bdi><bdi class="nb">، وعلاقة أطراف بأطراف Many to Many</bdi>، وعلى الحقل الأجنبي <bdi class="nb">Foreign Key</bdi> والمفتاح المركب <bdi class="nb">Composite Key</bdi> والتكرار المحكوم، ثم على تطبيق <bdi class="nb">MySQL</bdi> وكائناته <bdi class="nb">Tables</bdi> <bdi class="nb">و Queries</bdi>، وخصائص قاعدة بيانات المشروع <bdi class="nb">dbdictionary</bdi> <bdi class="nb">وجدولها Terms</bdi>. المصدر: الوحدة الثانية، ص٣٦–٤٤.</p>
+<section class="sec"><h2>🔗 أنواع العلاقات في قواعد البيانات</h2>
+      <p>تحديد أنواع العلاقات <bdi class="nb">Relationships</bdi> في قواعد البيانات: تحديد أنواع العلاقات في قواعد البيانات، ومفهوم كل نوع، وكيف يمكن الربط بين جدولين، وهو ما سيتم تناوله بشيء من التفصيل.</p>
+      <ul>
+        <li>النوع الأول: <bdi class="nb">علاقة رأس برأس One to One</bdi>.</li>
+        <li>النوع الثاني: <bdi class="nb">علاقة رأس بأطراف One to Many</bdi>.</li>
+        <li>النوع الثالث: <bdi class="nb">علاقة أطراف بأطراف Many to Many</bdi>.</li>
+      </ul>
+      <p><span class="pg">📄 صفحة ٣٦</span></p>
+    </section>
+<section class="sec"><h2>1️⃣ علاقة رأس برأس One to One</h2>
+      <p>علاقة تربط بين جدولين، حيث يمكن أن يرتبط سجل في الجدول الأول بسجل واحد فقط من الجدول الثاني والعكس صحيح.</p>
+      <p>مثال (١): جدول «بيانات الطالب» وجدول «حالة الطالب»<bdi class="nb">، ولكل جدول حقل مفتاح أساسي PK</bdi>.</p>
+      <p>ومن شكل (٧) نلاحظ أن الربط بين جدولين بعلاقة رأس برأس يتم بربط حقل المفتاح الأساسي في الجدول الأول «رقم الطالب» مع حقل المفتاح الأساسي في الجدول الثاني «رقم الطالب»، مع مراعاة أن حقلي المفتاح الأساسي في الجدولين لابد أن يكونا: (١) <bdi class="nb">من نفس نوع البيانات Field Data Type</bdi>. (٢) نفس الحجم.</p>
+      <p>لاحظ: لا يشترط أن يكون حقل المفتاح الأساسي في الجدولين لهما نفس الاسم. ويقوم تطبيق قاعدة البيانات بربط سجل رقم الطالب (١) في الجدول الأول بسجل رقم الطالب (١) في الجدول الثاني وهكذا لباقي السجلات، حتى وإن كان إدخال السجلات في الجدولين بترتيب مختلف، المهم أن يكون محتوى حقلي الربط متماثلين.</p>
+      <p>فمثلًا يمكن استنتاج أن الطالبة رقم ٢ في الصف الدراسي ٦/٢ وحالتها الدراسية «باقي». <span class="pg">📄 صفحة ٣٦–٣٧</span></p>
+    </section>
+<section class="sec"><h2>2️⃣ المثال (٢) والحقل الأجنبي</h2>
+      <p>مثال (٢): جدول «المدرسين» وجدول «الفصول» (شكل ٨).</p>
+      <p>من شكل (٨) نلاحظ أنه يُحدد كل فصل رائد واحد فقط من المدرسين، حيث يرتبط حقل كود المدرس <bdi class="nb">(PK)</bdi> في جدول «المدرسين» بالحقل الأجنبي كود رائد الفصل <bdi class="nb">(FK)</bdi> في جدول «الفصول» على أن يتم ضبط خصائص حقل كود الرائد غير قابل للتكرار «<bdi class="nb">Index No Duplicate</bdi>».</p>
+      <p>لاحظ: يُطلق على حقل كود رائد الفصل <bdi class="nb">(FK)</bdi> حقل أجنبي «<bdi class="nb">Foreign Key</bdi>» لأنه ليس من طبيعة الجدول وبذلك يُعتبر حقل دخيل عليه. <span class="pg">📄 صفحة ٣٨</span></p>
+    </section>
+<section class="sec"><h2>3️⃣ علاقة رأس بأطراف One to Many</h2>
+      <p>علاقة تربط بين جدولين بحيث يمكن أن يرتبط سجل في الجدول الأول بعديد من السجلات في الجدول الثاني والعكس غير صحيح.</p>
+      <p>مثال: جدول «الصف» <bdi class="nb">(one)</bdi> وجدول «الطلاب» <bdi class="nb">(Many)</bdi><bdi class="nb">، ولكل جدول حقل مفتاح أساسي PK</bdi>، وفي جدول الطلاب حقل أجنبي <bdi class="nb">FK</bdi> هو رقم الصف.</p>
+      <p>ومن شكل (٩): العلاقة بين جدولي «الصف» و«الطلاب» علاقة رأس بأطراف، حيث نجد أن كل سجل في جدول «الصف» يرتبط بعديد من السجلات في جدول «الطلاب»، أي أن الصف الواحد يوجد به عديد من الطلاب في حين أن الطالب لا ينتمي إلا لصف واحد.</p>
+      <p>للربط بين الجدولين في علاقة رأس بأطراف ينبغي إضافة حقل المفتاح الأساسي في جدول <bdi class="nb">One</bdi> وهو «الصف» إلى جدول <bdi class="nb">Many</bdi> وهو جدول «الطلاب»، ويُسمى في هذه الحالة «حقل أجنبي <bdi class="nb">Foreign Key</bdi>» لأنه ليس من طبيعة الجدول بل حقل دخيل عليه.</p>
+      <p>وفي حقل المفتاح الأجنبي (رقم الصف بجدول الطلاب) <bdi class="nb">يمكن تكرار البيانات، ويُسمى التكرار المحكوم Controlled redundancy</bdi>. <span class="pg">📄 صفحة ٣٨–٣٩</span></p>
+    </section>
+<section class="sec"><h2>4️⃣ علاقة أطراف بأطراف Many to Many</h2>
+      <p>علاقة تربط بين جدولين بحيث يمكن أن يرتبط سجل في الجدول الأول بعديد من السجلات في الجدول الثاني، وسجل في الجدول الثاني بعديد من السجلات في الجدول الأول.</p>
+      <p>مثال شكل (١٠): جدول «الصف» وجدول «المعلمين» وجدول الربط بينهما، حيث كل صف يمكن أن يدرس له العديد من المعلمين، وأيضًا كل معلم يمكن أن يدرس في أكثر من صف.</p>
+      <p>قبل الربط بين الجدولين في علاقة أطراف بأطراف ينبغي إنشاء جدول جديد يحتوي على حقل المفتاح الأساسي في جدول الصف وهو «رقم الصف»، وحقل المفتاح الأساسي في جدول «المعلمين» وهو «رقم المعلم»، وأن يتم تعيين الحقلين معًا مفتاحًا أساسيًا مركبًا <bdi class="nb">composite key</bdi> في جدول الربط.</p>
+      <p><bdi class="nb">العلاقة أطراف بأطراف هي علاقة نظرية في مفاهيم قواعد البيانات، ولا يمكن تمثيلها عمليًا في برامج إدارة قواعد البيانات مثل MySQL –</bdi> <bdi class="nb">Oracle</bdi> – <bdi class="nb">Access</bdi> … الخ، لذا تم تكسير العلاقة إلى علاقتين: الأولى علاقة رأس بأطراف بين جدول «الصف» وجدول الربط بحيث يكون الرأس هو جدول «الصف»، والثانية علاقة رأس بأطراف بين جدول «المعلمين» وجدول الربط بحيث يكون الرأس هو جدول «المعلمين». <span class="pg">📄 صفحة ٤٠–٤٢</span></p>
+    </section>
+<section class="sec"><h2>✅ مما سبق يتضح</h2>
+      <ul>
+        <li>لا يمكن تكرار البيانات في حقل المفتاح الأساسي في جدول «الصف».</li>
+        <li>لا يمكن تكرار البيانات في حقل المفتاح الأساسي في جدول «المعلمين».</li>
+        <li>لا يمكن تكرار رقم معلم ورقم الصف معًا في جدول الربط لأنهما يمثلان مفتاحًا أساسيًا مركبًا <bdi class="nb">COMPOSITE KEY</bdi> كما هو موضح على الشكل.</li>
+        <li>كل صف في جدول «الصف» يمكن أن يدرس له العديد من المعلمين، وأيضًا كل معلم يمكن أن يدرس في أكثر من صف.</li>
+      </ul>
+      <p><span class="pg">📄 صفحة ٤٢</span></p>
+    </section>
+<section class="sec"><h2>🐬 تطبيق MySQL وكائناته</h2>
+      <p>يتم استخدام أحد تطبيقات نظم إدارة قواعد البيانات في إنشاء قاعدة البيانات، مثل: <bdi class="nb">Oracle</bdi> أو <bdi class="nb">Access MS</bdi> <bdi class="nb">أو MySQL</bdi>. وسوف نستخدم تطبيق <bdi class="nb">MySQL</bdi> <bdi class="nb">حيث إنه من التطبيقات المجانية Free Ware</bdi><bdi class="nb">، مفتوح المصدر OpenSource</bdi>، ويسمح بالتعامل مع كم هائل من البيانات، وتستخدمه كبرى الشركات العالمية خاصة في مجال تكنولوجيا المعلومات مثل: <bdi class="nb">Google</bdi>, <bdi class="nb">Yahoo and Friendster.</bdi></p>
+      <p>عادة ما تضم التطبيقات المستخدمة في نظم إدارة قواعد البيانات كائنات <bdi class="nb">Objects</bdi> أساسية أهمها:</p>
+      <ul>
+        <li><bdi class="nb">جداول Tables</bdi>: من خلالها يمكن إنشاء جداول قاعدة البيانات بما تحتويه من سجلات وحقول، وإمكانية إدخال بيانات فيها وعرضها وتعديلها.</li>
+        <li><bdi class="nb">استعلامات Queries</bdi>: الاستعلام عبارة عن سؤال يوجهه المستخدم لقاعدة البيانات بقصد الاستعلام عن بيانات أو معلومات بالجداول، فيعرض البيانات المطلوبة، ومن خلال الاستعلام يمكن عرض بعض حقول من جدول بيانات أو عرض بعض سجلات من جدول أو أكثر بناءً على شرط معين … إلخ.</li>
+      </ul>
+      <p><span class="pg">📄 صفحة ٤٢–٤٣</span></p>
+    </section>
+<section class="sec"><h2>🗃️ خصائص قاعدة بيانات المشروع</h2>
+      <p>خصائص قاعدة بيانات المشروع: اسم قاعدة البيانات: <bdi class="nb">dbdictionary.</bdi> اسم جدول البيانات: <bdi class="nb">Terms.</bdi> ويضم عدد (٥) خمسة حقول كما هو موضح بالجدول التالي:</p>
+      <p><bdi class="nb">Table</bdi>: <bdi class="nb">Terms</bdi></p>
+      <ul>
+        <li><bdi class="nb">Id</bdi> — <bdi class="nb">Integer</bdi> — <bdi class="nb">5</bdi> — <bdi class="nb">Primary</bdi></li>
+        <li><bdi class="nb">Term</bdi> — <bdi class="nb">VarChar</bdi> — <bdi class="nb">50</bdi></li>
+        <li><bdi class="nb">Trans</bdi> — <bdi class="nb">VarChar</bdi> — <bdi class="nb">50</bdi></li>
+        <li><bdi class="nb">Defe</bdi> — <bdi class="nb">VarChar</bdi> — <bdi class="nb">220</bdi></li>
+        <li><bdi class="nb">Picture</bdi> — <bdi class="nb">VarChar</bdi> — <bdi class="nb">30</bdi></li>
+      </ul>
+      <p>لاحظ: في مشروع إنشاء قاموس مصطلحات الكمبيوتر المصور تم إنشاء قاعدة بيانات من جدول واحد للتبسيط.</p>
+      <p>ولإنشاء قاعدة بيانات المشروع باستخدام تطبيق <bdi class="nb">MySQL</bdi> تتبع إجراءات نشاط إنشاء قاعدة بيانات باستخدام برنامج <bdi class="nb">MySQL</bdi> (كتاب الأنشطة والتدريبات صفحة ٢٧)، ثم نشاط إدخال بيانات في جدول <bdi class="nb">terms</bdi> باستخدام <bdi class="nb">MySQL</bdi> (صفحة ٣٢). <span class="pg">📄 صفحة ٤٣–٤٤</span></p>
+    </section>
+<section class="sec"><h2>كلمات مهمة</h2><dl class="terms"><dt>One to One</dt><dd>علاقة رأس برأس: يرتبط سجل في الجدول الأول بسجل واحد فقط من الجدول الثاني والعكس صحيح.</dd><dt>One to Many</dt><dd>علاقة رأس بأطراف: يرتبط سجل في الجدول الأول بعديد من السجلات في الجدول الثاني والعكس غير صحيح.</dd><dt>Many to Many</dt><dd>علاقة أطراف بأطراف: يرتبط سجل بعديد من سجلات الجدول الثاني، وسجل من الثاني بعديد من سجلات الأول.</dd><dt>Foreign Key</dt><dd>حقل أجنبي يُضاف إلى الجدول من مفتاح أساسي في جدول آخر، وليس من طبيعة الجدول فيُعد حقلًا دخيلًا عليه.</dd><dt>Composite Key</dt><dd>مفتاح أساسي مركب يتكون من حقلين معًا في جدول الربط (رقم الصف ورقم المعلم).</dd><dt>Controlled redundancy</dt><dd>التكرار المحكوم الذي يحدث في حقل المفتاح الأجنبي في علاقة رأس بأطراف.</dd><dt>Index No Duplicate</dt><dd>خاصية تُضبط على حقل كود الرائد في علاقة رأس برأس لمنع تكراره.</dd><dt>MySQL</dt><dd>تطبيق نظم إدارة قواعد بيانات مجاني Free Ware مفتوح المصدر OpenSource يتعامل مع كم هائل من البيانات.</dd><dt>Tables</dt><dd>كائن يمكن من خلاله إنشاء جداول قاعدة البيانات بما تحتويه من سجلات وحقول وإدخال بيانات وعرضها وتعديلها.</dd><dt>Queries</dt><dd>الاستعلام: سؤال يوجهه المستخدم لقاعدة البيانات فيعرض البيانات المطلوبة، أو بعض الحقول أو السجلات بناءً على شرط معين.</dd><dt>dbdictionary</dt><dd>اسم قاعدة بيانات المشروع، وجدولها Terms الذي يضم خمسة حقول.</dd></dl></section>
+<section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">عدد أنواع العلاقات في قواعد البيانات المذكورة:</p><ul class="opts"><li>أربعة</li><li>نوعان</li><li>ثلاثة أنواع</li><li>خمسة</li></ul><details><summary>الإجابة والشرح</summary><p>ثلاثة أنواع</p><p class="expl">من الدرس.</p></details></li><li><p class="q">النوع الأول من العلاقات هو:</p><ul class="opts"><li>علاقة أطراف بأطراف</li><li>علاقة متعددة</li><li>علاقة رأس بأطراف</li><li>علاقة رأس برأس One to One</li></ul><details><summary>الإجابة والشرح</summary><p>علاقة رأس برأس One to One</p><p class="expl">من الدرس.</p></details></li><li><p class="q">النوع الثاني من العلاقات هو:</p><ul class="opts"><li>علاقة رأس بأطراف One to Many</li><li>علاقة مفردة</li><li>أطراف بأطراف</li><li>رأس برأس</li></ul><details><summary>الإجابة والشرح</summary><p>علاقة رأس بأطراف One to Many</p><p class="expl">من الدرس.</p></details></li><li><p class="q">النوع الثالث من العلاقات هو:</p><ul class="opts"><li>رأس برأس</li><li>علاقة ثنائية</li><li>علاقة أطراف بأطراف Many to Many</li><li>رأس بأطراف</li></ul><details><summary>الإجابة والشرح</summary><p>علاقة أطراف بأطراف Many to Many</p><p class="expl">من الدرس.</p></details></li><li><p class="q">كلمة Relationships تعني:</p><ul class="opts"><li>العلاقات</li><li>السجلات</li><li>الجداول</li><li>الحقول</li></ul><details><summary>الإجابة والشرح</summary><p>العلاقات</p><p class="expl">من الدرس.</p></details></li></ol></section>
+<p class="cta-wrap"><a class="cta" href="/kanz/#/l/s2-ict-2-3">حلّ الدرس كامل في التطبيق ←</a></p>
+<nav class="pager"><a rel="prev" href="/kanz/l/s2-ict-2-2/">→ الدرس السابق: تكنولوجيا المعلومات والاتصالات – الوحدة الثانية: إنشاء قاعدة البيانات والجداول والمفتاح الأساسي</a><a rel="next" href="/kanz/l/s2-ict-3-1/">الدرس التالي: تكنولوجيا المعلومات والاتصالات – الوحدة الثالثة: إعداد ملفات المشروع و HTML مع PHP ←</a></nav>
+</main>
+<footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
+</body>
+</html>
