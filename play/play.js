@@ -145,7 +145,9 @@
     if (q.kind === 'letter') {
       return '<div class="prompt"><img class="letter" src="' + q.glyphImg + '" alt=""></div>';
     }
-    return '<div class="prompt"><img src="' + q.promptImg + '" alt=""></div>';
+    /* a match question names a word, not a file: the library owns the picture */
+    var pImg = q.promptImg || (q.promptWord ? window.KANZ_WORD(q.promptWord).file : '');
+    return '<div class="prompt"><img src="' + pImg + '" alt=""></div>';
   }
 
   function choiceHTML(c, i) {
@@ -153,7 +155,78 @@
       ? '<img src="' + c.img + '" alt="">'
       : shapeSVG(c.shape, c.color);
     var label = c.label || '';
-    return '<button class="tile" type="button" data-i="' + i + '" aria-label="' + label + '">' + inner + '</button>';
+    /* the book's word, whole, with the lesson's letter covered until the child
+       gets it. Never cut the letter out of the string: Arabic joins, and a
+       cut string stops being the word. */
+    var word = label ? '<span class="word" data-letter="' + (lesson.letter || '') + '">' +
+      '<svg class="word-svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
+        '<g class="glow"><rect class="glow-ring" rx="7" y="1" height="28"/>' +
+        '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
+        '<text class="word-t" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + label + '</text>' +
+      '</svg></span>' : '';
+    return '<button class="tile" type="button" data-i="' + i + '" aria-label="' + label + '">' +
+      '<span class="art">' + inner + '</span>' + word + '</button>';
+  }
+
+  /* cover exactly the target letter's box. Measured from the rendered word by
+     width difference, not by cutting the string: the word keeps its joined
+     shape and only a blank is laid over the letter. In RTL the first letter is
+     the rightmost glyph, so the blank sits at the right edge. */
+  /* Draw the word into a canvas and keep the canvas as what you see, so the
+     glow and the letters share one coordinate space. The letter's box comes
+     from the drawn pixels: the word is drawn whole and again without the
+     letter, both right-anchored, and the difference in the ink's left edge is
+     the letter's advance. In a right-anchored Arabic run the target letter then
+     occupies the rightmost advance of the ink. */
+  /* Letter highlight, SVG route: the word is SVG <text>, so the renderer owns
+     the shaping and the bidi, and getExtentOfChar(i) hands back the exact box of
+     character i. The glow rects sit in the same SVG, under the text, placed on
+     that box. Nothing is measured by arithmetic and nothing can drift. */
+  var HELD_WORDS = [];   /* words whose letter box the renderer would not give */
+  function placeGlow(tile) {
+    var w = tile.querySelector('.word');
+    if (!w) return;
+    var svg = w.querySelector('.word-svg');
+    var t = w.querySelector('.word-t');
+    var g = w.querySelector('.glow');
+    if (!svg || !t || !g) return;
+    var letter = w.getAttribute('data-letter') || '';
+    var text = t.textContent;
+    var idx = letter ? text.indexOf(letter) : -1;
+    /* Anchor the run by hand, in px: percentages and text-anchor were letting
+       the painted run and the reported boxes disagree. With direction rtl the
+       "start" anchor is the right edge, so x = centre + half the advance. */
+    var r0 = svg.getBoundingClientRect();
+    var W = r0.width, H = r0.height;
+    var L = 0;
+    try { L = t.getComputedTextLength(); } catch (e) { L = 0; }
+    if (!(W > 0) || !(L > 0)) { tile.setAttribute('data-glow', 'held'); return; }
+    /* pin the user space to the element's own px box, so what is measured and
+       what is painted cannot use two different coordinate systems */
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.setAttribute('width', W); svg.setAttribute('height', H);
+    var anchor = (W + L) / 2;
+    t.setAttribute('x', anchor);
+    var right = anchor, box = null;
+    if (idx >= 0) {
+      try {
+        box = t.getExtentOfChar(idx);
+        for (var j = 0; j < idx; j++) right -= t.getExtentOfChar(j).width;
+      } catch (e) { box = null; }
+    }
+    if (!box || !(box.width > 1)) {
+      tile.setAttribute('data-letterbox', 'empty');
+      tile.setAttribute('data-glow', 'held');
+      if (letter && HELD_WORDS.indexOf(text + ':' + letter) < 0) HELD_WORDS.push(text + ':' + letter);
+      return;
+    }
+    var pad = 3;
+    var x = right - box.width - pad, wd = box.width + pad * 2;
+    Array.prototype.forEach.call(g.children, function (r) {
+      r.setAttribute('x', x); r.setAttribute('width', wd);
+    });
+    tile.setAttribute('data-glow', 'ok');
+    tile.setAttribute('data-letterbox', Math.round(anchor) + '/' + Math.round(right) + '/' + Math.round(box.width) + '/' + idx);
   }
 
   function renderQuestion(opts) {
@@ -171,6 +244,7 @@
     mascotEl.className = 'mascot idle';
     mascotEl.innerHTML = mascotSVG();
     paintStars();
+    Array.prototype.forEach.call(view.querySelectorAll('.tile'), function (t) { placeGlow(t); });
 
     if (opts.solved) {
       var okIdx = q.choices.findIndex(function (c) { return c.ok; });
@@ -229,8 +303,9 @@
 
   function markCorrect(tile, animate) {
     tile.classList.remove('wrong');
-    tile.classList.add('correct');
+    tile.classList.add('correct', 'revealed');
     tile.disabled = true;
+    placeGlow(tile);
     if (tile.querySelector('.badge')) return;
     var b = document.createElement('span');
     b.className = 'badge';
@@ -313,7 +388,8 @@
   /* ================= boot ================= */
   function preload() {
     lesson.questions.forEach(function (q) {
-      [q.promptImg, q.glyphImg, q.cover].forEach(function (src) { if (src) { var im = new Image(); im.src = src; } });
+      var pImg = q.promptImg || (q.promptWord ? window.KANZ_WORD(q.promptWord).file : '');
+      [pImg, q.glyphImg, q.cover].forEach(function (src) { if (src) { var im = new Image(); im.src = src; } });
       q.choices.forEach(function (c) { if (c.img) { var im = new Image(); im.src = c.img; } });
     });
   }
