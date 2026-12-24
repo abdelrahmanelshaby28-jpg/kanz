@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 235: Choosing Universities",
-   "html": "<p>From the book, page 235:</p><p>Choosing a university is one of the most important decisions that secondary students will ever make.</p><p>The first step is to think carefully about the subject they want to study.</p><p>The second step is to consider the university itself. Some universities are well-known for particular subjects; another has a strong reputation in engineering.</p><p>Students should search rankings, but they should also look at what kind of support the university offers, such as libraries, sports facilities, and international opportunities.</p><p>Another important factor is location. Studying abroad can give students valuable skills, such as independence and cultural awareness.</p><p>Vocabulary: reputation = the standing a university has; independence = the ability to decide for yourself; cultural awareness = understanding of other cultures; career path = a professional path; advisor = someone who guides students.</p><p class=\"pg\">📄 صفحة ٢٣٦</p>"
+   "h": "From the book, page 81: Choosing Universities",
+   "html": "<p>From the book, page 81:</p><p>Choosing a university is one of the most important decisions that secondary students will ever make.</p><p>The first step is to think carefully about the subject they want to study.</p><p>The second step is to consider the university itself. Some universities are well-known for particular subjects; another has a strong reputation in engineering.</p><p>Students should search rankings, but they should also look at what kind of support the university offers, such as libraries, sports facilities, and international opportunities.</p><p>Another important factor is location. Studying abroad can give students valuable skills, such as independence and cultural awareness.</p><p>Vocabulary: reputation = the standing a university has; independence = the ability to decide for yourself; cultural awareness = understanding of other cultures; career path = a professional path; advisor = someone who guides students.</p><p class=\"pg\">📄 صفحة ٨٢</p>"
   }
  ],
  "terms": [
@@ -571,14 +571,14 @@ registerLesson({
      "e": "reputable."
     },
     {
-     "q": "Complete from the book, page 235: «The second step is to consider the ...... itself.»",
+     "q": "Complete from the book, page 81: «The second step is to consider the ...... itself.»",
      "o": [
       "university",
       "second",
       "consider",
       "itself"
      ],
-     "e": "From the book, page 235."
+     "e": "From the book, page 81."
     },
     {
      "q": "Which collocation with «decision» is correct?",
@@ -733,7 +733,7 @@ registerLesson({
       "عدد الطلاب فقط",
       "المدينة فقط"
      ],
-     "e": "From the book, page 235."
+     "e": "From the book, page 81."
     },
     {
      "q": "Which sentence expresses a personal opinion politely?",
@@ -801,14 +801,14 @@ registerLesson({
      "e": "claim واضح."
     },
     {
-     "q": "Complete from the book, page 235: «Some ...... are well-known for particular subjects; another has a strong reputation in engineering.»",
+     "q": "Complete from the book, page 81: «Some ...... are well-known for particular subjects; another has a strong reputation in engineering.»",
      "o": [
       "universities",
       "well-known",
       "particular",
       "subjects"
      ],
-     "e": "From the book, page 235."
+     "e": "From the book, page 81."
     },
     {
      "q": "Which sentence gives an example — in «How Should Secondary Students Choose Their Universities?»?",

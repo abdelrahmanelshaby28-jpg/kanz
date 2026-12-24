@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 223: The Many Kinds of Literature",
-   "html": "<p>From the book, page 223:</p><p>Literature comes in many forms, each offering readers a different window into human experience.</p><p>Novels are long, detailed works of fiction that take readers on a journey.</p><p>They often explore characters’ inner thoughts and personal struggles.</p><p>Poetry uses rhythm, imagery, and carefully chosen words to capture emotions.</p><p>A short poem can express a deep feeling that might take many pages of prose to explain.</p><p>Drama is written to be performed. Through dialog and action, plays bring stories to life on stage.</p><p>Folktales are traditional stories passed from one generation to another.</p><p>They often carry lessons or morals, teaching values like honesty, kindness, or bravery.</p><p>Vocabulary: prose = writing in ordinary language, not verse; novel = a long work of fiction; conflict = the difficulties a character faces; wisdom = good judgement gained through experience; folktales = stories passed down through generations.</p><p class=\"pg\">📄 صفحة ٢٢٤</p>"
+   "h": "From the book, page 69: The Many Kinds of Literature",
+   "html": "<p>From the book, page 69:</p><p>Literature comes in many forms, each offering readers a different window into human experience.</p><p>Novels are long, detailed works of fiction that take readers on a journey.</p><p>They often explore characters’ inner thoughts and personal struggles.</p><p>Poetry uses rhythm, imagery, and carefully chosen words to capture emotions.</p><p>A short poem can express a deep feeling that might take many pages of prose to explain.</p><p>Drama is written to be performed. Through dialog and action, plays bring stories to life on stage.</p><p>Folktales are traditional stories passed from one generation to another.</p><p>They often carry lessons or morals, teaching values like honesty, kindness, or bravery.</p><p>Vocabulary: prose = writing in ordinary language, not verse; novel = a long work of fiction; conflict = the difficulties a character faces; wisdom = good judgement gained through experience; folktales = stories passed down through generations.</p><p class=\"pg\">📄 صفحة ٧٠</p>"
   }
  ],
  "terms": [
@@ -331,7 +331,7 @@ registerLesson({
       "capturing",
       "teaching"
      ],
-     "e": "From the book, page 223."
+     "e": "From the book, page 69."
     },
     {
      "q": "Which verb goes with «imagery»?",
@@ -351,7 +351,7 @@ registerLesson({
       "take",
       "capture"
      ],
-     "e": "From the book, page 223."
+     "e": "From the book, page 69."
     },
     {
      "q": "Which verb goes with «a novel»?",
@@ -371,7 +371,7 @@ registerLesson({
       "take",
       "offer"
      ],
-     "e": "From the book, page 223."
+     "e": "From the book, page 69."
     },
     {
      "q": "Which collocation is correct — in «The Many Kinds of Literature»?",
@@ -791,7 +791,7 @@ registerLesson({
       "المسرحيات تُحفظ",
       "المسرحيات تُترجم"
      ],
-     "e": "From the book, page 223."
+     "e": "From the book, page 69."
     },
     {
      "q": "Which sentence best summarises the passage's purpose?",

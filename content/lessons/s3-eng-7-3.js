@@ -20,8 +20,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 173: Past Perfect & Past Perfect Continuous",
-   "html": "<p>From the book, page 173:</p><p>Past Perfect: Subject + had + past participle. It shows that a completed action happened before another action or a specific point in the past.</p><p>e.g., When I got to the station, the train had already left. Action 1 (earlier): The train left. Action 2 (later): I got to the station.</p><p>We often use time conjunctions like before, after, by the time, already, and just with the past perfect.</p><p>The traveler realized that there had been a problem with his flight.</p><p>After the traveler had handed his passport over, the attendant checked the system.</p><p>They had played video games for three hours when their mom called them for dinner.</p><p>He had bought a new car before he sold the old one.</p><p>The sun had shone brightly by the time we left the house this morning.</p><p>The flight was diverted to Berlin instead of Paris. The check-in desk attendant gave the traveler a new ticket to Paris.</p><p class=\"pg\">📄 صفحة ١٧٤</p>"
+   "h": "From the book, page 19: Past Perfect & Past Perfect Continuous",
+   "html": "<p>From the book, page 19:</p><p>Past Perfect: Subject + had + past participle. It shows that a completed action happened before another action or a specific point in the past.</p><p>e.g., When I got to the station, the train had already left. Action 1 (earlier): The train left. Action 2 (later): I got to the station.</p><p>We often use time conjunctions like before, after, by the time, already, and just with the past perfect.</p><p>The traveler realized that there had been a problem with his flight.</p><p>After the traveler had handed his passport over, the attendant checked the system.</p><p>They had played video games for three hours when their mom called them for dinner.</p><p>He had bought a new car before he sold the old one.</p><p>The sun had shone brightly by the time we left the house this morning.</p><p>The flight was diverted to Berlin instead of Paris. The check-in desk attendant gave the traveler a new ticket to Paris.</p><p class=\"pg\">📄 صفحة ٢٠</p>"
   }
  ],
  "terms": [
@@ -131,14 +131,14 @@ registerLesson({
      "e": "مكتب التسجيل."
     },
     {
-     "q": "Complete from the book, page 173: «It shows that a ...... action happened before another action or a specific point in the past.»",
+     "q": "Complete from the book, page 19: «It shows that a ...... action happened before another action or a specific point in the past.»",
      "o": [
       "completed",
       "shows",
       "happened",
       "before"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "What is the traveller's problem type?",
@@ -266,14 +266,14 @@ registerLesson({
      "e": "مغادرة القطار أولًا."
     },
     {
-     "q": "Complete from the book, page 173: «We often use time ...... like before, after, by the time, already, and just with the past perfect.»",
+     "q": "Complete from the book, page 19: «We often use time ...... like before, after, by the time, already, and just with the past perfect.»",
      "o": [
       "conjunctions",
       "often",
       "before",
       "after"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     }
    ]
   },
@@ -508,7 +508,7 @@ registerLesson({
       "already left",
       "was leaving"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "أكمل حسب قاعدة الكتاب: The traveler realized that there ...... a problem with his flight.",
@@ -518,7 +518,7 @@ registerLesson({
       "is",
       "has been"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "«I was disappointed because I ... to this party all week.»",
@@ -548,7 +548,7 @@ registerLesson({
       "لأنه تأخر",
       "لأنه أراد تذكرة جديدة لبرلين"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "What did the writer decide to do?",
@@ -686,14 +686,14 @@ registerLesson({
      "e": "for two hours."
     },
     {
-     "q": "Complete from the book, page 173: «The ...... realized that there had been a problem with his flight.»",
+     "q": "Complete from the book, page 19: «The ...... realized that there had been a problem with his flight.»",
      "o": [
       "traveler",
       "realized",
       "there",
       "problem"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     }
    ]
   },
@@ -823,7 +823,7 @@ registerLesson({
       "While",
       "Until"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "أكمل: He had eaten ...... he went out.",
@@ -833,7 +833,7 @@ registerLesson({
       "while",
       "until"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "What does «by the time» mean?",
@@ -1063,7 +1063,7 @@ registerLesson({
       "until",
       "after"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "أكمل: The sun ...... brightly by the time we left the house this morning.",
@@ -1073,7 +1073,7 @@ registerLesson({
       "is shining",
       "shines"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "Which time conjunction does the book list with the past perfect?",
@@ -1083,7 +1083,7 @@ registerLesson({
       "therefore",
       "although"
      ],
-     "e": "From the book, page 173."
+     "e": "From the book, page 19."
     },
     {
      "q": "In the revision: which sentence orders events correctly?",

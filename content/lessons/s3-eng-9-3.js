@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 196: verbs + infinitive / verbs + gerund",
-   "html": "<p>Verbs + infinitive: want, need, hope, plan, decide, agree, refuse, offer, promise, seem, appear, tend. Examples: «Scientists want to discover more about black holes.» / «Astronomers hope to capture better images of distant galaxies.»</p><p>Verbs + gerund: enjoy, finish, avoid, suggest, practice, consider, imagine, mind, risk. Examples: «Scientists finished analyzing the telescope data.» / «I enjoy reading about space exploration.»</p><p>Choose the correct form: «Scientists hope to find evidence of life on Mars.» / «I suggest reading more about quantum physics.» / «The astronaut refused to comment on the mission.» / «We practice using the telescope every night.» / «They decided to postpone the spacewalk due to weather.»</p><p>Listening: «Scientists refuse to guess without evidence.» / «Many people enjoy imagining black holes as portals to other worlds.» / «Astronomers hope to reveal new discoveries soon.» / «Experts avoid making unproven theories.»</p><p class=\"pg\">📄 صفحة ١٩٧</p>"
+   "h": "From the book, page 42: verbs + infinitive / verbs + gerund",
+   "html": "<p>Verbs + infinitive: want, need, hope, plan, decide, agree, refuse, offer, promise, seem, appear, tend. Examples: «Scientists want to discover more about black holes.» / «Astronomers hope to capture better images of distant galaxies.»</p><p>Verbs + gerund: enjoy, finish, avoid, suggest, practice, consider, imagine, mind, risk. Examples: «Scientists finished analyzing the telescope data.» / «I enjoy reading about space exploration.»</p><p>Choose the correct form: «Scientists hope to find evidence of life on Mars.» / «I suggest reading more about quantum physics.» / «The astronaut refused to comment on the mission.» / «We practice using the telescope every night.» / «They decided to postpone the spacewalk due to weather.»</p><p>Listening: «Scientists refuse to guess without evidence.» / «Many people enjoy imagining black holes as portals to other worlds.» / «Astronomers hope to reveal new discoveries soon.» / «Experts avoid making unproven theories.»</p><p class=\"pg\">📄 صفحة ٤٣</p>"
   }
  ],
  "terms": [
@@ -293,7 +293,7 @@ registerLesson({
       "اسم المفعول",
       "المصدر المجرد"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«They seem ... the answer.»",
@@ -398,7 +398,7 @@ registerLesson({
       "اسم الفاعل",
       "الماضي"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«Scientists finished analyzing the telescope data.» — ما الصيغة بعد (finished)؟",
@@ -408,7 +408,7 @@ registerLesson({
       "اسم المفعول",
       "الأمر"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "Which sentence about imagining life elsewhere is correct?",
@@ -548,7 +548,7 @@ registerLesson({
       "المضارع البسيط",
       "اسم الفاعل"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«Scientists hope to find evidence of life on Mars.» — أي صيغة تكمل الجملة كما في الكتاب؟",
@@ -558,7 +558,7 @@ registerLesson({
       "found",
       "find"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«I suggest reading more about quantum physics.» — أي صيغة تكمل الجملة كما في الكتاب؟",
@@ -568,7 +568,7 @@ registerLesson({
       "read",
       "to reading"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«The astronaut refused to comment on the mission.» — أي صيغة تكمل الجملة كما في الكتاب؟",
@@ -578,7 +578,7 @@ registerLesson({
       "comment",
       "to commenting"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«She tried ... the problem with a new method.» (experimented)",
@@ -598,7 +598,7 @@ registerLesson({
       "use",
       "to using"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«They decided to postpone the spacewalk due to weather.» — أي صيغة تكمل الجملة كما في الكتاب؟",
@@ -608,7 +608,7 @@ registerLesson({
       "postpone",
       "to postponing"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«Scientists refuse to guess without evidence.» — أي صيغة تكمل الجملة كما في الكتاب؟",
@@ -618,7 +618,7 @@ registerLesson({
       "guess",
       "to guessing"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«Many people enjoy imagining black holes as portals to other worlds.» — أي صيغة تكمل الجملة كما في الكتاب؟",
@@ -628,7 +628,7 @@ registerLesson({
       "imagine",
       "to imagining"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "What changes between «stop doing» and «stop to do»?",
@@ -733,7 +733,7 @@ registerLesson({
       "reveal",
       "to revealing"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "What does «astronomer» mean?",
@@ -751,14 +751,14 @@ registerLesson({
    "name": "Word forms and prepositions",
    "questions": [
     {
-     "q": "Complete from the book, page 196: «Verbs + ......: want, need, hope, plan, decide, agree, refuse, offer, promise, seem, appear, tend.»",
+     "q": "Complete from the book, page 42: «Verbs + ......: want, need, hope, plan, decide, agree, refuse, offer, promise, seem, appear, tend.»",
      "o": [
       "infinitive",
       "Verbs",
       "decide",
       "agree"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "The noun from «analyse» is ...",
@@ -863,7 +863,7 @@ registerLesson({
       "make",
       "to making"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«We enjoy ... about the universe.»",
@@ -893,7 +893,7 @@ registerLesson({
       "decide",
       "refuse"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "أي الأفعال الآتية يأخذ to + المصدر كما في قائمة الكتاب؟",
@@ -903,7 +903,7 @@ registerLesson({
       "finish",
       "avoid"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«Scientists want to discover more about black holes.» — أي الأفعال في الجملة من أفعال to + المصدر؟",
@@ -913,7 +913,7 @@ registerLesson({
       "black holes",
       "more"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«Scientists finished analyzing the telescope data.» — أي الأفعال في الجملة من أفعال المصدر بـ -ing؟",
@@ -923,7 +923,7 @@ registerLesson({
       "telescope",
       "scientists"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«Many people enjoy imagining black holes as portals to other worlds.» — ما معنى (portals to other worlds) في نص الكتاب؟",
@@ -933,7 +933,7 @@ registerLesson({
       "تلسكوبات فضائية",
       "اكتشافات جديدة"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«They decided to postpone the spacewalk due to weather.» — أي كلمة في الجملة تعني (delay to a later time)؟",
@@ -943,7 +943,7 @@ registerLesson({
       "spacewalk",
       "weather"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«I enjoy reading about space exploration.» — أي الأفعال يأخذ المصدر بـ -ing؟",
@@ -953,7 +953,7 @@ registerLesson({
       "about",
       "space"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     }
    ]
   },
@@ -1008,7 +1008,7 @@ registerLesson({
       "اسم مفعول",
       "حال"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«Astronomers hope to capture better images of distant galaxies.» — ما نوع (to capture)؟",
@@ -1018,7 +1018,7 @@ registerLesson({
       "اسم فاعل",
       "خبر"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "«The astronaut refused to comment on the mission.» — أي الأفعال يأخذ to + المصدر؟",
@@ -1028,7 +1028,7 @@ registerLesson({
       "mission",
       "on"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "In the revision: what does science depend on?",
@@ -1048,7 +1048,7 @@ registerLesson({
       "telescope",
       "every night"
      ],
-     "e": "From the book, page 196."
+     "e": "From the book, page 42."
     },
     {
      "q": "In the revision of «Universe's Mysteries (Infinitive and Gerund)»: Lesson 3 belongs to the unit ...",

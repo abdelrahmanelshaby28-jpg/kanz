@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 245: Review 4",
-   "html": "<p>From the book, page 245 (Review 4):</p><p>The teacher’s story was so inspiring that students wanted to try harder. The synonym of “inspiring” is motivational / moving.</p><p>The child was terrified when the lights suddenly went out. The synonym of “terrified” is frantic / fearful.</p><p>His kind words during my struggles were truly touching. The synonym of “touching” is moving / affecting.</p><p>Grammar (Review 4): I like the car which you bought last week.</p><p>My house is the smallest — comparative and superlative forms: smaller than, the smallest.</p><p>Question tags: He must be joking, mustn’t he? / He can’t be joking, can he?</p><p>Translation practice: hospitality reflects a universal truth; welcoming strangers with open arms; regardless of borders.</p><p class=\"pg\">📄 صفحة ٢٥٠</p>"
+   "h": "From the book, page 91: Review 4",
+   "html": "<p>From the book, page 91 (Review 4):</p><p>The teacher’s story was so inspiring that students wanted to try harder. The synonym of “inspiring” is motivational / moving.</p><p>The child was terrified when the lights suddenly went out. The synonym of “terrified” is frantic / fearful.</p><p>His kind words during my struggles were truly touching. The synonym of “touching” is moving / affecting.</p><p>Grammar (Review 4): I like the car which you bought last week.</p><p>My house is the smallest — comparative and superlative forms: smaller than, the smallest.</p><p>Question tags: He must be joking, mustn’t he? / He can’t be joking, can he?</p><p>Translation practice: hospitality reflects a universal truth; welcoming strangers with open arms; regardless of borders.</p><p class=\"pg\">📄 صفحة ٩٦</p>"
   }
  ],
  "terms": [
@@ -506,14 +506,14 @@ registerLesson({
      "e": "the hottest."
     },
     {
-     "q": "Complete from the book, page 245: «(Review 4): The ...... story was so inspiring that students wanted to try harder.»",
+     "q": "Complete from the book, page 91: «(Review 4): The ...... story was so inspiring that students wanted to try harder.»",
      "o": [
       "teacher’s",
       "Review",
       "story",
       "inspiring"
      ],
-     "e": "From the book, page 245."
+     "e": "From the book, page 91."
     },
     {
      "q": "Mount Everest is the ... mountain in the world.",
@@ -753,7 +753,7 @@ registerLesson({
       "small",
       "the most small"
      ],
-     "e": "From the book, page 245."
+     "e": "From the book, page 91."
     },
     {
      "q": "«Mount Everest is higher than all the other mountains.» (the highest) →",
@@ -818,7 +818,7 @@ registerLesson({
       "inside the borders",
       "beyond the cities"
      ],
-     "e": "From the book, page 245."
+     "e": "From the book, page 91."
     },
     {
      "q": "Which English sentence means «الضيافة تعكس حقيقة عالمية»؟",
@@ -828,7 +828,7 @@ registerLesson({
       "Hospitality refuses a universal truth.",
       "Hospitality hides a universal truth."
      ],
-     "e": "From the book, page 245."
+     "e": "From the book, page 91."
     },
     {
      "q": "Which sentence translates «التعاطف يربطنا أكثر مما تفرقنا الاختلافات»?",
@@ -848,7 +848,7 @@ registerLesson({
       "refusing strangers politely",
       "ignoring strangers"
      ],
-     "e": "From the book, page 245."
+     "e": "From the book, page 91."
     },
     {
      "q": "Which English phrase means «بغض النظر عن الحدود» (second review item)؟",
@@ -858,7 +858,7 @@ registerLesson({
       "inside the borders",
       "beyond the cities"
      ],
-     "e": "From the book, page 245."
+     "e": "From the book, page 91."
     },
     {
      "q": "Which sentence translates «الحكايات الشعبية تُنقل شفهيًا عبر الأجيال»?",
@@ -996,14 +996,14 @@ registerLesson({
      "e": "تراكيب مكرّرة."
     },
     {
-     "q": "Complete from the book, page 245: «The synonym of “inspiring” is ...... / moving.»",
+     "q": "Complete from the book, page 91: «The synonym of “inspiring” is ...... / moving.»",
      "o": [
       "motivational",
       "synonym",
       "inspiring",
       "moving"
      ],
-     "e": "From the book, page 245."
+     "e": "From the book, page 91."
     }
    ]
   },

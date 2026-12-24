@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 228: Comparing Works",
-   "html": "<p>From the book, page 228:</p><p>Comparisons in literature help readers appreciate how different writers express similar ideas in different ways.</p><p>Emily Dickinson’s poems are described as usually shorter but sometimes deeper than longer poems.</p><p>Comparatives compare two things: This movie is more exciting than the one we saw yesterday. My car is faster than yours.</p><p>Superlatives compare more than two: Ahmed is the tallest student in the class. Of all the shops, this one is the cheapest.</p><p>This exam was better than the last one.</p><p>A novel can be as inspiring as a poem.</p><p class=\"pg\">📄 صفحة ٢٢٩</p>"
+   "h": "From the book, page 74: Comparing Works",
+   "html": "<p>From the book, page 74:</p><p>Comparisons in literature help readers appreciate how different writers express similar ideas in different ways.</p><p>Emily Dickinson’s poems are described as usually shorter but sometimes deeper than longer poems.</p><p>Comparatives compare two things: This movie is more exciting than the one we saw yesterday. My car is faster than yours.</p><p>Superlatives compare more than two: Ahmed is the tallest student in the class. Of all the shops, this one is the cheapest.</p><p>This exam was better than the last one.</p><p>A novel can be as inspiring as a poem.</p><p class=\"pg\">📄 صفحة ٧٥</p>"
   }
  ],
  "terms": [
@@ -463,7 +463,7 @@ registerLesson({
       "then",
       "as"
      ],
-     "e": "From the book, page 228."
+     "e": "From the book, page 74."
     },
     {
      "q": "«Egypt has the most beautiful tourist sites.» (than) →",

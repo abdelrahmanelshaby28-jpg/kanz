@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 267–268: Justice and Revenge",
-   "html": "<p>From the book, pages 267–268 (Chapter 10):</p><p>Now the time had come. The Count of Monte Cristo would begin to strike.</p><p>The first test was Caderousse, the greedy neighbor who had kept silent during Edmond’s arrest.</p><p>One stormy night, Caderousse attempted to steal a diamond from a jeweler.</p><p>“Your greed destroyed you, Caderousse,” he said coldly.</p><p>The Count left silently. “Justice had been served.”</p><p>Now the Count prepared a punishment worse than death; he would destroy Villefort’s family name.</p><p>Fernand, once a hero, was now branded a traitor.</p><p>“Edmond, if you ever loved me, spare my son.”</p><p class=\"pg\">📄 صفحة ٢٦٩</p>"
+   "html": "<p>From the book, pages 15–16 (Chapter 10):</p><p>Now the time had come. The Count of Monte Cristo would begin to strike.</p><p>The first test was Caderousse, the greedy neighbor who had kept silent during Edmond’s arrest.</p><p>One stormy night, Caderousse attempted to steal a diamond from a jeweler.</p><p>“Your greed destroyed you, Caderousse,” he said coldly.</p><p>The Count left silently. “Justice had been served.”</p><p>Now the Count prepared a punishment worse than death; he would destroy Villefort’s family name.</p><p>Fernand, once a hero, was now branded a traitor.</p><p>“Edmond, if you ever loved me, spare my son.”</p><p class=\"pg\">📄 صفحة ١٧</p>"
   }
  ],
  "terms": [

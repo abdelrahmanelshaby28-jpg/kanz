@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 194–195: Misconception",
-   "html": "<p>From the book, pages 194–195:</p><p>Listening: Black holes may help galaxies stay together. The event horizon is the edge of a black hole.</p><p>Match: invisible = something that cannot be seen; trapdoor = a secret or hidden door; horizon = the line where the earth or the sky seem to meet.</p><p>Main idea: Black holes are both mysterious and important.</p><p>“Myth or Fact?”: Student A: I heard black holes swallow everything in space. Is that true? Student B: That’s a myth! They only pull in things that get very close. For example, if the Sun became a black hole, Earth would stay in orbit.</p><p>Student A: Oh, I see. So, they’re like vacuum cleaners? Student B: Exactly!</p><p>Myth examples: Black holes can swallow the whole galaxy. We can see black holes directly with telescopes.</p><p>Black holes are dark, so they don’t give off any energy.</p><p>Light cannot escape from black holes; no light escapes from them.</p><p>Passive: Black holes are studied by scientists. A new galaxy was discovered.</p><p>Black holes are described as mysterious objects.</p><p class=\"pg\">📄 صفحة ١٩٥</p>"
+   "html": "<p>From the book, pages 40–41:</p><p>Listening: Black holes may help galaxies stay together. The event horizon is the edge of a black hole.</p><p>Match: invisible = something that cannot be seen; trapdoor = a secret or hidden door; horizon = the line where the earth or the sky seem to meet.</p><p>Main idea: Black holes are both mysterious and important.</p><p>“Myth or Fact?”: Student A: I heard black holes swallow everything in space. Is that true? Student B: That’s a myth! They only pull in things that get very close. For example, if the Sun became a black hole, Earth would stay in orbit.</p><p>Student A: Oh, I see. So, they’re like vacuum cleaners? Student B: Exactly!</p><p>Myth examples: Black holes can swallow the whole galaxy. We can see black holes directly with telescopes.</p><p>Black holes are dark, so they don’t give off any energy.</p><p>Light cannot escape from black holes; no light escapes from them.</p><p>Passive: Black holes are studied by scientists. A new galaxy was discovered.</p><p>Black holes are described as mysterious objects.</p><p class=\"pg\">📄 صفحة ٤١</p>"
   }
  ],
  "terms": [
@@ -171,14 +171,14 @@ registerLesson({
    "name": "Vocabulary: match the meanings (a)",
    "questions": [
     {
-     "q": "Complete from the book, page 194: «Black holes are dark, so they don’t give off any .......»",
+     "q": "Complete from the book, page 40: «Black holes are dark, so they don’t give off any .......»",
      "o": [
       "energy",
       "Black",
       "holes",
       "don’t"
      ],
-     "e": "From the book, page 194."
+     "e": "From the book, page 40."
     },
     {
      "q": "What is a «trapdoor»?",
@@ -391,14 +391,14 @@ registerLesson({
      "e": "حقيقة علمية."
     },
     {
-     "q": "Complete from the book, page 194: «Light cannot escape from black holes; no light ...... from them.»",
+     "q": "Complete from the book, page 40: «Light cannot escape from black holes; no light ...... from them.»",
      "o": [
       "escapes",
       "Light",
       "cannot",
       "escape"
      ],
-     "e": "From the book, page 194."
+     "e": "From the book, page 40."
     },
     {
      "q": "What does a scientist need before accepting a theory?",
@@ -821,14 +821,14 @@ registerLesson({
      "e": "was tested."
     },
     {
-     "q": "Complete from the book, page 194: «Passive: Black holes are studied by .......»",
+     "q": "Complete from the book, page 40: «Passive: Black holes are studied by .......»",
      "o": [
       "scientists",
       "Passive",
       "Black",
       "holes"
      ],
-     "e": "From the book, page 194."
+     "e": "From the book, page 40."
     },
     {
      "q": "Complete: «Black holes ... as mysterious objects.»",
@@ -886,24 +886,24 @@ registerLesson({
      "e": "mysterious."
     },
     {
-     "q": "Complete from the book, page 194: «Black holes are described as ...... objects.»",
+     "q": "Complete from the book, page 40: «Black holes are described as ...... objects.»",
      "o": [
       "mysterious",
       "Black",
       "holes",
       "described"
      ],
-     "e": "From the book, page 194."
+     "e": "From the book, page 40."
     },
     {
-     "q": "Complete from the book, page 194: «......: Black holes may help galaxies stay together.»",
+     "q": "Complete from the book, page 40: «......: Black holes may help galaxies stay together.»",
      "o": [
       "Listening",
       "Black",
       "holes",
       "galaxies"
      ],
-     "e": "From the book, page 194."
+     "e": "From the book, page 40."
     },
     {
      "q": "Objects close ... a black hole are pulled in.",
@@ -1041,14 +1041,14 @@ registerLesson({
      "e": "تصحيح مهذّب."
     },
     {
-     "q": "Complete from the book, page 194: «Main idea: Black holes are both ...... and important.»",
+     "q": "Complete from the book, page 40: «Main idea: Black holes are both ...... and important.»",
      "o": [
       "mysterious",
       "Black",
       "holes",
       "important"
      ],
-     "e": "From the book, page 194."
+     "e": "From the book, page 40."
     },
     {
      "q": "Revision of «Misconception» — Lesson 2 belongs to the unit ...",

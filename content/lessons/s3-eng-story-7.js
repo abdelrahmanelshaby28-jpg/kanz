@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 255–256: Escape to Freedom",
-   "html": "<p>From the book, pages 255–256 (Chapter 7):</p><p>The sea was now his road. Edmond Dantès had left behind the terrible walls of Château d’If and stood reborn as a free man.</p><p>His heart still carried scars from years of suffering, but his spirit was unbroken.</p><p>After escaping, Edmond worked on different ships under false names. He had the strong body of a sailor and the sharp mind of a leader.</p><p>One evening, Edmond joined a group of smugglers sailing between Italy and Corsica.</p><p>It was with these smugglers that he returned to the island of Monte Cristo. Edmond knew it was the key to his destiny.</p><p>Edmond could hardly believe his eyes when he opened the chest full of gold and jewels.</p><p>The treasure was greater than his wildest dreams.</p><p>He remembered Abbé Faria’s words: This treasure is yours. Use it wisely.</p><p>He whispered to himself: “I will be the Count of Monte Cristo.”</p><p class=\"pg\">📄 صفحة ٢٥٦–٢٥٨</p>"
+   "html": "<p>From the book, pages 3–4 (Chapter 7):</p><p>The sea was now his road. Edmond Dantès had left behind the terrible walls of Château d’If and stood reborn as a free man.</p><p>His heart still carried scars from years of suffering, but his spirit was unbroken.</p><p>After escaping, Edmond worked on different ships under false names. He had the strong body of a sailor and the sharp mind of a leader.</p><p>One evening, Edmond joined a group of smugglers sailing between Italy and Corsica.</p><p>It was with these smugglers that he returned to the island of Monte Cristo. Edmond knew it was the key to his destiny.</p><p>Edmond could hardly believe his eyes when he opened the chest full of gold and jewels.</p><p>The treasure was greater than his wildest dreams.</p><p>He remembered Abbé Faria’s words: This treasure is yours. Use it wisely.</p><p>He whispered to himself: “I will be the Count of Monte Cristo.”</p><p class=\"pg\">📄 صفحة ٤–٦</p>"
   }
  ],
  "terms": [
@@ -231,14 +231,14 @@ registerLesson({
      "e": "لمعرفة ما حدث."
     },
     {
-     "q": "Complete from the book, page 255: «Edmond Dantès had left behind the ...... walls of Château d’If and stood reborn as a free man.»",
+     "q": "Complete from the book, page 3: «Edmond Dantès had left behind the ...... walls of Château d’If and stood reborn as a free man.»",
      "o": [
       "terrible",
       "Edmond",
       "behind",
       "walls"
      ],
-     "e": "From the book, page 255."
+     "e": "From the book, page 3."
     },
     {
      "q": "What happened to Mercédès?",

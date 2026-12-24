@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 189: A Descriptive Essay",
-   "html": "<p>From the book, page 189:</p><p>A descriptive essay uses vivid language to describe a person, place, object, or experience; the goal is to make the reader feel like they are right there, using the five senses: sight, sound, smell, taste, and touch.</p><p>From the essay “A Beach at Sunset”: I stand on the soft sand and feel the cool evening wind on my face.</p><p>The sea shines with light, like glass reflecting fire.</p><p>The air smells of salt and also of food from a small café nearby.</p><p>Small children play near the water, laughing as their footprints disappear under the waves.</p><p>Structure: Introduction – introduce the topic; then describe using strong adjectives, similes and metaphors.</p><p>A simile compares using like or as; a metaphor says something is something else.</p><p class=\"pg\">📄 صفحة ١٩٠</p>"
+   "h": "From the book, page 35: A Descriptive Essay",
+   "html": "<p>From the book, page 35:</p><p>A descriptive essay uses vivid language to describe a person, place, object, or experience; the goal is to make the reader feel like they are right there, using the five senses: sight, sound, smell, taste, and touch.</p><p>From the essay “A Beach at Sunset”: I stand on the soft sand and feel the cool evening wind on my face.</p><p>The sea shines with light, like glass reflecting fire.</p><p>The air smells of salt and also of food from a small café nearby.</p><p>Small children play near the water, laughing as their footprints disappear under the waves.</p><p>Structure: Introduction – introduce the topic; then describe using strong adjectives, similes and metaphors.</p><p>A simile compares using like or as; a metaphor says something is something else.</p><p class=\"pg\">📄 صفحة ٣٦</p>"
   }
  ],
  "terms": [
@@ -248,7 +248,7 @@ registerLesson({
       "كناية",
       "مبالغة"
      ],
-     "e": "From the book, page 189."
+     "e": "From the book, page 35."
     },
     {
      "q": "أي حاسة يستخدمها الكاتب في «The air smells of salt»؟",
@@ -258,7 +258,7 @@ registerLesson({
       "حاسة اللمس",
       "حاسة البصر"
      ],
-     "e": "From the book, page 189."
+     "e": "From the book, page 35."
     },
     {
      "q": "Which is a weak description?",
@@ -696,14 +696,14 @@ registerLesson({
    "name": "Complete the images (3)",
    "questions": [
     {
-     "q": "Complete from the book, page 189: «From the essay “A Beach at Sunset”: I stand on the soft sand and feel the cool ...... wind on my face.»",
+     "q": "Complete from the book, page 35: «From the essay “A Beach at Sunset”: I stand on the soft sand and feel the cool ...... wind on my face.»",
      "o": [
       "evening",
       "essay",
       "Beach",
       "Sunset"
      ],
-     "e": "From the book, page 189."
+     "e": "From the book, page 35."
     },
     {
      "q": "What does a descriptive essay use to make the reader feel present?",
@@ -716,14 +716,14 @@ registerLesson({
      "e": "استعارة."
     },
     {
-     "q": "Complete from the book, page 189: «The sea shines with light, like glass ...... fire.»",
+     "q": "Complete from the book, page 35: «The sea shines with light, like glass ...... fire.»",
      "o": [
       "reflecting",
       "shines",
       "light",
       "glass"
      ],
-     "e": "From the book, page 189."
+     "e": "From the book, page 35."
     },
     {
      "q": "Which structure does the book give for a descriptive essay?",
@@ -756,14 +756,14 @@ registerLesson({
      "e": "metaphor."
     },
     {
-     "q": "Complete from the book, page 189: «Small children play near the water, laughing as their ...... disappear under the waves.»",
+     "q": "Complete from the book, page 35: «Small children play near the water, laughing as their ...... disappear under the waves.»",
      "o": [
       "footprints",
       "Small",
       "children",
       "water"
      ],
-     "e": "From the book, page 189."
+     "e": "From the book, page 35."
     },
     {
      "q": "Which image suits a night scene?",
@@ -906,14 +906,14 @@ registerLesson({
    "name": "Word forms and prepositions",
    "questions": [
     {
-     "q": "Complete from the book, page 189: «Structure: ...... – introduce the topic; then describe using strong adjectives, similes and metaphors.»",
+     "q": "Complete from the book, page 35: «Structure: ...... – introduce the topic; then describe using strong adjectives, similes and metaphors.»",
      "o": [
       "Introduction",
       "Structure",
       "introduce",
       "topic"
      ],
-     "e": "From the book, page 189."
+     "e": "From the book, page 35."
     },
     {
      "q": "The adverb from «gentle» is ...",
@@ -1061,14 +1061,14 @@ registerLesson({
      "e": "enormous."
     },
     {
-     "q": "Complete from the book, page 189: «A simile ...... using like or as; a metaphor says something is something else.»",
+     "q": "Complete from the book, page 35: «A simile ...... using like or as; a metaphor says something is something else.»",
      "o": [
       "compares",
       "simile",
       "using",
       "metaphor"
      ],
-     "e": "From the book, page 189."
+     "e": "From the book, page 35."
     },
     {
      "q": "In the revision: what does the conclusion do?",
@@ -1091,14 +1091,14 @@ registerLesson({
      "e": "finally."
     },
     {
-     "q": "Complete from the book, page 189: «A descriptive essay uses vivid language to ...... a person, place, object, or experience; the goal is to make the reader feel like they are right there, using the five senses: sight, sound, smell, taste, and touch.»",
+     "q": "Complete from the book, page 35: «A descriptive essay uses vivid language to ...... a person, place, object, or experience; the goal is to make the reader feel like they are right there, using the five senses: sight, sound, smell, taste, and touch.»",
      "o": [
       "describe",
       "descriptive",
       "essay",
       "vivid"
      ],
-     "e": "From the book, page 189."
+     "e": "From the book, page 35."
     },
     {
      "q": "Revision of «A Descriptive Essay» — Lesson 5 belongs to the unit ...",

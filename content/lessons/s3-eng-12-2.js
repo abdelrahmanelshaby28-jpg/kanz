@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 237: Apprenticeships",
-   "html": "<p>From the book, page 237:</p><p>Vocabulary: apprenticeship = a period of training in a job; terrified = very scared; rehearsal = practice before the final performance; inspiring = motivating and encouraging.</p><p>Listening: Mona found a job in publishing after graduation; she took a part-time tailoring course while working in a shop; her first task was to iron costumes; she was nervous when her waistcoat appeared in the rehearsal; she is not guaranteed a job after finishing her apprenticeship.</p><p>Questions: What did Mona study at university? Where did she get her apprenticeship? What was the first piece of clothing she was asked to make? How many applicants did she beat to win the apprenticeship?</p><p class=\"pg\">📄 صفحة ٢٣٨</p>"
+   "h": "From the book, page 83: Apprenticeships",
+   "html": "<p>From the book, page 83:</p><p>Vocabulary: apprenticeship = a period of training in a job; terrified = very scared; rehearsal = practice before the final performance; inspiring = motivating and encouraging.</p><p>Listening: Mona found a job in publishing after graduation; she took a part-time tailoring course while working in a shop; her first task was to iron costumes; she was nervous when her waistcoat appeared in the rehearsal; she is not guaranteed a job after finishing her apprenticeship.</p><p>Questions: What did Mona study at university? Where did she get her apprenticeship? What was the first piece of clothing she was asked to make? How many applicants did she beat to win the apprenticeship?</p><p class=\"pg\">📄 صفحة ٨٤</p>"
   }
  ],
  "terms": [
@@ -228,7 +228,7 @@ registerLesson({
       "rehearsal",
       "costumes"
      ],
-     "e": "From the book, page 237."
+     "e": "From the book, page 83."
     },
     {
      "q": "Which word in the listening text means «practice before the final performance»?",
@@ -238,7 +238,7 @@ registerLesson({
       "terrified",
       "inspiring"
      ],
-     "e": "From the book, page 237."
+     "e": "From the book, page 83."
     },
     {
      "q": "What was Mona’s part-time course while working in a shop, according to the listening?",
@@ -248,7 +248,7 @@ registerLesson({
       "an acting course",
       "a design course"
      ],
-     "e": "From the book, page 237."
+     "e": "From the book, page 83."
     },
     {
      "q": "According to the listening, is Mona guaranteed a job after finishing her apprenticeship?",
@@ -258,7 +258,7 @@ registerLesson({
       "She already has a job",
       "She refused the job"
      ],
-     "e": "From the book, page 237."
+     "e": "From the book, page 83."
     },
     {
      "q": "What was Mona’s first task in the apprenticeship, according to the listening?",
@@ -268,7 +268,7 @@ registerLesson({
       "to sell clothes",
       "to teach tailoring"
      ],
-     "e": "From the book, page 237."
+     "e": "From the book, page 83."
     }
    ]
   },
@@ -726,14 +726,14 @@ registerLesson({
      "e": "سبب."
     },
     {
-     "q": "Complete from the book, page 237: «What was the first piece of ...... she was asked to make?»",
+     "q": "Complete from the book, page 83: «What was the first piece of ...... she was asked to make?»",
      "o": [
       "clothing",
       "first",
       "piece",
       "asked"
      ],
-     "e": "From the book, page 237."
+     "e": "From the book, page 83."
     },
     {
      "q": "Which sentence uses «so that» correctly?",
@@ -838,7 +838,7 @@ registerLesson({
       "rehearsal",
       "apprenticeship"
      ],
-     "e": "From the book, page 237."
+     "e": "From the book, page 83."
     },
     {
      "q": "Which word from the listening means «motivating and encouraging»?",
@@ -848,7 +848,7 @@ registerLesson({
       "rehearsal",
       "apprenticeship"
      ],
-     "e": "From the book, page 237."
+     "e": "From the book, page 83."
     }
    ]
   },

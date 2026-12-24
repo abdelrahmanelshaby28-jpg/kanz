@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 263–265: A New Identity",
-   "html": "<p>From the book, pages 263–265 (Chapter 9):</p><p>Paris was a city where appearances mattered.</p><p>Masks and Disguises: he had learned to play roles, to wear masks.</p><p>At times, he appeared as the mysterious Count, charming and untouchable.</p><p>Some feared him; others admired him. But all wanted to know him.</p><p>He confessed his bitterness and greed.</p><p class=\"pg\">📄 صفحة ٢٦٥–٢٦٦</p>"
+   "html": "<p>From the book, pages 11–13 (Chapter 9):</p><p>Paris was a city where appearances mattered.</p><p>Masks and Disguises: he had learned to play roles, to wear masks.</p><p>At times, he appeared as the mysterious Count, charming and untouchable.</p><p>Some feared him; others admired him. But all wanted to know him.</p><p>He confessed his bitterness and greed.</p><p class=\"pg\">📄 صفحة ١٣–١٤</p>"
   }
  ],
  "terms": [
@@ -286,14 +286,14 @@ registerLesson({
      "e": "مصرفي ثري."
     },
     {
-     "q": "Complete from the book, page 263: «(Chapter 9): Paris was a city where ...... mattered.»",
+     "q": "Complete from the book, page 11: «(Chapter 9): Paris was a city where ...... mattered.»",
      "o": [
       "appearances",
       "Chapter",
       "Paris",
       "mattered"
      ],
-     "e": "From the book, page 263."
+     "e": "From the book, page 11."
     },
     {
      "q": "What had Villefort become?",
@@ -766,14 +766,14 @@ registerLesson({
      "e": "ضعف."
     },
     {
-     "q": "Complete from the book, page 263: «At times, he appeared as the mysterious Count, charming and .......»",
+     "q": "Complete from the book, page 11: «At times, he appeared as the mysterious Count, charming and .......»",
      "o": [
       "untouchable",
       "times",
       "appeared",
       "mysterious"
      ],
-     "e": "From the book, page 263."
+     "e": "From the book, page 11."
     },
     {
      "q": "What does «he confessed his bitterness and greed» mean?",
@@ -786,14 +786,14 @@ registerLesson({
      "e": "From the book, pp. 263–265."
     },
     {
-     "q": "Complete from the book, page 263: «Masks and ......: he had learned to play roles, to wear masks.»",
+     "q": "Complete from the book, page 11: «Masks and ......: he had learned to play roles, to wear masks.»",
      "o": [
       "Disguises",
       "Masks",
       "learned",
       "roles"
      ],
-     "e": "From the book, page 263."
+     "e": "From the book, page 11."
     }
    ]
   },
@@ -996,14 +996,14 @@ registerLesson({
      "e": "الانتقام يغيّر صاحبه."
     },
     {
-     "q": "Complete from the book, page 263: «From the book, pages 263–265 (Chapter 9): Paris was a city where appearances .......»",
+     "q": "Complete from the book, page 11: «From the book, pages 11–13 (Chapter 9): Paris was a city where appearances .......»",
      "o": [
       "mattered",
       "pages",
       "Chapter",
       "Paris"
      ],
-     "e": "From the book, page 263."
+     "e": "From the book, page 11."
     }
    ]
   },

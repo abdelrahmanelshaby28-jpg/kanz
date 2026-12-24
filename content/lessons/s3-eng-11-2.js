@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 226: Voices in Literature",
-   "html": "<p>From the book, page 226:</p><p>Vocabulary: escape = a way to get free from daily life or problems; discipline = control and regular practice; isolating = the act of being alone or cut off; feedback = response or opinion given about your work; rejection = the refusal or failure to accept something.</p><p>Daniel’s inspiration to write came from reading books in the library; he writes every morning as a daily habit.</p><p>Grammar: used to + infinitive describes a past habit; be used to + gerund describes something familiar.</p><p>Linking: because of + noun; in order to + infinitive.</p><p class=\"pg\">📄 صفحة ٢٢٧</p>"
+   "h": "From the book, page 72: Voices in Literature",
+   "html": "<p>From the book, page 72:</p><p>Vocabulary: escape = a way to get free from daily life or problems; discipline = control and regular practice; isolating = the act of being alone or cut off; feedback = response or opinion given about your work; rejection = the refusal or failure to accept something.</p><p>Daniel’s inspiration to write came from reading books in the library; he writes every morning as a daily habit.</p><p>Grammar: used to + infinitive describes a past habit; be used to + gerund describes something familiar.</p><p>Linking: because of + noun; in order to + infinitive.</p><p class=\"pg\">📄 صفحة ٧٣</p>"
   }
  ],
  "terms": [
@@ -238,7 +238,7 @@ registerLesson({
       "rejection",
       "escape"
      ],
-     "e": "From the book, page 226."
+     "e": "From the book, page 72."
     },
     {
      "q": "Which word describes writing alone for hours?",
@@ -258,7 +258,7 @@ registerLesson({
       "isolating",
       "discipline"
      ],
-     "e": "From the book, page 226."
+     "e": "From the book, page 72."
     },
     {
      "q": "Which word from the listening list means «the refusal or failure to accept something»?",
@@ -268,7 +268,7 @@ registerLesson({
       "escape",
       "discipline"
      ],
-     "e": "From the book, page 226."
+     "e": "From the book, page 72."
     }
    ]
   },
@@ -828,7 +828,7 @@ registerLesson({
       "rejection",
       "escape"
      ],
-     "e": "From the book, page 226."
+     "e": "From the book, page 72."
     },
     {
      "q": "In «Voices in Literature»: which collocation is correct?",

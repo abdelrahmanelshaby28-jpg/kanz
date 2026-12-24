@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 232: My First Poem",
-   "html": "<p>From the book, page 232:</p><p>A poem is a type of writing that expresses feelings and ideas through images and rhythm.</p><p>How to write a simple poem: 1. Choose a topic (nature, friendship, dreams, school, family). 2. Think of feelings and images. 3. Use adjectives and comparisons (bright, quiet, as tall as a tree). 4. Keep lines short. 5. Rhyme (cat/hat, sing/wing) — but rhyme is not always necessary.</p><p>Wordsworth: “I wandered lonely as a cloud / That floats on high o’er vales and hills.”</p><p>Example lines: “Golden flowers, / Dancing by the lake, / Whispering trees, / Clouds above the hills.”</p><p>Wordsworth used rhyme: cloud / crowd, hills / daffodils, trees / breeze.</p><p class=\"pg\">📄 صفحة ٢٣٣</p>"
+   "h": "From the book, page 78: My First Poem",
+   "html": "<p>From the book, page 78:</p><p>A poem is a type of writing that expresses feelings and ideas through images and rhythm.</p><p>How to write a simple poem: 1. Choose a topic (nature, friendship, dreams, school, family). 2. Think of feelings and images. 3. Use adjectives and comparisons (bright, quiet, as tall as a tree). 4. Keep lines short. 5. Rhyme (cat/hat, sing/wing) — but rhyme is not always necessary.</p><p>Wordsworth: “I wandered lonely as a cloud / That floats on high o’er vales and hills.”</p><p>Example lines: “Golden flowers, / Dancing by the lake, / Whispering trees, / Clouds above the hills.”</p><p>Wordsworth used rhyme: cloud / crowd, hills / daffodils, trees / breeze.</p><p class=\"pg\">📄 صفحة ٧٩</p>"
   }
  ],
  "terms": [
@@ -563,7 +563,7 @@ registerLesson({
       "Golden trees",
       "Lonely trees"
      ],
-     "e": "From the book, page 232."
+     "e": "From the book, page 78."
     },
     {
      "q": "Which noun suits «the sea»?",
@@ -598,7 +598,7 @@ registerLesson({
       "dreams",
       "family"
      ],
-     "e": "From the book, page 232."
+     "e": "From the book, page 78."
     },
     {
      "q": "«Like ... in the sky.» Which phrase fits best?",
@@ -618,7 +618,7 @@ registerLesson({
       "bright as the sun",
       "soft as silk"
      ],
-     "e": "From the book, page 232."
+     "e": "From the book, page 78."
     },
     {
      "q": "«You always ... .» Which phrase completes the poem best?",

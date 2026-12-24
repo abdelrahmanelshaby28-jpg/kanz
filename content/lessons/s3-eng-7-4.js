@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 175: A New Experience",
-   "html": "<p>From the book, page 175:</p><p>Last winter, I traveled abroad for the first time. I had always dreamed of visiting Japan, and finally, the moment came.</p><p>By the time I boarded the plane, I had already packed everything I needed—my clothes, travel guide, and camera.</p><p>The staff had been helping travelers from all over the world find their luggage and navigate the terminal.</p><p>It felt exciting but also a little overwhelming.</p><p>I had been practicing basic Japanese phrases for months, and now I could finally use them.</p><p>I had read about this before, but experiencing it in person was completely different.</p><p>Traveling to Japan wasn’t just a trip—it had been a new experience that changed the way I saw the world.</p><p class=\"pg\">📄 صفحة ١٧٥</p>"
+   "h": "From the book, page 21: A New Experience",
+   "html": "<p>From the book, page 21:</p><p>Last winter, I traveled abroad for the first time. I had always dreamed of visiting Japan, and finally, the moment came.</p><p>By the time I boarded the plane, I had already packed everything I needed—my clothes, travel guide, and camera.</p><p>The staff had been helping travelers from all over the world find their luggage and navigate the terminal.</p><p>It felt exciting but also a little overwhelming.</p><p>I had been practicing basic Japanese phrases for months, and now I could finally use them.</p><p>I had read about this before, but experiencing it in person was completely different.</p><p>Traveling to Japan wasn’t just a trip—it had been a new experience that changed the way I saw the world.</p><p class=\"pg\">📄 صفحة ٢١</p>"
   }
  ],
  "terms": [
@@ -303,7 +303,7 @@ registerLesson({
       "المضارع التام",
       "المستقبل المستمر"
      ],
-     "e": "From the book, page 175."
+     "e": "From the book, page 21."
     },
     {
      "q": "«I had been practising Japanese phrases for months.» The tense emphasises ...",
@@ -356,14 +356,14 @@ registerLesson({
      "e": "had dreamed."
     },
     {
-     "q": "Complete from the book, page 175: «By the time I boarded the plane, I had already packed ...... I needed—my clothes, travel guide, and camera.»",
+     "q": "Complete from the book, page 21: «By the time I boarded the plane, I had already packed ...... I needed—my clothes, travel guide, and camera.»",
      "o": [
       "everything",
       "boarded",
       "plane",
       "already"
      ],
-     "e": "From the book, page 175."
+     "e": "From the book, page 21."
     },
     {
      "q": "Why does the writer use the past perfect so often?",
@@ -478,7 +478,7 @@ registerLesson({
       "ramen",
       "luggage"
      ],
-     "e": "From the book, page 175."
+     "e": "From the book, page 21."
     }
    ]
   },
@@ -763,7 +763,7 @@ registerLesson({
       "“The station signs were in Japanese.”",
       "“I went to a small ramen shop.”"
      ],
-     "e": "From the book, page 175."
+     "e": "From the book, page 21."
     },
     {
      "q": "Which detail makes a presentation more interesting?",
@@ -821,14 +821,14 @@ registerLesson({
      "e": "preparation."
     },
     {
-     "q": "Complete from the book, page 175: «The staff had been helping ...... from all over the world find their luggage and navigate the terminal.»",
+     "q": "Complete from the book, page 21: «The staff had been helping ...... from all over the world find their luggage and navigate the terminal.»",
      "o": [
       "travelers",
       "staff",
       "helping",
       "world"
      ],
-     "e": "From the book, page 175."
+     "e": "From the book, page 21."
     },
     {
      "q": "The noun from «excite» is ...",
@@ -1008,7 +1008,7 @@ registerLesson({
       "سهل",
       "مضحك"
      ],
-     "e": "From the book, page 175."
+     "e": "From the book, page 21."
     },
     {
      "q": "In the revision: what did the writer buy before leaving the airport?",
@@ -1048,7 +1048,7 @@ registerLesson({
       "قراءته فقط",
       "تخيله"
      ],
-     "e": "From the book, page 175."
+     "e": "From the book, page 21."
     },
     {
      "q": "Revision of «A New Experience» — Lesson 4 belongs to the unit ...",

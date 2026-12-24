@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 185–186: Active and Passive Voice",
-   "html": "<p>From the book, pages 185–186:</p><p>Egypt borders three countries.</p><p>The Suez Canal was opened in 1869.</p><p>Tourists visit the Pyramids every year.</p><p>Arabic is spoken throughout Egypt.</p><p>The Nile River has been called Egypt's lifeline.</p><p>Ferdinand de Lesseps designed the Suez Canal.</p><p>Workers completed the project in 1869.</p><p>Ships carry millions of tons of cargo through the canal.</p><p>Engineers built the canal.</p><p>The chef has prepared a five-star meal.</p><p>The packages are being delivered by the delivery service.</p><p>They played the new song on the radio.</p><p>The concert was enjoyed by thousands of fans.</p><p>Egypt is situated at the crossroads of Africa and Asia.</p><p>The Suez Canal was constructed in the 19th century and transformed global shipping.</p><p>The Egyptian government collects significant revenue from canal fees.</p><p>The Pyramids were built by ancient Egyptians thousands of years ago.</p><p class=\"pg\">📄 صفحة ١٨٥</p>"
+   "html": "<p>From the book, pages 31–32:</p><p>Egypt borders three countries.</p><p>The Suez Canal was opened in 1869.</p><p>Tourists visit the Pyramids every year.</p><p>Arabic is spoken throughout Egypt.</p><p>The Nile River has been called Egypt's lifeline.</p><p>Ferdinand de Lesseps designed the Suez Canal.</p><p>Workers completed the project in 1869.</p><p>Ships carry millions of tons of cargo through the canal.</p><p>Engineers built the canal.</p><p>The chef has prepared a five-star meal.</p><p>The packages are being delivered by the delivery service.</p><p>They played the new song on the radio.</p><p>The concert was enjoyed by thousands of fans.</p><p>Egypt is situated at the crossroads of Africa and Asia.</p><p>The Suez Canal was constructed in the 19th century and transformed global shipping.</p><p>The Egyptian government collects significant revenue from canal fees.</p><p>The Pyramids were built by ancient Egyptians thousands of years ago.</p><p class=\"pg\">📄 صفحة ٣١</p>"
   }
  ],
  "terms": [
@@ -1031,14 +1031,14 @@ registerLesson({
      "e": "are being delivered."
     },
     {
-     "q": "Complete from the book, page 185: «...... de Lesseps designed the Suez Canal.»",
+     "q": "Complete from the book, page 31: «...... de Lesseps designed the Suez Canal.»",
      "o": [
       "Ferdinand",
       "Lesseps",
       "designed",
       "Canal"
      ],
-     "e": "From the book, page 185."
+     "e": "From the book, page 31."
     },
     {
      "q": "In the revision: what do Egypt and Greece have in common?",

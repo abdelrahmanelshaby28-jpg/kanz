@@ -6,17 +6,17 @@ registerLesson({
   {
    "icon": "🏯",
    "h": "The Middle Kingdom",
-   "html": "\n      <p>عُرفت الصين القديمة بـ«<b>المملكة الوسطى</b>» لأنها اعتبرت نفسها مركز العالم. وحكمت أسر قوية مثل <b>Shang</b> و<b>Zhou</b> و<b>Han</b> أراضي واسعة وشكّلت الثقافة والتقاليد.</p>\n      <p>ومن أعظم إنجازاتها <b>سور الصين العظيم</b> الذي بُني لحماية الشعب من <b>الغزوات الشمالية</b>.</p>\n      <p class=\"pg\">📄 صفحة ١٨٧</p>\n    "
+   "html": "\n      <p>عُرفت الصين القديمة بـ«<b>المملكة الوسطى</b>» لأنها اعتبرت نفسها مركز العالم. وحكمت أسر قوية مثل <b>Shang</b> و<b>Zhou</b> و<b>Han</b> أراضي واسعة وشكّلت الثقافة والتقاليد.</p>\n      <p>ومن أعظم إنجازاتها <b>سور الصين العظيم</b> الذي بُني لحماية الشعب من <b>الغزوات الشمالية</b>.</p>\n      <p class=\"pg\">📄 صفحة ٣٣</p>\n    "
   },
   {
    "icon": "📘",
-   "h": "From the book, page 186: Active and Passive",
-   "html": "<p>From the book, page 186:</p><p>Choose the correct answer: The new library .............. last year. The chef .............. a five-star meal. The packages .............. by the delivery service. They .............. the new song on the radio. The concert .............. by thousands of fans.</p><p>Complete the Text: Egypt .............. (situate) at the crossroads of Africa and Asia. The country .............. (border) by Libya to the west and Sudan to the south. The Suez Canal .............. (construct) in the 19th century and .............. (transform) global shipping.</p>"
+   "h": "From the book, page 32: Active and Passive",
+   "html": "<p>From the book, page 32:</p><p>Choose the correct answer: The new library .............. last year. The chef .............. a five-star meal. The packages .............. by the delivery service. They .............. the new song on the radio. The concert .............. by thousands of fans.</p><p>Complete the Text: Egypt .............. (situate) at the crossroads of Africa and Asia. The country .............. (border) by Libya to the west and Sudan to the south. The Suez Canal .............. (construct) in the 19th century and .............. (transform) global shipping.</p>"
   },
   {
    "icon": "📜",
    "h": "Inventions, trade and thought",
-   "html": "\n      <p>كانت الصين مهد <b>الابتكار</b>: <b>الورق والطباعة والبارود والبوصلة</b> نشأت هنا وغيّرت مسار التاريخ. وعبر <b>طريق الحرير</b> حمل التجّار الحرير والشاي والخزف عبر الصحاري والجبال، وتبادلوا البضائع والأفكار والتقنية مع بلاد بعيدة.</p>\n      <p>ولعب <b>الدين والفلسفة</b> دورًا مهمًّا، ودرس العلماء النصوص القديمة فأبقوا المعرفة حيّة للأجيال. وازدهرت الزراعة بفضل الأراضي الخصبة على ضفاف <b>النهر الأصفر</b> و<b>اليانغتسي</b>.</p>\n      <p>ومن أعجب الاكتشافات <b>جيش التيراكوتا</b>: آلاف من جنود الطين بحجم الإنسان بُنوا لحراسة مقبرة أول إمبراطور <b>Qin Shi Huang</b>، ويقفون رمزًا لقوة الصين وحرفيتها.</p>\n      <p class=\"pg\">📄 صفحة ١٨٧</p>\n    "
+   "html": "\n      <p>كانت الصين مهد <b>الابتكار</b>: <b>الورق والطباعة والبارود والبوصلة</b> نشأت هنا وغيّرت مسار التاريخ. وعبر <b>طريق الحرير</b> حمل التجّار الحرير والشاي والخزف عبر الصحاري والجبال، وتبادلوا البضائع والأفكار والتقنية مع بلاد بعيدة.</p>\n      <p>ولعب <b>الدين والفلسفة</b> دورًا مهمًّا، ودرس العلماء النصوص القديمة فأبقوا المعرفة حيّة للأجيال. وازدهرت الزراعة بفضل الأراضي الخصبة على ضفاف <b>النهر الأصفر</b> و<b>اليانغتسي</b>.</p>\n      <p>ومن أعجب الاكتشافات <b>جيش التيراكوتا</b>: آلاف من جنود الطين بحجم الإنسان بُنوا لحراسة مقبرة أول إمبراطور <b>Qin Shi Huang</b>، ويقفون رمزًا لقوة الصين وحرفيتها.</p>\n      <p class=\"pg\">📄 صفحة ٣٣</p>\n    "
   }
  ],
  "terms": [
@@ -658,7 +658,7 @@ registerLesson({
       "constructing",
       "constructs"
      ],
-     "e": "From the book, page 187."
+     "e": "From the book, page 33."
     },
     {
      "q": "Why is an emperor's tomb important to historians?",
@@ -763,7 +763,7 @@ registerLesson({
       "bordering",
       "bordered"
      ],
-     "e": "From the book, page 187."
+     "e": "From the book, page 33."
     },
     {
      "q": "Which is a philosophical question?",

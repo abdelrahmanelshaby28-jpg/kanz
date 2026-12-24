@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 212: Expressions of Kindness",
-   "html": "<p>From the book, page 212:</p><p>Kindness is a universal language, but the way it is expressed often depends on culture.</p><p>In Japan, kindness is often shown through politeness and small acts of service; people bow when greeting each other, and it is common to bring a small gift, like sweets, when visiting someone’s home.</p><p>In India, hospitality is a central way of showing kindness; guests are often treated like family and served with generosity.</p><p>In many Middle Eastern cultures, offering tea or coffee is a way of showing welcome and respect.</p><p>In Western countries, kindness is often expressed verbally: saying “thank you,” complimenting someone, or offering to help in small daily tasks; acts of charity, like volunteering, are also highly valued.</p><p>Though the customs are different, the heart of kindness is the same everywhere.</p><p class=\"pg\">📄 صفحة ٢١٣</p>"
+   "h": "From the book, page 58: Expressions of Kindness",
+   "html": "<p>From the book, page 58:</p><p>Kindness is a universal language, but the way it is expressed often depends on culture.</p><p>In Japan, kindness is often shown through politeness and small acts of service; people bow when greeting each other, and it is common to bring a small gift, like sweets, when visiting someone’s home.</p><p>In India, hospitality is a central way of showing kindness; guests are often treated like family and served with generosity.</p><p>In many Middle Eastern cultures, offering tea or coffee is a way of showing welcome and respect.</p><p>In Western countries, kindness is often expressed verbally: saying “thank you,” complimenting someone, or offering to help in small daily tasks; acts of charity, like volunteering, are also highly valued.</p><p>Though the customs are different, the heart of kindness is the same everywhere.</p><p class=\"pg\">📄 صفحة ٥٩</p>"
   }
  ],
  "terms": [
@@ -343,7 +343,7 @@ registerLesson({
       "تجاهل شخص",
       "مقاطعة شخص"
      ],
-     "e": "From the book, page 212."
+     "e": "From the book, page 58."
     },
     {
      "q": "Which word is the opposite of «rudeness»?",
@@ -913,7 +913,7 @@ registerLesson({
       "يجلس مع المضيف",
       "يشكر المضيف"
      ],
-     "e": "From the book, page 212."
+     "e": "From the book, page 58."
     },
     {
      "q": "Which sentence uses «thoughtful» correctly?",
@@ -933,7 +933,7 @@ registerLesson({
       "a family member",
       "nothing at all"
      ],
-     "e": "From the book, page 212."
+     "e": "From the book, page 58."
     },
     {
      "q": "Which sentence best shows «connection» between people?",

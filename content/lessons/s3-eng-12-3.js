@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 239: Question Tags",
-   "html": "<p>From the book, page 239:</p><p>A question tag is a short question that we add to the end of a sentence; we use it to check information or ask for agreement.</p><p>Positive sentence → negative tag: You are a student, aren’t you? He can swim, can’t he?</p><p>Negative sentence → positive tag: She isn’t here, is she? They don’t eat meat, do they?</p><p>Use the same auxiliary verb as in the sentence: He is a teacher, isn’t he?</p><p>If there is no auxiliary, use do/does/did: You like football, don’t you? He went to Cairo, didn’t he?</p><p>With “I am” use “aren’t I”: I’m late, aren’t I?</p><p>With “everyone” use a singular verb but the pronoun must be plural: Everyone knows the answer, don’t they?</p><p>With “Let’s” use “shall we?”: Let’s go out, shall we?</p><p>Imperative sentences use “will you?” for positive or negative commands: Clean your room, will you? Don’t go, will you?</p><p class=\"pg\">📄 صفحة ٢٤٠</p>"
+   "h": "From the book, page 85: Question Tags",
+   "html": "<p>From the book, page 85:</p><p>A question tag is a short question that we add to the end of a sentence; we use it to check information or ask for agreement.</p><p>Positive sentence → negative tag: You are a student, aren’t you? He can swim, can’t he?</p><p>Negative sentence → positive tag: She isn’t here, is she? They don’t eat meat, do they?</p><p>Use the same auxiliary verb as in the sentence: He is a teacher, isn’t he?</p><p>If there is no auxiliary, use do/does/did: You like football, don’t you? He went to Cairo, didn’t he?</p><p>With “I am” use “aren’t I”: I’m late, aren’t I?</p><p>With “everyone” use a singular verb but the pronoun must be plural: Everyone knows the answer, don’t they?</p><p>With “Let’s” use “shall we?”: Let’s go out, shall we?</p><p>Imperative sentences use “will you?” for positive or negative commands: Clean your room, will you? Don’t go, will you?</p><p class=\"pg\">📄 صفحة ٨٦</p>"
   }
  ],
  "terms": [
@@ -863,7 +863,7 @@ registerLesson({
       "don't you",
       "are you"
      ],
-     "e": "From the book, page 239."
+     "e": "From the book, page 85."
     },
     {
      "q": "«They didn't arrive, ... ?»",
@@ -883,7 +883,7 @@ registerLesson({
       "doesn't he",
       "can he"
      ],
-     "e": "From the book, page 239."
+     "e": "From the book, page 85."
     },
     {
      "q": "«She won't be late, ... ?»",
@@ -913,7 +913,7 @@ registerLesson({
       "does she",
       "was she"
      ],
-     "e": "From the book, page 239."
+     "e": "From the book, page 85."
     },
     {
      "q": "«Let's not argue, ... ?»",
@@ -933,7 +933,7 @@ registerLesson({
       "do they",
       "isn't it"
      ],
-     "e": "From the book, page 239."
+     "e": "From the book, page 85."
     },
     {
      "q": "«You'd like some tea, ... ?»",
@@ -953,7 +953,7 @@ registerLesson({
       "isn't he",
       "did he"
      ],
-     "e": "From the book, page 239."
+     "e": "From the book, page 85."
     }
    ]
   },
@@ -1028,7 +1028,7 @@ registerLesson({
       "do you",
       "aren't you"
      ],
-     "e": "From the book, page 239."
+     "e": "From the book, page 85."
     },
     {
      "q": "In the revision: what does university prepare students for?",

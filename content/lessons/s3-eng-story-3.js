@@ -21,7 +21,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 125–128: The Arrest and the Father",
-   "html": "<p>From the book, pages 125–128 (Chapter 3):</p><p>Some pitied him, but others shrugged, saying, “Where there is smoke, there is fire.”</p><p>Only those who truly loved him—his father, Mercédès, and Monsieur Morrel—refused to believe the accusations.</p><p>But her words met closed doors and deaf ears.</p><p>Even his respected voice carried no weight against the written word.</p><p>But Mercédès shook her head, her eyes filled with fire. “I belong to Edmond. Until the day he returns, I will not listen to another.”</p><p>In the Château d’If, Edmond experienced the slow death of hope.</p><p>“This is your palace, captain,” the guard said.</p><p>He cried out to the heavens, “Why am I here? What crime have I committed?”</p><p>Morrel, kind-hearted and loyal, tried to help him, but grief was stronger than charity.</p><p>“Your son is innocent,” Morrel told him. “I swear to you, I will not abandon him.”</p><p>“Tell him… tell my Edmond… that I loved him.” Soon after, his frail heart gave out.</p><p class=\"pg\">📄 صفحة ١٢٧–١٢٨</p>"
+   "html": "<p>From the book, pages 19–22 (Chapter 3):</p><p>Some pitied him, but others shrugged, saying, “Where there is smoke, there is fire.”</p><p>Only those who truly loved him—his father, Mercédès, and Monsieur Morrel—refused to believe the accusations.</p><p>But her words met closed doors and deaf ears.</p><p>Even his respected voice carried no weight against the written word.</p><p>But Mercédès shook her head, her eyes filled with fire. “I belong to Edmond. Until the day he returns, I will not listen to another.”</p><p>In the Château d’If, Edmond experienced the slow death of hope.</p><p>“This is your palace, captain,” the guard said.</p><p>He cried out to the heavens, “Why am I here? What crime have I committed?”</p><p>Morrel, kind-hearted and loyal, tried to help him, but grief was stronger than charity.</p><p>“Your son is innocent,” Morrel told him. “I swear to you, I will not abandon him.”</p><p>“Tell him… tell my Edmond… that I loved him.” Soon after, his frail heart gave out.</p><p class=\"pg\">📄 صفحة ٢١–٢٢</p>"
   }
  ],
  "terms": [
@@ -341,14 +341,14 @@ registerLesson({
      "e": "سخر."
     },
     {
-     "q": "Complete from the book, page 125: «Until the day he returns, I will not listen to another.” In the Château d’If, Edmond ...... the slow death of hope.»",
+     "q": "Complete from the book, page 19: «Until the day he returns, I will not listen to another.” In the Château d’If, Edmond ...... the slow death of hope.»",
      "o": [
       "experienced",
       "Until",
       "returns",
       "listen"
      ],
-     "e": "From the book, page 125."
+     "e": "From the book, page 19."
     },
     {
      "q": "What does «frail» mean?",

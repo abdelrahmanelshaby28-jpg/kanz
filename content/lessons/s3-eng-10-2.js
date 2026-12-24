@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 214: Hospitality Stories",
-   "html": "<p>From the book, page 214:</p><p>Vocabulary: thoughtful = a kind and caring person, showing you are thinking about what someone else needs; backpacking = traveling with your clothes and things in a large backpack, usually on a budget; unhesitatingly = without stopping to think, doing something right away because you are happy to help.</p><p>Listening questions: What kind of help did the elderly couple in Greece give to Maria? How did the Colombian family make James feel welcome? Why did Kanokwan say her experience in Egypt was unforgettable?</p><p>Maria went to the elderly couple’s home because her car broke down.</p><p>Story details: a stranger who had no place to sleep was invited to stay at their house; the family offered food and a warm welcome.</p><p class=\"pg\">📄 صفحة ٢١٥</p>"
+   "h": "From the book, page 60: Hospitality Stories",
+   "html": "<p>From the book, page 60:</p><p>Vocabulary: thoughtful = a kind and caring person, showing you are thinking about what someone else needs; backpacking = traveling with your clothes and things in a large backpack, usually on a budget; unhesitatingly = without stopping to think, doing something right away because you are happy to help.</p><p>Listening questions: What kind of help did the elderly couple in Greece give to Maria? How did the Colombian family make James feel welcome? Why did Kanokwan say her experience in Egypt was unforgettable?</p><p>Maria went to the elderly couple’s home because her car broke down.</p><p>Story details: a stranger who had no place to sleep was invited to stay at their house; the family offered food and a warm welcome.</p><p class=\"pg\">📄 صفحة ٦١</p>"
   }
  ],
  "terms": [
@@ -218,7 +218,7 @@ registerLesson({
       "unhesitatingly",
       "hospitality"
      ],
-     "e": "From the book, page 214."
+     "e": "From the book, page 60."
     },
     {
      "q": "Which word from the listening list means «doing something right away because you are happy to help»?",
@@ -228,7 +228,7 @@ registerLesson({
       "backpacking",
       "guest"
      ],
-     "e": "From the book, page 214."
+     "e": "From the book, page 60."
     },
     {
      "q": "Which word describes people who welcome guests warmly?",
@@ -848,7 +848,7 @@ registerLesson({
       "أن تطلب منه المال",
       "أن تسأله عن اسمه فقط"
      ],
-     "e": "From the book, page 214."
+     "e": "From the book, page 60."
     }
    ]
   },
@@ -933,17 +933,17 @@ registerLesson({
       "unhesitatingly",
       "budget"
      ],
-     "e": "From the book, page 214."
+     "e": "From the book, page 60."
     },
     {
-     "q": "Complete from the book, page 214: «How did the ...... family make James feel welcome?»",
+     "q": "Complete from the book, page 60: «How did the ...... family make James feel welcome?»",
      "o": [
       "Colombian",
       "family",
       "James",
       "welcome"
      ],
-     "e": "From the book, page 214."
+     "e": "From the book, page 60."
     },
     {
      "q": "The adjective from «curiosity» is ...",
@@ -1018,7 +1018,7 @@ registerLesson({
       "backpacking",
       "budget"
      ],
-     "e": "From the book, page 214."
+     "e": "From the book, page 60."
     },
     {
      "q": "In the revision: how did the children in Colombia behave?",

@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 218: Welcoming Strangers",
-   "html": "<p>From the book, page 218:</p><p>Hospitality and kindness are values that are appreciated around the world, but the way they are expressed can be quite different.</p><p>In many individualistic countries, like the United States, hospitality is often planned on a specific event, such as a dinner party; paying for someone can be seen as patronizing.</p><p>In contrast, in collectivist societies, such as those in parts of Africa, hospitality is a way of life.</p><p>Hosts often go to great lengths to make sure guests feel comfortable and are well-fed, and refusing food can be considered impolite.</p><p>In Morocco, for instance, refusing a host’s offer of mint tea is seen as rude.</p><p>Understanding these cultural differences is important for anyone traveling or meeting people from other countries.</p><p>Linking: “In contrast” introduces the opposite idea; “on the other hand” has the same function.</p><p class=\"pg\">📄 صفحة ٢١٩</p>"
+   "h": "From the book, page 64: Welcoming Strangers",
+   "html": "<p>From the book, page 64:</p><p>Hospitality and kindness are values that are appreciated around the world, but the way they are expressed can be quite different.</p><p>In many individualistic countries, like the United States, hospitality is often planned on a specific event, such as a dinner party; paying for someone can be seen as patronizing.</p><p>In contrast, in collectivist societies, such as those in parts of Africa, hospitality is a way of life.</p><p>Hosts often go to great lengths to make sure guests feel comfortable and are well-fed, and refusing food can be considered impolite.</p><p>In Morocco, for instance, refusing a host’s offer of mint tea is seen as rude.</p><p>Understanding these cultural differences is important for anyone traveling or meeting people from other countries.</p><p>Linking: “In contrast” introduces the opposite idea; “on the other hand” has the same function.</p><p class=\"pg\">📄 صفحة ٦٥</p>"
   }
  ],
  "terms": [
@@ -668,7 +668,7 @@ registerLesson({
       "spontaneous",
       "well-fed"
      ],
-     "e": "From the book, page 218."
+     "e": "From the book, page 64."
     },
     {
      "q": "«One-on-one act» means an act ...",

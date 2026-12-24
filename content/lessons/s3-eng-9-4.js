@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 198–199: The Mystery of Black Holes",
-   "html": "<p>From the book, pages 198–199:</p><p>Black holes are among the most fascinating and mysterious objects in the universe. These cosmic giants have such strong gravitational pull that nothing can escape once it crosses the “event horizon”.</p><p>Most black holes are created when massive stars, at least 20 times heavier than our sun, reach the end of their lives.</p><p>When these giant stars run out of fuel, they collapse under their own gravity in less than a second.</p><p>This creates an incredibly dense object where all the star’s mass is compressed into an extremely small point called a singularity.</p><p>Stellar black holes, formed from collapsed stars, are the most common. There are also supermassive black holes that can be millions or billions of times heavier than our sun.</p><p>Despite their fearsome reputation, black holes play an important role in shaping the universe.</p><p>Definitions: galaxy = a huge system of stars, gas, and dust held together by gravity; gravity = the force that pulls objects toward each other; singularity = the point in a black hole where matter is crushed to infinite density; universe = everything that exists.</p><p>The “point of no return” in a black hole is the event horizon.</p><p class=\"pg\">📄 صفحة ١٩٩</p>"
+   "html": "<p>From the book, pages 44–45:</p><p>Black holes are among the most fascinating and mysterious objects in the universe. These cosmic giants have such strong gravitational pull that nothing can escape once it crosses the “event horizon”.</p><p>Most black holes are created when massive stars, at least 20 times heavier than our sun, reach the end of their lives.</p><p>When these giant stars run out of fuel, they collapse under their own gravity in less than a second.</p><p>This creates an incredibly dense object where all the star’s mass is compressed into an extremely small point called a singularity.</p><p>Stellar black holes, formed from collapsed stars, are the most common. There are also supermassive black holes that can be millions or billions of times heavier than our sun.</p><p>Despite their fearsome reputation, black holes play an important role in shaping the universe.</p><p>Definitions: galaxy = a huge system of stars, gas, and dust held together by gravity; gravity = the force that pulls objects toward each other; singularity = the point in a black hole where matter is crushed to infinite density; universe = everything that exists.</p><p>The “point of no return” in a black hole is the event horizon.</p><p class=\"pg\">📄 صفحة ٤٥</p>"
   }
  ],
  "terms": [
@@ -724,14 +724,14 @@ registerLesson({
      "e": "نقطة التكدّس."
     },
     {
-     "q": "Complete from the book, page 198: «When these giant stars run out of fuel, they ...... under their own gravity in less than a second.»",
+     "q": "Complete from the book, page 44: «When these giant stars run out of fuel, they ...... under their own gravity in less than a second.»",
      "o": [
       "collapse",
       "giant",
       "stars",
       "under"
      ],
-     "e": "From the book, page 198."
+     "e": "From the book, page 44."
     },
     {
      "q": "The photograph of 2019 helped to ...",
@@ -924,14 +924,14 @@ registerLesson({
      "e": "compression."
     },
     {
-     "q": "Complete from the book, page 198: «This creates an incredibly dense object where all the star’s mass is compressed into an extremely small point called a .......»",
+     "q": "Complete from the book, page 44: «This creates an incredibly dense object where all the star’s mass is compressed into an extremely small point called a .......»",
      "o": [
       "singularity",
       "creates",
       "incredibly",
       "dense"
      ],
-     "e": "From the book, page 198."
+     "e": "From the book, page 44."
     },
     {
      "q": "The noun from «observe» is ...",
@@ -944,14 +944,14 @@ registerLesson({
      "e": "observation."
     },
     {
-     "q": "Complete from the book, page 198: «Stellar black holes, formed from ...... stars, are the most common.»",
+     "q": "Complete from the book, page 44: «Stellar black holes, formed from ...... stars, are the most common.»",
      "o": [
       "collapsed",
       "Stellar",
       "black",
       "holes"
      ],
-     "e": "From the book, page 198."
+     "e": "From the book, page 44."
     },
     {
      "q": "Something that cannot be escaped is ...",

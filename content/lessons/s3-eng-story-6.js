@@ -21,7 +21,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 142–146: The Secret of the Treasure",
-   "html": "<p>From the book, pages 142–146 (Chapter 6):</p><p>Edmond felt a new power rising in his heart, a sense of purpose.</p><p>In his heart, anger burned like a hidden fire.</p><p>Edmond’s heart jumped.</p><p>If the guards carried away a sack, no one would notice until it was too late.</p><p>The sack flew into the air, and Edmond plunged into the icy sea.</p><p>The shock of water nearly made him scream, but he bit his lips.</p><p>At last, his head broke the surface. He filled his lungs with air.</p><p>Behind him rose the Château d’If, the prison of his nightmares.</p><p>Exhausted, he reached a small deserted island. There he rested, half-dead but alive.</p><p>“A poor sailor shipwrecked in the storm,” Edmond replied.</p><p>He was exhausted, but he was alive.</p><p>Guided by the stars, he swam all night.</p><p>“We’ll sew him into a sack tonight,” one said.</p><p>Without checking, they lifted the sack.</p><p>He swore that he would find it.</p><p>He waited, watching for the chance.</p><p class=\"pg\">📄 صفحة ١٤٤–١٤٥</p>"
+   "html": "<p>From the book, pages 36–40 (Chapter 6):</p><p>Edmond felt a new power rising in his heart, a sense of purpose.</p><p>In his heart, anger burned like a hidden fire.</p><p>Edmond’s heart jumped.</p><p>If the guards carried away a sack, no one would notice until it was too late.</p><p>The sack flew into the air, and Edmond plunged into the icy sea.</p><p>The shock of water nearly made him scream, but he bit his lips.</p><p>At last, his head broke the surface. He filled his lungs with air.</p><p>Behind him rose the Château d’If, the prison of his nightmares.</p><p>Exhausted, he reached a small deserted island. There he rested, half-dead but alive.</p><p>“A poor sailor shipwrecked in the storm,” Edmond replied.</p><p>He was exhausted, but he was alive.</p><p>Guided by the stars, he swam all night.</p><p>“We’ll sew him into a sack tonight,” one said.</p><p>Without checking, they lifted the sack.</p><p>He swore that he would find it.</p><p>He waited, watching for the chance.</p><p class=\"pg\">📄 صفحة ٣٨–٣٩</p>"
   }
  ],
  "terms": [
@@ -921,14 +921,14 @@ registerLesson({
      "e": "سرّ الكنز أصبح هدفًا."
     },
     {
-     "q": "Complete from the book, page 142: «(...... 6): Edmond felt a new power rising in his heart, a sense of purpose.»",
+     "q": "Complete from the book, page 36: «(...... 6): Edmond felt a new power rising in his heart, a sense of purpose.»",
      "o": [
       "Chapter",
       "Edmond",
       "power",
       "rising"
      ],
-     "e": "From the book, page 142."
+     "e": "From the book, page 36."
     },
     {
      "q": "What does Edmond's first act after the escape show?",
@@ -951,14 +951,14 @@ registerLesson({
      "e": "مليء بالأمل."
     },
     {
-     "q": "Complete from the book, page 142: «In his heart, anger ...... like a hidden fire.»",
+     "q": "Complete from the book, page 36: «In his heart, anger ...... like a hidden fire.»",
      "o": [
       "burned",
       "heart",
       "anger",
       "hidden"
      ],
-     "e": "From the book, page 142."
+     "e": "From the book, page 36."
     }
    ]
   },

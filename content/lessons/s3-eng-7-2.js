@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 171–172: Airport Announcements",
-   "html": "<p>From the book, pages 171–172:</p><p>Listening tip: During listening — stay focused, take quick notes, write down key words, names, or numbers that stand out.</p><p>Mr. Ahmed advises travelers to prepare travel documents first, and passengers should arrive at the airport at least three hours before an international flight.</p><p>Questions: What is Mr. Ahmed’s job at the airport? Where should you report a lost item at the airport? What is Mr. Ahmed’s final piece of advice?</p><p>Airport words: baggage claim — where you collect your luggage; gate B12 — the boarding gate; final call — the last announcement before the gate closes.</p><p class=\"pg\">📄 صفحة ١٧٢</p>"
+   "html": "<p>From the book, pages 17–18:</p><p>Listening tip: During listening — stay focused, take quick notes, write down key words, names, or numbers that stand out.</p><p>Mr. Ahmed advises travelers to prepare travel documents first, and passengers should arrive at the airport at least three hours before an international flight.</p><p>Questions: What is Mr. Ahmed’s job at the airport? Where should you report a lost item at the airport? What is Mr. Ahmed’s final piece of advice?</p><p>Airport words: baggage claim — where you collect your luggage; gate B12 — the boarding gate; final call — the last announcement before the gate closes.</p><p class=\"pg\">📄 صفحة ١٨</p>"
   }
  ],
  "terms": [
@@ -811,24 +811,24 @@ registerLesson({
      "e": "announcement."
     },
     {
-     "q": "Complete from the book, page 171: «...... tip: During listening — stay focused, take quick notes, write down key words, names, or numbers that stand out.»",
+     "q": "Complete from the book, page 17: «...... tip: During listening — stay focused, take quick notes, write down key words, names, or numbers that stand out.»",
      "o": [
       "Listening",
       "During",
       "listening",
       "focused"
      ],
-     "e": "From the book, page 171."
+     "e": "From the book, page 17."
     },
     {
-     "q": "Complete from the book, page 171: «Ahmed advises travelers to prepare travel documents first, and passengers should arrive at the airport at least three hours before an ...... flight.»",
+     "q": "Complete from the book, page 17: «Ahmed advises travelers to prepare travel documents first, and passengers should arrive at the airport at least three hours before an ...... flight.»",
      "o": [
       "international",
       "Ahmed",
       "advises",
       "travelers"
      ],
-     "e": "From the book, page 171."
+     "e": "From the book, page 17."
     },
     {
      "q": "The adjective from «nation» is ...",

@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 201: A Mystery Story",
-   "html": "<p>From the book, page 201:</p><p>A mystery story is a short tale about a puzzle or crime that needs to be solved—like a missing object, a secret message, or a strange event.</p><p>The main character (the detective) follows clues to find the answer.</p><p>Steps to write a mystery: 1. Think of a mystery (Who took the cookies? Why did the lights go out? Where did the secret map come from?). Tip: Keep it simple and fun!</p><p>2. Create a detective: the person who solves the mystery. Give your detective a name and a special skill (like noticing small details).</p><p>3. Add clues and red herrings: clues help solve the mystery (a muddy footprint, a note); red herrings are fake clues that confuse the detective. Use 2–3 real clues and 1 red herring.</p><p>4. Solve the mystery: at the end, the detective puts the clues together and reveals the truth.</p><p>Red herring example: a suspect who looks guilty but didn’t do it.</p><p class=\"pg\">📄 صفحة ٢٠٢</p>"
+   "h": "From the book, page 47: A Mystery Story",
+   "html": "<p>From the book, page 47:</p><p>A mystery story is a short tale about a puzzle or crime that needs to be solved—like a missing object, a secret message, or a strange event.</p><p>The main character (the detective) follows clues to find the answer.</p><p>Steps to write a mystery: 1. Think of a mystery (Who took the cookies? Why did the lights go out? Where did the secret map come from?). Tip: Keep it simple and fun!</p><p>2. Create a detective: the person who solves the mystery. Give your detective a name and a special skill (like noticing small details).</p><p>3. Add clues and red herrings: clues help solve the mystery (a muddy footprint, a note); red herrings are fake clues that confuse the detective. Use 2–3 real clues and 1 red herring.</p><p>4. Solve the mystery: at the end, the detective puts the clues together and reveals the truth.</p><p>Red herring example: a suspect who looks guilty but didn’t do it.</p><p class=\"pg\">📄 صفحة ٤٨</p>"
   }
  ],
  "terms": [
@@ -753,7 +753,7 @@ registerLesson({
       "لأنها تصف الشخصيات",
       "لأنها تحدد النهاية"
      ],
-     "e": "From the book, page 201."
+     "e": "From the book, page 47."
     },
     {
      "q": "Which sentence is a good opening for the ending?",
@@ -818,7 +818,7 @@ registerLesson({
       "the red herring",
       "the clue"
      ],
-     "e": "From the book, page 201."
+     "e": "From the book, page 47."
     },
     {
      "q": "What does the lesson call «fake clues that confuse the detective»?",
@@ -828,7 +828,7 @@ registerLesson({
       "footprints",
       "notes"
      ],
-     "e": "From the book, page 201."
+     "e": "From the book, page 47."
     },
     {
      "q": "Which phrase introduces a surprising discovery?",
@@ -993,7 +993,7 @@ registerLesson({
       "1 clue and 3 red herrings",
       "only red herrings"
      ],
-     "e": "From the book, page 201."
+     "e": "From the book, page 47."
     },
     {
      "q": "What should the detective do at the end of a mystery story, according to the lesson?",
@@ -1003,7 +1003,7 @@ registerLesson({
       "يخفي الأدلة",
       "يبدأ لغزًا جديدًا"
      ],
-     "e": "From the book, page 201."
+     "e": "From the book, page 47."
     }
    ]
   },
@@ -1098,7 +1098,7 @@ registerLesson({
       "a robot",
       "a secret map from the moon"
      ],
-     "e": "From the book, page 201."
+     "e": "From the book, page 47."
     },
     {
      "q": "In the revision of «A Mystery Story»: Lesson 5 is called ...",

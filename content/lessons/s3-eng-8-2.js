@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 183: Hammurabi, King of Babylon",
-   "html": "<p>From the book, page 183:</p><p>Words to guess: fertile soil — irrigation system — legal code — scribe — paradise — foundation.</p><p>Complete: Ancient farmers used irrigation systems to bring water from rivers to their fields.</p><p>The land near the Nile was very fertile, so crops grew easily.</p><p>The new school was built on a strong stone foundation.</p><p>In Mesopotamia, a scribe was responsible for writing records on clay tablets.</p><p>In Babylon, temples called ziggurats rose high into the sky.</p><p>A legal code is a set of laws made by a ruler such as Hammurabi, meant to be equal for everyone.</p><p class=\"pg\">📄 صفحة ١٨٤</p>"
+   "h": "From the book, page 29: Hammurabi, King of Babylon",
+   "html": "<p>From the book, page 29:</p><p>Words to guess: fertile soil — irrigation system — legal code — scribe — paradise — foundation.</p><p>Complete: Ancient farmers used irrigation systems to bring water from rivers to their fields.</p><p>The land near the Nile was very fertile, so crops grew easily.</p><p>The new school was built on a strong stone foundation.</p><p>In Mesopotamia, a scribe was responsible for writing records on clay tablets.</p><p>In Babylon, temples called ziggurats rose high into the sky.</p><p>A legal code is a set of laws made by a ruler such as Hammurabi, meant to be equal for everyone.</p><p class=\"pg\">📄 صفحة ٣٠</p>"
   }
  ],
  "terms": [
@@ -421,14 +421,14 @@ registerLesson({
      "e": "الغذاء ونمو المدن."
     },
     {
-     "q": "Complete from the book, page 183: «The new school was built on a strong stone .......»",
+     "q": "Complete from the book, page 29: «The new school was built on a strong stone .......»",
      "o": [
       "foundation",
       "school",
       "built",
       "strong"
      ],
-     "e": "From the book, page 183."
+     "e": "From the book, page 29."
     },
     {
      "q": "What does «crops grew easily» suggest?",
@@ -543,7 +543,7 @@ registerLesson({
       "scribe",
       "ziggurat"
      ],
-     "e": "From the book, page 183."
+     "e": "From the book, page 29."
     },
     {
      "q": "What did Hammurabi want future generations to remember?",
@@ -976,14 +976,14 @@ registerLesson({
      "e": "were kept."
     },
     {
-     "q": "Complete from the book, page 183: «In ......, a scribe was responsible for writing records on clay tablets.»",
+     "q": "Complete from the book, page 29: «In ......, a scribe was responsible for writing records on clay tablets.»",
      "o": [
       "Mesopotamia",
       "scribe",
       "responsible",
       "writing"
      ],
-     "e": "From the book, page 183."
+     "e": "From the book, page 29."
     },
     {
      "q": "Why were laws written down?",
@@ -1058,7 +1058,7 @@ registerLesson({
       "legal code",
       "scribe"
      ],
-     "e": "From the book, page 183."
+     "e": "From the book, page 29."
     },
     {
      "q": "Which word from the lesson means «systems to bring water from rivers to fields»؟",
@@ -1068,7 +1068,7 @@ registerLesson({
       "legal code",
       "scribe"
      ],
-     "e": "From the book, page 183."
+     "e": "From the book, page 29."
     },
     {
      "q": "In the revision: why is fertile soil important?",

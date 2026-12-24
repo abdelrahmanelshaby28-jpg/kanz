@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 181: The Crossroads of Civilizations",
-   "html": "<p>From the book, page 181:</p><p>Egypt's unique geographical position has made it one of the most strategically important countries in the world throughout history.</p><p>Egypt serves as a natural bridge connecting three continents: Africa, Asia, and Europe.</p><p>This strategic positioning has made Egypt a crucial gateway for trade, culture, and human migration for thousands of years.</p><p>The Suez Canal, completed in 1869, revolutionized global trade by creating a direct water route between Europe and Asia.</p><p>The confluence of the Nile River with the Mediterranean Sea has created the fertile Nile Delta, one of the world’s most productive agricultural regions.</p><p>This river system, flowing north for over 4,000 miles from East Africa, has been Egypt’s lifeline since ancient times.</p><p>Passive: The Delta is formed by the river. Crops are grown in the Delta.</p><p>Passive of “The Nile provides water”: Water is provided by the Nile.</p><p>Vocabulary: cultural exchange = تبادل ثقافي; human migration = هجرة بشرية; crossroads = a place where people meet and pass; maritime = related to the sea and shipping.</p><p class=\"pg\">📄 صفحة ١٨١</p>"
+   "h": "From the book, page 27: The Crossroads of Civilizations",
+   "html": "<p>From the book, page 27:</p><p>Egypt's unique geographical position has made it one of the most strategically important countries in the world throughout history.</p><p>Egypt serves as a natural bridge connecting three continents: Africa, Asia, and Europe.</p><p>This strategic positioning has made Egypt a crucial gateway for trade, culture, and human migration for thousands of years.</p><p>The Suez Canal, completed in 1869, revolutionized global trade by creating a direct water route between Europe and Asia.</p><p>The confluence of the Nile River with the Mediterranean Sea has created the fertile Nile Delta, one of the world’s most productive agricultural regions.</p><p>This river system, flowing north for over 4,000 miles from East Africa, has been Egypt’s lifeline since ancient times.</p><p>Passive: The Delta is formed by the river. Crops are grown in the Delta.</p><p>Passive of “The Nile provides water”: Water is provided by the Nile.</p><p>Vocabulary: cultural exchange = تبادل ثقافي; human migration = هجرة بشرية; crossroads = a place where people meet and pass; maritime = related to the sea and shipping.</p><p class=\"pg\">📄 صفحة ٢٧</p>"
   }
  ],
  "terms": [
@@ -553,7 +553,7 @@ registerLesson({
       "America",
       "Antarctica"
      ],
-     "e": "From the book, page 181."
+     "e": "From the book, page 27."
     },
     {
      "q": "Which is a synonym of «eliminating»?",
@@ -638,7 +638,7 @@ registerLesson({
       "مناطق صناعية",
       "مناطق صحراوية"
      ],
-     "e": "From the book, page 181."
+     "e": "From the book, page 27."
     },
     {
      "q": "Why is the Nile called a lifeline?",

@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 243: Writing a Biography",
-   "html": "<p>From the book, page 243:</p><p>A biography is a piece of writing about someone’s life, written by another person. It usually answers: Who? When and where? What? Why are they important?</p><p>Structure: 1. Introduction – who is the person and why are they important. 2. Early life – birth, family, childhood, education. 3. Major achievements – career, discoveries, awards. 4. Later life – old age, retirement, death. 5. Conclusion – why this person is remembered.</p><p>Tip: use past tense verbs (was, were, studied, worked, wrote).</p><p>Language focus: use linking words (first, then, later, finally, because, however, although); use dates and time expressions (in 1995, at the age of 20, during his career); use the third person (he/she/they).</p><p class=\"pg\">📄 صفحة ٢٤٤</p>"
+   "h": "From the book, page 89: Writing a Biography",
+   "html": "<p>From the book, page 89:</p><p>A biography is a piece of writing about someone’s life, written by another person. It usually answers: Who? When and where? What? Why are they important?</p><p>Structure: 1. Introduction – who is the person and why are they important. 2. Early life – birth, family, childhood, education. 3. Major achievements – career, discoveries, awards. 4. Later life – old age, retirement, death. 5. Conclusion – why this person is remembered.</p><p>Tip: use past tense verbs (was, were, studied, worked, wrote).</p><p>Language focus: use linking words (first, then, later, finally, because, however, although); use dates and time expressions (in 1995, at the age of 20, during his career); use the third person (he/she/they).</p><p class=\"pg\">📄 صفحة ٩٠</p>"
   }
  ],
  "terms": [
@@ -221,14 +221,14 @@ registerLesson({
      "e": "الحياة المتأخّرة."
     },
     {
-     "q": "Complete from the book, page 243: «Early life – birth, family, ......, education.»",
+     "q": "Complete from the book, page 89: «Early life – birth, family, ......, education.»",
      "o": [
       "childhood",
       "Early",
       "birth",
       "family"
      ],
-     "e": "From the book, page 243."
+     "e": "From the book, page 89."
     },
     {
      "q": "Which order is correct?",
@@ -326,14 +326,14 @@ registerLesson({
      "e": "because + جملة."
     },
     {
-     "q": "Complete from the book, page 243: «A ...... is a piece of writing about someone’s life, written by another person.»",
+     "q": "Complete from the book, page 89: «A ...... is a piece of writing about someone’s life, written by another person.»",
      "o": [
       "biography",
       "piece",
       "writing",
       "about"
      ],
-     "e": "From the book, page 243."
+     "e": "From the book, page 89."
     },
     {
      "q": "Which sentence uses the third person correctly?",
@@ -668,7 +668,7 @@ registerLesson({
       "although",
       "because"
      ],
-     "e": "From the book, page 243."
+     "e": "From the book, page 89."
     },
     {
      "q": "Which part of the biography structure covers retirement and death?",
@@ -678,7 +678,7 @@ registerLesson({
       "Early life",
       "Conclusion"
      ],
-     "e": "From the book, page 243."
+     "e": "From the book, page 89."
     },
     {
      "q": "Which sentence is out of place in a biography?",
@@ -973,7 +973,7 @@ registerLesson({
       "Conclusion",
       "Introduction"
      ],
-     "e": "From the book, page 243."
+     "e": "From the book, page 89."
     },
     {
      "q": "Which part of the biography answers «Why are they important?»",
@@ -983,7 +983,7 @@ registerLesson({
       "اسم الشخص فقط",
       "مكان الميلاد فقط"
      ],
-     "e": "From the book, page 243."
+     "e": "From the book, page 89."
     },
     {
      "q": "Which sentence combines two events in order?",

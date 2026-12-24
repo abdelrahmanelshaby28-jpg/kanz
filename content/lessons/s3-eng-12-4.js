@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 241: Real Paths, Real Passions",
-   "html": "<p>From the book, page 241:</p><p>Rana is doing a degree in Digital and Social Media; the course is practical, with 12 weeks of real work experience in a digital agency.</p><p>91% of students on this course land a job straight after graduation.</p><p>We even look at things like the philosophical and ethical sides of social media.</p><p>Adel studies Ancient Egyptian history; people ask him: “So, where’s your Pharaoh’s hat?”</p><p>We study hieroglyphics, learn about modern Egyptian culture as well.</p><p>Hind studies Red Sea Diving Science and Technology; we cover the history of diving, marine psychology, and practical work such as designing new diving equipment.</p><p>We all share the same passion for diving, so we click right away, get along really well, and work together as a solid team.</p><p>Vocabulary: graduate = a person who has finished a degree; ethics = the study of right and wrong; psychology = the study of the mind and behaviour; specialisation = a subject area you focus on; practical = useful in real work.</p><p class=\"pg\">📄 صفحة ٢٤٢</p>"
+   "h": "From the book, page 87: Real Paths, Real Passions",
+   "html": "<p>From the book, page 87:</p><p>Rana is doing a degree in Digital and Social Media; the course is practical, with 12 weeks of real work experience in a digital agency.</p><p>91% of students on this course land a job straight after graduation.</p><p>We even look at things like the philosophical and ethical sides of social media.</p><p>Adel studies Ancient Egyptian history; people ask him: “So, where’s your Pharaoh’s hat?”</p><p>We study hieroglyphics, learn about modern Egyptian culture as well.</p><p>Hind studies Red Sea Diving Science and Technology; we cover the history of diving, marine psychology, and practical work such as designing new diving equipment.</p><p>We all share the same passion for diving, so we click right away, get along really well, and work together as a solid team.</p><p>Vocabulary: graduate = a person who has finished a degree; ethics = the study of right and wrong; psychology = the study of the mind and behaviour; specialisation = a subject area you focus on; practical = useful in real work.</p><p class=\"pg\">📄 صفحة ٨٨</p>"
   }
  ],
  "terms": [
@@ -126,14 +126,14 @@ registerLesson({
      "e": "القانون."
     },
     {
-     "q": "Complete from the book, page 241: «We even look at things like the ...... and ethical sides of social media.»",
+     "q": "Complete from the book, page 87: «We even look at things like the ...... and ethical sides of social media.»",
      "o": [
       "philosophical",
       "things",
       "ethical",
       "sides"
      ],
-     "e": "From the book, page 241."
+     "e": "From the book, page 87."
     },
     {
      "q": "To «specialise» in a subject means to ...",
@@ -163,7 +163,7 @@ registerLesson({
       "specialisation",
       "degree"
      ],
-     "e": "From the book, page 241."
+     "e": "From the book, page 87."
     }
    ]
   },

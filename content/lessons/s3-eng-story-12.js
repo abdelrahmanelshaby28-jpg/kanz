@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 273–274: The Final Chapter",
-   "html": "<p>From the book, pages 273–274 (Chapter 12):</p><p>The storm had passed. Paris no longer whispered about the mysterious Count of Monte Cristo.</p><p>His enemies were destroyed, their power and pride reduced to dust.</p><p>Yet Edmond Dantès felt no triumph in his heart.</p><p>Around him were treasures collected from across the world—gems, gold, works of art.</p><p>He brought them to his island home, Monte Cristo itself.</p><p>“The fortune of Monte Cristo will be yours. Gold has no meaning without love, and revenge brings no peace. Only freedom remains. Wait and hope.”</p><p>“You were the light that saved me from darkness,” he said. “Through your love, I have learned that mercy is greater than revenge.”</p><p>The sun rose on the horizon, bright and full of promise.</p><p>For the first time in decades, Edmond Dantès felt truly free.</p><p class=\"pg\">📄 صفحة ٢٧٤</p>"
+   "html": "<p>From the book, pages 21–22 (Chapter 12):</p><p>The storm had passed. Paris no longer whispered about the mysterious Count of Monte Cristo.</p><p>His enemies were destroyed, their power and pride reduced to dust.</p><p>Yet Edmond Dantès felt no triumph in his heart.</p><p>Around him were treasures collected from across the world—gems, gold, works of art.</p><p>He brought them to his island home, Monte Cristo itself.</p><p>“The fortune of Monte Cristo will be yours. Gold has no meaning without love, and revenge brings no peace. Only freedom remains. Wait and hope.”</p><p>“You were the light that saved me from darkness,” he said. “Through your love, I have learned that mercy is greater than revenge.”</p><p>The sun rose on the horizon, bright and full of promise.</p><p>For the first time in decades, Edmond Dantès felt truly free.</p><p class=\"pg\">📄 صفحة ٢٢</p>"
   }
  ],
  "terms": [
@@ -641,24 +641,24 @@ registerLesson({
      "e": "شرف."
     },
     {
-     "q": "Complete from the book, page 273: «Around him were ...... collected from across the world—gems, gold, works of art.»",
+     "q": "Complete from the book, page 21: «Around him were ...... collected from across the world—gems, gold, works of art.»",
      "o": [
       "treasures",
       "Around",
       "collected",
       "across"
      ],
-     "e": "From the book, page 273."
+     "e": "From the book, page 21."
     },
     {
-     "q": "Complete from the book, page 273: «He ...... them to his island home, Monte Cristo itself.»",
+     "q": "Complete from the book, page 21: «He ...... them to his island home, Monte Cristo itself.»",
      "o": [
       "brought",
       "island",
       "Monte",
       "Cristo"
      ],
-     "e": "From the book, page 273."
+     "e": "From the book, page 21."
     },
     {
      "q": "«Slavery» means ...",

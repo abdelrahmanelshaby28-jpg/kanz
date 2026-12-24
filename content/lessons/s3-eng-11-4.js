@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 230: The Joy of Poetry",
-   "html": "<p>From the book, page 230:</p><p>Poetry has always been a special way for people to express feelings and ideas; unlike normal writing, poetry often uses rhythm, sound, and imagery to create beauty and emotion.</p><p>In “I Wandered Lonely as a Cloud” by William Wordsworth, the poet describes walking alone and suddenly seeing a field of golden daffodils moving in the breeze.</p><p>He also repeats sounds and rhythms that make the poem flow like a song.</p><p>The cheerful tone comes from the bright images of flowers, light, and movement.</p><p>It shows that beauty can be found in simple places and that memories of joy can give us strength in difficult times.</p><p>Poetry like this reminds us that happiness may be just around the corner, waiting in a flower, a smile, or a kind word.</p><p class=\"pg\">📄 صفحة ٢٣١</p>"
+   "h": "From the book, page 76: The Joy of Poetry",
+   "html": "<p>From the book, page 76:</p><p>Poetry has always been a special way for people to express feelings and ideas; unlike normal writing, poetry often uses rhythm, sound, and imagery to create beauty and emotion.</p><p>In “I Wandered Lonely as a Cloud” by William Wordsworth, the poet describes walking alone and suddenly seeing a field of golden daffodils moving in the breeze.</p><p>He also repeats sounds and rhythms that make the poem flow like a song.</p><p>The cheerful tone comes from the bright images of flowers, light, and movement.</p><p>It shows that beauty can be found in simple places and that memories of joy can give us strength in difficult times.</p><p>Poetry like this reminds us that happiness may be just around the corner, waiting in a flower, a smile, or a kind word.</p><p class=\"pg\">📄 صفحة ٧٧</p>"
   }
  ],
  "terms": [
@@ -576,14 +576,14 @@ registerLesson({
      "e": "في أشياء صغيرة."
     },
     {
-     "q": "Complete from the book, page 230: «Poetry like this reminds us that ...... may be just around the corner, waiting in a flower, a smile, or a kind word.»",
+     "q": "Complete from the book, page 76: «Poetry like this reminds us that ...... may be just around the corner, waiting in a flower, a smile, or a kind word.»",
      "o": [
       "happiness",
       "Poetry",
       "reminds",
       "around"
      ],
-     "e": "From the book, page 230."
+     "e": "From the book, page 76."
     }
    ]
   },
@@ -678,7 +678,7 @@ registerLesson({
       "حاسة التذوق",
       "حاسة اللمس"
      ],
-     "e": "From the book, page 230."
+     "e": "From the book, page 76."
     },
     {
      "q": "Which sentence describes a theme rather than an image?",
@@ -773,7 +773,7 @@ registerLesson({
       "عدد الكلمات",
       "اسم الشاعر"
      ],
-     "e": "From the book, page 230."
+     "e": "From the book, page 76."
     },
     {
      "q": "Which device is used in «a crowd, a host, of golden daffodils»?",
@@ -1091,14 +1091,14 @@ registerLesson({
      "e": "الطبيعة والروح."
     },
     {
-     "q": "Complete from the book, page 230: «The ...... tone comes from the bright images of flowers, light, and movement.»",
+     "q": "Complete from the book, page 76: «The ...... tone comes from the bright images of flowers, light, and movement.»",
      "o": [
       "cheerful",
       "comes",
       "bright",
       "images"
      ],
-     "e": "From the book, page 230."
+     "e": "From the book, page 76."
     },
     {
      "q": "Revision of «The Joy of Poetry» — Lesson 4 is called ...",

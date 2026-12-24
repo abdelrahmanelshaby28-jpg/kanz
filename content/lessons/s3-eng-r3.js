@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 203–205: Review 3",
-   "html": "<p>From the book, pages 203–205 (Review 3):</p><p>Many slaves tried to escape from captivity using secret tunnels. The synonym of “escape” is flee / run away.</p><p>Trade routes often formed at the confluence of two major rivers. The synonym of “confluence” is meeting / junction.</p><p>Farmers preferred land with rich and fertile soil. The antonym of “fertile” is barren / poor.</p><p>The Amazon rainforest is considered the “lungs of the Earth” because of its strategic location.</p><p>Passive transformations (Review 3): They are repairing my car right now. → My car is being repaired right now.</p><p>“I didn’t steal the money,” he said. → He denied stealing the money.</p><p>They will announce the results tomorrow. → The results will be announced tomorrow.</p><p>Someone has stolen my wallet. → My wallet has been stolen.</p><p>People speak English all over the world. → English is spoken all over the world.</p><p class=\"pg\">📄 صفحة ٢٠٨</p>"
+   "html": "<p>From the book, pages 49–51 (Review 3):</p><p>Many slaves tried to escape from captivity using secret tunnels. The synonym of “escape” is flee / run away.</p><p>Trade routes often formed at the confluence of two major rivers. The synonym of “confluence” is meeting / junction.</p><p>Farmers preferred land with rich and fertile soil. The antonym of “fertile” is barren / poor.</p><p>The Amazon rainforest is considered the “lungs of the Earth” because of its strategic location.</p><p>Passive transformations (Review 3): They are repairing my car right now. → My car is being repaired right now.</p><p>“I didn’t steal the money,” he said. → He denied stealing the money.</p><p>They will announce the results tomorrow. → The results will be announced tomorrow.</p><p>Someone has stolen my wallet. → My wallet has been stolen.</p><p>People speak English all over the world. → English is spoken all over the world.</p><p class=\"pg\">📄 صفحة ٥٤</p>"
   }
  ],
  "terms": [
@@ -154,14 +154,14 @@ registerLesson({
      "e": "poor soil."
     },
     {
-     "q": "Complete from the book, page 203: «(Review 3): Many slaves tried to escape from ...... using secret tunnels.»",
+     "q": "Complete from the book, page 49: «(Review 3): Many slaves tried to escape from ...... using secret tunnels.»",
      "o": [
       "captivity",
       "Review",
       "slaves",
       "tried"
      ],
-     "e": "From the book, page 203."
+     "e": "From the book, page 49."
     },
     {
      "q": "Which pair are antonyms?",
@@ -679,14 +679,14 @@ registerLesson({
      "e": "refuse + to."
     },
     {
-     "q": "Complete from the book, page 203: «Trade routes often formed at the ...... of two major rivers.»",
+     "q": "Complete from the book, page 49: «Trade routes often formed at the ...... of two major rivers.»",
      "o": [
       "confluence",
       "Trade",
       "routes",
       "often"
      ],
-     "e": "From the book, page 203."
+     "e": "From the book, page 49."
     },
     {
      "q": "Which sentence about avoiding lateness is correct?",

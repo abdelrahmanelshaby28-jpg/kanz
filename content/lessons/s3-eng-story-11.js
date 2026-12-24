@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 270–272: The Fall of the Guilty",
-   "html": "<p>From the book, pages 270–272 (Chapter 11):</p><p>The storm that Edmond Dantès had waited for broke through Paris.</p><p>“I will not kill you,” Edmond replied. “Your punishment is to live, empty, dishonored, and alone.”</p><p>Madness overcame him. He wandered his ruined house, speaking to ghosts.</p><p>His brilliant mind collapsed under the weight of guilt.</p><p>“Edmond,” she whispered, “have you found peace in your revenge?” The Count’s face hardened. “Peace? No. I have seen justice done.”</p><p>He had hidden her until the danger passed.</p><p>When Maximilien saw her alive, he fell to his knees, overcome with joy.</p><p>Edmond smiled—not the cold smile of revenge, but the warm smile of hope.</p><p>Mercédès shook her head. “I need no fortune. I only wish you peace, Edmond.”</p><p>The section “The Ghost of the Past” presents Mercédès.</p><p class=\"pg\">📄 صفحة ٢٧٢</p>"
+   "html": "<p>From the book, pages 18–20 (Chapter 11):</p><p>The storm that Edmond Dantès had waited for broke through Paris.</p><p>“I will not kill you,” Edmond replied. “Your punishment is to live, empty, dishonored, and alone.”</p><p>Madness overcame him. He wandered his ruined house, speaking to ghosts.</p><p>His brilliant mind collapsed under the weight of guilt.</p><p>“Edmond,” she whispered, “have you found peace in your revenge?” The Count’s face hardened. “Peace? No. I have seen justice done.”</p><p>He had hidden her until the danger passed.</p><p>When Maximilien saw her alive, he fell to his knees, overcome with joy.</p><p>Edmond smiled—not the cold smile of revenge, but the warm smile of hope.</p><p>Mercédès shook her head. “I need no fortune. I only wish you peace, Edmond.”</p><p>The section “The Ghost of the Past” presents Mercédès.</p><p class=\"pg\">📄 صفحة ٢٠</p>"
   }
  ],
  "terms": [
@@ -241,14 +241,14 @@ registerLesson({
      "e": "Valentine."
     },
     {
-     "q": "Complete from the book, page 270: «(...... 11): The storm that Edmond Dantès had waited for broke through Paris.»",
+     "q": "Complete from the book, page 18: «(...... 11): The storm that Edmond Dantès had waited for broke through Paris.»",
      "o": [
       "Chapter",
       "storm",
       "Edmond",
       "waited"
      ],
-     "e": "From the book, page 270."
+     "e": "From the book, page 18."
     },
     {
      "q": "What did Villefort do in his ruined house?",
@@ -391,14 +391,14 @@ registerLesson({
      "e": "الشابان."
     },
     {
-     "q": "Complete from the book, page 270: «“Your ...... is to live, empty, dishonored, and alone.” Madness overcame him.»",
+     "q": "Complete from the book, page 18: «“Your ...... is to live, empty, dishonored, and alone.” Madness overcame him.»",
      "o": [
       "punishment",
       "empty",
       "dishonored",
       "alone"
      ],
-     "e": "From the book, page 270."
+     "e": "From the book, page 18."
     },
     {
      "q": "What did Maximilien represent?",
@@ -661,14 +661,14 @@ registerLesson({
      "e": "جنون."
     },
     {
-     "q": "Complete from the book, page 270: «He ...... his ruined house, speaking to ghosts.»",
+     "q": "Complete from the book, page 18: «He ...... his ruined house, speaking to ghosts.»",
      "o": [
       "wandered",
       "ruined",
       "house",
       "speaking"
      ],
-     "e": "From the book, page 270."
+     "e": "From the book, page 18."
     },
     {
      "q": "«Forgiveness» means ...",
@@ -881,14 +881,14 @@ registerLesson({
      "e": "الحياة والأمل."
     },
     {
-     "q": "Complete from the book, page 270: «His ...... mind collapsed under the weight of guilt.»",
+     "q": "Complete from the book, page 18: «His ...... mind collapsed under the weight of guilt.»",
      "o": [
       "brilliant",
       "collapsed",
       "under",
       "weight"
      ],
-     "e": "From the book, page 270."
+     "e": "From the book, page 18."
     },
     {
      "q": "What does the chapter suggest about revenge at the end?",

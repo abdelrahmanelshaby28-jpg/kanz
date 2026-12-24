@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 220–221: A Diary",
-   "html": "<p>From the book, pages 220–221:</p><p>Today I played football at break. My team won! I felt very proud.</p><p>I was happy, then sad, then surprised when I got a gift!</p><p>“I hope tomorrow will be even better.”</p><p>Diary structure: write the day and full date at the top; write a clear opening sentence; describe the events of the day in order; end your writing with positive lines.</p><p>Match the feelings: Grateful → I will never forget their kindness. Surprised → They invited me to their home — I didn’t expect that! Moved → I didn’t know what to say — I was so touched.</p><p>Complete the diary: Today I met a local family when I was lost at the bus station. They helped me find my way and even invited me to their home. I stayed with them for the night. They were so kind. I felt very lucky and grateful for their help.</p><p class=\"pg\">📄 صفحة ٢٢١</p>"
+   "html": "<p>From the book, pages 66–67:</p><p>Today I played football at break. My team won! I felt very proud.</p><p>I was happy, then sad, then surprised when I got a gift!</p><p>“I hope tomorrow will be even better.”</p><p>Diary structure: write the day and full date at the top; write a clear opening sentence; describe the events of the day in order; end your writing with positive lines.</p><p>Match the feelings: Grateful → I will never forget their kindness. Surprised → They invited me to their home — I didn’t expect that! Moved → I didn’t know what to say — I was so touched.</p><p>Complete the diary: Today I met a local family when I was lost at the bus station. They helped me find my way and even invited me to their home. I stayed with them for the night. They were so kind. I felt very lucky and grateful for their help.</p><p class=\"pg\">📄 صفحة ٦٧</p>"
   }
  ],
  "terms": [
@@ -746,14 +746,14 @@ registerLesson({
      "e": "yesterday."
     },
     {
-     "q": "Complete from the book, page 220: «...... → They invited me to their home — I didn’t expect that!»",
+     "q": "Complete from the book, page 66: «...... → They invited me to their home — I didn’t expect that!»",
      "o": [
       "Surprised",
       "invited",
       "didn’t",
       "expect"
      ],
-     "e": "From the book, page 220."
+     "e": "From the book, page 66."
     },
     {
      "q": "Which sentence uses the past perfect correctly — in «A Diary»?",

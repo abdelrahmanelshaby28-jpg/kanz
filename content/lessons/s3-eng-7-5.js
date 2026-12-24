@@ -15,8 +15,8 @@ registerLesson({
   },
   {
    "icon": "📘",
-   "h": "From the book, page 177: An Expository Essay",
-   "html": "<p>From the book, page 177:</p><p>An expository essay is a type of essay where you explain a topic; the goal is to inform the reader, not to tell a story or give your opinion.</p><p>A good expository essay has three main parts: introduction, body paragraphs, and conclusion.</p><p>Introduction sample starter: “Preparing for a trip is exciting, but it needs careful planning.”</p><p>Body paragraph 1 sample starter: “The first step is to choose your destination and check the weather forecast.”</p><p>Body paragraph 2 sample starter: “Next, make a checklist of all the items you will need.”</p><p>Linking words: but, however, to make sure, in order to, first, first of all, next, after that, in addition.</p><p>Conclusion: summarise the steps so the reader can reduce stress.</p><p class=\"pg\">📄 صفحة ١٧٧–١٧٨</p>"
+   "h": "From the book, page 23: An Expository Essay",
+   "html": "<p>From the book, page 23:</p><p>An expository essay is a type of essay where you explain a topic; the goal is to inform the reader, not to tell a story or give your opinion.</p><p>A good expository essay has three main parts: introduction, body paragraphs, and conclusion.</p><p>Introduction sample starter: “Preparing for a trip is exciting, but it needs careful planning.”</p><p>Body paragraph 1 sample starter: “The first step is to choose your destination and check the weather forecast.”</p><p>Body paragraph 2 sample starter: “Next, make a checklist of all the items you will need.”</p><p>Linking words: but, however, to make sure, in order to, first, first of all, next, after that, in addition.</p><p>Conclusion: summarise the steps so the reader can reduce stress.</p><p class=\"pg\">📄 صفحة ٢٣–٢٤</p>"
   }
  ],
  "terms": [
@@ -231,14 +231,14 @@ registerLesson({
      "e": "تذكير بفوائد التحضير."
     },
     {
-     "q": "Complete from the book, page 177: «A good expository essay has three main parts: ......, body paragraphs, and conclusion.»",
+     "q": "Complete from the book, page 23: «A good expository essay has three main parts: ......, body paragraphs, and conclusion.»",
      "o": [
       "introduction",
       "expository",
       "essay",
       "three"
      ],
-     "e": "From the book, page 177."
+     "e": "From the book, page 23."
     },
     {
      "q": "Why does each body paragraph start with a clear sentence?",
@@ -251,14 +251,14 @@ registerLesson({
      "e": "لتحديد الفكرة الرئيسية."
     },
     {
-     "q": "Complete from the book, page 177: «......: summarise the steps so the reader can reduce stress.»",
+     "q": "Complete from the book, page 23: «......: summarise the steps so the reader can reduce stress.»",
      "o": [
       "Conclusion",
       "summarise",
       "steps",
       "reader"
      ],
-     "e": "From the book, page 177."
+     "e": "From the book, page 23."
     },
     {
      "q": "What is the model essay's topic?",
@@ -353,7 +353,7 @@ registerLesson({
       "but",
       "first"
      ],
-     "e": "From the book, page 177."
+     "e": "From the book, page 23."
     },
     {
      "q": "Which word order is used in a list of steps?",
@@ -631,14 +631,14 @@ registerLesson({
      "e": "أدوات النظافة."
     },
     {
-     "q": "Complete from the book, page 177: «An expository essay is a type of essay where you explain a topic; the goal is to inform the reader, not to tell a story or give your .......»",
+     "q": "Complete from the book, page 23: «An expository essay is a type of essay where you explain a topic; the goal is to inform the reader, not to tell a story or give your .......»",
      "o": [
       "opinion",
       "expository",
       "explain",
       "topic"
      ],
-     "e": "From the book, page 177."
+     "e": "From the book, page 23."
     },
     {
      "q": "What does «destination» mean?",
@@ -753,7 +753,7 @@ registerLesson({
       "“Next, make a checklist.”",
       "“I felt so excited.”"
      ],
-     "e": "From the book, page 177."
+     "e": "From the book, page 23."
     },
     {
      "q": "Which sentence starter introduces a warning about items?",
@@ -801,14 +801,14 @@ registerLesson({
    "name": "Word forms and prepositions",
    "questions": [
     {
-     "q": "Complete from the book, page 177: «An expository essay is a type of essay where you explain a topic; the goal is to ...... the reader, not to tell a story or give your opinion.»",
+     "q": "Complete from the book, page 23: «An expository essay is a type of essay where you explain a topic; the goal is to ...... the reader, not to tell a story or give your opinion.»",
      "o": [
       "inform",
       "expository",
       "explain",
       "topic"
      ],
-     "e": "From the book, page 177."
+     "e": "From the book, page 23."
     },
     {
      "q": "The noun from «explain» is ...",
@@ -943,7 +943,7 @@ registerLesson({
       "أن تعطي رأيك فقط",
       "أن تقنع القارئ برأي"
      ],
-     "e": "From the book, page 177."
+     "e": "From the book, page 23."
     },
     {
      "q": "Which essay type would explain how to prepare for a trip?",
@@ -1068,7 +1068,7 @@ registerLesson({
       "“Preparing for a trip is exciting.”",
       "“I felt so excited.”"
      ],
-     "e": "From the book, page 177."
+     "e": "From the book, page 23."
     },
     {
      "q": "In the revision: what should each body paragraph contain?",

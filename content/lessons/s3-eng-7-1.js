@@ -16,7 +16,7 @@ registerLesson({
   {
    "icon": "📘",
    "h": "From the book, pp. 168–169: Airport Adventures",
-   "html": "<p>From the book, pages 168–169:</p><p>Hazem Samir had been looking forward to his vacation in Barcelona for months.</p><p>His trip began with what seemed like a complete disaster at Orly Airport in Paris.</p><p>It was 6:00 a.m, and the airport was already bustling with activity.</p><p>He had checked in online and printed his boarding pass the night before.</p><p>As he approached the security checkpoint, he realized he was in hot water.</p><p>In his excitement, he had packed his favorite bottle of perfume in his carry-on bag, forgetting the liquid restrictions.</p><p>Hazem felt his heart sink.</p><p>The departure lounge was packed with travelers.</p><p>He was amazed by the variety of shops and restaurants available.</p><p>The airport had everything from luxury shops to quick-service restaurants.</p><p>As he waited in line at a coffee shop, Hazem struck up a conversation with another traveler.</p><p>Jack’s advice proved valuable when they announced a two-hour delay for Hazem’s flight due to air traffic control issues.</p><p>Instead of getting frustrated, Hazem used the time productively.</p><p>He even managed to video-call his family to update them on his travel plans.</p><p class=\"pg\">📄 صفحة ١٦٩</p>"
+   "html": "<p>From the book, pages 14–15:</p><p>Hazem Samir had been looking forward to his vacation in Barcelona for months.</p><p>His trip began with what seemed like a complete disaster at Orly Airport in Paris.</p><p>It was 6:00 a.m, and the airport was already bustling with activity.</p><p>He had checked in online and printed his boarding pass the night before.</p><p>As he approached the security checkpoint, he realized he was in hot water.</p><p>In his excitement, he had packed his favorite bottle of perfume in his carry-on bag, forgetting the liquid restrictions.</p><p>Hazem felt his heart sink.</p><p>The departure lounge was packed with travelers.</p><p>He was amazed by the variety of shops and restaurants available.</p><p>The airport had everything from luxury shops to quick-service restaurants.</p><p>As he waited in line at a coffee shop, Hazem struck up a conversation with another traveler.</p><p>Jack’s advice proved valuable when they announced a two-hour delay for Hazem’s flight due to air traffic control issues.</p><p>Instead of getting frustrated, Hazem used the time productively.</p><p>He even managed to video-call his family to update them on his travel plans.</p><p class=\"pg\">📄 صفحة ١٥</p>"
   }
  ],
  "terms": [
@@ -696,14 +696,14 @@ registerLesson({
      "e": "الإدراك أولًا."
     },
     {
-     "q": "Complete from the book, page 168: «His trip began with what seemed like a ...... disaster at Orly Airport in Paris.»",
+     "q": "Complete from the book, page 14: «His trip began with what seemed like a ...... disaster at Orly Airport in Paris.»",
      "o": [
       "complete",
       "began",
       "seemed",
       "disaster"
      ],
-     "e": "From the book, page 168."
+     "e": "From the book, page 14."
     },
     {
      "q": "«She was tired because she had been travelling all night.» This is ...",
