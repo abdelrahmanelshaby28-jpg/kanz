@@ -21,13 +21,13 @@
 <main>
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s2/">ثانية ثانوي</a> › <a href="/kanz/g/s2/ict/">تكنولوجيا المعلومات والاتصالات</a></nav>
 <h1>تكنولوجيا المعلومات والاتصالات – الوحدة الثالثة: صفحة إدخال مصطلح Add_Term.php</h1>
-<p class="intro">الموضوع الثالث في الوحدة الثالثة: تصميم واجهة صفحة إدخال مصطلح <bdi class="nb">Add_Term.php</bdi> <bdi class="nb">في برنامج Expression Web</bdi>، وإدراج النموذج <bdi class="nb">Form</bdi> وضبط خصائصه <bdi class="nb">method</bdi> و<bdi class="nb">action</bdi> و<bdi class="nb">enctype</bdi>، والفروق بين <bdi class="nb">GET</bdi> و<bdi class="nb">POST</bdi>، ثم كود <bdi class="nb">PHP</bdi> المختصر والأكثر دقة لإضافة مصطلح إلى جدول <bdi class="nb">terms</bdi> <bdi>في قاعدة البيانات مع رفع الصورة والتحقق من المدخلات ورسائل النتيجة، وأخيرًا تنفيذ الصفحة والتحقق من الإضافة في phpMyAdmin</bdi>. المصدر: الوحدة الثالثة، ص٨٢–٩٨.</p>
+<p class="intro">الموضوع الثالث في الوحدة الثالثة: تصميم واجهة صفحة إدخال مصطلح <bdi><bdi class="nb">Add_Term.php</bdi> <bdi class="nb">في برنامج Expression Web</bdi></bdi>، وإدراج النموذج <bdi><bdi class="nb">Form</bdi></bdi> وضبط خصائصه <bdi><bdi class="nb">method</bdi></bdi> و<bdi><bdi class="nb">action</bdi></bdi> و<bdi><bdi class="nb">enctype</bdi></bdi>، والفروق بين <bdi><bdi class="nb">GET</bdi></bdi> و<bdi><bdi class="nb">POST</bdi></bdi>، ثم كود <bdi><bdi class="nb">PHP</bdi></bdi> المختصر والأكثر دقة لإضافة مصطلح إلى جدول <bdi><bdi class="nb">terms</bdi> <bdi>في قاعدة البيانات مع رفع الصورة والتحقق من المدخلات ورسائل النتيجة، وأخيرًا تنفيذ الصفحة والتحقق من الإضافة في phpMyAdmin</bdi>.</bdi> المصدر: الوحدة الثالثة، ص٨٢–٩٨.</p>
 <section class="sec"><h2>🎯 نواتج الموضوع الثالث</h2>
-      <p>الموضوع الثالث في الوحدة الثالثة عنوانه: صفحة إدخال مصطلح <bdi class="nb">Add_Term.php.</bdi></p>
+      <p>الموضوع الثالث في الوحدة الثالثة عنوانه: صفحة إدخال مصطلح <bdi><bdi class="nb">Add_Term.php.</bdi></bdi></p>
       <p>نواتج التعلم: في نهاية الموضوع يتوقع أن يكون الطالب قادرًا على أن:</p>
       <ol>
         <li>يصمم واجهة صفحة إدخال مصطلح.</li>
-        <li>يكتب كود <bdi class="nb">PHP</bdi> <bdi class="nb">لتضمين صفحتي Header</bdi> &amp; <bdi class="nb">Connection.</bdi></li>
+        <li>يكتب كود <bdi><bdi class="nb">PHP</bdi> <bdi class="nb">لتضمين صفحتي Header</bdi></bdi> &amp; <bdi><bdi class="nb">Connection.</bdi></bdi></li>
         <li>ينشئ صفحة إدخال مصطلح.</li>
         <li>يتحقق من إضافة مصطلح إلى قاعدة البيانات.</li>
       </ol>
@@ -35,88 +35,88 @@
     </section>
 <section class="sec"><h2>🖥️ تصميم واجهة صفحة إدخال مصطلح</h2>
       <p>(١) تصميم واجهة صفحة إدخال مصطلح: من خلال أحد التطبيقات المستخدمة في إنشاء صفحات الويب (<bdi class="nb">مثل Expression Web</bdi>) يمكنك إنشاء صفحة إدخال مصطلح ذات التصميم التالي وحفظها على مجلد الموقع على جهازك.</p>
-      <p>شكل (٢٥) يوضح شاشة تصميم صفحة <bdi class="nb">Add_Term.php</bdi>، وفيها: العنوان «إدخال مصطلح»، وحقول المصطلح والترجمة ووصف المصطلح، وزر <bdi class="nb">Browse</bdi> لاختيار الصورة، وزر «إضافة».</p>
-      <p>لتنفيذ التصميم السابق في نمط التصميم <bdi class="nb">Design</bdi> بدون كتابة أي كود يتم مراعاة التالي: كتابة عنوان شاشة الإدخال «إدخال مصطلح»، وقد تم وضع هذا العنوان في مقطع مستقل &lt;<bdi class="nb">div</bdi>&gt; بإدراج مقطع من صندوق الأدوات <bdi class="nb">Toolbox</bdi> كما بالشكل. <span class="pg">📄 صفحة ٨٣</span></p>
+      <p>شكل (٢٥) يوضح شاشة تصميم صفحة <bdi><bdi class="nb">Add_Term.php</bdi></bdi>، وفيها: العنوان «إدخال مصطلح»، وحقول المصطلح والترجمة ووصف المصطلح، وزر <bdi><bdi class="nb">Browse</bdi></bdi> لاختيار الصورة، وزر «إضافة».</p>
+      <p>لتنفيذ التصميم السابق في نمط التصميم <bdi><bdi class="nb">Design</bdi></bdi> بدون كتابة أي كود يتم مراعاة التالي: كتابة عنوان شاشة الإدخال «إدخال مصطلح»، وقد تم وضع هذا العنوان في مقطع مستقل &lt;<bdi><bdi class="nb">div</bdi></bdi>&gt; بإدراج مقطع من صندوق الأدوات <bdi><bdi class="nb">Toolbox</bdi></bdi> كما بالشكل. <span class="pg">📄 صفحة ٨٣</span></p>
     </section>
 <section class="sec"><h2>📝 إدراج النموذج Form وضبط خصائصه</h2>
-      <p>وتستطيع عزيزي الطالب كتابة النصوص كما بالشاشة السابقة واستخدام صندوق الأدوات «<bdi class="nb">Toolbox</bdi>» أعلى يمين الشاشة لإدراج عناصر التحكم على الصفحة.</p>
-      <p>إدراج النموذج <bdi class="nb">Form</bdi> من نافذة الأدوات كما بالشكل: <bdi class="nb">Form</bdi> — <bdi>Container for a set of input fields. Requires code on the Web server to process the input.</bdi></p>
-      <p>يُستخدم النموذج <bdi class="nb">Form</bdi> <bdi>لتمرير أو إرسال كافة بيانات النموذج الموجودة في عناصر التحكم من مستعرض الويب إلى الخادم Web Server</bdi>، ويوجد طريقتين لإرسال بيانات النموذج وهما:</p>
+      <p>وتستطيع عزيزي الطالب كتابة النصوص كما بالشاشة السابقة واستخدام صندوق الأدوات <bdi>«<bdi class="nb">Toolbox</bdi>»</bdi> أعلى يمين الشاشة لإدراج عناصر التحكم على الصفحة.</p>
+      <p>إدراج النموذج <bdi><bdi class="nb">Form</bdi></bdi> من نافذة الأدوات كما بالشكل<bdi>: <bdi class="nb">Form</bdi> — <bdi>Container for a set of input fields. Requires code on the Web server to process the input.</bdi></bdi></p>
+      <p>يُستخدم النموذج <bdi><bdi class="nb">Form</bdi> <bdi>لتمرير أو إرسال كافة بيانات النموذج الموجودة في عناصر التحكم من مستعرض الويب إلى الخادم Web Server</bdi></bdi>، ويوجد طريقتين لإرسال بيانات النموذج وهما:</p>
       <ol>
-        <li>&lt;<bdi class="nb">form method</bdi>="<bdi class="nb">GET</bdi>"&gt;</li>
-        <li>&lt;<bdi class="nb">form method</bdi>="<bdi class="nb">POST</bdi>"&gt;</li>
+        <li>&lt;<bdi><bdi class="nb">form method</bdi>="<bdi class="nb">GET</bdi>"</bdi>&gt;</li>
+        <li>&lt;<bdi><bdi class="nb">form method</bdi>="<bdi class="nb">POST</bdi>"</bdi>&gt;</li>
       </ol>
-      <p>حيث يمكن ضبط الخاصية <bdi class="nb">Method</bdi> للنموذج <bdi class="nb">Form</bdi> بالقيمة <bdi class="nb">POST</bdi> أو القيمة <bdi class="nb">GET</bdi> كما بالشكل (٢٦) لضبط خصائص النموذج. <span class="pg">📄 صفحة ٨٤</span></p>
+      <p>حيث يمكن ضبط الخاصية <bdi><bdi class="nb">Method</bdi></bdi> للنموذج <bdi><bdi class="nb">Form</bdi></bdi> بالقيمة <bdi><bdi class="nb">POST</bdi></bdi> أو القيمة <bdi><bdi class="nb">GET</bdi></bdi> كما بالشكل (٢٦) لضبط خصائص النموذج. <span class="pg">📄 صفحة ٨٤</span></p>
     </section>
 <section class="sec"><h2>⚖️ الفروق بين POST وGET وخصائص النموذج</h2>
       <p>بعض الفروق الهامة بين القيمة <bdi class="nb">(POST)</bdi> والقيمة <bdi class="nb">(GET)</bdi>:</p>
       <ul>
-        <li><bdi class="nb">POST</bdi>: لا تظهر البيانات المرسلة في "<bdi class="nb">URL</bdi>" عنوان الصفحة — <bdi class="nb">GET</bdi>: تظهر البيانات المرسلة في "<bdi class="nb">URL</bdi>" عنوان الصفحة.</li>
-        <li><bdi class="nb">POST</bdi>: يتم استخدامها في إرسال كلمات سر أو أي بيانات هامة — <bdi class="nb">GET</bdi>: لا يتم استخدامها في إرسال كلمات سر أو أي بيانات هامة.</li>
-        <li><bdi class="nb">POST</bdi>: الحد الأقصى لها للبيانات المستخدمة تصل إلى <bdi class="nb">8</bdi> <bdi class="nb">Mb</bdi> — <bdi class="nb">GET</bdi>: <bdi>لها حد أقصى للبيانات المستخدمة إلى ٧٦٠٧ حرف Character</bdi>.</li>
+        <li><bdi><bdi class="nb">POST</bdi>:</bdi> لا تظهر البيانات المرسلة في <bdi>"<bdi class="nb">URL</bdi>"</bdi> عنوان الصفحة — <bdi class="nb">GET</bdi>: تظهر البيانات المرسلة في <bdi>"<bdi class="nb">URL</bdi>"</bdi> عنوان الصفحة.</li>
+        <li><bdi><bdi class="nb">POST</bdi>:</bdi> يتم استخدامها في إرسال كلمات سر أو أي بيانات هامة — <bdi class="nb">GET</bdi>: لا يتم استخدامها في إرسال كلمات سر أو أي بيانات هامة.</li>
+        <li><bdi><bdi class="nb">POST</bdi>:</bdi> الحد الأقصى لها للبيانات المستخدمة تصل إلى <bdi><bdi class="nb">8</bdi> <bdi class="nb">Mb</bdi> — <bdi class="nb">GET</bdi>: <bdi>لها حد أقصى للبيانات المستخدمة إلى ٧٦٠٧ حرف Character</bdi>.</bdi></li>
       </ul>
-      <p>وإذا نظرت إلى كود <bdi class="nb">html</bdi> ستجد بداية الـ <bdi class="nb">Tag</bdi> الخاص بالنموذج <bdi class="nb">Form</bdi> كالآتي: &lt;<bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>" <bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"&gt;</p>
-      <p>من الصيغة السابقة نجد العديد من خصائص النموذج <bdi class="nb">Form</bdi> حيث:</p>
+      <p>وإذا نظرت إلى كود <bdi><bdi class="nb">html</bdi></bdi> ستجد بداية الـ <bdi><bdi class="nb">Tag</bdi></bdi> الخاص بالنموذج <bdi><bdi class="nb">Form</bdi></bdi> كالآتي: &lt;<bdi><bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>" <bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"</bdi>&gt;</p>
+      <p>من الصيغة السابقة نجد العديد من خصائص النموذج <bdi><bdi class="nb">Form</bdi></bdi> حيث:</p>
       <ul>
-        <li>الخاصية <bdi class="nb">Method</bdi> يوجد لها معاملان إما المعامل <bdi class="nb">GET</bdi> <bdi class="nb">أو المعامل POST</bdi>.</li>
-        <li>الخاصية <bdi class="nb">Action</bdi> <bdi>ومعاملها اسم الصفحة التي يتم الانتقال إليها عند الضغط على زر Submit</bdi>.</li>
+        <li>الخاصية <bdi><bdi class="nb">Method</bdi></bdi> يوجد لها معاملان إما المعامل <bdi><bdi class="nb">GET</bdi> <bdi class="nb">أو المعامل POST</bdi>.</bdi></li>
+        <li>الخاصية <bdi><bdi class="nb">Action</bdi> <bdi>ومعاملها اسم الصفحة التي يتم الانتقال إليها عند الضغط على زر Submit</bdi>.</bdi></li>
       </ul>
       <p><span class="pg">📄 صفحة ٨٥</span></p>
     </section>
 <section class="sec"><h2>⌨️ مربعات النصوص وكود HTML لصفحة الإدخال</h2>
       <p>بعض النصوص المعبرة عن القيم المطلوب إدخالها في مربعات النصوص، مثل: نص "المصطلح" ويليه مربع نص لإدخال اسم المصطلح وهكذا باقي بيانات المصطلح، والصيغة التالية توضح كيفية إنشاء مربع نص على نافذة مستعرض الإنترنت:</p>
-      <p>&lt;<bdi class="nb">input name</bdi> = '<bdi class="nb">text_term</bdi>' <bdi class="nb">type</bdi> = '<bdi class="nb">text</bdi>' <bdi class="nb">style</bdi> = '<bdi class="nb">width</bdi> : <bdi class="nb">482</bdi><bdi class="nb">px</bdi>'&gt;</p>
+      <p>&lt;<bdi><bdi class="nb">input name</bdi> = '<bdi class="nb">text_term</bdi>' <bdi class="nb">type</bdi> = '<bdi class="nb">text</bdi>' <bdi class="nb">style</bdi> = '<bdi class="nb">width</bdi> : <bdi class="nb">482</bdi><bdi class="nb">px</bdi>'</bdi>&gt;</p>
       <p>من الصيغة السابقة لاحظ الآتي:</p>
       <ul>
-        <li><bdi class="nb">Input</bdi> تعني إدراج عنصر تحكم.</li>
-        <li><bdi class="nb">name</bdi> = "<bdi class="nb">text_term</bdi>" تعني اسمه <bdi class="nb">text_term.</bdi></li>
-        <li><bdi class="nb">type</bdi> = "<bdi class="nb">text</bdi>" تعني نوعه مربع نص.</li>
-        <li><bdi class="nb">style</bdi> = "<bdi class="nb">width</bdi> : <bdi class="nb">482</bdi><bdi class="nb">px</bdi>" تعني ضبط خاصية العرض لمربع النص.</li>
+        <li><bdi><bdi class="nb">Input</bdi></bdi> تعني إدراج عنصر تحكم.</li>
+        <li><bdi><bdi class="nb">name</bdi> = "<bdi class="nb">text_term</bdi>"</bdi> تعني اسمه <bdi><bdi class="nb">text_term.</bdi></bdi></li>
+        <li><bdi><bdi class="nb">type</bdi> = "<bdi class="nb">text</bdi>"</bdi> تعني نوعه مربع نص.</li>
+        <li><bdi><bdi class="nb">style</bdi> = "<bdi class="nb">width</bdi> : <bdi class="nb">482</bdi><bdi class="nb">px</bdi>"</bdi> تعني ضبط خاصية العرض لمربع النص.</li>
       </ul>
-      <p>زر «إضافة» هو المسئول عن تنفيذ الكود الخاص بإدراج بيانات المصطلح الجديد في سجل بيانات في قاعدة البيانات "<bdi class="nb">dbdictionary</bdi>". وتم وضع باقي مكونات الصفحة في قسم آخر &lt;<bdi class="nb">div</bdi>&gt;.</p>
-      <p>وللاطلاع على كود <bdi class="nb">HTML</bdi> المقابل لصفحة إدخال مصطلح اضغط زر "<bdi class="nb">Code</bdi>" أسفل نافذة البرنامج فيظهر الكود الخاص بهذا القسم (شكل ٢٧)، وفيه: &lt;<bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>" <bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"&gt; ثم حقول <bdi class="nb">input</bdi> للاسم <bdi class="nb">text_term</bdi> والترجمة <bdi class="nb">trans</bdi> و<bdi class="nb">textarea</bdi> باسم <bdi class="nb">TextArea1</bdi> لوصف المصطلح وحقل <bdi class="nb">File</bdi> للصورة وزر <bdi class="nb">Submit1</bdi> بقيمة «إضافة». <span class="pg">📄 صفحة ٨٦</span></p>
+      <p>زر «إضافة» هو المسئول عن تنفيذ الكود الخاص بإدراج بيانات المصطلح الجديد في سجل بيانات في قاعدة البيانات <bdi>"<bdi class="nb">dbdictionary</bdi>".</bdi> وتم وضع باقي مكونات الصفحة في قسم آخر &lt;<bdi><bdi class="nb">div</bdi></bdi>&gt;.</p>
+      <p>وللاطلاع على كود <bdi><bdi class="nb">HTML</bdi></bdi> المقابل لصفحة إدخال مصطلح اضغط زر <bdi>"<bdi class="nb">Code</bdi>"</bdi> أسفل نافذة البرنامج فيظهر الكود الخاص بهذا القسم (شكل ٢٧)، وفيه: &lt;<bdi><bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>" <bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"</bdi>&gt; ثم حقول <bdi><bdi class="nb">input</bdi></bdi> للاسم <bdi><bdi class="nb">text_term</bdi></bdi> والترجمة <bdi><bdi class="nb">trans</bdi></bdi> و<bdi><bdi class="nb">textarea</bdi></bdi> باسم <bdi><bdi class="nb">TextArea1</bdi></bdi> لوصف المصطلح وحقل <bdi><bdi class="nb">File</bdi></bdi> للصورة وزر <bdi><bdi class="nb">Submit1</bdi></bdi> بقيمة «إضافة». <span class="pg">📄 صفحة ٨٦</span></p>
     </section>
 <section class="sec"><h2>🧩 معطيات النموذج الثلاثة</h2>
-      <p>انتبه إلى الكود التالي: &lt;<bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>" <bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"&gt; والذي يضم المعطيات الثلاثة التالية:</p>
+      <p>انتبه إلى الكود التالي: &lt;<bdi><bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>" <bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"</bdi>&gt; والذي يضم المعطيات الثلاثة التالية:</p>
       <ul>
-        <li>&lt;<bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>"&gt; <bdi>وهو أسلوب نقل البيانات من النموذج إلى الخادم Server</bdi>.</li>
-        <li><bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi>تحديد اسم الصفحة المراد الانتقال إليها عند الضغط على زر Submit</bdi>.</li>
-        <li><bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>" تستخدم عندما يتم استخدام النموذج في رفع (الصور) <bdi class="nb">على الخادم Server</bdi>، وإذا لم يستخدم لـم يتم رفع الصور داخل مجلد الصور "<bdi class="nb">Pic</bdi>".</li>
+        <li>&lt;<bdi><bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>"</bdi>&gt; <bdi>وهو أسلوب نقل البيانات من النموذج إلى الخادم Server</bdi>.</li>
+        <li><bdi><bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi>تحديد اسم الصفحة المراد الانتقال إليها عند الضغط على زر Submit</bdi>.</bdi></li>
+        <li><bdi><bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"</bdi> تستخدم عندما يتم استخدام النموذج في رفع (الصور) <bdi class="nb">على الخادم Server</bdi>، وإذا لم يستخدم لـم يتم رفع الصور داخل مجلد الصور <bdi>"<bdi class="nb">Pic</bdi>".</bdi></li>
       </ul>
-      <p>تذكر عزيزي الطالب: يمكنك استخدام لغة الترميز <bdi class="nb">HTML</bdi> في إنشاء صفحة إدخال مصطلح "<bdi class="nb">Add_term.php</bdi>" مباشرة. كما يمكنك تنفيذ التصميم التالي لصفحة إدخال مصطلح بالكود المختصر التالي ذكره. <span class="pg">📄 صفحة ٨٧</span></p>
+      <p>تذكر عزيزي الطالب: يمكنك استخدام لغة الترميز <bdi><bdi class="nb">HTML</bdi></bdi> في إنشاء صفحة إدخال مصطلح <bdi>"<bdi class="nb">Add_term.php</bdi>"</bdi> مباشرة. كما يمكنك تنفيذ التصميم التالي لصفحة إدخال مصطلح بالكود المختصر التالي ذكره. <span class="pg">📄 صفحة ٨٧</span></p>
     </section>
 <section class="sec"><h2>🐘 كتابة كود PHP وتضمين Header</h2>
       <p>(٢) <bdi class="nb">كتابة كود PHP</bdi>: عند تحميل صفحة إدخال بيانات مصطلح على مستعرض الإنترنت، وقمت بإدخال بيانات في عناصر التحكم على صفحة المستعرض سنجد أن البيانات غير مرتبطة بقاعدة البيانات، لذا نحتاج إلى:</p>
       <ul>
-        <li>إظهار الصورة <bdi class="nb">Banner</bdi> وعناوين صفحات الموقع في بداية الشاشة وذلك من خلال إضافة كود <bdi class="nb">PHP</bdi> الخاص بإدراج صفحة <bdi class="nb">Header</bdi> في المكان المشار إليه بالرقم (١) على الشاشة السابقة بالكود التالي: &lt;?<bdi class="nb">php include</bdi>("<bdi class="nb">header.php</bdi>"); ?&gt; (شكل ٢٨).</li>
+        <li>إظهار الصورة <bdi><bdi class="nb">Banner</bdi></bdi> وعناوين صفحات الموقع في بداية الشاشة وذلك من خلال إضافة كود <bdi><bdi class="nb">PHP</bdi></bdi> الخاص بإدراج صفحة <bdi><bdi class="nb">Header</bdi></bdi> في المكان المشار إليه بالرقم (١) على الشاشة السابقة بالكود التالي: &lt;<bdi>?<bdi class="nb">php include</bdi>("<bdi class="nb">header.php</bdi>"); ?</bdi>&gt; (شكل ٢٨).</li>
         <li>تضمين صفحة الاتصال بقاعدة البيانات.</li>
-        <li>كتابة كود <bdi class="nb">PHP</bdi> المسئول عن تخصيص البيانات التي سيتم إدخالها في عناصر التحكم على صفحة مستعرض الإنترنت في متغيرات، ثم إدراج محتوى هذه المتغيرات في حقول سجل بيانات مصطلح جديد في جدول قاعدة البيانات.</li>
+        <li>كتابة كود <bdi><bdi class="nb">PHP</bdi></bdi> المسئول عن تخصيص البيانات التي سيتم إدخالها في عناصر التحكم على صفحة مستعرض الإنترنت في متغيرات، ثم إدراج محتوى هذه المتغيرات في حقول سجل بيانات مصطلح جديد في جدول قاعدة البيانات.</li>
       </ul>
-      <p>وفيما يلي سوف نتناول بالشرح التفصيلي كود <bdi class="nb">PHP</bdi> مختصر وآخر أكثر دقة واحترافية مع توضيح نواحي القصور في الكود المختصر. <span class="pg">📄 صفحة ٨٨</span></p>
+      <p>وفيما يلي سوف نتناول بالشرح التفصيلي كود <bdi><bdi class="nb">PHP</bdi></bdi> مختصر وآخر أكثر دقة واحترافية مع توضيح نواحي القصور في الكود المختصر. <span class="pg">📄 صفحة ٨٨</span></p>
     </section>
 <section class="sec"><h2>🧾 الكود المختصر لإضافة مصطلح</h2>
-      <p>(أ) كود <bdi class="nb">PHP</bdi> المختصر: الغرض النهائي من كود <bdi class="nb">PHP</bdi> التالي إضافة مصطلح جديد كسجل <bdi class="nb">Record</bdi> في ملف قاعدة البيانات من خلال صفحة إدخال مصطلح التي سبق تصميمها وإنشائها على مستعرض الإنترنت.</p>
-      <p>الكود المختصر يحقق الغرض: &lt;?<bdi class="nb">php Include</bdi>('<bdi class="nb">header.php</bdi>'); <bdi class="nb">include</bdi>('<bdi class="nb">connection.php</bdi>'); <bdi class="nb">if</bdi>(<bdi class="nb">isset</bdi>($_<bdi class="nb">POST</bdi>['<bdi class="nb">Submit1</bdi>'])) { $<bdi class="nb">term</bdi>=$_<bdi class="nb">POST</bdi>['<bdi class="nb">txt_term</bdi>']; $<bdi class="nb">trans</bdi>=$_<bdi class="nb">POST</bdi>['<bdi class="nb">trans</bdi>']; $<bdi class="nb">defe</bdi>=$_<bdi class="nb">POST</bdi>['<bdi class="nb">TextArea1</bdi>']; @$<bdi class="nb">file</bdi>=$_<bdi class="nb">FILES</bdi>['<bdi class="nb">File1</bdi>']['<bdi class="nb">name</bdi>']; @$<bdi class="nb">tmp</bdi>=$_<bdi class="nb">FILES</bdi>['<bdi class="nb">File1</bdi>']['<bdi class="nb">tmp_name</bdi>']; <bdi class="nb">Move_uploaded_File</bdi>($<bdi class="nb">tmp</bdi>,'<bdi class="nb">pic/</bdi>'.$<bdi class="nb">file</bdi>); $<bdi class="nb">picture</bdi>='<bdi class="nb">pic/</bdi>'.$<bdi class="nb">file.</bdi>' '; <bdi class="nb">mysql_query</bdi>("<bdi class="nb">SET NAMES</bdi> '<bdi class="nb">utf8</bdi>'"); <bdi class="nb">mysql_query</bdi>("<bdi class="nb">insert into terms values</bdi> ('','$<bdi class="nb">term</bdi>','$<bdi class="nb">trans</bdi>','$<bdi class="nb">defe</bdi>','$<bdi class="nb">picture</bdi>')"); } ?&gt;</p>
-      <p>ويُخزَّن اسم ملف الصورة في المتغير $<bdi class="nb">file</bdi>، وتُخزَّن الصورة داخل المتغير $<bdi class="nb">tmp</bdi>، والدالة المستخدمة في رفع الملف تحتاج إلى معاملين الأول الصورة والثاني اسم مجلد الصورة ومسارها. <span class="pg">📄 صفحة ٨٨</span></p>
+      <p>(أ) كود <bdi><bdi class="nb">PHP</bdi></bdi> المختصر: الغرض النهائي من كود <bdi><bdi class="nb">PHP</bdi></bdi> التالي إضافة مصطلح جديد كسجل <bdi><bdi class="nb">Record</bdi></bdi> في ملف قاعدة البيانات من خلال صفحة إدخال مصطلح التي سبق تصميمها وإنشائها على مستعرض الإنترنت.</p>
+      <p>الكود المختصر يحقق الغرض: &lt;<bdi>?<bdi class="nb">php Include</bdi>('<bdi class="nb">header.php</bdi>'); <bdi class="nb">include</bdi>('<bdi class="nb">connection.php</bdi>'); <bdi class="nb">if</bdi>(<bdi class="nb">isset</bdi>($_<bdi class="nb">POST</bdi>['<bdi class="nb">Submit1</bdi>'])) { $<bdi class="nb">term</bdi>=$_<bdi class="nb">POST</bdi>['<bdi class="nb">txt_term</bdi>']; $<bdi class="nb">trans</bdi>=$_<bdi class="nb">POST</bdi>['<bdi class="nb">trans</bdi>']; $<bdi class="nb">defe</bdi>=$_<bdi class="nb">POST</bdi>['<bdi class="nb">TextArea1</bdi>']; @$<bdi class="nb">file</bdi>=$_<bdi class="nb">FILES</bdi>['<bdi class="nb">File1</bdi>']['<bdi class="nb">name</bdi>']; @$<bdi class="nb">tmp</bdi>=$_<bdi class="nb">FILES</bdi>['<bdi class="nb">File1</bdi>']['<bdi class="nb">tmp_name</bdi>']; <bdi class="nb">Move_uploaded_File</bdi>($<bdi class="nb">tmp</bdi>,'<bdi class="nb">pic/</bdi>'.$<bdi class="nb">file</bdi>); $<bdi class="nb">picture</bdi>='<bdi class="nb">pic/</bdi>'.$<bdi class="nb">file.</bdi>' '; <bdi class="nb">mysql_query</bdi>("<bdi class="nb">SET NAMES</bdi> '<bdi class="nb">utf8</bdi>'"); <bdi class="nb">mysql_query</bdi>("<bdi class="nb">insert into terms values</bdi> ('','$<bdi class="nb">term</bdi>','$<bdi class="nb">trans</bdi>','$<bdi class="nb">defe</bdi>','$<bdi class="nb">picture</bdi>')"); } ?</bdi>&gt;</p>
+      <p>ويُخزَّن اسم ملف الصورة في المتغير <bdi>$<bdi class="nb">file</bdi></bdi>، وتُخزَّن الصورة داخل المتغير <bdi>$<bdi class="nb">tmp</bdi></bdi>، والدالة المستخدمة في رفع الملف تحتاج إلى معاملين الأول الصورة والثاني اسم مجلد الصورة ومسارها. <span class="pg">📄 صفحة ٨٨</span></p>
     </section>
 <section class="sec"><h2>🔎 تحليل الكود المختصر</h2>
       <p>ونلاحظ في الكود المختصر السابق ما يلي:</p>
       <ul>
-        <li><bdi class="nb">تضمين صفحة header</bdi>.<bdi class="nb">php</bdi> <bdi>وتضمين صفحة الاتصال بقاعدة البيانات connection</bdi>.<bdi class="nb">php.</bdi></li>
-        <li>التحقق من الضغط على زر <bdi class="nb">Submit1</bdi> حيث يتم اختبار إن كان المستخدم قد قام بالضغط <bdi class="nb">Click</bdi> على زر "إضافة".</li>
-        <li>يتم تخصيص أو تخزين البيانات التي تم إدخالها في مربعات النصوص الخاصة بالمصطلح الجديد على صفحة الويب في المتغيرات التالية بالترتيب ($<bdi class="nb">term</bdi> - $<bdi class="nb">trans</bdi> - $<bdi class="nb">defe</bdi> - $<bdi class="nb">picture</bdi>)، مع ملاحظة أن المتغير $_<bdi class="nb">POST</bdi> يخزن به قيم عناصر التحكم على النموذج <bdi class="nb">Form</bdi> <bdi class="nb">عند الضغط على زر Submit</bdi>.</li>
-        <li>تأكد من إنشاء مجلد باسم "<bdi class="nb">pic</bdi>" في المسار التالي: <bdi class="nb">c</bdi>:/<bdi class="nb">xampp/htdocs/terms.</bdi></li>
-        <li><bdi class="nb">File1</bdi> يخصص اسم الملف المختار من المستخدم على <bdi class="nb">Server</bdi> ولرفع ملف الصور على <bdi class="nb">Server</bdi> على المستخدم اختيار الملف من جهاز المستخدم إلى المتغير $<bdi class="nb">file</bdi>، وتسمى @ <bdi class="nb">Pointer</bdi>، مع ملاحظة أن العلامة @ تعني في <bdi class="nb">PHP</bdi> أنها متغير، ويفيد ذلك في عدم إظهار رسالة خطأ إذا كانت قيمته فارغة.</li>
-        <li>الغرض من الكود <bdi class="nb">mysql_query</bdi>("<bdi class="nb">SET NAMES</bdi> '<bdi class="nb">utf8</bdi>'") استخدام دالة <bdi class="nb">mysql_query</bdi> في إظهار البيانات على صفحة الويب باللغة العربية بشكل صحيح وعدم ظهورها في صورة علامات استفهام هكذا ؟؟؟؟؟؟.</li>
+        <li><bdi><bdi class="nb">تضمين صفحة header</bdi>.<bdi class="nb">php</bdi> <bdi>وتضمين صفحة الاتصال بقاعدة البيانات connection</bdi>.<bdi class="nb">php.</bdi></bdi></li>
+        <li>التحقق من الضغط على زر <bdi><bdi class="nb">Submit1</bdi></bdi> حيث يتم اختبار إن كان المستخدم قد قام بالضغط <bdi><bdi class="nb">Click</bdi></bdi> على زر "إضافة".</li>
+        <li>يتم تخصيص أو تخزين البيانات التي تم إدخالها في مربعات النصوص الخاصة بالمصطلح الجديد على صفحة الويب في المتغيرات التالية بالترتيب <bdi>($<bdi class="nb">term</bdi> - $<bdi class="nb">trans</bdi> - $<bdi class="nb">defe</bdi> - $<bdi class="nb">picture</bdi>)</bdi>، مع ملاحظة أن المتغير <bdi>$_<bdi class="nb">POST</bdi></bdi> يخزن به قيم عناصر التحكم على النموذج <bdi><bdi class="nb">Form</bdi> <bdi class="nb">عند الضغط على زر Submit</bdi>.</bdi></li>
+        <li>تأكد من إنشاء مجلد باسم <bdi>"<bdi class="nb">pic</bdi>"</bdi> في المسار التالي<bdi>: <bdi class="nb">c</bdi>:/<bdi class="nb">xampp/htdocs/terms.</bdi></bdi></li>
+        <li><bdi><bdi class="nb">File1</bdi></bdi> يخصص اسم الملف المختار من المستخدم على <bdi><bdi class="nb">Server</bdi></bdi> ولرفع ملف الصور على <bdi><bdi class="nb">Server</bdi></bdi> على المستخدم اختيار الملف من جهاز المستخدم إلى المتغير <bdi>$<bdi class="nb">file</bdi></bdi>، وتسمى <bdi>@ <bdi class="nb">Pointer</bdi></bdi>، مع ملاحظة أن العلامة @ تعني في <bdi><bdi class="nb">PHP</bdi></bdi> أنها متغير، ويفيد ذلك في عدم إظهار رسالة خطأ إذا كانت قيمته فارغة.</li>
+        <li>الغرض من الكود <bdi><bdi class="nb">mysql_query</bdi>("<bdi class="nb">SET NAMES</bdi> '<bdi class="nb">utf8</bdi>'")</bdi> استخدام دالة <bdi><bdi class="nb">mysql_query</bdi></bdi> في إظهار البيانات على صفحة الويب باللغة العربية بشكل صحيح وعدم ظهورها في صورة علامات استفهام هكذا ؟؟؟؟؟؟.</li>
       </ul>
       <p><span class="pg">📄 صفحة ٨٩</span></p>
     </section>
 <section class="sec"><h2>🗄️ جملة insert وأوجه القصور في الكود المختصر</h2>
-      <p>إنشاء متغير $<bdi class="nb">query</bdi> بحيث يخصص له قيمة تنفيذ الدالة <bdi class="nb">mysql_query</bdi> التي تحتوي على جملة <bdi class="nb">insert</bdi> <bdi class="nb">الخاصة بلغة SQL</bdi>، والتي تقوم بإدخال البيانات التي تم تخزينها في المتغيرات إلى الحقول المناظرة لها في جدول قاعدة البيانات "<bdi class="nb">terms</bdi>".</p>
-      <p>عند تنفيذ الكود السابق بالفعل سيتم إضافة سجل بيانات مصطلح جديد في جدول "<bdi class="nb">Terms</bdi>" في قاعدة البيانات، إلا أنه قد نجد بعض نواحي القصور في الكود المختصر يتم تغطيتها في الكود (ب) بشكل أكثر احترافية، ومن أوجه القصور في الكود المختصر:</p>
+      <p>إنشاء متغير <bdi>$<bdi class="nb">query</bdi></bdi> بحيث يخصص له قيمة تنفيذ الدالة <bdi><bdi class="nb">mysql_query</bdi></bdi> التي تحتوي على جملة <bdi><bdi class="nb">insert</bdi> <bdi class="nb">الخاصة بلغة SQL</bdi></bdi>، والتي تقوم بإدخال البيانات التي تم تخزينها في المتغيرات إلى الحقول المناظرة لها في جدول قاعدة البيانات <bdi>"<bdi class="nb">terms</bdi>".</bdi></p>
+      <p>عند تنفيذ الكود السابق بالفعل سيتم إضافة سجل بيانات مصطلح جديد في جدول <bdi>"<bdi class="nb">Terms</bdi>"</bdi> في قاعدة البيانات، إلا أنه قد نجد بعض نواحي القصور في الكود المختصر يتم تغطيتها في الكود (ب) بشكل أكثر احترافية، ومن أوجه القصور في الكود المختصر:</p>
       <ol>
-        <li>إضافة صورة المصطلح يتطلب — كمسألة تنظيمية — إلى إنشاء مجلد يحتوي على الصور الخاصة بجميع المصطلحات التي تم إدخالها في جدول قاعدة البيانات، وبالتالي يفضل إضافة كود <bdi class="nb">PHP</bdi> يختبر وجود هذا المجلد فإذا وجد يتم نسخ ملف الصورة الدال على المصطلح به، وإن لم يوجد المجلد يتم إنشاء مجلد الصور ووضع ملف الصورة فيه، وفقط إذا لم يتم إدخال اسم ملف الصورة في عنصر التحكم الخاص بالصورة على صفحة مستعرض الإنترنت.</li>
-        <li>إذا قام المستخدم بالضغط على زر "إضافة" ولم يدخل أي بيان للمصطلح الجديد أو ترك بعض البيانات خالية سيتم إدراج سجل خالي من البيانات في جدول "<bdi class="nb">terms</bdi>" في قاعدة البيانات، لذا ينبغي التحقق من أن المستخدم قد قام بإدخال كافة بيانات المصطلح قبل إدراجه كسجل في جدول قاعدة البيانات "<bdi class="nb">terms</bdi>".</li>
+        <li>إضافة صورة المصطلح يتطلب — كمسألة تنظيمية — إلى إنشاء مجلد يحتوي على الصور الخاصة بجميع المصطلحات التي تم إدخالها في جدول قاعدة البيانات، وبالتالي يفضل إضافة كود <bdi><bdi class="nb">PHP</bdi></bdi> يختبر وجود هذا المجلد فإذا وجد يتم نسخ ملف الصورة الدال على المصطلح به، وإن لم يوجد المجلد يتم إنشاء مجلد الصور ووضع ملف الصورة فيه، وفقط إذا لم يتم إدخال اسم ملف الصورة في عنصر التحكم الخاص بالصورة على صفحة مستعرض الإنترنت.</li>
+        <li>إذا قام المستخدم بالضغط على زر "إضافة" ولم يدخل أي بيان للمصطلح الجديد أو ترك بعض البيانات خالية سيتم إدراج سجل خالي من البيانات في جدول <bdi>"<bdi class="nb">terms</bdi>"</bdi> في قاعدة البيانات، لذا ينبغي التحقق من أن المستخدم قد قام بإدخال كافة بيانات المصطلح قبل إدراجه كسجل في جدول قاعدة البيانات <bdi>"<bdi class="nb">terms</bdi>".</bdi></li>
         <li>ونلاحظ أيضًا أن الكود المختصر لا يظهر أي رد فعل بعد الضغط على زر "إضافة"، وبالتالي فإن المستخدم لا يعرف إذا كان إضافة سجل بيانات مصطلح جديد قد تم بنجاح أم لا، لذا يجب التحقق من ذلك وإظهار رسالة توضح إن كان إضافة السجل تم بنجاح أم لا.</li>
       </ol>
       <p><span class="pg">📄 صفحة ٩٠</span></p>
