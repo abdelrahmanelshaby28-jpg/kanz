@@ -164,7 +164,9 @@
         '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
         '<text class="word-t" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + label + '</text>' +
       '</svg></span>' : '';
-    return '<button class="tile" type="button" data-i="' + i + '" aria-label="' + label + '">' +
+    var snd = (c.sound || (c.word ? (window.KANZ_WORDLIB[c.word] || {}).sound : '') || '');
+    return '<button class="tile" type="button" data-i="' + i + '"' +
+      (snd ? ' data-sound="' + snd + '"' : '') + ' aria-label="' + label + '">' +
       '<span class="art">' + inner + '</span>' + word + '</button>';
   }
 
@@ -336,12 +338,43 @@
     anim.onfinish = function () { el.remove(); done(); };
   }
 
+  /* ---- animal sounds ----
+     Tapping a picture plays its animal's sound, right answer or wrong: the sound
+     belongs to the animal, not to the answer. Nothing is fetched until a tap, so
+     a slow connection downloads only the sounds the child actually touches, and
+     the sound never starts before the picture is on screen: if the image is not
+     decoded yet the play waits for its load event. A word with no recording is
+     silent, never a wrong sound. */
+  var SND = {};
+  function playSound(tile) {
+    var src = tile.getAttribute('data-sound');
+    if (!src) return;
+    var go = function () {
+      var a = SND[src];
+      if (!a) {
+        a = SND[src] = new Audio();
+        a.preload = 'auto';
+        a.src = src;
+      }
+      try { a.currentTime = 0; } catch (err) {}
+      var pr = a.play();
+      if (pr && pr.catch) pr.catch(function () {});
+    };
+    var img = tile.querySelector('.art img');
+    if (img && !(img.complete && img.naturalWidth > 0)) {
+      img.addEventListener('load', go, { once: true });
+    } else {
+      go();
+    }
+  }
+
   function pick(e) {
     var btn = e.target.closest('.tile');
     if (!btn || locked) return;
     var i = Number(btn.dataset.i);
     var q = questions[state.i];
     var correct = !!q.choices[i].ok;
+    playSound(btn);
 
     if (correct) {
       locked = true;
