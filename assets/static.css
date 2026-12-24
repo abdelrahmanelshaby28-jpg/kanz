@@ -72,6 +72,7 @@ details .expl{color:var(--muted)}
   display:inline-block;background:var(--primary);color:#fff;text-decoration:none;
   font-weight:800;padding:13px 26px;border-radius:999px;box-shadow:var(--shadow);
 }
+.cta.play{background:#ffc23d;color:#2b2140;box-shadow:0 4px 0 #e0a52a,var(--shadow)}
 .pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:15px;margin:10px 0 0}
 .pager a{text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px}
 footer{max-width:820px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:13px;text-align:center}
