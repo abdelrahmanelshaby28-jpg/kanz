@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222jl";
+window.BUILD = "20261222jm";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -4755,6 +4755,12 @@ LESSONS["p6/science"] = LESSONS["p6/science2"];
       "file": "s2-fr-b2-2.js",
       "unit": "Bilan 2",
       "title": "Bilan 2 – Partie 2 : La publicité « Aide et Action », la lettre et le débat"
+    },
+    {
+      "id": "s2-fr-pr1",
+      "file": "s2-fr-pr1.js",
+      "unit": "Précis grammatical",
+      "title": "Précis grammatical : Révision générale"
     }
   ];
   LESSONS["s2/french"] = rows;
@@ -4764,7 +4770,7 @@ LESSONS["p6/science"] = LESSONS["p6/science2"];
   if (!sub) { sub = { id: "french", name: "اللغة الفرنسية", icon: "🥐", lessons: [] }; s2.subjects.push(sub); }
   sub.name = "اللغة الفرنسية"; sub.icon = "🥐";
   sub.lessons = rows;
-  sub.note = "كتاب Champion 2: ست وحدات (عمل المرأة، الحاسوب والتقنية، البيئة، الصحة والتدخين، التسوق، تعلم اللغات) ووحدتا Bilan بمراجعة وأوراق قراءة.";
+  sub.note = "كتاب Champion 2: ست وحدات (عمل المرأة، الحاسوب والتقنية، البيئة، الصحة والتدخين، التسوق، تعلم اللغات)، ووحدتا Bilan بمراجعة وأوراق قراءة، ثم Précis grammatical كمراجعة عامة.";
   const ei = s2.subjects.findIndex(x => x.id === "english");
   const fi = s2.subjects.findIndex(x => x.id === "french");
   if (ei >= 0 && fi > ei + 1) { const [c] = s2.subjects.splice(fi, 1); s2.subjects.splice(ei + 1, 0, c); }
