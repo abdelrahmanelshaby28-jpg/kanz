@@ -1,5 +1,0 @@
-# أسرار محلية — لا تُرفع ولا تُنشر
-.kanz-secrets/
-*.token
-*token*
-!.nojekyll
