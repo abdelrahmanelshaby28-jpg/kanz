@@ -107,7 +107,7 @@
     ["A time word for the present continuous:", "at the moment", "every day|usually|on Fridays", "{} goes with the present continuous."],
     ["A time word for the present simple:", "every morning", "right now|at the moment|Look!", "{} goes with the present simple."],
     ["Correct the mistake: \"He is done a new project right now.\"", "He is doing a new project right now.", "He does a new project right now.|He done a new project right now.|He is do a new project right now.", "The correct sentence is: {}"],
-    ["Correct the mistake: \"Rahma eats apples at the moment.\"", "Rahma is eating apples at the moment.", "Rahma eat apples at the moment.|Rahma is eat apples at the moment.|Rahma eating apples at the moment.", "The correct sentence is: {}"],
+    ["Correct the mistake: \"This week, they are play tennis.\"", "This week, they are playing tennis.", "This week, they plays tennis.|This week, they is playing tennis.|This week, they playing tennis.", "The correct sentence is: {}"],
     ["\"The ship ___ on Monday next week. It is arranged.\" (sail)", "is sailing", "sails|sail|is sail", "The ship {} on Monday next week."],
     ["\"___ the baby ___ now?\" (sleep)", "Is … sleeping", "Do … sleep|Are … sleeping|Does … sleep", "{} the baby {} now?"],
     ["\"___ she ___ video games every day?\"", "Does … play", "Is … playing|Do … play|Are … playing", "{} video games every day?"],
