@@ -22,6 +22,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 18: Present Perfect Simple",
    "html": "<p>From the book, page 18:</p><p>Doctors have worked long hours to care for patients.</p><p>Hospitals have become less busy in recent years.</p><p>Nurses have been supporting the same patients for months.</p><p>Doctor and nurses suffer emotionally.</p><p>Many doctors have worked long hours to care for patients over the years.</p><p>Some nurses have been supporting the same patients for weeks.</p><p>Hospitals have improved their emergency systems recently.</p><p>Patients have received better care and faster treatment.</p><p>She has visited Paris three times.</p><p>They haven't finished their project yet.</p><p>Their project hasn't been finished yet.</p><p class=\"pg\">📄 صفحة ١٩</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Practice sentences behind the questions",
+   "html": "\n      <ul>\n        <li>The <b>nurse</b> has <b>given</b> the <b>patient</b> his <b>medicine</b>. → The patient has been given his medicine.</li>\n        <li>Has he ever worked a night <b>shift</b>?</li>\n        <li>Two <b>patients</b> have been <b>admitted</b> since <b>midnight</b>.</li>\n        <li>The <b>surgeon</b> has performed three <b>operations</b> so far.</li>\n        <li>This is the <b>first</b> <b>time</b> I have worked a night <b>shift</b>.</li>\n        <li>Correct: They have been <b>waiting</b> since <b>noon</b>. (not 'has')</li>\n        <li>Correct: He has gone to the <b>ward</b>. (not 'went')</li>\n        <li>Correct: I have seen the <b>report</b>. (not 'saw')</li>\n        <li>Correct: The <b>ward</b> has been cleaned. (not 'clean')</li>\n        <li>Correct: We have been <b>waiting</b> for two hours. (not 'since two hours')</li>\n        <li>Correct: He has known her for a <b>year</b>. (not 'has been knowing')</li>\n        <li>Correct: Have you ever seen this <b>patient</b>? (not 'Did you ever see')</li>\n        <li>Correct: The nurses have finished their <b>shift</b>. (not 'has')</li>\n        <li>Correct: It has been <b>raining</b> all day. (not 'has be')</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ١٩</p>"
   }
  ],
  "terms": [
