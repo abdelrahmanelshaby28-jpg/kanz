@@ -21,56 +21,56 @@
 <main>
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s2/">ثانية ثانوي</a> › <a href="/kanz/g/s2/ict/">تكنولوجيا المعلومات والاتصالات</a></nav>
 <h1>تكنولوجيا المعلومات والاتصالات – الوحدة الثالثة: المعاملات والجمل الشرطية في لغة PHP</h1>
-<p class="intro">نتعرف على الموضوع الثاني من الوحدة الثالثة: المعاملات <bdi><bdi class="nb">Operators</bdi></bdi> في لغة <bdi><bdi class="nb">PHP</bdi></bdi> بأنواعها الأربعة (الحسابية العادية والحسابية الأخرى والمقارنة والمنطقية) وجداول أمثلتها ونتائجها، ثم على جملة الشرط <bdi><bdi class="nb">IF Condition</bdi></bdi> بصورها: البسيطة و<bdi><bdi class="nb">If..Else</bdi></bdi> و<bdi><bdi class="nb">If..Elseif</bdi> <bdi>والصيغة المختصرة In Line If</bdi></bdi>، ثم على جملة <bdi><bdi class="nb">Switch</bdi></bdi> وصيغها و<bdi><bdi class="nb">break</bdi></bdi> و<bdi><bdi class="nb">default</bdi></bdi> و<bdi><bdi class="nb">Exit</bdi> <bdi class="nb">وتكافؤها مع جملة if</bdi>.</bdi> المصدر: الوحدة الثالثة، ص٧٣–٨١.</p>
+<p class="intro">نتعرف على الموضوع الثاني من الوحدة الثالثة: المعاملات <bdi class="nb">Operators</bdi> في لغة <bdi class="nb">PHP</bdi> بأنواعها الأربعة (الحسابية العادية والحسابية الأخرى والمقارنة والمنطقية) وجداول أمثلتها ونتائجها، ثم على جملة الشرط <bdi class="nb">IF Condition</bdi> بصورها: البسيطة و<bdi class="nb">If..Else</bdi> و<bdi class="nb">If..Elseif <bdi>والصيغة المختصرة In Line If</bdi></bdi>، ثم على جملة <bdi class="nb">Switch</bdi> وصيغها و<bdi class="nb">break</bdi> و<bdi class="nb">default</bdi> و<bdi class="nb">Exit <bdi class="nb">وتكافؤها مع جملة if</bdi>.</bdi> المصدر: الوحدة الثالثة، ص٧٣–٨١.</p>
 <section class="sec"><h2>🎯 نواتج الموضوع الثاني</h2>
       <p>الموضوع الثاني في الوحدة الثالثة عنوانه: <bdi>المعاملات والجمل الشرطية في لغة PHP</bdi>.</p>
       <p>نواتج التعلم: في نهاية الموضوع يتوقع أن يكون الطالب قادرًا على أن:</p>
       <ol>
-        <li>يميز بين المعاملات <bdi><bdi class="nb">Operator</bdi> <bdi class="nb">في لغة PHP</bdi>.</bdi></li>
-        <li>يشرح جملة الشرط <bdi><bdi class="nb">If condition</bdi> <bdi class="nb">في لغة PHP</bdi>.</bdi></li>
-        <li>يتعرف جملة <bdi><bdi class="nb">Switch</bdi> <bdi class="nb">في لغة PHP</bdi>.</bdi></li>
-        <li><bdi>يوظف الصيغ المختلفة لجملتي الشرط If</bdi> &amp; <bdi><bdi class="nb">Switch</bdi></bdi> في حل المشكلات.</li>
+        <li>يميز بين المعاملات <bdi class="nb">Operator <bdi class="nb">في لغة PHP</bdi>.</bdi></li>
+        <li>يشرح جملة الشرط <bdi class="nb">If condition <bdi class="nb">في لغة PHP</bdi>.</bdi></li>
+        <li>يتعرف جملة <bdi class="nb">Switch <bdi class="nb">في لغة PHP</bdi>.</bdi></li>
+        <li><bdi>يوظف الصيغ المختلفة لجملتي الشرط If</bdi> &amp; <bdi class="nb">Switch</bdi> في حل المشكلات.</li>
       </ol>
       <p><bdi>وقبل البدء في إنشاء صفحة إضافة مصطلح يمكن أن نستعرض مفهوم المعاملات Operators</bdi><bdi>، حيث يوجد ثلاثة أنواع في لغة PHP</bdi>، ويضاف إليها المعاملات المنطقية، وهي: <bdi>الحسابية، والحسابية الأخرى الخاصة بلغة PHP</bdi>، والمقارنة، والمنطقية. <span class="pg">📄 صفحة ٧٣–٧٤</span></p>
     </section>
 <section class="sec"><h2>➗ المعاملات الحسابية العادية</h2>
       <p>(١) معاملات حسابية بنوعيها (العادية – أخرى):</p>
       <ul>
-        <li>+ الجمع — مثال <bdi><bdi class="nb">2</bdi> + <bdi class="nb">3</bdi> —</bdi> الناتج <bdi class="nb"><bdi class="nb">5</bdi>.</bdi></li>
-        <li>− الطرح — مثال <bdi><bdi class="nb">6</bdi> − <bdi class="nb">4</bdi> —</bdi> الناتج <bdi class="nb"><bdi class="nb">2</bdi>.</bdi></li>
-        <li>* الضرب — مثال <bdi><bdi class="nb">5</bdi> * <bdi class="nb">2</bdi> —</bdi> الناتج <bdi><bdi class="nb">10</bdi>.</bdi></li>
-        <li>/ القسمة — مثال <bdi><bdi class="nb">8</bdi> / <bdi class="nb">2</bdi> —</bdi> الناتج <bdi class="nb"><bdi class="nb">4</bdi>.</bdi></li>
-        <li>% باقي القسمة — مثال <bdi><bdi class="nb">10</bdi> % <bdi class="nb">3</bdi> —</bdi> الناتج <bdi class="nb"><bdi class="nb">1</bdi>.</bdi></li>
+        <li>+ الجمع — مثال <bdi class="nb">2 + 3 —</bdi> الناتج <bdi class="nb">5.</bdi></li>
+        <li>− الطرح — مثال <bdi class="nb">6 − 4 —</bdi> الناتج <bdi class="nb">2.</bdi></li>
+        <li>* الضرب — مثال <bdi class="nb">5 * 2 —</bdi> الناتج <bdi class="nb">10.</bdi></li>
+        <li>/ القسمة — مثال <bdi class="nb">8 / 2 —</bdi> الناتج <bdi class="nb">4.</bdi></li>
+        <li>% باقي القسمة — مثال <bdi class="nb">10 % 3 —</bdi> الناتج <bdi class="nb">1.</bdi></li>
       </ul>
       <p><span class="pg">📄 صفحة ٧٤</span></p>
     </section>
 <section class="sec"><h2>🔁 معاملات حسابية أخرى خاصة بلغة PHP</h2>
-      <p>(٢) وهناك معاملات حسابية أخرى خاصة بلغة <bdi><bdi class="nb">PHP</bdi></bdi> مثل:</p>
+      <p>(٢) وهناك معاملات حسابية أخرى خاصة بلغة <bdi class="nb">PHP</bdi> مثل:</p>
       <ul>
-        <li>+= — المثال <bdi>$<bdi class="nb">x</bdi> += <bdi class="nb">5</bdi> —</bdi> المعنى <bdi>$<bdi class="nb">x</bdi> = $<bdi class="nb">x</bdi> + <bdi class="nb">5</bdi>.</bdi></li>
-        <li>−= — المثال <bdi>$<bdi class="nb">x</bdi> −= <bdi class="nb">5</bdi> —</bdi> المعنى <bdi>$<bdi class="nb">x</bdi> = $<bdi class="nb">x</bdi> − <bdi class="nb">5</bdi>.</bdi></li>
-        <li>*= — المثال <bdi>$<bdi class="nb">x</bdi> *= <bdi class="nb">5</bdi> —</bdi> المعنى <bdi>$<bdi class="nb">x</bdi> = $<bdi class="nb">x</bdi> * <bdi class="nb">5</bdi>.</bdi></li>
-        <li>/= — المثال <bdi>$<bdi class="nb">x</bdi> /= <bdi class="nb">5</bdi> —</bdi> المعنى <bdi>$<bdi class="nb">x</bdi> = $<bdi class="nb">x</bdi> / <bdi class="nb">5</bdi>.</bdi></li>
-        <li>%= — المثال <bdi>$<bdi class="nb">x</bdi> %= <bdi class="nb">5</bdi> —</bdi> المعنى <bdi>$<bdi class="nb">x</bdi> = $<bdi class="nb">x</bdi> % <bdi class="nb">5</bdi>.</bdi></li>
-        <li>++ — المثال <bdi>$<bdi class="nb">x++</bdi> —</bdi> المعنى <bdi>$<bdi class="nb">x</bdi> = $<bdi class="nb">x</bdi> + <bdi class="nb">1</bdi>.</bdi></li>
-        <li>−− — المثال <bdi>$<bdi class="nb">x</bdi>−− —</bdi> المعنى <bdi>$<bdi class="nb">x</bdi> = $<bdi class="nb">x</bdi> − <bdi class="nb">1</bdi>.</bdi></li>
+        <li>+= — المثال <bdi class="nb">$x += 5 —</bdi> المعنى <bdi class="nb">$x = $x + 5.</bdi></li>
+        <li>−= — المثال <bdi class="nb">$x −= 5 —</bdi> المعنى <bdi class="nb">$x = $x − 5.</bdi></li>
+        <li>*= — المثال <bdi class="nb">$x *= 5 —</bdi> المعنى <bdi class="nb">$x = $x * 5.</bdi></li>
+        <li>/= — المثال <bdi class="nb">$x /= 5 —</bdi> المعنى <bdi class="nb">$x = $x / 5.</bdi></li>
+        <li>%= — المثال <bdi class="nb">$x %= 5 —</bdi> المعنى <bdi class="nb">$x = $x % 5.</bdi></li>
+        <li>++ — المثال <bdi class="nb">$x++ —</bdi> المعنى <bdi class="nb">$x = $x + 1.</bdi></li>
+        <li>−− — المثال <bdi class="nb">$x−− —</bdi> المعنى <bdi class="nb">$x = $x − 1.</bdi></li>
       </ul>
       <p><span class="pg">📄 صفحة ٧٤</span></p>
     </section>
 <section class="sec"><h2>⚖️ معاملات المقارنة</h2>
       <p>(٣) معاملات مقارنة:</p>
       <ul>
-        <li><bdi>== — <bdi class="nb">Equal</bdi> —</bdi> يساوي.</li>
-        <li><bdi>!= — <bdi class="nb">Not Equal</bdi> —</bdi> لا يساوي.</li>
-        <li>&gt; <bdi>— <bdi class="nb">Greater Than</bdi> —</bdi> أكبر من.</li>
-        <li>&gt;<bdi>= — <bdi class="nb">Greater Than Or Equal</bdi> —</bdi> أكبر من أو يساوي.</li>
-        <li>&lt; <bdi>— <bdi class="nb">Less Than</bdi> —</bdi> أصغر من.</li>
-        <li>&lt;<bdi>= — <bdi class="nb">Less Than Or Equal</bdi> —</bdi> أصغر من أو يساوي.</li>
+        <li><bdi class="nb">== — Equal —</bdi> يساوي.</li>
+        <li><bdi class="nb">!= — Not Equal —</bdi> لا يساوي.</li>
+        <li>&gt; <bdi class="nb">— Greater Than —</bdi> أكبر من.</li>
+        <li>&gt;<bdi>= — Greater Than Or Equal —</bdi> أكبر من أو يساوي.</li>
+        <li>&lt; <bdi class="nb">— Less Than —</bdi> أصغر من.</li>
+        <li>&lt;<bdi class="nb">= — Less Than Or Equal —</bdi> أصغر من أو يساوي.</li>
       </ul>
       <p><span class="pg">📄 صفحة ٧٤</span></p>
     </section>
 <section class="sec"><h2>🧠 المعاملات المنطقية وجدول ناتجها</h2>
-      <p>(٤) معاملات منطقية <bdi><bdi class="nb">Logical Operator</bdi></bdi> ويرمز إليها بالجدول التالي:</p>
+      <p>(٤) معاملات منطقية <bdi class="nb">Logical Operator</bdi> ويرمز إليها بالجدول التالي:</p>
       <ul>
         <li>|| أو — <bdi class="nb">OR.</bdi></li>
         <li>&amp;&amp; و — <bdi class="nb">AND.</bdi></li>
@@ -78,49 +78,49 @@
       </ul>
       <p>مثال على ناتج استخدام المعاملات المنطقية:</p>
       <ul>
-        <li><bdi><bdi class="nb">X</bdi> = <bdi class="nb">True</bdi></bdi> و<bdi><bdi class="nb">Y</bdi> = <bdi class="nb">True</bdi>: <bdi class="nb">X</bdi>||<bdi class="nb">Y</bdi> = <bdi class="nb">True</bdi><bdi class="nb">، X</bdi></bdi>&amp;&amp;<bdi><bdi class="nb">Y</bdi> = <bdi class="nb">True</bdi></bdi>، <bdi>!<bdi class="nb">X</bdi> = <bdi class="nb">False.</bdi></bdi></li>
-        <li><bdi><bdi class="nb">X</bdi> = <bdi class="nb">True</bdi></bdi> و<bdi><bdi class="nb">Y</bdi> = <bdi class="nb">False</bdi>: <bdi class="nb">X</bdi>||<bdi class="nb">Y</bdi> = <bdi class="nb">True</bdi><bdi class="nb">، X</bdi></bdi>&amp;&amp;<bdi><bdi class="nb">Y</bdi> = <bdi class="nb">False</bdi></bdi>، <bdi>!<bdi class="nb">X</bdi> = <bdi class="nb">False.</bdi></bdi></li>
-        <li><bdi><bdi class="nb">X</bdi> = <bdi class="nb">False</bdi></bdi> و<bdi><bdi class="nb">Y</bdi> = <bdi class="nb">True</bdi>: <bdi class="nb">X</bdi>||<bdi class="nb">Y</bdi> = <bdi class="nb">True</bdi><bdi class="nb">، X</bdi></bdi>&amp;&amp;<bdi><bdi class="nb">Y</bdi> = <bdi class="nb">False</bdi></bdi>، <bdi>!<bdi class="nb">X</bdi> = <bdi class="nb">True.</bdi></bdi></li>
-        <li><bdi><bdi class="nb">X</bdi> = <bdi class="nb">False</bdi></bdi> و<bdi><bdi class="nb">Y</bdi> = <bdi class="nb">False</bdi>: <bdi class="nb">X</bdi>||<bdi class="nb">Y</bdi> = <bdi class="nb">False</bdi><bdi class="nb">، X</bdi></bdi>&amp;&amp;<bdi><bdi class="nb">Y</bdi> = <bdi class="nb">False</bdi></bdi>، <bdi>!<bdi class="nb">X</bdi> = <bdi class="nb">True.</bdi></bdi></li>
+        <li><bdi class="nb">X = True</bdi> و<bdi class="nb">Y = True: X||Y = True<bdi class="nb">، X</bdi></bdi>&amp;&amp;<bdi class="nb">Y = True</bdi>، <bdi class="nb">!X = False.</bdi></li>
+        <li><bdi class="nb">X = True</bdi> و<bdi class="nb">Y = False: X||Y = True<bdi class="nb">، X</bdi></bdi>&amp;&amp;<bdi class="nb">Y = False</bdi>، <bdi class="nb">!X = False.</bdi></li>
+        <li><bdi class="nb">X = False</bdi> و<bdi class="nb">Y = True: X||Y = True<bdi class="nb">، X</bdi></bdi>&amp;&amp;<bdi class="nb">Y = False</bdi>، <bdi class="nb">!X = True.</bdi></li>
+        <li><bdi class="nb">X = False</bdi> و<bdi class="nb">Y = False: X||Y = False<bdi class="nb">، X</bdi></bdi>&amp;&amp;<bdi class="nb">Y = False</bdi>، <bdi class="nb">!X = True.</bdi></li>
       </ul>
       <p><span class="pg">📄 صفحة ٧٥</span></p>
     </section>
 <section class="sec"><h2>❓ جملة الشرط IF Condition</h2>
-      <p>جملة الشرط <bdi class="nb"><bdi class="nb">IF</bdi></bdi> هي التي يمكن لمطوري البرامج من خلالها وضع شرط معين واختباره، فإذا كان ناتج الشرط صحيحًا يقوم البرنامج بتنفيذ كود معين، وإذا كانت نتيجة تنفيذ الشرط غير صحيحة قام بتنفيذ كود آخر.</p>
-      <p>ويمكن استخدام جملة <bdi class="nb"><bdi class="nb">IF</bdi></bdi> بصور متعددة حسب متطلبات البرنامج، ولعل أبسط صورة تستخدم فيها جملة <bdi class="nb"><bdi class="nb">IF</bdi></bdi> في لغة <bdi><bdi class="nb">PHP</bdi></bdi> هي:</p>
-      <p><bdi><bdi class="nb">If</bdi> <bdi class="nb">(Logical Condition)</bdi> {</bdi> الكود المراد تنفيذه إذا كان ناتج الشرط صحيحًا }</p>
-      <p>حيث <bdi><bdi class="nb">Logical Condition</bdi></bdi> تشير إلى تعبير شرطي مثل<bdi>: <bdi class="nb">Degree</bdi></bdi> &gt; <bdi><bdi class="nb">50</bdi> <bdi class="nb">أو Age</bdi></bdi> &lt; <bdi class="nb"><bdi class="nb">6</bdi></bdi> أو <bdi><bdi class="nb">Name</bdi> == "<bdi class="nb">Administrator</bdi>" …</bdi> إلخ.</p>
+      <p>جملة الشرط <bdi class="nb">IF</bdi> هي التي يمكن لمطوري البرامج من خلالها وضع شرط معين واختباره، فإذا كان ناتج الشرط صحيحًا يقوم البرنامج بتنفيذ كود معين، وإذا كانت نتيجة تنفيذ الشرط غير صحيحة قام بتنفيذ كود آخر.</p>
+      <p>ويمكن استخدام جملة <bdi class="nb">IF</bdi> بصور متعددة حسب متطلبات البرنامج، ولعل أبسط صورة تستخدم فيها جملة <bdi class="nb">IF</bdi> في لغة <bdi class="nb">PHP</bdi> هي:</p>
+      <p><bdi class="nb">If <bdi class="nb">(Logical Condition)</bdi> {</bdi> الكود المراد تنفيذه إذا كان ناتج الشرط صحيحًا }</p>
+      <p>حيث <bdi class="nb">Logical Condition</bdi> تشير إلى تعبير شرطي مثل<bdi class="nb">: Degree</bdi> &gt; <bdi class="nb">50 <bdi class="nb">أو Age</bdi></bdi> &lt; <bdi class="nb">6</bdi> أو <bdi>Name == "Administrator" …</bdi> إلخ.</p>
       <p>يلاحظ أن: الشرط يقارن بين متغيرين أو متغير وثابت بينهما إحدى معاملات المقارنة السابق الإشارة إليها. وفي هذه الحالة إذا تحقق الشرط يتم فقط تنفيذ الكود بين القوسين { }. <span class="pg">📄 صفحة ٧٥–٧٦</span></p>
     </section>
 <section class="sec"><h2>🔍 مثال جملة IF البسيطة</h2>
-      <p>مثال: نخصص <bdi class="nb">$<bdi class="nb">A</bdi></bdi> بالقيمة <bdi>"<bdi class="nb">First</bdi>"</bdi>، ثم <bdi><bdi class="nb">If</bdi> ($<bdi class="nb">A</bdi>=="<bdi class="nb">First</bdi>") { <bdi class="nb">Echo</bdi> "</bdi>أنت الأول"; }</p>
+      <p>مثال: نخصص <bdi class="nb">$A</bdi> بالقيمة <bdi class="nb">"First"</bdi>، ثم <bdi>If ($A=="First") { Echo "</bdi>أنت الأول"; }</p>
       <p>نلاحظ في المثال السابق أن:</p>
       <ul>
-        <li>عبارة "أنت الأول" ستطبع على شاشة المستعرض إذا كانت قيمة المتغير <bdi class="nb">$<bdi class="nb">A</bdi></bdi> تساوي <bdi>"<bdi class="nb">First</bdi>".</bdi></li>
-        <li>علامة "=" في الكود <bdi>($<bdi class="nb">A</bdi>="<bdi class="nb">First</bdi>";)</bdi> تمثل معامل تخصيص، أما علامة "==" مع جملة <bdi class="nb"><bdi class="nb">IF</bdi></bdi> فتمثل معاملًا منطقيًا <bdi class="nb">(Equal)</bdi>.</li>
-        <li>كل جملة في لغة <bdi><bdi class="nb">PHP</bdi></bdi> تنتهي بفاصلة منقوطة ";".</li>
+        <li>عبارة "أنت الأول" ستطبع على شاشة المستعرض إذا كانت قيمة المتغير <bdi class="nb">$A</bdi> تساوي <bdi class="nb">"First".</bdi></li>
+        <li>علامة "=" في الكود <bdi class="nb">($A="First";)</bdi> تمثل معامل تخصيص، أما علامة "==" مع جملة <bdi class="nb">IF</bdi> فتمثل معاملًا منطقيًا <bdi class="nb">(Equal)</bdi>.</li>
+        <li>كل جملة في لغة <bdi class="nb">PHP</bdi> تنتهي بفاصلة منقوطة ";".</li>
       </ul>
       <p><span class="pg">📄 صفحة ٧٦</span></p>
     </section>
 <section class="sec"><h2>🔀 جملة IF مع Else</h2>
-      <p>والصورة التالية لجملة <bdi class="nb"><bdi class="nb">IF</bdi></bdi> هي الأكثر شيوعًا:</p>
-      <p><bdi><bdi class="nb">If</bdi> <bdi class="nb">(Logical Condition)</bdi> {</bdi> الكود المراد تنفيذه إذا تحقق الشرط <bdi><bdi class="nb">True</bdi> } <bdi class="nb">Else</bdi> {</bdi> الكود المراد تنفيذه إذا لم يتحقق الشرط }</p>
-      <p>إذًا فمن الطبيعي أن أي شرط قد تكون نتيجته <bdi>"<bdi class="nb">True</bdi>"</bdi> فيتم تنفيذ الكود الخاص بتحقق الشرط فقط بعد <bdi class="nb"><bdi class="nb">IF</bdi></bdi> مباشرة، وقد تكون نتيجة الشرط <bdi>"<bdi class="nb">False</bdi>"</bdi> فيتم تنفيذ الكود التالي لـ <bdi><bdi class="nb">Else</bdi></bdi> فقط.</p>
-      <p>مثال<bdi>: $<bdi class="nb">A</bdi>="<bdi class="nb">Second</bdi>"; <bdi class="nb">If</bdi> ($<bdi class="nb">A</bdi>=="<bdi class="nb">First</bdi>") { <bdi class="nb">Echo</bdi> "</bdi>أنت الأول<bdi>"; } <bdi class="nb">Else</bdi> { <bdi class="nb">Echo</bdi> "</bdi>أنت الثاني"; }</p>
-      <p>ونظرًا لأن <bdi>$<bdi class="nb">A</bdi> = "<bdi class="nb">Second</bdi>"</bdi> فإن الشرط لم يتحقق، وبالتالي يكون ناتج تنفيذ الكود بالكامل طباعة عبارة "أنت الثاني". وكود <bdi class="nb"><bdi class="nb">IF</bdi></bdi> بالكامل يعتبر جملة واحدة. <span class="pg">📄 صفحة ٧٦–٧٧</span></p>
+      <p>والصورة التالية لجملة <bdi class="nb">IF</bdi> هي الأكثر شيوعًا:</p>
+      <p><bdi class="nb">If <bdi class="nb">(Logical Condition)</bdi> {</bdi> الكود المراد تنفيذه إذا تحقق الشرط <bdi class="nb">True } Else {</bdi> الكود المراد تنفيذه إذا لم يتحقق الشرط }</p>
+      <p>إذًا فمن الطبيعي أن أي شرط قد تكون نتيجته <bdi class="nb">"True"</bdi> فيتم تنفيذ الكود الخاص بتحقق الشرط فقط بعد <bdi class="nb">IF</bdi> مباشرة، وقد تكون نتيجة الشرط <bdi class="nb">"False"</bdi> فيتم تنفيذ الكود التالي لـ <bdi class="nb">Else</bdi> فقط.</p>
+      <p>مثال<bdi>: $A="Second"; If ($A=="First") { Echo "</bdi>أنت الأول<bdi class="nb">"; } Else { Echo "</bdi>أنت الثاني"; }</p>
+      <p>ونظرًا لأن <bdi class="nb">$A = "Second"</bdi> فإن الشرط لم يتحقق، وبالتالي يكون ناتج تنفيذ الكود بالكامل طباعة عبارة "أنت الثاني". وكود <bdi class="nb">IF</bdi> بالكامل يعتبر جملة واحدة. <span class="pg">📄 صفحة ٧٦–٧٧</span></p>
     </section>
 <section class="sec"><h2>🧮 جملة If..Elseif والصيغة المختصرة</h2>
-      <p>الصورة الأكثر تعقيدًا لجملة <bdi><bdi class="nb">IF</bdi> <bdi class="nb">(If - Elseif)</bdi>:</bdi></p>
-      <p><bdi><bdi class="nb">If</bdi> <bdi class="nb">(Logical Condition)</bdi> {</bdi> الكود المراد تنفيذه إذا تحقق الشرط الأول <bdi>} <bdi class="nb">Elseif</bdi> <bdi class="nb">(Logical Condition)</bdi> {</bdi> الكود المراد تنفيذه إذا تحقق الشرط الثاني <bdi>} <bdi class="nb">Else</bdi> {</bdi> الكود المراد تنفيذه إذا لم يتحقق الشرط الثاني }</p>
-      <p>نلاحظ أن: جملة <bdi><bdi class="nb">IF</bdi> <bdi>الأولى يليها شرط، إذا تحقق يتم تنفيذ الكود التالي لها مباشرة، وإذا لم يتحقق فهناك شرط ثانٍ إذا تحقق ينفذ الكود الذي يلي Elseif</bdi><bdi>، وإذا لم يتحقق ينفذ الكود الذي يلي Else</bdi></bdi>، وبدءًا من <bdi><bdi class="nb">Elseif</bdi></bdi> حتى نهاية الكود عبارة عن جواب عدم تحقق الشرط لجملة <bdi class="nb"><bdi class="nb">IF</bdi></bdi> الأولى.</p>
-      <p>مثال<bdi>: $<bdi class="nb">X</bdi>=<bdi class="nb">5</bdi>; <bdi class="nb">If</bdi> ($<bdi class="nb">X</bdi></bdi>&lt;<bdi><bdi class="nb">0</bdi>) { <bdi class="nb">Echo</bdi> "</bdi>الرقم سالب<bdi>" } <bdi class="nb">Elseif</bdi> ($<bdi class="nb">X</bdi></bdi>&gt;<bdi><bdi class="nb">0</bdi>) { <bdi class="nb">Echo</bdi> "</bdi>الرقم موجب<bdi>" } <bdi class="nb">Else</bdi> { <bdi class="nb">Echo</bdi> "</bdi>الرقم يساوي صفر" } — نظرًا لأن <bdi>$<bdi class="nb">X</bdi>=<bdi class="nb">5</bdi></bdi> فقد تحقق الشرط الثاني بعد <bdi><bdi class="nb">Elseif</bdi></bdi> وتم طباعة عبارة "الرقم موجب".</p>
-      <p><bdi><bdi class="nb">وهناك صيغة أخرى لجملة IF</bdi>: <bdi class="nb">(Expression)</bdi> ? <bdi class="nb">If-True</bdi> : <bdi class="nb">If-False</bdi>; <bdi class="nb">ويطلق عليها In Line If</bdi>.</bdi> والمثال<bdi>: $<bdi class="nb">x</bdi> = <bdi class="nb">1</bdi>; $<bdi class="nb">y</bdi> = ($<bdi class="nb">x</bdi> = = <bdi class="nb">1</bdi>) ? '<bdi class="nb">One</bdi>' : '<bdi class="nb">Two</bdi>'; <bdi class="nb">Print</bdi> $<bdi class="nb">y</bdi> —</bdi> يتم اختبار قيمة المتغير <bdi class="nb">$<bdi class="nb">x</bdi></bdi>، إذا كانت تساوي ١ يحفظ القيمة <bdi>"<bdi class="nb">One</bdi>"</bdi> في المتغير <bdi class="nb">$<bdi class="nb">y</bdi></bdi> وإلا يحفظ القيمة <bdi>"<bdi class="nb">Two</bdi>"</bdi> في <bdi>$<bdi class="nb">y.</bdi></bdi> وقد ساعدت هذه الصيغة على كتابة أكثر من جملة في سطر واحد أدت إلى نفس النتيجة بدلًا من استخدام الأقواس {}. <span class="pg">📄 صفحة ٧٨–٧٩</span></p>
+      <p>الصورة الأكثر تعقيدًا لجملة <bdi class="nb">IF <bdi class="nb">(If - Elseif)</bdi>:</bdi></p>
+      <p><bdi class="nb">If <bdi class="nb">(Logical Condition)</bdi> {</bdi> الكود المراد تنفيذه إذا تحقق الشرط الأول <bdi class="nb">} Elseif <bdi class="nb">(Logical Condition)</bdi> {</bdi> الكود المراد تنفيذه إذا تحقق الشرط الثاني <bdi class="nb">} Else {</bdi> الكود المراد تنفيذه إذا لم يتحقق الشرط الثاني }</p>
+      <p>نلاحظ أن: جملة <bdi class="nb">IF <bdi>الأولى يليها شرط، إذا تحقق يتم تنفيذ الكود التالي لها مباشرة، وإذا لم يتحقق فهناك شرط ثانٍ إذا تحقق ينفذ الكود الذي يلي Elseif</bdi><bdi>، وإذا لم يتحقق ينفذ الكود الذي يلي Else</bdi></bdi>، وبدءًا من <bdi class="nb">Elseif</bdi> حتى نهاية الكود عبارة عن جواب عدم تحقق الشرط لجملة <bdi class="nb">IF</bdi> الأولى.</p>
+      <p>مثال<bdi class="nb">: $X=5; If ($X</bdi>&lt;<bdi class="nb">0) { Echo "</bdi>الرقم سالب<bdi class="nb">" } Elseif ($X</bdi>&gt;<bdi class="nb">0) { Echo "</bdi>الرقم موجب<bdi class="nb">" } Else { Echo "</bdi>الرقم يساوي صفر" } — نظرًا لأن <bdi class="nb">$X=5</bdi> فقد تحقق الشرط الثاني بعد <bdi class="nb">Elseif</bdi> وتم طباعة عبارة "الرقم موجب".</p>
+      <p><bdi><bdi class="nb">وهناك صيغة أخرى لجملة IF</bdi>: <bdi class="nb">(Expression)</bdi> ? If-True : If-False; <bdi class="nb">ويطلق عليها In Line If</bdi>.</bdi> والمثال<bdi>: $x = 1; $y = ($x = = 1) ? 'One' : 'Two'; Print $y —</bdi> يتم اختبار قيمة المتغير <bdi class="nb">$x</bdi>، إذا كانت تساوي ١ يحفظ القيمة <bdi class="nb">"One"</bdi> في المتغير <bdi class="nb">$y</bdi> وإلا يحفظ القيمة <bdi class="nb">"Two"</bdi> في <bdi class="nb">$y.</bdi> وقد ساعدت هذه الصيغة على كتابة أكثر من جملة في سطر واحد أدت إلى نفس النتيجة بدلًا من استخدام الأقواس {}. <span class="pg">📄 صفحة ٧٨–٧٩</span></p>
     </section>
 <section class="sec"><h2>🔢 جملة Switch وصيغها</h2>
-      <p>يمكن أيضًا استخدام جملة <bdi><bdi class="nb">Switch</bdi> <bdi>كأحد العبارات الشرطية في لغة PHP</bdi></bdi>، حيث يمكن من خلالها اختبار عدة شروط وفي كل مرة يتحقق فيها شرط ما ينفذ كود معين. كود شكل (٢٣): نخصص <bdi>$<bdi class="nb">x</bdi>=<bdi class="nb">1</bdi></bdi>، ثم <bdi><bdi class="nb">switch</bdi> ( $<bdi class="nb">x</bdi> ) { <bdi class="nb">case 1</bdi>: <bdi class="nb">echo</bdi> "</bdi>واحد<bdi>"; <bdi class="nb">break</bdi>; <bdi class="nb">case 2</bdi>: <bdi class="nb">echo</bdi> "</bdi>اثنين<bdi>"; <bdi class="nb">break</bdi>; <bdi class="nb">case 3</bdi>: <bdi class="nb">echo</bdi> "</bdi>ثلاثة<bdi>"; <bdi class="nb">break</bdi>; <bdi class="nb">default</bdi>: <bdi class="nb">echo</bdi> "</bdi>لا يوجد<bdi>"; <bdi class="nb">break</bdi>; }</bdi></p>
-      <p>وبتحليل الكود: المتغير <bdi class="nb">$<bdi class="nb">x</bdi></bdi> بدأ بالقيمة ١، ثم استخدمت جملة <bdi><bdi class="nb">Switch</bdi></bdi> لاختبار قيمة المتغير <bdi class="nb">$<bdi class="nb">x</bdi></bdi> حيث يوجد أكثر من احتمال: فإذا كانت قيمة المتغير تساوي ١ أي <bdi>"<bdi class="nb">case 1</bdi>:"</bdi> يطبع "واحد"، وهكذا لباقي الاحتمالات، وفي آخر احتمال إذا لم تكن قيمة المتغير تساوي ١ أو ٢ أو ٣ أي دون ذلك يطبع "لا يوجد".</p>
-      <p><bdi>وهناك أمر آخر يمكن الخروج به دون تنفيذ شيء هو أمر Exit</bdi>، فمثلًا يمكن في آخر حالة <bdi><bdi class="nb">Default</bdi></bdi> نضع كلمة <bdi><bdi class="nb">Exit</bdi></bdi> للخروج من جملة <bdi><bdi class="nb">Switch</bdi></bdi> بدلًا من طباعة "لا يوجد".</p>
-      <p>صيغة أخرى: يمكن أن تأخذ <bdi><bdi class="nb">case</bdi></bdi> أكثر من قيمة واحدة (شكل ٢٤<bdi>): $<bdi class="nb">a</bdi> = <bdi class="nb">2</bdi>; <bdi class="nb">Switch</bdi> ( $<bdi class="nb">a</bdi> ) { <bdi class="nb">case 1</bdi>: <bdi class="nb">case 2</bdi>: <bdi class="nb">case 3</bdi>: <bdi class="nb">echo</bdi> '</bdi> واحد أو اثنين أو ثلاث <bdi>'; <bdi class="nb">break</bdi>; <bdi class="nb">default</bdi>: <bdi class="nb">echo</bdi> '</bdi>أرقام أخرى'; } وهذه الصورة تكافئ جملة <bdi class="nb"><bdi class="nb">if</bdi></bdi> التالية<bdi>: <bdi class="nb">If</bdi> ($<bdi class="nb">a</bdi>==<bdi class="nb">1</bdi> || $<bdi class="nb">a</bdi>==<bdi class="nb">2</bdi> || $<bdi class="nb">a</bdi>==<bdi class="nb">3</bdi> ) { <bdi class="nb">Echo</bdi> '</bdi> واحد أو اثنين أو ثلاث '; } — وهذا المعامل || <bdi class="nb">يعني OR</bdi>. <span class="pg">📄 صفحة ٨٠–٨١</span></p>
+      <p>يمكن أيضًا استخدام جملة <bdi class="nb">Switch <bdi>كأحد العبارات الشرطية في لغة PHP</bdi></bdi>، حيث يمكن من خلالها اختبار عدة شروط وفي كل مرة يتحقق فيها شرط ما ينفذ كود معين. كود شكل (٢٣): نخصص <bdi class="nb">$x=1</bdi>، ثم <bdi>switch ( $x ) { case 1: echo "</bdi>واحد<bdi class="nb">"; break; case 2: echo "</bdi>اثنين<bdi class="nb">"; break; case 3: echo "</bdi>ثلاثة<bdi>"; break; default: echo "</bdi>لا يوجد<bdi class="nb">"; break; }</bdi></p>
+      <p>وبتحليل الكود: المتغير <bdi class="nb">$x</bdi> بدأ بالقيمة ١، ثم استخدمت جملة <bdi class="nb">Switch</bdi> لاختبار قيمة المتغير <bdi class="nb">$x</bdi> حيث يوجد أكثر من احتمال: فإذا كانت قيمة المتغير تساوي ١ أي <bdi class="nb">"case 1:"</bdi> يطبع "واحد"، وهكذا لباقي الاحتمالات، وفي آخر احتمال إذا لم تكن قيمة المتغير تساوي ١ أو ٢ أو ٣ أي دون ذلك يطبع "لا يوجد".</p>
+      <p><bdi>وهناك أمر آخر يمكن الخروج به دون تنفيذ شيء هو أمر Exit</bdi>، فمثلًا يمكن في آخر حالة <bdi class="nb">Default</bdi> نضع كلمة <bdi class="nb">Exit</bdi> للخروج من جملة <bdi class="nb">Switch</bdi> بدلًا من طباعة "لا يوجد".</p>
+      <p>صيغة أخرى: يمكن أن تأخذ <bdi class="nb">case</bdi> أكثر من قيمة واحدة (شكل ٢٤<bdi>): $a = 2; Switch ( $a ) { case 1: case 2: case 3: echo '</bdi> واحد أو اثنين أو ثلاث <bdi>'; break; default: echo '</bdi>أرقام أخرى'; } وهذه الصورة تكافئ جملة <bdi class="nb">if</bdi> التالية<bdi>: If ($a==1 || $a==2 || $a==3 ) { Echo '</bdi> واحد أو اثنين أو ثلاث '; } — وهذا المعامل || <bdi class="nb">يعني OR</bdi>. <span class="pg">📄 صفحة ٨٠–٨١</span></p>
     </section>
 <section class="sec"><h2>كلمات مهمة</h2><dl class="terms"><dt>Operators</dt><dd>المعاملات في لغة PHP، وأنواعها: حسابية عادية، وحسابية أخرى خاصة بلغة PHP، ومقارنة، ومنطقية.</dd><dt>%</dt><dd>معامل باقي القسمة، مثل 10 % 3 والناتج 1.</dd><dt>+=</dt><dd>معامل حسابي خاص بلغة PHP، $x += 5 تعني $x = $x + 5.</dd><dt>++</dt><dd>معامل زيادة، $x++ تعني $x = $x + 1.</dd><dt>==</dt><dd>معامل مقارنة Equal يساوي، ويستخدم داخل الشرط، بخلاف = التي تعني تخصيصًا.</dd><dt>!=</dt><dd>معامل مقارنة Not Equal لا يساوي.</dd><dt>||</dt><dd>معامل منطقي يعني OR أي أو.</dd><dt>&amp;&amp;</dt><dd>معامل منطقي يعني AND أي و.</dd><dt>!</dt><dd>معامل منطقي يعني ليس.</dd><dt>IF Condition</dt><dd>جملة شرط تختبر تعبيرًا شرطيًا فتنفذ كودًا إذا كان الناتج صحيحًا وكودًا آخر إذا كان غير صحيح.</dd><dt>Logical Condition</dt><dd>تعبير شرطي مثل Degree &gt; 50 أو Age &lt; 6 أو Name == &quot;Administrator&quot;.</dd><dt>In Line If</dt><dd>الصيغة المختصرة (Expression) ? If-True : If-False; التي تكتب جملة الشرط في سطر واحد.</dd><dt>Switch</dt><dd>عبارة شرطية تختبر عدة شروط بـ case، وينفذ الكود عند تحقق الشرط المقابل.</dd><dt>break</dt><dd>أمر ينهي تنفيذ الحالة في جملة Switch بعد طباعة نتيجتها.</dd><dt>default</dt><dd>الحالة الأخيرة في جملة Switch التي تنفذ إذا لم يتحقق أي شرط سابق.</dd><dt>Exit</dt><dd>أمر للخروج من جملة Switch دون تنفيذ شيء، يمكن استخدامه في آخر حالة Default.</dd></dl></section>
 <section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">عنوان الموضوع الثاني في الوحدة الثالثة:</p><ul class="opts"><li>المعاملات والجمل الشرطية في لغة PHP</li><li>تصميم صفحات الموقع</li><li>إعداد ملفات المشروع</li><li>قواعد البيانات وMySQL</li></ul><details><summary>الإجابة والشرح</summary><p>المعاملات والجمل الشرطية في لغة PHP</p><p class="expl">من الدرس.</p></details></li><li><p class="q">عدد نواتج تعلم الموضوع الثاني:</p><ul class="opts"><li>ثلاثة</li><li>أربعة</li><li>ستة</li><li>خمسة</li></ul><details><summary>الإجابة والشرح</summary><p>أربعة</p><p class="expl">من الدرس.</p></details></li><li><p class="q">المعاملات Operators تعني:</p><ul class="opts"><li>الصفحات</li><li>الجداول</li><li>المعاملات في لغة PHP</li><li>الخوادم</li></ul><details><summary>الإجابة والشرح</summary><p>المعاملات في لغة PHP</p><p class="expl">من الدرس.</p></details></li><li><p class="q">عدد أنواع المعاملات المذكورة في لغة PHP مع المنطقية:</p><ul class="opts"><li>ثلاثة</li><li>خمسة</li><li>نوعان</li><li>أربعة</li></ul><details><summary>الإجابة والشرح</summary><p>أربعة</p><p class="expl">من الدرس.</p></details></li><li><p class="q">أول نوع من المعاملات في الدرس:</p><ul class="opts"><li>معاملات حسابية</li><li>معاملات نصية</li><li>معاملات مقارنة</li><li>معاملات منطقية</li></ul><details><summary>الإجابة والشرح</summary><p>معاملات حسابية</p><p class="expl">من الدرس.</p></details></li></ol></section>

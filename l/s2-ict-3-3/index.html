@@ -21,7 +21,7 @@
 <main>
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s2/">ثانية ثانوي</a> › <a href="/kanz/g/s2/ict/">تكنولوجيا المعلومات والاتصالات</a></nav>
 <h1>تكنولوجيا المعلومات والاتصالات – الوحدة الثالثة: المتغيرات والثوابت والاتصال بقاعدة البيانات</h1>
-<p class="intro"><bdi>نتعرف على المتغيرات في لغة PHP</bdi>: تعريفها وقواعد تسميتها وجملة التخصيص والطباعة بـ <bdi><bdi class="nb">Print</bdi></bdi> و<bdi><bdi class="nb">Echo</bdi> <bdi>وعلامتي التنصيص المزدوجة والمفردة، وعلى أنواع المتغيرات والدالة gettype</bdi></bdi>، وعلى الثوابت وصيغة <bdi><bdi class="nb">Define</bdi></bdi> وحساسية حالة الأحرف، وعلى الصيغة العامة لكود <bdi><bdi class="nb">PHP</bdi> <bdi>والتعليقات، ثم على كود صفحة الاتصال بقاعدة البيانات Connection</bdi>.<bdi class="nb">php</bdi></bdi> ومتطلبات الاتصال الأربعة والدالة <bdi><bdi class="nb">mysql_connect</bdi> <bdi class="nb">وجملة if</bdi>.</bdi> المصدر: الوحدة الثالثة، ص٦٥–٧١.</p>
+<p class="intro"><bdi>نتعرف على المتغيرات في لغة PHP</bdi>: تعريفها وقواعد تسميتها وجملة التخصيص والطباعة بـ <bdi class="nb">Print</bdi> و<bdi class="nb">Echo <bdi>وعلامتي التنصيص المزدوجة والمفردة، وعلى أنواع المتغيرات والدالة gettype</bdi></bdi>، وعلى الثوابت وصيغة <bdi class="nb">Define</bdi> وحساسية حالة الأحرف، وعلى الصيغة العامة لكود <bdi class="nb">PHP <bdi>والتعليقات، ثم على كود صفحة الاتصال بقاعدة البيانات Connection</bdi>.php</bdi> ومتطلبات الاتصال الأربعة والدالة <bdi class="nb">mysql_connect <bdi class="nb">وجملة if</bdi>.</bdi> المصدر: الوحدة الثالثة، ص٦٥–٧١.</p>
 <section class="sec"><h2>🔌 الحاجة إلى صفحة الاتصال بقاعدة البيانات</h2>
       <p>نحتاج في جميع صفحات موقع "قاموس مصطلحات الكمبيوتر المصور" إلى إضافة مصطلح أو تعديل بياناته أو البحث عنه أو حذف مصطلح من قاعدة البيانات، الأمر الذي يتطلب فتح اتصال بقاعدة البيانات حتى يتسنى لنا إجراء هذه العمليات على بيانات قاعدة البيانات.</p>
       <p>عند إنشاء صفحة الاتصال بقواعد البيانات نحتاج إلى التعامل مع متغيرات، وهو ما سنلقي عليه بعض الضوء قبل إنشاء صفحة الاتصال بقواعد البيانات: <bdi>المتغيرات والثوابت في لغة PHP</bdi>.</p>
@@ -29,13 +29,13 @@
     </section>
 <section class="sec"><h2>📦 المتغيرات في لغة PHP</h2>
       <p>المتغير عبارة عن مخزن في الذاكرة يحدد له اسم ونوع ويخصص له قيمة تُخزن فيه، وتتغير قيمته أثناء سير البرنامج.</p>
-      <p>فمثلًا إذا كان المتغير <bdi>$<bdi class="nb">Total</bdi> <bdi>يساوي ١٠٠، فإنه يمكن تغيير القيمة التي تم تخصيصها بقيمة أخرى في لغة PHP</bdi></bdi>، بجملة التخصيص التالية:</p>
-      <p><bdi>$<bdi class="nb">Total</bdi> = <bdi class="nb">450</bdi>;</bdi></p>
+      <p>فمثلًا إذا كان المتغير <bdi class="nb">$Total <bdi>يساوي ١٠٠، فإنه يمكن تغيير القيمة التي تم تخصيصها بقيمة أخرى في لغة PHP</bdi></bdi>، بجملة التخصيص التالية:</p>
+      <p><bdi class="nb">$Total = 450;</bdi></p>
       <p>نلاحظ الآتي:</p>
       <ul>
         <li>يتم الإعلان عن المتغير عند استخدامه.</li>
         <li>اسم المتغير يبدأ بعلامة "$".</li>
-        <li>يتكون اسم المتغير من أحرف وأرقام وعلامة "_" فقط، مثل<bdi>: $<bdi class="nb">user_name</bdi> – $<bdi class="nb">A123</bdi> – $<bdi class="nb">Password</bdi> …</bdi> الخ.</li>
+        <li>يتكون اسم المتغير من أحرف وأرقام وعلامة "_" فقط، مثل<bdi>: $user_name – $A123 – $Password …</bdi> الخ.</li>
       </ul>
       <p><span class="pg">📄 صفحة ٦٥–٦٦</span></p>
     </section>
@@ -43,83 +43,83 @@
       <ul>
         <li>اسم المتغير يفضل أن يكون معبرًا عن محتواه أو ما يشير إليه.</li>
         <li>علامة التخصيص هي "=".</li>
-        <li>تنتهي كل جملة في لغة <bdi><bdi class="nb">PHP</bdi></bdi> بعلامة ";".</li>
+        <li>تنتهي كل جملة في لغة <bdi class="nb">PHP</bdi> بعلامة ";".</li>
       </ul>
-      <p>لطباعة أي معلومات على شاشة المستعرض نستخدم <bdi><bdi class="nb">Print</bdi></bdi> أو <bdi><bdi class="nb">Echo</bdi></bdi> هكذا:</p>
-      <p><bdi><bdi class="nb">print</bdi> $<bdi class="nb">total</bdi>;</bdi></p>
-      <p><bdi><bdi class="nb">OR echo</bdi> ('$<bdi class="nb">total</bdi>');</bdi></p>
-      <p>يمكن استخدام كود <bdi><bdi class="nb">Echo</bdi></bdi> لتجميع أكثر من ثابت أو متغير عند الطباعة على شاشة المستعرض، وذلك بالفصل بينها بنقطة " . ". <span class="pg">📄 صفحة ٦٦</span></p>
+      <p>لطباعة أي معلومات على شاشة المستعرض نستخدم <bdi class="nb">Print</bdi> أو <bdi class="nb">Echo</bdi> هكذا:</p>
+      <p><bdi class="nb">print $total;</bdi></p>
+      <p><bdi class="nb">OR echo ('$total');</bdi></p>
+      <p>يمكن استخدام كود <bdi class="nb">Echo</bdi> لتجميع أكثر من ثابت أو متغير عند الطباعة على شاشة المستعرض، وذلك بالفصل بينها بنقطة " . ". <span class="pg">📄 صفحة ٦٦</span></p>
     </section>
 <section class="sec"><h2>🔤 التنصيص المزدوج والمفرد</h2>
       <p>وهناك صيغة أخرى لطباعة قيمة المتغير كما يتضح من المثال التالي:</p>
       <ul>
-        <li><bdi>$<bdi class="nb">name</bdi>='<bdi class="nb">Mohamed</bdi>';</bdi></li>
-        <li><bdi><bdi class="nb">echo</bdi> '<bdi class="nb">my name is</bdi> $<bdi class="nb">name</bdi>';</bdi></li>
-        <li><bdi><bdi class="nb">echo</bdi> '<bdi class="nb">my name is</bdi> $<bdi class="nb">name</bdi>';</bdi></li>
-        <li><bdi><bdi class="nb">echo</bdi> '<bdi class="nb">my name is</bdi> ' .$<bdi class="nb">name</bdi>;</bdi></li>
+        <li><bdi class="nb">$name='Mohamed';</bdi></li>
+        <li><bdi class="nb">echo 'my name is $name';</bdi></li>
+        <li><bdi class="nb">echo 'my name is $name';</bdi></li>
+        <li><bdi>echo 'my name is ' .$name;</bdi></li>
       </ul>
-      <p>عند تنفيذ الكود السابق تكون نتيجته على شاشة مستعرض الإنترنت<bdi>: <bdi class="nb">my name is Mohamed</bdi> —</bdi> ثم <bdi><bdi class="nb">my name is</bdi> $<bdi class="nb">name</bdi> — <bdi class="nb">ثم my name is Mohamed</bdi>.</bdi></p>
-      <p>نلاحظ: في جملة الطباعة الأولى تم طباعة قيمة المتغير عند وضعها داخل علامتي التنصيص المزدوجة <bdi>"<bdi class="nb">Double quotation</bdi>"</bdi>، بينما تم اعتبار المتغير بين علامتي التنصيص المفردة <bdi>'<bdi class="nb">Single quotation</bdi>'</bdi> نصًا وطبع بالشكل <bdi><bdi class="nb">my name is</bdi> $<bdi class="nb">name.</bdi></bdi> وفي جملة الطباعة الثالثة تم استخدام النقطة لطباعة سلسلة حرفية وقيمة المتغير. <span class="pg">📄 صفحة ٦٦–٦٧</span></p>
+      <p>عند تنفيذ الكود السابق تكون نتيجته على شاشة مستعرض الإنترنت<bdi class="nb">: my name is Mohamed —</bdi> ثم <bdi class="nb">my name is $name — <bdi class="nb">ثم my name is Mohamed</bdi>.</bdi></p>
+      <p>نلاحظ: في جملة الطباعة الأولى تم طباعة قيمة المتغير عند وضعها داخل علامتي التنصيص المزدوجة <bdi class="nb">"Double quotation"</bdi>، بينما تم اعتبار المتغير بين علامتي التنصيص المفردة <bdi class="nb">'Single quotation'</bdi> نصًا وطبع بالشكل <bdi class="nb">my name is $name.</bdi> وفي جملة الطباعة الثالثة تم استخدام النقطة لطباعة سلسلة حرفية وقيمة المتغير. <span class="pg">📄 صفحة ٦٦–٦٧</span></p>
     </section>
 <section class="sec"><h2>🧮 أنواع المتغيرات والدالة gettype</h2>
-      <p>يمكن استعراض بعض أنواع المتغيرات في لغة <bdi><bdi class="nb">PHP</bdi></bdi> من خلال الجدول التالي:</p>
+      <p>يمكن استعراض بعض أنواع المتغيرات في لغة <bdi class="nb">PHP</bdi> من خلال الجدول التالي:</p>
       <ul>
-        <li><bdi><bdi class="nb">String</bdi> —</bdi> نوع حرفي — مثال<bdi>: "<bdi class="nb">Mohammad</bdi>".</bdi></li>
-        <li><bdi><bdi class="nb">Integer</bdi> —</bdi> عددي صحيح — مثال<bdi>: <bdi class="nb">123</bdi>.</bdi></li>
-        <li><bdi><bdi class="nb">Double</bdi> —</bdi> عددي يقبل الكسور العشرية — مثال<bdi>: <bdi class="nb">1.23</bdi>.</bdi></li>
-        <li><bdi><bdi class="nb">Boolean</bdi> —</bdi> منطقي — <bdi class="nb">True / False.</bdi></li>
+        <li><bdi class="nb">String —</bdi> نوع حرفي — مثال<bdi class="nb">: "Mohammad".</bdi></li>
+        <li><bdi class="nb">Integer —</bdi> عددي صحيح — مثال<bdi class="nb">: 123.</bdi></li>
+        <li><bdi class="nb">Double —</bdi> عددي يقبل الكسور العشرية — مثال<bdi class="nb">: 1.23.</bdi></li>
+        <li><bdi class="nb">Boolean —</bdi> منطقي — <bdi class="nb">True / False.</bdi></li>
       </ul>
-      <p><bdi>والجدير بالذكر أنه لا يتم الإعلان عن المتغير ونوعه في لغة PHP</bdi>، وإنما يتعرف مترجم <bdi><bdi class="nb">Apache</bdi></bdi> على نوع المتغير من خلال القيمة المخصصة للمتغير في جملة التخصيص.</p>
-      <p>فمثلًا تستطيع معرفة نوع أي متغير باستخدام الدالة <bdi><bdi class="nb">gettype</bdi>($<bdi class="nb">var</bdi>);</bdi> وذلك بالكود التالي: نخصص <bdi>$<bdi class="nb">U_name</bdi></bdi> بقيمة حرفية <bdi>'<bdi class="nb">mohamed</bdi>'</bdi>، ثم نطبع <bdi><bdi class="nb">gettype</bdi>($<bdi class="nb">U_name</bdi>)</bdi> فيظهر نوع المتغير، ثم <bdi><bdi class="nb">echo</bdi> "</bdi>&lt;<bdi><bdi class="nb">br</bdi> /</bdi>&gt;" للنزول على السطر التالي، ثم نطبع رسالة الترحيب <bdi>'<bdi class="nb">Welcome to PHP</bdi>'</bdi>، ثم ننزل سطرًا، ثم نطبع <bdi><bdi class="nb">gettype</bdi>($<bdi class="nb">test</bdi>)</bdi> لمتغير آخر لم يتم استخدامه.</p>
-      <p>نلاحظ أن: ناتج تنفيذ الكود طباعة نوع المتغير <bdi>$<bdi class="nb">U_name</bdi></bdi> على صفحة مستعرض الإنترنت بأنه <bdi>"<bdi class="nb">String</bdi>"</bdi>، ثم يترك سطرًا ويطبع رسالة الترحيب <bdi>"<bdi class="nb">Welcome to PHP</bdi>"</bdi>، ثم يترك سطرًا ويطبع <bdi><bdi class="nb">Null</bdi></bdi> وأي قيمة المتغير فارغ نظرًا لعدم تخصيص قيمة له. <span class="pg">📄 صفحة ٦٧–٦٨</span></p>
+      <p><bdi>والجدير بالذكر أنه لا يتم الإعلان عن المتغير ونوعه في لغة PHP</bdi>، وإنما يتعرف مترجم <bdi class="nb">Apache</bdi> على نوع المتغير من خلال القيمة المخصصة للمتغير في جملة التخصيص.</p>
+      <p>فمثلًا تستطيع معرفة نوع أي متغير باستخدام الدالة <bdi class="nb">gettype($var);</bdi> وذلك بالكود التالي: نخصص <bdi class="nb">$U_name</bdi> بقيمة حرفية <bdi class="nb">'mohamed'</bdi>، ثم نطبع <bdi class="nb">gettype($U_name)</bdi> فيظهر نوع المتغير، ثم <bdi class="nb">echo "</bdi>&lt;<bdi class="nb">br /</bdi>&gt;" للنزول على السطر التالي، ثم نطبع رسالة الترحيب <bdi class="nb">'Welcome to PHP'</bdi>، ثم ننزل سطرًا، ثم نطبع <bdi class="nb">gettype($test)</bdi> لمتغير آخر لم يتم استخدامه.</p>
+      <p>نلاحظ أن: ناتج تنفيذ الكود طباعة نوع المتغير <bdi class="nb">$U_name</bdi> على صفحة مستعرض الإنترنت بأنه <bdi class="nb">"String"</bdi>، ثم يترك سطرًا ويطبع رسالة الترحيب <bdi class="nb">"Welcome to PHP"</bdi>، ثم يترك سطرًا ويطبع <bdi class="nb">Null</bdi> وأي قيمة المتغير فارغ نظرًا لعدم تخصيص قيمة له. <span class="pg">📄 صفحة ٦٧–٦٨</span></p>
     </section>
 <section class="sec"><h2>🔒 الثوابت في لغة PHP</h2>
       <p>أما الثوابت فهي مخازن في الذاكرة تحمل اسمًا ونوعًا ويخصص لها قيمة ثابتة لا تتغير طوال تنفيذ البرنامج، ويمكن تعريفها من خلال الصيغة العامة التالية:</p>
-      <p><bdi><bdi class="nb">Define</bdi> ('<bdi class="nb">Constant Name</bdi>', <bdi class="nb">Value</bdi>);</bdi></p>
-      <p>حيث <bdi><bdi class="nb">Constant Name</bdi></bdi> تشير إلى اسم الثابت، و<bdi><bdi class="nb">Value</bdi></bdi> تمثل القيمة المخصصة للثابت. مع ملاحظة أنه لا يتم وضع علامة $ <bdi>أمام اسم الثابت عند استخدامه ولكن يتم تعريفه Define</bdi>.</p>
-      <p>فعلى سبيل المثال<bdi>: <bdi class="nb">Define</bdi> ('<bdi class="nb">name</bdi>', '<bdi class="nb">Mohamed</bdi>');</bdi> ثم <bdi><bdi class="nb">Echo</bdi> ('<bdi class="nb">my name is</bdi>: '. <bdi class="nb">name</bdi>);</bdi></p>
+      <p><bdi>Define ('Constant Name', Value);</bdi></p>
+      <p>حيث <bdi class="nb">Constant Name</bdi> تشير إلى اسم الثابت، و<bdi class="nb">Value</bdi> تمثل القيمة المخصصة للثابت. مع ملاحظة أنه لا يتم وضع علامة $ <bdi>أمام اسم الثابت عند استخدامه ولكن يتم تعريفه Define</bdi>.</p>
+      <p>فعلى سبيل المثال<bdi>: Define ('name', 'Mohamed');</bdi> ثم <bdi>Echo ('my name is: '. name);</bdi></p>
       <ul>
         <li>تستخدم النقطة (.) في سطر الكود الثاني لربط سلسلتين حرفيتين.</li>
         <li>تم استخدام الثابت بدون علامة $.</li>
-        <li>استخدمت كلمة <bdi><bdi class="nb">Define</bdi></bdi> لتعريف الثابت.</li>
-        <li>ينتهي كل سطر في لغة <bdi><bdi class="nb">PHP</bdi></bdi> بفاصلة منقوطة (;).</li>
+        <li>استخدمت كلمة <bdi class="nb">Define</bdi> لتعريف الثابت.</li>
+        <li>ينتهي كل سطر في لغة <bdi class="nb">PHP</bdi> بفاصلة منقوطة (;).</li>
       </ul>
-      <p>وعند تنفيذ الكود السابق تكون نتيجته<bdi>: <bdi class="nb">my name is</bdi>: <bdi class="nb">Mohamed</bdi></bdi> <span class="pg">📄 صفحة ٦٨</span></p>
+      <p>وعند تنفيذ الكود السابق تكون نتيجته<bdi class="nb">: my name is: Mohamed</bdi> <span class="pg">📄 صفحة ٦٨</span></p>
     </section>
 <section class="sec"><h2>📝 حساسية الأحرف وصيغة كود PHP والتعليقات</h2>
       <p>والجدير بالذكر أن المتغيرات والثوابت تتأثر بحالة الأحرف كبيرة أو صغيرة <bdi class="nb">(Case-Insensitive)</bdi>، وإذا أردت أن يكون الثابت غير حساس لحالة الأحرف نستخدم الصيغة التالية:</p>
-      <p><bdi><bdi class="nb">Define</bdi> ('<bdi class="nb">Constant Name</bdi>', <bdi class="nb">Value</bdi>, <bdi class="nb">true</bdi>);</bdi></p>
+      <p><bdi>Define ('Constant Name', Value, true);</bdi></p>
       <p>ومن الضروري التأكيد على الآتي:</p>
       <ol>
-        <li>كود <bdi><bdi class="nb">PHP</bdi></bdi> يكتب وفق الصيغة التالية: &lt;<bdi>?<bdi class="nb">php</bdi></bdi> كود <bdi><bdi class="nb">PHP</bdi></bdi> المراد تنفيذه ?&gt;.</li>
-        <li>الكود &lt;<bdi>?<bdi class="nb">php</bdi></bdi> يعلن أن الكود التالي عبارة عن <bdi><bdi class="nb">Script</bdi></bdi> بلغة <bdi><bdi class="nb">PHP</bdi> <bdi>سيتم تنفيذه على جهاز الخادم من خلال Apache Server</bdi>.</bdi></li>
-        <li>كود الطباعة على شاشة المستعرض في لغة <bdi><bdi class="nb">PHP</bdi></bdi> هو<bdi>: <bdi class="nb">Echo</bdi> ('</bdi> المحتوى المراد طباعته على شاشة المستعرض أو أي كود بلغة <bdi><bdi class="nb">HTML</bdi> ');</bdi></li>
-        <li>كل جملة في لغة <bdi><bdi class="nb">PHP</bdi></bdi> لابد أن تنتهي بفاصلة منقوطة <bdi>";" <bdi class="nb">Semi Colon.</bdi></bdi></li>
-        <li>كتابة تعليق داخل كود <bdi><bdi class="nb">PHP</bdi></bdi> دون أن يترجم أو ينفذ يسبق بعلامة " // ".</li>
+        <li>كود <bdi class="nb">PHP</bdi> يكتب وفق الصيغة التالية: &lt;<bdi class="nb">?php</bdi> كود <bdi class="nb">PHP</bdi> المراد تنفيذه ?&gt;.</li>
+        <li>الكود &lt;<bdi class="nb">?php</bdi> يعلن أن الكود التالي عبارة عن <bdi class="nb">Script</bdi> بلغة <bdi class="nb">PHP <bdi>سيتم تنفيذه على جهاز الخادم من خلال Apache Server</bdi>.</bdi></li>
+        <li>كود الطباعة على شاشة المستعرض في لغة <bdi class="nb">PHP</bdi> هو<bdi class="nb">: Echo ('</bdi> المحتوى المراد طباعته على شاشة المستعرض أو أي كود بلغة <bdi class="nb">HTML ');</bdi></li>
+        <li>كل جملة في لغة <bdi class="nb">PHP</bdi> لابد أن تنتهي بفاصلة منقوطة <bdi class="nb">";" Semi Colon.</bdi></li>
+        <li>كتابة تعليق داخل كود <bdi class="nb">PHP</bdi> دون أن يترجم أو ينفذ يسبق بعلامة " // ".</li>
         <li>أما لكتابة ملاحظة أو نص أكثر من سطر فيتم كتابة التعليق أو الملاحظات بالكامل مسبوقة بعلامة "/*" وفي نهاية الملاحظة نضع العلامة "*/".</li>
       </ol>
       <p><span class="pg">📄 صفحة ٦٩</span></p>
     </section>
 <section class="sec"><h2>🗄️ التعامل مع قاعدة البيانات dbdictionary</h2>
-      <p>بعد إنشاء قاعدة البيانات <bdi><bdi class="nb">dbdictionary</bdi> <bdi>التي تحتوي على مصطلحات الكمبيوتر في جدول Terms</bdi></bdi>، سوف نتعامل مع سجلات جدول البيانات من خلال صفحات موقع قاموس مصطلحات الكمبيوتر المصور.</p>
+      <p>بعد إنشاء قاعدة البيانات <bdi class="nb">dbdictionary <bdi>التي تحتوي على مصطلحات الكمبيوتر في جدول Terms</bdi></bdi>، سوف نتعامل مع سجلات جدول البيانات من خلال صفحات موقع قاموس مصطلحات الكمبيوتر المصور.</p>
       <p>حيث يمكننا من خلال صفحاته المختلفة إضافة مصطلح إلى قاعدة البيانات أو البحث عن مصطلح أو تعديل أي بيان فيه أو حذف مصطلح.</p>
-      <p>وجميع هذه العمليات بداية تحتاج إلى إنشاء وفتح اتصال بين قاعدة البيانات وصفحات الموقع، وذلك قبل إجراء أي من هذه المعاملات، ومن هنا سوف نبدأ في إنشاء صفحة تحتوي على كود <bdi><bdi class="nb">PHP</bdi></bdi> يحقق الاتصال بقاعدة البيانات، بحيث يتم استدعاؤها في بداية كل صفحة ويب تقوم بإحدى عمليات التحديث في قاعدة البيانات. <span class="pg">📄 صفحة ٦٩–٧٠</span></p>
+      <p>وجميع هذه العمليات بداية تحتاج إلى إنشاء وفتح اتصال بين قاعدة البيانات وصفحات الموقع، وذلك قبل إجراء أي من هذه المعاملات، ومن هنا سوف نبدأ في إنشاء صفحة تحتوي على كود <bdi class="nb">PHP</bdi> يحقق الاتصال بقاعدة البيانات، بحيث يتم استدعاؤها في بداية كل صفحة ويب تقوم بإحدى عمليات التحديث في قاعدة البيانات. <span class="pg">📄 صفحة ٦٩–٧٠</span></p>
     </section>
 <section class="sec"><h2>🔑 كود صفحة الاتصال Connection.php</h2>
       <p>شكل (٢٢) كود صفحة الاتصال بقاعدة البيانات:</p>
       <ul>
-        <li>&lt;<bdi>?<bdi class="nb">php</bdi></bdi></li>
-        <li><bdi>$<bdi class="nb">username</bdi>="<bdi class="nb">root</bdi>";</bdi></li>
-        <li><bdi>$<bdi class="nb">password</bdi>="";</bdi></li>
-        <li><bdi>$<bdi class="nb">database</bdi>="<bdi class="nb">dbdictionary</bdi>";</bdi></li>
-        <li><bdi>$<bdi class="nb">server</bdi>="<bdi class="nb">localhost</bdi>";</bdi></li>
-        <li><bdi>$<bdi class="nb">connect</bdi>=<bdi class="nb">mysql_connect</bdi>("$<bdi class="nb">server</bdi>","$<bdi class="nb">username</bdi>","$<bdi class="nb">password</bdi>");</bdi></li>
-        <li><bdi><bdi class="nb">if</bdi> ($<bdi class="nb">connect</bdi>) { $<bdi class="nb">select</bdi>=<bdi class="nb">mysql_select_db</bdi>("$<bdi class="nb">database</bdi>") <bdi class="nb">or die</bdi>("</bdi>هناك مشكلة في قاعدة البيانات"); }</li>
-        <li><bdi><bdi class="nb">else</bdi> { <bdi class="nb">echo</bdi>("</bdi>لم يتم الاتصال بقاعدة البيانات"); }</li>
+        <li>&lt;<bdi class="nb">?php</bdi></li>
+        <li><bdi class="nb">$username="root";</bdi></li>
+        <li><bdi class="nb">$password="";</bdi></li>
+        <li><bdi>$database="dbdictionary";</bdi></li>
+        <li><bdi class="nb">$server="localhost";</bdi></li>
+        <li><bdi>$connect=mysql_connect("$server","$username","$password");</bdi></li>
+        <li><bdi>if ($connect) { $select=mysql_select_db("$database") or die("</bdi>هناك مشكلة في قاعدة البيانات"); }</li>
+        <li><bdi class="nb">else { echo("</bdi>لم يتم الاتصال بقاعدة البيانات"); }</li>
         <li>?&gt;</li>
       </ul>
-      <p>بدراسة الكود السابق نلاحظ: بداية الكود &lt;<bdi>?<bdi class="nb">php.</bdi></bdi> وهناك أربع متطلبات أساسية للاتصال بقاعدة البيانات هي: اسم جهاز الخادم – اسم المستخدم – كلمة المرور – اسم قاعدة البيانات.</p>
-      <p>الغرض من الكود <bdi>$<bdi class="nb">connect</bdi>=<bdi class="nb">mysql_connect</bdi>(...)</bdi> تخصيص ناتج تنفيذ دالة <bdi><bdi class="nb">mysql_connect</bdi></bdi>، والتي تحتاج إلى المعطيات الثلاثة (اسم جهاز الخادم المضيف – اسم المستخدم – كلمة المرور)، إلى المتغير <bdi>$<bdi class="nb">connect</bdi></bdi>، حيث يكون ناتج الدالة <bdi>"<bdi class="nb">True</bdi>"</bdi> إذا تم التحقق من صحة المعطيات الثلاثة السابقة، أو <bdi>"<bdi class="nb">False</bdi>" <bdi>إذا كانت غير ذلك، وللتأكد من ذلك نستخدم جملة IF</bdi>.</bdi> <span class="pg">📄 صفحة ٧٠–٧١</span></p>
+      <p>بدراسة الكود السابق نلاحظ: بداية الكود &lt;<bdi class="nb">?php.</bdi> وهناك أربع متطلبات أساسية للاتصال بقاعدة البيانات هي: اسم جهاز الخادم – اسم المستخدم – كلمة المرور – اسم قاعدة البيانات.</p>
+      <p>الغرض من الكود <bdi>$connect=mysql_connect(...)</bdi> تخصيص ناتج تنفيذ دالة <bdi class="nb">mysql_connect</bdi>، والتي تحتاج إلى المعطيات الثلاثة (اسم جهاز الخادم المضيف – اسم المستخدم – كلمة المرور)، إلى المتغير <bdi class="nb">$connect</bdi>، حيث يكون ناتج الدالة <bdi class="nb">"True"</bdi> إذا تم التحقق من صحة المعطيات الثلاثة السابقة، أو <bdi class="nb">"False" <bdi>إذا كانت غير ذلك، وللتأكد من ذلك نستخدم جملة IF</bdi>.</bdi> <span class="pg">📄 صفحة ٧٠–٧١</span></p>
     </section>
 <section class="sec"><h2>كلمات مهمة</h2><dl class="terms"><dt>المتغير</dt><dd>مخزن في الذاكرة يحدد له اسم ونوع ويخصص له قيمة تُخزن فيه، وتتغير قيمته أثناء سير البرنامج.</dd><dt>$</dt><dd>العلامة التي يبدأ بها اسم المتغير في لغة PHP.</dd><dt>جملة التخصيص</dt><dd>الجملة التي تُخصص قيمة للمتغير، وعلامتها =، مثل $Total = 450;</dd><dt>Echo / Print</dt><dd>أمرا الطباعة على شاشة المستعرض في لغة PHP.</dd><dt>النقطة (.)</dt><dd>تستخدم لربط أو تجميع أكثر من ثابت أو متغير عند الطباعة، ولربط سلسلتين حرفيتين.</dd><dt>Double quotation</dt><dd>علامتا التنصيص المزدوجة التي عند وضع المتغير داخلها تُطبع قيمته.</dd><dt>Single quotation</dt><dd>علامتا التنصيص المفردة التي عند وضع المتغير داخلها يُعامل كنص ويُطبع اسمه لا قيمته.</dd><dt>gettype($var)</dt><dd>الدالة التي تستخدم لمعرفة نوع أي متغير في لغة PHP.</dd><dt>الثابت</dt><dd>مخزن في الذاكرة يحمل اسمًا ونوعًا وقيمة ثابتة لا تتغير طوال تنفيذ البرنامج، ويُعرّف بـ Define.</dd><dt>Define</dt><dd>كلمة تعريف الثابت بالصيغة Define ('Constant Name', Value); ولا تُستخدم معه علامة $.</dd><dt>Case-Insensitive</dt><dd>تأثر المتغيرات والثوابت بحالة الأحرف كبيرة أو صغيرة، ويُجعل الثابت غير حساس بإضافة true في Define.</dd><dt>mysql_connect</dt><dd>دالة تحتاج ثلاثة معطيات: اسم جهاز الخادم واسم المستخدم وكلمة المرور، وناتجها True أو False.</dd><dt>mysql_select_db</dt><dd>دالة اختيار قاعدة البيانات، تُستخدم داخل جملة if بعد نجاح الاتصال.</dd></dl></section>
 <section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">العمليات التي تحتاجها صفحات الموقع على قاعدة البيانات:</p><ul class="opts"><li>طباعة الصور فقط</li><li>تغيير الألوان</li><li>ضغط الملفات</li><li>إضافة مصطلح وتعديله والبحث عنه وحذفه</li></ul><details><summary>الإجابة والشرح</summary><p>إضافة مصطلح وتعديله والبحث عنه وحذفه</p><p class="expl">من الدرس.</p></details></li><li><p class="q">كل هذه العمليات تتطلب:</p><ul class="opts"><li>فتح اتصال بقاعدة البيانات</li><li>حذف الجداول</li><li>تغيير المتصفح</li><li>إغلاق الخادم</li></ul><details><summary>الإجابة والشرح</summary><p>فتح اتصال بقاعدة البيانات</p><p class="expl">من الدرس.</p></details></li><li><p class="q">المتغير عبارة عن:</p><ul class="opts"><li>ملف على القرص</li><li>مخزن في الذاكرة له اسم ونوع وقيمة</li><li>صورة</li><li>جدول في قاعدة البيانات</li></ul><details><summary>الإجابة والشرح</summary><p>مخزن في الذاكرة له اسم ونوع وقيمة</p><p class="expl">من الدرس.</p></details></li><li><p class="q">قيمة المتغير أثناء سير البرنامج:</p><ul class="opts"><li>تُحذف</li><li>ثابتة لا تتغير</li><li>تتغير</li><li>تتحول إلى صورة</li></ul><details><summary>الإجابة والشرح</summary><p>تتغير</p><p class="expl">من الدرس.</p></details></li><li><p class="q">إذا كان $Total يساوي ١٠٠ فإن جملة $Total = 450; تعني:</p><ul class="opts"><li>حذف المتغير</li><li>طباعة المتغير</li><li>إضافة متغير جديد</li><li>تغيير القيمة المخصصة إلى ٤٥٠</li></ul><details><summary>الإجابة والشرح</summary><p>تغيير القيمة المخصصة إلى ٤٥٠</p><p class="expl">من الدرس.</p></details></li></ol></section>

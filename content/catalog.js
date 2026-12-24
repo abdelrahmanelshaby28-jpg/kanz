@@ -92,33 +92,6 @@ const LESSONS = {
     { id: "p6-scie-10-1", unit: "Chapter 10: Reaction Between Solutions and Metals", title: "Aqueous Solutions and Metals", file: "p6-scie-10-1.js" },
     { id: "p6-scie-10-2", unit: "Chapter 10: Reaction Between Solutions and Metals", title: "What Is Left After Evaporation", file: "p6-scie-10-2.js" }
   ],
-  "p6/science": [
-    // الدرس الذي ليس له file يظهر في الموقع بعلامة «قريبًا»
-    { id: "p6-sci-1-1", unit: "الفصل 1: شروط الاحتراق", title: "الهواء واحتراق الأشياء", file: "p6-sci-1-1.js" },
-    { id: "p6-sci-1-2", unit: "الفصل 1: شروط الاحتراق", title: "دور الأكسجين", file: "p6-sci-1-2.js" },
-    { id: "p6-sci-1-3", unit: "الفصل 1: شروط الاحتراق", title: "الهواء بعد الاحتراق", file: "p6-sci-1-3.js" },
-    { id: "p6-sci-2-1", unit: "الفصل 2: التنفس", title: "كيف نتنفس؟", file: "p6-sci-2-1.js" },
-    { id: "p6-sci-2-2", unit: "الفصل 2: التنفس", title: "كيف تعمل الرئتان؟", file: "p6-sci-2-2.js" },
-    { id: "p6-sci-3-1", unit: "الفصل 3: الهضم", title: "أين يذهب الطعام؟", file: "p6-sci-3-1.js" },
-    { id: "p6-sci-3-2", unit: "الفصل 3: الهضم", title: "وظيفة اللعاب", file: "p6-sci-3-2.js" },
-    { id: "p6-sci-3-3", unit: "الفصل 3: الهضم", title: "كيف يتم الامتصاص؟", file: "p6-sci-3-3.js" },
-    { id: "p6-sci-4-1", unit: "الفصل 4: الدورة الدموية والإخراج", title: "القلب والدم", file: "p6-sci-4-1.js" },
-    { id: "p6-sci-4-2", unit: "الفصل 4: الدورة الدموية والإخراج", title: "كيف تعمل الكليتان؟", file: "p6-sci-4-2.js" },
-    { id: "p6-sci-4-3", unit: "الفصل 4: الدورة الدموية والإخراج", title: "أعضاء الجسم المختلفة", file: "p6-sci-4-3.js" },
-    { id: "p6-science-body", unit: "الفصل 4: الدورة الدموية والإخراج", title: "مراجعة: أجهزة الجسم تعمل كفريق واحد", file: "p6-science-body.js" },
-    { id: "p6-sci-5-1", unit: "الفصل 5: البناء الضوئي", title: "ضوء الشمس والنشا", file: "p6-sci-5-1.js" },
-    { id: "p6-sci-5-2", unit: "الفصل 5: البناء الضوئي", title: "تبادل الغازات في النبات", file: "p6-sci-5-2.js" },
-    { id: "p6-sci-6-1", unit: "الفصل 6: انتقال الماء في النبات", title: "النتح", file: "p6-sci-6-1.js" },
-    { id: "p6-sci-6-2", unit: "الفصل 6: انتقال الماء في النبات", title: "مسار الماء في النبات", file: "p6-sci-6-2.js" },
-    { id: "p6-sci-7-1", unit: "الفصل 7: السلسلة الغذائية", title: "السلسلة الغذائية", file: "p6-sci-7-1.js" },
-    { id: "p6-sci-7-2", unit: "الفصل 7: السلسلة الغذائية", title: "الكائنات الحية والهواء والماء", file: "p6-sci-7-2.js" },
-    { id: "p6-sci-8-1", unit: "الفصل 8: السلاسل الغذائية في مصر", title: "سلاسل الصحراء والنيل الغذائية", file: "p6-sci-8-1.js" },
-    { id: "p6-sci-9-1", unit: "الفصل 9: خواص المحاليل", title: "تصنيف المحاليل", file: "p6-sci-9-1.js" },
-    { id: "p6-sci-9-2", unit: "الفصل 9: خواص المحاليل", title: "ما المذاب في المحاليل؟", file: "p6-sci-9-2.js" },
-    { id: "p6-sci-10-1", unit: "الفصل 10: تفاعل المحاليل مع الفلزات", title: "المحاليل المائية والفلزات", file: "p6-sci-10-1.js" },
-    { id: "p6-sci-10-2", unit: "الفصل 10: تفاعل المحاليل مع الفلزات", title: "ماذا يتبقى بعد التبخر؟", file: "p6-sci-10-2.js" },
-    { id: "p6-science-cell", unit: "دروس إثرائية", title: "الخلية: وحدة بناء الكائن الحي", file: "p6-science-cell.js" }
-  ],
   "p6/arabic": [
     { id: "p6-ar-1-1", file: "p6-ar-1-1.js", unit: "الوحدة 1: أطوّر ذاتي", title: "الاستماع: سمر تطوّر نفسها" },
     { id: "p6-ar-1-2", file: "p6-ar-1-2.js", unit: "الوحدة 1: أطوّر ذاتي", title: "القراءة: كنز لا يقدّر بثمن" },
@@ -2274,7 +2247,7 @@ LESSONS["s1/integrated_science"] = [
 ];
 
 // ===================== p6 science (new syllabus) — يُبنى على دفعات، مخفي عن الطلبة حتى يكتمل =====================
-LESSONS["p6/science2"] = [
+LESSONS["p6/science"] = [
   { id: "p6-sci2-1-1", file: "p6-sci2-1-1.js", unit: "1 الأنظمة", title: "ما الخلية؟ — وحدات بناء الكائنات الحية" },
   { id: "p6-sci2-1-2", file: "p6-sci2-1-2.js", unit: "1 الأنظمة", title: "تاريخ الخلية والميكروسكوب" },
   { id: "p6-sci2-1-3", file: "p6-sci2-1-3.js", unit: "1 الأنظمة", title: "مكونات الخلية ووظائفها" },
@@ -2332,16 +2305,13 @@ window.CATALOG = [
   ]}
 ];
 
-// صف سادس: مادة العلوم الجديدة مخفية عن الشبكة ويمكن عرضها بالرابط فقط حتى تكتمل الدفعات
-// السواب: مادة العلوم للسادس الابتدائي بقت على المنهج الجديد (30 درسًا).
-// القائمة القديمة (p6-sci-*) سايبينها هنا للرجوع في كوميت واحد لو احتجنا.
-LESSONS["p6/science_old"] = LESSONS["p6/science"];
-LESSONS["p6/science"] = LESSONS["p6/science2"];
+// صف سادس: مادة العلوم على المنهج الجديد (30 درسًا) ويمكن عرضها بالرابط فقط حتى تكتمل الدفعات
+// قائمة واحدة فقط للمادة: p6/science. القائمة القديمة (p6-sci-*) اتشالت من الفهرس.
 // الفهرس بيتبني بالمراجع، فبنبدّل قائمة المادة نفسها بعد بناء الفهرس
 (function () {
   const p6 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "p6");
   const sci = p6 && p6.subjects.find(s => s.id === "science");
-  if (sci) sci.lessons = LESSONS["p6/science2"] || sci.lessons;
+  if (sci) sci.lessons = LESSONS["p6/science"] || sci.lessons;
 })();
 
 // أولى ثانوي — اللغة الإنجليزية، الترم الأول (36 درسًا، 100 سؤال لكل درس)
