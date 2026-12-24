@@ -32,16 +32,16 @@
     title: 'حرف الباء ( ب )',
     lesson: '../l/kg1-ar-17/',
     questions: [
-      { kind: 'letter', glyphImg: 'img/letters/ba.webp', glyphH: 50, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/ba-big.png', glyphH: 50, choices: [
         W('برتقال', true), W('موز'), W('قرد')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ba.webp', glyphH: 50, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/ba-big.png', glyphH: 50, choices: [
         W('بطيخ', true), W('نحلة'), W('فأر')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ba.webp', glyphH: 50, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/ba-big.png', glyphH: 50, choices: [
         W('باب', true), W('حوت'), W('ماعز')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ba.webp', glyphH: 50, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/ba-big.png', glyphH: 50, choices: [
         W('بطة', true), W('حمامة'), W('حصان')
       ]}
     ]
@@ -54,16 +54,16 @@
     title: 'حرف الميم ( م )',
     lesson: '../l/kg1-ar-19/',
     questions: [
-      { kind: 'letter', glyphImg: 'img/letters/mim.webp', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/mim-big.png', glyphH: 58, choices: [
         W('مفتاح', true), W('نحلة'), W('بطة')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/mim.webp', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/mim-big.png', glyphH: 58, choices: [
         W('مركب', true), W('جبن'), W('قرد')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/mim.webp', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/mim-big.png', glyphH: 58, choices: [
         W('ماعز', true), W('برتقال'), W('حصان')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/mim.webp', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/mim-big.png', glyphH: 58, choices: [
         W('موز', true), W('فأر'), W('بقرة')
       ]}
     ]
@@ -76,13 +76,13 @@
     title: 'حرف الحاء ( ح )',
     lesson: '../l/kg1-ar-21/',
     questions: [
-      { kind: 'letter', glyphImg: 'img/letters/ha.webp', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/ha-big.png', glyphH: 58, choices: [
         W('حمامة', true), W('بطة'), W('فأر')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ha.webp', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/ha-big.png', glyphH: 58, choices: [
         W('حوت', true), W('جبن'), W('موز')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ha.webp', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/ha-big.png', glyphH: 58, choices: [
         W('حصان', true), W('برتقال'), W('مركب')
       ]},
       /* ح has only three clean printed words on its own pages, so the fourth

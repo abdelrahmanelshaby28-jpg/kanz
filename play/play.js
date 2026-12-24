@@ -143,7 +143,19 @@
       return '<div class="prompt shape">' + shapeSVG(q.promptShape.shape, q.promptShape.color) + '</div>';
     }
     if (q.kind === 'letter') {
-      return '<div class="prompt"><img class="letter" src="' + q.glyphImg + '" alt=""></div>';
+      var ok = q.choices.filter(function (c) { return c.ok; })[0];
+      var tw = ok ? (ok.word || ok.label || '') : '';
+      var target = tw
+        ? '<div class="target" data-letter="' + (lesson.letter || '') + '">' +
+            '<span class="word" data-letter="' + (lesson.letter || '') + '">' +
+              '<svg class="word-svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
+                '<g class="glow"><rect class="glow-ring" rx="7" y="1" height="28"/>' +
+                '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
+                '<text class="word-t" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + tw + '</text>' +
+                '<rect class="blank" rx="4" y="0" height="30"/>' +
+              '</svg></span></div>'
+        : '';
+      return '<div class="prompt"><img class="letter" src="' + q.glyphImg + '" alt=""></div>' + target;
     }
     /* a match question names a word, not a file: the library owns the picture */
     var pImg = q.promptImg || (q.promptWord ? window.KANZ_WORD(q.promptWord).file : '');
@@ -163,6 +175,7 @@
         '<g class="glow"><rect class="glow-ring" rx="7" y="1" height="28"/>' +
         '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
         '<text class="word-t" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + label + '</text>' +
+        '<rect class="blank" rx="4" y="0" height="30"/>' +
       '</svg></span>' : '';
     var snd = (c.sound || (c.word ? (window.KANZ_WORDLIB[c.word] || {}).sound : '') || '');
     return '<button class="tile" type="button" data-i="' + i + '"' +
@@ -209,26 +222,46 @@
     svg.setAttribute('width', W); svg.setAttribute('height', H);
     var anchor = (W + L) / 2;
     t.setAttribute('x', anchor);
-    var right = anchor, box = null;
-    if (idx >= 0) {
-      try {
-        box = t.getExtentOfChar(idx);
-        for (var j = 0; j < idx; j++) right -= t.getExtentOfChar(j).width;
-      } catch (e) { box = null; }
+    var pad = 3;
+    /* the painted box of character i, in the svg's own px space */
+    function extent(i) {
+      var b, right = anchor;
+      try { b = t.getExtentOfChar(i); } catch (e) { return null; }
+      if (!b || !(b.width > 1)) return null;
+      try { for (var j = 0; j < i; j++) right -= t.getExtentOfChar(j).width; } catch (e) { return null; }
+      return { x: right - b.width, w: b.width, y: b.y, h: b.height };
     }
-    if (!box || !(box.width > 1)) {
+    /* 1. The blank hides the word's FIRST letter in every word, right ones and
+       wrong ones alike, so the answer cannot be read off the letters. It is the
+       first letter itself, never a letter from the middle of the word. */
+    var blank = w.querySelector('.blank');
+    var first = text.length ? extent(0) : null;
+    if (blank) {
+      if (first) {
+        blank.setAttribute('x', first.x - pad);
+        blank.setAttribute('width', first.w + pad * 2);
+        blank.setAttribute('y', first.y - pad);
+        blank.setAttribute('height', first.h + pad * 2);
+      } else {
+        blank.setAttribute('width', 0);
+        tile.setAttribute('data-blank', 'held');
+      }
+    }
+    /* 2. The glow marks the lesson's own letter, only where the word carries it. */
+    if (idx < 0) { tile.setAttribute('data-letterbox', 'none'); return; }
+    var box = extent(idx);
+    if (!box) {
       tile.setAttribute('data-letterbox', 'empty');
       tile.setAttribute('data-glow', 'held');
       if (letter && HELD_WORDS.indexOf(text + ':' + letter) < 0) HELD_WORDS.push(text + ':' + letter);
       return;
     }
-    var pad = 3;
-    var x = right - box.width - pad, wd = box.width + pad * 2;
     Array.prototype.forEach.call(g.children, function (r) {
-      r.setAttribute('x', x); r.setAttribute('width', wd);
+      r.setAttribute('x', box.x - pad);
+      r.setAttribute('width', box.w + pad * 2);
+      r.setAttribute('y', box.y - pad);
+      r.setAttribute('height', box.h + pad * 2);
     });
-    tile.setAttribute('data-glow', 'ok');
-    tile.setAttribute('data-letterbox', Math.round(anchor) + '/' + Math.round(right) + '/' + Math.round(box.width) + '/' + idx);
   }
 
   function renderQuestion(opts) {
@@ -246,12 +279,14 @@
     mascotEl.className = 'mascot idle';
     mascotEl.innerHTML = mascotSVG();
     paintStars();
-    Array.prototype.forEach.call(view.querySelectorAll('.tile'), function (t) { placeGlow(t); });
+    Array.prototype.forEach.call(view.querySelectorAll('.tile, .target'), function (t) { placeGlow(t); });
 
     if (opts.solved) {
       var okIdx = q.choices.findIndex(function (c) { return c.ok; });
       var tile = view.querySelector('.tile[data-i="' + okIdx + '"]');
       if (tile) markCorrect(tile, false);
+      var tg2 = view.querySelector('.target');
+      if (tg2) tg2.classList.add('done');
       mascotEl.className = 'mascot happy';
     }
     if (opts.wrongIndex !== undefined && opts.wrongIndex >= 0) {
@@ -375,12 +410,22 @@
     var q = questions[state.i];
     var correct = !!q.choices[i].ok;
     playSound(btn);
+    /* Every word completes the moment the child answers, right or wrong: the point
+       is that the child sees the whole word spelled, not that it learns it was wrong.
+       The right tile also gets its glow; the wrong ones have no glow to show. */
+    Array.prototype.forEach.call(view.querySelectorAll('.tile'), function (t) {
+      t.classList.add('revealed');
+    });
+    var tg0 = view.querySelector('.target');
+    if (tg0) tg0.classList.add('done');
 
     if (correct) {
       locked = true;
       var idx = state.stars;
       state = window.PlayLogic.answer(state, true);
       markCorrect(btn, true);
+      var tg = view.querySelector('.target');
+      if (tg) tg.classList.add('done');
       var r = btn.getBoundingClientRect();
       burst(r.left + r.width / 2, r.top + r.height / 2);
       mascotEl.className = 'mascot happy';
