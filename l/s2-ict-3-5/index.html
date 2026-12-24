@@ -21,7 +21,7 @@
 <main>
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s2/">ثانية ثانوي</a> › <a href="/kanz/g/s2/ict/">تكنولوجيا المعلومات والاتصالات</a></nav>
 <h1>تكنولوجيا المعلومات والاتصالات – الوحدة الثالثة: صفحة إدخال مصطلح Add_Term.php</h1>
-<p class="intro">الموضوع الثالث في الوحدة الثالثة: تصميم واجهة صفحة إدخال مصطلح <bdi class="nb">Add_Term.php</bdi> <bdi class="nb">في برنامج Expression Web</bdi>، وإدراج النموذج <bdi class="nb">Form</bdi> وضبط خصائصه <bdi class="nb">method</bdi> و<bdi class="nb">action</bdi> و<bdi class="nb">enctype</bdi>، والفروق بين <bdi class="nb">GET</bdi> و<bdi class="nb">POST</bdi>، ثم كود <bdi class="nb">PHP</bdi> المختصر والأكثر دقة لإضافة مصطلح إلى جدول <bdi class="nb">terms</bdi> <bdi class="nb">في قاعدة البيانات مع رفع الصورة والتحقق من المدخلات ورسائل النتيجة، وأخيرًا تنفيذ الصفحة والتحقق من الإضافة في phpMyAdmin</bdi>. المصدر: الوحدة الثالثة، ص٨٢–٩٨.</p>
+<p class="intro">الموضوع الثالث في الوحدة الثالثة: تصميم واجهة صفحة إدخال مصطلح <bdi class="nb">Add_Term.php</bdi> <bdi class="nb">في برنامج Expression Web</bdi>، وإدراج النموذج <bdi class="nb">Form</bdi> وضبط خصائصه <bdi class="nb">method</bdi> و<bdi class="nb">action</bdi> و<bdi class="nb">enctype</bdi>، والفروق بين <bdi class="nb">GET</bdi> و<bdi class="nb">POST</bdi>، ثم كود <bdi class="nb">PHP</bdi> المختصر والأكثر دقة لإضافة مصطلح إلى جدول <bdi class="nb">terms</bdi> <bdi>في قاعدة البيانات مع رفع الصورة والتحقق من المدخلات ورسائل النتيجة، وأخيرًا تنفيذ الصفحة والتحقق من الإضافة في phpMyAdmin</bdi>. المصدر: الوحدة الثالثة، ص٨٢–٩٨.</p>
 <section class="sec"><h2>🎯 نواتج الموضوع الثالث</h2>
       <p>الموضوع الثالث في الوحدة الثالثة عنوانه: صفحة إدخال مصطلح <bdi class="nb">Add_Term.php.</bdi></p>
       <p>نواتج التعلم: في نهاية الموضوع يتوقع أن يكون الطالب قادرًا على أن:</p>
@@ -40,8 +40,8 @@
     </section>
 <section class="sec"><h2>📝 إدراج النموذج Form وضبط خصائصه</h2>
       <p>وتستطيع عزيزي الطالب كتابة النصوص كما بالشاشة السابقة واستخدام صندوق الأدوات «<bdi class="nb">Toolbox</bdi>» أعلى يمين الشاشة لإدراج عناصر التحكم على الصفحة.</p>
-      <p>إدراج النموذج <bdi class="nb">Form</bdi> من نافذة الأدوات كما بالشكل: <bdi class="nb">Form</bdi> — <bdi class="nb">Container for a set of input fields. Requires code on the Web server to process the input.</bdi></p>
-      <p>يُستخدم النموذج <bdi class="nb">Form</bdi> <bdi class="nb">لتمرير أو إرسال كافة بيانات النموذج الموجودة في عناصر التحكم من مستعرض الويب إلى الخادم Web Server</bdi>، ويوجد طريقتين لإرسال بيانات النموذج وهما:</p>
+      <p>إدراج النموذج <bdi class="nb">Form</bdi> من نافذة الأدوات كما بالشكل: <bdi class="nb">Form</bdi> — <bdi>Container for a set of input fields. Requires code on the Web server to process the input.</bdi></p>
+      <p>يُستخدم النموذج <bdi class="nb">Form</bdi> <bdi>لتمرير أو إرسال كافة بيانات النموذج الموجودة في عناصر التحكم من مستعرض الويب إلى الخادم Web Server</bdi>، ويوجد طريقتين لإرسال بيانات النموذج وهما:</p>
       <ol>
         <li>&lt;<bdi class="nb">form method</bdi>="<bdi class="nb">GET</bdi>"&gt;</li>
         <li>&lt;<bdi class="nb">form method</bdi>="<bdi class="nb">POST</bdi>"&gt;</li>
@@ -53,13 +53,13 @@
       <ul>
         <li><bdi class="nb">POST</bdi>: لا تظهر البيانات المرسلة في "<bdi class="nb">URL</bdi>" عنوان الصفحة — <bdi class="nb">GET</bdi>: تظهر البيانات المرسلة في "<bdi class="nb">URL</bdi>" عنوان الصفحة.</li>
         <li><bdi class="nb">POST</bdi>: يتم استخدامها في إرسال كلمات سر أو أي بيانات هامة — <bdi class="nb">GET</bdi>: لا يتم استخدامها في إرسال كلمات سر أو أي بيانات هامة.</li>
-        <li><bdi class="nb">POST</bdi>: الحد الأقصى لها للبيانات المستخدمة تصل إلى <bdi class="nb">8</bdi> <bdi class="nb">Mb</bdi> — <bdi class="nb">GET</bdi>: <bdi class="nb">لها حد أقصى للبيانات المستخدمة إلى ٧٦٠٧ حرف Character</bdi>.</li>
+        <li><bdi class="nb">POST</bdi>: الحد الأقصى لها للبيانات المستخدمة تصل إلى <bdi class="nb">8</bdi> <bdi class="nb">Mb</bdi> — <bdi class="nb">GET</bdi>: <bdi>لها حد أقصى للبيانات المستخدمة إلى ٧٦٠٧ حرف Character</bdi>.</li>
       </ul>
       <p>وإذا نظرت إلى كود <bdi class="nb">html</bdi> ستجد بداية الـ <bdi class="nb">Tag</bdi> الخاص بالنموذج <bdi class="nb">Form</bdi> كالآتي: &lt;<bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>" <bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"&gt;</p>
       <p>من الصيغة السابقة نجد العديد من خصائص النموذج <bdi class="nb">Form</bdi> حيث:</p>
       <ul>
         <li>الخاصية <bdi class="nb">Method</bdi> يوجد لها معاملان إما المعامل <bdi class="nb">GET</bdi> <bdi class="nb">أو المعامل POST</bdi>.</li>
-        <li>الخاصية <bdi class="nb">Action</bdi> <bdi class="nb">ومعاملها اسم الصفحة التي يتم الانتقال إليها عند الضغط على زر Submit</bdi>.</li>
+        <li>الخاصية <bdi class="nb">Action</bdi> <bdi>ومعاملها اسم الصفحة التي يتم الانتقال إليها عند الضغط على زر Submit</bdi>.</li>
       </ul>
       <p><span class="pg">📄 صفحة ٨٥</span></p>
     </section>
@@ -79,8 +79,8 @@
 <section class="sec"><h2>🧩 معطيات النموذج الثلاثة</h2>
       <p>انتبه إلى الكود التالي: &lt;<bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>" <bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>"&gt; والذي يضم المعطيات الثلاثة التالية:</p>
       <ul>
-        <li>&lt;<bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>"&gt; <bdi class="nb">وهو أسلوب نقل البيانات من النموذج إلى الخادم Server</bdi>.</li>
-        <li><bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi class="nb">تحديد اسم الصفحة المراد الانتقال إليها عند الضغط على زر Submit</bdi>.</li>
+        <li>&lt;<bdi class="nb">form method</bdi>="<bdi class="nb">post</bdi>"&gt; <bdi>وهو أسلوب نقل البيانات من النموذج إلى الخادم Server</bdi>.</li>
+        <li><bdi class="nb">action</bdi>="<bdi class="nb">add_term.php</bdi>" <bdi>تحديد اسم الصفحة المراد الانتقال إليها عند الضغط على زر Submit</bdi>.</li>
         <li><bdi class="nb">enctype</bdi>="<bdi class="nb">multipart/form-data</bdi>" تستخدم عندما يتم استخدام النموذج في رفع (الصور) <bdi class="nb">على الخادم Server</bdi>، وإذا لم يستخدم لـم يتم رفع الصور داخل مجلد الصور "<bdi class="nb">Pic</bdi>".</li>
       </ul>
       <p>تذكر عزيزي الطالب: يمكنك استخدام لغة الترميز <bdi class="nb">HTML</bdi> في إنشاء صفحة إدخال مصطلح "<bdi class="nb">Add_term.php</bdi>" مباشرة. كما يمكنك تنفيذ التصميم التالي لصفحة إدخال مصطلح بالكود المختصر التالي ذكره. <span class="pg">📄 صفحة ٨٧</span></p>
@@ -102,7 +102,7 @@
 <section class="sec"><h2>🔎 تحليل الكود المختصر</h2>
       <p>ونلاحظ في الكود المختصر السابق ما يلي:</p>
       <ul>
-        <li><bdi class="nb">تضمين صفحة header</bdi>.<bdi class="nb">php</bdi> <bdi class="nb">وتضمين صفحة الاتصال بقاعدة البيانات connection</bdi>.<bdi class="nb">php.</bdi></li>
+        <li><bdi class="nb">تضمين صفحة header</bdi>.<bdi class="nb">php</bdi> <bdi>وتضمين صفحة الاتصال بقاعدة البيانات connection</bdi>.<bdi class="nb">php.</bdi></li>
         <li>التحقق من الضغط على زر <bdi class="nb">Submit1</bdi> حيث يتم اختبار إن كان المستخدم قد قام بالضغط <bdi class="nb">Click</bdi> على زر "إضافة".</li>
         <li>يتم تخصيص أو تخزين البيانات التي تم إدخالها في مربعات النصوص الخاصة بالمصطلح الجديد على صفحة الويب في المتغيرات التالية بالترتيب ($<bdi class="nb">term</bdi> - $<bdi class="nb">trans</bdi> - $<bdi class="nb">defe</bdi> - $<bdi class="nb">picture</bdi>)، مع ملاحظة أن المتغير $_<bdi class="nb">POST</bdi> يخزن به قيم عناصر التحكم على النموذج <bdi class="nb">Form</bdi> <bdi class="nb">عند الضغط على زر Submit</bdi>.</li>
         <li>تأكد من إنشاء مجلد باسم "<bdi class="nb">pic</bdi>" في المسار التالي: <bdi class="nb">c</bdi>:/<bdi class="nb">xampp/htdocs/terms.</bdi></li>
