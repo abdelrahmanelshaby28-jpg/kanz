@@ -132,7 +132,7 @@
   // ===== 3) Let's play! =====
   lesson(3, { title: "Let's play!", intro: "I can run, jump and climb! Let's play on the slide and the swing. 🛝🏃",
     sections: [{ icon: "🏃", h: "Action words", html: "<p>🏃 run – 🦘 jump – 🧗 climb – 🏊 swim – 💃 dance – 🎨 draw – 🎤 sing – ⚽ kick</p>" },
-      { icon: "🛝", h: "At the playground", html: "<p>slide 🛝 – swing – seesaw – sandbox. We go <b>up</b> ⬆️ the ladder and slide <b>down</b> ⬇️!</p><p>I can run. I can jump. I can climb.</p>" }] }, [
+      { icon: "🛝", h: "At the playground", html: "<p>slide 🛝 – swing – seesaw – sandbox. We go <b>up</b> ⬆️ the ladder and slide <b>down</b> ⬇️!</p><p>I can run. I can jump. I can climb.</p><p>A fish can swim but a fish cannot run. A bird can fly.</p>" }] }, [
     [`What is he doing? ${pic("🏃")}`, "running", "swimming|sleeping|eating", "🏃 He is {}."],
     [`What is she doing? ${pic("🏊")}`, "swimming", "running|drawing|singing", "🏊 She is {}."],
     [`What is she doing? ${pic("💃")}`, "dancing", "sleeping|reading|cooking", "💃 She is {}."],
