@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-6/">
 <link rel="icon" href="/kanz/assets/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
-<link rel="stylesheet" href="/kanz/assets/static.css">
+<link rel="stylesheet" href="/kanz/assets/static.css?v=3">
 </head>
 <body>
 <header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m3-ict-6">التطبيق</a></header>
@@ -22,23 +22,24 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/m3/">الصف الثالث الإعدادي</a> › <a href="/kanz/g/m3/ict/">تكنولوجيا المعلومات</a></nav>
 <h1>التنبؤ باستخدام نموذج الذكاء الاصطناعي</h1>
 <p class="intro">النموذج الخطي أبسط نماذج التنبؤ: معادلة مستقيم. بتديه رقم، بيرجع لك توقع. تعالَ نكتبه في <bdi class="nb">Python</bdi> ونستخدمه ونعرف حدوده.</p>
-<section class="sec"><h2>📈 المعادلة الخطية</h2><p>النموذج الخطي: <code><bdi class="nb">y</bdi> = <bdi class="nb">m</bdi> * <bdi class="nb">x</bdi> + <bdi class="nb">b</bdi></code></p>
-      <ul><li><bdi class="nb">y</bdi>: القيمة المتوقعة.</li>
-      <li><bdi class="nb">x</bdi>: المدخل.</li>
-      <li><bdi class="nb">m</bdi>: الميل (مقدار التغيّر).</li>
-      <li><bdi class="nb">b</bdi>: الثابت (قيمة <bdi class="nb">y</bdi> عند <bdi class="nb">x</bdi> = <bdi class="nb">0</bdi>).</li></ul>
-      <p>مثال: درجة متوقعة = <bdi class="nb">5</bdi> × ساعات الدراسة + <bdi class="nb">40</bdi>.</p></section>
-<section class="sec"><h2>🐍 التنفيذ في Python</h2><pre><code><bdi class="nb">def predict</bdi>(<bdi class="nb">hours</bdi>, <bdi class="nb">m</bdi>=<bdi class="nb">5</bdi>, <bdi class="nb">b</bdi>=<bdi class="nb">40</bdi>):
-    <bdi class="nb">return m</bdi> * <bdi class="nb">hours</bdi> + <bdi class="nb">b</bdi>
 
-<bdi class="nb">print</bdi>(<bdi class="nb">predict</bdi>(<bdi class="nb">2</bdi>))   # <bdi class="nb">50</bdi>
-<bdi class="nb">print</bdi>(<bdi class="nb">predict</bdi>(<bdi class="nb">6</bdi>))   # <bdi class="nb">70</bdi></code></pre>
+<section class="sec"><h2>📈 المعادلة الخطية</h2><p>النموذج الخطي: <code><bdi class="nb">y = m * x + b</bdi></code></p>
+      <ul><li><bdi class="nb">y:</bdi> القيمة المتوقعة.</li>
+      <li><bdi class="nb">x:</bdi> المدخل.</li>
+      <li><bdi class="nb">m:</bdi> الميل (مقدار التغيّر).</li>
+      <li><bdi class="nb">b:</bdi> الثابت (قيمة <bdi class="nb">y</bdi> عند <bdi class="nb">x = 0).</bdi></li></ul>
+      <p>مثال: درجة متوقعة <bdi class="nb">= 5 ×</bdi> ساعات الدراسة <bdi class="nb">+ 40.</bdi></p></section>
+<section class="sec"><h2>🐍 التنفيذ في Python</h2><pre><code><bdi>def predict(hours, m=5, b=40):
+    return m * hours + b
+
+print(predict(2))   # 50
+print(predict(6))   # 70</bdi></code></pre>
       <p>الدالة معاملات لها قيم افتراضية، فتعمل مع أي عدد ساعات.</p></section>
 <section class="sec"><h2>🎯 قياس الدقة</h2><p>نقارن التوقع بالقيمة الحقيقية:</p>
-      <pre><code><bdi class="nb">real</bdi> = <bdi class="nb">68</bdi>
-<bdi class="nb">pred</bdi> = <bdi class="nb">predict</bdi>(<bdi class="nb">6</bdi>)
-<bdi class="nb">error</bdi> = <bdi class="nb">abs</bdi><bdi class="nb">(real - pred)</bdi>
-<bdi class="nb">print</bdi><bdi class="nb">(error)</bdi>   # <bdi class="nb">2</bdi></code></pre>
+      <pre><code><bdi>real = 68
+pred = predict(6)
+error = abs<bdi class="nb">(real - pred)</bdi>
+print<bdi class="nb">(error)</bdi>   # 2</bdi></code></pre>
       <p>وكلما قلّ الخطأ كان النموذج أفضل.</p></section>
 <section class="sec"><h2>⚠️ حدود النموذج الخطي</h2><ul><li>يفترض علاقة مستقيمة بين المدخل والمخرج.</li>
       <li>لا يناسب العلاقات المنحنية أو المعقدة.</li>

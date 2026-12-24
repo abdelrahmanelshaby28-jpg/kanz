@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m2-ict-6/">
 <link rel="icon" href="/kanz/assets/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
-<link rel="stylesheet" href="/kanz/assets/static.css">
+<link rel="stylesheet" href="/kanz/assets/static.css?v=3">
 </head>
 <body>
 <header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m2-ict-6">التطبيق</a></header>
@@ -22,42 +22,43 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/m2/">الصف الثاني الإعدادي</a> › <a href="/kanz/g/m2/ict/">تكنولوجيا المعلومات</a></nav>
 <h1>تنسيق صفحات الويب</h1>
 <p class="intro">أي صفحة ويب مبنية من حاجتين: هيكل <bdi class="nb">(HTML)</bdi> وشكل <bdi class="nb">(CSS)</bdi>. الهيكل بيقول إيه العناصر الموجودة، والـ <bdi class="nb">CSS</bdi> بيقول شكلها إيه. تعالَ نتعلم الوسوم الأساسية والتنسيق.</p>
-<section class="sec"><h2>🏗️ HTML: هيكل الصفحة</h2><p><bdi class="nb">HTML</bdi>: لغة توصيف تُحدّد هيكل الصفحة وعناصرها.</p>
-      <pre><code>&lt;!<bdi class="nb">DOCTYPE html</bdi>&gt;
+
+<section class="sec"><h2>🏗️ HTML: هيكل الصفحة</h2><p><bdi class="nb">HTML:</bdi> لغة توصيف تُحدّد هيكل الصفحة وعناصرها.</p>
+      <pre><code>&lt;<bdi class="nb">!DOCTYPE html</bdi>&gt;
 &lt;<bdi class="nb">html</bdi>&gt;
  &lt;<bdi class="nb">head</bdi>&gt;
-  &lt;<bdi class="nb">title</bdi>&gt;صفحتي&lt;/<bdi class="nb">title</bdi>&gt;
- &lt;/<bdi class="nb">head</bdi>&gt;
+  &lt;<bdi class="nb">title</bdi>&gt;صفحتي&lt;<bdi class="nb">/title</bdi>&gt;
+ &lt;<bdi class="nb">/head</bdi>&gt;
  &lt;<bdi class="nb">body</bdi>&gt;
-  &lt;<bdi class="nb">h1</bdi>&gt;مرحبًا&lt;/<bdi class="nb">h1</bdi>&gt;
-  &lt;<bdi class="nb">p</bdi>&gt;هذه صفحتي الأولى.&lt;/<bdi class="nb">p</bdi>&gt;
- &lt;/<bdi class="nb">body</bdi>&gt;
-&lt;/<bdi class="nb">html</bdi>&gt;</code></pre>
-      <p><bdi class="nb">head</bdi>: معلومات عن الصفحة (العنوان). <bdi class="nb">body</bdi>: المحتوى الظاهر.</p></section>
+  &lt;<bdi class="nb">h1</bdi>&gt;مرحبًا&lt;<bdi class="nb">/h1</bdi>&gt;
+  &lt;<bdi class="nb">p</bdi>&gt;هذه صفحتي الأولى.&lt;<bdi class="nb">/p</bdi>&gt;
+ &lt;<bdi class="nb">/body</bdi>&gt;
+&lt;<bdi class="nb">/html</bdi>&gt;</code></pre>
+      <p><bdi class="nb">head:</bdi> معلومات عن الصفحة (العنوان<bdi class="nb">). body:</bdi> المحتوى الظاهر.</p></section>
 <section class="sec"><h2>🔖 وسوم شائعة</h2><div class="table-wrap"><table>
       <tr><th>الوسم</th><th>الوظيفة</th></tr>
       <tr><td>&lt;<bdi class="nb">h1</bdi>&gt;…&lt;<bdi class="nb">h6</bdi>&gt;</td><td>عناوين بدرجات أهمية.</td></tr>
       <tr><td>&lt;<bdi class="nb">p</bdi>&gt;</td><td>فقرة نصية.</td></tr>
-      <tr><td>&lt;<bdi class="nb">a href</bdi>="…"&gt;</td><td>رابط.</td></tr>
-      <tr><td>&lt;<bdi class="nb">img src</bdi>="…" <bdi class="nb">alt</bdi>="…"&gt;</td><td>صورة مع نص بديل.</td></tr>
+      <tr><td>&lt;<bdi class="nb">a href="…"</bdi>&gt;</td><td>رابط.</td></tr>
+      <tr><td>&lt;<bdi class="nb">img src="…" alt="…"</bdi>&gt;</td><td>صورة مع نص بديل.</td></tr>
       <tr><td>&lt;<bdi class="nb">ul</bdi>&gt; / &lt;<bdi class="nb">ol</bdi>&gt; / &lt;<bdi class="nb">li</bdi>&gt;</td><td>قوائم نقطية/مرقّمة.</td></tr>
       <tr><td>&lt;<bdi class="nb">table</bdi>&gt; / &lt;<bdi class="nb">tr</bdi>&gt; / &lt;<bdi class="nb">th</bdi>&gt; / &lt;<bdi class="nb">td</bdi>&gt;</td><td>جدول: صفوف وخلايا وعناوين.</td></tr>
     </table></div></section>
-<section class="sec"><h2>🎨 CSS: التنسيق</h2><p><bdi class="nb">CSS</bdi>: لغة تنسيق العناصر: الألوان والخطوط والمسافات والحدود.</p>
-      <p>طرق الإضافة: خارجي بملف <code><bdi class="nb">style.css</bdi></code> وربطه بـ <code>&lt;<bdi class="nb">link rel</bdi>="<bdi class="nb">stylesheet</bdi>" <bdi class="nb">href</bdi>="<bdi class="nb">style.css</bdi>"&gt;</code>، أو داخلي في <code>&lt;<bdi class="nb">style</bdi>&gt;</code>، أو مباشر بخاصية <code><bdi class="nb">style</bdi></code>.</p>
-      <p>المحددات: عنصر <code><bdi class="nb">p</bdi></code>، صنف <code>.<bdi class="nb">title</bdi></code>، معرّف <code>#<bdi class="nb">header</bdi></code>.</p></section>
+<section class="sec"><h2>🎨 CSS: التنسيق</h2><p><bdi class="nb">CSS:</bdi> لغة تنسيق العناصر: الألوان والخطوط والمسافات والحدود.</p>
+      <p>طرق الإضافة: خارجي بملف <code><bdi class="nb">style.css</bdi></code> وربطه بـ <code>&lt;<bdi>link rel="stylesheet" href="style.css"</bdi>&gt;</code>، أو داخلي في <code>&lt;<bdi class="nb">style</bdi>&gt;</code>، أو مباشر بخاصية <code><bdi class="nb">style</bdi></code>.</p>
+      <p>المحددات: عنصر <code><bdi class="nb">p</bdi></code>، صنف <code><bdi class="nb">.title</bdi></code>، معرّف <code><bdi class="nb">#header</bdi></code>.</p></section>
 <section class="sec"><h2>🧾 خصائص CSS الأساسية</h2><div class="table-wrap"><table>
       <tr><th>الخاصية</th><th>الأثر</th></tr>
       <tr><td><bdi class="nb">color</bdi></td><td>لون النص.</td></tr>
       <tr><td><bdi class="nb">background-color</bdi></td><td>لون الخلفية.</td></tr>
       <tr><td><bdi class="nb">font-size</bdi></td><td>حجم الخط.</td></tr>
       <tr><td><bdi class="nb">text-align</bdi></td><td>محاذاة النص.</td></tr>
-      <tr><td><bdi class="nb">margin</bdi> / <bdi class="nb">padding</bdi></td><td>مسافة خارجية / داخلية.</td></tr>
+      <tr><td><bdi class="nb">margin / padding</bdi></td><td>مسافة خارجية / داخلية.</td></tr>
       <tr><td><bdi class="nb">border</bdi></td><td>حدود العنصر.</td></tr>
     </table></div></section>
-<section class="sec"><h2>📱 التجاوب</h2><p><bdi class="nb">لضبط العرض على الموبايل نضيف في head</bdi>:</p>
-      <pre><code>&lt;<bdi class="nb">meta name</bdi>="<bdi class="nb">viewport</bdi>" <bdi class="nb">content</bdi>="<bdi class="nb">width</bdi>=<bdi class="nb">device-width</bdi>, <bdi class="nb">initial-scale</bdi>=<bdi class="nb">1</bdi>"&gt;</code></pre>
-      <p>ثم نستخدم استعلام وسائط مثل <code>@<bdi class="nb">media</bdi> (<bdi class="nb">max-width</bdi>: <bdi class="nb">600</bdi><bdi class="nb">px</bdi>)</code> لتغيير التنسيق على الشاشات الصغيرة.</p></section>
+<section class="sec"><h2>📱 التجاوب</h2><p><bdi>لضبط العرض على الموبايل نضيف في head</bdi>:</p>
+      <pre><code>&lt;<bdi>meta name="viewport" content="width=device-width, initial-scale=1"</bdi>&gt;</code></pre>
+      <p>ثم نستخدم استعلام وسائط مثل <code><bdi>@media (max-width: 600px)</bdi></code> لتغيير التنسيق على الشاشات الصغيرة.</p></section>
 
 <section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">HTML لغة…</p><ul class="opts"><li>توصيف لبناء هيكل الصفحة</li><li>برمجة حسابية</li><li>تنسيق ألوان فقط</li><li>لا شيء</li></ul><details><summary>الإجابة والشرح</summary><p>توصيف لبناء هيكل الصفحة</p><p class="expl">تعريف.</p></details></li><li><p class="q">CSS لغة…</p><ul class="opts"><li>بناء الهيكل</li><li>قواعد بيانات</li><li>لا شيء</li><li>تنسيق شكل العناصر</li></ul><details><summary>الإجابة والشرح</summary><p>تنسيق شكل العناصر</p><p class="expl">تعريف.</p></details></li><li><p class="q">الوسم h1 يُستخدم لـ…</p><ul class="opts"><li>عنوان رئيسي</li><li>جدول</li><li>لا شيء</li><li>فقرة</li></ul><details><summary>الإجابة والشرح</summary><p>عنوان رئيسي</p><p class="expl">وظيفة.</p></details></li><li><p class="q">الوسم p يُستخدم لـ…</p><ul class="opts"><li>صورة</li><li>فقرة نصية</li><li>لا شيء</li><li>رابط</li></ul><details><summary>الإجابة والشرح</summary><p>فقرة نصية</p><p class="expl">وظيفة.</p></details></li><li><p class="q">الوسم a يُستخدم لـ…</p><ul class="opts"><li>جدول</li><li>صورة</li><li>رابط</li><li>لا شيء</li></ul><details><summary>الإجابة والشرح</summary><p>رابط</p><p class="expl">وظيفة.</p></details></li></ol></section>
 <p class="cta-wrap"><a class="cta" href="/kanz/#/l/m2-ict-6">حلّ الدرس كامل في التطبيق ←</a></p>

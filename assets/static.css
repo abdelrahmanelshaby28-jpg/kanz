@@ -95,3 +95,38 @@ footer{max-width:820px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font
 /* blocks judged Latin-script render left-to-right inside an RTL page */
 .blk-ltr{direction:ltr;text-align:left}
 .blk-rtl{direction:rtl;text-align:right}
+
+/* ---- cross-grade chain (subject page) ---- */
+.chain{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:12px 16px;margin:0 0 18px;
+}
+.chain h2{font-size:14px;font-weight:700;color:var(--muted);margin:0 0 8px;letter-spacing:.01em}
+.chain-list{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0 0 10px}
+.chain-list li{margin:0}
+.chain-list li a,.chain-list li span{
+  display:inline-block;border:1px solid var(--line);border-radius:999px;
+  padding:2px 11px;font-size:14px;line-height:1.9;text-decoration:none;color:var(--ink);background:var(--bg);
+}
+.chain-list li a{color:var(--primary-dark)}
+.chain-list li[aria-current] span{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.chain-adj{margin:0}
+.chain-adj p{font-size:14px;line-height:1.9;margin:0 0 4px;color:var(--ink)}
+.chain-adj p:last-child{margin-bottom:0}
+.chain-adj .lbl{color:var(--muted);margin-inline-end:4px}
+.chain-adj a{font-weight:700;text-decoration:none;color:var(--primary-dark)}
+.chain-adj .gap{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+
+/* ---- continuity line (lesson page) ---- */
+.cont{
+  background:#f3edff;border:1px solid #e3d9ff;border-radius:16px;
+  padding:10px 14px;margin:0 0 18px;
+}
+.cont h2{font-size:13px;font-weight:700;color:var(--primary-dark);margin:0 0 6px}
+.cont ul{list-style:none;padding:0;margin:0}
+.cont li{font-size:15px;line-height:1.9;margin:0 0 3px}
+.cont li:last-child{margin-bottom:0}
+.cont .lbl{color:var(--muted);margin-inline-end:4px}
+.cont .gr{color:var(--muted);font-size:13px}
+.cont a{text-decoration:none;font-weight:700;color:var(--primary-dark)}
+.cont .quo{color:var(--ink)}

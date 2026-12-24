@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-5/">
 <link rel="icon" href="/kanz/assets/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
-<link rel="stylesheet" href="/kanz/assets/static.css">
+<link rel="stylesheet" href="/kanz/assets/static.css?v=3">
 </head>
 <body>
 <header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m3-ict-5">التطبيق</a></header>
@@ -22,27 +22,28 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/m3/">الصف الثالث الإعدادي</a> › <a href="/kanz/g/m3/ict/">تكنولوجيا المعلومات</a></nav>
 <h1>معالجة أخطاء مدخلات المستخدم</h1>
 <p class="intro">المستخدم ممكن يكتب حروف مكان الرقم أو يسيب الخانة فاضية. لو البرنامج مش مستعد، هيقف بخطأ. تعالَ نتعلم <bdi class="nb">try</bdi> و<bdi class="nb">except</bdi> والتحقق من المدخلات.</p>
-<section class="sec"><h2>⌨️ input() ترجع نصًّا</h2><p>الدالة <code><bdi class="nb">input</bdi>()</code> تُرجع نصًّا دائمًا، حتى لو كتب المستخدم رقمًا.</p>
-      <pre><code><bdi class="nb">age</bdi> = <bdi class="nb">input</bdi>("اكتب عمرك: ")
-<bdi class="nb">print</bdi>(<bdi class="nb">type</bdi><bdi class="nb">(age)</bdi>)   # <bdi class="nb">str</bdi></code></pre>
+
+<section class="sec"><h2>⌨️ input() ترجع نصًّا</h2><p>الدالة <code><bdi class="nb">input()</bdi></code> تُرجع نصًّا دائمًا، حتى لو كتب المستخدم رقمًا.</p>
+      <pre><code><bdi class="nb">age = input("</bdi>اكتب عمرك<bdi>: ")
+print(type<bdi class="nb">(age)</bdi>)   # str</bdi></code></pre>
       <p>لذلك نحتاج تحويلًا إلى رقم.</p></section>
-<section class="sec"><h2>🔢 التحويل</h2><pre><code><bdi class="nb">age</bdi> = <bdi class="nb">int</bdi>(<bdi class="nb">input</bdi>("اكتب عمرك: "))
-<bdi class="nb">price</bdi> = <bdi class="nb">float</bdi>(<bdi class="nb">input</bdi>("اكتب السعر: "))</code></pre>
+<section class="sec"><h2>🔢 التحويل</h2><pre><code><bdi class="nb">age = int(input("</bdi>اكتب عمرك<bdi>: "))
+price = float(input("</bdi>اكتب السعر: "))</code></pre>
       <p>ولو كتب المستخدم نصًّا غير رقمي ⇒ <code><bdi class="nb">ValueError</bdi></code>.</p></section>
-<section class="sec"><h2>🛡️ try و except</h2><pre><code><bdi class="nb">try</bdi>:
-    <bdi class="nb">age</bdi> = <bdi class="nb">int</bdi>(<bdi class="nb">input</bdi>("اكتب عمرك: "))
-    <bdi class="nb">print</bdi>("عمرك", <bdi class="nb">age</bdi>)
-<bdi class="nb">except ValueError</bdi>:
-    <bdi class="nb">print</bdi>("خطأ: اكتب رقمًا صحيحًا")</code></pre>
+<section class="sec"><h2>🛡️ try و except</h2><pre><code><bdi>try:
+    age = int(input("</bdi>اكتب عمرك<bdi class="nb">: "))
+    print("</bdi>عمرك<bdi>", age)
+except ValueError:
+    print("</bdi>خطأ: اكتب رقمًا صحيحًا")</code></pre>
       <p><bdi class="nb">try</bdi> فيها الكود المعرّض للخطأ، و<bdi class="nb">except</bdi> تعالج الخطأ بلا توقف البرنامج.</p></section>
-<section class="sec"><h2>🔁 التحقق والتكرار</h2><pre><code><bdi class="nb">while True</bdi>:
-    <bdi class="nb">try</bdi>:
-        <bdi class="nb">age</bdi> = <bdi class="nb">int</bdi>(<bdi class="nb">input</bdi>("اكتب عمرك: "))
-        <bdi class="nb">if age</bdi> &gt; <bdi class="nb">0</bdi>:
-            <bdi class="nb">break</bdi>
-        <bdi class="nb">print</bdi>("العمر يجب أن يكون أكبر من صفر")
-    <bdi class="nb">except ValueError</bdi>:
-        <bdi class="nb">print</bdi>("اكتب رقمًا صحيحًا")</code></pre>
+<section class="sec"><h2>🔁 التحقق والتكرار</h2><pre><code><bdi>while True:
+    try:
+        age = int(input("</bdi>اكتب عمرك<bdi class="nb">: "))
+        if age</bdi> &gt; <bdi>0:
+            break
+        print("</bdi>العمر يجب أن يكون أكبر من صفر<bdi>")
+    except ValueError:
+        print("</bdi>اكتب رقمًا صحيحًا")</code></pre>
       <p>وهكذا نضمن مدخلًا صحيحًا قبل المتابعة.</p></section>
 <section class="sec"><h2>💡 أفضل الممارسات</h2><ul><li>رسالة واضحة عند الخطأ.</li>
       <li>التحقق من النطاق (لا عمر سالب).</li>

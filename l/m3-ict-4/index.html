@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/m3-ict-4/">
 <link rel="icon" href="/kanz/assets/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
-<link rel="stylesheet" href="/kanz/assets/static.css">
+<link rel="stylesheet" href="/kanz/assets/static.css?v=3">
 </head>
 <body>
 <header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/m3-ict-4">التطبيق</a></header>
@@ -22,29 +22,30 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/m3/">الصف الثالث الإعدادي</a> › <a href="/kanz/g/m3/ict/">تكنولوجيا المعلومات</a></nav>
 <h1>الدوال ذات المعاملات</h1>
 <p class="intro">لو كررت نفس الكود كل مرة، هتتعب وتغلط. الدالة بتخليك تكتب الحل مرة وتستخدمه كثير. تعالَ نتعلم تعريف الدالة والمعاملات والقيمة المرجعة.</p>
+
 <section class="sec"><h2>🧩 ما الدالة؟</h2><p>الدالة <bdi class="nb">(Function)</bdi>: مجموعة أوامر لها اسم، تُنفَّذ عند استدعائها.</p>
-      <pre><code><bdi class="nb">def greet</bdi>():
-    <bdi class="nb">print</bdi>("مرحبًا")</code></pre>
-      <p>الاستدعاء: <code><bdi class="nb">greet</bdi>()</code>.</p></section>
+      <pre><code><bdi class="nb">def greet():
+    print("</bdi>مرحبًا")</code></pre>
+      <p>الاستدعاء: <code><bdi class="nb">greet()</bdi></code>.</p></section>
 <section class="sec"><h2>🎛️ المعاملات (Parameters)</h2><p>المعاملات: قيم تُمرَّر للدالة لتغيير عملها.</p>
-      <pre><code><bdi class="nb">def greet</bdi><bdi class="nb">(name)</bdi>:
-    <bdi class="nb">print</bdi>("مرحبًا", <bdi class="nb">name</bdi>)
+      <pre><code><bdi class="nb">def greet<bdi class="nb">(name)</bdi>:
+    print("</bdi>مرحبًا<bdi class="nb">", name)
 
-<bdi class="nb">greet</bdi>("<bdi class="nb">Ahmed</bdi>")</code></pre>
-      <p><bdi class="nb">name</bdi> معامل، و"<bdi class="nb">Ahmed</bdi>" وسيط <bdi class="nb">(Argument)</bdi> عند الاستدعاء.</p></section>
-<section class="sec"><h2>↩️ القيمة المرجعة return</h2><pre><code><bdi class="nb">def add</bdi><bdi class="nb">(a, b)</bdi>:
-    <bdi class="nb">return a</bdi> + <bdi class="nb">b</bdi>
+greet("Ahmed")</bdi></code></pre>
+      <p><bdi class="nb">name</bdi> معامل، و<bdi class="nb">"Ahmed"</bdi> وسيط <bdi class="nb">(Argument)</bdi> عند الاستدعاء.</p></section>
+<section class="sec"><h2>↩️ القيمة المرجعة return</h2><pre><code><bdi>def add<bdi class="nb">(a, b)</bdi>:
+    return a + b
 
-<bdi class="nb">result</bdi> = <bdi class="nb">add</bdi>(<bdi class="nb">3</bdi>, <bdi class="nb">5</bdi>)
-<bdi class="nb">print</bdi><bdi class="nb">(result)</bdi>   # <bdi class="nb">8</bdi></code></pre>
+result = add(3, 5)
+print<bdi class="nb">(result)</bdi>   # 8</bdi></code></pre>
       <p><bdi class="nb">return</bdi> تُرجع قيمة تُستخدم لاحقًا، أما <bdi class="nb">print</bdi> فتُظهرها فقط.</p></section>
-<section class="sec"><h2>🧮 مثال: متوسط الدرجات</h2><pre><code><bdi class="nb">def average</bdi><bdi class="nb">(marks)</bdi>:
-    <bdi class="nb">total</bdi> = <bdi class="nb">0</bdi>
-    <bdi class="nb">for m in marks</bdi>:
-        <bdi class="nb">total</bdi> = <bdi class="nb">total</bdi> + <bdi class="nb">m</bdi>
-    <bdi class="nb">return total</bdi> / <bdi class="nb">len</bdi><bdi class="nb">(marks)</bdi>
+<section class="sec"><h2>🧮 مثال: متوسط الدرجات</h2><pre><code><bdi>def average<bdi class="nb">(marks)</bdi>:
+    total = 0
+    for m in marks:
+        total = total + m
+    return total / len<bdi class="nb">(marks)</bdi>
 
-<bdi class="nb">print</bdi>(<bdi class="nb">average</bdi>([<bdi class="nb">80</bdi>, <bdi class="nb">90</bdi>, <bdi class="nb">100</bdi>]))  # <bdi class="nb">90.0</bdi></code></pre>
+print(average([80, 90, 100]))  # 90.0</bdi></code></pre>
       <p>الدالة تعمل مع أي قائمة درجات ⇒ عمومية.</p></section>
 <section class="sec"><h2>⚠️ أخطاء شائعة</h2><ul><li>نسيان <bdi class="nb">return</bdi> فتكون النتيجة <code><bdi class="nb">None</bdi></code>.</li>
       <li>عدد وسائط مختلف عن عدد المعاملات ⇒ <code><bdi class="nb">TypeError</bdi></code>.</li>
