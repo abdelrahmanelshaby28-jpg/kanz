@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261222js";
+window.BUILD = "20261222jt";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1752,13 +1752,38 @@ LESSONS["p5/math"] = [
     { id: "p5-ar-3-6", unit: "الوحدة 3: جمال الاختلاف", title: "النحو: إعراب ظرفي الزمان والمكان", file: "p5-ar-u3.js" },
     { id: "p5-ar-3-7", unit: "الوحدة 3: جمال الاختلاف", title: "النص الشعري: جمال التنوع", file: "p5-ar-u3.js" }
   ];
-  [["Food, Nature, and Culture", ["Life Along the Nile", "Food in the Hot Desert", "Story Time: The Giving Tree", "Let's Make a Recipe!", "Think and Create: A Flyer"]],
-   ["My Healthy Body", ["Sports for Better Health", "My Habits: Then and Now", "Heart and Blood", "Life Savers in Action", "Think and Create: A Poster"]],
-   ["When Nature Changes", ["Weather Wonders and Warnings!", "Extreme Weather in Ancient Egypt", "Story Time: The Two Frogs", "Writing: Once Upon My Imagination", "Think and Create: A Collage", "Review 1 — Units 1, 2 and 3"]],
-   ["My Community", ["Places in Our Community", "Egyptian Villages", "Multiply It with Words!", "Writing: The New Administrative Capital", "Think and Create: Research"]],
-   ["Our World, Our Resources", ["The Gifts of Nature", "Metals and Minerals in Our World", "Story Time: \"Just Watch!\"", "Writing: Who Am I?", "Think and Create: A Poster"]],
-   ["The Talking Earth", ["The Talking Earth: Story Vocabulary and Characters", "The Talking Earth: The Beginning", "The Talking Earth: The Middle", "The Talking Earth: The End and the Unit 6 Quick Review", "Review 2 — Units 4, 5 and 6", "Glossary of Words and Phrases"]]
-  ].forEach(([u, ls], k) => add("p5/english", "p5-en", `p5-en-u${k + 1}.js`, k + 1, `Unit ${k + 1}: ${u}`, ls));
+  LESSONS["p5/english"] = [
+    { id: "p5-en-1-1", unit: "Unit 1: Food, Nature, and Culture", title: "Lesson 1: Life Along the Nile", file: "p5-en-u1.js" },
+    { id: "p5-en-1-2", unit: "Unit 1: Food, Nature, and Culture", title: "Lesson 2: Food in the Hot Desert", file: "p5-en-u1.js" },
+    { id: "p5-en-1-3", unit: "Unit 1: Food, Nature, and Culture", title: "Lesson 3: Story Time: The Giving Tree", file: "p5-en-u1.js" },
+    { id: "p5-en-1-4", unit: "Unit 1: Food, Nature, and Culture", title: "Lesson 4: Writing: Let's Make a Recipe!", file: "p5-en-u1.js" },
+    { id: "p5-en-1-5", unit: "Unit 1: Food, Nature, and Culture", title: "Lesson 5: Think and Create: A Flyer", file: "p5-en-u1.js" },
+    { id: "p5-en-2-1", unit: "Unit 2: My Healthy Body", title: "Lesson 1: Sports for Better Health", file: "p5-en-u2.js" },
+    { id: "p5-en-2-2", unit: "Unit 2: My Healthy Body", title: "Lesson 2: My Habits: Then and Now", file: "p5-en-u2.js" },
+    { id: "p5-en-2-3", unit: "Unit 2: My Healthy Body", title: "Lesson 3: Heart and Blood", file: "p5-en-u2.js" },
+    { id: "p5-en-2-4", unit: "Unit 2: My Healthy Body", title: "Lesson 4: Writing: Life Savers in Action", file: "p5-en-u2.js" },
+    { id: "p5-en-2-5", unit: "Unit 2: My Healthy Body", title: "Lesson 5: Think and Create: A Poster", file: "p5-en-u2.js" },
+    { id: "p5-en-3-1", unit: "Unit 3: When Nature Changes", title: "Lesson 1: Weather Wonders and Warnings!", file: "p5-en-u3.js" },
+    { id: "p5-en-3-2", unit: "Unit 3: When Nature Changes", title: "Lesson 2: Extreme Weather in Ancient Egypt", file: "p5-en-u3.js" },
+    { id: "p5-en-3-3", unit: "Unit 3: When Nature Changes", title: "Lesson 3: The Two Frogs", file: "p5-en-u3.js" },
+    { id: "p5-en-3-4", unit: "Unit 3: When Nature Changes", title: "Lesson 4: Writing: Once Upon My Imagination", file: "p5-en-u3.js" },
+    { id: "p5-en-3-5", unit: "Unit 3: When Nature Changes", title: "Lesson 5: Think and Create: A Collage", file: "p5-en-u3.js" },
+    { id: "p5-en-4-1", unit: "Unit 4: My Community", title: "Lesson 1: Places in Our Community", file: "p5-en-u4.js" },
+    { id: "p5-en-4-2", unit: "Unit 4: My Community", title: "Lesson 2: Egyptian Villages", file: "p5-en-u4.js" },
+    { id: "p5-en-4-3", unit: "Unit 4: My Community", title: "Lesson 3: Multiply It with Words!", file: "p5-en-u4.js" },
+    { id: "p5-en-4-4", unit: "Unit 4: My Community", title: "Lesson 4: Writing: The New Administrative Capital", file: "p5-en-u4.js" },
+    { id: "p5-en-4-5", unit: "Unit 4: My Community", title: "Lesson 5: Think and Create: Research", file: "p5-en-u4.js" },
+    { id: "p5-en-5-1", unit: "Unit 5: Our World, Our Resources", title: "Lesson 1: The Gifts of Nature", file: "p5-en-u5.js" },
+    { id: "p5-en-5-2", unit: "Unit 5: Our World, Our Resources", title: "Lesson 2: Metals and Minerals in Our World", file: "p5-en-u5.js" },
+    { id: "p5-en-5-3", unit: "Unit 5: Our World, Our Resources", title: "Lesson 3: Just Watch!", file: "p5-en-u5.js" },
+    { id: "p5-en-5-4", unit: "Unit 5: Our World, Our Resources", title: "Lesson 4: Writing: Who Am I?", file: "p5-en-u5.js" },
+    { id: "p5-en-5-5", unit: "Unit 5: Our World, Our Resources", title: "Lesson 5: Think and Create: A Poster", file: "p5-en-u5.js" },
+    { id: "p5-en-6-1", unit: "Unit 6: The Talking Earth", title: "Lesson 1: The Talking Earth: Story Vocabulary and Characters", file: "p5-en-u6.js" },
+    { id: "p5-en-6-2", unit: "Unit 6: The Talking Earth", title: "Lesson 2: The Talking Earth: The Beginning", file: "p5-en-u6.js" },
+    { id: "p5-en-6-3", unit: "Unit 6: The Talking Earth", title: "Lesson 3: The Talking Earth: The Middle", file: "p5-en-u6.js" },
+    { id: "p5-en-6-4", unit: "Unit 6: The Talking Earth", title: "Lesson 4: The Talking Earth: The End", file: "p5-en-u6.js" },
+    { id: "p5-en-6-5", unit: "Unit 6: The Talking Earth", title: "Lesson 5: The Talking Earth: Events and Summary", file: "p5-en-u6.js" }
+  ];
   [["أرض مصر", ["موقع مصر الفلكي", "مناخ مصر", "البيئات الطبيعية والأنشطة الاقتصادية"]],
    ["الحضارة المصرية القديمة", ["مصر قبل عصر الأسرات", "الدولة القديمة", "الدولة الوسطى", "الدولة الحديثة", "مصر في عصر البطالمة والرومان"]],
    ["كنوز مصر", ["الثروة المعدنية ومصادر الطاقة", "الطاقة الجديدة والمتجددة", "المشروعات القومية"]]
