@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, pp. 192–195: A Journey to a Black Hole",
    "html": "<p>From the book, pages 38–41:</p><p>When people think of black holes, they often imagine dark monsters in space swallowing everything around them.</p><p>A black hole is not just an invisible place in space where gravity is so strong that not even light can escape, but it is also a mystery, a silent guardian of secrets that the universe keeps from us.</p><p>This is what happens at the edge of a black hole, a boundary called the “event horizon.”</p><p>They remind us how small we are in the face of the universe, and how much there is left to discover.</p><p>Writers and moviemakers often use black holes as symbols of the unknown.</p><p>Maybe one day, far in the future, black holes could even become a gateway to other dimensions, like doors leading to new adventures.</p><p>For now, they remain far away, hidden among the stars, silently shaping galaxies without us even noticing.</p><p>Curiosity is the key to understanding them.</p><p>Why does the writer describe black holes as “doors to the unknown”?</p><p>Activity “Myth or Fact?”: Student A: I heard black holes swallow everything in space. Is that true?</p><p class=\"pg\">📄 صفحة ٣٨</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Synonyms, antonyms and word families behind the questions",
+   "html": "\n      <ul>\n        <li>Synonym of <b>chance</b>: opportunity. Antonym: certainty.</li>\n        <li>Synonym of <b>fear</b>: dread. Antonym: courage.</li>\n        <li>Synonym of <b>beginning</b>: start. Antonym: end.</li>\n        <li>The noun from <b>curious</b> is curiosity.</li>\n        <li>The noun from <b>mysterious</b> is mystery.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٣٨</p>"
   }
  ],
  "terms": [

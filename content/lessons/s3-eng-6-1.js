@@ -22,6 +22,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 83: An Embarrassing Moment",
    "html": "<p>From the book, page 83:</p><p>Last Saturday, I experienced the most mortifying situation of my life while hanging out with my friends.</p><p>We had decided to hit the town and celebrate Rawan’s promotion at a cool downtown restaurant.</p><p>We were having a wonderful time, laughing and catching up on old times.</p><p>I was feeling confident and sociable, completely unaware of the disaster that was about to happen.</p><p>Owing to my clumsiness, I knocked over not just my drink, but also Sarah’s juice, which splashed all over her brand-new white dress.</p><p>Sarah was upset, and she went to clean her dress. When she came back, she found me pale as a ghost.</p><p>I realized how important it is to have true friends who stand by your side in thin and thick.</p><p>Idioms: stand by your side = support someone; in thin and thick = in good times and bad; pale as a ghost = extremely pale due to shock.</p><p>Collocations: catch up on old times; brand-new dress; make a mistake; feel embarrassed about something.</p><p class=\"pg\">📄 صفحة ٨٥</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Sentences and word families behind the questions",
+   "html": "\n      <ul>\n        <li>We <b>finished</b> <b>our</b> <b>exams</b>, so <b>let</b>'s celebrate <b>tonight</b>!</li>\n        <li>A <b>real</b> <b>friend</b> <b>will</b> stand by you when you are in <b>trouble</b>.</li>\n        <li><b>annoyed</b> = slightly angry.</li>\n        <li>The adjective from <b>embarrass</b> is embarrassed.</li>\n        <li>The noun from <b>clumsy</b> is clumsiness.</li>\n        <li>The adverb from <b>absolute</b> is absolutely.</li>\n        <li>The verb from <b>apology</b> is apologise.</li>\n        <li>The noun from <b>forgive</b> is forgiveness.</li>\n        <li>When the <b>waiter</b> <b>brought</b> <b>our</b> <b>food</b>, I <b>reached</b> for the <b>salt</b>. → past simple for a finished action.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٨٥</p>"
   }
  ],
  "terms": [

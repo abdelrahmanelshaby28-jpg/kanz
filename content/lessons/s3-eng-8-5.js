@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 35: A Descriptive Essay",
    "html": "<p>From the book, page 35:</p><p>A descriptive essay uses vivid language to describe a person, place, object, or experience; the goal is to make the reader feel like they are right there, using the five senses: sight, sound, smell, taste, and touch.</p><p>From the essay “A Beach at Sunset”: I stand on the soft sand and feel the cool evening wind on my face.</p><p>The sea shines with light, like glass reflecting fire.</p><p>The air smells of salt and also of food from a small café nearby.</p><p>Small children play near the water, laughing as their footprints disappear under the waves.</p><p>Structure: Introduction – introduce the topic; then describe using strong adjectives, similes and metaphors.</p><p>A simile compares using like or as; a metaphor says something is something else.</p><p class=\"pg\">📄 صفحة ٣٦</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Words and word families behind the questions",
+   "html": "\n      <ul>\n        <li>More precise than <b>nice</b>: charming, delightful.</li>\n        <li>More precise than <b>bad</b>: dreadful, awful.</li>\n        <li>More expressive than <b>loudly</b>: deafeningly.</li>\n        <li><b>peaceful</b> = calm and quiet.</li>\n        <li><b>gentle</b> = soft and kind, not rough.</li>\n        <li><b>twinkle</b> = to shine with a light that flickers.</li>\n        <li>The adverb from <b>gentle</b> is gently.</li>\n        <li>The noun from <b>peaceful</b> is peacefulness.</li>\n        <li>The adjective from <b>impress</b> is impressive.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٣٦</p>"
   }
  ],
  "terms": [

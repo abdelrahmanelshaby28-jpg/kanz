@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 78: My First Poem",
    "html": "<p>From the book, page 78:</p><p>A poem is a type of writing that expresses feelings and ideas through images and rhythm.</p><p>How to write a simple poem: 1. Choose a topic (nature, friendship, dreams, school, family). 2. Think of feelings and images. 3. Use adjectives and comparisons (bright, quiet, as tall as a tree). 4. Keep lines short. 5. Rhyme (cat/hat, sing/wing) — but rhyme is not always necessary.</p><p>Wordsworth: “I wandered lonely as a cloud / That floats on high o’er vales and hills.”</p><p>Example lines: “Golden flowers, / Dancing by the lake, / Whispering trees, / Clouds above the hills.”</p><p>Wordsworth used rhyme: cloud / crowd, hills / daffodils, trees / breeze.</p><p class=\"pg\">📄 صفحة ٧٩</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Topic words and rhymes behind the questions",
+   "html": "\n      <ul>\n        <li>A first <b>day</b> at a <b>new</b> school: nervous, excited, shy.</li>\n        <li>The <b>sun</b>: adjectives bright, golden, blazing; verbs shine, rise, burn; nouns light, heat, ray.</li>\n        <li>The <b>sea</b>: noun wave, tide, shore.</li>\n        <li>Like a bird in the <b>sky</b>.</li>\n        <li>You always smile at me.</li>\n        <li>Words rhyming with <b>sky</b>: high, fly, cry, try.</li>\n        <li><b>silent</b> pairs with night; <b>dark</b> pairs with forest.</li>\n        <li>Adjectives for <b>river</b>: calm, wide, flowing.</li>\n        <li>Adjectives for <b>sky</b>: clear, blue, vast.</li>\n        <li>Adjectives for <b>star</b>: bright, distant, shining.</li>\n        <li>Adjectives for <b>night</b>: quiet, moonlit, still.</li>\n        <li>Words rhyming with <b>hill</b>: still, fill, will.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٧٩</p>"
   }
  ],
  "terms": [

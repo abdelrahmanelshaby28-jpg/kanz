@@ -17,6 +17,11 @@ registerLesson({
    "icon": "📘",
    "h": "From the book, page 21: A New Experience",
    "html": "<p>From the book, page 21:</p><p>Last winter, I traveled abroad for the first time. I had always dreamed of visiting Japan, and finally, the moment came.</p><p>By the time I boarded the plane, I had already packed everything I needed—my clothes, travel guide, and camera.</p><p>The staff had been helping travelers from all over the world find their luggage and navigate the terminal.</p><p>It felt exciting but also a little overwhelming.</p><p>I had been practicing basic Japanese phrases for months, and now I could finally use them.</p><p>I had read about this before, but experiencing it in person was completely different.</p><p>Traveling to Japan wasn’t just a trip—it had been a new experience that changed the way I saw the world.</p><p class=\"pg\">📄 صفحة ٢١</p>"
+  },
+  {
+   "icon": "📝",
+   "h": "Sentences and word families behind the questions",
+   "html": "\n      <ul>\n        <li>I had <b>never</b> <b>seen</b> such a <b>busy</b> <b>airport</b> before. → past perfect with 'never'.</li>\n        <li>I had been <b>practising</b> Japanese phrases for months. → past perfect continuous for a continuing action.</li>\n        <li>I had <b>never</b> <b>tasted</b> real Japanese ramen before.</li>\n        <li><b>facilitate</b> = to make something easier.</li>\n        <li>Even in the rush, no <b>one</b> <b>pushed</b> or <b>shouted</b> → it suggests calm, polite behaviour.</li>\n        <li>What <b>city</b> <b>would</b> you <b>like</b> to <b>visit</b> <b>one</b> <b>day</b>?</li>\n        <li>The noun from <b>organize</b> is organization.</li>\n        <li>The noun from <b>prepare</b> is preparation.</li>\n        <li>The noun from <b>excite</b> is excitement.</li>\n      </ul>\n      <p class=\"pg\">📄 صفحة ٢١</p>"
   }
  ],
  "terms": [
