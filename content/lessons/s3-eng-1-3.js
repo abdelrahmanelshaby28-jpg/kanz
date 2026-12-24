@@ -1,156 +1,1073 @@
 registerLesson({
-  id: "s3-eng-1-3",
-  title: "English – Unit 1, Lesson 3: Tired Hands, Caring Hearts (Present Perfect)",
-  intro: "Unit 1 — Lesson 3 (pp.18–19). قواعد الوحدة: <b>Present Perfect Simple</b> (have/has + p.p.) بصيغتيه الفاعلة والمبنية للمجهول (have/has been + p.p.)، و<b>Present Perfect Continuous</b> (have/has been + V-ing)، مع تصحيح الأخطاء والتحويل للمجهول والملء والاختيار من متعدد.",
-  sections: [
-    { icon: "✅", h: "Present Perfect Simple", html: `
-      <p><b>Form (active):</b> have/has + <b>past participle</b> — <i>Many doctors <b>have worked</b> long hours over the years.</i></p>
-      <p><b>Focuses on:</b> completed actions with a present result (<i>She has visited Paris three times.</i>) — life experiences — how many times / how much — actions that started in the past and continue or are still related to the present.</p>
-      <p><b>Passive:</b> object + have/has + <b>been</b> + p.p. — <i>They haven't finished their project yet. → Their project <b>hasn't been finished</b> yet.</i></p>
-      <p>ملاحظات: بعد <i>since / for / just / already / yet / never / ever</i> نستخدم المضارع التام البسيط؛ ولا نستخدم معه زمنًا ماضيًا محددًا.</p>
-      <p class="pg">📄 صفحة ١٨</p>
-    ` },
-    { icon: "🔁", h: "Present Perfect Continuous", html: `
-      <p><b>Form:</b> have/has + <b>been</b> + present participle (V-ing).</p>
-      <p><b>Focuses on:</b> actions that started in the past and are still continuing (<i>Some nurses <b>have been supporting</b> the same patients for weeks.</i>) — actions recently finished with a visible result in the present (<i>I'm tired because I <b>have been studying</b> all night.</i>) — emphasis on duration — temporary habits or situations.</p>
-      <p><b>الفرق:</b> «have studied all night» تصف نتيجة مكتملة، لكن «I'm really tired because I <b>have been studying</b> all night» هي الصحيح لأن التركيز على المدة والاستمرار.</p>
-      <p class="pg">📄 صفحة ١٩</p>
-    ` },
-    { icon: "✏️", h: "Common mistakes", html: `
-      <p>1. <i>She has <b>know</b> him for 10 years.</i> → has <b>known</b>. 2. <i>How many times have you <b>been seeing</b> that movie?</i> → have you <b>seen</b>. 3. <i>School <b>have be</b> improved with technology.</i> → Schools <b>have been</b> improved. 4. <i>He's out of breath because he has <b>run</b>.</i> → has <b>been running</b>.</p>
-      <p><b>Passive rewrites:</b> <i>Someone has stolen my bicycle.</i> → <i>My bicycle <b>has been stolen</b>.</i> — <i>They have built a new hospital recently.</i> → <i>A new hospital <b>has been built</b> recently.</i> — <i>The students haven't written their essays yet.</i> → <i>The essays <b>haven't been written</b> yet.</i></p>
-    ` }
-  ],
-  terms: [
-    { t: "past participle", d: "التصريف الثالث للفعل." },
-    { t: "present participle", d: "اسم الفاعل (V-ing)." },
-    { t: "since / for", d: "منذ (نقطة زمنية) / لمدة." },
-    { t: "yet / already / just", d: "بعد/بالفعل/للتو." },
-    { t: "life experience", d: "خبرة حياتية." },
-    { t: "duration", d: "المدة الزمنية." },
-    { t: "temporary habit", d: "عادة مؤقتة." },
-    { t: "passive voice", d: "المبني للمجهول." }
-  ],
-  levels: [
-    { name: "Form and use", questions: [
-      { q: "Present Perfect Simple: have/has + ...", o: ["past participle", "present participle", "infinitive", "base form"], e: "التصريف الثالث." },
-      { q: "Present Perfect Continuous: have/has + been + ...", o: ["present participle (V-ing)", "past participle", "infinitive", "past simple"], e: "V-ing." },
-      { q: "Which sentence uses the Present Perfect Simple?", o: ["She has visited Paris three times.", "She visited Paris in 2019.", "She is visiting Paris.", "She will visit Paris."], e: "has visited." },
-      { q: "Which sentence emphasises the duration of an action?", o: ["I have been studying all night.", "I have studied all night.", "I studied all night.", "I study all night."], e: "الاستمرار والمدة." },
-      { q: "We use the Present Perfect for an action that ...", o: ["started in the past and is still related to the present", "finished at a stated past time", "will happen tomorrow", "happens every day"], e: "مرتبط بالحاضر." },
-      { q: "Which time expression fits the Present Perfect?", o: ["since 2020", "yesterday", "last week", "in 1999"], e: "since." },
-      { q: "Which time expression does NOT fit the Present Perfect?", o: ["yesterday", "just", "already", "never"], e: "yesterday = زمن ماضٍ محدد." },
-      { q: "Present Perfect passive: object + have/has + ...", o: ["been + past participle", "being + past participle", "be + past participle", "been + V-ing"], e: "been + p.p." },
-      { q: "«How many times ...» asks about ...", o: ["experiences and repetition", "future plans", "daily habits", "past habits only"], e: "عدد المرات." },
-      { q: "The Present Perfect Continuous is used for ...", o: ["temporary habits or situations", "permanent truths", "completed past actions at a known time", "orders"], e: "عادة مؤقتة." }
-    ] },
-    { name: "Choose the correct answer (1)", questions: [
-      { q: "Many doctors ...... long hours to care for patients over the years.", o: ["have worked", "has worked", "are working", "will work"], e: "have worked." },
-      { q: "Some nurses ...... the same patients for weeks.", o: ["have been supporting", "support", "supported", "will support"], e: "الاستمرار للمدة." },
-      { q: "Hospitals ...... their emergency systems recently.", o: ["have improved", "are improving", "improve", "will improve"], e: "recently + PP." },
-      { q: "Patients have ...... better care and faster treatment.", o: ["received", "are receiving", "will receive", "have received"], e: "have received." },
-      { q: "The doctors ...... many patients today.", o: ["have treated", "treated", "are treating", "will treat"], e: "today + PP." },
-      { q: "I have never ...... a surgery before.", o: ["seen", "saw", "seeing", "see"], e: "have seen." },
-      { q: "The patient has just ...... to the recovery room.", o: ["gone", "going", "goes", "went"], e: "has gone." },
-      { q: "Nurses ...... in the emergency room since early morning.", o: ["have been working", "had worked", "has worked", "is working"], e: "since + PP continuous." },
-      { q: "He ...... medical English for three months.", o: ["has been studying", "had studied", "studies", "has been studied"], e: "for + PP continuous." },
-      { q: "«She has ...... him for 10 years.»", o: ["known", "know", "knew", "knowing"], e: "has known." }
-    ] },
-    { name: "Find and correct the mistake", questions: [
-      { q: "«I'm really tired because I have studied all night for my exam.» The correct form is ...", o: ["have been studying", "has been studying", "studied", "am studying"], e: "المدة والاستمرار." },
-      { q: "«She has know him for 10 years.» The correct form is ...", o: ["has known", "have known", "has knew", "knows"], e: "التصريف الثالث." },
-      { q: "«How many times have you been seeing that movie?» The correct form is ...", o: ["have you seen", "have you been seeing", "did you saw", "do you see"], e: "عدد المرات → PP بسيط." },
-      { q: "«School have be improved with technology.» The correct form is ...", o: ["Schools have been improved", "School have been improve", "School has be improved", "Schools has been improved"], e: "جمع + been." },
-      { q: "«He's out of breath because he has run.» The correct form is ...", o: ["has been running", "have run", "has ran", "ran"], e: "نتيجة ظاهرة الآن." },
-      { q: "Which sentence with «since» is correct?", o: ["They have lived here since 2015.", "They have lived here in 2015.", "They lived here since 2015.", "They have live here since 2015."], e: "since + PP." },
-      { q: "Which sentence with «already» is correct?", o: ["I have already finished my shift.", "I have already finish my shift.", "I already finished my shift yesterday.", "I have finished my shift yesterday."], e: "already + PP." },
-      { q: "Which sentence with «yet» is correct?", o: ["She hasn't answered the phone yet.", "She hasn't answer the phone yet.", "She didn't answered the phone yet.", "She hasn't answered the phone yesterday."], e: "yet + PP." },
-      { q: "Which sentence with «for two hours» is correct?", o: ["It has been raining for two hours.", "It has raining for two hours.", "It have been raining for two hours.", "It has been rain for two hours."], e: "has been + V-ing." },
-      { q: "Which sentence is correct?", o: ["The charts have been checked by the nurse.", "The charts has been checked by the nurse.", "The charts have being checked.", "The charts have be checked."], e: "passive صحيح." }
-    ] },
-    { name: "Rewrite in the passive", questions: [
-      { q: "«Someone has stolen my bicycle.» →", o: ["My bicycle has been stolen.", "My bicycle has stolen.", "My bicycle have been stolen.", "My bicycle is been stolen."], e: "has been stolen." },
-      { q: "«They have built a new hospital recently.» →", o: ["A new hospital has been built recently.", "A new hospital have been built recently.", "A new hospital has built recently.", "A new hospital is been built recently."], e: "has been built." },
-      { q: "«The students haven't written their essays yet.» →", o: ["The essays haven't been written yet.", "The essays hasn't been written yet.", "The essays haven't wrote yet.", "The essays haven't being written yet."], e: "haven't been written." },
-      { q: "«People have consumed too much sugar.» →", o: ["Too much sugar has been consumed.", "Too much sugar have been consumed.", "Too much sugar has consumed.", "Too much sugar is been consumed."], e: "has been consumed." },
-      { q: "«The nurse has given the patient his medicine.» →", o: ["The patient has been given his medicine.", "The patient have been given his medicine.", "The patient has gave his medicine.", "The patient has being given his medicine."], e: "has been given." },
-      { q: "«They have improved the emergency system.» →", o: ["The emergency system has been improved.", "The emergency system have been improved.", "The emergency system has improved.", "The emergency system has being improved."], e: "has been improved." },
-      { q: "«Someone has cleaned the ward.» →", o: ["The ward has been cleaned.", "The ward have been cleaned.", "The ward has cleaned.", "The ward has being cleaned."], e: "has been cleaned." },
-      { q: "«Nobody has answered my question yet.» →", o: ["My question hasn't been answered yet.", "My question haven't been answered yet.", "My question hasn't answered yet.", "My question has been not answered."], e: "نفي في المبني للمجهول." },
-      { q: "«They have cancelled the operation.» →", o: ["The operation has been cancelled.", "The operation have been cancelled.", "The operation has cancelled.", "The operation has being cancelled."], e: "has been cancelled." },
-      { q: "In the passive Present Perfect, «has/have» agrees with ...", o: ["the new subject (the object of the active sentence)", "the old subject", "the agent", "the verb"], e: "مع الفاعل الجديد." }
-    ] },
-    { name: "Complete the sentences", questions: [
-      { q: "How long ...... (you / learn) English?", o: ["have you been learning", "have you learned", "did you learn", "are you learning"], e: "المدة المستمرة." },
-      { q: "I ...... (never / see) such a beautiful sunset.", o: ["have never seen", "never saw", "has never seen", "have never saw"], e: "have never seen." },
-      { q: "My hands are dirty because I ...... (work) in the garden.", o: ["have been working", "have worked already", "worked", "am working"], e: "نتيجة ظاهرة." },
-      { q: "Hospitals ...... (introduce) new technology.", o: ["have introduced", "have been introducing only", "introduced yesterday", "are introduce"], e: "have introduced." },
-      { q: "Staff ...... (learn) new skills and attending training sessions.", o: ["have been learning", "has been learning", "have learn", "are learning yesterday"], e: "have been learning." },
-      { q: "She ...... (work) here since 2018.", o: ["has worked", "have worked", "works", "worked"], e: "since + PP." },
-      { q: "They ...... (already / finish) the report.", o: ["have already finished", "have already finish", "already finished yesterday", "has already finished"], e: "already + p.p." },
-      { q: "The patient ...... (not / take) his medicine yet.", o: ["hasn't taken", "haven't taken", "hasn't took", "didn't taken"], e: "hasn't taken." },
-      { q: "The nurses ...... (be) on their feet all morning.", o: ["have been", "has been", "are", "were"], e: "have been." },
-      { q: "It ...... (rain) since eight o'clock.", o: ["has been raining", "has rained only", "is raining since", "rains"], e: "since + PP continuous." }
-    ] },
-    { name: "Present Perfect Simple or Continuous?", questions: [
-      { q: "I'm tired because I ...... all night.", o: ["have been studying", "have studied once", "study", "studied"], e: "المدة/الاستمرار." },
-      { q: "She ...... three cups of coffee today.", o: ["has drunk", "has been drinking", "drank yesterday", "drinks"], e: "كمية مكتملة." },
-      { q: "He ...... for the bus for twenty minutes.", o: ["has been waiting", "has waited three times", "waits", "is waiting since"], e: "مدة مستمرة." },
-      { q: "How many patients ...... today?", o: ["have you examined", "have you been examining", "did you examined", "do you examine"], e: "عدد → بسيط." },
-      { q: "My eyes are red because I ...... at the screen all day.", o: ["have been looking", "have looked once", "look", "looked"], e: "نتيجة ظاهرة." },
-      { q: "I ...... this film twice.", o: ["have seen", "have been seeing", "saw yesterday", "see"], e: "عدد المرات." },
-      { q: "The team ...... hard since morning.", o: ["has been working", "has worked once", "works", "worked"], e: "since + continuous." },
-      { q: "«Has he ever ...... a night shift?»", o: ["worked", "been working", "work", "works"], e: "ever → بسيط." },
-      { q: "The doctor ...... on the phone for an hour.", o: ["has been talking", "has talked once", "talks", "talked"], e: "مدة مستمرة." },
-      { q: "Which sentence sounds wrong?", o: ["She has been knowing him for years.", "She has known him for years.", "They have been waiting since noon.", "I have just finished."], e: "know لا تُستخدم مستمرة." }
-    ] },
-    { name: "Listening comprehension (T/F from the audio)", questions: [
-      { q: "The audio says doctors have worked long hours to care for patients.", t: true, e: "مذكور في الدرس." },
-      { q: "The audio says hospitals have become less busy in recent years.", t: false, e: "العكس: أكثر انشغالًا." },
-      { q: "The audio mentions nurses supporting the same patients for months.", t: true, e: "مذكور في الدرس." },
-      { q: "The audio says doctors and nurses do not suffer emotionally.", t: false, e: "هم يعانون عاطفيًا." },
-      { q: "The audio says doctors and nurses inspire young people to choose medicine.", t: true, e: "مذكور." },
-      { q: "«over the years» refers to a long period up to now.", t: true, e: "نعم." },
-      { q: "«less busy» means busier.", t: false, e: "العكس." },
-      { q: "«suffer emotionally» means feel psychological pain.", t: true, e: "نعم." },
-      { q: "The title «Tired Hands, Caring Hearts» suggests hard work and kindness.", t: true, e: "نعم." },
-      { q: "The lesson is about machines, not people.", t: false, e: "عن الرعاية الصحية." }
-    ] },
-    { name: "Grammar in context: hospital life", questions: [
-      { q: "«The ward ...... cleaned twice today.»", o: ["has been", "have been", "has", "is been"], e: "has been." },
-      { q: "«Two patients ...... admitted since midnight.»", o: ["have been", "has been", "have being", "are been"], e: "جمع → have been." },
-      { q: "«The surgeon ...... three operations so far.»", o: ["has performed", "have performed", "performed yesterday", "is performing"], e: "so far + PP." },
-      { q: "«We ...... for the results since Monday.»", o: ["have been waiting", "has been waiting", "wait", "waited"], e: "since + continuous." },
-      { q: "«Nobody ...... the doctor yet.»", o: ["has called", "have called", "called", "is calling"], e: "has called." },
-      { q: "«The equipment ...... yet.»", o: ["hasn't been checked", "haven't been checked", "hasn't checked", "hasn't being checked"], e: "passive نافي." },
-      { q: "«How long ...... in this hospital?»", o: ["have you been working", "has you been working", "do you work", "did you worked"], e: "have you been working." },
-      { q: "«She ...... nights for six months now.»", o: ["has been doing", "have been doing", "does", "did"], e: "has been doing." },
-      { q: "«This is the first time I ...... a night shift.»", o: ["have done", "have been doing", "do", "did"], e: "first time + PP." },
-      { q: "«The report ...... by the head nurse.»", o: ["has been signed", "have been signed", "has signed", "has being signed"], e: "has been signed." }
-    ] },
-    { name: "Error correction practice", questions: [
-      { q: "«She have worked here for years.» Correct it:", o: ["She has worked here for years.", "She have work here for years.", "She has work here for years.", "She has been work here for years."], e: "has worked." },
-      { q: "«They has been waiting since noon.» Correct it:", o: ["They have been waiting since noon.", "They has been wait since noon.", "They have waiting since noon.", "They have been waited since noon."], e: "have been waiting." },
-      { q: "«He has went to the ward.» Correct it:", o: ["He has gone to the ward.", "He have gone to the ward.", "He has go to the ward.", "He has been go to the ward."], e: "has gone." },
-      { q: "«I have saw the report.» Correct it:", o: ["I have seen the report.", "I have see the report.", "I has seen the report.", "I have been see the report."], e: "have seen." },
-      { q: "«The ward has been clean.» (passive, intended result) Correct it:", o: ["The ward has been cleaned.", "The ward have been cleaned.", "The ward has being cleaned.", "The ward has clean."], e: "has been cleaned." },
-      { q: "«We are waiting since two hours.» Correct it:", o: ["We have been waiting for two hours.", "We are waiting for two hours.", "We have waited since two hours.", "We wait since two hours."], e: "have been waiting for." },
-      { q: "«He has been knowing her for a year.» Correct it:", o: ["He has known her for a year.", "He has been know her for a year.", "He have known her for a year.", "He knows her since a year."], e: "know → بسيط." },
-      { q: "«Did you ever see this patient?» (with present relevance) Correct it:", o: ["Have you ever seen this patient?", "Did you ever seen this patient?", "Have you ever saw this patient?", "Do you ever see this patient?"], e: "have you ever seen." },
-      { q: "«The nurses has finished their shift.» Correct it:", o: ["The nurses have finished their shift.", "The nurses has finish their shift.", "The nurses have finishing their shift.", "The nurses have been finish their shift."], e: "have finished." },
-      { q: "«It has be raining all day.» Correct it:", o: ["It has been raining all day.", "It has be rain all day.", "It have been raining all day.", "It has been rain all day."], e: "has been raining." }
-    ] },
-    { name: "Revision", questions: [
-      { q: "Which auxiliary do we use with «he» in the Present Perfect?", o: ["has", "have", "is", "does"], e: "has." },
-      { q: "The past participle of «write» is ...", o: ["written", "wrote", "writed", "writing"], e: "written." },
-      { q: "The past participle of «see» is ...", o: ["seen", "saw", "seed", "seeing"], e: "seen." },
-      { q: "The present participle of «run» is ...", o: ["running", "runing", "runned", "runs"], e: "running." },
-      { q: "«for» is followed by ...", o: ["a period of time", "a point in time", "a date", "a year only"], e: "مدة." },
-      { q: "«since» is followed by ...", o: ["a point in time", "a period of time", "a number of times", "a verb"], e: "نقطة زمنية." },
-      { q: "Present Perfect passive with plural subject uses ...", o: ["have been + p.p.", "has been + p.p.", "have + p.p.", "is been + p.p."], e: "have been." },
-      { q: "Which sentence shows a life experience?", o: ["I have never tried Japanese food.", "I ate sushi yesterday.", "I am eating sushi.", "I will eat sushi."], e: "خبرة حياتية." },
-      { q: "Which sentence shows a visible present result?", o: ["Her eyes are red because she has been crying.", "She cried at 8 p.m.", "She cries every day.", "She will cry."], e: "نتيجة ظاهرة." },
-      { q: "Lesson 3 focuses on ...", o: ["the Present Perfect Simple and Continuous", "the past simple only", "the future", "reported speech"], e: "هدف الدرس." }
-    ] }
-  ]
+ "id": "s3-eng-1-3",
+ "title": "English – Unit 1, Lesson 3: Tired Hands, Caring Hearts (Present Perfect)",
+ "intro": "Unit 1 — Lesson 3 (pp.18–19). قواعد الوحدة: <b>Present Perfect Simple</b> (have/has + p.p.) بصيغتيه الفاعلة والمبنية للمجهول (have/has been + p.p.)، و<b>Present Perfect Continuous</b> (have/has been + V-ing)، مع تصحيح الأخطاء والتحويل للمجهول والملء والاختيار من متعدد.",
+ "sections": [
+  {
+   "icon": "✅",
+   "h": "Present Perfect Simple",
+   "html": "\n      <p><b>Form (active):</b> have/has + <b>past participle</b> — <i>Many doctors <b>have worked</b> long hours over the years.</i></p>\n      <p><b>Focuses on:</b> completed actions with a present result (<i>She has visited Paris three times.</i>) — life experiences — how many times / how much — actions that started in the past and continue or are still related to the present.</p>\n      <p><b>Passive:</b> object + have/has + <b>been</b> + p.p. — <i>They haven't finished their project yet. → Their project <b>hasn't been finished</b> yet.</i></p>\n      <p>ملاحظات: بعد <i>since / for / just / already / yet / never / ever</i> نستخدم المضارع التام البسيط؛ ولا نستخدم معه زمنًا ماضيًا محددًا.</p>\n      \n    "
+  },
+  {
+   "icon": "🔁",
+   "h": "Present Perfect Continuous",
+   "html": "\n      <p><b>Form:</b> have/has + <b>been</b> + present participle (V-ing).</p>\n      <p><b>Focuses on:</b> actions that started in the past and are still continuing (<i>Some nurses <b>have been supporting</b> the same patients for weeks.</i>) — actions recently finished with a visible result in the present (<i>I'm tired because I <b>have been studying</b> all night.</i>) — emphasis on duration — temporary habits or situations.</p>\n      <p><b>الفرق:</b> «have studied all night» تصف نتيجة مكتملة، لكن «I'm really tired because I <b>have been studying</b> all night» هي الصحيح لأن التركيز على المدة والاستمرار.</p>\n      \n    "
+  },
+  {
+   "icon": "✏️",
+   "h": "Common mistakes",
+   "html": "\n      <p>1. <i>She has <b>know</b> him for 10 years.</i> → has <b>known</b>. 2. <i>How many times have you <b>been seeing</b> that movie?</i> → have you <b>seen</b>. 3. <i>School <b>have be</b> improved with technology.</i> → Schools <b>have been</b> improved. 4. <i>He's out of breath because he has <b>run</b>.</i> → has <b>been running</b>.</p>\n      <p><b>Passive rewrites:</b> <i>Someone has stolen my bicycle.</i> → <i>My bicycle <b>has been stolen</b>.</i> — <i>They have built a new hospital recently.</i> → <i>A new hospital <b>has been built</b> recently.</i> — <i>The students haven't written their essays yet.</i> → <i>The essays <b>haven't been written</b> yet.</i></p>\n    "
+  },
+  {
+   "icon": "📘",
+   "h": "From the book, page 18: Present Perfect Simple",
+   "html": "<p>From the book, page 18:</p><p>Doctors have worked long hours to care for patients.</p><p>Hospitals have become less busy in recent years.</p><p>Nurses have been supporting the same patients for months.</p><p>Doctor and nurses suffer emotionally.</p><p>Many doctors have worked long hours to care for patients over the years.</p><p>Some nurses have been supporting the same patients for weeks.</p><p>Hospitals have improved their emergency systems recently.</p><p>Patients have received better care and faster treatment.</p><p>She has visited Paris three times.</p><p>They haven't finished their project yet.</p><p>Their project hasn't been finished yet.</p><p class=\"pg\">📄 صفحة ١٩</p>"
+  }
+ ],
+ "terms": [
+  {
+   "t": "past participle",
+   "d": "التصريف الثالث للفعل."
+  },
+  {
+   "t": "present participle",
+   "d": "اسم الفاعل (V-ing)."
+  },
+  {
+   "t": "since / for",
+   "d": "منذ (نقطة زمنية) / لمدة."
+  },
+  {
+   "t": "yet / already / just",
+   "d": "بعد/بالفعل/للتو."
+  },
+  {
+   "t": "life experience",
+   "d": "خبرة حياتية."
+  },
+  {
+   "t": "duration",
+   "d": "المدة الزمنية."
+  },
+  {
+   "t": "temporary habit",
+   "d": "عادة مؤقتة."
+  },
+  {
+   "t": "passive voice",
+   "d": "المبني للمجهول."
+  }
+ ],
+ "levels": [
+  {
+   "name": "Form and use",
+   "questions": [
+    {
+     "q": "Present Perfect Simple: have/has + ...",
+     "o": [
+      "past participle",
+      "present participle",
+      "infinitive",
+      "base form"
+     ],
+     "e": "التصريف الثالث."
+    },
+    {
+     "q": "Present Perfect Continuous: have/has + been + ...",
+     "o": [
+      "present participle (V-ing)",
+      "past participle",
+      "infinitive",
+      "past simple"
+     ],
+     "e": "V-ing."
+    },
+    {
+     "q": "Which sentence uses the Present Perfect Simple?",
+     "o": [
+      "She has visited Paris three times.",
+      "She visited Paris in 2019.",
+      "She is visiting Paris.",
+      "She will visit Paris."
+     ],
+     "e": "has visited."
+    },
+    {
+     "q": "Which sentence emphasises the duration of an action?",
+     "o": [
+      "I have been studying all night.",
+      "I have studied all night.",
+      "I studied all night.",
+      "I study all night."
+     ],
+     "e": "الاستمرار والمدة."
+    },
+    {
+     "q": "We use the Present Perfect for an action that ...",
+     "o": [
+      "started in the past and is still related to the present",
+      "finished at a stated past time",
+      "will happen tomorrow",
+      "happens every day"
+     ],
+     "e": "مرتبط بالحاضر."
+    },
+    {
+     "q": "Which time expression fits the Present Perfect?",
+     "o": [
+      "since 2020",
+      "yesterday",
+      "last week",
+      "in 1999"
+     ],
+     "e": "since."
+    },
+    {
+     "q": "Which time expression does NOT fit the Present Perfect?",
+     "o": [
+      "yesterday",
+      "just",
+      "already",
+      "never"
+     ],
+     "e": "yesterday = زمن ماضٍ محدد."
+    },
+    {
+     "q": "Present Perfect passive: object + have/has + ...",
+     "o": [
+      "been + past participle",
+      "being + past participle",
+      "be + past participle",
+      "been + V-ing"
+     ],
+     "e": "been + p.p."
+    },
+    {
+     "q": "«How many times ...» asks about ...",
+     "o": [
+      "experiences and repetition",
+      "future plans",
+      "daily habits",
+      "past habits only"
+     ],
+     "e": "عدد المرات."
+    },
+    {
+     "q": "The Present Perfect Continuous is used for ...",
+     "o": [
+      "temporary habits or situations",
+      "permanent truths",
+      "completed past actions at a known time",
+      "orders"
+     ],
+     "e": "عادة مؤقتة."
+    }
+   ]
+  },
+  {
+   "name": "Choose the correct answer (1)",
+   "questions": [
+    {
+     "q": "Many doctors ...... long hours to care for patients over the years.",
+     "o": [
+      "have worked",
+      "has worked",
+      "are working",
+      "will work"
+     ],
+     "e": "have worked."
+    },
+    {
+     "q": "Some nurses ...... the same patients for weeks.",
+     "o": [
+      "have been supporting",
+      "support",
+      "supported",
+      "will support"
+     ],
+     "e": "الاستمرار للمدة."
+    },
+    {
+     "q": "Hospitals ...... their emergency systems recently.",
+     "o": [
+      "have improved",
+      "are improving",
+      "improve",
+      "will improve"
+     ],
+     "e": "recently + PP."
+    },
+    {
+     "q": "Patients have ...... better care and faster treatment.",
+     "o": [
+      "received",
+      "are receiving",
+      "will receive",
+      "have received"
+     ],
+     "e": "have received."
+    },
+    {
+     "q": "The doctors ...... many patients today.",
+     "o": [
+      "have treated",
+      "treated",
+      "are treating",
+      "will treat"
+     ],
+     "e": "today + PP."
+    },
+    {
+     "q": "I have never ...... a surgery before.",
+     "o": [
+      "seen",
+      "saw",
+      "seeing",
+      "see"
+     ],
+     "e": "have seen."
+    },
+    {
+     "q": "The patient has just ...... to the recovery room.",
+     "o": [
+      "gone",
+      "going",
+      "goes",
+      "went"
+     ],
+     "e": "has gone."
+    },
+    {
+     "q": "Nurses ...... in the emergency room since early morning.",
+     "o": [
+      "have been working",
+      "had worked",
+      "has worked",
+      "is working"
+     ],
+     "e": "since + PP continuous."
+    },
+    {
+     "q": "He ...... medical English for three months.",
+     "o": [
+      "has been studying",
+      "had studied",
+      "studies",
+      "has been studied"
+     ],
+     "e": "for + PP continuous."
+    },
+    {
+     "q": "«She has ...... him for 10 years.»",
+     "o": [
+      "known",
+      "know",
+      "knew",
+      "knowing"
+     ],
+     "e": "has known."
+    }
+   ]
+  },
+  {
+   "name": "Find and correct the mistake",
+   "questions": [
+    {
+     "q": "«I'm really tired because I have studied all night for my exam.» The correct form is ...",
+     "o": [
+      "have been studying",
+      "has been studying",
+      "studied",
+      "am studying"
+     ],
+     "e": "المدة والاستمرار."
+    },
+    {
+     "q": "«She has know him for 10 years.» The correct form is ...",
+     "o": [
+      "has known",
+      "have known",
+      "has knew",
+      "knows"
+     ],
+     "e": "التصريف الثالث."
+    },
+    {
+     "q": "«How many times have you been seeing that movie?» The correct form is ...",
+     "o": [
+      "have you seen",
+      "have you been seeing",
+      "did you saw",
+      "do you see"
+     ],
+     "e": "عدد المرات → PP بسيط."
+    },
+    {
+     "q": "«School have be improved with technology.» The correct form is ...",
+     "o": [
+      "Schools have been improved",
+      "School have been improve",
+      "School has be improved",
+      "Schools has been improved"
+     ],
+     "e": "جمع + been."
+    },
+    {
+     "q": "«He's out of breath because he has run.» The correct form is ...",
+     "o": [
+      "has been running",
+      "have run",
+      "has ran",
+      "ran"
+     ],
+     "e": "نتيجة ظاهرة الآن."
+    },
+    {
+     "q": "Which sentence with «since» is correct?",
+     "o": [
+      "They have lived here since 2015.",
+      "They have lived here in 2015.",
+      "They lived here since 2015.",
+      "They have live here since 2015."
+     ],
+     "e": "since + PP."
+    },
+    {
+     "q": "Which sentence with «already» is correct?",
+     "o": [
+      "I have already finished my shift.",
+      "I have already finish my shift.",
+      "I already finished my shift yesterday.",
+      "I have finished my shift yesterday."
+     ],
+     "e": "already + PP."
+    },
+    {
+     "q": "Which sentence with «yet» is correct?",
+     "o": [
+      "She hasn't answered the phone yet.",
+      "She hasn't answer the phone yet.",
+      "She didn't answered the phone yet.",
+      "She hasn't answered the phone yesterday."
+     ],
+     "e": "yet + PP."
+    },
+    {
+     "q": "Which sentence with «for two hours» is correct?",
+     "o": [
+      "It has been raining for two hours.",
+      "It has raining for two hours.",
+      "It have been raining for two hours.",
+      "It has been rain for two hours."
+     ],
+     "e": "has been + V-ing."
+    },
+    {
+     "q": "In «Tired Hands, Caring Hearts (Present Perfect)»: which sentence is correct?",
+     "o": [
+      "The charts have been checked by the nurse.",
+      "The charts has been checked by the nurse.",
+      "The charts have being checked.",
+      "The charts have be checked."
+     ],
+     "e": "passive صحيح."
+    }
+   ]
+  },
+  {
+   "name": "Rewrite in the passive",
+   "questions": [
+    {
+     "q": "«Someone has stolen my bicycle.» →",
+     "o": [
+      "My bicycle has been stolen.",
+      "My bicycle has stolen.",
+      "My bicycle have been stolen.",
+      "My bicycle is been stolen."
+     ],
+     "e": "has been stolen."
+    },
+    {
+     "q": "«They have built a new hospital recently.» →",
+     "o": [
+      "A new hospital has been built recently.",
+      "A new hospital have been built recently.",
+      "A new hospital has built recently.",
+      "A new hospital is been built recently."
+     ],
+     "e": "has been built."
+    },
+    {
+     "q": "«The students haven't written their essays yet.» →",
+     "o": [
+      "The essays haven't been written yet.",
+      "The essays hasn't been written yet.",
+      "The essays haven't wrote yet.",
+      "The essays haven't being written yet."
+     ],
+     "e": "haven't been written."
+    },
+    {
+     "q": "«Many doctors have worked long hours to care for patients over the years.» — ما الزمن؟",
+     "o": [
+      "المضارع التام",
+      "الماضي البسيط",
+      "المضارع المستمر",
+      "المستقبل البسيط"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "«The nurse has given the patient his medicine.» →",
+     "o": [
+      "The patient has been given his medicine.",
+      "The patient have been given his medicine.",
+      "The patient has gave his medicine.",
+      "The patient has being given his medicine."
+     ],
+     "e": "has been given."
+    },
+    {
+     "q": "«Hospitals have improved their emergency systems recently.» — ما الزمن؟",
+     "o": [
+      "المضارع التام",
+      "الماضي البسيط",
+      "المضارع المستمر",
+      "المستقبل البسيط"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "«Their project hasn't been finished yet.» — ما نوع الجملة؟",
+     "o": [
+      "مبني للمجهول",
+      "مبني للمعلوم",
+      "جملة أمر",
+      "جملة شرطية"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "«They haven't finished their project yet.» — ما نوع الجملة؟",
+     "o": [
+      "مبني للمعلوم",
+      "مبني للمجهول",
+      "جملة أمر",
+      "جملة استفهامية"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "«She has visited Paris three times.» — ماذا يفيد المضارع التام هنا؟",
+     "o": [
+      "عدد المرات التي حدث فيها الفعل",
+      "حدثًا مستمرًا الآن",
+      "خطة للمستقبل",
+      "حدثًا انتهى في زمن محدد"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "In the passive Present Perfect, «has/have» agrees with ...",
+     "o": [
+      "the new subject (the object of the active sentence)",
+      "the old subject",
+      "the agent",
+      "the verb"
+     ],
+     "e": "مع الفاعل الجديد."
+    }
+   ]
+  },
+  {
+   "name": "Complete the sentences",
+   "questions": [
+    {
+     "q": "How long ...... (you / learn) English?",
+     "o": [
+      "have you been learning",
+      "have you learned",
+      "did you learn",
+      "are you learning"
+     ],
+     "e": "المدة المستمرة."
+    },
+    {
+     "q": "I ...... (never / see) such a beautiful sunset.",
+     "o": [
+      "have never seen",
+      "never saw",
+      "has never seen",
+      "have never saw"
+     ],
+     "e": "have never seen."
+    },
+    {
+     "q": "My hands are dirty because I ...... (work) in the garden.",
+     "o": [
+      "have been working",
+      "have worked already",
+      "worked",
+      "am working"
+     ],
+     "e": "نتيجة ظاهرة."
+    },
+    {
+     "q": "Hospitals ...... (introduce) new technology.",
+     "o": [
+      "have introduced",
+      "have been introducing only",
+      "introduced yesterday",
+      "are introduce"
+     ],
+     "e": "have introduced."
+    },
+    {
+     "q": "Staff ...... (learn) new skills and attending training sessions.",
+     "o": [
+      "have been learning",
+      "has been learning",
+      "have learn",
+      "are learning yesterday"
+     ],
+     "e": "have been learning."
+    },
+    {
+     "q": "She ...... (work) here since 2018.",
+     "o": [
+      "has worked",
+      "have worked",
+      "works",
+      "worked"
+     ],
+     "e": "since + PP."
+    },
+    {
+     "q": "They ...... (already / finish) the report.",
+     "o": [
+      "have already finished",
+      "have already finish",
+      "already finished yesterday",
+      "has already finished"
+     ],
+     "e": "already + p.p."
+    },
+    {
+     "q": "The patient ...... (not / take) his medicine yet.",
+     "o": [
+      "hasn't taken",
+      "haven't taken",
+      "hasn't took",
+      "didn't taken"
+     ],
+     "e": "hasn't taken."
+    },
+    {
+     "q": "The nurses ...... (be) on their feet all morning.",
+     "o": [
+      "have been",
+      "has been",
+      "are",
+      "were"
+     ],
+     "e": "have been."
+    },
+    {
+     "q": "It ...... (rain) since eight o'clock.",
+     "o": [
+      "has been raining",
+      "has rained only",
+      "is raining since",
+      "rains"
+     ],
+     "e": "since + PP continuous."
+    }
+   ]
+  },
+  {
+   "name": "Present Perfect Simple or Continuous?",
+   "questions": [
+    {
+     "q": "I'm tired because I ...... all night.",
+     "o": [
+      "have been studying",
+      "have studied once",
+      "study",
+      "studied"
+     ],
+     "e": "المدة/الاستمرار."
+    },
+    {
+     "q": "She ...... three cups of coffee today.",
+     "o": [
+      "has drunk",
+      "has been drinking",
+      "drank yesterday",
+      "drinks"
+     ],
+     "e": "كمية مكتملة."
+    },
+    {
+     "q": "He ...... for the bus for twenty minutes.",
+     "o": [
+      "has been waiting",
+      "has waited three times",
+      "waits",
+      "is waiting since"
+     ],
+     "e": "مدة مستمرة."
+    },
+    {
+     "q": "How many patients ...... today?",
+     "o": [
+      "have you examined",
+      "have you been examining",
+      "did you examined",
+      "do you examine"
+     ],
+     "e": "عدد → بسيط."
+    },
+    {
+     "q": "My eyes are red because I ...... at the screen all day.",
+     "o": [
+      "have been looking",
+      "have looked once",
+      "look",
+      "looked"
+     ],
+     "e": "نتيجة ظاهرة."
+    },
+    {
+     "q": "I ...... this film twice.",
+     "o": [
+      "have seen",
+      "have been seeing",
+      "saw yesterday",
+      "see"
+     ],
+     "e": "عدد المرات."
+    },
+    {
+     "q": "The team ...... hard since morning.",
+     "o": [
+      "has been working",
+      "has worked once",
+      "works",
+      "worked"
+     ],
+     "e": "since + continuous."
+    },
+    {
+     "q": "«Has he ever ...... a night shift?»",
+     "o": [
+      "worked",
+      "been working",
+      "work",
+      "works"
+     ],
+     "e": "ever → بسيط."
+    },
+    {
+     "q": "The doctor ...... on the phone for an hour.",
+     "o": [
+      "has been talking",
+      "has talked once",
+      "talks",
+      "talked"
+     ],
+     "e": "مدة مستمرة."
+    },
+    {
+     "q": "Which sentence sounds wrong?",
+     "o": [
+      "She has been knowing him for years.",
+      "She has known him for years.",
+      "They have been waiting since noon.",
+      "I have just finished."
+     ],
+     "e": "know لا تُستخدم مستمرة."
+    }
+   ]
+  },
+  {
+   "name": "Listening comprehension (T/F from the audio)",
+   "questions": [
+    {
+     "q": "The audio says doctors have worked long hours to care for patients.",
+     "t": true,
+     "e": "مذكور في الدرس."
+    },
+    {
+     "q": "The audio says hospitals have become less busy in recent years.",
+     "t": false,
+     "e": "العكس: أكثر انشغالًا."
+    },
+    {
+     "q": "The audio mentions nurses supporting the same patients for months.",
+     "t": true,
+     "e": "مذكور في الدرس."
+    },
+    {
+     "q": "The audio says doctors and nurses do not suffer emotionally.",
+     "t": false,
+     "e": "هم يعانون عاطفيًا."
+    },
+    {
+     "q": "The audio says doctors and nurses inspire young people to choose medicine.",
+     "t": true,
+     "e": "مذكور."
+    },
+    {
+     "q": "«over the years» refers to a long period up to now.",
+     "t": true,
+     "e": "نعم."
+    },
+    {
+     "q": "«Hospitals have become less busy in recent years.» — ماذا تعني (less busy)؟",
+     "e": "From the book, page 18.",
+     "o": [
+      "أقل انشغالًا",
+      "أكثر انشغالًا",
+      "أسرع",
+      "أكبر"
+     ]
+    },
+    {
+     "q": "«Doctor and nurses suffer emotionally.» — ماذا تعني (suffer emotionally)؟",
+     "e": "From the book, page 18.",
+     "o": [
+      "يعانون ألمًا نفسيًا",
+      "يعملون ساعات أطول",
+      "يتقاضون أجرًا أعلى",
+      "يحصلون على تدريب"
+     ]
+    },
+    {
+     "q": "The title «Tired Hands, Caring Hearts» suggests hard work and kindness.",
+     "t": true,
+     "e": "نعم."
+    },
+    {
+     "q": "The lesson is about machines, not people.",
+     "t": false,
+     "e": "عن الرعاية الصحية."
+    }
+   ]
+  },
+  {
+   "name": "Grammar in context: hospital life",
+   "questions": [
+    {
+     "q": "أكمل كما في الكتاب: «Their project ...... yet.»",
+     "o": [
+      "hasn't been finished",
+      "haven't finished",
+      "isn't finishing",
+      "didn't finish"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "«Two patients ...... admitted since midnight.»",
+     "o": [
+      "have been",
+      "has been",
+      "have being",
+      "are been"
+     ],
+     "e": "جمع → have been."
+    },
+    {
+     "q": "«The surgeon ...... three operations so far.»",
+     "o": [
+      "has performed",
+      "have performed",
+      "performed yesterday",
+      "is performing"
+     ],
+     "e": "so far + PP."
+    },
+    {
+     "q": "أكمل كما في الكتاب: «Some nurses ...... the same patients for weeks.»",
+     "o": [
+      "have been supporting",
+      "support",
+      "supported",
+      "will support"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "أكمل كما في الكتاب: «Patients have ...... better care and faster treatment.»",
+     "o": [
+      "received",
+      "receiving",
+      "receive",
+      "will receive"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "أكمل كما في الكتاب: «Hospitals ...... their emergency systems recently.»",
+     "o": [
+      "have improved",
+      "improved",
+      "are improving",
+      "will improve"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "«How long ...... in this hospital?»",
+     "o": [
+      "have you been working",
+      "has you been working",
+      "do you work",
+      "did you worked"
+     ],
+     "e": "have you been working."
+    },
+    {
+     "q": "أكمل كما في الكتاب: «Nurses have been supporting the same patients for ...... .»",
+     "o": [
+      "months",
+      "since months",
+      "month ago",
+      "many month"
+     ],
+     "e": "From the book, page 18."
+    },
+    {
+     "q": "«This is the first time I ...... a night shift.»",
+     "o": [
+      "have done",
+      "have been doing",
+      "do",
+      "did"
+     ],
+     "e": "first time + PP."
+    },
+    {
+     "q": "«Their project hasn't been finished yet.» — ما تركيب المبني للمجهول في المضارع التام؟",
+     "o": [
+      "have/has + been + past participle",
+      "have/has + past participle",
+      "was/were + past participle",
+      "be + past participle"
+     ],
+     "e": "From the book, page 18."
+    }
+   ]
+  },
+  {
+   "name": "Error correction practice",
+   "questions": [
+    {
+     "q": "«She have worked here for years.» Correct it:",
+     "o": [
+      "She has worked here for years.",
+      "She have work here for years.",
+      "She has work here for years.",
+      "She has been work here for years."
+     ],
+     "e": "has worked."
+    },
+    {
+     "q": "«They has been waiting since noon.» Correct it:",
+     "o": [
+      "They have been waiting since noon.",
+      "They has been wait since noon.",
+      "They have waiting since noon.",
+      "They have been waited since noon."
+     ],
+     "e": "have been waiting."
+    },
+    {
+     "q": "«He has went to the ward.» Correct it:",
+     "o": [
+      "He has gone to the ward.",
+      "He have gone to the ward.",
+      "He has go to the ward.",
+      "He has been go to the ward."
+     ],
+     "e": "has gone."
+    },
+    {
+     "q": "«I have saw the report.» Correct it:",
+     "o": [
+      "I have seen the report.",
+      "I have see the report.",
+      "I has seen the report.",
+      "I have been see the report."
+     ],
+     "e": "have seen."
+    },
+    {
+     "q": "«The ward has been clean.» (passive, intended result) Correct it:",
+     "o": [
+      "The ward has been cleaned.",
+      "The ward have been cleaned.",
+      "The ward has being cleaned.",
+      "The ward has clean."
+     ],
+     "e": "has been cleaned."
+    },
+    {
+     "q": "«We are waiting since two hours.» Correct it:",
+     "o": [
+      "We have been waiting for two hours.",
+      "We are waiting for two hours.",
+      "We have waited since two hours.",
+      "We wait since two hours."
+     ],
+     "e": "have been waiting for."
+    },
+    {
+     "q": "«He has been knowing her for a year.» Correct it:",
+     "o": [
+      "He has known her for a year.",
+      "He has been know her for a year.",
+      "He have known her for a year.",
+      "He knows her since a year."
+     ],
+     "e": "know → بسيط."
+    },
+    {
+     "q": "«Did you ever see this patient?» (with present relevance) Correct it:",
+     "o": [
+      "Have you ever seen this patient?",
+      "Did you ever seen this patient?",
+      "Have you ever saw this patient?",
+      "Do you ever see this patient?"
+     ],
+     "e": "have you ever seen."
+    },
+    {
+     "q": "«The nurses has finished their shift.» Correct it:",
+     "o": [
+      "The nurses have finished their shift.",
+      "The nurses has finish their shift.",
+      "The nurses have finishing their shift.",
+      "The nurses have been finish their shift."
+     ],
+     "e": "have finished."
+    },
+    {
+     "q": "«It has be raining all day.» Correct it:",
+     "o": [
+      "It has been raining all day.",
+      "It has be rain all day.",
+      "It have been raining all day.",
+      "It has been rain all day."
+     ],
+     "e": "has been raining."
+    }
+   ]
+  },
+  {
+   "name": "Revision",
+   "questions": [
+    {
+     "q": "Which auxiliary do we use with «he» in the Present Perfect?",
+     "o": [
+      "has",
+      "have",
+      "is",
+      "does"
+     ],
+     "e": "has."
+    },
+    {
+     "q": "The past participle of «write» is ...",
+     "o": [
+      "written",
+      "wrote",
+      "writed",
+      "writing"
+     ],
+     "e": "written."
+    },
+    {
+     "q": "The past participle of «see» is ...",
+     "o": [
+      "seen",
+      "saw",
+      "seed",
+      "seeing"
+     ],
+     "e": "seen."
+    },
+    {
+     "q": "The present participle of «run» is ...",
+     "o": [
+      "running",
+      "runing",
+      "runned",
+      "runs"
+     ],
+     "e": "running."
+    },
+    {
+     "q": "«for» is followed by ...",
+     "o": [
+      "a period of time",
+      "a point in time",
+      "a date",
+      "a year only"
+     ],
+     "e": "مدة."
+    },
+    {
+     "q": "«since» is followed by ...",
+     "o": [
+      "a point in time",
+      "a period of time",
+      "a number of times",
+      "a verb"
+     ],
+     "e": "نقطة زمنية."
+    },
+    {
+     "q": "Present Perfect passive with plural subject uses ...",
+     "o": [
+      "have been + p.p.",
+      "has been + p.p.",
+      "have + p.p.",
+      "is been + p.p."
+     ],
+     "e": "have been."
+    },
+    {
+     "q": "Which sentence shows a life experience?",
+     "o": [
+      "I have never tried Japanese food.",
+      "I ate sushi yesterday.",
+      "I am eating sushi.",
+      "I will eat sushi."
+     ],
+     "e": "خبرة حياتية."
+    },
+    {
+     "q": "Which sentence shows a visible present result?",
+     "o": [
+      "Her eyes are red because she has been crying.",
+      "She cried at 8 p.m.",
+      "She cries every day.",
+      "She will cry."
+     ],
+     "e": "نتيجة ظاهرة."
+    },
+    {
+     "q": "Lesson 3 focuses on ...",
+     "o": [
+      "the Present Perfect Simple and Continuous",
+      "the past simple only",
+      "the future",
+      "reported speech"
+     ],
+     "e": "هدف الدرس."
+    }
+   ]
+  }
+ ]
 });

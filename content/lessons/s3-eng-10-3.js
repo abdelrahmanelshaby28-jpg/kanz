@@ -1,151 +1,1066 @@
 registerLesson({
-  id: "s3-eng-10-3",
-  title: "English – Unit 10, Lesson 3: A Kind Stranger (Relative Pronouns)",
-  intro: "Unit 10 — Lesson 3 (pp.216–217). قصة <b>Magda</b> التي تعطّلت سيارتها في الشتاء فساعدتها <b>سيدة مسنّة</b> بحساء ساخن وشاي، فأقامت <b>مأوى</b> بعد ذلك لتردّ الجميل. وقواعد الدرس: <b>ضمائر الوصل</b> who / whom / whose / which / that / when / where، والفروق بين <b>defining</b> و<b>non-defining</b>، وحذف ضمير الوصل، واختزاله بـV-ing أو p.p.",
-  sections: [
-    { icon: "🚗", h: "Magda's story", html: `
-      <p>تعطّلت سيارة Magda في <b>الشتاء</b>، فساعدتها سيدة مسنّة: أعطتها <b>حساءً ساخنًا وشايًا</b> ودعتها إلى مقهى قريب ولم تطلب مالًا. وبعد ذلك افتتحت Magda <b>مأوى</b> لتلك التي ساعدتها، لأنها تؤمن أن <b>اللطف يجب أن يُشارَك</b>.</p>
-      <p class="pg">📄 صفحة ٢١٦</p>
-    ` },
-    { icon: "🔗", h: "Relative pronouns", html: `
-      <p><b>who</b> للأشخاص، <b>whom</b> شخص مفعول (رسمي)، <b>whose</b> للملكية، <b>which</b> للأشياء والحيوانات، <b>that</b> للجميع (غير رسمي)، <b>when</b> للزمن، <b>where</b> للمكان.</p>
-      <p><b>Defining:</b> معلومة أساسية بلا فواصل. <b>Non-defining:</b> معلومة إضافية <b>بين فاصلتين</b> ولا يصحّ فيها <b>that</b>.</p>
-      <p>نحذف الضمير إذا كان <b>مفعولًا</b>: <i>The book (that) I bought…</i>، ونختصره: <i>the man <b>talking</b> to my father</i> (مبني للمعلوم)، <i>the car <b>stolen</b> last night</i> (مبني للمجهول).</p>
-      <p class="pg">📄 صفحة ٢١٧</p>
-    ` }
-  ],
-  terms: [
-    { t: "relative pronoun", d: "ضمير الوصل." },
-    { t: "defining clause", d: "جملة وصل محدِّدة (بلا فواصل)." },
-    { t: "non-defining clause", d: "جملة وصل غير محدِّدة (بين فاصلتين)." },
-    { t: "shelter", d: "مأوى." },
-    { t: "break down", d: "يتعطّل." },
-    { t: "possessive", d: "للملكية." },
-    { t: "omit", d: "يحذف." },
-    { t: "participle", d: "اسم فاعل/مفعول." },
-    { t: "translate", d: "يترجم." },
-    { t: "hospitable", d: "مضياف." }
-  ],
-  levels: [
-    { name: "Listening (1a)", questions: [
-      { q: "A/An ... helped Magda when her car broke down.", o: ["elderly woman", "police officer", "young boy", "cousin"], e: "سيدة مسنّة." },
-      { q: "The woman gave ... to Magda.", o: ["hot soup and tea", "a phone and map", "money and gloves", "a ride home"], e: "حساء وشاي." },
-      { q: "Magda opened a shelter later to ...", o: ["return the kindness she received", "make money", "escape the cold", "meet new people"], e: "تردّ الجميل." },
-      { q: "Which relative pronoun refers to places in the text?", o: ["where", "who", "which", "that"], e: "where." },
-      { q: "Magda's problem happened in ...", o: ["winter", "summer", "spring", "autumn"], e: "الشتاء." },
-      { q: "The elderly woman invited Magda to ...", o: ["a nearby café", "her house", "a hotel", "a hospital"], e: "مقهى قريب." },
-      { q: "Magda believes that kindness should be ...", o: ["shared", "hidden", "paid for", "forgotten"], e: "مُشارَكًا." },
-      { q: "The woman asked Magda to pay for the food ...", o: ["false — she did not ask for money", "true — she asked for money", "true — she asked for a lot", "false — she asked for a gift"], e: "لم تطلب مالًا." },
-      { q: "Which word best describes the elderly woman?", o: ["kind", "rude", "busy", "shy"], e: "طيّبة." },
-      { q: "What did Magda do with the kindness she received?", o: ["she passed it on by opening a shelter", "she forgot it", "she wrote a book", "she moved abroad"], e: "نقلته للآخرين." }
-    ] },
-    { name: "Listening: true or false (1b)", questions: [
-      { q: "Magda was travelling in the summer.", t: false, e: "خطأ: في الشتاء." },
-      { q: "The woman asked Magda to pay for the food.", t: false, e: "خطأ: لم تطلب." },
-      { q: "The elderly woman invited Magda to a nearby café.", t: true, e: "صحيح." },
-      { q: "Magda believes kindness should be shared.", t: true, e: "صحيح." },
-      { q: "Magda's car broke down.", t: true, e: "صحيح." },
-      { q: "Magda opened a shelter to make money.", t: false, e: "خطأ: لتردّ الجميل." },
-      { q: "The woman gave Magda hot soup and tea.", t: true, e: "صحيح." },
-      { q: "Magda never saw kindness from strangers.", t: false, e: "خطأ: رأتها." },
-      { q: "The story is about hospitality shown to a stranger.", t: true, e: "صحيح." },
-      { q: "The elderly woman was a police officer.", t: false, e: "خطأ: سيدة مسنّة." }
-    ] },
-    { name: "Relative pronouns: form and use", questions: [
-      { q: "Which relative pronoun refers to people?", o: ["who", "which", "where", "when"], e: "who." },
-      { q: "Which relative pronoun refers to things or animals?", o: ["which", "who", "whose", "where"], e: "which." },
-      { q: "Which relative pronoun shows possession?", o: ["whose", "who", "which", "that"], e: "whose." },
-      { q: "Which relative pronoun refers to places?", o: ["where", "who", "whose", "whom"], e: "where." },
-      { q: "Which relative pronoun refers to time?", o: ["when", "where", "who", "which"], e: "when." },
-      { q: "Which relative pronoun can refer to people, things or animals in informal English?", o: ["that", "who", "whose", "when"], e: "that." },
-      { q: "Which relative pronoun is used for a person as an object in formal English?", o: ["whom", "who", "whose", "which"], e: "whom." },
-      { q: "Which pronoun cannot be used in a non-defining clause?", o: ["that", "who", "which", "whose"], e: "that." },
-      { q: "A non-defining relative clause is separated by ...", o: ["commas", "a full stop", "a colon", "nothing"], e: "فواصل." },
-      { q: "A defining relative clause gives ...", o: ["essential information about a noun", "extra information only", "an opinion", "a question"], e: "معلومة أساسية." }
-    ] },
-    { name: "Complete with the pronoun (2)", questions: [
-      { q: "The family ... invited me for dinner was incredibly kind.", o: ["that", "which", "where", "when"], e: "that/who للأشخاص." },
-      { q: "Istanbul, ... is Turkey's largest city, is famous for its hospitality.", o: ["which", "that", "where", "who"], e: "which في غير المحدِّدة." },
-      { q: "The moment ... I arrived, they offered me tea and food.", o: ["when", "where", "which", "who"], e: "when للزمن." },
-      { q: "The guest house ... we stayed had a very friendly owner.", o: ["where", "which", "when", "who"], e: "where للمكان." },
-      { q: "The woman ... daughter speaks English helped translate for us.", o: ["whose", "who", "which", "where"], e: "whose للملكية." },
-      { q: "Cultures ... value community often show more hospitality.", o: ["that", "whose", "where", "when"], e: "that/which." },
-      { q: "The man ... car broke down was helped by a stranger.", o: ["whose", "who", "which", "where"], e: "whose." },
-      { q: "This is the café ... the elderly woman bought me tea.", o: ["where", "which", "when", "who"], e: "where." },
-      { q: "The day ... we arrived was very cold.", o: ["when", "where", "which", "whose"], e: "when." },
-      { q: "The strangers ... helped me were from a small village.", o: ["who", "which", "whose", "where"], e: "who." }
-    ] },
-    { name: "Defining and non-defining", questions: [
-      { q: "Which sentence has a defining relative clause?", o: ["The students who study hard always get good marks.", "My brother, who studies hard, always gets high marks.", "My brother, who is a doctor, lives in Cairo.", "Cairo, which is very old, has many mosques."], e: "بلا فواصل." },
-      { q: "Which sentence has a non-defining relative clause?", o: ["My brother, who studies hard, always gets high marks.", "The students who study hard always get good marks.", "The man who helped me was kind.", "The house where we stayed was clean."], e: "بفواصل." },
-      { q: "Why can't we use «that» in «My brother, ... studies hard, ...»?", o: ["because the clause is non-defining", "because «that» is old-fashioned", "because «brother» is plural", "because the sentence is a question"], e: "في غير المحدِّدة لا نستخدم that." },
-      { q: "A non-defining clause can be removed and the sentence ...", o: ["still makes sense", "becomes wrong", "loses its subject", "needs «that»"], e: "يبقى مفهومًا." },
-      { q: "Which sentence is punctuated correctly?", o: ["Istanbul, which is Turkey's largest city, is famous for hospitality.", "Istanbul which is Turkey's largest city is famous for hospitality.", "Istanbul, which is Turkey's largest city is famous for hospitality.", "Istanbul which, is Turkey's largest city, is famous for hospitality."], e: "فاصلتان." },
-      { q: "In «The guest house where we stayed was friendly», the clause is ...", o: ["defining", "non-defining", "a question", "a noun phrase"], e: "defining." },
-      { q: "Which sentence needs commas?", o: ["Cairo, which has the famous Nile River, is a big city.", "The city which has the famous river is big.", "The man who helped me was kind.", "The house where I stayed was small."], e: "معلومة إضافية." },
-      { q: "Which relative pronoun is correct for «a place» in a non-defining clause?", o: ["where", "that", "when", "whom"], e: "where." },
-      { q: "«The woman whose daughter speaks English» means ...", o: ["the woman has a daughter who speaks English", "the woman speaks English to her daughter", "the daughter is the woman", "nobody speaks English"], e: "الملكية." },
-      { q: "Which sentence is correct?", o: ["The people who helped us were strangers.", "The people which helped us were strangers.", "The people whose helped us were strangers.", "The people where helped us were strangers."], e: "who للأشخاص." }
-    ] },
-    { name: "Find and correct the mistakes (3)", questions: [
-      { q: "Correct: «The man which helped me was very kind.»", o: ["The man who helped me was very kind.", "The man which help me was very kind.", "The man where helped me was very kind.", "The man whose helped me was very kind."], e: "who." },
-      { q: "Correct: «The restaurant where we ate there was excellent.»", o: ["The restaurant where we ate was excellent.", "The restaurant where we ate there it was excellent.", "The restaurant which we ate there was excellent.", "The restaurant that where we ate was excellent."], e: "حذف there." },
-      { q: "Correct: «People, who are hospitable, make others feel welcome.»", o: ["People who are hospitable make others feel welcome.", "People, who are hospitable make others feel welcome.", "People which are hospitable make others feel welcome.", "People who hospitable make others feel welcome."], e: "لا فواصل في المحدِّدة." },
-      { q: "Correct: «The country that I visited there had amazing hospitality.»", o: ["The country that I visited had amazing hospitality.", "The country that I visited there it had amazing hospitality.", "The country where I visited there had amazing hospitality.", "The country whose I visited had amazing hospitality."], e: "حذف there." },
-      { q: "Correct: «The woman whose her house we stayed in was like a mother to us.»", o: ["The woman whose house we stayed in was like a mother to us.", "The woman whose her house we stayed in it was like a mother.", "The woman who her house we stayed in was like a mother.", "The woman which house we stayed in was like a mother."], e: "whose بلا her." },
-      { q: "Correct: «The café which we met was near the station.»", o: ["The café where we met was near the station.", "The café which we met there was near the station.", "The café where we met there was near the station.", "The café that we met it was near the station."], e: "where للمكان." },
-      { q: "Correct: «The woman who daughter helped me was kind.»", o: ["The woman whose daughter helped me was kind.", "The woman who's daughter helped me was kind.", "The woman which daughter helped me was kind.", "The woman who daughter help me was kind."], e: "whose." },
-      { q: "Correct: «This is the man that he helped me.»", o: ["This is the man who helped me.", "This is the man that he helped me there.", "This is the man which he helped me.", "This is the man who he helped me."], e: "حذف he." },
-      { q: "Correct: «The village, that I visited, was friendly.»", o: ["The village, which I visited, was friendly.", "The village, that I visited it, was friendly.", "The village which I visited was friendly, too.", "The village where I visited was friendly."], e: "which في غير المحدِّدة." },
-      { q: "Correct: «The guests which arrived were very polite.»", o: ["The guests who arrived were very polite.", "The guests which arrived they were very polite.", "The guests where arrived were very polite.", "The guests whose arrived were very polite."], e: "who." }
-    ] },
-    { name: "Join the sentences (4)", questions: [
-      { q: "Join: «I have a friend. He lives in Alexandria.»", o: ["I have a friend who lives in Alexandria.", "I have a friend which lives in Alexandria.", "I have a friend where lives in Alexandria.", "I have a friend he lives in Alexandria."], e: "who." },
-      { q: "Join: «My teacher is very kind. She helped me yesterday.»", o: ["My teacher, who helped me yesterday, is very kind.", "My teacher, that helped me yesterday, is very kind.", "My teacher which helped me yesterday is very kind.", "My teacher who helped me yesterday she is very kind."], e: "who في غير المحدِّدة." },
-      { q: "Join: «Cairo is a big city. It has the famous Nile River.»", o: ["Cairo, which has the famous Nile River, is a big city.", "Cairo, that has the famous Nile River, is a big city.", "Cairo which has the famous Nile River, is a big city.", "Cairo where has the famous Nile River is a big city."], e: "which." },
-      { q: "Join: «This is the café. We drank tea there.»", o: ["This is the café where we drank tea.", "This is the café which we drank tea there.", "This is the café where we drank tea there.", "This is the café that we drank tea there."], e: "where." },
-      { q: "Join: «I met a woman. Her son studies in Cairo.»", o: ["I met a woman whose son studies in Cairo.", "I met a woman who son studies in Cairo.", "I met a woman which son studies in Cairo.", "I met a woman whose her son studies in Cairo."], e: "whose." },
-      { q: "Join: «That was the day. I arrived in Istanbul.»", o: ["That was the day when I arrived in Istanbul.", "That was the day where I arrived in Istanbul.", "That was the day which I arrived in Istanbul there.", "That was the day when I arrived there in Istanbul."], e: "when." },
-      { q: "Join: «The family was generous. They invited me for dinner.»", o: ["The family who invited me for dinner was generous.", "The family which invited me for dinner was generous.", "The family whose invited me for dinner was generous.", "The family who they invited me for dinner was generous."], e: "who." },
-      { q: "Join: «The soup was hot. The woman gave it to me.»", o: ["The soup that the woman gave me was hot.", "The soup who the woman gave me was hot.", "The soup where the woman gave me was hot.", "The soup that the woman gave me it was hot."], e: "that للمفعول." },
-      { q: "Join: «He is the shop owner. I bought tea from him.»", o: ["He is the shop owner from whom I bought tea.", "He is the shop owner from who I bought tea.", "He is the shop owner whose I bought tea.", "He is the shop owner from which I bought tea."], e: "from whom." },
-      { q: "Join: «We visited a village. It was very hospitable.»", o: ["We visited a village which was very hospitable.", "We visited a village who was very hospitable.", "We visited a village where was very hospitable.", "We visited a village whose was very hospitable."], e: "which." }
-    ] },
-    { name: "Omitting and reducing clauses", questions: [
-      { q: "«The book that I bought is interesting.» Which version is also correct?", o: ["The book I bought is interesting.", "The book that bought is interesting.", "The book bought I is interesting.", "The book which I bought it is interesting."], e: "حذف الضمير المفعول." },
-      { q: "We can omit the relative pronoun when it is the ... of the clause.", o: ["object", "subject", "verb", "adjective"], e: "المفعول." },
-      { q: "«The car which was stolen last night has been found.» Reduced form:", o: ["The car stolen last night has been found.", "The car stealing last night has been found.", "The car steal last night has been found.", "The car was stolen last night has been found."], e: "p.p. للمجهول." },
-      { q: "«The man who is talking to my father is my teacher.» Reduced form:", o: ["The man talking to my father is my teacher.", "The man talked to my father is my teacher.", "The man talk to my father is my teacher.", "The man who talking to my father is my teacher."], e: "V-ing للمعلوم." },
-      { q: "Which sentence cannot be reduced?", o: ["The woman who helped me was a stranger.", "The car which was stolen was found.", "The man who is talking is my teacher.", "The letter which was written yesterday arrived."], e: "لأن الضمير فاعل فعل بسيط غير مستمر." },
-      { q: "«The people who were invited arrived early.» Reduced form:", o: ["The people invited arrived early.", "The people inviting arrived early.", "The people invite arrived early.", "The people who invited arrived early."], e: "p.p." },
-      { q: "«The guests who are waiting outside are from Egypt.» Reduced form:", o: ["The guests waiting outside are from Egypt.", "The guests waited outside are from Egypt.", "The guests wait outside are from Egypt.", "The guests who waiting outside are from Egypt."], e: "V-ing." },
-      { q: "Which sentence keeps the relative pronoun correctly omitted?", o: ["The tea she made was delicious.", "The tea she made it was delicious.", "The woman she helped me was kind.", "The place we stayed there was nice."], e: "حذف صحيح." },
-      { q: "Which sentence cannot omit the relative pronoun?", o: ["The woman who helped me was kind.", "The book that I bought was cheap.", "The tea which she made was sweet.", "The man that I met was polite."], e: "الضمير فاعل هنا." },
-      { q: "Which reduced sentence is correct?", o: ["The family living next door invited us for dinner.", "The family lived next door invited us for dinner.", "The family live next door invited us for dinner.", "The family who living next door invited us for dinner."], e: "V-ing." }
-    ] },
-    { name: "Relative clauses about hospitality", questions: [
-      { q: "What do you call people who always welcome guests warmly?", o: ["hospitable hosts", "strangers", "travellers", "guests"], e: "hospitable hosts." },
-      { q: "What do you call a place where travellers can sleep for free?", o: ["a shelter", "a market", "a station", "a factory"], e: "shelter." },
-      { q: "What do you call a person whose car has broken down?", o: ["a stranded driver", "a guide", "a host", "a passenger"], e: "stranded driver." },
-      { q: "What do you call the day when a festival is celebrated?", o: ["a feast day", "a weekday", "a school day", "a birthday only"], e: "feast day." },
-      { q: "Which sentence describes a hospitable family?", o: ["They are the family who always invite travellers for tea.", "They are the family which always invites travellers for tea.", "They are the family whose always invite travellers for tea.", "They are the family where always invite travellers for tea."], e: "who." },
-      { q: "Which sentence describes a kind act?", o: ["She is the woman who gave me hot soup.", "She is the woman which gave me hot soup.", "She is the woman whose gave me hot soup.", "She is the woman where gave me hot soup."], e: "who." },
-      { q: "Which sentence describes a place?", o: ["That is the café where the woman bought me tea.", "That is the café which the woman bought me tea.", "That is the café when the woman bought me tea.", "That is the café whose the woman bought me tea."], e: "where." },
-      { q: "Which sentence describes a memory?", o: ["It was a winter when a stranger helped me.", "It was a winter where a stranger helped me.", "It was a winter which a stranger helped me there.", "It was a winter whose a stranger helped me."], e: "when." },
-      { q: "Which sentence describes a person's possession?", o: ["She is the neighbour whose garden we admired.", "She is the neighbour who garden we admired.", "She is the neighbour which garden we admired.", "She is the neighbour where garden we admired."], e: "whose." },
-      { q: "Which question uses a relative clause correctly?", o: ["What do you call someone who helps strangers?", "What do you call someone which helps strangers?", "What do you call someone where helps strangers?", "What do you call someone whose helps strangers?"], e: "who." }
-    ] },
-    { name: "Revision", questions: [
-      { q: "In the revision: who helped Magda?", o: ["an elderly woman", "a police officer", "a young boy", "her cousin"], e: "سيدة مسنّة." },
-      { q: "In the revision: what did the woman give Magda?", o: ["hot soup and tea", "money and gloves", "a phone and map", "a ride home"], e: "حساء وشاي." },
-      { q: "In the revision: why did Magda open a shelter?", o: ["to return the kindness she received", "to make money", "to escape the cold", "to meet people"], e: "تردّ الجميل." },
-      { q: "In the revision: which pronoun refers to places?", o: ["where", "who", "which", "whose"], e: "where." },
-      { q: "In the revision: which pronoun shows possession?", o: ["whose", "who", "which", "that"], e: "whose." },
-      { q: "In the revision: a non-defining clause is separated by ...", o: ["commas", "a dash only", "nothing", "brackets only"], e: "فواصل." },
-      { q: "In the revision: which pronoun is not used in non-defining clauses?", o: ["that", "who", "which", "whose"], e: "that." },
-      { q: "In the revision: we omit the relative pronoun when it is the ...", o: ["object", "subject", "verb", "adverb"], e: "المفعول." },
-      { q: "In the revision: «the man talking to my father» is reduced from ...", o: ["the man who is talking to my father", "the man who was talked to", "the man that talked my father", "the man whose father talks"], e: "اختزال V-ing." },
-      { q: "In the revision: Lesson 3 is called ...", o: ["A Kind Stranger", "Hospitality Stories", "Welcoming Strangers", "A Diary"], e: "عنوان الدرس." }
-    ] }
-  ]
+ "id": "s3-eng-10-3",
+ "title": "English – Unit 10, Lesson 3: A Kind Stranger (Relative Pronouns)",
+ "intro": "Unit 10 — Lesson 3 (pp.216–217). قصة <b>Magda</b> التي تعطّلت سيارتها في الشتاء فساعدتها <b>سيدة مسنّة</b> بحساء ساخن وشاي، فأقامت <b>مأوى</b> بعد ذلك لتردّ الجميل. وقواعد الدرس: <b>ضمائر الوصل</b> who / whom / whose / which / that / when / where، والفروق بين <b>defining</b> و<b>non-defining</b>، وحذف ضمير الوصل، واختزاله بـV-ing أو p.p.",
+ "sections": [
+  {
+   "icon": "🚗",
+   "h": "Magda's story",
+   "html": "\n      <p>تعطّلت سيارة Magda في <b>الشتاء</b>، فساعدتها سيدة مسنّة: أعطتها <b>حساءً ساخنًا وشايًا</b> ودعتها إلى مقهى قريب ولم تطلب مالًا. وبعد ذلك افتتحت Magda <b>مأوى</b> لتلك التي ساعدتها، لأنها تؤمن أن <b>اللطف يجب أن يُشارَك</b>.</p>\n      \n    "
+  },
+  {
+   "icon": "🔗",
+   "h": "Relative pronouns",
+   "html": "\n      <p><b>who</b> للأشخاص، <b>whom</b> شخص مفعول (رسمي)، <b>whose</b> للملكية، <b>which</b> للأشياء والحيوانات، <b>that</b> للجميع (غير رسمي)، <b>when</b> للزمن، <b>where</b> للمكان.</p>\n      <p><b>Defining:</b> معلومة أساسية بلا فواصل. <b>Non-defining:</b> معلومة إضافية <b>بين فاصلتين</b> ولا يصحّ فيها <b>that</b>.</p>\n      <p>نحذف الضمير إذا كان <b>مفعولًا</b>: <i>The book (that) I bought…</i>، ونختصره: <i>the man <b>talking</b> to my father</i> (مبني للمعلوم)، <i>the car <b>stolen</b> last night</i> (مبني للمجهول).</p>\n      \n    "
+  },
+  {
+   "icon": "📘",
+   "h": "From the book, pp. 216–217: Relative Pronouns",
+   "html": "<p>From the book, pages 216–217:</p><p>Defining relative clauses give essential information about a noun; without it the sentence would be incomplete. No commas. e.g., The students who study hard always get good marks.</p><p>Non-defining relative clauses add extra information that is not necessary to identify the person/thing; the sentence still makes sense without it. Use commas.</p><p>Complete with the correct relative pronoun: The family who/that invited me for dinner was incredibly kind.</p><p>Istanbul, which is Turkey’s largest city, is famous for its hospitality.</p><p>The moment when I arrived, they offered me tea and food.</p><p>The guest house where we stayed had a very friendly owner.</p><p>The woman whose daughter speaks English helped translate for us.</p><p>Cultures which/that value community often show more hospitality.</p><p>In the text, the relative pronoun that refers to places is «where».</p><p class=\"pg\">📄 صفحة ٢١٧</p>"
+  }
+ ],
+ "terms": [
+  {
+   "t": "relative pronoun",
+   "d": "ضمير الوصل."
+  },
+  {
+   "t": "defining clause",
+   "d": "جملة وصل محدِّدة (بلا فواصل)."
+  },
+  {
+   "t": "non-defining clause",
+   "d": "جملة وصل غير محدِّدة (بين فاصلتين)."
+  },
+  {
+   "t": "shelter",
+   "d": "مأوى."
+  },
+  {
+   "t": "break down",
+   "d": "يتعطّل."
+  },
+  {
+   "t": "possessive",
+   "d": "للملكية."
+  },
+  {
+   "t": "omit",
+   "d": "يحذف."
+  },
+  {
+   "t": "participle",
+   "d": "اسم فاعل/مفعول."
+  },
+  {
+   "t": "translate",
+   "d": "يترجم."
+  },
+  {
+   "t": "hospitable",
+   "d": "مضياف."
+  }
+ ],
+ "levels": [
+  {
+   "name": "Listening (1a)",
+   "questions": [
+    {
+     "q": "A/An ... helped Magda when her car broke down.",
+     "o": [
+      "elderly woman",
+      "police officer",
+      "young boy",
+      "cousin"
+     ],
+     "e": "سيدة مسنّة."
+    },
+    {
+     "q": "The woman gave ... to Magda.",
+     "o": [
+      "hot soup and tea",
+      "a phone and map",
+      "money and gloves",
+      "a ride home"
+     ],
+     "e": "حساء وشاي."
+    },
+    {
+     "q": "Magda opened a shelter later to ...",
+     "o": [
+      "return the kindness she received",
+      "make money",
+      "escape the cold",
+      "meet new people"
+     ],
+     "e": "تردّ الجميل."
+    },
+    {
+     "q": "Which relative pronoun refers to places in the text?",
+     "o": [
+      "where",
+      "who",
+      "which",
+      "that"
+     ],
+     "e": "where."
+    },
+    {
+     "q": "Magda's problem happened in ...",
+     "o": [
+      "winter",
+      "summer",
+      "spring",
+      "autumn"
+     ],
+     "e": "الشتاء."
+    },
+    {
+     "q": "The elderly woman invited Magda to ...",
+     "o": [
+      "a nearby café",
+      "her house",
+      "a hotel",
+      "a hospital"
+     ],
+     "e": "مقهى قريب."
+    },
+    {
+     "q": "Magda believes that kindness should be ...",
+     "o": [
+      "shared",
+      "hidden",
+      "paid for",
+      "forgotten"
+     ],
+     "e": "مُشارَكًا."
+    },
+    {
+     "q": "The woman asked Magda to pay for the food ...",
+     "o": [
+      "false — she did not ask for money",
+      "true — she asked for money",
+      "true — she asked for a lot",
+      "false — she asked for a gift"
+     ],
+     "e": "لم تطلب مالًا."
+    },
+    {
+     "q": "Which word best describes the elderly woman?",
+     "o": [
+      "kind",
+      "rude",
+      "busy",
+      "shy"
+     ],
+     "e": "طيّبة."
+    },
+    {
+     "q": "What did Magda do with the kindness she received?",
+     "o": [
+      "she passed it on by opening a shelter",
+      "she forgot it",
+      "she wrote a book",
+      "she moved abroad"
+     ],
+     "e": "نقلته للآخرين."
+    }
+   ]
+  },
+  {
+   "name": "Listening: true or false (1b)",
+   "questions": [
+    {
+     "q": "Magda was travelling in the summer.",
+     "t": false,
+     "e": "خطأ: في الشتاء."
+    },
+    {
+     "q": "The woman asked Magda to pay for the food.",
+     "t": false,
+     "e": "خطأ: لم تطلب."
+    },
+    {
+     "q": "The elderly woman invited Magda to a nearby café.",
+     "t": true,
+     "e": "صحيح."
+    },
+    {
+     "q": "Magda believes kindness should be shared.",
+     "t": true,
+     "e": "صحيح."
+    },
+    {
+     "q": "Magda's car broke down.",
+     "t": true,
+     "e": "صحيح."
+    },
+    {
+     "q": "Magda opened a shelter to make money.",
+     "t": false,
+     "e": "خطأ: لتردّ الجميل."
+    },
+    {
+     "q": "The woman gave Magda hot soup and tea.",
+     "t": true,
+     "e": "صحيح."
+    },
+    {
+     "q": "Magda never saw kindness from strangers.",
+     "t": false,
+     "e": "خطأ: رأتها."
+    },
+    {
+     "q": "The story is about hospitality shown to a stranger.",
+     "t": true,
+     "e": "صحيح."
+    },
+    {
+     "q": "The elderly woman was a police officer.",
+     "t": false,
+     "e": "خطأ: سيدة مسنّة."
+    }
+   ]
+  },
+  {
+   "name": "Relative pronouns: form and use",
+   "questions": [
+    {
+     "q": "Which relative pronoun refers to people?",
+     "o": [
+      "who",
+      "which",
+      "where",
+      "when"
+     ],
+     "e": "who."
+    },
+    {
+     "q": "Which relative pronoun refers to things or animals?",
+     "o": [
+      "which",
+      "who",
+      "whose",
+      "where"
+     ],
+     "e": "which."
+    },
+    {
+     "q": "Which relative pronoun shows possession?",
+     "o": [
+      "whose",
+      "who",
+      "which",
+      "that"
+     ],
+     "e": "whose."
+    },
+    {
+     "q": "Which relative pronoun refers to places?",
+     "o": [
+      "where",
+      "who",
+      "whose",
+      "whom"
+     ],
+     "e": "where."
+    },
+    {
+     "q": "Which relative pronoun refers to time?",
+     "o": [
+      "when",
+      "where",
+      "who",
+      "which"
+     ],
+     "e": "when."
+    },
+    {
+     "q": "Which relative pronoun can refer to people, things or animals in informal English?",
+     "o": [
+      "that",
+      "who",
+      "whose",
+      "when"
+     ],
+     "e": "that."
+    },
+    {
+     "q": "Which relative pronoun is used for a person as an object in formal English?",
+     "o": [
+      "whom",
+      "who",
+      "whose",
+      "which"
+     ],
+     "e": "whom."
+    },
+    {
+     "q": "Which pronoun cannot be used in a non-defining clause?",
+     "o": [
+      "that",
+      "who",
+      "which",
+      "whose"
+     ],
+     "e": "that."
+    },
+    {
+     "q": "A non-defining relative clause is separated by ...",
+     "o": [
+      "commas",
+      "a full stop",
+      "a colon",
+      "nothing"
+     ],
+     "e": "فواصل."
+    },
+    {
+     "q": "A defining relative clause gives ...",
+     "o": [
+      "essential information about a noun",
+      "extra information only",
+      "an opinion",
+      "a question"
+     ],
+     "e": "معلومة أساسية."
+    }
+   ]
+  },
+  {
+   "name": "Complete with the pronoun (2)",
+   "questions": [
+    {
+     "q": "The family ... invited me for dinner was incredibly kind.",
+     "o": [
+      "that",
+      "which",
+      "where",
+      "when"
+     ],
+     "e": "that/who للأشخاص."
+    },
+    {
+     "q": "Istanbul, ... is Turkey's largest city, is famous for its hospitality.",
+     "o": [
+      "which",
+      "that",
+      "where",
+      "who"
+     ],
+     "e": "which في غير المحدِّدة."
+    },
+    {
+     "q": "The moment ... I arrived, they offered me tea and food.",
+     "o": [
+      "when",
+      "where",
+      "which",
+      "who"
+     ],
+     "e": "when للزمن."
+    },
+    {
+     "q": "The guest house ... we stayed had a very friendly owner.",
+     "o": [
+      "where",
+      "which",
+      "when",
+      "who"
+     ],
+     "e": "where للمكان."
+    },
+    {
+     "q": "The woman ... daughter speaks English helped translate for us.",
+     "o": [
+      "whose",
+      "who",
+      "which",
+      "where"
+     ],
+     "e": "whose للملكية."
+    },
+    {
+     "q": "Cultures ... value community often show more hospitality.",
+     "o": [
+      "that",
+      "whose",
+      "where",
+      "when"
+     ],
+     "e": "that/which."
+    },
+    {
+     "q": "The man ... car broke down was helped by a stranger.",
+     "o": [
+      "whose",
+      "who",
+      "which",
+      "where"
+     ],
+     "e": "whose."
+    },
+    {
+     "q": "This is the café ... the elderly woman bought me tea.",
+     "o": [
+      "where",
+      "which",
+      "when",
+      "who"
+     ],
+     "e": "where."
+    },
+    {
+     "q": "The day ... we arrived was very cold.",
+     "o": [
+      "when",
+      "where",
+      "which",
+      "whose"
+     ],
+     "e": "when."
+    },
+    {
+     "q": "The strangers ... helped me were from a small village.",
+     "o": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "e": "who."
+    }
+   ]
+  },
+  {
+   "name": "Defining and non-defining",
+   "questions": [
+    {
+     "q": "Which sentence has a defining relative clause?",
+     "o": [
+      "The students who study hard always get good marks.",
+      "My brother, who studies hard, always gets high marks.",
+      "My brother, who is a doctor, lives in Cairo.",
+      "Cairo, which is very old, has many mosques."
+     ],
+     "e": "بلا فواصل."
+    },
+    {
+     "q": "Which sentence has a non-defining relative clause?",
+     "o": [
+      "My brother, who studies hard, always gets high marks.",
+      "The students who study hard always get good marks.",
+      "The man who helped me was kind.",
+      "The house where we stayed was clean."
+     ],
+     "e": "بفواصل."
+    },
+    {
+     "q": "Why can't we use «that» in «Istanbul, which is Turkey's largest city, is famous for its hospitality»?",
+     "o": [
+      "لأن الجملة غير محددة (non-defining) ولا تستخدم that",
+      "لأن Istanbul اسم مكان",
+      "لأن الجملة محددة",
+      "لأن الفعل مضارع"
+     ],
+     "e": "From the book, pp. 216–217."
+    },
+    {
+     "q": "A non-defining clause can be removed and the sentence ...",
+     "o": [
+      "still makes sense",
+      "becomes wrong",
+      "loses its subject",
+      "needs «that»"
+     ],
+     "e": "يبقى مفهومًا."
+    },
+    {
+     "q": "Which sentence is punctuated correctly?",
+     "o": [
+      "Istanbul, which is Turkey's largest city, is famous for hospitality.",
+      "Istanbul which is Turkey's largest city is famous for hospitality.",
+      "Istanbul, which is Turkey's largest city is famous for hospitality.",
+      "Istanbul which, is Turkey's largest city, is famous for hospitality."
+     ],
+     "e": "فاصلتان."
+    },
+    {
+     "q": "In «The guest house where we stayed was friendly», the clause is ...",
+     "o": [
+      "defining",
+      "non-defining",
+      "a question",
+      "a noun phrase"
+     ],
+     "e": "defining."
+    },
+    {
+     "q": "Which sentence needs commas?",
+     "o": [
+      "Cairo, which has the famous Nile River, is a big city.",
+      "The city which has the famous river is big.",
+      "The man who helped me was kind.",
+      "The house where I stayed was small."
+     ],
+     "e": "معلومة إضافية."
+    },
+    {
+     "q": "Which relative pronoun does the text use for places in a non-defining clause?",
+     "o": [
+      "where",
+      "who",
+      "whose",
+      "that"
+     ],
+     "e": "From the book, pp. 216–217."
+    },
+    {
+     "q": "«The woman whose daughter speaks English» means ...",
+     "o": [
+      "the woman has a daughter who speaks English",
+      "the woman speaks English to her daughter",
+      "the daughter is the woman",
+      "nobody speaks English"
+     ],
+     "e": "الملكية."
+    },
+    {
+     "q": "In «A Kind Stranger (Relative Pronouns)»: which sentence is correct?",
+     "o": [
+      "The people who helped us were strangers.",
+      "The people which helped us were strangers.",
+      "The people whose helped us were strangers.",
+      "The people where helped us were strangers."
+     ],
+     "e": "who للأشخاص."
+    }
+   ]
+  },
+  {
+   "name": "Find and correct the mistakes (3)",
+   "questions": [
+    {
+     "q": "Correct: «The man which helped me was very kind.»",
+     "o": [
+      "The man who helped me was very kind.",
+      "The man which help me was very kind.",
+      "The man where helped me was very kind.",
+      "The man whose helped me was very kind."
+     ],
+     "e": "who."
+    },
+    {
+     "q": "Correct: «The restaurant where we ate there was excellent.»",
+     "o": [
+      "The restaurant where we ate was excellent.",
+      "The restaurant where we ate there it was excellent.",
+      "The restaurant which we ate there was excellent.",
+      "The restaurant that where we ate was excellent."
+     ],
+     "e": "حذف there."
+    },
+    {
+     "q": "Correct: «People, who are hospitable, make others feel welcome.»",
+     "o": [
+      "People who are hospitable make others feel welcome.",
+      "People, who are hospitable make others feel welcome.",
+      "People which are hospitable make others feel welcome.",
+      "People who hospitable make others feel welcome."
+     ],
+     "e": "لا فواصل في المحدِّدة."
+    },
+    {
+     "q": "Correct: «The country that I visited there had amazing hospitality.»",
+     "o": [
+      "The country that I visited had amazing hospitality.",
+      "The country that I visited there it had amazing hospitality.",
+      "The country where I visited there had amazing hospitality.",
+      "The country whose I visited had amazing hospitality."
+     ],
+     "e": "حذف there."
+    },
+    {
+     "q": "Correct: «The woman whose her house we stayed in was like a mother to us.»",
+     "o": [
+      "The woman whose house we stayed in was like a mother to us.",
+      "The woman whose her house we stayed in it was like a mother.",
+      "The woman who her house we stayed in was like a mother.",
+      "The woman which house we stayed in was like a mother."
+     ],
+     "e": "whose بلا her."
+    },
+    {
+     "q": "Correct: «The café which we met was near the station.»",
+     "o": [
+      "The café where we met was near the station.",
+      "The café which we met there was near the station.",
+      "The café where we met there was near the station.",
+      "The café that we met it was near the station."
+     ],
+     "e": "where للمكان."
+    },
+    {
+     "q": "Correct: «The woman who daughter helped me was kind.»",
+     "o": [
+      "The woman whose daughter helped me was kind.",
+      "The woman who's daughter helped me was kind.",
+      "The woman which daughter helped me was kind.",
+      "The woman who daughter help me was kind."
+     ],
+     "e": "whose."
+    },
+    {
+     "q": "Correct: «This is the man that he helped me.»",
+     "o": [
+      "This is the man who helped me.",
+      "This is the man that he helped me there.",
+      "This is the man which he helped me.",
+      "This is the man who he helped me."
+     ],
+     "e": "حذف he."
+    },
+    {
+     "q": "Correct: «The village, that I visited, was friendly.»",
+     "o": [
+      "The village, which I visited, was friendly.",
+      "The village, that I visited it, was friendly.",
+      "The village which I visited was friendly, too.",
+      "The village where I visited was friendly."
+     ],
+     "e": "which في غير المحدِّدة."
+    },
+    {
+     "q": "Correct: «The guests which arrived were very polite.»",
+     "o": [
+      "The guests who arrived were very polite.",
+      "The guests which arrived they were very polite.",
+      "The guests where arrived were very polite.",
+      "The guests whose arrived were very polite."
+     ],
+     "e": "who."
+    }
+   ]
+  },
+  {
+   "name": "Join the sentences (4)",
+   "questions": [
+    {
+     "q": "Join: «The family ... invited me for dinner was incredibly kind.»",
+     "o": [
+      "who",
+      "which",
+      "where",
+      "whose"
+     ],
+     "e": "From the book, pp. 216–217."
+    },
+    {
+     "q": "Join: «My teacher is very kind. She helped me yesterday.»",
+     "o": [
+      "My teacher, who helped me yesterday, is very kind.",
+      "My teacher, that helped me yesterday, is very kind.",
+      "My teacher which helped me yesterday is very kind.",
+      "My teacher who helped me yesterday she is very kind."
+     ],
+     "e": "who في غير المحدِّدة."
+    },
+    {
+     "q": "Join: «Cairo is a big city. It has the famous Nile River.»",
+     "o": [
+      "Cairo, which has the famous Nile River, is a big city.",
+      "Cairo, that has the famous Nile River, is a big city.",
+      "Cairo which has the famous Nile River, is a big city.",
+      "Cairo where has the famous Nile River is a big city."
+     ],
+     "e": "which."
+    },
+    {
+     "q": "Join: «This is the café. We drank tea there.»",
+     "o": [
+      "This is the café where we drank tea.",
+      "This is the café which we drank tea there.",
+      "This is the café where we drank tea there.",
+      "This is the café that we drank tea there."
+     ],
+     "e": "where."
+    },
+    {
+     "q": "Join: «The woman ... daughter speaks English helped translate for us.»",
+     "o": [
+      "whose",
+      "who",
+      "which",
+      "where"
+     ],
+     "e": "From the book, pp. 216–217."
+    },
+    {
+     "q": "Join: «That was the day. I arrived in Istanbul.»",
+     "o": [
+      "That was the day when I arrived in Istanbul.",
+      "That was the day where I arrived in Istanbul.",
+      "That was the day which I arrived in Istanbul there.",
+      "That was the day when I arrived there in Istanbul."
+     ],
+     "e": "when."
+    },
+    {
+     "q": "Join: «The family was generous. They invited me for dinner.»",
+     "o": [
+      "The family who invited me for dinner was generous.",
+      "The family which invited me for dinner was generous.",
+      "The family whose invited me for dinner was generous.",
+      "The family who they invited me for dinner was generous."
+     ],
+     "e": "who."
+    },
+    {
+     "q": "Join: «The soup was hot. The woman gave it to me.»",
+     "o": [
+      "The soup that the woman gave me was hot.",
+      "The soup who the woman gave me was hot.",
+      "The soup where the woman gave me was hot.",
+      "The soup that the woman gave me it was hot."
+     ],
+     "e": "that للمفعول."
+    },
+    {
+     "q": "Join: «He is the shop owner. I bought tea from him.»",
+     "o": [
+      "He is the shop owner from whom I bought tea.",
+      "He is the shop owner from who I bought tea.",
+      "He is the shop owner whose I bought tea.",
+      "He is the shop owner from which I bought tea."
+     ],
+     "e": "from whom."
+    },
+    {
+     "q": "Join: «We visited a village. It was very hospitable.»",
+     "o": [
+      "We visited a village which was very hospitable.",
+      "We visited a village who was very hospitable.",
+      "We visited a village where was very hospitable.",
+      "We visited a village whose was very hospitable."
+     ],
+     "e": "which."
+    }
+   ]
+  },
+  {
+   "name": "Omitting and reducing clauses",
+   "questions": [
+    {
+     "q": "«The moment ... I arrived, they offered me tea and food.» — أي ضمير نسبي صحيح؟",
+     "o": [
+      "when",
+      "who",
+      "whose",
+      "which"
+     ],
+     "e": "From the book, pp. 216–217."
+    },
+    {
+     "q": "We can omit the relative pronoun when it is the ... of the clause.",
+     "o": [
+      "object",
+      "subject",
+      "verb",
+      "adjective"
+     ],
+     "e": "المفعول."
+    },
+    {
+     "q": "«The car which was stolen last night has been found.» Reduced form:",
+     "o": [
+      "The car stolen last night has been found.",
+      "The car stealing last night has been found.",
+      "The car steal last night has been found.",
+      "The car was stolen last night has been found."
+     ],
+     "e": "p.p. للمجهول."
+    },
+    {
+     "q": "«The man who is talking to my father is my teacher.» Reduced form:",
+     "o": [
+      "The man talking to my father is my teacher.",
+      "The man talked to my father is my teacher.",
+      "The man talk to my father is my teacher.",
+      "The man who talking to my father is my teacher."
+     ],
+     "e": "V-ing للمعلوم."
+    },
+    {
+     "q": "Which sentence cannot be reduced?",
+     "o": [
+      "The woman who helped me was a stranger.",
+      "The car which was stolen was found.",
+      "The man who is talking is my teacher.",
+      "The letter which was written yesterday arrived."
+     ],
+     "e": "لأن الضمير فاعل فعل بسيط غير مستمر."
+    },
+    {
+     "q": "«The people who were invited arrived early.» Reduced form:",
+     "o": [
+      "The people invited arrived early.",
+      "The people inviting arrived early.",
+      "The people invite arrived early.",
+      "The people who invited arrived early."
+     ],
+     "e": "p.p."
+    },
+    {
+     "q": "«The guests who are waiting outside are from Egypt.» Reduced form:",
+     "o": [
+      "The guests waiting outside are from Egypt.",
+      "The guests waited outside are from Egypt.",
+      "The guests wait outside are from Egypt.",
+      "The guests who waiting outside are from Egypt."
+     ],
+     "e": "V-ing."
+    },
+    {
+     "q": "Which sentence keeps the relative pronoun correctly omitted?",
+     "o": [
+      "The tea she made was delicious.",
+      "The tea she made it was delicious.",
+      "The woman she helped me was kind.",
+      "The place we stayed there was nice."
+     ],
+     "e": "حذف صحيح."
+    },
+    {
+     "q": "Which sentence cannot omit the relative pronoun?",
+     "o": [
+      "The woman who helped me was kind.",
+      "The book that I bought was cheap.",
+      "The tea which she made was sweet.",
+      "The man that I met was polite."
+     ],
+     "e": "الضمير فاعل هنا."
+    },
+    {
+     "q": "Which reduced sentence is correct?",
+     "o": [
+      "The family living next door invited us for dinner.",
+      "The family lived next door invited us for dinner.",
+      "The family live next door invited us for dinner.",
+      "The family who living next door invited us for dinner."
+     ],
+     "e": "V-ing."
+    }
+   ]
+  },
+  {
+   "name": "Relative clauses about hospitality",
+   "questions": [
+    {
+     "q": "What do you call people who always welcome guests warmly?",
+     "o": [
+      "hospitable hosts",
+      "strangers",
+      "travellers",
+      "guests"
+     ],
+     "e": "hospitable hosts."
+    },
+    {
+     "q": "What do you call a place where travellers can sleep for free?",
+     "o": [
+      "a shelter",
+      "a market",
+      "a station",
+      "a factory"
+     ],
+     "e": "shelter."
+    },
+    {
+     "q": "What do you call a person whose car has broken down?",
+     "o": [
+      "a stranded driver",
+      "a guide",
+      "a host",
+      "a passenger"
+     ],
+     "e": "stranded driver."
+    },
+    {
+     "q": "What do you call the day when a festival is celebrated?",
+     "o": [
+      "a feast day",
+      "a weekday",
+      "a school day",
+      "a birthday only"
+     ],
+     "e": "feast day."
+    },
+    {
+     "q": "Which sentence describes a hospitable family?",
+     "o": [
+      "They are the family who always invite travellers for tea.",
+      "They are the family which always invites travellers for tea.",
+      "They are the family whose always invite travellers for tea.",
+      "They are the family where always invite travellers for tea."
+     ],
+     "e": "who."
+    },
+    {
+     "q": "Which sentence describes a kind act?",
+     "o": [
+      "She is the woman who gave me hot soup.",
+      "She is the woman which gave me hot soup.",
+      "She is the woman whose gave me hot soup.",
+      "She is the woman where gave me hot soup."
+     ],
+     "e": "who."
+    },
+    {
+     "q": "Which sentence describes a place?",
+     "o": [
+      "That is the café where the woman bought me tea.",
+      "That is the café which the woman bought me tea.",
+      "That is the café when the woman bought me tea.",
+      "That is the café whose the woman bought me tea."
+     ],
+     "e": "where."
+    },
+    {
+     "q": "Which sentence describes a memory?",
+     "o": [
+      "It was a winter when a stranger helped me.",
+      "It was a winter where a stranger helped me.",
+      "It was a winter which a stranger helped me there.",
+      "It was a winter whose a stranger helped me."
+     ],
+     "e": "when."
+    },
+    {
+     "q": "Which sentence describes a person's possession?",
+     "o": [
+      "She is the neighbour whose garden we admired.",
+      "She is the neighbour who garden we admired.",
+      "She is the neighbour which garden we admired.",
+      "She is the neighbour where garden we admired."
+     ],
+     "e": "whose."
+    },
+    {
+     "q": "Which question uses a relative clause correctly?",
+     "o": [
+      "What do you call someone who helps strangers?",
+      "What do you call someone which helps strangers?",
+      "What do you call someone where helps strangers?",
+      "What do you call someone whose helps strangers?"
+     ],
+     "e": "who."
+    }
+   ]
+  },
+  {
+   "name": "Revision",
+   "questions": [
+    {
+     "q": "In the revision: who helped Magda?",
+     "o": [
+      "an elderly woman",
+      "a police officer",
+      "a young boy",
+      "her cousin"
+     ],
+     "e": "سيدة مسنّة."
+    },
+    {
+     "q": "In the revision: what did the woman give Magda?",
+     "o": [
+      "hot soup and tea",
+      "money and gloves",
+      "a phone and map",
+      "a ride home"
+     ],
+     "e": "حساء وشاي."
+    },
+    {
+     "q": "In the revision: why did Magda open a shelter?",
+     "o": [
+      "to return the kindness she received",
+      "to make money",
+      "to escape the cold",
+      "to meet people"
+     ],
+     "e": "تردّ الجميل."
+    },
+    {
+     "q": "In the revision: which pronoun refers to places?",
+     "o": [
+      "where",
+      "who",
+      "which",
+      "whose"
+     ],
+     "e": "where."
+    },
+    {
+     "q": "In the revision: which pronoun shows possession?",
+     "o": [
+      "whose",
+      "who",
+      "which",
+      "that"
+     ],
+     "e": "whose."
+    },
+    {
+     "q": "In the revision: a non-defining clause is separated by ...",
+     "o": [
+      "commas",
+      "a dash only",
+      "nothing",
+      "brackets only"
+     ],
+     "e": "فواصل."
+    },
+    {
+     "q": "In the revision: which pronoun is not used in non-defining clauses?",
+     "o": [
+      "that",
+      "who",
+      "which",
+      "whose"
+     ],
+     "e": "that."
+    },
+    {
+     "q": "In the revision: we omit the relative pronoun when it is the ...",
+     "o": [
+      "object",
+      "subject",
+      "verb",
+      "adverb"
+     ],
+     "e": "المفعول."
+    },
+    {
+     "q": "In the revision: «the man talking to my father» is reduced from ...",
+     "o": [
+      "the man who is talking to my father",
+      "the man who was talked to",
+      "the man that talked my father",
+      "the man whose father talks"
+     ],
+     "e": "اختزال V-ing."
+    },
+    {
+     "q": "Revision of «A Kind Stranger (Relative Pronouns)» — Lesson 3 is called ...",
+     "o": [
+      "A Kind Stranger",
+      "Hospitality Stories",
+      "Welcoming Strangers",
+      "A Diary"
+     ],
+     "e": "عنوان الدرس."
+    }
+   ]
+  }
+ ]
 });

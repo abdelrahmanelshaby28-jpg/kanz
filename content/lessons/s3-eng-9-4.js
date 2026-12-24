@@ -1,152 +1,1124 @@
 registerLesson({
-  id: "s3-eng-9-4",
-  title: "English – Unit 9, Lesson 4: The Mystery of Black Holes",
-  intro: "Unit 9 — Lesson 4 (pp.198–200). الثقوب السوداء: تنشأ من انهيار نجوم أكبر من الشمس عشرين مرة على الأقل، ولها <b>أفق حدث</b> لا يفلت منه شيء، وفي مركزها <b>تفرّد</b> تتكدّس فيه الكتلة. نوعان: <b>نجمية</b> شائعة، و<b>فائقة الضخامة</b> في مراكز المجرّات. وفي ٢٠١٩ التُقطت أول صورة لظلّ ثقب أسود، فأثبتت نظريات كثيرة.",
-  sections: [
-    { icon: "🌌", h: "What a black hole is", html: `
-      <p>الثقوب السوداء من أشدّ الأجسام جذبًا في الكون: متى عبر شيء <b>«أفق الحدث» (event horizon)</b> لا يمكنه الإفلات. وتنشأ معظمها حين ينفد وقود نجم <b>كتلته ٢٠ ضعف</b> كتلة الشمس على الأقل، فينهار على نفسه في أقل من ثانية، وتُضغط كتلته في نقطة صغيرة جدًّا تُسمّى <b>singularity</b>.</p>
-      <p class="pg">📄 صفحة ١٩٨</p>
-    ` },
-    { icon: "🔭", h: "Types and effects", html: `
-      <p><b>Stellar black holes</b> من انهيار النجوم وهي الأشيع، و<b>supermassive</b> أثقل ملايين أو بلايين المرّات وتقع في مركز معظم المجرّات ومنها <b>درب التبّانة (Milky Way)</b>.</p>
-      <p>تثني الثقوب السوداء <b>الفضاء والزمن</b> حولها، وتنبّأ أينشتاين بذلك قبل أكثر من مئة عام، وفي <b>٢٠١٩</b> التُقطت أول صورة <b>لظلّ</b> ثقب أسود فأثبتت نظريات كثيرة. ورغم سمعتها المخيفة فهي تساعد في تشكيل المجرّات والتحكّم في تطوّرها.</p>
-      <p class="pg">📄 صفحة ١٩٩</p>
-    ` }
-  ],
-  terms: [
-    { t: "black hole", d: "ثقب أسود." },
-    { t: "event horizon", d: "أفق الحدث: حدّ لا رجعة بعده." },
-    { t: "singularity", d: "تفرّد: نقطة تتكدّس فيها الكتلة." },
-    { t: "gravity", d: "الجاذبية." },
-    { t: "compressed", d: "مضغوط." },
-    { t: "galaxy", d: "مجرّة." },
-    { t: "Milky Way", d: "درب التبّانة." },
-    { t: "cosmic", d: "كوني." },
-    { t: "reputation", d: "سمعة." },
-    { t: "astronomer", d: "عالم فلك." },
-    { t: "collapse", d: "ينهار." },
-    { t: "shadow", d: "ظلّ." }
-  ],
-  levels: [
-    { name: "Before you start (1)", questions: [
-      { q: "Most black holes come from ...", o: ["the collapse of very massive stars", "the explosion of planets", "the birth of comets", "the death of moons"], e: "من انهيار نجوم ضخمة." },
-      { q: "If something falls into a black hole, it ...", o: ["cannot escape", "returns at once", "becomes a star", "turns into water"], e: "لا يفلت." },
-      { q: "A black hole pulls things because of its ...", o: ["gravity", "colour", "sound", "temperature"], e: "جاذبيته." },
-      { q: "Black holes are described in the text as ...", o: ["mysterious objects", "ordinary planets", "kinds of stars we can see easily", "man-made machines"], e: "أجسام غامضة." },
-      { q: "The text says black holes are among the most ... objects in the universe.", o: ["fascinating", "boring", "colourful", "small"], e: "fascinating." },
-      { q: "Stars that become black holes are at least ... times heavier than our sun.", o: ["20", "2", "200", "2,000"], e: "٢٠ مرة." },
-      { q: "The centre of a black hole is called a ...", o: ["singularity", "galaxy", "comet", "planet"], e: "singularity." },
-      { q: "Our galaxy is called the ...", o: ["Milky Way", "Solar System", "Andromeda", "Event Horizon"], e: "Milky Way." },
-      { q: "The first photograph of a black hole's shadow was taken in ...", o: ["2019", "1919", "2009", "2029"], e: "٢٠١٩." },
-      { q: "Black holes help control how ... form and evolve.", o: ["galaxies", "oceans", "deserts", "forests"], e: "المجرّات." }
-    ] },
-    { name: "Vocabulary: guess the meaning", questions: [
-      { q: "«compressed» means ...", o: ["pressed into a smaller space", "spread out widely", "heated up", "broken into pieces"], e: "مضغوط." },
-      { q: "«astronomers» are ...", o: ["scientists who study space", "writers of poems", "space travellers", "makers of telescopes only"], e: "علماء فلك." },
-      { q: "To «bend» something means to ...", o: ["curve it", "break it", "paint it", "count it"], e: "يثنيه." },
-      { q: "A «shadow» is ...", o: ["a dark shape made when light is blocked", "a bright light", "a kind of star", "a sound"], e: "ظلّ." },
-      { q: "«theories» are ...", o: ["explanations based on evidence", "certain laws only", "rumours", "questions"], e: "نظريات." },
-      { q: "«reputation» means ...", o: ["the opinion people have of something", "a scientific tool", "a measurement", "a kind of orbit"], e: "سمعة." },
-      { q: "«cosmic» relates to ...", o: ["the universe", "the sea", "the weather", "the human body"], e: "كوني." },
-      { q: "Which word means «a huge system of stars, gas and dust»?", o: ["galaxy", "singularity", "shadow", "horizon"], e: "galaxy." },
-      { q: "Which word means «the force that pulls objects toward each other»?", o: ["gravity", "density", "fuel", "orbit"], e: "gravity." },
-      { q: "Which word means «extremely small point of infinite density»?", o: ["singularity", "universe", "galaxy", "cosmos"], e: "singularity." }
-    ] },
-    { name: "Match word and definition (3a)", questions: [
-      { q: "Which definition matches «universe»?", o: ["everything that exists - space, time, matter and energy", "the galaxy that contains our Solar System", "a huge system of stars, gas and dust", "the point where matter is crushed"], e: "الكون." },
-      { q: "Which definition matches «singularity»?", o: ["the point in a black hole where matter is crushed to infinite density", "the boundary that light cannot cross", "another word for the universe", "the force that pulls objects together"], e: "التفرّد." },
-      { q: "Which definition matches «gravity»?", o: ["the force that pulls objects toward each other, like Earth pulling us down", "everything that exists", "a system of stars and dust", "the shadow of a black hole"], e: "الجاذبية." },
-      { q: "Which definition matches «galaxy»?", o: ["a huge system of stars, gas and dust held together by gravity", "the point of no return", "another word for poetry", "the centre of the Earth"], e: "المجرّة." },
-      { q: "Which definition matches «Milky Way»?", o: ["the galaxy that contains our Solar System", "everything that exists", "a cosmic vacuum cleaner", "the shadow of a star"], e: "درب التبّانة." },
-      { q: "Which definition matches «cosmic»?", o: ["another word for the universe, often used in poetry or science", "relating to the sea", "a type of star", "a measurement of density"], e: "كوني." },
-      { q: "Which word means «the point of no return» in a black hole?", o: ["event horizon", "singularity", "galaxy", "cosmos"], e: "أفق الحدث." },
-      { q: "Which word is closest in meaning to «cosmos»?", o: ["universe", "planet", "moon", "comet"], e: "الكون." },
-      { q: "Which word describes a star that has used up its fuel and fallen inward?", o: ["collapsed", "expanded", "orbited", "reflected"], e: "collapsed." },
-      { q: "Which word means «an incredibly dense object»?", o: ["compressed", "hollow", "transparent", "weightless"], e: "dense/compressed." }
-    ] },
-    { name: "Complete the sentences (3b)", questions: [
-      { q: "Scientists say the ... contains billions of stars, planets and galaxies.", o: ["universe", "event horizon", "singularity", "gravity"], e: "universe." },
-      { q: "A black hole's ... is the point of no return.", o: ["event horizon", "galaxy", "cosmos", "Milky Way"], e: "event horizon." },
-      { q: "At the centre of a black hole lies a ... where density becomes infinite.", o: ["singularity", "galaxy", "universe", "cosmos"], e: "singularity." },
-      { q: "Without ..., people and objects would float away into space.", o: ["gravity", "cosmos", "singularity", "Milky Way"], e: "gravity." },
-      { q: "Our Solar System is part of a large spiral ... of stars and planets.", o: ["galaxy", "singularity", "event horizon", "shadow"], e: "galaxy." },
-      { q: "The ... is the name of the galaxy that contains Earth.", o: ["Milky Way", "cosmos", "singularity", "event horizon"], e: "Milky Way." },
-      { q: "Poets sometimes use the word ... instead of «universe».", o: ["cosmos", "singularity", "gravity", "shadow"], e: "cosmos." },
-      { q: "Nothing can escape once it crosses the ...", o: ["event horizon", "Milky Way", "cosmos", "galaxy"], e: "event horizon." },
-      { q: "The star's mass is ... into an extremely small point.", o: ["compressed", "expanded", "reflected", "postponed"], e: "compressed." },
-      { q: "Black holes act like cosmic vacuum cleaners that suck up nearby ...", o: ["matter and energy", "light and sound", "water and air", "stars and moons"], e: "المادة والطاقة." }
-    ] },
-    { name: "Comprehension: how they form", questions: [
-      { q: "How are most black holes created?", o: ["when massive stars reach the end of their lives and collapse", "when planets crash into each other", "when comets melt", "when galaxies stop moving"], e: "انهيار النجوم الضخمة." },
-      { q: "A star that becomes a black hole is at least ... heavier than our sun.", o: ["20 times", "2 times", "100 times", "1,000 times"], e: "٢٠ ضعفًا." },
-      { q: "The collapse happens in ...", o: ["less than a second", "a million years", "a hundred years", "one day"], e: "أقل من ثانية." },
-      { q: "The star collapses under its own ...", o: ["gravity", "heat", "light", "shadow"], e: "جاذبيته." },
-      { q: "What is created when the star collapses?", o: ["an incredibly dense object with a singularity", "a new planet", "a comet", "a cloud of water"], e: "جسم كثيف جدًّا." },
-      { q: "When do giant stars collapse?", o: ["when they run out of fuel", "when they are born", "when they are photographed", "when they change colour"], e: "عند نفاد الوقود." },
-      { q: "What is compressed into the singularity?", o: ["all the star's mass", "only its light", "only its heat", "nothing"], e: "كل كتلة النجم." },
-      { q: "What makes a black hole so powerful?", o: ["its extremely strong gravitational pull", "its bright light", "its loud sound", "its low temperature"], e: "جاذبيته القوية." },
-      { q: "Once something crosses the event horizon, it ...", o: ["cannot escape", "escapes quickly", "becomes light", "stops existing at once"], e: "لا يفلت." },
-      { q: "Which word best describes the singularity's density?", o: ["infinite", "zero", "average", "light"], e: "infinite." }
-    ] },
-    { name: "Comprehension: types of black holes", questions: [
-      { q: "What are the two main types of black holes mentioned?", o: ["stellar and supermassive", "stellar and planetary", "cosmic and solar", "small and hollow"], e: "نجمية وفائقة الضخامة." },
-      { q: "Stellar black holes are formed from ...", o: ["collapsed stars", "collapsed planets", "collapsed galaxies", "empty space"], e: "انهيار النجوم." },
-      { q: "Which type is the most common?", o: ["stellar black holes", "supermassive black holes", "mini black holes", "cosmic black holes"], e: "النجمية." },
-      { q: "Supermassive black holes can be ... heavier than our sun.", o: ["millions or billions of times", "twice", "twenty times", "a hundred times"], e: "ملايين أو بلايين المرّات." },
-      { q: "Where do supermassive black holes sit?", o: ["at the centre of most galaxies", "inside the sun", "between planets", "at the edge of the Solar System"], e: "في مراكز المجرّات." },
-      { q: "Which galaxy has a supermassive black hole at its centre?", o: ["our own Milky Way", "no galaxy", "only Andromeda", "only the Solar System"], e: "مجرّتنا." },
-      { q: "Which statement about supermassive black holes is true?", o: ["They are typically found at the centre of galaxies.", "They are formed from a single star.", "They are the most common type.", "They are smaller than stellar black holes."], e: "في المراكز." },
-      { q: "Black holes can bend ...", o: ["space and time around them", "only light, never time", "only water", "nothing at all"], e: "الفضاء والزمن." },
-      { q: "Who predicted that black holes bend space and time?", o: ["Einstein", "Newton", "Darwin", "Pasteur"], e: "أينشتاين." },
-      { q: "When was the first photograph of a black hole's shadow captured?", o: ["in 2019", "in 1919", "in 1999", "in 2020"], e: "٢٠١٩." }
-    ] },
-    { name: "Choose the correct answer (3c)", questions: [
-      { q: "Which of the following is true about supermassive black holes?", o: ["They are typically found at the centre of galaxies.", "They are formed from the collapse of a single star.", "They are the most common type of black holes.", "They are smaller than stellar black holes."], e: "في المراكز." },
-      { q: "What is the «singularity» of a black hole?", o: ["The point where a star's mass is compressed into an extremely small point.", "A region of space where stars are formed.", "The name for a black hole with a mass greater than our sun.", "The boundary that light cannot cross."], e: "نقطة التكدّس." },
-      { q: "What is the «event horizon»?", o: ["the boundary that light cannot cross", "the centre of the galaxy", "a type of star", "a kind of telescope"], e: "الحدّ الذي لا يعبره الضوء." },
-      { q: "The photograph of 2019 helped to ...", o: ["prove many theories about black holes", "create a new black hole", "stop a black hole", "build a telescope on Mars"], e: "إثبات النظريات." },
-      { q: "Despite their fearsome reputation, black holes ...", o: ["play an important role in shaping the universe", "destroy the whole universe", "have no effect on galaxies", "are only imaginary"], e: "دور مهم." },
-      { q: "Black holes act like cosmic ...", o: ["vacuum cleaners", "telescopes", "mirrors", "engines"], e: "مكانس كهربائية كونية." },
-      { q: "What do black holes help control?", o: ["how galaxies form and evolve", "the weather on Earth", "the tides of the sea", "the growth of plants"], e: "تكوّن المجرّات." },
-      { q: "The text says modern technology has allowed us to ...", o: ["observe the effect directly", "create black holes", "travel through them", "photograph the sun's centre"], e: "المراقبة المباشرة." },
-      { q: "Einstein predicted the bending of space and time over ... ago.", o: ["100 years", "10 years", "1,000 years", "500 years"], e: "أكثر من ١٠٠ عام." },
-      { q: "Which of these is NOT mentioned as a type of black hole?", o: ["planetary black hole", "stellar black hole", "supermassive black hole", "black hole at a galaxy's centre"], e: "planetary غير مذكور." }
-    ] },
-    { name: "Answer the questions (3d)", questions: [
-      { q: "How are most black holes created, according to the text?", o: ["massive stars collapse at the end of their lives", "two planets crash together", "a comet loses its tail", "a galaxy stops rotating"], e: "انهيار النجوم." },
-      { q: "Which two kinds of black holes does the passage describe?", o: ["stellar and supermassive", "stellar and planetary", "solar and lunar", "cosmic and atomic"], e: "نجمية وفائقة الضخامة." },
-      { q: "What did scientists achieve in 2019?", o: ["They captured the first photograph of a black hole's shadow.", "They created a black hole in a lab.", "They travelled inside a black hole.", "They counted every black hole."], e: "أول صورة للظلّ." },
-      { q: "What positive role do black holes play?", o: ["They help control how galaxies form and evolve.", "They make stars brighter.", "They keep the Earth warm.", "They clean the atmosphere."], e: "تشكيل المجرّات." },
-      { q: "What did the 2019 photograph help to prove?", o: ["many theories about black holes", "that black holes do not exist", "that the sun is a black hole", "that light can escape"], e: "نظريات كثيرة." },
-      { q: "What happens when a giant star runs out of fuel?", o: ["It collapses under its own gravity.", "It turns into a planet.", "It stops moving for ever.", "It becomes a comet."], e: "ينهار." },
-      { q: "What is the difference between stellar and supermassive black holes?", o: ["their mass and how they formed", "their colour only", "their age only", "nothing at all"], e: "الكتلة والتكوين." },
-      { q: "Why is the event horizon important?", o: ["It is the point of no return.", "It is the brightest part of a black hole.", "It is where stars are born.", "It is the edge of the universe."], e: "نقطة اللاعودة." },
-      { q: "How do black holes affect nearby matter?", o: ["They suck it up like cosmic vacuum cleaners.", "They push it away for ever.", "They turn it into water.", "They leave it unchanged."], e: "تمتصّها." },
-      { q: "Which statement best summarises the passage?", o: ["Black holes are powerful, mysterious objects that shape the universe.", "Black holes are small and harmless.", "Black holes were discovered in 2019.", "Black holes are a kind of planet."], e: "ملخّص." }
-    ] },
-    { name: "Word forms and phrases", questions: [
-      { q: "The noun from «compress» is ...", o: ["compression", "compressing", "compressed", "compressor only"], e: "compression." },
-      { q: "The noun from «predict» is ...", o: ["prediction", "predicting", "predicted", "predictable"], e: "prediction." },
-      { q: "The noun from «observe» is ...", o: ["observation", "observing", "observant", "observable"], e: "observation." },
-      { q: "The adjective from «mystery» is ...", o: ["mysterious", "mysteriously", "mysteries", "mystify"], e: "mysterious." },
-      { q: "Something that cannot be escaped is ...", o: ["inescapable", "escapable", "escaping", "escape"], e: "inescapable." },
-      { q: "«at least 20 times heavier» means ...", o: ["20 times or more", "exactly 20 times", "less than 20 times", "about 20 grams"], e: "٢٠ أو أكثر." },
-      { q: "«in less than a second» means ...", o: ["in under one second", "in more than a second", "in exactly a second", "after a minute"], e: "أقل من ثانية." },
-      { q: "«point of no return» means ...", o: ["a point after which you cannot go back", "a point you can return to freely", "the start of a journey", "the end of a road"], e: "نقطة اللاعودة." },
-      { q: "Which phrase means «despite their fearsome reputation»?", o: ["although people think of them as frightening", "because they are famous", "since they are small", "unless they are seen"], e: "رغم سمعتها المخيفة." },
-      { q: "The plural of «galaxy» is ...", o: ["galaxies", "galaxys", "galaxyes", "galaxy"], e: "galaxies." }
-    ] },
-    { name: "Revision", questions: [
-      { q: "In the revision: black holes form when massive stars ...", o: ["collapse", "expand", "explode into planets", "freeze"], e: "تنهار." },
-      { q: "In the revision: the boundary nothing escapes is the ...", o: ["event horizon", "singularity", "galaxy", "cosmos"], e: "أفق الحدث." },
-      { q: "In the revision: the two types are ...", o: ["stellar and supermassive", "solar and lunar", "small and large", "hot and cold"], e: "نجمية وفائقة الضخامة." },
-      { q: "In the revision: supermassive black holes sit at the centre of ...", o: ["galaxies", "planets", "oceans", "mountains"], e: "المجرّات." },
-      { q: "In the revision: the first photo of a black hole's shadow was taken in ...", o: ["2019", "1999", "2009", "2020"], e: "٢٠١٩." },
-      { q: "In the revision: who predicted the bending of space and time?", o: ["Einstein", "Newton", "Galileo", "Darwin"], e: "أينشتاين." },
-      { q: "In the revision: black holes help shape ...", o: ["galaxies", "rivers", "cities", "forests"], e: "المجرّات." },
-      { q: "In the revision: what is compressed at the centre of a black hole?", o: ["the star's mass", "only light", "only heat", "nothing"], e: "كتلة النجم." },
-      { q: "In the revision: which word means «the force that pulls objects together»?", o: ["gravity", "density", "shadow", "orbit"], e: "الجاذبية." },
-      { q: "In the revision: Lesson 4 is called ...", o: ["The Mystery of Black Holes", "Universe's Mysteries", "A Mystery Story", "Misconception"], e: "عنوان الدرس." }
-    ] }
-  ]
+ "id": "s3-eng-9-4",
+ "title": "English – Unit 9, Lesson 4: The Mystery of Black Holes",
+ "intro": "Unit 9 — Lesson 4 (pp.198–200). الثقوب السوداء: تنشأ من انهيار نجوم أكبر من الشمس عشرين مرة على الأقل، ولها <b>أفق حدث</b> لا يفلت منه شيء، وفي مركزها <b>تفرّد</b> تتكدّس فيه الكتلة. نوعان: <b>نجمية</b> شائعة، و<b>فائقة الضخامة</b> في مراكز المجرّات. وفي ٢٠١٩ التُقطت أول صورة لظلّ ثقب أسود، فأثبتت نظريات كثيرة.",
+ "sections": [
+  {
+   "icon": "🌌",
+   "h": "What a black hole is",
+   "html": "\n      <p>الثقوب السوداء من أشدّ الأجسام جذبًا في الكون: متى عبر شيء <b>«أفق الحدث» (event horizon)</b> لا يمكنه الإفلات. وتنشأ معظمها حين ينفد وقود نجم <b>كتلته ٢٠ ضعف</b> كتلة الشمس على الأقل، فينهار على نفسه في أقل من ثانية، وتُضغط كتلته في نقطة صغيرة جدًّا تُسمّى <b>singularity</b>.</p>\n      \n    "
+  },
+  {
+   "icon": "🔭",
+   "h": "Types and effects",
+   "html": "\n      <p><b>Stellar black holes</b> من انهيار النجوم وهي الأشيع، و<b>supermassive</b> أثقل ملايين أو بلايين المرّات وتقع في مركز معظم المجرّات ومنها <b>درب التبّانة (Milky Way)</b>.</p>\n      <p>تثني الثقوب السوداء <b>الفضاء والزمن</b> حولها، وتنبّأ أينشتاين بذلك قبل أكثر من مئة عام، وفي <b>٢٠١٩</b> التُقطت أول صورة <b>لظلّ</b> ثقب أسود فأثبتت نظريات كثيرة. ورغم سمعتها المخيفة فهي تساعد في تشكيل المجرّات والتحكّم في تطوّرها.</p>\n      \n    "
+  },
+  {
+   "icon": "📘",
+   "h": "From the book, pp. 198–199: The Mystery of Black Holes",
+   "html": "<p>From the book, pages 198–199:</p><p>Black holes are among the most fascinating and mysterious objects in the universe. These cosmic giants have such strong gravitational pull that nothing can escape once it crosses the “event horizon”.</p><p>Most black holes are created when massive stars, at least 20 times heavier than our sun, reach the end of their lives.</p><p>When these giant stars run out of fuel, they collapse under their own gravity in less than a second.</p><p>This creates an incredibly dense object where all the star’s mass is compressed into an extremely small point called a singularity.</p><p>Stellar black holes, formed from collapsed stars, are the most common. There are also supermassive black holes that can be millions or billions of times heavier than our sun.</p><p>Despite their fearsome reputation, black holes play an important role in shaping the universe.</p><p>Definitions: galaxy = a huge system of stars, gas, and dust held together by gravity; gravity = the force that pulls objects toward each other; singularity = the point in a black hole where matter is crushed to infinite density; universe = everything that exists.</p><p>The “point of no return” in a black hole is the event horizon.</p><p class=\"pg\">📄 صفحة ١٩٩</p>"
+  }
+ ],
+ "terms": [
+  {
+   "t": "black hole",
+   "d": "ثقب أسود."
+  },
+  {
+   "t": "event horizon",
+   "d": "أفق الحدث: حدّ لا رجعة بعده."
+  },
+  {
+   "t": "singularity",
+   "d": "تفرّد: نقطة تتكدّس فيها الكتلة."
+  },
+  {
+   "t": "gravity",
+   "d": "الجاذبية."
+  },
+  {
+   "t": "compressed",
+   "d": "مضغوط."
+  },
+  {
+   "t": "galaxy",
+   "d": "مجرّة."
+  },
+  {
+   "t": "Milky Way",
+   "d": "درب التبّانة."
+  },
+  {
+   "t": "cosmic",
+   "d": "كوني."
+  },
+  {
+   "t": "reputation",
+   "d": "سمعة."
+  },
+  {
+   "t": "astronomer",
+   "d": "عالم فلك."
+  },
+  {
+   "t": "collapse",
+   "d": "ينهار."
+  },
+  {
+   "t": "shadow",
+   "d": "ظلّ."
+  }
+ ],
+ "levels": [
+  {
+   "name": "Before you start (1)",
+   "questions": [
+    {
+     "q": "Most black holes come from ...",
+     "o": [
+      "the collapse of very massive stars",
+      "the explosion of planets",
+      "the birth of comets",
+      "the death of moons"
+     ],
+     "e": "من انهيار نجوم ضخمة."
+    },
+    {
+     "q": "If something falls into a black hole, it ...",
+     "o": [
+      "cannot escape",
+      "returns at once",
+      "becomes a star",
+      "turns into water"
+     ],
+     "e": "لا يفلت."
+    },
+    {
+     "q": "A black hole pulls things because of its ...",
+     "o": [
+      "gravity",
+      "colour",
+      "sound",
+      "temperature"
+     ],
+     "e": "جاذبيته."
+    },
+    {
+     "q": "Black holes are described in the text as ...",
+     "o": [
+      "mysterious objects",
+      "ordinary planets",
+      "kinds of stars we can see easily",
+      "man-made machines"
+     ],
+     "e": "أجسام غامضة."
+    },
+    {
+     "q": "The text says black holes are among the most ... objects in the universe.",
+     "o": [
+      "fascinating",
+      "boring",
+      "colourful",
+      "small"
+     ],
+     "e": "fascinating."
+    },
+    {
+     "q": "Stars that become black holes are at least ... times heavier than our sun.",
+     "o": [
+      "20",
+      "2",
+      "200",
+      "2,000"
+     ],
+     "e": "٢٠ مرة."
+    },
+    {
+     "q": "The centre of a black hole is called a ...",
+     "o": [
+      "singularity",
+      "galaxy",
+      "comet",
+      "planet"
+     ],
+     "e": "singularity."
+    },
+    {
+     "q": "Our galaxy is called the ...",
+     "o": [
+      "Milky Way",
+      "Solar System",
+      "Andromeda",
+      "Event Horizon"
+     ],
+     "e": "Milky Way."
+    },
+    {
+     "q": "The first photograph of a black hole's shadow was taken in ...",
+     "o": [
+      "2019",
+      "1919",
+      "2009",
+      "2029"
+     ],
+     "e": "٢٠١٩."
+    },
+    {
+     "q": "Black holes help control how ... form and evolve.",
+     "o": [
+      "galaxies",
+      "oceans",
+      "deserts",
+      "forests"
+     ],
+     "e": "المجرّات."
+    }
+   ]
+  },
+  {
+   "name": "Vocabulary: guess the meaning",
+   "questions": [
+    {
+     "q": "«compressed» means ...",
+     "o": [
+      "pressed into a smaller space",
+      "spread out widely",
+      "heated up",
+      "broken into pieces"
+     ],
+     "e": "مضغوط."
+    },
+    {
+     "q": "«astronomers» are ...",
+     "o": [
+      "scientists who study space",
+      "writers of poems",
+      "space travellers",
+      "makers of telescopes only"
+     ],
+     "e": "علماء فلك."
+    },
+    {
+     "q": "To «bend» something means to ...",
+     "o": [
+      "curve it",
+      "break it",
+      "paint it",
+      "count it"
+     ],
+     "e": "يثنيه."
+    },
+    {
+     "q": "A «shadow» is ...",
+     "o": [
+      "a dark shape made when light is blocked",
+      "a bright light",
+      "a kind of star",
+      "a sound"
+     ],
+     "e": "ظلّ."
+    },
+    {
+     "q": "«theories» are ...",
+     "o": [
+      "explanations based on evidence",
+      "certain laws only",
+      "rumours",
+      "questions"
+     ],
+     "e": "نظريات."
+    },
+    {
+     "q": "«reputation» means ...",
+     "o": [
+      "the opinion people have of something",
+      "a scientific tool",
+      "a measurement",
+      "a kind of orbit"
+     ],
+     "e": "سمعة."
+    },
+    {
+     "q": "«cosmic» relates to ...",
+     "o": [
+      "the universe",
+      "the sea",
+      "the weather",
+      "the human body"
+     ],
+     "e": "كوني."
+    },
+    {
+     "q": "Which word means «a huge system of stars, gas and dust»?",
+     "o": [
+      "galaxy",
+      "singularity",
+      "shadow",
+      "horizon"
+     ],
+     "e": "galaxy."
+    },
+    {
+     "q": "Which word means «the force that pulls objects toward each other»?",
+     "o": [
+      "gravity",
+      "density",
+      "fuel",
+      "orbit"
+     ],
+     "e": "gravity."
+    },
+    {
+     "q": "Which word means «extremely small point of infinite density»?",
+     "o": [
+      "singularity",
+      "universe",
+      "galaxy",
+      "cosmos"
+     ],
+     "e": "singularity."
+    }
+   ]
+  },
+  {
+   "name": "Match word and definition (3a)",
+   "questions": [
+    {
+     "q": "Which definition matches «universe»?",
+     "o": [
+      "everything that exists - space, time, matter and energy",
+      "the galaxy that contains our Solar System",
+      "a huge system of stars, gas and dust",
+      "the point where matter is crushed"
+     ],
+     "e": "الكون."
+    },
+    {
+     "q": "Which definition matches «singularity»?",
+     "o": [
+      "the point in a black hole where matter is crushed to infinite density",
+      "the boundary that light cannot cross",
+      "another word for the universe",
+      "the force that pulls objects together"
+     ],
+     "e": "التفرّد."
+    },
+    {
+     "q": "Which definition matches «gravity»?",
+     "o": [
+      "the force that pulls objects toward each other, like Earth pulling us down",
+      "everything that exists",
+      "a system of stars and dust",
+      "the shadow of a black hole"
+     ],
+     "e": "الجاذبية."
+    },
+    {
+     "q": "Which definition matches «galaxy»?",
+     "o": [
+      "a huge system of stars, gas and dust held together by gravity",
+      "the point of no return",
+      "another word for poetry",
+      "the centre of the Earth"
+     ],
+     "e": "المجرّة."
+    },
+    {
+     "q": "Which definition matches «Milky Way»?",
+     "o": [
+      "the galaxy that contains our Solar System",
+      "everything that exists",
+      "a cosmic vacuum cleaner",
+      "the shadow of a star"
+     ],
+     "e": "درب التبّانة."
+    },
+    {
+     "q": "Which definition matches «cosmic»?",
+     "o": [
+      "another word for the universe, often used in poetry or science",
+      "relating to the sea",
+      "a type of star",
+      "a measurement of density"
+     ],
+     "e": "كوني."
+    },
+    {
+     "q": "Which word means «the point of no return» in a black hole?",
+     "o": [
+      "event horizon",
+      "singularity",
+      "galaxy",
+      "cosmos"
+     ],
+     "e": "أفق الحدث."
+    },
+    {
+     "q": "Which word is closest in meaning to «cosmos»?",
+     "o": [
+      "universe",
+      "planet",
+      "moon",
+      "comet"
+     ],
+     "e": "الكون."
+    },
+    {
+     "q": "Which word describes a star that has used up its fuel and fallen inward?",
+     "o": [
+      "collapsed",
+      "expanded",
+      "orbited",
+      "reflected"
+     ],
+     "e": "collapsed."
+    },
+    {
+     "q": "Which word means «an incredibly dense object»?",
+     "o": [
+      "compressed",
+      "hollow",
+      "transparent",
+      "weightless"
+     ],
+     "e": "dense/compressed."
+    }
+   ]
+  },
+  {
+   "name": "Complete the sentences (3b)",
+   "questions": [
+    {
+     "q": "Scientists say the ... contains billions of stars, planets and galaxies.",
+     "o": [
+      "universe",
+      "event horizon",
+      "singularity",
+      "gravity"
+     ],
+     "e": "universe."
+    },
+    {
+     "q": "A black hole's ... is the point of no return.",
+     "o": [
+      "event horizon",
+      "galaxy",
+      "cosmos",
+      "Milky Way"
+     ],
+     "e": "event horizon."
+    },
+    {
+     "q": "At the centre of a black hole lies a ... where density becomes infinite.",
+     "o": [
+      "singularity",
+      "galaxy",
+      "universe",
+      "cosmos"
+     ],
+     "e": "singularity."
+    },
+    {
+     "q": "Without ..., people and objects would float away into space.",
+     "o": [
+      "gravity",
+      "cosmos",
+      "singularity",
+      "Milky Way"
+     ],
+     "e": "gravity."
+    },
+    {
+     "q": "Our Solar System is part of a large spiral ... of stars and planets.",
+     "o": [
+      "galaxy",
+      "singularity",
+      "event horizon",
+      "shadow"
+     ],
+     "e": "galaxy."
+    },
+    {
+     "q": "The ... is the name of the galaxy that contains Earth.",
+     "o": [
+      "Milky Way",
+      "cosmos",
+      "singularity",
+      "event horizon"
+     ],
+     "e": "Milky Way."
+    },
+    {
+     "q": "Poets sometimes use the word ... instead of «universe».",
+     "o": [
+      "cosmos",
+      "singularity",
+      "gravity",
+      "shadow"
+     ],
+     "e": "cosmos."
+    },
+    {
+     "q": "Nothing can escape once it crosses the ...",
+     "o": [
+      "event horizon",
+      "Milky Way",
+      "cosmos",
+      "galaxy"
+     ],
+     "e": "event horizon."
+    },
+    {
+     "q": "The star's mass is ... into an extremely small point.",
+     "o": [
+      "compressed",
+      "expanded",
+      "reflected",
+      "postponed"
+     ],
+     "e": "compressed."
+    },
+    {
+     "q": "Black holes act like cosmic vacuum cleaners that suck up nearby ...",
+     "o": [
+      "matter and energy",
+      "light and sound",
+      "water and air",
+      "stars and moons"
+     ],
+     "e": "المادة والطاقة."
+    }
+   ]
+  },
+  {
+   "name": "Comprehension: how they form",
+   "questions": [
+    {
+     "q": "How are most black holes created?",
+     "o": [
+      "when massive stars reach the end of their lives and collapse",
+      "when planets crash into each other",
+      "when comets melt",
+      "when galaxies stop moving"
+     ],
+     "e": "انهيار النجوم الضخمة."
+    },
+    {
+     "q": "A star that becomes a black hole is at least ... heavier than our sun.",
+     "o": [
+      "20 times",
+      "2 times",
+      "100 times",
+      "1,000 times"
+     ],
+     "e": "٢٠ ضعفًا."
+    },
+    {
+     "q": "The collapse happens in ...",
+     "o": [
+      "less than a second",
+      "a million years",
+      "a hundred years",
+      "one day"
+     ],
+     "e": "أقل من ثانية."
+    },
+    {
+     "q": "The star collapses under its own ...",
+     "o": [
+      "gravity",
+      "heat",
+      "light",
+      "shadow"
+     ],
+     "e": "جاذبيته."
+    },
+    {
+     "q": "What is created when the star collapses?",
+     "o": [
+      "an incredibly dense object with a singularity",
+      "a new planet",
+      "a comet",
+      "a cloud of water"
+     ],
+     "e": "جسم كثيف جدًّا."
+    },
+    {
+     "q": "When do giant stars collapse?",
+     "o": [
+      "when they run out of fuel",
+      "when they are born",
+      "when they are photographed",
+      "when they change colour"
+     ],
+     "e": "عند نفاد الوقود."
+    },
+    {
+     "q": "What is compressed into the singularity?",
+     "o": [
+      "all the star's mass",
+      "only its light",
+      "only its heat",
+      "nothing"
+     ],
+     "e": "كل كتلة النجم."
+    },
+    {
+     "q": "What makes a black hole so powerful?",
+     "o": [
+      "its extremely strong gravitational pull",
+      "its bright light",
+      "its loud sound",
+      "its low temperature"
+     ],
+     "e": "جاذبيته القوية."
+    },
+    {
+     "q": "Once something crosses the event horizon, it ...",
+     "o": [
+      "cannot escape",
+      "escapes quickly",
+      "becomes light",
+      "stops existing at once"
+     ],
+     "e": "لا يفلت."
+    },
+    {
+     "q": "Which word best describes the singularity's density?",
+     "o": [
+      "infinite",
+      "zero",
+      "average",
+      "light"
+     ],
+     "e": "infinite."
+    }
+   ]
+  },
+  {
+   "name": "Comprehension: types of black holes",
+   "questions": [
+    {
+     "q": "What are the two main types of black holes mentioned?",
+     "o": [
+      "stellar and supermassive",
+      "stellar and planetary",
+      "cosmic and solar",
+      "small and hollow"
+     ],
+     "e": "نجمية وفائقة الضخامة."
+    },
+    {
+     "q": "Stellar black holes are formed from ...",
+     "o": [
+      "collapsed stars",
+      "collapsed planets",
+      "collapsed galaxies",
+      "empty space"
+     ],
+     "e": "انهيار النجوم."
+    },
+    {
+     "q": "Which type is the most common?",
+     "o": [
+      "stellar black holes",
+      "supermassive black holes",
+      "mini black holes",
+      "cosmic black holes"
+     ],
+     "e": "النجمية."
+    },
+    {
+     "q": "Supermassive black holes can be ... heavier than our sun.",
+     "o": [
+      "millions or billions of times",
+      "twice",
+      "twenty times",
+      "a hundred times"
+     ],
+     "e": "ملايين أو بلايين المرّات."
+    },
+    {
+     "q": "Where do supermassive black holes sit?",
+     "o": [
+      "at the centre of most galaxies",
+      "inside the sun",
+      "between planets",
+      "at the edge of the Solar System"
+     ],
+     "e": "في مراكز المجرّات."
+    },
+    {
+     "q": "Which galaxy has a supermassive black hole at its centre?",
+     "o": [
+      "our own Milky Way",
+      "no galaxy",
+      "only Andromeda",
+      "only the Solar System"
+     ],
+     "e": "مجرّتنا."
+    },
+    {
+     "q": "Which statement about supermassive black holes is true?",
+     "o": [
+      "They are typically found at the centre of galaxies.",
+      "They are formed from a single star.",
+      "They are the most common type.",
+      "They are smaller than stellar black holes."
+     ],
+     "e": "في المراكز."
+    },
+    {
+     "q": "Black holes can bend ...",
+     "o": [
+      "space and time around them",
+      "only light, never time",
+      "only water",
+      "nothing at all"
+     ],
+     "e": "الفضاء والزمن."
+    },
+    {
+     "q": "Who predicted that black holes bend space and time?",
+     "o": [
+      "Einstein",
+      "Newton",
+      "Darwin",
+      "Pasteur"
+     ],
+     "e": "أينشتاين."
+    },
+    {
+     "q": "When was the first photograph of a black hole's shadow captured?",
+     "o": [
+      "in 2019",
+      "in 1919",
+      "in 1999",
+      "in 2020"
+     ],
+     "e": "٢٠١٩."
+    }
+   ]
+  },
+  {
+   "name": "Choose the correct answer (3c)",
+   "questions": [
+    {
+     "q": "Which of the following is true about supermassive black holes?",
+     "o": [
+      "They are typically found at the centre of galaxies.",
+      "They are formed from the collapse of a single star.",
+      "They are the most common type of black holes.",
+      "They are smaller than stellar black holes."
+     ],
+     "e": "في المراكز."
+    },
+    {
+     "q": "What is the «singularity» of a black hole?",
+     "o": [
+      "The point where a star's mass is compressed into an extremely small point.",
+      "A region of space where stars are formed.",
+      "The name for a black hole with a mass greater than our sun.",
+      "The boundary that light cannot cross."
+     ],
+     "e": "نقطة التكدّس."
+    },
+    {
+     "q": "Complete from the book, page 198: «When these giant stars run out of fuel, they ...... under their own gravity in less than a second.»",
+     "o": [
+      "collapse",
+      "giant",
+      "stars",
+      "under"
+     ],
+     "e": "From the book, page 198."
+    },
+    {
+     "q": "The photograph of 2019 helped to ...",
+     "o": [
+      "prove many theories about black holes",
+      "create a new black hole",
+      "stop a black hole",
+      "build a telescope on Mars"
+     ],
+     "e": "إثبات النظريات."
+    },
+    {
+     "q": "Despite their fearsome reputation, black holes ...",
+     "o": [
+      "play an important role in shaping the universe",
+      "destroy the whole universe",
+      "have no effect on galaxies",
+      "are only imaginary"
+     ],
+     "e": "دور مهم."
+    },
+    {
+     "q": "Black holes act like cosmic ...",
+     "o": [
+      "vacuum cleaners",
+      "telescopes",
+      "mirrors",
+      "engines"
+     ],
+     "e": "مكانس كهربائية كونية."
+    },
+    {
+     "q": "What do black holes help control?",
+     "o": [
+      "how galaxies form and evolve",
+      "the weather on Earth",
+      "the tides of the sea",
+      "the growth of plants"
+     ],
+     "e": "تكوّن المجرّات."
+    },
+    {
+     "q": "The text says modern technology has allowed us to ...",
+     "o": [
+      "observe the effect directly",
+      "create black holes",
+      "travel through them",
+      "photograph the sun's centre"
+     ],
+     "e": "المراقبة المباشرة."
+    },
+    {
+     "q": "Einstein predicted the bending of space and time over ... ago.",
+     "o": [
+      "100 years",
+      "10 years",
+      "1,000 years",
+      "500 years"
+     ],
+     "e": "أكثر من ١٠٠ عام."
+    },
+    {
+     "q": "Which of these is NOT mentioned as a type of black hole?",
+     "o": [
+      "planetary black hole",
+      "stellar black hole",
+      "supermassive black hole",
+      "black hole at a galaxy's centre"
+     ],
+     "e": "planetary غير مذكور."
+    }
+   ]
+  },
+  {
+   "name": "Answer the questions (3d)",
+   "questions": [
+    {
+     "q": "How are most black holes created, according to the text?",
+     "o": [
+      "massive stars collapse at the end of their lives",
+      "two planets crash together",
+      "a comet loses its tail",
+      "a galaxy stops rotating"
+     ],
+     "e": "انهيار النجوم."
+    },
+    {
+     "q": "Which two kinds of black holes does the passage describe?",
+     "o": [
+      "stellar and supermassive",
+      "stellar and planetary",
+      "solar and lunar",
+      "cosmic and atomic"
+     ],
+     "e": "نجمية وفائقة الضخامة."
+    },
+    {
+     "q": "What did scientists achieve in 2019?",
+     "o": [
+      "They captured the first photograph of a black hole's shadow.",
+      "They created a black hole in a lab.",
+      "They travelled inside a black hole.",
+      "They counted every black hole."
+     ],
+     "e": "أول صورة للظلّ."
+    },
+    {
+     "q": "What positive role do black holes play?",
+     "o": [
+      "They help control how galaxies form and evolve.",
+      "They make stars brighter.",
+      "They keep the Earth warm.",
+      "They clean the atmosphere."
+     ],
+     "e": "تشكيل المجرّات."
+    },
+    {
+     "q": "What did the 2019 photograph help to prove?",
+     "o": [
+      "many theories about black holes",
+      "that black holes do not exist",
+      "that the sun is a black hole",
+      "that light can escape"
+     ],
+     "e": "نظريات كثيرة."
+    },
+    {
+     "q": "What happens when a giant star runs out of fuel?",
+     "o": [
+      "It collapses under its own gravity.",
+      "It turns into a planet.",
+      "It stops moving for ever.",
+      "It becomes a comet."
+     ],
+     "e": "ينهار."
+    },
+    {
+     "q": "What is the difference between stellar and supermassive black holes?",
+     "o": [
+      "their mass and how they formed",
+      "their colour only",
+      "their age only",
+      "nothing at all"
+     ],
+     "e": "الكتلة والتكوين."
+    },
+    {
+     "q": "Why is the event horizon important?",
+     "o": [
+      "It is the point of no return.",
+      "It is the brightest part of a black hole.",
+      "It is where stars are born.",
+      "It is the edge of the universe."
+     ],
+     "e": "نقطة اللاعودة."
+    },
+    {
+     "q": "How do black holes affect nearby matter?",
+     "o": [
+      "They suck it up like cosmic vacuum cleaners.",
+      "They push it away for ever.",
+      "They turn it into water.",
+      "They leave it unchanged."
+     ],
+     "e": "تمتصّها."
+    },
+    {
+     "q": "Which statement best summarises the passage?",
+     "o": [
+      "Black holes are powerful, mysterious objects that shape the universe.",
+      "Black holes are small and harmless.",
+      "Black holes were discovered in 2019.",
+      "Black holes are a kind of planet."
+     ],
+     "e": "ملخّص."
+    }
+   ]
+  },
+  {
+   "name": "Word forms and phrases",
+   "questions": [
+    {
+     "q": "The noun from «compress» is ...",
+     "o": [
+      "compression",
+      "compressing",
+      "compressed",
+      "compressor only"
+     ],
+     "e": "compression."
+    },
+    {
+     "q": "Complete from the book, page 198: «This creates an incredibly dense object where all the star’s mass is compressed into an extremely small point called a .......»",
+     "o": [
+      "singularity",
+      "creates",
+      "incredibly",
+      "dense"
+     ],
+     "e": "From the book, page 198."
+    },
+    {
+     "q": "The noun from «observe» is ...",
+     "o": [
+      "observation",
+      "observing",
+      "observant",
+      "observable"
+     ],
+     "e": "observation."
+    },
+    {
+     "q": "Complete from the book, page 198: «Stellar black holes, formed from ...... stars, are the most common.»",
+     "o": [
+      "collapsed",
+      "Stellar",
+      "black",
+      "holes"
+     ],
+     "e": "From the book, page 198."
+    },
+    {
+     "q": "Something that cannot be escaped is ...",
+     "o": [
+      "inescapable",
+      "escapable",
+      "escaping",
+      "escape"
+     ],
+     "e": "inescapable."
+    },
+    {
+     "q": "«at least 20 times heavier» means ...",
+     "o": [
+      "20 times or more",
+      "exactly 20 times",
+      "less than 20 times",
+      "about 20 grams"
+     ],
+     "e": "٢٠ أو أكثر."
+    },
+    {
+     "q": "«in less than a second» means ...",
+     "o": [
+      "in under one second",
+      "in more than a second",
+      "in exactly a second",
+      "after a minute"
+     ],
+     "e": "أقل من ثانية."
+    },
+    {
+     "q": "«point of no return» means ...",
+     "o": [
+      "a point after which you cannot go back",
+      "a point you can return to freely",
+      "the start of a journey",
+      "the end of a road"
+     ],
+     "e": "نقطة اللاعودة."
+    },
+    {
+     "q": "Which phrase means «despite their fearsome reputation»?",
+     "o": [
+      "although people think of them as frightening",
+      "because they are famous",
+      "since they are small",
+      "unless they are seen"
+     ],
+     "e": "رغم سمعتها المخيفة."
+    },
+    {
+     "q": "The plural of «galaxy» is ...",
+     "o": [
+      "galaxies",
+      "galaxys",
+      "galaxyes",
+      "galaxy"
+     ],
+     "e": "galaxies."
+    }
+   ]
+  },
+  {
+   "name": "Revision",
+   "questions": [
+    {
+     "q": "In the revision: black holes form when massive stars ...",
+     "o": [
+      "collapse",
+      "expand",
+      "explode into planets",
+      "freeze"
+     ],
+     "e": "تنهار."
+    },
+    {
+     "q": "In the revision: the boundary nothing escapes is the ...",
+     "o": [
+      "event horizon",
+      "singularity",
+      "galaxy",
+      "cosmos"
+     ],
+     "e": "أفق الحدث."
+    },
+    {
+     "q": "In the revision: the two types are ...",
+     "o": [
+      "stellar and supermassive",
+      "solar and lunar",
+      "small and large",
+      "hot and cold"
+     ],
+     "e": "نجمية وفائقة الضخامة."
+    },
+    {
+     "q": "In the revision: supermassive black holes sit at the centre of ...",
+     "o": [
+      "galaxies",
+      "planets",
+      "oceans",
+      "mountains"
+     ],
+     "e": "المجرّات."
+    },
+    {
+     "q": "In the revision: the first photo of a black hole's shadow was taken in ...",
+     "o": [
+      "2019",
+      "1999",
+      "2009",
+      "2020"
+     ],
+     "e": "٢٠١٩."
+    },
+    {
+     "q": "In the revision: who predicted the bending of space and time?",
+     "o": [
+      "Einstein",
+      "Newton",
+      "Galileo",
+      "Darwin"
+     ],
+     "e": "أينشتاين."
+    },
+    {
+     "q": "In the revision: black holes help shape ...",
+     "o": [
+      "galaxies",
+      "rivers",
+      "cities",
+      "forests"
+     ],
+     "e": "المجرّات."
+    },
+    {
+     "q": "In the revision: what is compressed at the centre of a black hole?",
+     "o": [
+      "the star's mass",
+      "only light",
+      "only heat",
+      "nothing"
+     ],
+     "e": "كتلة النجم."
+    },
+    {
+     "q": "In the revision: which word means «the force that pulls objects together»?",
+     "o": [
+      "gravity",
+      "density",
+      "shadow",
+      "orbit"
+     ],
+     "e": "الجاذبية."
+    },
+    {
+     "q": "Revision of «The Mystery of Black Holes» — Lesson 4 is called ...",
+     "o": [
+      "The Mystery of Black Holes",
+      "Universe's Mysteries",
+      "A Mystery Story",
+      "Misconception"
+     ],
+     "e": "عنوان الدرس."
+    }
+   ]
+  }
+ ]
 });
