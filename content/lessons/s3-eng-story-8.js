@@ -21,6 +21,14 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "seeking",
+   "d": "يبحث عن (v-ing). Verb: seek."
+  },
+  {
+   "t": "pleasure",
+   "d": "متعة (n). Adjective: pleasant."
+  },
+  {
    "t": "refuge",
    "d": "ملجأ."
   },

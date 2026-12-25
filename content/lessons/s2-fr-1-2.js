@@ -26,6 +26,8 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "s'y sent épanouie", d: "تشعر هناك بالرضا والازدهار." },
+    { t: "épanouie", d: "مزدهرة/راضية (adj)." },
     { t: "disparaître", d: "يختفي." },
     { t: "s'inscrire", d: "يسجّل اسمه." },
     { t: "un entretien", d: "مقابلة." },

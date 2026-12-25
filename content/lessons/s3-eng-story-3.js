@@ -26,6 +26,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "rot",
+   "d": "يتعفّن (v) / تعفّن (n)."
+  },
+  {
+   "t": "remained",
+   "d": "بقي (v past). Verb: remain."
+  },
+  {
+   "t": "law",
+   "d": "قانون (n). Adjective: legal."
+  },
+  {
+   "t": "innocence",
+   "d": "براءة (n). Adjective: innocent."
+  },
+  {
    "t": "denunciation",
    "d": "وشاية/تبليغ ضدّ شخص."
   },

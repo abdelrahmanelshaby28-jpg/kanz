@@ -21,6 +21,30 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "wealth",
+   "d": "ثروة (n). Adjective: wealthy."
+  },
+  {
+   "t": "masks",
+   "d": "أقنعة (n pl). Singular: mask."
+  },
+  {
+   "t": "crimes",
+   "d": "جرائم (n pl). Singular: crime."
+  },
+  {
+   "t": "aloud",
+   "d": "بصوت مسموع (adv). Adjective: loud."
+  },
+  {
+   "t": "trial",
+   "d": "محاكمة/تجربة (n)."
+  },
+  {
+   "t": "victory",
+   "d": "نصر (n). Adjective: victorious."
+  },
+  {
    "t": "treason",
    "d": "خيانة عظمى."
   },

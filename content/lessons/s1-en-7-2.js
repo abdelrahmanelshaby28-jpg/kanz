@@ -9,6 +9,8 @@ registerLesson({
     { icon: "💡", h: "Values and Idioms", html: `<p>Values: <b>faith and determination</b> (the lucky number 85), <b>respect and humility</b> (he ignores both pity and pride), <b>preparation and patience</b> (exact care in setting lines), <b>companionship</b> (the bond with Manolin goes beyond duty).</p><p>Idioms: <b>"Eighty-five is my number"</b> = belief in a symbol of luck; <b>"go too far"</b> = push beyond ordinary limits; <b>"good luck"</b> = a blessing before a great challenge; <b>"the sea waits"</b> = personification of the sea as a living test; <b>"farther than others dare"</b> = bravery in taking risks.</p><p class="pg">📄 صفحة ٧–١١</p>` }
   ],
   terms: [
+    { t: "spirit", d: "روح ومعنويّات (n). Adjective: spirited." },
+    { t: "endurance", d: "تحمّل (n). Verb: endure." },
     { t: "seaworthy", d: "صالح للإبحار." },
     { t: "patched", d: "مرقّع: مُصلح بقطع قماش." },
     { t: "destiny", d: "قدر/مصير." },

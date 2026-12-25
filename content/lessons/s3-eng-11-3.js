@@ -21,6 +21,18 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "intelligent",
+   "d": "ذكي (adj). Noun: intelligence."
+  },
+  {
+   "t": "tourist",
+   "d": "سائح (n/adj). Noun: tourism."
+  },
+  {
+   "t": "sites",
+   "d": "مواقع (n pl). Singular: site."
+  },
+  {
    "t": "comparative",
    "d": "صيغة المقارنة بين اثنين."
   },

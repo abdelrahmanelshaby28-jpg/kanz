@@ -21,6 +21,18 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "learning",
+   "d": "تعلّم (n/v-ing). Verb: learn."
+  },
+  {
+   "t": "skilled",
+   "d": "ماهر (adj). Noun: skill."
+  },
+  {
+   "t": "apply",
+   "d": "يتقدّم بطلب. Word family: apply (v), application (n), applicant (n)."
+  },
+  {
    "t": "apprenticeship",
    "d": "تدريب مهني."
   },

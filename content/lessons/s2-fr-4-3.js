@@ -24,6 +24,9 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "étant donné que", d: "بما أن (loc. conj)." },
+    { t: "tenir une promesse", d: "يفي بالوعد." },
+    { t: "parapluie", d: "مظلة (n)." },
     { t: "puisque", d: "بما أنّ (سبب واضح)." },
     { t: "comme", d: "كما/لأنّ (سبب واضح، في بداية الجملة)." },
     { t: "parce que", d: "لأنّ." },

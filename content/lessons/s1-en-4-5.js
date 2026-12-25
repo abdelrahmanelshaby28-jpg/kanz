@@ -9,6 +9,10 @@ registerLesson({
     { icon: "✍️", h: "Correcting the Informal Email", html: `<p>The book gives this informal message: "Hey Rody, I wanna apply for the job in our company. Can u send me info? Thanks a lot, Ahmed." In a formal email it becomes something like: "Dear Mr. Rody, I am writing to apply for the position advertised by your company. I would be grateful if you could send me further information about the role. Thank you for your time and consideration. Yours sincerely, Ahmed." Note the changes: a formal greeting, full words (want to, you), complete sentences, no slang, and a formal closing.</p><p>The second task is a formal email of 120-150 words to your teacher apologising for not attending the school day and explaining the reason.</p><p class="pg">📄 صفحة ٦٢</p>` }
   ],
   terms: [
+    { t: "assistance", d: "مساعدة (n). Verb: assist." },
+    { t: "prompt reply", d: "ردّ سريع (n phrase). Adjective: prompt." },
+    { t: "attach", d: "يُرفق/يربط (v). Noun: attachment." },
+    { t: "regarding", d: "بخصوص (prep). Verb: regard." },
     { t: "formal email", d: "بريد رسمي: لغة مهذبة كاملة بدون عامية." },
     { t: "subject line", d: "سطر الموضوع." },
     { t: "Yours sincerely", d: "ختام رسمي عند معرفة اسم المرسل إليه." },

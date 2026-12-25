@@ -9,6 +9,10 @@ registerLesson({
     { icon: "🤝", h: "Speaking: Showing Respect", html: `<p>Discuss how you would show respect when a classmate has different opinions during a group project, when you see someone older struggling to carry something heavy, and when a friend tells you something personal. Useful phrases: <i>I think showing respect means …</i> / <i>In my opinion, it's important to …</i> / <i>I agree because …</i> / <i>I disagree because …</i> Then act out one situation in a short role-play.</p><p class="pg">📄 صفحة ١٩–٢١</p>` }
   ],
   terms: [
+    { t: "kind", d: "kind (adj) → noun: kindness." },
+    { t: "realise", d: "realise (v) → noun: realisation (realization)." },
+    { t: "decision", d: "decide (v) → noun: decision." },
+    { t: "comfort", d: "comfort (n/v) → adjective: comfortable." },
     { t: "overwhelmed", d: "مُثقل/غارق: يشعر أن أمامه أكثر مما يستطيع تحمله." },
     { t: "isolated", d: "منعزل: منفصل عن الآخرين." },
     { t: "irresistible", d: "لا يُقاوم: جذاب لدرجة لا يمكن رفضها." },

@@ -26,6 +26,18 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "situate",
+   "d": "يضع في مكان (v). Noun: situation."
+  },
+  {
+   "t": "construct",
+   "d": "يبني (v). Noun: construction."
+  },
+  {
+   "t": "transform",
+   "d": "يحوّل (v). Noun: transformation."
+  },
+  {
    "t": "active voice",
    "d": "المبني للمعلوم: الفاعل ينفّذ الفعل."
   },

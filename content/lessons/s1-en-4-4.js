@@ -9,6 +9,9 @@ registerLesson({
     { icon: "🗣️", h: "Speaking: The Energy Team", html: `<p>Work in pairs. Imagine you are members of The Energy Team. Your mission is to count and map all energy-using devices in the classroom and school common areas (lights, fans, computers, projectors). Discuss how you will collect the information, what problems you might find, and what solutions you will suggest to save energy. Then present your plan to the class in 1-2 minutes.</p><p class="pg">📄 صفحة ٥٩–٦١</p>` }
   ],
   terms: [
+    { t: "observe", d: "observe (v) → noun: observation." },
+    { t: "success", d: "success (n) → adjective: successful. Verb: succeed." },
+    { t: "assemble", d: "assemble (v) → noun: assembly." },
     { t: "survey", d: "يحصر/يفحص لجمع المعلومات." },
     { t: "observations", d: "ملاحظات مسجلة." },
     { t: "drip", d: "تنقيط: سقوط الماء قطرة قطرة." },

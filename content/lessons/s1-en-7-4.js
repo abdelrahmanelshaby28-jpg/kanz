@@ -9,6 +9,8 @@ registerLesson({
     { icon: "💡", h: "Values and Idioms", html: `<p>Values: <b>pride in endurance</b> ("No one will see this fight, but I will know it"), <b>respect for nature</b> (he calls the fish noble), <b>human courage</b> (he will not give in), and <b>loneliness and faith</b> (the stars, the lions, God).</p><p>Idioms: <b>"You are my brother, fish"</b> = deep respect for an opponent; <b>"Pain does not matter"</b> = endurance over comfort; <b>"The sea tests me"</b> = life as a trial of strength; <b>"Killing me, fish"</b> = the cost of a great struggle.</p><p class="pg">📄 صفحة ١٧–٢٢</p>` }
   ],
   terms: [
+    { t: "even though", d: "على الرغم من أن (conj)." },
+    { t: "until", d: "حتى (prep/conj)." },
     { t: "resolve", d: "عزم ثابت." },
     { t: "surge", d: "اندفاع مفاجئ وقوي." },
     { t: "cramp", d: "تشنج عضلي." },

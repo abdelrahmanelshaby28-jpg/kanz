@@ -21,6 +21,14 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "forgettable",
+   "d": "عادي يُنسى (adj). Opposite: unforgettable."
+  },
+  {
+   "t": "curiosity",
+   "d": "فضول. Word family: curiosity (n), curious (adj), curiously (adv)."
+  },
+  {
    "t": "thoughtful",
    "d": "مراعٍ/يهتم بالآخر."
   },

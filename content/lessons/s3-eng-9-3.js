@@ -21,6 +21,30 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "method",
+   "d": "طريقة (n). Adjective: methodical."
+  },
+  {
+   "t": "proof",
+   "d": "دليل (n). Verb: prove."
+  },
+  {
+   "t": "launch",
+   "d": "يُطلق (v) / إطلاق (n)."
+  },
+  {
+   "t": "astronomer",
+   "d": "عالم فلك (n). Noun: astronomy."
+  },
+  {
+   "t": "analyse",
+   "d": "يحلّل. Word family: analyse (v), analysis (n), analyst (n), analytical (adj)."
+  },
+  {
+   "t": "inspire",
+   "d": "يُلهم. Word family: inspire (v), inspiration (n), inspiring (adj)."
+  },
+  {
    "t": "infinitive",
    "d": "المصدر بـto (to + فعل)."
   },

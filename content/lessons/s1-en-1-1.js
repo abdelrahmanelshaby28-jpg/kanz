@@ -9,6 +9,7 @@ registerLesson({
     { icon: "🗣️", h: "Speaking: Past vs Present Egypt", html: `<p>The book asks you to choose a side, ancient or modern places, and defend it politely. Useful phrases: <i>I think …</i> / <i>One reason is …</i> / <i>For example …</i> / <i>I understand, but …</i> / <i>This shows …</i>. A good answer gives a reason and an example, listens to the other team and replies politely before the final sentence: "We believe the past/present places are better because …"</p><p class="pg">📄 صفحة ٦–٨</p>` }
   ],
   terms: [
+    { t: "determined", d: "determined (adj) → adverb: determinedly. Noun: determination." },
     { t: "heritage", d: "التراث: التاريخ والتقاليد والقيم الموروثة من الماضي." },
     { t: "civilization", d: "الحضارة: إنجازات مجتمع عظيمة وباقية." },
     { t: "ancestors", d: "الأجداد: من عاشوا قبلنا من أهل البلد أو الأسرة." },

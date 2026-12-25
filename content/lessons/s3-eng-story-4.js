@@ -26,6 +26,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "usefully",
+   "d": "بشكل مفيد (adv). Adjective: useful."
+  },
+  {
+   "t": "floor",
+   "d": "أرضية (n)."
+  },
+  {
+   "t": "fingers",
+   "d": "أصابع (n pl). Singular: finger."
+  },
+  {
+   "t": "bled",
+   "d": "نزف (v past). Verb: bleed."
+  },
+  {
    "t": "sentinel",
    "d": "حارس/برج حراسة."
   },

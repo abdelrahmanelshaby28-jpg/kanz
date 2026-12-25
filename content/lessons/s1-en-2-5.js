@@ -10,6 +10,15 @@ registerLesson({
     { icon: "✍️", h: "Writing Task", html: `<p>Write a descriptive essay of about 120-150 words about <b>My Grandpa's House</b>. Use the five senses, strong adjectives and adverbs, and the three-part structure.</p><p class="pg">📄 صفحة ٢٨–٢٩</p>` }
   ],
   terms: [
+    { t: "telling", d: "سردي: يحكي الحدث مباشرة (adj). Verb: tell." },
+    { t: "showing", d: "تصويري: يُظهر المشهد بالتفصيل (adj). Verb: show." },
+    { t: "damp", d: "رطب قليلًا (adj)." },
+    { t: "glittering", d: "لامع ومتألق (adj). Verb: glitter." },
+    { t: "fragrant", d: "عَطِر (adj). Noun: fragrance." },
+    { t: "crackling", d: "مُطقْطِق (صوت) (adj). Verb: crackle." },
+    { t: "shimmering", d: "يتلألأ (adj). Verb: shimmer." },
+    { t: "chilly", d: "بارد قليلًا (adj). Noun: chill." },
+    { t: "overwhelming", d: "غامر وساحق (adj). Verb: overwhelm." },
     { t: "descriptive essay", d: "مقال وصفي: يرسم صورة بالكلمات." },
     { t: "adjective", d: "صفة: كلمة تصف اسماً." },
     { t: "adverb", d: "حال/ظرف: كلمة تصف فعلاً أو صفة." },

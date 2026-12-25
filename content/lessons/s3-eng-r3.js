@@ -21,6 +21,18 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "boss",
+   "d": "رئيس في العمل (n)."
+  },
+  {
+   "t": "corrected",
+   "d": "صحّح (v past). Noun: correction."
+  },
+  {
+   "t": "tests",
+   "d": "اختبارات (n pl). Singular: test."
+  },
+  {
    "t": "flee",
    "d": "يفرّ/يهرب."
   },

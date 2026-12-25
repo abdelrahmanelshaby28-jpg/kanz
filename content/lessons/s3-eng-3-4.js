@@ -21,6 +21,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "processes",
+   "d": "عمليات (n pl). Singular: process."
+  },
+  {
+   "t": "expected",
+   "d": "متوقّع (adj/p.p.). Verb: expect."
+  },
+  {
+   "t": "current",
+   "d": "حالي (adj) / تيار (n)."
+  },
+  {
+   "t": "scenarios",
+   "d": "سيناريوهات (n pl). Singular: scenario."
+  },
+  {
    "t": "sea level",
    "d": "مستوى سطح البحر."
   },

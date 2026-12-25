@@ -26,6 +26,30 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "learned",
+   "d": "تعلّم (v past)."
+  },
+  {
+   "t": "coding",
+   "d": "برمجة (n). Verb: code."
+  },
+  {
+   "t": "companies",
+   "d": "شركات (n pl). Singular: company."
+  },
+  {
+   "t": "advanced",
+   "d": "متقدّم (adj). Noun: advancement."
+  },
+  {
+   "t": "employable",
+   "d": "قابل للتوظيف (adj). Noun: employment."
+  },
+  {
+   "t": "employ",
+   "d": "يوظّف. Word family: employ (v), employment (n), employer (n), employee (n)."
+  },
+  {
    "t": "repetitive",
    "d": "متكرّر بنفس الطريقة."
   },

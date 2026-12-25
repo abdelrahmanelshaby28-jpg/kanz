@@ -26,6 +26,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "brains",
+   "d": "أدمغة (n pl). Singular: brain."
+  },
+  {
+   "t": "release",
+   "d": "يُفرز/يُطلق (v). Noun: release."
+  },
+  {
+   "t": "chemicals",
+   "d": "مواد كيميائية (n pl). Singular: chemical."
+  },
+  {
+   "t": "deal",
+   "d": "يتعامل (v) / صفقة (n)."
+  },
+  {
    "t": "interaction",
    "d": "تفاعل/تواصل بين الناس."
   },

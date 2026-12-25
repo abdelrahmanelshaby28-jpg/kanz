@@ -21,6 +21,18 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "influence",
+   "d": "تأثير (n) / يؤثّر في (v). Adjective: influential."
+  },
+  {
+   "t": "notable",
+   "d": "بارز وجدير بالذكر (adj). Adverb: notably."
+  },
+  {
+   "t": "biographer",
+   "d": "كاتب السيرة (n). Noun: biography."
+  },
+  {
    "t": "biography",
    "d": "سيرة (بقلم آخر)."
   },

@@ -9,6 +9,9 @@ registerLesson({
     { icon: "🗣️", h: "Speaking: Role-Play a Suspicious Offer", html: `<p>One student plays a friend offering a deal that sounds amazing but suspicious; the other asks questions and decides whether to accept or reject it, explaining why. Give examples from real life and online situations.</p><p class="pg">📄 صفحة ٣١–٣٣</p>` }
   ],
   terms: [
+    { t: "red flag", d: "إشارة تحذير (n phrase)." },
+    { t: "honest", d: "honest (adj) → noun: honesty." },
+    { t: "interact", d: "interact (v) → adjective: interactive. Noun: interaction." },
     { t: "deceive", d: "يخدع: يجعل شخصاً يصدق ما ليس صحيحاً." },
     { t: "betrayed", d: "مخدوع/مُغدر به من شخص موثوق." },
     { t: "reputation", d: "سمعة: رأي الناس في الشخص." },

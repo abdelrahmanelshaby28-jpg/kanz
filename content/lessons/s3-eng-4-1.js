@@ -21,6 +21,30 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "disappear",
+   "d": "يختفي (v). Noun: disappearance."
+  },
+  {
+   "t": "pollute",
+   "d": "يلوّث. Word family: pollute (v), pollution (n), pollutant (n)."
+  },
+  {
+   "t": "diversity",
+   "d": "تنوّع. Word family: diversity (n), diverse (adj), diversify (v)."
+  },
+  {
+   "t": "biology",
+   "d": "علم الأحياء. Word family: biology (n), biological (adj), biologist (n)."
+  },
+  {
+   "t": "erode",
+   "d": "يتآكل. Word family: erode (v), erosion (n), eroded (adj)."
+  },
+  {
+   "t": "incredible",
+   "d": "مذهل. Word family: incredible (adj), incredibly (adv)."
+  },
+  {
    "t": "a coral reef",
    "d": "شعاب مرجانية."
   },

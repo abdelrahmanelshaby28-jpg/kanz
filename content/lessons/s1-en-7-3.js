@@ -9,6 +9,8 @@ registerLesson({
     { icon: "💡", h: "Values and Idioms", html: `<p>Values: <b>courage in the face of struggle</b> (he meets the marlin with calm strength), <b>patience and timing</b> (he waits for the fish to take the bait fully), <b>endurance</b> (quiet determination), and <b>respect for the opponent</b> (he calls the fish "brother").</p><p>Idioms: <b>"Take it, big one"</b> = encouragement to embrace a challenge fully; <b>"hooked"</b> = caught firmly with no escape; <b>"my brother, the fish"</b> = respect even for an enemy; <b>"cut into his hands"</b> = sacrifice through pain; <b>"May the best of us win"</b> = fairness in a struggle.</p><p class="pg">📄 صفحة ١٢–١٦</p>` }
   ],
   terms: [
+    { t: "splash", d: "رشّة/يرشّ (n/v)." },
+    { t: "spirit", d: "روح ومعنويّات (n). Adjective: spirited." },
     { t: "hooked", d: "معلّق في الخطاف بلا مهرب." },
     { t: "braced", d: "ثبّت قدميه/جسده." },
     { t: "strain", d: "إجهاد وضغط شديد." },

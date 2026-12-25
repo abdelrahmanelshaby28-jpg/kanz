@@ -9,6 +9,8 @@ registerLesson({
     { icon: "✍️", h: "Writing Task", html: `<p>Write an essay of about 120-150 words about <b>The Impact of Being Multilingual on Professional and Social Life</b>.</p><p class="pg">📄 صفحة ٧١–٧٢</p>` }
   ],
   terms: [
+    { t: "appreciate", d: "appreciate (v) → noun: appreciation." },
+    { t: "patient", d: "patient (adj) → adverb: patiently. Noun: patience." },
     { t: "anxious", d: "قلق: يشعر بالتوتر والخوف." },
     { t: "complicated", d: "معقد: صعب الفهم أو التعامل." },
     { t: "confident", d: "واثق من نفسه." },

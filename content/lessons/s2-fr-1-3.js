@@ -28,6 +28,8 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "longtemps", d: "وقتًا طويلًا (adv)." },
+    { t: "partie", d: "راحلة (p.p. من partir)." },
     { t: "depuis", d: "منذ (مع المضارع للاستمرار)." },
     { t: "il y a … que", d: "منذ … (مع المضارع)." },
     { t: "ça fait … que", d: "مرّ … و(ما زال)." },

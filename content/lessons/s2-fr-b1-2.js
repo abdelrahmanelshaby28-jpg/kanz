@@ -23,6 +23,8 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "dégâts écologiques", d: "أضرار بيئية." },
+    { t: "limiter", d: "يحدّ من (v)." },
     { t: "concilier", d: "يوفّق بين." },
     { t: "une association", d: "جمعية." },
     { t: "la garde des enfants", d: "رعاية الأطفال." },

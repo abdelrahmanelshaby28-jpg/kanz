@@ -21,6 +21,14 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "One-on-one act",
+   "d": "عمل فردي مباشر بين شخصين (n phrase)."
+  },
+  {
+   "t": "whereas",
+   "d": "بينما، حرف ربط للمقارنة (conj)."
+  },
+  {
    "t": "individualistic",
    "d": "فردي (يقدّم الفرد)."
   },

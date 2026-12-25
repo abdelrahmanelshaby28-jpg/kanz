@@ -19,6 +19,8 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "motivant", d: "محفّز (adj). Noun: motivation." },
+    { t: "bilingue", d: "ثنائي اللغة (adj)." },
     { t: "une langue étrangère", d: "لغة أجنبية." },
     { t: "l'épanouissement personnel", d: "النمو الشخصي." },
     { t: "se perfectionner", d: "يتقن أكثر." },

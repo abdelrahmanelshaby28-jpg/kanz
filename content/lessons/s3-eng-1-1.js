@@ -26,6 +26,14 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "reward",
+   "d": "مكافأة / يكافئ. Word family: reward (v/n), rewarding (adj)."
+  },
+  {
+   "t": "heartbreak",
+   "d": "حسرة وألم شديد. Word family: heartbreak (n), heartbroken (adj), heartbreaking (adj)."
+  },
+  {
    "t": "shift",
    "d": "نوبة عمل (فترة عمل محددة)."
   },

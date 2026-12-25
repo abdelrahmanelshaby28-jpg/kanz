@@ -9,6 +9,8 @@ registerLesson({
     { icon: "🗣️", h: "Speaking: Meeting a Figure from History", html: `<p>Imagine you meet an important person from Egypt's past. Student A asks questions; Student B pretends to be the historical figure. Useful questions: <i>What is your greatest achievement?</i> / <i>What advice would you give to young Egyptians today?</i> / <i>What was the most difficult challenge you faced?</i> / <i>How do you want to be remembered?</i> Useful phrases: <i>I would like to ask you about …</i> / <i>One thing I admire is …</i> / <i>I believe your most important work was …</i> / <i>If you could see Egypt today …</i></p><p class="pg">📄 صفحة ١٣–١٥</p>` }
   ],
   terms: [
+    { t: "large and impressive", d: "كبير ومهيب (phrase)." },
+    { t: "slow", d: "slow (adj) → adverb: slowly." },
     { t: "civilization", d: "الحضارة: إنجازات مجتمع عظيمة وباقية." },
     { t: "heritage", d: "التراث: التاريخ والتقاليد والقيم الموروثة." },
     { t: "monument", d: "أثر/بناء تاريخي مهم." },

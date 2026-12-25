@@ -23,6 +23,9 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "parfois", d: "أحيانًا (adv)." },
+    { t: "plusieurs", d: "عدة (adj)." },
+    { t: "possibilités", d: "احتمالات/إمكانات (n pl)." },
     { t: "surfer sur la Toile", d: "يتصفح الإنترنت." },
     { t: "une connexion", d: "اتصال." },
     { t: "lors de", d: "أثناء." },

@@ -17,6 +17,8 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "se révéler", d: "ينكشف ويظهر (v)." },
+    { t: "se faire connaître", d: "يعرّف بنفسه ويشتهر." },
     { t: "se mobiliser pour", d: "يتحرك/ينخرط من أجل." },
     { t: "au profit de", d: "لصالح." },
     { t: "la lutte contre", d: "مكافحة." },

@@ -9,6 +9,7 @@ registerLesson({
     { icon: "✍️", h: "Writing: A Strange Day in My Life", html: `<p>Write a short narrative paragraph of about 120-150 words using the past simple and the past continuous. Describe what happened, what you were doing, and how the day ended. Use time expressions such as <i>while, when, during, suddenly</i>. Example opening: "Last Friday was a day I'll never forget. I was walking to school when I saw a cat sitting on top of a car. Suddenly, it jumped and landed right in front of me …"</p><p class="pg">📄 صفحة ١١–١٢</p>` }
   ],
   terms: [
+    { t: "survive", d: "ينجو ويبقى حيًّا (v). Noun: survival." },
     { t: "past simple", d: "الماضي البسيط: فعل منتهٍ في الماضي (taught, went)." },
     { t: "past continuous", d: "الماضي المستمر: was/were + v-ing لفعل كان مستمراً في الماضي." },
     { t: "stative verbs", d: "أفعال الحالة مثل know, love, want لا تُستخدم في الصيغة المستمرة." },

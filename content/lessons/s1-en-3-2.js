@@ -9,6 +9,10 @@ registerLesson({
     { icon: "🧩", h: "Language Note: Modals for Advice", html: `<p><b>should / shouldn't</b> give advice: <i>You should ask an adult you trust.</i> <b>had better</b> is stronger, with a warning: <i>You'd better not share your password.</i> <b>ought to</b> is a formal way of saying should: <i>You ought to check the offer first.</i> <b>must / mustn't</b> express obligation and prohibition: <i>You must never send money to a stranger.</i></p><p class="pg">📄 صفحة ٣٤–٣٥</p>` }
   ],
   terms: [
+    { t: "manipulate", d: "يتلاعب (v). Noun: manipulation." },
+    { t: "consequence", d: "نتيجة/تبعة (n). Adjective: consequent." },
+    { t: "advise", d: "advise (v) → noun: advice." },
+    { t: "honest", d: "honest (adj) → noun: honesty." },
     { t: "exploit", d: "يستغل: يستفيد من شخص على حسابه." },
     { t: "boundaries", d: "حدود شخصية: ما تسمح به وما ترفضه." },
     { t: "pressure", d: "ضغط: إجبار غير مباشر على فعل شيء." },

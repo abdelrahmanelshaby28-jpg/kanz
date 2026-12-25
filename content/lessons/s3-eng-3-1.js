@@ -21,6 +21,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "poorer",
+   "d": "أفقر (comparative of poor)."
+  },
+  {
    "t": "climate justice",
    "d": "العدالة المناخية."
   },

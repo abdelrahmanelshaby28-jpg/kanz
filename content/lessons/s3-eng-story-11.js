@@ -21,6 +21,26 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "prisoner",
+   "d": "سجين (n). Noun: prison."
+  },
+  {
+   "t": "wife",
+   "d": "زوجة (n)."
+  },
+  {
+   "t": "poisoned",
+   "d": "سمّم (v past). Noun: poison."
+  },
+  {
+   "t": "cruelty",
+   "d": "قسوة (n). Adjective: cruel."
+  },
+  {
+   "t": "hatred",
+   "d": "كراهية (n). Verb: hate."
+  },
+  {
    "t": "ruin",
    "d": "خراب/هلاك."
   },

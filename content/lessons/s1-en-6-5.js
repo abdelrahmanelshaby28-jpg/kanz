@@ -9,6 +9,13 @@ registerLesson({
     { icon: "✅", h: "Checklist", html: `<p>Personal information (no unnecessary details) - personal statement (2-3 sentences) - education (reverse chronological order) - work experience (with action verbs) - skills (technical and soft skills) - proper formatting and spelling.</p><p class="pg">📄 صفحة ٨٤–٨٥</p>` }
   ],
   terms: [
+    { t: "responsible for", d: "مسؤول عن (adj phrase). Noun: responsibility." },
+    { t: "format", d: "تنسيق/شكل (n)." },
+    { t: "proofread", d: "يراجع ويصحّح (v)." },
+    { t: "concise", d: "موجز (adj). Noun: conciseness." },
+    { t: "qualify", d: "qualify (v) → adjective: qualified. Noun: qualification." },
+    { t: "profession", d: "profession (n) → adjective: professional." },
+    { t: "organize", d: "organize (v) → noun: organization." },
     { t: "CV", d: "السيرة الذاتية: ملخص التعليم والخبرة والمهارات." },
     { t: "reverse chronological order", d: "ترتيب من الأحدث إلى الأقدم." },
     { t: "soft skills", d: "مهارات شخصية مثل التواصل والعمل الجماعي." },

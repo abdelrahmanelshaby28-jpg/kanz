@@ -9,6 +9,10 @@ registerLesson({
     { icon: "🗣️", h: "Speaking: Role-Play", html: `<p>Student A is a factory owner who thinks going green is too expensive. Student B is an environmental consultant trying to convince them that green manufacturing is important for long-term benefits. Use facts and ideas from the text to support your arguments.</p><p class="pg">📄 صفحة ٥٢–٥٤</p>` }
   ],
   terms: [
+    { t: "automobile", d: "سيارة (n)." },
+    { t: "consume", d: "consume (v) → noun: consumption." },
+    { t: "recycle", d: "recycle (v) → noun: recycling." },
+    { t: "profit", d: "profit (n) → adjective: profitable." },
     { t: "depletion", d: "نضوب/تناقص: انخفاض كمية الشيء." },
     { t: "renewable", d: "متجدد: يمكن تعويضه طبيعياً." },
     { t: "sustainable", d: "مستدام: يستمر دون إضرار بالبيئة." },

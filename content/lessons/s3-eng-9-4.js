@@ -21,6 +21,18 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "bend",
+   "d": "ينحني (v) / انحناء (n)."
+  },
+  {
+   "t": "cosmos",
+   "d": "الكون (n). Adjective: cosmic."
+  },
+  {
+   "t": "observe",
+   "d": "يراقب / يلاحظ. Word family: observe (v), observation (n), observer (n), observant (adj)."
+  },
+  {
    "t": "black hole",
    "d": "ثقب أسود."
   },

@@ -21,6 +21,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "committed",
+   "d": "ملتزم (adj). Noun: commitment."
+  },
+  {
    "t": "mystery",
    "d": "لغز/غموض."
   },

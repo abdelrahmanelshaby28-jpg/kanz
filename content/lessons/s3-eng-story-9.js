@@ -21,6 +21,18 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "rented",
+   "d": "استأجر (v past). Noun: rent."
+  },
+  {
+   "t": "paintings",
+   "d": "لوحات (n pl). Singular: painting."
+  },
+  {
+   "t": "mask",
+   "d": "قناع (n)."
+  },
+  {
    "t": "identity",
    "d": "هوية."
   },

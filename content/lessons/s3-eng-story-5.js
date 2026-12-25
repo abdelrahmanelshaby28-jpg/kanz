@@ -26,6 +26,30 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "memorizing",
+   "d": "يحفظ (v-ing). Noun: memory."
+  },
+  {
+   "t": "sacred",
+   "d": "مقدّس (adj)."
+  },
+  {
+   "t": "scripture",
+   "d": "كتاب مقدّس (n)."
+  },
+  {
+   "t": "repeated",
+   "d": "كرّر (v past). Noun: repetition."
+  },
+  {
+   "t": "bravely",
+   "d": "بشجاعة (adv). Adjective: brave."
+  },
+  {
+   "t": "until",
+   "d": "حتى (prep/conj)."
+  },
+  {
    "t": "fluency",
    "d": "طلاقة في اللغة."
   },

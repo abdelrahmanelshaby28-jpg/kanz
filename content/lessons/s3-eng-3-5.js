@@ -21,6 +21,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "grow",
+   "d": "ينمو (v). Noun: growth."
+  },
+  {
    "t": "collective action",
    "d": "عمل جماعي."
   },

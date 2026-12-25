@@ -26,6 +26,14 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "invitation",
+   "d": "دعوة (n). Verb: invite."
+  },
+  {
+   "t": "disappointed",
+   "d": "محبَط (adj). Verb: disappoint."
+  },
+  {
    "t": "past perfect",
    "d": "الماضي التام: had + تصريف ثالث."
   },

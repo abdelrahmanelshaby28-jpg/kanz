@@ -30,6 +30,7 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "livrer", d: "يوصّل/يسلّم (v). Noun: livraison." },
     { t: "l'impatience", d: "نفاد الصبر." },
     { t: "la concession", d: "التنازل/الاعتراف الجزئي." },
     { t: "en avoir assez de", d: "يكفي من/سئم من." },

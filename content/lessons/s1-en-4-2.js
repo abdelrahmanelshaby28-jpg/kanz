@@ -9,6 +9,8 @@ registerLesson({
     { icon: "🗣️", h: "Speaking & Writing", html: `<p>Speaking: in small groups, think of a campaign idea for your school to make it more eco-friendly and present it to the class. Writing: write a paragraph about a change you would like to make in your community to help the environment - explain what it is, why it is important, and how you would do it.</p><p class="pg">📄 صفحة ٥٥–٥٦</p>` }
   ],
   terms: [
+    { t: "reuse", d: "reuse (v) → noun: reuse." },
+    { t: "success", d: "success (n) → adjective: successful. Verb: succeed." },
     { t: "reusable", d: "قابل لإعادة الاستخدام." },
     { t: "campaign", d: "حملة: سلسلة أنشطة منظمة لهدف." },
     { t: "waste", d: "نفايات/هدر: مواد غير مرغوبة." },

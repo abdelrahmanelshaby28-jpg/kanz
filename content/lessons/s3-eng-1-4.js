@@ -21,6 +21,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "grateful",
+   "d": "ممتنّ. Word family: grateful (adj), gratitude (n), gratefully (adv)."
+  },
+  {
    "t": "stitch",
    "d": "يخيط جرحًا بالغرز."
   },

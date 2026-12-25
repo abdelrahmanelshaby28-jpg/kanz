@@ -26,6 +26,14 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "repeat",
+   "d": "يكرّر (v). Noun: repetition."
+  },
+  {
+   "t": "scan",
+   "d": "يمسح ضوئيًا / يتفحّص (v)."
+  },
+  {
    "t": "reported speech",
    "d": "الكلام المنقول."
   },

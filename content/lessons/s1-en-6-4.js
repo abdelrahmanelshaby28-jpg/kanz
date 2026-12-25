@@ -9,6 +9,10 @@ registerLesson({
     { icon: "✍️", h: "Practice", html: `<p>Book task: I <b>collaborated</b> with the marketing team to create a new campaign. She <b>managed</b> customer complaints and found solutions. He <b>developed</b> a new training programme for new employees. We <b>organized</b> the monthly team meetings. I <b>assisted</b> customers at the reception desk. They <b>analyzed</b> the budget for the entire project.</p><p class="pg">📄 صفحة ٨٢–٨٣</p>` }
   ],
   terms: [
+    { t: "competitor", d: "منافس (n). Verb: compete." },
+    { t: "assist", d: "assist (v) → noun: assistance. Noun: assistant." },
+    { t: "manage", d: "manage (v) → noun: management. Noun: manager." },
+    { t: "profession", d: "profession (n) → adjective: professional." },
     { t: "resume", d: "سيرة ذاتية." },
     { t: "professional summary", d: "ملخص مهني قصير في أعلى السيرة." },
     { t: "action verb", d: "فعل حركة يبدأ به وصف المهمة مثل managed." },

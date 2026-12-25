@@ -9,6 +9,11 @@ registerLesson({
     { icon: "✍️", h: "Writing Task", html: `<p>Write an informal email of about 120-150 words to your friend inviting them to a weekend trip.</p><p class="pg">📄 صفحة ٧٣</p>` }
   ],
   terms: [
+    { t: "invite", d: "يدعو (v). Noun: invitation." },
+    { t: "reply", d: "يردّ / ردّ (v/n)." },
+    { t: "plans", d: "خطط (n pl). Singular: plan." },
+    { t: "snacks", d: "وجبات خفيفة (n pl). Singular: snack." },
+    { t: "Yours faithfully", d: "صيغة ختام رسمية في الرسائل (phrase)." },
     { t: "informal email", d: "بريد غير رسمي: لغة ودية مع الأصدقاء." },
     { t: "contraction", d: "اختصار مثل I'll و can't." },
     { t: "casual", d: "عفوي/غير متكلف." },

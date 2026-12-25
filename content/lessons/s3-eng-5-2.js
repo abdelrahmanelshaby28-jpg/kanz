@@ -26,6 +26,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "emotion",
+   "d": "انفعال. Word family: emotion (n), emotional (adj), emotionally (adv)."
+  },
+  {
    "t": "flexibility",
    "d": "المرونة والقدرة على التكيّف."
   },

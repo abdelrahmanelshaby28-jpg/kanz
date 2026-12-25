@@ -16,6 +16,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "terrible",
+   "d": "فظيع (adj). Adverb: terribly."
+  },
+  {
    "t": "a blog post",
    "d": "تدوينة على مدونة/موقع."
   },

@@ -21,6 +21,30 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "turn",
+   "d": "يحوّل / دور (v/n)."
+  },
+  {
+   "t": "magical",
+   "d": "ساحر (adj)."
+  },
+  {
+   "t": "peaceful",
+   "d": "هادئ وسلمي (adj). Noun: peace."
+  },
+  {
+   "t": "visual",
+   "d": "بصري (adj). Adverb: visually."
+  },
+  {
+   "t": "celebrate",
+   "d": "يحتفل ويُمجّد (v). Noun: celebration."
+  },
+  {
+   "t": "feature",
+   "d": "سمة وخاصية (n) / يُبرز (v)."
+  },
+  {
    "t": "rhythm",
    "d": "إيقاع."
   },

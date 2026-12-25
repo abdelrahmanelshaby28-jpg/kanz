@@ -31,6 +31,10 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "viennent de", d: "فعلًا الآن: «viennent d'acheter» = اشتروا للتو." },
+    { t: "brancher", d: "يوصّل بالكهرباء (v)." },
+    { t: "se connecter", d: "يتصل بالشبكة (v)." },
+    { t: "absent", d: "غائب (adj). Noun: absence." },
     { t: "à condition que", d: "بشرط أن (+ subjonctif)." },
     { t: "au cas où", d: "في حال (+ conditionnel)." },
     { t: "peut-être", d: "ربما." },

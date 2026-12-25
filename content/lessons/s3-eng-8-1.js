@@ -21,6 +21,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "eliminating",
+   "d": "إزالة وإلغاء (v-ing). Verb: eliminate."
+  },
+  {
    "t": "geographical",
    "d": "جغرافي/متعلق بملامح سطح الأرض."
   },

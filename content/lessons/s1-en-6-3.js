@@ -9,6 +9,7 @@ registerLesson({
     { icon: "✍️", h: "Practice", html: `<p>Correct these: He is a honest man → an honest man. I want to buy an new car → a new car. A birds sing in the morning → Birds sing in the morning. He's doctor → He's a doctor. A moon is beautiful tonight → The moon is beautiful tonight. She gave me an advice → She gave me some advice. I need the pen to write → I need a pen to write.</p><p class="pg">📄 صفحة ٨٠–٨١</p>` }
   ],
   terms: [
+    { t: "strength", d: "قوة (n). Adjective: strong." },
     { t: "article", d: "أداة: a/an/the أو بدون أداة." },
     { t: "self-reflection", d: "تأمل ذاتي: التفكير في نقاط قوتك وأهدافك." },
     { t: "internship", d: "تدريب عملي في شركة." },

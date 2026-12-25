@@ -9,6 +9,8 @@ registerLesson({
     { icon: "🗣️", h: "Speaking Task: A Strong Future", html: `<p>Work in pairs. Student A focuses on using heritage for tourism and education (how ancient sites can teach and inspire). Student B focuses on protecting heritage while developing modern Egypt (how to balance old and new). Useful phrases: <i>One way to … is …</i> / <i>For example …</i> / <i>I agree because …</i> / <i>I see your point, but …</i> / <i>We could also …</i>. Finish by agreeing on one plan that keeps Egypt's culture alive while moving forward.</p><p class="pg">📄 صفحة ٩–١٠</p>` }
   ],
   terms: [
+    { t: "aware", d: "aware (adj) → noun: awareness." },
+    { t: "during", d: "خلال (prep)." },
     { t: "archaeologist", d: "عالم آثار: من يدرس الآثار والحضارات القديمة." },
     { t: "preserve", d: "يحافظ على: يبقي الشيء سليماً من التلف." },
     { t: "identity", d: "هوية: ما يميز الشخص أو الأمة." },

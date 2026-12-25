@@ -21,6 +21,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "instant",
+   "d": "لحظة / فوري. Word family: instant (n/adj), instantly (adv)."
+  },
+  {
    "t": "narrative writing",
    "d": "كتابة سردية تحكي قصة."
   },

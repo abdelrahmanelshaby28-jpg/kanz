@@ -21,6 +21,26 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "charging",
+   "d": "يتقدّم بقوة (v-ing)."
+  },
+  {
+   "t": "disappear",
+   "d": "يختفي (v). Noun: disappearance."
+  },
+  {
+   "t": "revolutionize",
+   "d": "يُحدث ثورة في (v). Noun: revolution."
+  },
+  {
+   "t": "innovate",
+   "d": "يبتكر. Word family: innovate (v), innovation (n), innovative (adj)."
+  },
+  {
+   "t": "innovation",
+   "d": "ابتكار. Word family: innovation (n), innovative (adj), innovate (v)."
+  },
+  {
    "t": "dynasty",
    "d": "أسرة حاكمة تتوارث السلطة."
   },

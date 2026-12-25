@@ -26,6 +26,26 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "sorrow",
+   "d": "حزن (n). Adjective: sorrowful."
+  },
+  {
+   "t": "failed",
+   "d": "فشل (v past). Noun: failure."
+  },
+  {
+   "t": "thrown",
+   "d": "أُلقي (p.p. of throw)."
+  },
+  {
+   "t": "identity",
+   "d": "هوية (n). Verb: identify."
+  },
+  {
+   "t": "hiding",
+   "d": "يختبئ (v-ing). Verb: hide."
+  },
+  {
    "t": "parchment",
    "d": "رَقّ يُكتب عليه."
   },

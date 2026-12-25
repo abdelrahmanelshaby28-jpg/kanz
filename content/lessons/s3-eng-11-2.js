@@ -21,6 +21,26 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "although",
+   "d": "على الرغم من أن (conj)."
+  },
+  {
+   "t": "advise",
+   "d": "ينصح. Word family: advise (v), advice (n), advisable (adj)."
+  },
+  {
+   "t": "inspire",
+   "d": "يُلهم. Word family: inspire (v), inspiration (n), inspiring (adj)."
+  },
+  {
+   "t": "reject",
+   "d": "يرفض. Word family: reject (v), rejection (n), rejected (adj)."
+  },
+  {
+   "t": "practise",
+   "d": "يتدرّب. Word family: practise (v), practice (n), practical (adj)."
+  },
+  {
    "t": "escape",
    "d": "هروب/منفذ من الضغوط."
   },

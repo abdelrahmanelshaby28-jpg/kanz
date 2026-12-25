@@ -26,6 +26,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "newest",
+   "d": "الأحدث (superlative of new)."
+  },
+  {
+   "t": "creation",
+   "d": "إبداع/إنشاء (n). Verb: create."
+  },
+  {
+   "t": "gasp",
+   "d": "يلهث ويُشهق (v)."
+  },
+  {
+   "t": "metaphor",
+   "d": "استعارة (n). Adjective: metaphorical."
+  },
+  {
    "t": "warmth",
    "d": "دفء (إنساني)."
   },

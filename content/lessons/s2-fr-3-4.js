@@ -18,6 +18,8 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "défense de fumer", d: "ممنوع التدخين." },
+    { t: "animal", d: "حيوان (n)." },
     { t: "un règlement", d: "لائحة/نظام." },
     { t: "camper", d: "ينصب خيمة." },
     { t: "une réserve", d: "محمية." },

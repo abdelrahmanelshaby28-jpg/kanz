@@ -9,6 +9,8 @@ registerLesson({
     { icon: "✍️", h: "Writing Task", html: `<p>Write an essay of about 120-150 words on <b>Can words be more dangerous than weapons?</b> Then share it with classmates and give feedback: <i>I like how you …</i> / <i>One strong point in your article is …</i> / <i>You could improve by …</i> / <i>Next time, try to …</i> / <i>Your conclusion made me think about …</i></p><p class="pg">📄 صفحة ٣٨–٣٩</p>` }
   ],
   terms: [
+    { t: "harm", d: "harm (n/v) → adjective: harmful." },
+    { t: "confuse", d: "confuse (v) → noun: confusion." },
     { t: "rumour", d: "شائعة: خبر قد لا يكون صحيحاً ينتقل بين الناس." },
     { t: "misinformation", d: "معلومات مضللة." },
     { t: "half-truth", d: "نصف حقيقة: كلام صحيح جزئياً ومضلل." },

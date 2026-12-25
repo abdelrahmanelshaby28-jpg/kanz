@@ -26,6 +26,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "believable",
+   "d": "قابل للتصديق (adj). Verb: believe."
+  },
+  {
+   "t": "conserve",
+   "d": "يحافظ على ويحمي (v). Noun: conservation."
+  },
+  {
+   "t": "literal",
+   "d": "حرفي (adj). Adverb: literally."
+  },
+  {
+   "t": "organize",
+   "d": "ينظّم (v). Noun: organization."
+  },
+  {
    "t": "mind-blowing",
    "d": "مذهل، يذهل العقل."
   },

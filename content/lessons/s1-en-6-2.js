@@ -10,6 +10,7 @@ registerLesson({
     { icon: "🗣️", h: "Partner Work", html: `<p>Take turns asking and answering STAR questions, and give feedback on three things: clarity of the response, use of the STAR structure, and confidence in delivery.</p><p class="pg">📄 صفحة ٧٨–٧٩</p>` }
   ],
   terms: [
+    { t: "expansion", d: "expansion (n) → verb: expand." },
     { t: "silos", d: "عزل بين الأقسام: فرق تعمل منفصلة بلا مشاركة معلومات." },
     { t: "stakeholders", d: "أصحاب المصلحة: من يتأثرون بالمشروع." },
     { t: "check-ins", d: "اجتماعات قصيرة للمتابعة." },

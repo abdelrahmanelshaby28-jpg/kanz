@@ -21,6 +21,14 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "traditions",
+   "d": "تقاليد (n pl). Adjective: traditional."
+  },
+  {
+   "t": "thrived",
+   "d": "ازدهر ونما (v past). Noun: thriving."
+  },
+  {
    "t": "dynasty",
    "d": "أسرة حاكمة/سلالة."
   },

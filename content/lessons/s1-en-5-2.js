@@ -9,6 +9,9 @@ registerLesson({
     { icon: "🗣️", h: "Role-Play: What if …?", html: `<p>Student A is an international student visiting a school; Student B is a local student interested in languages. Take turns asking and answering questions with first and second conditionals: <i>If I practise English every day, will I speak it fluently?</i> / <i>If you spoke French, which country would you like to visit?</i> / <i>If we study a language together, what activities could we do?</i> Note: <b>some</b> is used in affirmative sentences, offers and requests; <b>any</b> is used in negative sentences and questions.</p><p class="pg">📄 صفحة ٦٧–٦٨</p>` }
   ],
   terms: [
+    { t: "native speaker", d: "متحدث أصلي باللغة (n phrase)." },
+    { t: "opportunity", d: "opportunity (n) → adjective: opportune." },
+    { t: "advise", d: "advise (v) → noun: advice." },
     { t: "fluent", d: "طليق: يتحدث اللغة بسهولة." },
     { t: "exchange programme", d: "برنامج تبادل طلابي." },
     { t: "collaborate", d: "يتعاون." },

@@ -21,6 +21,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "safely",
+   "d": "بأمان (adv). Adjective: safe."
+  },
+  {
+   "t": "bycatch",
+   "d": "صيد جانبي غير مقصود (n)."
+  },
+  {
+   "t": "hazard",
+   "d": "خطر. Word family: hazard (n), hazardous (adj)."
+  },
+  {
+   "t": "survive",
+   "d": "ينجو. Word family: survive (v), survival (n), survivor (n)."
+  },
+  {
    "t": "haunting",
    "d": "يظل في الذاكرة (بحزن أو تأثير)."
   },

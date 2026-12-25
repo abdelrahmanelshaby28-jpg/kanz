@@ -9,6 +9,12 @@ registerLesson({
     { icon: "🗣️", h: "Speaking: Learning by Helping", html: `<p>In small groups discuss: Have you ever learned something important from helping others? What personal quality (like confidence or kindness) could volunteering improve? Use the phrases <i>I think volunteering improves …</i> / <i>It helped me feel …</i> / <i>Maybe I'll try …</i></p><p class="pg">📄 صفحة ٢٢–٢٣</p>` }
   ],
   terms: [
+    { t: "succeed", d: "ينجح (v). Noun: success. Adjective: successful." },
+    { t: "opposite", d: "العكس (n/adj)." },
+    { t: "campaign", d: "حملة منظّمة (n)." },
+    { t: "transform", d: "transform (v) → noun: transformation." },
+    { t: "valuable", d: "قيّم وثمين (adj). Noun: value." },
+    { t: "effort", d: "جهد (n)." },
     { t: "community", d: "مجتمع محلي: الناس الذين يعيشون في نفس المنطقة." },
     { t: "volunteer", d: "متطوع: من يعمل بدون أجر لمساعدة الآخرين." },
     { t: "transformed", d: "تغيّر تماماً إلى الأفضل." },

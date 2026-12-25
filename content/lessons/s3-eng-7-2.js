@@ -21,6 +21,26 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "departures",
+   "d": "مغادرات (n pl). Verb: depart."
+  },
+  {
+   "t": "arrivals",
+   "d": "وصول (n pl). Verb: arrive."
+  },
+  {
+   "t": "delayed",
+   "d": "متأخر (adj). Noun: delay."
+  },
+  {
+   "t": "transfer",
+   "d": "نقل وتحويل (n/v)."
+  },
+  {
+   "t": "announce",
+   "d": "يُعلن. Word family: announce (v), announcement (n), announcer (n)."
+  },
+  {
    "t": "travel documents",
    "d": "وثائق السفر (جواز/تأشيرة/تذاكر)."
   },

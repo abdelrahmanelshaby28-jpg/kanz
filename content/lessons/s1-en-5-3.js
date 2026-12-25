@@ -9,6 +9,7 @@ registerLesson({
     { icon: "✍️", h: "Writing Task", html: `<p>Write an essay of about 120-150 words about how learning a foreign language can help students.</p><p class="pg">📄 صفحة ٦٩–٧٠</p>` }
   ],
   terms: [
+    { t: "effective", d: "فعّال (adj). Noun: effect." },
     { t: "countable", d: "معدود: يمكن عده وجمعه." },
     { t: "uncountable", d: "غير معدود: لا يُجمع ولا يأخذ a/an." },
     { t: "quantifier", d: "كلمة كمية مثل some, much, many." },

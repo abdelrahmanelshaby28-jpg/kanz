@@ -9,6 +9,8 @@ registerLesson({
     { icon: "✍️", h: "Writing Task", html: `<p>Write a blog post of about 120-150 words on <b>How to Avoid Fake News in Egypt</b>, using at least two examples of each conditional (zero, first, second) to give advice to Egyptian teens. Use vocabulary such as <i>scam</i>, <i>reliable</i> and <i>misinformation</i>. Examples from the book: "If you see a sensational headline, you feel curious." / "If you check sources, you will avoid scams."</p><p class="pg">📄 صفحة ٣٦–٣٧</p>` }
   ],
   terms: [
+    { t: "role model", d: "قدوة: شخص يُحتذى به (n phrase)." },
+    { t: "impression", d: "انطباع (n). Verb: impress." },
     { t: "zero conditional", d: "الشرط الصفري: حقائق عامة (If + present, present)." },
     { t: "first conditional", d: "الشرط الأول: احتمال حقيقي في المستقبل (If + present, will)." },
     { t: "second conditional", d: "الشرط الثاني: موقف خيالي (If + past, would)." },

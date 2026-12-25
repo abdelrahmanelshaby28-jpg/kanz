@@ -26,6 +26,7 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "se débrouiller", d: "يتدبّر أمره (v)." },
     { t: "le soutien", d: "التأييد." },
     { t: "le reproche", d: "التوبيخ/العتاب." },
     { t: "partager l'opinion", d: "يشارك الرأي." },

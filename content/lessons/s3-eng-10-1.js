@@ -21,6 +21,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "rudeness",
+   "d": "وقاحة وسوء أدب (n). Opposite: politeness (n)."
+  },
+  {
+   "t": "thoughtful",
+   "d": "مُراعٍ لمشاعر الآخرين (adj). Noun: thoughtfulness."
+  },
+  {
+   "t": "generous",
+   "d": "كريم. Word family: generous (adj), generosity (n), generously (adv)."
+  },
+  {
+   "t": "connect",
+   "d": "يتّصل. Word family: connect (v), connection (n), connected (adj)."
+  },
+  {
    "t": "politeness",
    "d": "التأدّب/اللباقة."
   },

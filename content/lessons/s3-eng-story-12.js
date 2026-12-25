@@ -21,6 +21,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "caught",
+   "d": "أمسك (v past). Verb: catch."
+  },
+  {
    "t": "dawn",
    "d": "فجر/بداية جديدة."
   },

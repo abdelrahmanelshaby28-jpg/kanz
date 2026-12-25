@@ -26,6 +26,54 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "pierced",
+   "d": "اخترق (v past). Verb: pierce."
+  },
+  {
+   "t": "blade",
+   "d": "نصل/شفرة (n)."
+  },
+  {
+   "t": "innocence",
+   "d": "براءة (n). Adjective: innocent."
+  },
+  {
+   "t": "gladly",
+   "d": "بسرور (adv). Adjective: glad."
+  },
+  {
+   "t": "causes",
+   "d": "أسباب (n pl) / يسبّب (v)."
+  },
+  {
+   "t": "harm",
+   "d": "ضرر (n) / يؤذي (v). Adjective: harmful."
+  },
+  {
+   "t": "drowned",
+   "d": "غرق (v past). Verb: drown."
+  },
+  {
+   "t": "clanging",
+   "d": "رنين معدني (n/adj)."
+  },
+  {
+   "t": "imprisoned",
+   "d": "مسجون (adj). Noun: imprisonment."
+  },
+  {
+   "t": "officials",
+   "d": "مسؤولون (n pl). Singular: official."
+  },
+  {
+   "t": "infamous",
+   "d": "سيّئ السمعة (adj)."
+  },
+  {
+   "t": "pleading",
+   "d": "يتوسّل ويرجو (v-ing). Verb: plead."
+  },
+  {
    "t": "treacherous",
    "d": "خائن/غادر."
   },

@@ -21,6 +21,26 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "arrive",
+   "d": "يصل. Word family: arrive (v), arrival (n)."
+  },
+  {
+   "t": "passport",
+   "d": "جواز سفر (n)."
+  },
+  {
+   "t": "picnic",
+   "d": "نزهة (n)."
+  },
+  {
+   "t": "gate",
+   "d": "بوابة (n)."
+  },
+  {
+   "t": "depart",
+   "d": "يرحل. Word family: depart (v), departure (n), department (n)."
+  },
+  {
    "t": "boarding pass",
    "d": "بطاقة الصعود إلى الطائرة."
   },

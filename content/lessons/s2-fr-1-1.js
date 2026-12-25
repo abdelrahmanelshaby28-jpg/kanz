@@ -28,6 +28,9 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "avis", d: "رأي. «à mon avis» = في رأيي." },
+    { t: "saisir l'occasion", d: "يغتنم الفرصة." },
+    { t: "tort", d: "خطأ. «tu as tort» = أنت مخطئ." },
     { t: "une entreprise", d: "شركة/مكان عمل." },
     { t: "profiter de", d: "يستغل/ينتفع من." },
     { t: "se consacrer à", d: "يتفرغ لـ." },

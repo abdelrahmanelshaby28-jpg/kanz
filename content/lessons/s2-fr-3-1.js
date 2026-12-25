@@ -33,6 +33,7 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "freiner", d: "يكبح/يفرمل (v)." },
     { t: "la lutte antipollution", d: "مكافحة التلوث." },
     { t: "un véhicule", d: "سيارة/وسيلة نقل." },
     { t: "une amende", d: "غرامة." },

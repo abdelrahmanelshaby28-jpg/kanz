@@ -9,6 +9,12 @@ registerLesson({
     { icon: "🗣️", h: "Role-Play: Job Search Simulation", html: `<p>Student A is a career coach who gives tips from the article; Student B is a job seeker describing struggles such as receiving no responses or not knowing how to network. Then switch roles with a new scenario: preparing for a video interview, asking a former colleague for a recommendation, or customising a resume for a dream job.</p><p class="pg">📄 صفحة ٧٥–٧٧</p>` }
   ],
   terms: [
+    { t: "candidate", d: "مرشّح (n)." },
+    { t: "recruit", d: "يوظّف/يستقطب (v). Noun: recruitment." },
+    { t: "employ", d: "employ (v) → noun: employment. Noun: employee." },
+    { t: "qualify", d: "qualify (v) → adjective: qualified. Noun: qualification." },
+    { t: "competition", d: "competition (n) → adjective: competitive. Verb: compete." },
+    { t: "compete", d: "compete (v) → noun: competition. Noun: competitor." },
     { t: "resume", d: "سيرة ذاتية: مستند بالخبرة والتعليم والمهارات." },
     { t: "polished", d: "مصقول/مُتقن المظهر." },
     { t: "footprint", d: "أثر رقمي: ما يتركه الشخص على الإنترنت." },

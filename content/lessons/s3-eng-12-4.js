@@ -21,6 +21,10 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "narrow",
+   "d": "ضيّق (adj). Opposite: wide."
+  },
+  {
    "t": "degree",
    "d": "شهادة جامعية/برنامج."
   },

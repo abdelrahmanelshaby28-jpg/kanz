@@ -21,6 +21,22 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "packing",
+   "d": "يحزم (v-ing). Verb: pack."
+  },
+  {
+   "t": "suitcase",
+   "d": "حقيبة سفر (n)."
+  },
+  {
+   "t": "toiletries",
+   "d": "أدوات العناية الشخصية (n pl)."
+  },
+  {
+   "t": "benefit",
+   "d": "فائدة / يستفيد. Word family: benefit (n/v), beneficial (adj)."
+  },
+  {
    "t": "expository essay",
    "d": "مقال تفسيري يشرح موضوعًا."
   },

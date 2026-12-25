@@ -9,6 +9,12 @@ registerLesson({
     { icon: "✍️", h: "Your Writing Task", html: `<p>Write an essay of about 120-150 words on "Why Learning English is Important Today". Plan first: a hook (a question or fact), a thesis (English opens work, study and communication), two body paragraphs with topic sentences and examples, and a conclusion that restates the thesis and gives a final thought. Use linkers such as <i>first, another, moreover, for example, however, in conclusion</i>.</p><p class="pg">📄 صفحة ١٦–١٧</p>` }
   ],
   terms: [
+    { t: "in addition", d: "علاوة على ذلك (phrase)." },
+    { t: "moreover", d: "علاوة على ذلك (adv)." },
+    { t: "drawback", d: "عيب/سلبية (n)." },
+    { t: "significant", d: "مهم وذو دلالة (adj). Noun: significance." },
+    { t: "outline", d: "مخطط عام / يوجز (n/v)." },
+    { t: "argue", d: "argue (v) → noun: argument." },
     { t: "thesis statement", d: "جملة الفكرة الرئيسة التي يقوم عليها المقال." },
     { t: "hook", d: "جملة افتتاحية تجذب انتباه القارئ." },
     { t: "topic sentence", d: "الجملة الأولى في فقرة الجسم وتعلن فكرتها." },

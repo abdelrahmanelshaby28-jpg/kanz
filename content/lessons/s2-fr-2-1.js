@@ -32,6 +32,9 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "devenir", d: "يصبح (v)." },
+    { t: "interrompre", d: "يقاطع (v)." },
+    { t: "quelqu'un", d: "شخص ما (pron)." },
     { t: "un ordinateur", d: "حاسوب." },
     { t: "l'informatique", d: "المعلوماتية." },
     { t: "réfléchir", d: "يفكر." },

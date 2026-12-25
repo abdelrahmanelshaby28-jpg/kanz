@@ -18,6 +18,8 @@ registerLesson({
     ` }
   ],
   terms: [
+    { t: "indisponible", d: "غير متاح (adj)." },
+    { t: "supérieur à", d: "أعلى من (adj phrase)." },
     { t: "une foire", d: "معرض تجاري." },
     { t: "un acompte", d: "دفعة مقدمة." },
     { t: "définitif", d: "نهائي." },

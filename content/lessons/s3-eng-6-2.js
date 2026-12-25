@@ -21,6 +21,14 @@ registerLesson({
  ],
  "terms": [
   {
+   "t": "socialize",
+   "d": "يتفاعل اجتماعيًا. Word family: socialize (v), social / sociable (adj), society (n)."
+  },
+  {
+   "t": "anxious",
+   "d": "قَلِق. Word family: anxious (adj), anxiety (n), anxiously (adv)."
+  },
+  {
    "t": "socializing",
    "d": "الاختلاط الاجتماعي."
   },

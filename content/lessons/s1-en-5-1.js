@@ -9,6 +9,10 @@ registerLesson({
     { icon: "🗣️", h: "Speaking", html: `<p>In pairs or small groups: If you could speak any foreign language fluently, which one would you choose and why? If students practised a new language every day, what benefits would they gain? Share an imaginary situation with the second conditional, for example: "If I spoke Spanish, I would watch Spanish movies without subtitles."</p><p class="pg">📄 صفحة ٦٤–٦٦</p>` }
   ],
   terms: [
+    { t: "proficiency", d: "إجادة (n). Adjective: proficient." },
+    { t: "confident", d: "confident (adj) → noun: confidence." },
+    { t: "expand", d: "expand (v) → noun: expansion." },
+    { t: "opportunity", d: "opportunity (n) → adjective: opportune." },
     { t: "fluency", d: "طلاقة: القدرة على التحدث بسهولة ودقة." },
     { t: "tolerance", d: "تسامح: تقبل الاختلافات." },
     { t: "hesitation", d: "تردد." },

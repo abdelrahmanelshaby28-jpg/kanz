@@ -9,6 +9,10 @@ registerLesson({
     { icon: "💡", h: "Values and Idioms", html: `<p>Values: <b>dignity in hardship</b> (Santiago keeps his pride when others mock him), <b>loyalty and friendship</b> (Manolin's devotion), <b>hope against misfortune</b> (the eighty-fifth day), and <b>wisdom of experience</b> (skill and exactness over mere luck).</p><p>Idioms: <b>dream of lions</b> = youth, strength and eternal hope; <b>luck will return</b> = faith that fortunes will change; <b>strong in spirit</b> = inner strength despite outward weakness.</p><p class="pg">📄 صفحة ١–٦</p>` }
   ],
   terms: [
+    { t: "carried himself with dignity", d: "تصرف بكرامة ووقار (phrase)." },
+    { t: "his eyes lit up", d: "تلألأت عيناه من الفرح (phrase)." },
+    { t: "deepening", d: "يزداد عمقًا (v-ing). Adjective: deep." },
+    { t: "faintly", d: "بشكل خافت (adv). Adjective: faint." },
     { t: "salao", d: "أكثر الناس سوء حظ (كلمة إسبانية في الرواية)." },
     { t: "dignity", d: "كرامة: احترام الذات والاستحقاق." },
     { t: "skiff", d: "قارب صغير خفيف." },

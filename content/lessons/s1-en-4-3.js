@@ -9,6 +9,8 @@ registerLesson({
     { icon: "🌍", h: "Everyday Actions", html: `<p>The lesson's message: small habits repeated every day - switching off lights, carrying a reusable bag, recycling, walking instead of driving - add up to a big difference for the community and the planet.</p><p class="pg">📄 صفحة ٥٧–٥٨</p>` }
   ],
   terms: [
+    { t: "device", d: "جهاز (n)." },
+    { t: "regular", d: "منتظم/معتاد (adj). Adverb: regularly." },
     { t: "gerund", d: "المصدر بـ -ing الذي يعمل كاسم (reading)." },
     { t: "infinitive", d: "المصدر بـ to (to read)." },
     { t: "avoid", d: "يتجنب (يتبعها -ing)." },
