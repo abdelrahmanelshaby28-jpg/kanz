@@ -217,10 +217,10 @@
       var im = document.createElement('img'); im.className = 'bigletter'; im.src = p.src; im.alt = '';
       d.appendChild(im);
     } else if (p.kind === 'text') {
-      var t = document.createElement('div'); t.className = 'bigtext'; t.textContent = p.text;
+      var t = document.createElement('div'); t.className = 'bigtext'; t.dir = 'auto'; t.textContent = p.text;
       d.appendChild(t);
     } else if (p.kind === 'statement') {
-      var c = document.createElement('div'); c.className = 'statement'; c.textContent = p.text;
+      var c = document.createElement('div'); c.className = 'statement'; c.dir = 'auto'; c.textContent = p.text;
       d.appendChild(c);
     }
     return d;
@@ -232,7 +232,7 @@
     if (c.kind === 'pic') { var im = document.createElement('img'); im.src = c.src; im.alt = c.word; b.appendChild(im); }
     else if (c.kind === 'let') { var g = document.createElement('span'); g.className = 'glyph'; var i2 = document.createElement('img'); i2.src = c.src; i2.alt = c.word; g.appendChild(i2); b.appendChild(g); }
     else if (c.kind === 'num') { var n = document.createElement('span'); n.className = 'bigcard'; n.textContent = c.text; b.appendChild(n); }
-    else if (c.kind === 'en') { var e = document.createElement('span'); e.className = 'bigcard en'; e.textContent = c.text; b.appendChild(e); }
+    else if (c.kind === 'en') { var e = document.createElement('span'); e.className = 'bigcard en'; e.dir = 'ltr'; e.textContent = c.text; b.appendChild(e); }
     else if (c.kind === 'emo') { var m = document.createElement('span'); m.className = 'emoji'; m.textContent = c.text; b.appendChild(m); }
     else if (c.kind === 'col') { var sw = document.createElement('span'); sw.className = 'swatch'; sw.style.background = c.color; b.appendChild(sw); }
     else if (c.kind === 'tf') { var t = document.createElement('span'); t.className = 'tfmark'; t.textContent = c.mark; var l = document.createElement('span'); l.className = 'tflabel'; l.textContent = c.word; b.appendChild(t); b.appendChild(l); }
@@ -280,7 +280,7 @@
     wrap.className = 'cards' + (q.shown.length === 2 ? ' two' : '') + (q.shown.length > 3 ? ' many' : '');
     q.shown.forEach(function (c) { wrap.appendChild(cardEl(c, q)); });
     view.appendChild(wrap);
-    var w = document.createElement('div'); w.className = 'word'; view.appendChild(w);
+    var w = document.createElement('div'); w.className = 'word'; w.dir = 'auto'; view.appendChild(w);
     next.disabled = true; drawStars();
   }
 
