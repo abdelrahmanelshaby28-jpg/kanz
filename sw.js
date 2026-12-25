@@ -578,6 +578,7 @@ self.addEventListener("fetch", event => {
   // الفهرس وصفحات الـHTML: الشبكة أولًا، والكاش للطوارئ فقط (بدون إنترنت).
   // كده الطالب اللي زار قبل كده بيشوف أحدث نسخة على طول بدل نسخة أمس.
   const isLive = req.mode === "navigate" ||
+    url.pathname.startsWith("/play/") ||
     url.pathname.endsWith("/content/catalog.js") ||
     url.pathname.endsWith("/about.html") ||
     url.pathname.endsWith("/assets/app.js") ||

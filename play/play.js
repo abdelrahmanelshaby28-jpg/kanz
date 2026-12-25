@@ -4,6 +4,7 @@
   'use strict';
 
   var LESSONS = window.KANZ_PLAY_LESSONS || [];
+  var maskSeq = 0;   /* unique id per letter gap mask */
   var ROUND = 5;
   var STAR_PATH = 'M12 2.6l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.7 6.1 20.8l1.2-6.6L2.5 9.6l6.6-.9z';
 
@@ -146,13 +147,12 @@
       var ok = q.choices.filter(function (c) { return c.ok; })[0];
       var tw = ok ? (ok.word || ok.label || '') : '';
       var target = tw
-        ? '<div class="target" data-letter="' + (lesson.letter || '') + '">' +
-            '<span class="word" data-letter="' + (lesson.letter || '') + '">' +
+        ? '<div class="target" data-letter="' + (q.letter || lesson.letter || '') + '">' +
+            '<span class="word" data-letter="' + (q.letter || lesson.letter || '') + '">' +
               '<svg class="word-svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
                 '<g class="glow"><rect class="glow-ring" rx="7" y="1" height="28"/>' +
                 '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
                 '<text class="word-t" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + tw + '</text>' +
-                '<rect class="blank" rx="4" y="0" height="30"/>' +
               '</svg></span></div>'
         : '';
       return '<div class="prompt"><img class="letter" src="' + q.glyphImg + '" alt=""></div>' + target;
@@ -162,7 +162,7 @@
     return '<div class="prompt"><img src="' + pImg + '" alt=""></div>';
   }
 
-  function choiceHTML(c, i) {
+  function choiceHTML(c, i, qLetter) {
     var inner = c.img
       ? '<img src="' + c.img + '" alt="">'
       : shapeSVG(c.shape, c.color);
@@ -170,12 +170,11 @@
     /* the book's word, whole, with the lesson's letter covered until the child
        gets it. Never cut the letter out of the string: Arabic joins, and a
        cut string stops being the word. */
-    var word = label ? '<span class="word" data-letter="' + (lesson.letter || '') + '">' +
+    var word = label ? '<span class="word" data-letter="' + (qLetter || lesson.letter || '') + '">' +
       '<svg class="word-svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
         '<g class="glow"><rect class="glow-ring" rx="7" y="1" height="28"/>' +
         '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
         '<text class="word-t" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + label + '</text>' +
-        '<rect class="blank" rx="4" y="0" height="30"/>' +
       '</svg></span>' : '';
     var snd = (c.sound || (c.word ? (window.KANZ_WORDLIB[c.word] || {}).sound : '') || '');
     return '<button class="tile" type="button" data-i="' + i + '"' +
@@ -231,21 +230,42 @@
       try { for (var j = 0; j < i; j++) right -= t.getExtentOfChar(j).width; } catch (e) { return null; }
       return { x: right - b.width, w: b.width, y: b.y, h: b.height };
     }
-    /* 1. The blank hides the word's FIRST letter in every word, right ones and
-       wrong ones alike, so the answer cannot be read off the letters. It is the
-       first letter itself, never a letter from the middle of the word. */
-    var blank = w.querySelector('.blank');
+    /* 1. The word's FIRST letter is taken out of the run with a mask, not covered
+       with a box: nothing is drawn in its place, so there is no card, no fill and
+       no border sitting on the word in light mode or dark mode. Every word loses
+       its own first letter, right answers and wrong ones alike. */
     var first = text.length ? extent(0) : null;
-    if (blank) {
-      if (first) {
-        blank.setAttribute('x', first.x - pad);
-        blank.setAttribute('width', first.w + pad * 2);
-        blank.setAttribute('y', first.y - pad);
-        blank.setAttribute('height', first.h + pad * 2);
-      } else {
-        blank.setAttribute('width', 0);
-        tile.setAttribute('data-blank', 'held');
-      }
+    var mask = w.querySelector('mask.gap-mask');
+    if (!mask) {
+      var NS = 'http://www.w3.org/2000/svg';
+      maskSeq += 1;
+      mask = document.createElementNS(NS, 'mask');
+      mask.setAttribute('class', 'gap-mask');
+      mask.setAttribute('id', 'gap' + maskSeq);
+      mask.setAttribute('maskUnits', 'userSpaceOnUse');
+      var bgRect = document.createElementNS(NS, 'rect');
+      bgRect.setAttribute('class', 'gap-bg');
+      bgRect.setAttribute('fill', '#fff');
+      var hole = document.createElementNS(NS, 'rect');
+      hole.setAttribute('class', 'gap-hole');
+      hole.setAttribute('fill', '#000');
+      mask.appendChild(bgRect);
+      mask.appendChild(hole);
+      svg.appendChild(mask);
+      t.setAttribute('mask', 'url(#gap' + maskSeq + ')');
+    }
+    var bgRect = mask.querySelector('.gap-bg');
+    var hole = mask.querySelector('.gap-hole');
+    bgRect.setAttribute('x', 0); bgRect.setAttribute('y', 0);
+    bgRect.setAttribute('width', W); bgRect.setAttribute('height', H);
+    if (first && hole) {
+      hole.setAttribute('x', first.x - pad);
+      hole.setAttribute('width', first.w + pad * 2);
+      hole.setAttribute('y', first.y - pad);
+      hole.setAttribute('height', first.h + pad * 2);
+    } else if (hole) {
+      hole.setAttribute('width', 0);
+      tile.setAttribute('data-blank', 'held');
     }
     /* 2. The glow marks the lesson's own letter, only where the word carries it. */
     if (idx < 0) { tile.setAttribute('data-letterbox', 'none'); return; }
@@ -275,7 +295,9 @@
     nextBtn.setAttribute('aria-label', 'السؤال التالي');
     setIcon('next');
     view.innerHTML = promptHTML(q) +
-      '<div class="choices">' + q.choices.map(choiceHTML).join('') + '</div>';
+      '<div class="choices">' + q.choices.map(function (c, i) {
+        return choiceHTML(c, i, q.letter || lesson.letter || '');
+      }).join('') + '</div>';
     mascotEl.className = 'mascot idle';
     mascotEl.innerHTML = mascotSVG();
     paintStars();
