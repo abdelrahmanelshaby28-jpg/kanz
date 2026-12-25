@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225lo2";
+window.BUILD = "20261225lo3";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7757,4 +7757,27 @@ window.CATALOG = [
   var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
   if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/french"];
+})();
+
+// ===================== تالتة ثانوي — الجغرافيا السياسية: بنك أسئلة نماذج الاختبارات (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Geography_Sec3.pdf — ١٧٢ صفحة (الكتاب مصوّر صفحات صور)، ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم.
+// إزاحة الصفحة: صفحة الكتاب المطبوعة = صفحة PDF − ٧ (متحقَّق: ص١٤٩ = PDF ١٥٦ · ص١٥٣ = PDF ١٦٠ · ص١٥٧ = PDF ١٦٤).
+// نماذج الاختبارات الرسمية ص١٤٩–١٥٧: ٥٠ سؤال اختيار من متعدد (١–٥٠) + ١٠ أسئلة مقالية (٥١–٦٠). الدرس يغطي الخمسين الاختيارية.
+// استُثني سؤالا النموذج ١٤ و٤٥ (خياراتهما المطبوعة غير حاسمة) وأُضيف بدلًا منهما سؤالان معلَّم عليهما «من عندنا» في الشرح.
+// الباتش إضافي فقط (٠ سطر محذوف) وidempotent: لو اتطبق مرتين مفيش تكرار.
+(function () {
+  var rows = [
+    { id: "s3-geo-rev-1", file: "s3-geo-rev-1.js", unit: "مراجعة نهائية", title: "الجغرافيا السياسية – مراجعة نهائية: بنك أسئلة نماذج الاختبارات الرسمية (ص١٤٩–١٥٧)" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/geography"]) ? LESSONS["s3/geography"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/geography"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "geography"; })[0];
+  if (!sub) { sub = { id: "geography", name: "الجغرافيا السياسية", icon: "🌍", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = cur;
+  sub.note = "كتاب الجغرافيا السياسية لتالتة ثانوي: التمهيدي + الوحدات الأربع كاملة + بنك أسئلة نماذج الاختبارات الرسمية (ص١٤٩–١٥٧) — ١٥ درسًا.";
 })();
