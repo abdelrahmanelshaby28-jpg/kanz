@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225hr";
+window.BUILD = "20261225hs";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6347,4 +6347,31 @@ window.CATALOG = [
   ins("p4-scie-8-1", { id: "p4-scie-8-2", unit: "Chapter 8: Soil, Water and Life in Egypt", title: "Moving Heavy Objects", file: "p4-sci-ch8.js" });
   ins("p4-scie-3-2", { id: "p4-scie-3-3", unit: "Chapter 3: How Plants Grow", title: "Flowers and Fruits", file: "p4-sci-ch3.js" });
   ins("p4-scie-4-2", { id: "p4-scie-4-5", unit: "Chapter 4: Characteristics of Light", title: "Sun and Shadow", file: "p4-sci-ch4.js" });
+})();
+
+// ===================== تالتة ثانوي — علم الاجتماع (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Psychology_Sociology_Sec3.pdf — علم النفس والاجتماع، الصف الثالث الثانوي، وزارة التربية والتعليم.
+// الترقيم المطبوع = رقم صفحة الـPDF − ٥. جزء علم الاجتماع: الوحدات الثلاث كاملة (١١ درسًا): ص٧٤–١١٢.
+// ملاحظة للناشر: الدروس دي مش مادة جديدة — بتتضاف لخلية «علم النفس والاجتماع» (id: psychology) تحت دروس علم النفس العشرة.
+(function () {
+  LESSONS["s3/soc"] = [
+    { id: "s3-soc-1-1", file: "s3-soc-1-1.js", unit: "الوحدة ١: علم الاجتماع — ص٧٥–٧٧", title: "النظرية الاجتماعية بناؤها ووظائفها" },
+    { id: "s3-soc-1-2", file: "s3-soc-1-2.js", unit: "الوحدة ١: علم الاجتماع — ص٧٨–٨٠", title: "التفاعل الاجتماعي والعلاقات الاجتماعية" },
+    { id: "s3-soc-1-3", file: "s3-soc-1-3.js", unit: "الوحدة ١: علم الاجتماع — ص٨١–٨٤", title: "العمليات الاجتماعية" },
+    { id: "s3-soc-1-4", file: "s3-soc-1-4.js", unit: "الوحدة ١: علم الاجتماع — ص٨٥–٨٧", title: "الظاهرة الاجتماعية" },
+    { id: "s3-soc-2-1", file: "s3-soc-2-1.js", unit: "الوحدة ٢: علم الاجتماع وقضايا التنمية — ص٨٩–٩٢", title: "علاقة علم الاجتماع بالعلوم الأخرى" },
+    { id: "s3-soc-2-2", file: "s3-soc-2-2.js", unit: "الوحدة ٢: علم الاجتماع وقضايا التنمية — ص٩٣–٩٤", title: "الثقافة من منظور علم الاجتماع" },
+    { id: "s3-soc-2-3", file: "s3-soc-2-3.js", unit: "الوحدة ٢: علم الاجتماع وقضايا التنمية — ص٩٥–٩٧", title: "ثقافة العمل التطوعي" },
+    { id: "s3-soc-2-4", file: "s3-soc-2-4.js", unit: "الوحدة ٢: علم الاجتماع وقضايا التنمية — ص٩٨–١٠٠", title: "ثقافة العمل الحر" },
+    { id: "s3-soc-3-1", file: "s3-soc-3-1.js", unit: "الوحدة ٣: قضايا اجتماعية — ص١٠٣–١٠٤", title: "توظيف البحوث الاجتماعية في خدمة قضايا التنمية" },
+    { id: "s3-soc-3-2", file: "s3-soc-3-2.js", unit: "الوحدة ٣: قضايا اجتماعية — ص١٠٥–١٠٧", title: "العولمة" },
+    { id: "s3-soc-3-3", file: "s3-soc-3-3.js", unit: "الوحدة ٣: قضايا اجتماعية — ص١٠٨–١١٢", title: "التطرف" }
+  ];
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "psychology"; })[0];
+  if (!sub) { sub = { id: "psychology", name: "علم النفس والاجتماع", icon: "🧠", lessons: [] }; s3.subjects.push(sub); }
+  sub.name = "علم النفس والاجتماع";
+  sub.lessons = (LESSONS["s3/psychology"] || []).concat(LESSONS["s3/soc"]);
+  sub.note = "كتاب علم النفس والاجتماع لتالتة ثانوي: ١٠ فصول في علم النفس + الوحدات الثلاث كاملة في علم الاجتماع (النظرية والتفاعل والظاهرة الاجتماعية، وقضايا التنمية: الثقافة والعمل التطوعي والعمل الحر، وقضايا معاصرة: البحوث والعولمة والتطرف) — ٢١ درسًا.";
 })();
