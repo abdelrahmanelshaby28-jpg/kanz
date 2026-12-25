@@ -219,7 +219,8 @@
         }
         // المسافة في آخر التعبير تفضل في النص العربي (وإلا التصقت الكلمة اللي بعده)
         s = s.replace(/ +$/, "");
-        if (!s || !HAS_MATH.test(s)) continue;
+        // لا نعزل كلامًا لاتينيًا عاديًا: لازم رقم أو علامة حسابية، وإلا انفرطت الجملة الإنجليزية
+        if (!s || !HAS_MATH.test(s) || !/[0-9\u0660-\u0669=+\u00D7\u00F7\u221A^%\u2264\u2265\u2212]/.test(s)) continue;
         if (start > last) frag.append(t.slice(last, start));
         const b = document.createElement("bdi");
         b.dir = "ltr";
