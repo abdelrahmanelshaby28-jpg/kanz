@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225lob";
+window.BUILD = "20261225loc";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7800,5 +7800,27 @@ window.CATALOG = [
   if (!s3) return;
   var sub = s3.subjects.filter(function (s) { return s.id === "english"; })[0];
   if (!sub) { sub = { id: "english", name: "اللغة الإنجليزية", icon: "🇬🇧", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = cur;
+})();
+
+
+// ===================== تالتة ثانوي — التربية الوطنية: بنك أسئلة نماذج اختبارات الكتاب (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: National_Education_Sec3_tr1.pdf — ٨٤ صفحة، ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم.
+// نماذج الاختبارات: «الاختبار الأول» المطبوع ص٦٨ = PDF ٨٢ · «الاختبار الثاني» المطبوع ص٦٩ = PDF ٨٣ (الفوتر اتقرأ بصريًا).
+// ملاحظة: الفرق بين ترقيم الـPDF والمطبوع مش ثابت في الكتاب (ص٢ = PDF ٨ · ص٤٢ = PDF ٤٨ · ص٦٨ = PDF ٨٢).
+// الباتش إضافي فقط (٠ سطر محذوف) وidempotent: لو اتطبق مرتين مفيش تكرار.
+(function () {
+  var rows = [
+    { id: "s3-cit-rev-1", file: "s3-cit-rev-1.js", unit: "نماذج اختبارات الكتاب — ص٦٨–٦٩", title: "بنك أسئلة على نماذج اختبارات الكتاب" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/citizenship"]) ? LESSONS["s3/citizenship"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/citizenship"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "citizenship"; })[0];
+  if (!sub) { sub = { id: "citizenship", name: "التربية الوطنية", icon: "🇪🇬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = cur;
 })();
