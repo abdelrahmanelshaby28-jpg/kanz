@@ -83,3 +83,22 @@ body{
 /* the picture fills its card, the same way the letter sample does */
 .card img{width:100%;height:100%;object-fit:contain;display:block}
 .card{padding:4px}
+
+/* word cards: the question asks about a word, not a picture */
+.card .cap{position:absolute;bottom:4px;inset-inline:4px;text-align:center;font-size:clamp(11px,2.6vw,18px);
+  font-weight:800;color:var(--ink);background:rgba(255,255,255,.86);border-radius:10px;padding:1px 4px;line-height:1.25}
+.card{padding-bottom:4px}
+.card:has(.cap) img{height:calc(100% - 26px);object-fit:contain;margin-top:-6px}
+.txtcard{font-size:clamp(15px,4.6vw,34px);font-weight:800;line-height:1.35;text-align:center;padding:2px 6px}
+.txtcard.mid{font-size:clamp(13px,3.4vw,26px)}
+.txtcard.long{font-size:clamp(11px,2.5vw,20px);line-height:1.45}
+.shape{display:block;width:64%;height:64%;background:#ffc23d;border:3px solid #2b2140}
+.shape.circle{border-radius:50%}
+.shape.square{border-radius:6px}
+.shape.rect{width:76%;height:46%;border-radius:6px}
+.shape.triangle{width:0;height:0;background:transparent;border:0;border-left:38px solid transparent;
+  border-right:38px solid transparent;border-bottom:66px solid #ffc23d;filter:drop-shadow(0 0 0 #2b2140)}
+.shape.diamond{transform:rotate(45deg);width:52%;height:52%;border-radius:6px}
+.shape.oval{width:78%;height:48%;border-radius:50%}
+.shape.star{background:transparent;border:0;clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);background:#ffc23d}
+.shape.heart{background:transparent;border:0;clip-path:path('M32 58 C6 40 0 24 10 12 C20 0 32 6 32 14 C32 6 44 0 54 12 C64 24 58 40 32 58 Z');background:#ffc23d}

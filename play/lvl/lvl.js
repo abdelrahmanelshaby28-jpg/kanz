@@ -23,7 +23,23 @@
     'أصفر': '#f2c200', 'اصفر': '#f2c200', 'أبيض': '#ffffff', 'ابيض': '#ffffff',
     'أسود': '#222222', 'اسود': '#222222', 'أخضر': '#2f9e44', 'اخضر': '#2f9e44',
     'برتقالي': '#f07b1d', 'بني': '#7b4b1f', 'وردي': '#f06292', 'بنفسجي': '#7b3fbf',
-    'رمادي': '#9aa0a6', 'ذهبي': '#c9a227', 'فضي': '#b8bcc2'
+    'رمادي': '#9aa0a6', 'ذهبي': '#c9a227', 'فضي': '#b8bcc2',
+    /* the same colours as the lessons write them, with the article, and in English */
+    'الأحمر': '#d92b2b', 'الاحمر': '#d92b2b', 'الأزرق': '#1f5fd0', 'الازرق': '#1f5fd0',
+    'الأصفر': '#f2c200', 'الاصفر': '#f2c200', 'الأبيض': '#ffffff', 'الابيض': '#ffffff',
+    'الأسود': '#222222', 'الاسود': '#222222', 'الأخضر': '#2f9e44', 'الاخضر': '#2f9e44',
+    'البرتقالي': '#f07b1d', 'البني': '#7b4b1f', 'الوردي': '#f06292', 'البنفسجي': '#7b3fbf',
+    'الرمادي': '#9aa0a6',
+    'red': '#d92b2b', 'blue': '#1f5fd0', 'yellow': '#f2c200', 'white': '#ffffff',
+    'black': '#222222', 'green': '#2f9e44', 'orange': '#f07b1d', 'brown': '#7b4b1f',
+    'pink': '#f06292', 'purple': '#7b3fbf', 'grey': '#9aa0a6', 'gray': '#9aa0a6'
+  };
+  /* shapes are drawn, not pictured: no image, no quota */
+  var SHAPE = {
+    'دائرة': 'circle', 'circle': 'circle', 'مربع': 'square', 'square': 'square',
+    'مثلث': 'triangle', 'triangle': 'triangle', 'مستطيل': 'rect', 'rectangle': 'rect',
+    'معين': 'diamond', 'diamond': 'diamond', 'بيضاوي': 'oval', 'oval': 'oval',
+    'نجمة': 'star', 'star': 'star', 'قلب': 'heart', 'heart': 'heart'
   };
   /* one Arabic letter to the file that draws it */
   var GLYPH = {
@@ -111,12 +127,21 @@
   }
 
   /* how a single option is drawn, or null when the repo has nothing for it */
+  /* broken option text: pure symbols or the placeholders the builders left behind */
+  function brokenText(t) {
+    if (/^[?؟]\s*\d+$/.test(t)) return true;
+    if (/^[\u2600-\u27BF\u2B00-\u2BFF\uFE0F]+$/u.test(t) && !isEmoji(t)) return true;
+    return false;
+  }
+
   function card(c) {
     var t = String(c).trim();
+    if (!t) return null;
     if (isNum(t)) return { kind: 'num', word: t, text: digits(t) };
     if (isArLetter(t)) return { kind: 'let', word: t, src: LET + GLYPH[t] + '-big.png' };
     if (isEnLetter(t)) return { kind: 'en', word: t, text: t };
     if (COL[t]) return { kind: 'col', word: t, color: COL[t] };
+    if (SHAPE[t]) return { kind: 'shape', word: t, shape: SHAPE[t] };
     /* a real picture in the library always wins over an emoji: the emoji is the
        fallback for a word the library has no picture for, never the first choice */
     var f = wordFile(t);
@@ -126,10 +151,13 @@
       if (em && em[1]) return { kind: 'pic', word: em[0], src: LIB + em[1] };
       return { kind: 'emo', word: t, text: t };
     }
+    if (brokenText(t)) return { kind: 'broken', word: t };
     /* a word with no picture may still have an emoji that IS the word */
     var we = (window.KANZ_WORD_EMOJI || {})[t];
     if (we) return { kind: 'emo', word: t, text: we };
-    return null;
+    /* everything else is a word or a short sentence: a big text card, which is
+       what these questions ask for - they are word questions, not picture ones */
+    return { kind: 'txt', word: t, text: t };
   }
 
   function build(q) {
@@ -141,7 +169,7 @@
     var o = (q.o || []).map(function (x) { return String(x).trim(); }).filter(Boolean);
     if (!o.length) return null;
     var cs = o.map(card);
-    if (cs.some(function (c) { return !c; })) return null;
+    if (cs.some(function (c) { return !c || c.kind === 'broken'; })) return null;   /* content error */
     var ra = resolveAnswer(q);
     if (ra.i < 0 || !cs[ra.i]) return null;      /* no answer in the options: never shown */
     var ai = ra.i;
@@ -229,11 +257,23 @@
   function cardEl(c, q) {
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'card';
-    if (c.kind === 'pic') { var im = document.createElement('img'); im.src = c.src; im.alt = c.word; b.appendChild(im); }
+    if (c.kind === 'pic') {
+      var im = document.createElement('img'); im.src = c.src; im.alt = c.word; b.appendChild(im);
+      var cap = document.createElement('span'); cap.className = 'cap'; cap.dir = 'auto'; cap.textContent = digits(c.word); b.appendChild(cap);
+    }
     else if (c.kind === 'let') { var g = document.createElement('span'); g.className = 'glyph'; var i2 = document.createElement('img'); i2.src = c.src; i2.alt = c.word; g.appendChild(i2); b.appendChild(g); }
     else if (c.kind === 'num') { var n = document.createElement('span'); n.className = 'bigcard'; n.textContent = c.text; b.appendChild(n); }
     else if (c.kind === 'en') { var e = document.createElement('span'); e.className = 'bigcard en'; e.dir = 'ltr'; e.textContent = c.text; b.appendChild(e); }
-    else if (c.kind === 'emo') { var m = document.createElement('span'); m.className = 'emoji'; m.textContent = c.text; b.appendChild(m); }
+    else if (c.kind === 'emo') {
+      var m = document.createElement('span'); m.className = 'emoji'; m.textContent = c.text; b.appendChild(m);
+      var cap2 = document.createElement('span'); cap2.className = 'cap'; cap2.dir = 'auto'; cap2.textContent = digits(c.word); b.appendChild(cap2);
+    }
+    else if (c.kind === 'shape') { var sh = document.createElement('span'); sh.className = 'shape ' + c.shape; b.appendChild(sh); }
+    else if (c.kind === 'txt') {
+      var tx = document.createElement('span'); tx.className = 'txtcard' + (c.text.length > 14 ? ' long' : c.text.length > 8 ? ' mid' : '');
+      tx.dir = 'auto'; tx.textContent = digits(c.text); b.appendChild(tx);
+    }
+    else if (c.kind === 'broken') { var br = document.createElement('span'); br.className = 'txtcard'; br.textContent = c.word; b.appendChild(br); }
     else if (c.kind === 'col') { var sw = document.createElement('span'); sw.className = 'swatch'; sw.style.background = c.color; b.appendChild(sw); }
     else if (c.kind === 'tf') { var t = document.createElement('span'); t.className = 'tfmark'; t.textContent = c.mark; var l = document.createElement('span'); l.className = 'tflabel'; l.textContent = c.word; b.appendChild(t); b.appendChild(l); }
     b.setAttribute('aria-label', c.word);
