@@ -203,6 +203,8 @@
     nodes.forEach(n => {
       const t = n.nodeValue;
       if (!HAS_MATH.test(t)) return;
+      // العزل غرضه النص العربي المخلوط برياضيات؛ نص لاتيني خالص (دروس الإنجليزي) ما يتلمسش
+      if (!/[\u0600-\u06FF]/.test(t)) return;
       const frag = document.createDocumentFragment();
       let last = 0, m;
       MATH.lastIndex = 0;
