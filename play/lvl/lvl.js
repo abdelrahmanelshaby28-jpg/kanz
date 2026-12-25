@@ -132,9 +132,11 @@
     var ai = ra.i;
     /* the pattern is three cards: keep the right one and two wrong ones */
     if (cs.length > 3) {
+      /* drop one wrong option and keep the rest in the lesson's own order; a
+         question without `a` is never reordered, per the shuffle rule */
       var right = cs[ai], wrong = cs.filter(function (c, k) { return k !== ai; });
-      wrong = shuffle(wrong).slice(0, 2);
-      cs = shuffle([right].concat(wrong));
+      wrong = wrong.slice(0, 2);
+      cs = mayShuffle(q) ? shuffle([right].concat(wrong)) : [right].concat(wrong);
       ai = cs.indexOf(right);
     }
     cs[ai].ok = true;

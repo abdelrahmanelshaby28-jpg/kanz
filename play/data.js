@@ -1637,6 +1637,25 @@
   });
 
 
+  /* ---------- kg2-ar-9  حروف القاف والحاء والدال (ق – ح – د) ---------- */
+  L.push({
+    id: 'kg2-ar-9',
+    letter: '',
+    title: 'حروف القاف والحاء والدال (ق – ح – د)',
+    lesson: '../l/kg2-ar-9/',
+    questions: [
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قاطرة', true), W('فيل'), W('مرآة')
+      ]},
+      { kind: 'letter', letter: 'ح', glyphImg: 'img/letters/hah-big.png', glyphH: 50, choices: [
+        W('حوت', true), W('موز'), W('دلو')
+      ]},
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دجاجة', true), W('لوحة'), W('شمس')
+      ]}
+    ]
+  });
+
   /* ---------- kg2-ar-10  مراجعة الحروف ---------- */
   L.push({
     id: 'kg2-ar-10',
