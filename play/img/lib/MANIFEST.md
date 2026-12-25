@@ -86,3 +86,17 @@ which is text on a picture and wrong for an Arabic KG app. The replacement is a 
 Words added for KG1 Arabic: apple, ball, beanie, bed, bell, blocks, books, cat, easel, elephant,
 fridge, gerbera, lion, milk, pen, ruler, sparrow, strawberry, toyblock, ear, axe, jug, pineapple,
 car, bicycle, train, cake, mirror, book.
+
+## Replaced and added, 25 Dec 2026
+
+Two pictures were replaced after the parent looked at them on screen, and two were added for a lesson
+that had no usable word of its own.
+
+| word | object | file | prompt object phrase | why |
+|---|---|---|---|---|
+| شمس | sun | sun.png | a single cheerful cartoon sun, one round golden-yellow disc with short triangular rays all around, flat vector children-book illustration | the first take was a photograph of the sun's real surface, a mottled orange disc; a child reads that as a ball, not as the sun in the sky. This is the one drawn object in the set. |
+| خبز | bread | bread.png | a single whole round Arabic khubz flatbread loaf, golden brown top with a few light blisters, soft and puffy, uncut and complete | the first take was a flat focaccia, which reads as pizza. |
+| رمانة | pomegranate | rumman.png | a single whole ripe pomegranate, deep red glossy skin, small calyx crown on top, uncut and complete | new word for حرف الراء (kg1-ar-43) |
+| ريشة | feather | reesha.png | a single soft bird feather, pale brown and cream with a visible central shaft and fine barbs, lying flat | new word for حرف الراء (kg1-ar-43) |
+
+All four went through the same `tools/norm.py` pass and are 1000x1000.

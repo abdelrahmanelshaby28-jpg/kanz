@@ -1,3 +1,9 @@
+@font-face{
+  font-family:"Kanz Naskh";
+  src:url("fonts/kanz-naskh.ttf") format("truetype");
+  font-weight:400 700;
+  font-display:block;
+}
 /* Kanz — وضع اللعب (picture-only play mode), phone-first, RTL.
    Rules this file enforces: nothing to read, nothing to scroll, one big tap
    target per choice, no red X, no harsh sound, no menus.
@@ -85,10 +91,10 @@ body{
 .tile img{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; pointer-events:none}
 .tile svg{width:86%; height:86%; display:block; pointer-events:none}
 .word{
-  position:absolute; inset-inline:2px; bottom:5px; height:30px;
+  position:absolute; inset-inline:2px; bottom:4px; height:34px;
   display:block; text-align:center; direction:rtl;
-  font-family:"Baloo Bhaijaan 2","Cairo",sans-serif;
-  font-size:19px; font-weight:700; line-height:30px; color:var(--ink);
+  font-family:"Kanz Naskh","Noto Naskh Arabic","Baloo Bhaijaan 2",sans-serif;
+  font-size:23px; font-weight:600; line-height:34px; color:var(--ink);
   white-space:nowrap; overflow:visible;
 }
 .word{isolation:isolate}
@@ -247,10 +253,10 @@ html.still *{animation:none !important; transition:none !important}
    hidden inside it until the right picture is tapped, then it appears in place. */
 .target{display:flex; justify-content:center; align-items:center; margin:2px auto 8px;
   width:min(86%, 420px); background:#fff; border:3px solid var(--line); border-radius:24px;
-  padding:6px 12px 4px; min-height:78px}
-.target .word{position:relative; display:block; width:100%}
-.target .word-svg{width:100%; height:62px; display:block}
-.target .word-svg text{font-size:52px}
+  padding:8px 12px 6px; min-height:92px}
+.target .word{position:relative; display:block; width:100%; font-family:"Kanz Naskh","Noto Naskh Arabic","Baloo Bhaijaan 2",sans-serif}
+.target .word-svg{width:100%; height:72px; display:block}
+.target .word-svg text{font-size:58px}
 /* before the answer the word is drawn without its first letter as its own run,
    so there is no fill, no border and no box sitting on the word, and what the
    child reads is exactly the word minus its first letter */

@@ -55,7 +55,7 @@
     'خروف': { file: 'img/lib/sheep.png', phrase: 'a single white sheep standing, whole body, thick wool fleece', date: '2026-12-25', size: '1000x1000' },
     'خيار': { file: 'img/lib/cucumber.png', phrase: 'a single green cucumber, whole and unpeeled', date: '2026-12-25', size: '1000x1000' },
     'خوخ': { file: 'img/lib/peach.png', phrase: 'a single ripe peach with a leaf', date: '2026-12-25', size: '1000x1000' },
-    'خبز': { file: 'img/lib/bread.png', phrase: 'a single round flat loaf of bread on a plain surface', date: '2026-12-25', size: '1000x1000' },
+    'خبز': { file: 'img/lib/bread.png', phrase: 'a single whole round Arabic khubz flatbread loaf, golden brown top with a few light blisters, soft and puffy, uncut and complete', date: '2026-12-25', size: '1000x1000' },
     'تاج': { file: 'img/lib/crown.png', phrase: 'a golden crown with pointed tips and jewels, standing alone', date: '2026-12-25', size: '1000x1000' },
     'تمر': { file: 'img/lib/dates.png', phrase: 'a small pile of three dark brown dates', date: '2026-12-25', size: '1000x1000' },
     'تمساح': { file: 'img/lib/crocodile.png', phrase: 'a single green crocodile in side view, whole body including tail', date: '2026-12-25', size: '1000x1000' },
@@ -64,7 +64,7 @@
     'ليمون': { file: 'img/lib/lemon.png', phrase: 'a single whole yellow lemon with a small leaf', date: '2026-12-25', size: '1000x1000' },
     'جبل': { file: 'img/lib/mountain.png', phrase: 'a single rocky mountain peak with a snowy top', date: '2026-12-25', size: '1000x1000' },
     'قمر': { file: 'img/lib/moon.png', phrase: 'a single grey crescent moon shape on white', date: '2026-12-25', size: '1000x1000' },
-    'شمس': { file: 'img/lib/sun.png', phrase: 'a single bright round sun disc with soft rays', date: '2026-12-25', size: '1000x1000' },
+    'شمس': { file: 'img/lib/sun.png', phrase: 'a single cheerful cartoon sun, one round golden-yellow disc with short triangular rays all around, flat vector children-book illustration', date: '2026-12-25', size: '1000x1000' },
     'شجرة': { file: 'img/lib/tree.png', phrase: 'a single leafy green tree, whole tree with trunk and crown', date: '2026-12-25', size: '1000x1000' },
     'نخلة': { file: 'img/lib/palm.png', phrase: 'a single palm tree with a tall trunk and fronds', date: '2026-12-25', size: '1000x1000' },
     'بذرة': { file: 'img/lib/seed.png', phrase: 'a single small brown seed on a plain surface', date: '2026-12-25', size: '1000x1000' },
@@ -86,6 +86,8 @@
     'ماعز': { file: 'img/lib/goat.png', phrase: 'a single brown and white goat standing, whole body, short backward-curving horns', date: '2026-12-24', size: '600x600', sound: 'audio/goat.m4a' },
     'بقرة': { file: 'img/lib/cow.png', phrase: 'a single brown and white dairy cow standing in side view, whole body', date: '2026-12-24', size: '600x600', sound: 'audio/cow.m4a' },
     'حوت': { file: 'img/lib/whale.png', phrase: 'a single blue whale in a gentle three-quarter side view, full body, tail fluke and flippers visible, resting just above a soft contact shadow', date: '2026-12-24', size: '600x600', sound: 'audio/whale.m4a' },
+    'رمانة': { file: 'img/lib/rumman.png', phrase: 'a single whole ripe pomegranate, deep red glossy skin, small calyx crown on top, uncut and complete', date: '2026-12-25', size: '1000x1000' },
+    'ريشة': { file: 'img/lib/reesha.png', phrase: 'a single soft bird feather, pale brown and cream with a visible central shaft and fine barbs, lying flat', date: '2026-12-25', size: '1000x1000' },
   };
 
   /* an entry may carry a sound: audio/<english>.m4a. Only the seven animals that
