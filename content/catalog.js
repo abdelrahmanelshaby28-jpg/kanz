@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225js";
+window.BUILD = "20261225jt";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7025,4 +7025,26 @@ window.CATALOG = [
   var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
   if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الأحياء: الفصل الرابع المناعة (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Biology_ARABIC_Sec3.pdf — الترقيم المطبوع = رقم صفحة الـPDF (إزاحة صفر).
+// إضافة فقط: ص٧٩–٨٦ (٣ دروس). ص٧٧ صفحة افتتاحية وص٧٨ فاضية، مش محتوى.
+// الباتش idempotent: لو اتطبق مرتين مفيش تكرار.
+(function () {
+  var rows = [
+    { id: "s3-bio-4-1", file: "s3-bio-4-1.js", unit: "الفصل الرابع: المناعة في الكائنات الحية — ص٧٩–٨١", title: "مفهوم المناعة والمناعة التركيبية في النبات" },
+    { id: "s3-bio-4-2", file: "s3-bio-4-2.js", unit: "الفصل الرابع: المناعة في الكائنات الحية — ص٨٢–٨٤", title: "المناعة البيروكيميائية في النبات والجهاز المناعي في الإنسان" },
+    { id: "s3-bio-4-3", file: "s3-bio-4-3.js", unit: "الفصل الرابع: المناعة في الكائنات الحية — ص٨٥–٨٦", title: "خلايا الدم البيضاء وأنواع الخلايا الليمفاوية" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/biology"]) ? LESSONS["s3/biology"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/biology"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "biology"; })[0];
+  if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/biology"];
+  sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر في الكائنات الحية كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة (ص٧٩–٨٦ حتى الآن)، ٢٤ درسًا.";
 })();
