@@ -126,6 +126,9 @@
       if (em && em[1]) return { kind: 'pic', word: em[0], src: LIB + em[1] };
       return { kind: 'emo', word: t, text: t };
     }
+    /* a word with no picture may still have an emoji that IS the word */
+    var we = (window.KANZ_WORD_EMOJI || {})[t];
+    if (we) return { kind: 'emo', word: t, text: we };
     return null;
   }
 
