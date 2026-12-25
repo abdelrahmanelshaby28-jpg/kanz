@@ -255,7 +255,10 @@
 
   function render() {
     if (!items.length) {
-      view.innerHTML = '<div class="done-note">مفيش أسئلة قابلة للعرض في المستوى ده.</div>';
+      /* a level whose questions all wait on pictures says so plainly, instead of
+         opening an empty screen */
+      view.innerHTML = '<div class="done-note">المستوى ده لسه مش جاهز للعب<br>' +
+        '<span style="font-size:15px;color:#6b5f85">أسئلته مستنية صورها — هيتفتح لما تيجي</span></div>';
       return;
     }
     if (i >= items.length) {
