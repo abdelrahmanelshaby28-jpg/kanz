@@ -55,6 +55,48 @@
     return Object.assign({}, q, { choices: FIXED ? q.choices.slice() : shuffle(q.choices) });
   });
 
+  /* ---- the word is spoken, not read ----
+     KG1 English in Egypt is a listening course: the round asks "hear cow, pick
+     the cow", and the printed word stays on the card only for the grown-up.
+     No audio files: the browser's own speech, English voice only. If the device
+     has no English voice the board stays silent, which is not an error and
+     never blocks a round. */
+  var TTS = (function () {
+    var api = window.speechSynthesis;
+    var voice = null;
+    function pickVoice() {
+      if (!api) return;
+      var vs = api.getVoices() || [];
+      for (var i = 0; i < vs.length; i++) {
+        if (/^en([-_]|$)/i.test(vs[i].lang || '')) { voice = vs[i]; return; }
+      }
+      voice = null;
+    }
+    if (api) {
+      pickVoice();
+      if (api.addEventListener) api.addEventListener('voiceschanged', pickVoice);
+      else api.onvoiceschanged = pickVoice;
+    }
+    function say(text) {
+      if (!api || !text || !voice) return;
+      try {
+        api.cancel();
+        var u = new SpeechSynthesisUtterance(String(text));
+        u.voice = voice;
+        u.lang = voice.lang || 'en-US';
+        u.rate = 0.82;
+        u.pitch = 1;
+        api.speak(u);
+      } catch (e) {}
+    }
+    return { say: say, ready: function () { return !!voice; } };
+  })();
+
+  function sayPrompt(q) {
+    if (!q) return;
+    TTS.say(q.word || q.colour || q.letter || '');
+  }
+
   var STILL = params.get('anim') === 'off';
   if (STILL) document.documentElement.classList.add('still');
   var state = window.PlayLogic.create(questions, ROUND);
@@ -234,6 +276,7 @@
     mascotEl.innerHTML = mascotSVG();
     paintStars();
     fitTexts();
+    sayPrompt(q);
 
     if (opts.solved) {
       var okIdx = q.choices.findIndex(function (c) { return c.ok; });
@@ -378,6 +421,10 @@
   }
 
   view.addEventListener('click', pick);
+  /* a tap on the word card says it again, for the child who wants it twice */
+  view.addEventListener('click', function (e) {
+    if (e.target.closest('.prompt')) sayPrompt(questions[state.i]);
+  });
   nextBtn.addEventListener('click', function () {
     if (nextBtn.classList.contains('play')) {
       nextBtn.classList.remove('play', 'on', 'show');

@@ -27,7 +27,21 @@
     'eggs':     { file: '../img/lib/eggs.png',     phrase: 'eggs' },
     'milk':     { file: '../img/lib/milk.png',     phrase: 'a bottle of milk' },
     'cheese':   { file: '../img/lib/cheese.png',   phrase: 'cheese' },
-    'fish':     { file: '../img/lib/fish.png',     phrase: 'a fish' }
+    'fish':     { file: '../img/lib/fish.png',     phrase: 'a fish' },
+  /* letters (kg1-en-7, kg1-en-8) */
+    'monkey':   { file: '../img/lib/monkey.png',   phrase: 'a monkey' },
+    'rabbit':   { file: '../img/lib/rabbit.png',   phrase: 'a rabbit' },
+    'sun':      { file: '../img/lib/sun.png',      phrase: 'the sun' },
+    'star':     { file: '../img/lib/star.png',     phrase: 'a star' },
+    'train':    { file: '../img/lib/train.png',    phrase: 'a train' },
+    'turtle':   { file: '../img/lib/turtle.png',   phrase: 'a turtle' },
+    'moon':     { file: '../img/lib/moon.png',     phrase: 'the moon' },
+    'tiger':    { file: '../img/lib/tiger.png',    phrase: 'a tiger' },
+    'drum':     { file: '../img/lib/drum.png',     phrase: 'a drum' },
+    'elephant': { file: '../img/lib/elephant.png', phrase: 'an elephant' },
+    'pen':      { file: '../img/lib/pen.png',      phrase: 'a pen' },
+
+    'door': { file: '../img/lib/door.png', phrase: 'a door' },
   };
 
   /* the only way a lesson gets a picture: by word */

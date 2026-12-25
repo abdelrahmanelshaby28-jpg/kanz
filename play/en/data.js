@@ -69,4 +69,37 @@
       { kind: 'colour', colour: 'orange', choices: [C('orange', true), C('yellow'), C('green')] }
     ]
   });
+
+  /* ---------- kg1-en-7  Letters A, C, D, E, H ----------
+     The book's lesson also names I and K. Neither can fill a round from this
+     library: I has one picture (iron), K has one (key). Dropped and reported,
+     not padded. */
+  L.push({
+    id: 'kg1-en-7',
+    title: 'Letters A, C, D, E, H',
+    lesson: '../../l/kg1-en-7/',
+    questions: [
+      { kind: 'letter', letter: 'A', choices: [W('apple', true), W('cow'), W('dog')] },
+      { kind: 'letter', letter: 'C', choices: [W('cat', true), W('apple'), W('drum')] },
+      { kind: 'letter', letter: 'D', choices: [W('dog', true), W('apple'), W('sun')] },
+      { kind: 'letter', letter: 'E', choices: [W('elephant', true), W('cat'), W('train')] },
+      { kind: 'letter', letter: 'H', choices: [W('horse', true), W('star'), W('moon')] }
+    ]
+  });
+
+  /* ---------- kg1-en-8  Letters M, P, R, S, T ----------
+     N has no picture in the library at all, so the letter is dropped and
+     reported. */
+  L.push({
+    id: 'kg1-en-8',
+    title: 'Letters M, P, R, S, T',
+    lesson: '../../l/kg1-en-8/',
+    questions: [
+      { kind: 'letter', letter: 'M', choices: [W('monkey', true), W('apple'), W('turtle')] },
+      { kind: 'letter', letter: 'P', choices: [W('pen', true), W('cow'), W('star')] },
+      { kind: 'letter', letter: 'R', choices: [W('rabbit', true), W('eggs'), W('moon')] },
+      { kind: 'letter', letter: 'S', choices: [W('sun', true), W('apple'), W('train')] },
+      { kind: 'letter', letter: 'T', choices: [W('tiger', true), W('monkey'), W('door')] }
+    ]
+  });
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -31,7 +31,11 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REL = sys.argv[1] if len(sys.argv) > 1 else 'play/en'
 DIR = os.path.join(ROOT, REL)
-JS = ('play.js', 'logic.js', 'data.js', 'wordlib.js')
+JS = ('play.js', 'logic.js', 'data.js')
+# a directory may use the shared library one level up instead of its own copy
+LIBJS = os.path.join(DIR, 'wordlib.js')
+if not os.path.exists(LIBJS):
+    LIBJS = os.path.normpath(os.path.join(DIR, '..', 'wordlib.js'))
 
 bad = 0
 
@@ -45,8 +49,8 @@ def fail(msg):
 if not os.path.isdir(DIR):
     sys.exit('LOUD FAIL: no such directory: ' + DIR)
 
-for f in JS:
-    p = os.path.join(DIR, f)
+for f in JS + (os.path.basename(LIBJS),):
+    p = os.path.join(DIR, f) if f != os.path.basename(LIBJS) else LIBJS
     if not os.path.exists(p):
         fail('%s is missing' % f)
         continue
@@ -56,16 +60,15 @@ for f in JS:
 
 DUMP = r'''
 const fs = require('fs'), path = require('path');
-const dir = process.argv[1];
-for (const f of ['wordlib.js', 'data.js']) {
-  (0, eval)(fs.readFileSync(path.join(dir, f), 'utf8'));
-}
+const dir = process.argv[1], lib = process.argv[2];
+(0, eval)(fs.readFileSync(lib, 'utf8'));
+(0, eval)(fs.readFileSync(path.join(dir, 'data.js'), 'utf8'));
 process.stdout.write(JSON.stringify({
   lessons: globalThis.KANZ_PLAY_LESSONS || [],
   lib: globalThis.KANZ_WORDLIB || {}
 }));
 '''
-r = subprocess.run(['node', '-e', DUMP, DIR], capture_output=True, text=True)
+r = subprocess.run(['node', '-e', DUMP, DIR, LIBJS], capture_output=True, text=True)
 if r.returncode != 0:
     sys.exit('LOUD FAIL: the play data does not load\n' + r.stderr)
 data = json.loads(r.stdout)
@@ -104,6 +107,8 @@ for lesson in lessons:
             prompt = 'colour ' + (q.get('colour') or '?')
         elif kind == 'word':
             prompt = 'word ' + (q.get('word') or '?')
+        elif kind == 'pick':
+            prompt = 'pick ' + (q.get('promptWord') or q.get('promptImg') or '?')
         else:
             prompt = 'kind ' + str(kind)
             fail('%s q%d: unknown kind %r' % (lid, n, kind))
@@ -134,6 +139,9 @@ for lesson in lessons:
         if kind == 'word' and oks:
             if oks[0] != q.get('word'):
                 problems.append('the right answer is not the prompt word')
+        if kind == 'pick' and oks:
+            if oks[0] == (q.get('promptWord') or ''):
+                problems.append('the answer repeats the picture in the prompt')
         for c in ch:
             img = c.get('img')
             if not img:
@@ -153,9 +161,10 @@ for lesson in lessons:
         if problems:
             bad += len(problems)
 
+LIBDIR = os.path.dirname(LIBJS)
 for w, e in lib.items():
     f = e.get('file') or ''
-    if not os.path.exists(os.path.normpath(os.path.join(DIR, f))):
+    if not os.path.exists(os.path.normpath(os.path.join(LIBDIR, f))):
         fail('library word %r points at a missing file %r' % (w, f))
 
 print('\n%d lessons, %d questions, %d library words' % (len(lessons), total_q, len(lib)))
