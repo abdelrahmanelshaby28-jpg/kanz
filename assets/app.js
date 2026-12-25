@@ -199,7 +199,7 @@
     if (!root) return;
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     const nodes = [];
-    while (w.nextNode()) if (!w.currentNode.parentNode.closest("svg, bdi, script, style, code, [dir=\"ltr\"], [dir=\"rtl\"], [style*=\"isolate\"]")) nodes.push(w.currentNode);
+    while (w.nextNode()) if (!w.currentNode.parentNode.closest("svg, bdi, script, style, code, [dir=\"ltr\"], [style*=\"isolate\"]")) nodes.push(w.currentNode);
     nodes.forEach(n => {
       const t = n.nodeValue;
       if (!HAS_MATH.test(t)) return;
