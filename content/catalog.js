@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225ju";
+window.BUILD = "20261225jv";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7067,4 +7067,24 @@ window.CATALOG = [
   var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
   if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الأحياء: الفصل الرابع (تكملة، ٢٥ ديسمبر ٢٠٢٦) =====================
+// إضافة فقط: ص٨٧–٩٦ (٣ دروس). الباتش idempotent.
+(function () {
+  var rows = [
+    { id: "s3-bio-4-4", file: "s3-bio-4-4.js", unit: "الفصل الرابع: المناعة في الكائنات الحية — ص٨٧–٨٩", title: "الخلايا البلعمية والأنتيجينات والمواد المساعدة والأجسام المضادة" },
+    { id: "s3-bio-4-5", file: "s3-bio-4-5.js", unit: "الفصل الرابع: المناعة في الكائنات الحية — ص٩٠–٩٢", title: "طرق عمل الأجسام المضادة والمناعة الطبيعية" },
+    { id: "s3-bio-4-6", file: "s3-bio-4-6.js", unit: "الفصل الرابع: المناعة في الكائنات الحية — ص٩٣–٩٦", title: "المناعة المكتسبة الخلطية والخلوية" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/biology"]) ? LESSONS["s3/biology"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/biology"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "biology"; })[0];
+  if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/biology"];
+  sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة (ص٧٩–٩٦ حتى الآن)، ٢٧ درسًا.";
 })();
