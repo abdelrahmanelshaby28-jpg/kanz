@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225jt";
+window.BUILD = "20261225ju";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7047,4 +7047,24 @@ window.CATALOG = [
   if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/biology"];
   sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر في الكائنات الحية كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة (ص٧٩–٨٦ حتى الآن)، ٢٤ درسًا.";
+})();
+// ===================== تالتة ثانوي — الفرنساوي: الدرسان ١٣ و١٤ (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Premiere_langue_francaise_SB_Sec3.pdf — Champion 3, Livre de l'élève، وزارة التربية والتعليم ٢٠٢٦/٢٠٢٧.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: الدرس ١٣ مطبوع ٥٦ = PDF ٥٧ · الدرس ١٤ مطبوع ٦٠ = PDF ٦١ · مطبوع ٦٣ = PDF ٦٤).
+// الدرس ١٣: ص٥٦–٥٩ · الدرس ١٤: ص٦٠–٦٣. الباتش إضافي فقط وidempotent.
+(function () {
+  var rows = [
+    { id: "s3-french-13-1", file: "s3-french-13-1.js", unit: "Unité 3 — ص٥٦–٥٩", title: "Leçon 13 — Un chercheur · participe présent et gérondif · Marie Curie · avant et après" },
+    { id: "s3-french-14-1", file: "s3-french-14-1.js", unit: "Unité 3 — ص٦٠–٦٣", title: "Leçon 14 — École, écoles · préfixes et suffixes · la dérivation" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
 })();
