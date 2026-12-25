@@ -208,6 +208,10 @@
     'بندق': { file: 'img/lib/hazelnut.png', phrase: 'a small group of three hazelnuts in their shells', date: '2026-12-25', size: '1000x1000' },
     'مقص': { file: 'img/lib/scissors.png', phrase: 'a single pair of open metal scissors, seen from above', date: '2026-12-25', size: '1000x1000' },
     'ياقوت': { file: 'img/lib/ruby.png', phrase: 'a single cut red ruby gemstone, faceted, seen from above', date: '2026-12-25', size: '1000x1000' },
+    'منزل': { file: 'img/lib/house.png', phrase: 'shares the picture with بيت - a single small house with a red roof, a door and two windows', date: '2026-12-25', size: '1000x1000' },
+    'فراشات': { file: 'img/lib/butterfly.png', phrase: 'shares the picture with فراشة - a single butterfly with open orange and black wings, seen from above', date: '2026-12-25', size: '1000x1000' },
+    'لبن': { file: 'img/lib/milk.png', phrase: 'shares the picture with حليب - a single glass bottle of fresh white milk with a red cap', date: '2026-12-25', size: '1000x1000' },
+    'مكعب': { file: 'img/lib/blocks.png', phrase: 'shares the picture with مكعبات - three wooden toy cube blocks stacked', date: '2026-12-25', size: '1000x1000' },
   };
 
   /* an entry may carry a sound: audio/<english>.m4a. Only the seven animals that
