@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225kt";
+window.BUILD = "20261225ku";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7320,4 +7320,23 @@ window.CATALOG = [
   if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/biology"];
   sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة كاملًا (ص٧٧–٩٨)، والباب الثاني: الفصل الأول DNA والمعلومات الوراثية كاملًا (ص١٠٥–١٢٠)، ٣٤ درسًا.";
+})();
+// ===================== تالتة ثانوي — الأحياء: الفصل الثاني من الباب الثاني (٢٥ ديسمبر ٢٠٢٦) =====================
+// إضافة فقط: ص١٢٣–١٢٧ (درسان). الباتش idempotent ويُطبّق بعد catalog-bio5c-patch.js.
+(function () {
+  var rows = [
+    { id: "s3-bio-5-7", file: "s3-bio-5-7.js", unit: "الفصل الثاني: الأحماض النووية وتخليق البروتين — ص١٢٣–١٢٤", title: "البروتينات التركيبية والتنظيمية وتركيب RNA" },
+    { id: "s3-bio-5-8", file: "s3-bio-5-8.js", unit: "الفصل الثاني: الأحماض النووية وتخليق البروتين — ص١٢٥–١٢٧", title: "mRNA وrRNA وtRNA والشفرة الوراثية" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/biology"]) ? LESSONS["s3/biology"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/biology"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "biology"; })[0];
+  if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/biology"];
+  sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة كاملًا (ص٧٧–٩٨)، والباب الثاني: الفصل الأول DNA والمعلومات الوراثية كاملًا (ص١٠٥–١٢٠)، والفصل الثاني الأحماض النووية وتخليق البروتين (ص١٢٣–١٢٧)، ٣٦ درسًا.";
 })();
