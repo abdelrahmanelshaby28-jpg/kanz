@@ -110,10 +110,12 @@
     if (isNum(t)) return { kind: 'num', word: t, text: t };
     if (isArLetter(t)) return { kind: 'let', word: t, src: LET + GLYPH[t] + '-big.png' };
     if (isEnLetter(t)) return { kind: 'en', word: t, text: t };
-    if (isEmoji(t)) return { kind: 'emo', word: t, text: t };
     if (COL[t]) return { kind: 'col', word: t, color: COL[t] };
+    /* a real picture in the library always wins over an emoji: the emoji is the
+       fallback for a word the library has no picture for, never the first choice */
     var f = wordFile(t);
     if (f) return { kind: 'pic', word: t, src: LIB + f.replace('img/lib/', '') };
+    if (isEmoji(t)) return { kind: 'emo', word: t, text: t };
     return null;
   }
 

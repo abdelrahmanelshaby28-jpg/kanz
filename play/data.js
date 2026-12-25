@@ -1656,6 +1656,45 @@
     ]
   });
 
+  /* ---------- kg2-ar-song1  أنشودة أطعمتي (حرف الدال) ---------- */
+  L.push({
+    id: 'kg2-ar-song1',
+    letter: '',
+    title: 'أنشودة أطعمتي (حرف الدال)',
+    lesson: '../l/kg2-ar-song1/',
+    questions: [
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خبز', true), W('موز'), W('دلو')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جبن', true), W('شمس'), W('فيل')
+      ]},
+      { kind: 'letter', letter: 'ز', glyphImg: 'img/letters/zain-big.png', glyphH: 50, choices: [
+        W('زبدة', true), W('قطة'), W('لوحة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg2-ar-song2  أنشودة أدواتي (حرف الراء) ---------- */
+  L.push({
+    id: 'kg2-ar-song2',
+    letter: '',
+    title: 'أنشودة أدواتي (حرف الراء)',
+    lesson: '../l/kg2-ar-song2/',
+    questions: [
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قلم', true), W('مرآة'), W('فيل')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كوب', true), W('جبن'), W('شمس')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('مقلمة', true), W('خبز'), W('لوحة')
+      ]}
+    ]
+  });
+
   /* ---------- kg2-ar-10  مراجعة الحروف ---------- */
   L.push({
     id: 'kg2-ar-10',
