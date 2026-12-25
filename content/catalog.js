@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225il";
+window.BUILD = "20261225im";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6490,4 +6490,35 @@ window.CATALOG = [
   sub.name = "الجغرافيا السياسية"; sub.icon = "🌍";
   sub.lessons = rows;
   sub.note = "كتاب الجغرافيا السياسية لتالتة ثانوي: الدرس التمهيدي + الوحدة الأولى (الدولة، المقومات الطبيعية، المقومات البشرية، النظام السياسي والانتخابي) — ٥ دروس من ص١ إلى ص٤٢، وباقي الوحدات تُضاف على حزم.";
+})();
+
+
+// أولى ثانوي — الفرنساوي: الوحدة الخامسة «Choisir un lieu de vie» (logement) — ٦ دروس، ٣٠٠ سؤال
+// الوحدة موجودة في الكتاب (Unité 6، ص٦٨–٧٨) وكانت ناقصة بالكامل من الموقع: الموقع كان فيه ٤ وحدات (٢٤ درسًا).
+// إضافة فقط: لا حذف ولا تعديل لأي سطر موجود، والدفع idempotent لو الباتش اتطبق مرتين.
+(function () {
+  var rows = [
+    { id: "s1-fr-5-1", file: "s1-fr-5-1.js", unit: "Unité 5", title: "Unité 5 – Leçon 1 : À l'agence immobilière" },
+    { id: "s1-fr-5-2", file: "s1-fr-5-2.js", unit: "Unité 5", title: "Unité 5 – Leçon 2 : Se plaindre et mettre en confiance" },
+    { id: "s1-fr-5-3", file: "s1-fr-5-3.js", unit: "Unité 5", title: "Unité 5 – Leçon 3 : Où aimeriez-vous vivre ?" },
+    { id: "s1-fr-5-4", file: "s1-fr-5-4.js", unit: "Unité 5", title: "Unité 5 – Leçon 4 : L'interrogation indirecte et les pronoms possessifs" },
+    { id: "s1-fr-5-5", file: "s1-fr-5-5.js", unit: "Unité 5", title: "Unité 5 – Point de culture : Vie étudiante — écrire une demande" },
+    { id: "s1-fr-5-6", file: "s1-fr-5-6.js", unit: "Unité 5", title: "Unité 5 – Projet final : Mon dossier de logement" }
+  ];
+  var s1 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s1"; })[0];
+  if (!s1) return;
+  var fr = s1.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!fr) return;
+  fr.lessons = fr.lessons || [];
+  var have = {};
+  fr.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) fr.lessons.push(r); });
+  if (typeof LESSONS !== "undefined" && LESSONS["s1/french"]) {
+    var have2 = {};
+    LESSONS["s1/french"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s1/french"].push(r); });
+  }
+  if (!fr.note) {
+    fr.note = "كتاب Première langue française (Sec1): ست وحدات في الكتاب. الموقع كان فيه أربع وحدات، والوحدة الخامسة «Choisir un lieu de vie» (logement، ص٦٨–٧٨) أُضيفت كاملة: ٦ دروس، ٣٠٠ سؤال.";
+  }
 })();
