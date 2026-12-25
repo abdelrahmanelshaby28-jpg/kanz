@@ -110,25 +110,40 @@
     return { ask: String(q.q), prompt: prompt, cards: cs, answerWord: cs[ai].word, shuffle: mayShuffle(q) };
   }
 
+  /* the lesson files call registerLesson(); on this page nothing else defines it,
+     so the renderer collects them itself. content/lessons/catalog.js keeps its
+     index in a top-level `const LESSONS` object keyed by "grade/subject". */
+  function findMeta(id) {
+    var G = (typeof LESSONS !== 'undefined' && LESSONS) || (window.LESSONS || null);
+    if (!G) return null;
+    for (var k in G) {
+      var arr = G[k] || [];
+      for (var j = 0; j < arr.length; j++) if (arr[j] && arr[j].id === id) return arr[j];
+    }
+    return null;
+  }
+
   function loadLesson(id) {
     return new Promise(function (res, rej) {
+      window.KANZ_LESSONS = window.KANZ_LESSONS || [];
+      window.registerLesson = function (o) { window.KANZ_LESSONS.push(o); return o; };
       var cat = document.createElement('script');
       cat.src = '../../content/lessons/catalog.js?v=' + Date.now();
       cat.onload = function () {
-        var meta = null;
-        (window.LESSONS || []).forEach(function (l) { if (l.id === id) meta = l; });
-        if (!meta) { rej('no such lesson'); return; }
+        var meta = findMeta(id);
+        if (!meta) { rej('الدرس مش موجود في الفهرس'); return; }
+        if (!meta.file) { rej('الدرس ملوش ملف محتوى'); return; }
         var s = document.createElement('script');
         s.src = '../../content/lessons/' + meta.file + '?v=' + Date.now();
         s.onload = function () {
           var found = (window.KANZ_LESSONS || []).filter(function (l) { return l.id === id; })[0];
-          if (!found) { rej('lesson not registered'); return; }
+          if (!found) { rej('الملف مافيهوش الدرس'); return; }
           res(found);
         };
-        s.onerror = function () { rej('lesson file failed'); };
+        s.onerror = function () { rej('ملف الدرس مش راضي يتحمل'); };
         document.head.appendChild(s);
       };
-      cat.onerror = function () { rej('catalog failed'); };
+      cat.onerror = function () { rej('فهرس الدروس مش راضي يتحمل'); };
       document.head.appendChild(cat);
     });
   }
