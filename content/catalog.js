@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225ld";
+window.BUILD = "20261225le";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7493,4 +7493,28 @@ window.CATALOG = [
   if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/biology"];
   sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول) كاملًا: الفصل الأول الدعامة والحركة (ص٧–٢٢)، والفصل الثاني التناسق الهرموني (ص٢٥–٣٨)، والفصل الثالث التكاثر (ص٤١–٧٢)، والفصل الرابع المناعة (ص٧٧–٩٨)، والباب الثاني: الفصل الأول DNA والمعلومات الوراثية (ص١٠٥–١٢٠)، والفصل الثاني الأحماض النووية وتخليق البروتين وتطبيقاته (ص١٢٣–١٣٧)، ووحدة الأحياء وعلوم الأرض (ص١٤٤–١٦٧)، ٤٦ درسًا.";
+})();
+// ===================== تالتة ثانوي — الكيمياء: مقدمة الكيمياء العضوية (ص٩٨–١٠٢) — ٢٥ ديسمبر ٢٠٢٦ =====================
+// إضافة فقط: درس واحد يُدرج قبل s3-chem-5-1. الباتش idempotent (لو الدرس موجود مايعملش حاجة).
+(function () {
+  var row = {
+    id: "s3-chem-5-0",
+    file: "s3-chem-5-0.js",
+    unit: "الوحدة الكيمياء العضوية — الباب الخامس — ص٩٨–١٠٢",
+    title: "الكيمياء – الباب الخامس: مقدمة في الكيمياء العضوية"
+  };
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/chemistry"]) ? LESSONS["s3/chemistry"] : [];
+  var exists = cur.some(function (l) { return l.id === row.id; });
+  if (!exists) {
+    var i = -1;
+    for (var k = 0; k < cur.length; k++) { if (cur[k].id === "s3-chem-5-1") { i = k; break; } }
+    if (i < 0) i = cur.length;
+    cur.splice(i, 0, row);
+  }
+  LESSONS["s3/chemistry"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "chemistry"; })[0];
+  if (!sub) return;
+  sub.lessons = cur;
 })();
