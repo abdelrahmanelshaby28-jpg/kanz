@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225jq";
+window.BUILD = "20261225jr";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6968,6 +6968,52 @@ window.CATALOG = [
   var rows = [
     { id: "s3-french-9-1", file: "s3-french-9-1.js", unit: "Unité 2 — ص٣٨–٤١", title: "Leçon 9 — L'entreprise en difficulté · exprimer la cause et la conséquence" },
     { id: "s3-french-10-1", file: "s3-french-10-1.js", unit: "Unité 2 — ص٤٢–٤٥", title: "Leçon 10 — Accidents de la route · l'enchaînement des idées · exprimer le but" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الأحياء: الفصل الثالث التكاثر في الكائنات الحية (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Biology_ARABIC_Sec3.pdf — الترقيم المطبوع = رقم صفحة الـPDF (إزاحة صفر).
+// إضافة فقط: الفصل الثالث كاملًا (ص٤١–٧٢). ص٧٣ أنشطة عملية وص٧٤–٧٦ أسئلة الفصل، مش محتوى دروس.
+// الباتش idempotent: لو اتطبق مرتين مفيش تكرار.
+(function () {
+  var rows = [
+    { id: "s3-bio-3-1", file: "s3-bio-3-1.js", unit: "الفصل الثالث: التكاثر في الكائنات الحية — ص٤١–٤٤", title: "أهمية التكاثر والتكاثر اللاجنسي" },
+    { id: "s3-bio-3-2", file: "s3-bio-3-2.js", unit: "الفصل الثالث: التكاثر في الكائنات الحية — ص٤٥–٤٩", title: "التوالد البكري وزراعة الأنسجة والتكاثر الجنسي" },
+    { id: "s3-bio-3-3", file: "s3-bio-3-3.js", unit: "الفصل الثالث: التكاثر في الكائنات الحية — ص٥٠–٥٤", title: "دورة حياة البلازموديوم والسراخس وتكاثر النباتات الزهرية" },
+    { id: "s3-bio-3-4", file: "s3-bio-3-4.js", unit: "الفصل الثالث: التكاثر في الكائنات الحية — ص٥٥–٥٩", title: "تكوين البويضات والتلقيح والإخصاب وتكوين البذرة والثمرة" },
+    { id: "s3-bio-3-5", file: "s3-bio-3-5.js", unit: "الفصل الثالث: التكاثر في الكائنات الحية — ص٦٠–٦٤", title: "تكوين الحيوانات المنوية والبويضة والجهاز التناسلي الأنثوي" },
+    { id: "s3-bio-3-6", file: "s3-bio-3-6.js", unit: "الفصل الثالث: التكاثر في الكائنات الحية — ص٦٥–٦٩", title: "دورة الطمث والإخصاب والحمل ونمو الجنين" },
+    { id: "s3-bio-3-7", file: "s3-bio-3-7.js", unit: "الفصل الثالث: التكاثر في الكائنات الحية — ص٧٠–٧٢", title: "منع الحمل وتعدد المواليد وأطفال الأنابيب والاستنساخ" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/biology"]) ? LESSONS["s3/biology"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/biology"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "biology"; })[0];
+  if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/biology"];
+  sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر في الكائنات الحية كاملًا (ص٤١–٧٢)، ٢١ درسًا.";
+})();
+// ===================== تالتة ثانوي — الفرنساوي: الدرسان ١١ و١٢ + Bilan 2 (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Premiere_langue_francaise_SB_Sec3.pdf — Champion 3, Livre de l'élève، وزارة التربية والتعليم ٢٠٢٦/٢٠٢٧.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: الدرس ١١ مطبوع ٤٦ = PDF ٤٧ · الدرس ١٢ مطبوع ٥٠ = PDF ٥١ · Bilan 2 مطبوع ٥٥ = PDF ٥٦).
+// الدرس ١١: ص٤٦–٤٩ · الدرس ١٢: ص٥٠–٥٣ + Bilan 2 ص٥٤–٥٥. الباتش إضافي فقط وidempotent.
+(function () {
+  var rows = [
+    { id: "s3-french-11-1", file: "s3-french-11-1.js", unit: "Unité 2 — ص٤٦–٤٩", title: "Leçon 11 — Dépenses des Français · la gradation · différents types de lettres" },
+    { id: "s3-french-12-1", file: "s3-french-12-1.js", unit: "Unité 2 — ص٥٠–٥٥", title: "Leçon 12 — Opinions · les constructions relatives · Bilan 2" }
   ];
   var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
   var have = {};
