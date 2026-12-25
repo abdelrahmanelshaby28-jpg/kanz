@@ -19,7 +19,7 @@ body{
 .prompt .bigimg{width:min(56vw,240px);height:min(56vw,240px);object-fit:contain;background:#fff;border:3px solid var(--line);border-radius:26px;padding:6px}
 .prompt .bigletter{width:min(42vw,180px);height:min(42vw,180px);object-fit:contain}
 .prompt .bigtext{font-size:min(13vw,52px);font-weight:800;line-height:1.2}
-.prompt .ask{font-size:min(4.6vw,18px);color:#6b5f85;font-weight:700}
+.prompt .ask{font-size:clamp(16px,4.6vw,26px);color:var(--ink);font-weight:800;opacity:.86;margin-top:10px}
 .prompt .ask.said{color:var(--ok)}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:min(2vw,12px);width:100%;max-width:min(97vw,760px);margin-top:2vh}
 .card{
@@ -72,7 +72,7 @@ body{
 .prompt .bigtext,.prompt .statement,.prompt .bigletter{background:#fff;border:3px solid var(--line);
   border-radius:24px;padding:14px 16px;box-shadow:0 5px 0 rgba(43,33,64,.07)}
 .prompt .bigtext{font-size:clamp(20px,5.4vw,42px);font-weight:800;line-height:1.6;text-align:center}
-.prompt .bigletter{width:min(40vw,170px);height:min(40vw,170px);object-fit:contain;margin:0 auto}
+.prompt .bigletter{width:min(72vw,400px);height:min(72vw,400px);object-fit:contain;margin:0 auto;padding:10px 18px}
 
 @media (min-height:900px){
   .view{gap:6vh}
