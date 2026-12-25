@@ -42,7 +42,7 @@
       const od = shuf(ks.filter((_, j) => j !== i)).slice(0, 3);
       mc.push(C(en ? `What does "${t}" mean?` : `ما معنى «${t}»؟`, [d, ...od.map(x => x[1])], `${t}: ${d}`));
       mc.push(C(en ? `Which term means: ${d}?` : `ما المصطلح الذي يعني: ${d}؟`, [t, ...od.map(x => x[0])], `${t}: ${d}`));
-      tr.push(T(`${t}: ${d}`, true, ""));
+      tr.push(T(`${t}: ${d}`, true, (en ? "The lesson defines " : "الدرس يعرّف ") + t + (en ? " as " : " بأنه ") + d + "."));
       fa.push(T(`${t}: ${od[0][1]}`, false, `${t}: ${d}`));
     });
     const seen = new Set();
