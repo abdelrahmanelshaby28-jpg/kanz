@@ -185,6 +185,49 @@
     var counting = r.kind === 'count';
     var patterning = r.kind === 'pattern';
     var lining = r.kind === 'seq';
+    var summing = r.kind === 'sum';
+    var shaping = r.kind === 'shape';
+    if (shaping) {
+      /* a shape round: the lesson's own drawing on top, and three drawings to
+         choose from. The child matches the shape; no name is written on screen. */
+      var svgOf = function (name) {
+        var g = (D.shapes || {})[name];
+        if (!g) throw new Error('math play: no drawing for shape ' + name);
+        return g;
+      };
+      view.innerHTML =
+        '<div class="prompt" id="prompt"><span class="plate shape-plate">' + svgOf(r.ans) + '</span></div>' +
+        '<div class="choices" id="choices">' + ord.map(function (c, k) {
+          return '<button class="card shape-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            svgOf(c) + '</button>';
+        }).join('') + '</div>';
+      mascotEl.className = 'mascot idle';
+      mascotEl.innerHTML = mascotSVG();
+      paintStars();
+      locked = false;
+      return;
+    }
+    if (summing) {
+      /* a sum round: the lesson's own numbers and operator, then an empty cell
+         for the answer. Nothing on screen names the operation in words. */
+      var cell = function (html, cls) { return '<span class="cell' + (cls || '') + '">' + html + '</span>'; };
+      /* a zero anywhere in the question gets the same treatment as a zero on a
+         card: its own class and a larger size, so it is not a speck next to ١ */
+      var numIn = function (v) { return '<b' + (v === 0 ? ' class="zero"' : '') + '>' + digit(v) + '</b>'; };
+      view.innerHTML =
+        '<div class="prompt" id="prompt"><span class="plate line-plate">' +
+          cell(numIn(r.a), ' num') + cell(r.op === '+' ? '+' : '−', ' op') + cell(numIn(r.b), ' num') +
+        '</span></div>' +
+        '<div class="choices" id="choices">' + ord.map(function (c, k) {
+          return '<button class="card num-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            '<span class="count">' + countHTML(c) + '</span></button>';
+        }).join('') + '</div>';
+      mascotEl.className = 'mascot idle';
+      mascotEl.innerHTML = mascotSVG();
+      paintStars();
+      locked = false;
+      return;
+    }
     if (lining) {
       /* before/after as a two-cell number line: one cell holds the lesson's own
          number, the other is empty. Reading right to left, "after" puts the
@@ -318,7 +361,7 @@
     var card = e.target.closest('.card');
     if (!card || locked) return;
     var r = rounds[state.i];
-    var correct = r.kind === 'pattern' ? (card.dataset.n === r.ans) : (Number(card.dataset.n) === r.n);
+    var correct = (r.kind === 'pattern' || r.kind === 'shape') ? (card.dataset.n === r.ans) : (Number(card.dataset.n) === r.n);
 
     /* Every count appears the moment the child answers, right or wrong: the
        point is that the child sees all three numbers, not that it learns it was

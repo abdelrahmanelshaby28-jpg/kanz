@@ -122,7 +122,13 @@ const PLAN = [
   /* the before/after kind: the lesson's own "what comes after ٣?" question as a
      two-cell number line with one cell empty. The answer is computed from the
      number, never read off the option order. */
-  { id: 'kg1-ma-12', rounds: 5, kinds: ['seq'] }
+  { id: 'kg1-ma-12', rounds: 5, kinds: ['seq'] },
+  /* the sum kind: the lesson's own "١ + ٦ = ؟" with the answer worked out from
+     the two numbers it prints. */
+  { id: 'kg1-ma-13', rounds: 5, kinds: ['sum'] },
+  /* the shape kind: the lesson's own shape drawing, and the child finds the
+     same shape among three. The drawings are the lesson's own SVGs. */
+  { id: 'kg1-ma-3', rounds: 5, kinds: ['shape'] }
 ];
 const BUILD = process.env.KANZ_BUILD || '20261225m1';
 
@@ -266,6 +272,91 @@ function buildSeq(plan) {
   };
 }
 
+/* The sum kind: the lesson prints "١ + ٦" or "٩ - ٣"; the answer is computed
+   from those two numbers, and the round is kept only when that answer is one of
+   the lesson's own options. Nothing is taken on trust from the option order. */
+function buildSum(plan) {
+  const d = store[plan.id];
+  if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
+  const toNum = x => Number(String(x).replace(/[٠-٩]/g, c => digits.indexOf(c)).replace(/[^0-9]/g, ''));
+  const qs = (d.levels || []).flatMap(l => l.questions || []);
+  const cands = [];
+  for (const q of qs) {
+    const t = q.q || '';
+    const m = t.match(/([0-9٠-٩]+)\s*([+\-])\s*([0-9٠-٩]+)/);
+    if (!m) continue;
+    const a = toNum(m[1]), b = toNum(m[3]);
+    if (!Number.isFinite(a) || !Number.isFinite(b)) continue;
+    const n = m[2] === '+' ? a + b : a - b;
+    if (n < 0 || n > 20) continue;
+    const opts = [...new Set((q.o || []).map(toNum).filter(x => Number.isFinite(x) && x >= 0 && x <= 20))];
+    if (opts.indexOf(n) < 0) continue;
+    const others = opts.filter(x => x !== n).slice(0, 2);
+    if (others.length < 2) continue;
+    cands.push({ a, op: m[2], b, n, opts: [n, ...others] });
+  }
+  const picked = [], used = new Set();
+  for (const c of cands) {
+    const k = c.a + c.op + c.b;
+    if (used.has(k)) continue;
+    picked.push(c); used.add(k);
+    if (picked.length >= plan.rounds) break;
+  }
+  if (picked.length < 3) throw new Error(plan.id + ': fewer than 3 sum rounds - do not ship it');
+  return {
+    id: plan.id, title: d.title, lang: d.lang || 'ar',
+    rounds: picked.map(c => ({ kind: 'sum', a: c.a, op: c.op, b: c.b, n: c.n, opts: c.opts }))
+  };
+}
+
+/* The shape kind: the lesson asks "ما اسم هذا الشكل؟" and draws it inline. Here
+   the drawing is the prompt and the child picks the same drawing among three, so
+   no word is needed on screen. The name -> drawing table is built from the
+   lessons' own questions: the drawing in the question belongs to the name the
+   lesson marks as its answer, and nothing is drawn by hand. */
+const SHAPES = {};
+function learnShapes() {
+  for (const id of Object.keys(store)) {
+    const d = store[id];
+    for (const L of (d.levels || [])) for (const q of (L.questions || [])) {
+      const t = q.q || '';
+      if (!/ما اسم هذا الشكل|What is this shape/.test(t)) continue;
+      const svg = (t.match(/<svg[\s\S]*?<\/svg>/) || [])[0];
+      const name = (q.o || [])[0];
+      if (svg && name && !SHAPES[name]) SHAPES[name] = svg;
+    }
+  }
+}
+function buildShape(plan) {
+  learnShapes();
+  const d = store[plan.id];
+  if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
+  const qs = (d.levels || []).flatMap(l => l.questions || []);
+  const cands = [];
+  for (const q of qs) {
+    const t = q.q || '';
+    if (!/ما اسم هذا الشكل|What is this shape/.test(t)) continue;
+    const ans = (q.o || [])[0];
+    if (!ans || !SHAPES[ans]) continue;
+    const others = [...new Set((q.o || []).slice(1))].filter(x => SHAPES[x]).slice(0, 2);
+    if (others.length < 2) continue;
+    cands.push({ ans, opts: [ans, ...others] });
+  }
+  const picked = [], used = new Set();
+  for (const c of cands) {
+    if (used.has(c.ans)) continue;
+    picked.push(c); used.add(c.ans);
+    if (picked.length >= plan.rounds) break;
+  }
+  /* one round per shape: asking the same shape twice in a lesson teaches the
+     child the answer, not the shape */
+  if (picked.length < 3) throw new Error(plan.id + ': fewer than 3 shape rounds - do not ship it');
+  return {
+    id: plan.id, title: d.title, lang: d.lang || 'ar',
+    rounds: picked.map(c => ({ kind: 'shape', ans: c.ans, opts: c.opts }))
+  };
+}
+
 /* The count kind turns the same question the other way: the pictures are on
    top and the child picks the number. Every count is the number of pictures the
    lesson's own question prints - nothing is added or estimated. A question whose
@@ -360,11 +451,18 @@ const lessons = PLAN.map(plan => plan.zero ? buildZero(plan)
   : (plan.kinds && plan.kinds.includes('count')) ? buildCount(plan)
   : (plan.kinds && plan.kinds.includes('pattern')) ? buildPattern(plan)
   : (plan.kinds && plan.kinds.includes('seq')) ? buildSeq(plan)
+  : (plan.kinds && plan.kinds.includes('sum')) ? buildSum(plan)
+  : (plan.kinds && plan.kinds.includes('shape')) ? buildShape(plan)
   : build(plan));
 const used = new Set();
 lessons.forEach(l => l.rounds.forEach(r => { if (r.obj) used.add(r.obj); }));  /* pattern rounds carry emoji, not a library picture */
 const objects = {};
 [...used].sort().forEach(k => { objects[k] = OBJECTS[k]; });
+
+/* the drawings the shape rounds use, taken from the lessons' own questions */
+const usedShapes = new Set();
+lessons.forEach(l => l.rounds.forEach(r => { if (r.kind === 'shape') r.opts.forEach(n => usedShapes.add(n)); }));
+const shapeLines = [...usedShapes].sort().map(n => `    ${JSON.stringify(n)}: ${JSON.stringify(SHAPES[n] || '')}`).join(',\n');
 
 const objLines = Object.keys(objects).sort().map(k =>
   `    ${k}: { file: '${objects[k].file}', ar: '${objects[k].ar}' }`).join(',\n');
@@ -374,6 +472,13 @@ const lessonLines = lessons.map(l => {
     /* kind is written only for the rounds that are not the original group round,
        so the sixteen live lessons keep their exact bytes */
     const kind = r.kind ? `kind: '${r.kind}', ` : '';
+    if (r.kind === 'shape') {
+      const q = a => a.map(x => `'${x}'`).join(', ');
+      return `      { kind: 'shape', ans: '${r.ans}', opts: [${q(r.opts)}] }`;
+    }
+    if (r.kind === 'sum') {
+      return `      { kind: 'sum', a: ${r.a}, op: '${r.op}', b: ${r.b}, n: ${r.n}, opts: [${r.opts.join(', ')}] }`;
+    }
     if (r.kind === 'seq') {
       return `      { kind: 'seq', dir: '${r.dir}', from: ${r.from}, n: ${r.n}, opts: [${r.opts.join(', ')}] }`;
     }
@@ -406,6 +511,9 @@ window.KANZ_MATH = {
   build: '${BUILD}',
   objects: {
 ${objLines}
+  },
+  shapes: {
+${shapeLines}
   },
   lessons: [
 ${lessonLines}

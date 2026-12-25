@@ -82,6 +82,29 @@ for (const l of data.lessons || []) {
        next, not a number. Its own checks: the sequence really repeats, the
        answer really is what the sequence asks for, and the three choices are
        three different pictures with the answer among them. */
+    if (r.kind === 'shape') {
+      if (!r.ans) bad(where + ': no shape named');
+      if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 shapes'); continue; }
+      if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same shape: ' + r.opts.join(','));
+      if (r.opts.indexOf(r.ans) < 0) bad(where + ': the answer shape is not one of the choices');
+      const shkey = group + '|shape|' + r.ans;
+      if (seenQuestion.has(shkey)) bad(where + ' repeats ' + seenQuestion.get(shkey));
+      else seenQuestion.set(shkey, where);
+      continue;
+    }
+    if (r.kind === 'sum') {
+      if (!Number.isInteger(r.a) || !Number.isInteger(r.b)) bad(where + ': the two numbers must be whole');
+      if (r.op !== '+' && r.op !== '-') bad(where + ': the operator must be + or -');
+      const want = r.op === '+' ? r.a + r.b : r.a - r.b;
+      if (r.n !== want) bad(where + ': the answer ' + r.n + ' is not ' + r.a + ' ' + r.op + ' ' + r.b + ' (' + want + ')');
+      if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 choices'); continue; }
+      if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same number: ' + r.opts.join(','));
+      if (r.opts.indexOf(r.n) < 0) bad(where + ': the answer is not one of the choices');
+      const mkey = group + '|sum|' + r.a + r.op + r.b;
+      if (seenQuestion.has(mkey)) bad(where + ' repeats ' + seenQuestion.get(mkey));
+      else seenQuestion.set(mkey, where);
+      continue;
+    }
     if (r.kind === 'seq') {
       if (r.dir !== 'after' && r.dir !== 'before') bad(where + ': dir must be after or before');
       if (!Number.isInteger(r.from) || r.from < 0 || r.from > 10) bad(where + ': from must be 0..10');

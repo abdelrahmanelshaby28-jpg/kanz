@@ -36,6 +36,12 @@ window.KANZ_MATH = {
     strawberry: { file: 'img/strawberry.png', ar: 'فراولة' },
     turtle: { file: 'img/turtle.png', ar: 'سلحفاة' }
   },
+  shapes: {
+    "دائرة": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><circle cx=\"22\" cy=\"22\" r=\"18\" fill=\"#fdd835\"/></svg>",
+    "مثلث": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><polygon points=\"22,3 41,40 3,40\" fill=\"#8e24aa\"/></svg>",
+    "مربع": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><rect x=\"5\" y=\"5\" width=\"34\" height=\"34\" fill=\"#fdd835\"/></svg>",
+    "مستطيل": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><rect x=\"2\" y=\"11\" width=\"40\" height=\"22\" fill=\"#fb8c00\"/></svg>"
+  },
   lessons: [
     { id: 'kg1-ma-1', title: 'الأعداد ١ و ٢ و ٣', lang: 'ar', rounds: [
       { n: 1, obj: 'star', opts: [1, 2, 3], from: '⭐' },
@@ -165,6 +171,19 @@ window.KANZ_MATH = {
       { kind: 'seq', dir: 'after', from: 2, n: 3, opts: [3, 2, 4] },
       { kind: 'seq', dir: 'after', from: 3, n: 4, opts: [4, 3, 5] },
       { kind: 'seq', dir: 'after', from: 4, n: 5, opts: [5, 4, 6] }
+    ] },
+    { id: 'kg1-ma-13', title: 'الجمع على خط الأعداد (١–٥)', lang: 'ar', rounds: [
+      { kind: 'sum', a: 0, op: '+', b: 1, n: 1, opts: [1, 2, 0] },
+      { kind: 'sum', a: 0, op: '+', b: 2, n: 2, opts: [2, 3, 1] },
+      { kind: 'sum', a: 0, op: '+', b: 3, n: 3, opts: [3, 4, 2] },
+      { kind: 'sum', a: 0, op: '+', b: 4, n: 4, opts: [4, 5, 3] },
+      { kind: 'sum', a: 0, op: '+', b: 5, n: 5, opts: [5, 6, 4] }
+    ] },
+    { id: 'kg1-ma-3', title: 'الأشكال الهندسية', lang: 'ar', rounds: [
+      { kind: 'shape', ans: 'مستطيل', opts: ['مستطيل', 'دائرة', 'مربع'] },
+      { kind: 'shape', ans: 'مثلث', opts: ['مثلث', 'دائرة', 'مربع'] },
+      { kind: 'shape', ans: 'دائرة', opts: ['دائرة', 'مربع', 'مثلث'] },
+      { kind: 'shape', ans: 'مربع', opts: ['مربع', 'دائرة', 'مثلث'] }
     ] }
   ]
 };
