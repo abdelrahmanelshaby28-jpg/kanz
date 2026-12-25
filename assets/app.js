@@ -27,6 +27,30 @@
     t[lid] = d.levels.map(l => (l.questions || []).length);
     try { localStorage.setItem(TOTALS, JSON.stringify(t)); } catch {}
   }
+  const readKey = (k, empty) => { try { return JSON.parse(localStorage.getItem(k)) || empty; } catch { return empty; } };
+  const writeKey = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+  const MISTAKES = "faheem-mistakes", LAST = "faheem-last", EXAM = "faheem-exam", EXAM_LOG = "faheem-exam-log";
+  // رقم واتساب استقبال بلاغات الأخطاء، بصيغة دولية من غير + (مثال: 2010XXXXXXXX). فاضي = زرار البلاغ مخفي
+  const REPORT_WA = "";
+  const SITE = "https://abdelrahmanelshaby28-jpg.github.io/kanz/";
+
+  /* ---------- أخطاء الطالب: السؤال يفضل في القايمة لحد ما يتجاوب صح مرتين ---------- */
+  const MASTER = 2, MAX_MISTAKES = 500;
+  // بصمة نص السؤال: لو ترتيب الأسئلة اتغيّر بعد تحديث الدرس نلاقي نفس السؤال، ولو اتشال نستبعده
+  const sign = q => { let h = 5381; for (const c of String(q.q)) h = (h * 33 + c.codePointAt(0)) >>> 0; return h; };
+  const mistakes = () => { const m = readKey(MISTAKES, []); return Array.isArray(m) ? m.filter(x => x && findLesson(x.l)) : []; };
+  function noteAnswer(it, ok) {
+    const list = mistakes(), h = sign(it.q), k = list.findIndex(x => x.l === it.lid && x.h === h);
+    if (ok) {
+      if (k < 0) return;
+      list[k].n = (list[k].n || 0) + 1;
+      if (list[k].n >= MASTER) list.splice(k, 1);
+    } else {
+      if (k >= 0) list.splice(k, 1);
+      list.push({ l: it.lid, v: it.lvl, q: it.qi, h, n: 0 });
+    }
+    writeKey(MISTAKES, list.slice(-MAX_MISTAKES));
+  }
   const starCount = (score, total) => {
     const r = score / total;
     return r >= 0.9 ? 3 : r >= 0.7 ? 2 : r >= 0.5 ? 1 : 0;
@@ -41,7 +65,7 @@
     terms: "كلمات مهمة", quiz: n => `🎯 تحدّي الـ ${n} سؤال`,
     hint: (lo, hi) => lo === 10 && hi === 10 ? "كل مستوى 10 أسئلة. جاوب صح على 9 أو أكثر عشان تاخد 3 نجوم!"
       : `${lo === hi ? `كل مستوى فيه ${lo}` : `كل مستوى فيه من ${lo} إلى ${hi}`} ${hi > 10 ? "سؤال" : "أسئلة"}. جاوب صح على 90% أو أكثر عشان تاخد 3 نجوم!`,
-    answerIs: "الإجابة الصحيحة:", level: i => `المستوى ${i}`, notStarted: "لم يبدأ", best: (b, n) => `أفضل نتيجة ${b} / ${n}`,
+    answerIs: "الإجابة الصحيحة:", yours: "إجابتك:", share: "شارك على واتساب", report: "🚩 بلّغ عن غلطة", level: i => `المستوى ${i}`, notStarted: "لم يبدأ", best: (b, n) => `أفضل نتيجة ${b} / ${n}`,
     qOf: (i, n) => `سؤال ${i} من ${n}`, yes: "✔️ صح", no: "✖️ خطأ",
     right: "🎉 إجابة صحيحة!", wrong: "💡 مش دي… خلّينا نفهمها",
     next: "السؤال التالي ←", result: "النتيجة ←", nextLevel: "المستوى التالي ←", again: "إعادة المستوى", back: "رجوع للدرس",
@@ -51,7 +75,7 @@
     terms: "Key words", quiz: n => `🎯 The ${n}-Question Challenge`,
     hint: (lo, hi) => lo === 10 && hi === 10 ? "Each level has 10 questions. Get 9 or more right to earn 3 stars!"
       : `Each level has ${lo === hi ? lo : `${lo} to ${hi}`} questions. Get 90% or more right to earn 3 stars!`,
-    answerIs: "Correct answer:", level: i => `Level ${i}`, notStarted: "Not started", best: (b, n) => `Best score ${b} / ${n}`,
+    answerIs: "Correct answer:", yours: "Your answer:", share: "Share on WhatsApp", report: "🚩 Report a mistake", level: i => `Level ${i}`, notStarted: "Not started", best: (b, n) => `Best score ${b} / ${n}`,
     qOf: (i, n) => `Question ${i} of ${n}`, yes: "✔️ True", no: "✖️ False",
     right: "🎉 Correct!", wrong: "💡 Not quite… here is why",
     next: "Next question →", result: "See result →", nextLevel: "Next level →", again: "Try again", back: "Back to lesson",
@@ -61,7 +85,7 @@
     terms: "Mots clés", quiz: n => `🎯 Le défi des ${n} questions`,
     hint: (lo, hi) => lo === 10 && hi === 10 ? "Chaque niveau compte 10 questions. 9 bonnes réponses ou plus pour gagner 3 étoiles !"
       : `Chaque niveau compte ${lo === hi ? lo : `${lo} à ${hi}`} questions. 90 % de bonnes réponses ou plus pour gagner 3 étoiles !`,
-    answerIs: "Bonne réponse :", level: i => `Niveau ${i}`, notStarted: "Pas commencé", best: (b, n) => `Meilleur score ${b} / ${n}`,
+    answerIs: "Bonne réponse :", yours: "Ta réponse :", share: "Partager sur WhatsApp", report: "🚩 Signaler une erreur", level: i => `Niveau ${i}`, notStarted: "Pas commencé", best: (b, n) => `Meilleur score ${b} / ${n}`,
     qOf: (i, n) => `Question ${i} sur ${n}`, yes: "✔️ Vrai", no: "✖️ Faux",
     right: "🎉 Bonne réponse !", wrong: "💡 Pas tout à fait… voici pourquoi",
     next: "Question suivante →", result: "Voir le résultat →", nextLevel: "Niveau suivant →", again: "Recommencer", back: "Retour à la leçon",
@@ -308,7 +332,7 @@
 
   /* ---------- نقل التقدّم لجهاز تاني (كود يتنسخ ويتلصق، من غير حساب) ---------- */
   const LID = /^[a-z0-9-]{1,40}$/i;
-  const makeCode = () => "KANZ1." + btoa(JSON.stringify({ p: load(), t: totals() }));
+  const makeCode = () => "KANZ1." + btoa(JSON.stringify({ p: load(), t: totals(), m: mistakes(), l: readKey(LAST, null) }));
   function useCode(code) {
     const text = code.replace(/\s+/g, "");
     if (!text.startsWith("KANZ1.")) throw new Error("bad code");
@@ -326,7 +350,13 @@
     for (const [lid, a] of Object.entries(got.t || {}))
       if (LID.test(lid) && !t[lid] && Array.isArray(a) && a.every(Number.isInteger)) t[lid] = a.slice(0, 30);
     save(p);
-    try { localStorage.setItem(TOTALS, JSON.stringify(t)); } catch {}
+    writeKey(TOTALS, t);
+    const mine = mistakes();
+    for (const x of Array.isArray(got.m) ? got.m : [])
+      if (x && LID.test(x.l) && [x.v, x.q, x.h, x.n].every(Number.isInteger) && !mine.some(y => y.l === x.l && y.h === x.h))
+        mine.push({ l: x.l, v: x.v, q: x.q, h: x.h, n: x.n });
+    writeKey(MISTAKES, mine.slice(-MAX_MISTAKES));
+    if (!readKey(LAST, null) && got.l && LID.test(got.l.l) && Number.isInteger(got.l.v)) writeKey(LAST, { l: got.l.l, v: got.l.v });
     paintPoints();
     return n;
   }
@@ -359,6 +389,7 @@
           <span class="chip">🆕 دروس جديدة باستمرار</span>
         </div>
       </section>
+      ${homeCards()}
       <label class="find-label" for="find">🔎 دوّر على درس</label>
       <input id="find" class="field" type="search" autocomplete="off" placeholder="مثال: ذات الحدين">
       <div id="found" aria-live="polite"></div>
@@ -381,6 +412,16 @@
       </details>`;
     wireSearch();
     wireBackup();
+  }
+
+  const levelHref = (lid, i) => PLAY_LEVEL.has(lid) ? `/kanz/play/lvl/?lesson=${lid}&level=${i + 1}` : `#/l/${lid}/q/${i}`;
+  function homeCards() {
+    const out = [], last = readKey(LAST, null), f = last && findLesson(last.l), ex = readKey(EXAM, null), bad = mistakes().length;
+    const card = (href, icon, title, text) => `<a class="card go-card" href="${href}"><span class="go-icon" aria-hidden="true">${icon}</span><span class="grow"><b>${title}</b><small>${text}</small></span></a>`;
+    if (ex && ex.items && ex.end > Date.now()) out.push(card("#/exam/run", "⏱️", "عندك امتحان شغال", "الوقت ماشي. ارجع كمّله."));
+    if (f && Number.isInteger(last.v)) out.push(card(levelHref(last.l, last.v), "▶️", "كمّل من حيث وقفت", `<bdi>${f.l.title}</bdi> · المستوى ${last.v + 1}`));
+    if (bad) out.push(card("#/review", "🔁", "راجع أخطاءك", bad === 1 ? "سؤال واحد مستنيك" : bad === 2 ? "سؤالين مستنيينك" : `${bad} ${bad <= 10 ? "أسئلة مستنيينك" : "سؤال مستنيك"}`));
+    return out.length ? `<div class="go-cards">${out.join("")}</div>` : "";
   }
 
   function gradeView(gid) {
@@ -411,6 +452,7 @@
       <h1 class="page-title">${s.icon} ${s.name}</h1>
       <p class="lead">${g.name}</p>
       ${s.label ? `<p class="lead">${s.label}</p>` : ""}
+      ${examOpen(g, s) ? `<a class="card go-card exam-entry" href="#/exam/${gid}/${sid}"><span class="go-icon" aria-hidden="true">📝</span><span class="grow"><b>امتحان شامل بوقت</b><small>اختار الدروس اللي ذاكرتها، والأسئلة بتتغيّر كل مرة</small></span></a>` : ""}
       ${s.lessons.length ? s.lessons.map((l, i) => {
         const got = Object.entries(p[l.id] || {}).reduce((n, [k, sc]) => n + starCount(sc, (tot[l.id] || [])[k] || 10), 0);
         const head = l.unit && l.unit !== (s.lessons[i - 1] || {}).unit ? `<h2 class="unit">${l.unit}</h2>` : "";
@@ -459,7 +501,7 @@
           if (!lv.questions || !lv.questions.length) return "";   /* مستوى فاضي ما بيتعرضش */
           const b = best(lid, i);
           return `
-          <a class="card level" href="${PLAY_LEVEL.has(lid) ? `/kanz/play/lvl/?lesson=${lid}&level=${i + 1}` : `#/l/${lid}/q/${i}`}">
+          <a class="card level" href="${levelHref(lid, i)}">
             <div class="n">${L(d).level(i + 1)}</div>
             ${lv.name ? `<h3>${lv.name}</h3>` : ""}
             ${stars(b == null ? 0 : starCount(b, lv.questions.length))}
@@ -522,74 +564,308 @@
     const title = (f.l && f.l.title) || d.title;
     const qs = level.questions;
     noteTotals(lid, d);
+    writeKey(LAST, { l: lid, v: lvl });
+    const items = qs.map((q, qi) => ({ q, qi, d, lid, lvl }));
+    const start = () => runQuiz({
+      items, crumb: crumbs([[title, "#/l/" + lid], [level.name ? `${L(d).level(lvl + 1)}: ${level.name}` : L(d).level(lvl + 1)]]),
+      done(score) {
+        record(lid, lvl, score);
+        const n = starCount(score, qs.length), hasNext = lvl + 1 < d.levels.length && (d.levels[lvl + 1].questions || []).length;
+        const after = hasNext ? { l: lid, v: lvl + 1 } : nextLesson(f);
+        if (after) writeKey(LAST, after);
+        app.innerHTML = `
+        <div class="quiz result block" ${dirAttr(d)}>
+          ${stars(n)}
+          <h2><bdi dir="ltr">${score} / ${qs.length}</bdi></h2>
+          <p>${L(d).msgs[n]}</p>
+          <div class="row">
+            ${hasNext ? `<a class="btn" href="#/l/${lid}/q/${lvl + 1}">${L(d).nextLevel}</a>` : ""}
+            <button class="btn ghost" id="again">${L(d).again}</button>
+            ${n && shareLink(`جبت ${score} من ${qs.length} في «${plain(title)}» على كنز ⭐ تقدر تجيب أعلى مني؟`, `${SITE}l/${lid}/`, L(d).share) || ""}
+            <a class="btn ghost" href="#/l/${lid}">${L(d).back}</a>
+          </div>
+        </div>`;
+        document.getElementById("again").onclick = start;
+      }
+    });
+    start();
+  }
+  function nextLesson(f) {
+    const list = f.s.lessons.filter(l => l.file), k = list.findIndex(l => l.id === f.l.id);
+    return k >= 0 && list[k + 1] ? { l: list[k + 1].id, v: 0 } : null;
+  }
+
+  const shareLink = (text, url, label) => `<a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(text + "\n" + url)}">${label}</a>`;
+  function reportLink(it) {
+    if (!REPORT_WA) return "";
+    const f = findLesson(it.lid), text = `بلاغ عن سؤال في كنز\nالدرس: ${plain(f ? f.l.title : it.lid)} (${it.lid})\nالمستوى ${it.lvl + 1}، السؤال ${it.qi + 1}\nنص السؤال: ${plain(it.q.q).slice(0, 300)}\n\nالغلطة إيه؟ `;
+    return `<a class="report" target="_blank" rel="noopener" href="https://wa.me/${REPORT_WA}?text=${encodeURIComponent(text)}">${L(it.d).report}</a>`;
+  }
+  const shuffle = a => { for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
+  // خيارات السؤال بترتيبها الأصلي. أسئلة صح/خطأ لها الحقل t، والاختيار من متعدد إجابته من answerIndex
+  function choices(q, d) {
+    if ("t" in q) return [{ t: L(d).yes, ok: q.t === true }, { t: L(d).no, ok: q.t === false }];
+    const ai = answerIndex(q);
+    return q.o.map((t, k) => ({ t, ok: k === ai }));
+  }
+  function polish(root, it) {
+    if (it.d.lang !== "en") fixMath(root);
+    raisePowers(root, it.lid);
+  }
+
+  // محرك الأسئلة: items = [{ q, qi, d, lid, lvl }]، وdone(score) بعد آخر سؤال
+  function runQuiz({ items, crumb, done }) {
     let i = 0, score = 0;
-
-    const shuffle = a => { for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
-
     function ask() {
-      const q = qs[i];
-      // أسئلة صح/خطأ لها الحقل t، وأسئلة الاختيار أول اختيار فيها هو الصحيح ثم تُخلط
-      const ai = "t" in q ? 0 : answerIndex(q);
-      const opts = "t" in q
-        ? [{ t: L(d).yes, ok: q.t === true }, { t: L(d).no, ok: q.t === false }]
-        : shuffle(q.o.map((t, k) => ({ t, ok: k === ai })));
+      const it = items[i], { q, d } = it;
+      const opts = "t" in q ? choices(q, d) : shuffle(choices(q, d));
       app.innerHTML = `
         <div class="quiz" ${dirAttr(d)}>
-          ${crumbs([[title, "#/l/" + lid], [level.name ? `${L(d).level(lvl + 1)}: ${level.name}` : L(d).level(lvl + 1)]])}
-          <div class="row" style="justify-content:space-between"><b>${L(d).qOf(i + 1, qs.length)}</b><b id="score">✅ ${score}</b></div>
-          <div class="bar"><i style="width:${(i / qs.length) * 100}%"></i></div>
+          ${crumb}
+          <div class="row" style="justify-content:space-between"><b>${L(d).qOf(i + 1, items.length)}</b><b id="score">✅ ${score}</b></div>
+          <div class="bar"><i style="width:${(i / items.length) * 100}%"></i></div>
+          ${it.from ? `<p class="from">${it.from}</p>` : ""}
           <p class="qtext">${q.q}</p>
           <div class="opts">${opts.map((o, k) => `<button class="opt" data-k="${k}">${o.t}</button>`).join("")}</div>
           <div id="fb"></div>
         </div>`;
-      if (d.lang !== "en") fixMath(app);
-    raisePowers(app, lid);
+      polish(app, it);
       const btns = [...app.querySelectorAll(".opt")];
       btns.forEach(b => b.onclick = () => {
         const pick = opts[+b.dataset.k];
         btns.forEach((x, k) => { x.disabled = true; if (opts[k].ok) x.classList.add("right"); });
         if (pick.ok) score++; else b.classList.add("wrong");
+        noteAnswer(it, pick.ok);
         const scoreEl = document.getElementById("score");
         if (scoreEl) scoreEl.textContent = "✅ " + score;
-        const last = i === qs.length - 1;
-        document.getElementById("fb").innerHTML = `
+        const last = i === items.length - 1;
+        const fb = document.getElementById("fb");
+        fb.innerHTML = `
           <div class="fb ${pick.ok ? "ok" : "no"}">
             <b>${pick.ok ? L(d).right : L(d).wrong}</b>${explain(q, opts, d)}
           </div>
-          <button class="btn" id="next">${last ? L(d).result : L(d).next}</button>`;
-        if (d.lang !== "en") fixMath(document.getElementById("fb"));
-        raisePowers(document.getElementById("fb"), lid);
+          <button class="btn" id="next">${last ? L(d).result : L(d).next}</button>${reportLink(it)}`;
+        polish(fb, it);
         const nx = document.getElementById("next");
-        nx.onclick = () => { i++; last ? finish() : ask(); };
+        nx.onclick = () => { i++; last ? done(score) : ask(); };
         nx.focus();
       });
     }
+    ask();
+  }
 
-    function finish() {
-      record(lid, lvl, score);
-      const n = starCount(score, qs.length);
-      const msg = L(d).msgs[n];
-      const hasNext = lvl + 1 < d.levels.length;
-      app.innerHTML = `
-        <div class="quiz result block" ${dirAttr(d)}>
-          ${stars(n)}
-          <h2>${score} / ${qs.length}</h2>
-          <p>${msg}</p>
+  /* ---------- راجع أخطاءك ---------- */
+  async function fetchItems(refs) {
+    const got = await Promise.all(refs.map(async r => {
+      const f = findLesson(r.l);
+      if (!f) return null;
+      let d;
+      try { d = await loadLesson(f.l); } catch { return null; }
+      const at = (v, q) => ((d.levels[v] || {}).questions || [])[q];
+      let v = r.v, qi = r.q, q = at(v, qi);
+      if (r.h != null && !(q && sign(q) === r.h)) {
+        q = null;
+        d.levels.forEach((lv, a) => (lv.questions || []).forEach((x, b) => { if (!q && sign(x) === r.h) { q = x; v = a; qi = b; } }));
+      }
+      return q ? { q, qi, d, lid: r.l, lvl: v, from: `<bdi>${f.g.name}</bdi> · <bdi>${f.l.title}</bdi>` } : { gone: r };
+    }));
+    return got;
+  }
+  function reviewView() {
+    const list = mistakes(), groups = {};
+    list.forEach(x => { const f = findLesson(x.l), k = `${f.g.id}/${f.s.id}`; (groups[k] = groups[k] || { f, n: 0 }).n++; });
+    const keys = Object.keys(groups);
+    app.innerHTML = `
+      ${crumbs([["الرئيسية", "#/"], ["راجع أخطاءك"]])}
+      <h1 class="page-title">🔁 راجع أخطاءك</h1>
+      ${!keys.length ? `<div class="empty"><div class="big">🎉</div><p>مفيش أخطاء محتاجة مراجعة. أي سؤال تغلط فيه هيستناك هنا.</p><a class="btn" href="#/">الرئيسية</a></div>` : `
+      <p class="lead">جاوب السؤال صح مرتين عشان يخرج من القايمة. كل جولة 10 أسئلة بالكتير.</p>
+      ${keys.length > 1 ? `<a class="card lesson-row" href="#/review/all"><div class="grow"><h3>كل المواد</h3></div><span class="pill">${list.length}</span></a>` : ""}
+      ${keys.map(k => `<a class="card lesson-row" href="#/review/${k}"><div class="grow"><h3>${groups[k].f.s.icon} ${groups[k].f.s.name}</h3><small>${groups[k].f.g.name}</small></div><span class="pill">${groups[k].n}</span></a>`).join("")}`}`;
+  }
+  async function reviewRun(gid, sid) {
+    const here = location.hash;
+    const pick = mistakes().filter(x => gid === "all" || (f => f.g.id === gid && f.s.id === sid)(findLesson(x.l)));
+    const got = await fetchItems(shuffle(pick).slice(0, 10));
+    if (location.hash !== here) return;
+    // سؤال اتشال من الدرس بعد تحديثه: يخرج من القايمة
+    const gone = got.filter(x => x && x.gone).map(x => x.gone);
+    if (gone.length) writeKey(MISTAKES, mistakes().filter(x => !gone.some(y => y.l === x.l && y.h === x.h)));
+    const items = got.filter(x => x && x.q);
+    if (!items.length) { location.hash = "#/review"; if (here === "#/review") reviewView(); return; }
+    const before = mistakes().length;
+    runQuiz({
+      items, crumb: crumbs([["راجع أخطاءك", "#/review"], ["جولة مراجعة"]]),
+      done(score) {
+        const left = mistakes().length, out = Math.max(0, before - left);
+        app.innerHTML = `
+        <div class="quiz result block">
+          <h2><bdi dir="ltr">${score} / ${items.length}</bdi></h2>
+          <p>${out ? `خرج من القايمة: ${out}. ` : ""}${left ? `فاضل للمراجعة: ${left}.` : "خلّصت كل أخطاءك. برافو عليك! 🎉"}</p>
           <div class="row">
-            ${hasNext ? `<a class="btn" href="#/l/${lid}/q/${lvl + 1}">${L(d).nextLevel}</a>` : ""}
-            <button class="btn ghost" id="again">${L(d).again}</button>
-            <a class="btn ghost" href="#/l/${lid}">${L(d).back}</a>
+            ${left ? `<button class="btn" id="more">جولة كمان</button>` : ""}
+            <a class="btn ghost" href="#/">الرئيسية</a>
           </div>
         </div>`;
-      document.getElementById("again").onclick = () => { i = 0; score = 0; ask(); };
+        const more = document.getElementById("more");
+        if (more) more.onclick = () => reviewRun(gid, sid);
+      }
+    });
+  }
+
+  /* ---------- امتحان شامل بوقت (إعدادي وثانوي) ---------- */
+  const MIN_PER_Q = 1.5;
+  function examOpen(g, s) { return /^[ms]\d$/.test(g.id) && ready(s) >= 2; }
+  let tick = null;
+  const clock = ms => { const t = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`; };
+  function examSetup(gid, sid) {
+    const g = findGrade(gid), s = g && g.subjects.find(x => x.id === sid);
+    if (!s || !examOpen(g, s)) return notFound();
+    const list = s.lessons.filter(l => l.file), log = readKey(EXAM_LOG, {})[`${gid}/${sid}`] || [], run = readKey(EXAM, null);
+    const opt = sel => list.map((l, k) => `<option value="${k}" ${k === sel ? "selected" : ""}>${k + 1}. ${plain(l.title)}</option>`).join("");
+    app.innerHTML = `
+      ${crumbs([["الرئيسية", "#/"], [g.name, "#/g/" + gid], [s.name, `#/g/${gid}/${sid}`], ["امتحان شامل"]])}
+      <h1 class="page-title">📝 امتحان ${s.name}</h1>
+      <p class="lead">الإجابات بتظهر بعد التسليم بس، زي الامتحان الحقيقي. والأسئلة بتتغيّر كل مرة.</p>
+      ${run && run.end > Date.now() ? `<p class="tip">عندك امتحان شغال. لو بدأت واحد جديد، القديم هيتلغي. <a class="foot-link" href="#/exam/run">ارجع للقديم</a></p>` : ""}
+      <form class="block exam-form" id="exam-form">
+        <label for="ex-from">من درس</label><select id="ex-from" class="field">${opt(0)}</select>
+        <label for="ex-to">لحد درس</label><select id="ex-to" class="field">${opt(list.length - 1)}</select>
+        <fieldset><legend>عدد الأسئلة</legend><div class="seg">
+          ${[10, 20, 40].map(n => `<label><input type="radio" name="n" value="${n}" ${n === 20 ? "checked" : ""}><span><b>${n}</b> سؤال<small>${n * MIN_PER_Q} دقيقة</small></span></label>`).join("")}
+        </div></fieldset>
+        <button class="btn" id="ex-go">ابدأ الامتحان</button>
+        <p id="ex-msg" role="status"></p>
+      </form>
+      ${log.length ? `<div class="block"><h2>آخر نتايجك</h2><ul>${log.slice(-5).reverse().map(x => `<li>${Math.round(100 * x.s / x.n)}% (${x.s} من ${x.n})، يوم ${new Date(x.t).toLocaleDateString("ar-EG")}</li>`).join("")}</ul></div>` : ""}`;
+    const from = document.getElementById("ex-from"), to = document.getElementById("ex-to"), msg = document.getElementById("ex-msg"), go = document.getElementById("ex-go");
+    from.onchange = () => { if (+to.value < +from.value) to.value = from.value; };
+    to.onchange = () => { if (+to.value < +from.value) from.value = to.value; };
+    document.getElementById("exam-form").onsubmit = async e => {
+      e.preventDefault();
+      go.disabled = true; msg.textContent = "بنجهّز الأسئلة…";
+      const here = location.hash, n = +new FormData(e.target).get("n");
+      const items = await drawExam(list.slice(+from.value, +to.value + 1), n);
+      if (location.hash !== here) return;
+      if (items.length < 5) { go.disabled = false; msg.textContent = "ماقدرناش نحمّل أسئلة كفاية. اتأكد من النت وجرّب تاني."; return; }
+      writeKey(EXAM, { g: gid, s: sid, items, start: Date.now(), end: Date.now() + items.length * MIN_PER_Q * 60000, at: 0 });
+      if (!readKey(EXAM, null)) { go.disabled = false; msg.textContent = "المتصفح مانع الحفظ على الجهاز، فالامتحان مش هيشتغل. جرّب من غير وضع التصفح الخفي."; return; }
+      location.hash = "#/exam/run";
+    };
+  }
+  // توزيع عادل: سؤال من كل درس بالدور، من دروس مترتبة عشوائي، من غير سؤال متكرر
+  async function drawExam(lessons, n) {
+    const some = shuffle(lessons.slice()).slice(0, n), seen = new Set(), out = [];
+    const pools = (await Promise.all(some.map(async l => {
+      try {
+        const d = await loadLesson(l);
+        return shuffle(d.levels.flatMap((lv, v) => (lv.questions || []).map((q, qi) => ({ l: l.id, v, q: qi, h: sign(q), a: null, o: "t" in q ? [0, 1] : shuffle(q.o.map((_, k) => k)) }))));
+      } catch { return []; }
+    }))).filter(p => p.length);
+    while (out.length < n && pools.some(p => p.length)) for (const p of pools) {
+      let x;
+      while ((x = p.pop()) && seen.has(x.h));
+      if (x && out.length < n) { seen.add(x.h); out.push(x); }
     }
-    ask();
+    return shuffle(out);
+  }
+  async function examRun() {
+    const ex = readKey(EXAM, null);
+    if (!ex || !Array.isArray(ex.items)) { location.replace("#/"); return; }
+    app.innerHTML = `<p class="lead">بنحمّل الامتحان…</p>`;
+    const got = await fetchItems(ex.items);
+    if (location.hash !== "#/exam/run") return;
+    if (got.some(x => !x)) { app.innerHTML = `<div class="empty"><p>النت فصل والامتحان ماتحمّلش. الوقت لسه ماشي.</p><button class="btn" id="retry">جرّب تاني</button></div>`; document.getElementById("retry").onclick = examRun; return; }
+    const rows = ex.items.map((x, k) => ({ x, it: got[k] })).filter(r => r.it.q), g = findGrade(ex.g), s = g.subjects.find(z => z.id === ex.s);
+    if (!rows.length) { writeKey(EXAM, null); location.replace("#/"); return; }
+    let at = Math.min(ex.at || 0, rows.length - 1), sure = false, over = false;
+    const keep = () => { ex.at = at; writeKey(EXAM, ex); };
+    const finish = () => { if (over) return; over = true; clearInterval(tick); examResult(ex, rows, g, s); };
+    function paint() {
+      const { x, it } = rows[at], opts = choices(it.q, it.d), empty = rows.filter(r => r.x.a == null).length;
+      app.innerHTML = `
+        <div class="quiz exam">
+          <div class="exam-top"><b>سؤال ${at + 1} من ${rows.length}</b><b id="clock" role="timer" aria-label="الوقت الباقي"></b></div>
+          <div ${dirAttr(it.d)}>
+            <p class="qtext">${it.q.q}</p>
+            <div class="opts">${x.o.map(k => `<button class="opt ${x.a === k ? "picked" : ""}" aria-pressed="${x.a === k}" data-k="${k}">${opts[k].t}</button>`).join("")}</div>
+          </div>
+          <div class="row">
+            <button class="btn ghost" id="prev" ${at ? "" : "disabled"}>السابق</button>
+            ${at < rows.length - 1 ? `<button class="btn" id="fwd">التالي</button>` : ""}
+          </div>
+          <div class="exam-map" aria-label="أسئلة الامتحان">${rows.map((r, k) => `<button data-at="${k}" class="${r.x.a != null ? "done" : ""} ${k === at ? "now" : ""}" aria-label="سؤال ${k + 1}${r.x.a != null ? "، متجاوب" : ""}">${k + 1}</button>`).join("")}</div>
+          <p id="send-msg" role="status">${sure && empty ? `فاضل ${empty} من غير إجابة. دوس «سلّم» تاني لو متأكد.` : ""}</p>
+          <div class="row"><button class="btn ${empty ? "ghost" : ""}" id="send">سلّم الامتحان</button></div>
+        </div>`;
+      polish(app, it);
+      beat();
+      app.querySelectorAll(".opt").forEach(b => b.onclick = () => { x.a = +b.dataset.k; sure = false; keep(); paint(); });
+      app.querySelectorAll("[data-at]").forEach(b => b.onclick = () => move(+b.dataset.at));
+      document.getElementById("prev").onclick = () => move(at - 1);
+      const fwd = document.getElementById("fwd");
+      if (fwd) fwd.onclick = () => move(at + 1);
+      document.getElementById("send").onclick = () => { if (empty && !sure) { sure = true; paint(); } else finish(); };
+    }
+    const move = k => { at = k; sure = false; keep(); paint(); window.scrollTo(0, 0); };
+    function beat() {
+      const left = ex.end - Date.now(), c = document.getElementById("clock");
+      if (left <= 0) return finish();
+      if (c) { c.textContent = "⏱️ " + clock(left); c.classList.toggle("hurry", left < 120000); }
+    }
+    clearInterval(tick);
+    tick = setInterval(beat, 500);
+    paint();
+  }
+  function examResult(ex, rows, g, s) {
+    const weak = {}, wrong = [];
+    let score = 0;
+    rows.forEach(({ x, it }) => {
+      const ok = x.a != null && choices(it.q, it.d)[x.a].ok;
+      if (ok) score++; else { wrong.push({ x, it }); weak[it.lid] = (weak[it.lid] || 0) + 1; }
+      noteAnswer(it, ok);
+    });
+    writeKey(EXAM, null);
+    const log = readKey(EXAM_LOG, {}), key = `${g.id}/${s.id}`, late = Date.now() >= ex.end;
+    log[key] = (log[key] || []).concat({ s: score, n: rows.length, t: Date.now() }).slice(-10);
+    writeKey(EXAM_LOG, log);
+    const pct = Math.round(100 * score / rows.length), n = starCount(score, rows.length);
+    app.innerHTML = `
+      <div class="quiz">
+        <div class="result block">
+          ${stars(n)}
+          <h2>${pct}%</h2>
+          <p>${late ? "الوقت خلص. " : ""}جاوبت صح على ${score} من ${rows.length} في ${clock(Math.min(Date.now(), ex.end) - ex.start)} دقيقة.</p>
+          <div class="row">
+            <a class="btn" href="#/exam/${key}">امتحان جديد</a>
+            ${n && shareLink(`جبت ${pct}% في امتحان ${s.name} (${g.name}) على كنز 📝 جرّب تجيب أعلى مني`, SITE, AR.share) || ""}
+          </div>
+        </div>
+        ${wrong.length ? `
+        <div class="block"><h2>ذاكر دي تاني</h2>
+          ${Object.entries(weak).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([lid, c]) => `<p><a class="foot-link" href="#/l/${lid}"><bdi>${findLesson(lid).l.title}</bdi></a> · غلطات: ${c}</p>`).join("")}
+        </div>
+        <h2 class="sec">الأسئلة الغلط</h2>
+        ${wrong.map(({ x, it }, k) => { const o = choices(it.q, it.d); return `
+        <div class="block miss" data-k="${k}" ${dirAttr(it.d)}>
+          <p class="qtext">${it.q.q}</p>
+          <p class="mine">${L(it.d).yours} ${x.a == null ? "—" : o[x.a].t}</p>
+          <p class="right-one">${L(it.d).answerIs} ${(o.find(z => z.ok) || {}).t || ""}</p>
+          ${it.q.e != null && String(it.q.e).trim() ? `<p>${it.q.e}</p>` : ""}${reportLink(it)}
+        </div>`; }).join("")}
+        <p class="lead">الأسئلة دي اتضافت لـ<a class="foot-link" href="#/review">راجع أخطاءك</a>.</p>` : ""}
+      </div>`;
+    app.querySelectorAll(".miss").forEach(b => polish(b, wrong[+b.dataset.k].it));
+    window.scrollTo(0, 0);
   }
 
   /* ---------- التنقل ---------- */
   function route() {
     const p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
     window.scrollTo(0, 0);
+    clearInterval(tick);
+    if (p[0] === "review") return p[1] ? reviewRun(p[1], p[2]) : reviewView();
+    if (p[0] === "exam") return p[1] === "run" ? examRun() : examSetup(p[1], p[2]);
     if (p[0] === "g" && p[2]) return subjectView(p[1], p[2]);
     if (p[0] === "g") return gradeView(p[1]);
     if (p[0] === "l" && p[2] === "q") return quizView(p[1], +p[3]);

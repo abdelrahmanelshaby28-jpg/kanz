@@ -105,3 +105,17 @@ body{
 
 /* a run of emoji as a count: the longer the run, the smaller the glyphs */
 .emoji.seq{font-size:clamp(18px,5vw,46px);letter-spacing:1px;line-height:1.15;text-align:center;word-break:break-all}
+
+/* the speaker above a question, and what it is reading now */
+.speaker.mini{width:64px;height:64px;flex:none}
+.speaker[hidden]{display:none}
+.saying{outline:4px solid var(--gold);outline-offset:3px;border-radius:24px}
+.speaker:focus-visible,.card:focus-visible,.go:focus-visible{outline:4px solid #6c3ce9;outline-offset:3px}
+
+/* end of a level */
+.won{font-size:min(16vw,64px);line-height:1.2}
+.won .off{filter:grayscale(1);opacity:.3}
+.done-note .count{font-size:16px;color:#6b5f85}
+.after{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.go{display:inline-block;padding:12px 26px;border-radius:18px;background:var(--gold);box-shadow:0 5px 0 var(--gold2);color:var(--ink);font-weight:800;text-decoration:none}
+.go.plain{background:#fff;box-shadow:0 5px 0 var(--line);border:2px solid var(--line)}

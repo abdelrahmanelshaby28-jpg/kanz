@@ -166,7 +166,7 @@ span.m { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 .btn.ghost { background: #fff; color: var(--primary); box-shadow: 0 5px 0 var(--line); border: 2px solid var(--line); }
 .result { text-align: center; }
 .result .stars { font-size: 54px; }
-.result h2 { font-size: 34px; margin: 6px 0; }
+.result h2, .block.result h2 { font-size: 34px; margin: 6px 0; justify-content: center; }
 .row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
 @media (max-width: 520px) {
@@ -214,3 +214,36 @@ sup::before, sub::before { content: "\200C"; }
 .backup summary { cursor: pointer; font-weight: 700; }
 .backup textarea { font-family: monospace; font-size: 13px; resize: vertical; }
 .backup .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+
+/* كمّل / راجع أخطاءك / امتحان */
+.go-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 0 0 28px; }
+.go-card { display: flex; align-items: center; gap: 14px; }
+.go-card .grow { flex: 1; min-width: 0; }
+.go-card b, .go-card small { display: block; }
+.go-card b { font-size: 18px; line-height: 1.5; }
+.go-icon { font-size: 30px; line-height: 1; }
+.exam-entry { margin-bottom: 22px; border-color: var(--primary); }
+.from { color: var(--muted); font-size: 14px; margin: 0 0 8px; }
+.report { display: inline-block; margin: 16px 14px 0; color: var(--muted); font-size: 15px; text-decoration: underline; }
+.exam-form label, .exam-form legend { font-weight: 700; }
+.exam-form select { margin: 4px 0 16px; text-overflow: ellipsis; }
+.exam-form fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 6px; }
+.seg input { position: absolute; opacity: 0; }
+.seg span { display: block; text-align: center; border: 2px solid var(--line); border-radius: 16px; padding: 10px 4px; cursor: pointer; font-weight: 600; }
+.seg b { font-size: 22px; }
+.seg small { display: block; color: var(--muted); }
+.seg input:checked + span { border-color: var(--primary); background: #f6f0ff; }
+.seg input:focus-visible + span { outline: 3px solid var(--primary); outline-offset: 2px; }
+.exam-top { position: sticky; top: 66px; z-index: 5; display: flex; justify-content: space-between; background: var(--bg); padding: 8px 0; margin-bottom: 10px; }
+#clock { font-variant-numeric: tabular-nums; }
+#clock.hurry { color: #c22f34; }
+.opt.picked { border-color: var(--primary); background: #f1eaff; }
+.exam-map { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 8px; margin-top: 26px; }
+.exam-map button { height: 44px; border: 2px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); font-weight: 700; }
+.exam-map .done { background: #e4d9ff; }
+.exam-map .now { border-color: var(--primary); }
+.btn:disabled { opacity: .45; cursor: default; }
+.miss .qtext { font-size: 19px; margin-bottom: 10px; }
+.miss .mine { color: #c22f34; }
+.miss .right-one { color: #0d7a53; font-weight: 700; }

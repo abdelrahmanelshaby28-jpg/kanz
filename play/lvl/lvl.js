@@ -4,11 +4,10 @@
  * one big prompt, three cards below, the answer's word appears after any answer,
  * one big next button, no red cross, cards shuffled at runtime.
  *
- * SHUFFLE RULE (non-negotiable): a question with no numeric `a` is shown in its
- * own order and its first option is the answer. Shuffling it would turn the right
- * answer into a wrong one with no error anywhere - 1,324 questions in s3-nahw
- * unit 2 and 591 in unit 3 carry no `a` at all, and assets/app.js grades by
- * position for the same reason.
+ * SHUFFLE RULE: a question with no numeric `a` has its first option as the answer
+ * (assets/app.js grades the same way). build() marks that card `ok` BEFORE anything
+ * moves; cards are shuffled on screen after that, so the answer is never always the
+ * first card. Never work out the answer from the order on screen.
  *
  * A question is only rendered when every one of its options can be drawn with
  * something the repo already has: a number, a letter glyph, a colour swatch, an
@@ -54,7 +53,7 @@
   var view = document.getElementById('view');
   var next = document.getElementById('next');
   var stars = document.getElementById('stars');
-  var i = 0, items = [], skipped = [], lesson = null;
+  var i = 0, right = 0, items = [], skipped = [], lesson = null;
 
   function param(n) { var m = location.search.match(new RegExp('[?&]' + n + '=([^&]+)')); return m ? decodeURIComponent(m[1]) : ''; }
 
@@ -311,15 +310,102 @@
     return b;
   }
 
+  /* ---- voice: the phone's own reader, no files to download ----
+     The child taps the speaker once; from then on every question is read by itself
+     (a page may not speak before the first tap). Tapping while it speaks silences it
+     and turns the automatic reading off. Qur'an is never read by a machine voice. */
+  var synth = window.speechSynthesis, auto = false, turn = 0;
+  var LETTER = { 'ا': 'ألف', 'أ': 'ألف', 'إ': 'ألف', 'آ': 'ألف مد', 'ب': 'باء', 'ت': 'تاء', 'ث': 'ثاء', 'ج': 'جيم', 'ح': 'حاء', 'خ': 'خاء',
+    'د': 'دال', 'ذ': 'ذال', 'ر': 'راء', 'ز': 'زاي', 'س': 'سين', 'ش': 'شين', 'ص': 'صاد', 'ض': 'ضاد', 'ط': 'طاء', 'ظ': 'ظاء', 'ع': 'عين', 'غ': 'غين',
+    'ف': 'فاء', 'ق': 'قاف', 'ك': 'كاف', 'ل': 'لام', 'م': 'ميم', 'ن': 'نون', 'ه': 'هاء', 'و': 'واو', 'ي': 'ياء', 'ى': 'ألف مقصورة', 'ة': 'تاء مربوطة', 'ء': 'همزة' };
+  function speech(t) {
+    return String(t).replace(/<[^>]*>/g, ' ')
+      .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}\u{20E3}]/gu, ' ')
+      .replace(/[.…_]{2,}/g, '، ').replace(/[()«»\[\]"]/g, ' ')
+      .replace(/(^|[\s،:])([\u0621-\u064A])(?=$|[\s،:؟?.!])/g, function (m, p, c) { return c === 'و' && p ? m : p + (LETTER[c] || c); })
+      .replace(/\s+/g, ' ').trim();
+  }
+  function langOf(t) { return /[\u0621-\u064A\u0660-\u0669]/.test(t) || !/[A-Za-z]/.test(t) && !/-(en|me)-/.test(lid) ? 'ar' : 'en'; }
+  function voiceFor(lang) {
+    var vs = synth.getVoices() || [];
+    return vs.filter(function (v) { return v.lang.toLowerCase().replace('_', '-').indexOf(lang) === 0; })[0] || null;
+  }
+  /* some phones list no voices at all and still speak, so only a list without ours means "no" */
+  function canSay(t) { return !!synth && !!window.SpeechSynthesisUtterance && !(synth.getVoices().length && !voiceFor(langOf(t))); }
+  function hush() { turn++; if (synth) synth.cancel(); Array.prototype.forEach.call(view.querySelectorAll('.saying'), function (e) { e.classList.remove('saying'); }); }
+  function say(parts) {
+    hush();
+    var mine = turn, k = 0;
+    (function go() {
+      if (mine !== turn) return;
+      if (k) parts[k - 1].el && parts[k - 1].el.classList.remove('saying');
+      if (k >= parts.length) return;
+      var p = parts[k++], u = new SpeechSynthesisUtterance(p.text), lang = langOf(p.text), v = voiceFor(lang);
+      u.lang = lang === 'ar' ? 'ar-SA' : 'en-US'; if (v) { u.voice = v; u.lang = v.lang; }
+      u.rate = .85;
+      u.onend = go; u.onerror = go;
+      if (p.el) p.el.classList.add('saying');
+      window.__kanzUtter = u;            /* Safari drops an utterance nobody holds, and its onend with it */
+      synth.speak(u);
+    })();
+  }
+  function readable(q) { return !/[\uFD3E\uFD3F۝]/.test(q.ask + q.shown.map(function (c) { return c.word; }).join('')) && !!speech(q.ask); }
+  function readQuestion(q) {
+    var els = view.querySelectorAll('.card'), parts = [{ text: speech(q.ask), el: view.querySelector('.prompt') }];
+    q.shown.forEach(function (c, k) {
+      if (c.kind === 'tf' || c.kind === 'col' || c.kind === 'shape') return;   /* naming a colour or a shape gives the answer away */
+      var t = speech(c.kind === 'let' ? LETTER[c.word] || c.word : c.word);
+      if (c.kind === 'txt' && t) parts.push({ text: t, el: els[k] });
+    });
+    say(parts);
+  }
+  function speakerEl(q) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'speaker mini'; b.setAttribute('aria-label', 'اسمع السؤال');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11"/></svg>';
+    b.addEventListener('click', function () {
+      if (synth.speaking) { auto = false; hush(); return; }
+      auto = true; readQuestion(q);
+    });
+    return b;
+  }
+  window.addEventListener('pagehide', hush);
+  if (synth && synth.addEventListener) synth.addEventListener('voiceschanged', function () {
+    var b = view.querySelector('.speaker'); if (b && items[i]) b.hidden = !canSay(items[i].ask);
+  });
+
+  /* ---- progress, in the same place the site keeps it ---- */
+  function readKey(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
+  function writeKey(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function finishLevel() {
+    /* the site grades out of the whole level; a level with undrawable questions is graded on the ones shown */
+    var total = (lesson.levels[lvl - 1].questions || []).length, best = Math.round(right / items.length * total);
+    var p = readKey('faheem-progress'), t = readKey('faheem-totals');
+    p[lid] = p[lid] || {};
+    if (!(p[lid][lvl - 1] >= best)) p[lid][lvl - 1] = best;
+    t[lid] = lesson.levels.map(function (l) { return (l.questions || []).length; });
+    writeKey('faheem-progress', p); writeKey('faheem-totals', t);
+    var more = lesson.levels[lvl] && (lesson.levels[lvl].questions || []).length;
+    if (more) writeKey('faheem-last', { l: lid, v: lvl });
+    var r = right / items.length, n = r >= .9 ? 3 : r >= .7 ? 2 : r >= .5 ? 1 : 0;
+    view.innerHTML = '<div class="done-note"><div class="won" role="img" aria-label="' + n + ' من 3 نجوم">' +
+      [0, 1, 2].map(function (k) { return '<span class="' + (k < n ? '' : 'off') + '">⭐</span>'; }).join('') + '</div>خلص المستوى 🎉<br>' +
+      '<span class="count">' + right + ' من ' + items.length + '</span><div class="after">' +
+      (more ? '<a class="go" href="?lesson=' + encodeURIComponent(lid) + '&level=' + (lvl + 1) + '">المستوى التالي</a>' : '') +
+      '<a class="go plain" href="' + HOME + '">رجوع للدرس</a></div></div>';
+  }
+
   function pick(btn, c, q) {
     if (q.answered) return;
     q.answered = true;
+    if (c.ok) right++;
     var cards = view.querySelectorAll('.card');
     Array.prototype.forEach.call(cards, function (el) { el.classList.add('done'); if (el !== btn) el.classList.add('miss'); });
     if (c.ok) btn.classList.add('ok');
     else Array.prototype.forEach.call(cards, function (el, idx) { if (q.shown[idx].ok) el.classList.add('ok'); });
     var w = view.querySelector('.word');
     w.textContent = q.answerWord; w.classList.add('show');
+    if (auto && readable(q) && speech(q.answerWord)) say([{ text: LETTER[q.answerWord] || speech(q.answerWord) }]);
     next.disabled = false;
   }
 
@@ -332,13 +418,14 @@
       return;
     }
     if (i >= items.length) {
-      view.innerHTML = '<div class="done-note">خلص المستوى 🎉<br><span style="font-size:15px;color:#6b5f85">' +
-        items.length + ' سؤال' + (skipped.length ? ' — ' + skipped.length + ' مش قابل للعرض' : '') + '</span></div>';
+      finishLevel();
       next.disabled = true; drawStars(); return;
     }
     var q = items[i];
     q.answered = false;
-    q.shown = q.shuffle ? shuffle(q.cards) : q.cards.slice();
+    /* the right card carries its own `ok` mark from build(), so moving cards on screen is safe
+       even when the question has no `a`. Only the true/false pair keeps its place. */
+    q.shown = q.cards[0].kind === 'tf' ? q.cards.slice() : shuffle(q.cards);
     view.innerHTML = '';
     var p = promptEl(q.prompt);
     if (q.prompt.kind === 'letter') {
@@ -352,6 +439,11 @@
     view.appendChild(wrap);
     var w = document.createElement('div'); w.className = 'word'; w.dir = 'auto'; view.appendChild(w);
     next.disabled = true; drawStars();
+    hush();
+    if (synth && readable(q)) {
+      var sp = speakerEl(q); sp.hidden = !canSay(q.ask); p.insertBefore(sp, p.firstChild);
+      if (auto && !sp.hidden) readQuestion(q);
+    }
   }
 
   next.addEventListener('click', function () { i++; render(); });
@@ -364,6 +456,8 @@
     return String(t).replace(/[0-9]/g, function (d) { return AR_DIGITS[+d]; });
   }
   var lvl = parseInt(param('level') || '1', 10);
+  var HOME = '/kanz/#/l/' + encodeURIComponent(lid);
+  document.querySelector('.exit').href = HOME;
   Promise.all([loadWordlib(), loadLesson(lid)]).then(function (r) {
     lesson = r[1];
     var L = (lesson.levels || [])[lvl - 1];
@@ -374,6 +468,7 @@
     });
     window.__kanzEmojiDemoted = dedupeEmoji(items);
     document.title = 'كنز — ' + (lesson.title || '') + ' — المستوى ' + lvl;
+    if (items.length >= 5) writeKey('faheem-last', { l: lid, v: lvl - 1 });
     render();
   }).catch(function (e) {
     view.innerHTML = '<div class="done-note">تعذّر تحميل الدرس: ' + e + '</div>';
