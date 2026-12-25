@@ -85,7 +85,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Being a writer is a ... career.",
      "o": [
       "challenging",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "مليئة بالتحدّي."
     },
-    {
+    { "a": 0,
      "q": "Which quality does a writer need most?",
      "o": [
       "discipline",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "الانتظام."
     },
-    {
+    { "a": 0,
      "q": "A writer's daily habit is usually ...",
      "o": [
       "writing regularly",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "الكتابة بانتظام."
     },
-    {
+    { "a": 0,
      "q": "«Feedback» on your writing means ...",
      "o": [
       "opinions about your work",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "رأي في العمل."
     },
-    {
+    { "a": 0,
      "q": "«Rejection» of a story means it was ...",
      "o": [
       "not accepted",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "مرفوض."
     },
-    {
+    { "a": 0,
      "q": "Writing can be «isolating», which means it ...",
      "o": [
       "makes you spend time alone",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "يسبب العزلة."
     },
-    {
+    { "a": 0,
      "q": "«Escape» in writing means a way to ...",
      "o": [
       "get free from daily problems",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "منفذ من الضغوط."
     },
-    {
+    { "a": 0,
      "q": "Which is a good question for an author?",
      "o": [
       "What advice would you give young writers?",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "سؤال مناسب."
     },
-    {
+    { "a": 0,
      "q": "A writing career usually begins with ...",
      "o": [
       "reading and practising",
@@ -175,7 +175,7 @@ registerLesson({
      ],
      "e": "القراءة والتمرين."
     },
-    {
+    { "a": 0,
      "q": "Which quality helps a writer face criticism?",
      "o": [
       "patience",
@@ -190,7 +190,7 @@ registerLesson({
   {
    "name": "Listening: vocabulary (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which meaning matches «escape»?",
      "o": [
       "a way to get free from daily life or problems",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "منفذ/هروب."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «discipline»?",
      "o": [
       "control and regular practice",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "انتظام."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «isolating»?",
      "o": [
       "the act of being alone or cut off",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "عزلة."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «feedback»?",
      "o": [
       "response or opinion given about your work",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "تغذية راجعة."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «rejection»?",
      "o": [
       "the refusal or failure to accept something",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "رفض."
     },
-    {
+    { "a": 0,
      "q": "Which word means «regular practice and control of your time»?",
      "o": [
       "discipline",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "discipline."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening list means «response or opinion given about your work»?",
      "o": [
       "feedback",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "From the book, page 72."
     },
-    {
+    { "a": 0,
      "q": "Which word describes writing alone for hours?",
      "o": [
       "isolating",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "isolating."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening list means «a way to get free from daily life or problems»?",
      "o": [
       "escape",
@@ -280,7 +280,7 @@ registerLesson({
      ],
      "e": "From the book, page 72."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening list means «the refusal or failure to accept something»?",
      "o": [
       "rejection",
@@ -295,7 +295,7 @@ registerLesson({
   {
    "name": "Listening: Daniel's story (3b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Daniel's inspiration to write came from ...",
      "o": [
       "reading books in the library",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "القراءة في المكتبة."
     },
-    {
+    { "a": 0,
      "q": "What daily habit does Daniel keep?",
      "o": [
       "writing every morning",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "الكتابة صباحًا."
     },
-    {
+    { "a": 0,
      "q": "According to Daniel, failure in writing is ...",
      "o": [
       "a chance to learn",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "فرصة للتعلّم."
     },
-    {
+    { "a": 0,
      "q": "Daniel believes daily practice is more important than ...",
      "o": [
       "talent",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "الموهبة."
     },
-    {
+    { "a": 0,
      "q": "How does Daniel deal with the loneliness of writing?",
      "o": [
       "he joins writing groups",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "مجموعات الكتابة."
     },
-    {
+    { "a": 0,
      "q": "Why does Daniel think discipline is important?",
      "o": [
       "because writing needs regular work, not waiting for inspiration",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "العمل المنتظم."
     },
-    {
+    { "a": 0,
      "q": "Daniel's main advice to writers is to ...",
      "o": [
       "keep writing and learn from failure",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "الاستمرار والتعلّم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence reflects Daniel's view of rejection?",
      "o": [
       "It teaches you something useful.",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "درس مفيد."
     },
-    {
+    { "a": 0,
      "q": "Writing groups helped Daniel feel ...",
      "o": [
       "less lonely",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "أقل عزلة."
     },
-    {
+    { "a": 0,
      "q": "What kind of text is this lesson based on?",
      "o": [
       "an interview with a writer",
@@ -455,7 +455,7 @@ registerLesson({
   {
    "name": "Answer the questions (3c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why does Daniel think discipline is important for writers?",
      "o": [
       "because good writing comes from regular practice",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "الممارسة المنتظمة."
     },
-    {
+    { "a": 0,
      "q": "How does he deal with the loneliness of writing?",
      "o": [
       "by joining writing groups and sharing his work",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "مجموعات الكتابة."
     },
-    {
+    { "a": 0,
      "q": "What lesson can you learn from his advice?",
      "o": [
       "keep practising and treat failure as learning",
@@ -485,7 +485,7 @@ registerLesson({
      ],
      "e": "الاستمرار والتعلّم."
     },
-    {
+    { "a": 0,
      "q": "What does Daniel say about talent?",
      "o": [
       "daily practice matters more",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "الممارسة أهم."
     },
-    {
+    { "a": 0,
      "q": "Why is feedback useful for a writer?",
      "o": [
       "it shows what works and what needs changing",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "يكشف ما يحتاج تغييرًا."
     },
-    {
+    { "a": 0,
      "q": "Which habit does Daniel recommend?",
      "o": [
       "writing at a fixed time every day",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "وقت ثابت يوميًا."
     },
-    {
+    { "a": 0,
      "q": "How should a young writer react to rejection?",
      "o": [
       "learn from it and keep writing",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "التعلّم والاستمرار."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of Daniel's message?",
      "o": [
       "writing is hard work that rewards persistence",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "عمل شاق ومثابرة."
     },
-    {
+    { "a": 0,
      "q": "What kind of writing does Daniel do every morning?",
      "o": [
       "his own writing practice",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "تمرينه الكتابي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the interview?",
      "o": [
       "A writer explains how discipline, reading and feedback shape a writing life.",
@@ -560,7 +560,7 @@ registerLesson({
   {
    "name": "Writer's qualities and habits",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which quality is NOT usually needed by a writer?",
      "o": [
       "carelessness",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "الإهمال."
     },
-    {
+    { "a": 0,
      "q": "A writer who keeps a notebook is showing ...",
      "o": [
       "discipline",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "انتظام."
     },
-    {
+    { "a": 0,
      "q": "Reading widely helps a writer because ...",
      "o": [
       "it feeds ideas and style",
@@ -590,7 +590,7 @@ registerLesson({
      ],
      "e": "يغذّي الأفكار."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows discipline?",
      "o": [
       "I write 200 words every morning before school.",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "انتظام."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows openness to feedback?",
      "o": [
       "Thanks for the notes; I'll revise the ending.",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "تقبّل الرأي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows resilience after rejection?",
      "o": [
       "I sent the story to another magazine and kept writing.",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "المثابرة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes writing as «escape»?",
      "o": [
       "When I write, I forget my problems for a while.",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "منفذ."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes the loneliness of writing?",
      "o": [
       "I spend hours alone with my notebook.",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "العزلة."
     },
-    {
+    { "a": 0,
      "q": "Which is the best way to improve writing?",
      "o": [
       "write daily and get feedback",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "الكتابة والتغذية الراجعة."
     },
-    {
+    { "a": 0,
      "q": "Which habit supports a writing career?",
      "o": [
       "setting a fixed writing time",
@@ -665,7 +665,7 @@ registerLesson({
   {
    "name": "Presenting your ideas (Speaking)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which opening sentence is best for a short presentation about a poem?",
      "o": [
       "I'd like to talk about a poem that changed how I see the sea.",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "افتتاحية جيدة."
     },
-    {
+    { "a": 0,
      "q": "In «Voices in Literature»: which sentence gives an example?",
      "o": [
       "For example, the poem describes the Nile at sunset.",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "مثال."
     },
-    {
+    { "a": 0,
      "q": "Which sentence explains why the type matters?",
      "o": [
       "Folktales matter because they keep our values alive.",
@@ -695,7 +695,7 @@ registerLesson({
      ],
      "e": "سبب الأهمية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence closes a presentation politely?",
      "o": [
       "Thank you for listening.",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "خاتمة مهذّبة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces your preference?",
      "o": [
       "Personally, I prefer poetry because ...",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "تفضيل شخصي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a comparative correctly?",
      "o": [
       "A novel gives more detail than a poem.",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "more … than."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a superlative correctly?",
      "o": [
       "This is the most moving poem I have read.",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "the most …"
     },
-    {
+    { "a": 0,
      "q": "Which sentence links two ideas with a contrast?",
      "o": [
       "Poems are short, but they carry deep meaning.",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "but."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is about a folktale's value?",
      "o": [
       "It teaches children honesty in a simple way.",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "قيمة الحكاية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a personal reaction?",
      "o": [
       "The ending surprised me and made me think.",
@@ -770,7 +770,7 @@ registerLesson({
   {
    "name": "Word forms and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «advise» is ...",
      "o": [
       "advice",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "advice."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «inspire» is ...",
      "o": [
       "inspiring",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "inspiring."
     },
-    {
+    { "a": 0,
      "q": "The noun from «reject» is ...",
      "o": [
       "rejection",
@@ -800,7 +800,7 @@ registerLesson({
      ],
      "e": "rejection."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «discipline» is ...",
      "o": [
       "disciplined",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "disciplined."
     },
-    {
+    { "a": 0,
      "q": "The noun from «practise» is ...",
      "o": [
       "practice",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "practice."
     },
-    {
+    { "a": 0,
      "q": "Which phrase means «to give your opinion about someone's work»?",
      "o": [
       "give feedback",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "give feedback."
     },
-    {
+    { "a": 0,
      "q": "Which phrase means «not to give up»?",
      "o": [
       "keep going",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "keep going."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening list means «the act of being alone or cut off»?",
      "o": [
       "isolating",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "From the book, page 72."
     },
-    {
+    { "a": 0,
      "q": "In «Voices in Literature»: which collocation is correct?",
      "o": [
       "develop a habit",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "develop a habit."
     },
-    {
+    { "a": 0,
      "q": "Which verb collocates with «rejection»?",
      "o": [
       "face rejection",
@@ -875,7 +875,7 @@ registerLesson({
   {
    "name": "Talking about a writing life",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence uses «used to» correctly about a past habit?",
      "o": [
       "I used to write in a notebook every evening.",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "used to + مصدر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «be used to» correctly?",
      "o": [
       "She is used to writing early in the morning.",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "be used to + V-ing."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses a present habit?",
      "o": [
       "He writes for an hour every morning.",
@@ -905,7 +905,7 @@ registerLesson({
      ],
      "e": "المضارع للعادة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses advice?",
      "o": [
       "You should read more before you write.",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "should + مصدر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «although» correctly?",
      "o": [
       "Although writing is hard, I enjoy it.",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "although بلا but."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «because of» correctly?",
      "o": [
       "He improved because of daily practice.",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "because of + اسم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «in order to» correctly?",
      "o": [
       "She reads widely in order to improve her style.",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "in order to + مصدر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a gerund as subject correctly?",
      "o": [
       "Writing every day improves your style.",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "Gerund subject."
     },
-    {
+    { "a": 0,
      "q": "Which sentence reports advice correctly?",
      "o": [
       "He advised me to keep writing.",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "advise + to."
     },
-    {
+    { "a": 0,
      "q": "Which sentence reports a question correctly?",
      "o": [
       "She asked how long I had been writing.",
@@ -980,7 +980,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: where did Daniel's inspiration come from?",
      "o": [
       "reading in the library",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "القراءة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is Daniel's daily habit?",
      "o": [
       "writing every morning",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "الكتابة صباحًا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is failure in writing, according to Daniel?",
      "o": [
       "a chance to learn",
@@ -1010,7 +1010,7 @@ registerLesson({
      ],
      "e": "فرصة للتعلّم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «discipline» mean?",
      "o": [
       "control and regular practice",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "انتظام."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «feedback» mean?",
      "o": [
       "a response or opinion about your work",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "تغذية راجعة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did Daniel deal with loneliness?",
      "o": [
       "with writing groups",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "مجموعات الكتابة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what matters more than talent?",
      "o": [
       "daily practice",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "الممارسة اليومية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «rejection» mean?",
      "o": [
       "refusal to accept something",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "رفض."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which quality helps a writer keep going?",
      "o": [
       "patience",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "الصبر."
     },
-    {
+    { "a": 0,
      "q": "Revision of «Voices in Literature» — Lesson 2 is called ...",
      "o": [
       "Voices in Literature",

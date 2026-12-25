@@ -73,7 +73,7 @@ registerLesson({
   {
    "name": "Listening: main ideas",
    "questions": [
-    {
+    { "a": 0,
      "q": "How does socializing help us, according to the lesson?",
      "o": [
       "it reduces stress and improves health and mood",
@@ -83,7 +83,7 @@ registerLesson({
      ],
      "e": "يقلّل التوتّر ويحسّن الصحة."
     },
-    {
+    { "a": 0,
      "q": "What does our body release when we socialize?",
      "o": [
       "hormones that reduce stress",
@@ -93,7 +93,7 @@ registerLesson({
      ],
      "e": "هرمونات تُقلّل التوتّر."
     },
-    {
+    { "a": 0,
      "q": "What does regular social interaction strengthen?",
      "o": [
       "the immune system",
@@ -103,7 +103,7 @@ registerLesson({
      ],
      "e": "جهاز المناعة."
     },
-    {
+    { "a": 0,
      "q": "What do people with strong friendships have lower rates of?",
      "o": [
       "depression and anxiety",
@@ -113,7 +113,7 @@ registerLesson({
      ],
      "e": "الاكتئاب والقلق."
     },
-    {
+    { "a": 0,
      "q": "Which is better according to the lesson?",
      "o": [
       "a few close friends",
@@ -123,7 +123,7 @@ registerLesson({
      ],
      "e": "قليل من الأصدقاء المقرّبين."
     },
-    {
+    { "a": 0,
      "q": "What does socializing help develop?",
      "o": [
       "better communication skills",
@@ -133,7 +133,7 @@ registerLesson({
      ],
      "e": "مهارات التواصل."
     },
-    {
+    { "a": 0,
      "q": "What does the speaker encourage people to do?",
      "o": [
       "accept social invitations",
@@ -143,7 +143,7 @@ registerLesson({
      ],
      "e": "قبول الدعوات الاجتماعية."
     },
-    {
+    { "a": 0,
      "q": "What is meant by «well-being»?",
      "o": [
       "the state of being comfortable, healthy and happy",
@@ -153,7 +153,7 @@ registerLesson({
      ],
      "e": "الرفاهية."
     },
-    {
+    { "a": 0,
      "q": "Which kind of interaction is described as particularly powerful?",
      "o": [
       "face-to-face interaction",
@@ -163,7 +163,7 @@ registerLesson({
      ],
      "e": "التفاعل وجهًا لوجه."
     },
-    {
+    { "a": 0,
      "q": "What is the main message of the lesson?",
      "o": [
       "socializing is good for body and mind",
@@ -233,7 +233,7 @@ registerLesson({
   {
    "name": "Vocabulary: match the meanings",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «socializing» mean?",
      "o": [
       "the action of mixing socially with others",
@@ -243,7 +243,7 @@ registerLesson({
      ],
      "e": "الاختلاط الاجتماعي."
     },
-    {
+    { "a": 0,
      "q": "What are «hormones»?",
      "o": [
       "chemical messengers that regulate bodily functions",
@@ -253,7 +253,7 @@ registerLesson({
      ],
      "e": "هرمونات."
     },
-    {
+    { "a": 0,
      "q": "What does «strengthen» mean?",
      "o": [
       "make something stronger",
@@ -263,7 +263,7 @@ registerLesson({
      ],
      "e": "يقوّي."
     },
-    {
+    { "a": 0,
      "q": "What does «maintain» mean?",
      "o": [
       "keep something in good condition",
@@ -273,7 +273,7 @@ registerLesson({
      ],
      "e": "يحافظ على."
     },
-    {
+    { "a": 0,
      "q": "What does «depression» mean?",
      "o": [
       "a mood disorder with sadness and loss of interest",
@@ -283,7 +283,7 @@ registerLesson({
      ],
      "e": "اكتئاب."
     },
-    {
+    { "a": 0,
      "q": "What does «anxiety» mean?",
      "o": [
       "a feeling of worry about an uncertain outcome",
@@ -293,7 +293,7 @@ registerLesson({
      ],
      "e": "قلق."
     },
-    {
+    { "a": 0,
      "q": "What does «superficially» mean?",
      "o": [
       "as to the outer appearance only",
@@ -303,7 +303,7 @@ registerLesson({
      ],
      "e": "سطحيًا."
     },
-    {
+    { "a": 0,
      "q": "What does «well-being» mean?",
      "o": [
       "the state of being comfortable, healthy or happy",
@@ -313,7 +313,7 @@ registerLesson({
      ],
      "e": "الرفاهية."
     },
-    {
+    { "a": 0,
      "q": "What is the «immune system»?",
      "o": [
       "the body's system that fights illness",
@@ -323,7 +323,7 @@ registerLesson({
      ],
      "e": "جهاز المناعة."
     },
-    {
+    { "a": 0,
      "q": "A «superficial» friendship is one that is ...",
      "o": [
       "not deep or sincere",
@@ -338,7 +338,7 @@ registerLesson({
   {
    "name": "Fill in the blanks",
    "questions": [
-    {
+    { "a": 0,
      "q": "When we socialize, our bodies release ... that reduce stress.",
      "o": [
       "hormones",
@@ -348,7 +348,7 @@ registerLesson({
      ],
      "e": "هرمونات."
     },
-    {
+    { "a": 0,
      "q": "Regular social interaction can strengthen our ... system.",
      "o": [
       "immune",
@@ -358,7 +358,7 @@ registerLesson({
      ],
      "e": "جهاز المناعة."
     },
-    {
+    { "a": 0,
      "q": "People with strong friendships have lower rates of ... and anxiety.",
      "o": [
       "depression",
@@ -368,7 +368,7 @@ registerLesson({
      ],
      "e": "اكتئاب."
     },
-    {
+    { "a": 0,
      "q": "Socializing helps develop better ... skills.",
      "o": [
       "communication",
@@ -378,7 +378,7 @@ registerLesson({
      ],
      "e": "مهارات التواصل."
     },
-    {
+    { "a": 0,
      "q": "... matters more than quantity in friendships.",
      "o": [
       "Quality",
@@ -388,7 +388,7 @@ registerLesson({
      ],
      "e": "النوعية أهم."
     },
-    {
+    { "a": 0,
      "q": "... interaction is particularly powerful.",
      "o": [
       "Face-to-face",
@@ -398,7 +398,7 @@ registerLesson({
      ],
      "e": "وجهًا لوجه."
     },
-    {
+    { "a": 0,
      "q": "Spending time with friends can ... stress.",
      "o": [
       "reduce",
@@ -408,7 +408,7 @@ registerLesson({
      ],
      "e": "يقلّل التوتّر."
     },
-    {
+    { "a": 0,
      "q": "Friendship can ... our confidence.",
      "o": [
       "build",
@@ -418,7 +418,7 @@ registerLesson({
      ],
      "e": "تبني الثقة."
     },
-    {
+    { "a": 0,
      "q": "Socializing improves our sense of ...",
      "o": [
       "well-being",
@@ -428,7 +428,7 @@ registerLesson({
      ],
      "e": "الرفاهية."
     },
-    {
+    { "a": 0,
      "q": "People who feel ... often benefit from talking to friends.",
      "o": [
       "anxious",
@@ -443,7 +443,7 @@ registerLesson({
   {
    "name": "Choose the correct word",
    "questions": [
-    {
+    { "a": 0,
      "q": "Doctors recommend regular exercise to help you ... good health.",
      "o": [
       "maintain",
@@ -453,7 +453,7 @@ registerLesson({
      ],
      "e": "maintain: يحافظ على."
     },
-    {
+    { "a": 0,
      "q": "She seemed friendly, but I think she was only interested ... in our problems.",
      "o": [
       "superficially",
@@ -463,7 +463,7 @@ registerLesson({
      ],
      "e": "superficially: سطحيًا."
     },
-    {
+    { "a": 0,
      "q": "Meeting new people and making friends is an important part of ... at university.",
      "o": [
       "socializing",
@@ -473,7 +473,7 @@ registerLesson({
      ],
      "e": "socializing."
     },
-    {
+    { "a": 0,
      "q": "Before the exam, many students feel nervous and suffer from feelings of ...",
      "o": [
       "anxiety",
@@ -483,7 +483,7 @@ registerLesson({
      ],
      "e": "anxiety: قلق."
     },
-    {
+    { "a": 0,
      "q": "After losing his job, he experienced deep sadness and was diagnosed with ...",
      "o": [
       "depression",
@@ -493,7 +493,7 @@ registerLesson({
      ],
      "e": "depression: اكتئاب."
     },
-    {
+    { "a": 0,
      "q": "Good friends can ... your confidence.",
      "o": [
       "strengthen",
@@ -503,7 +503,7 @@ registerLesson({
      ],
      "e": "strengthen: يقوّي."
     },
-    {
+    { "a": 0,
      "q": "Her ... improved after she joined a sports club.",
      "o": [
       "well-being",
@@ -513,7 +513,7 @@ registerLesson({
      ],
      "e": "well-being: رفاهية."
     },
-    {
+    { "a": 0,
      "q": "The body releases ... during pleasant social contact.",
      "o": [
       "hormones",
@@ -523,7 +523,7 @@ registerLesson({
      ],
      "e": "هرمونات."
     },
-    {
+    { "a": 0,
      "q": "A ... friendship is based on trust and time.",
      "o": [
       "close",
@@ -533,7 +533,7 @@ registerLesson({
      ],
      "e": "close: مقرّبة."
     },
-    {
+    { "a": 0,
      "q": "He ... a good relationship with his neighbours.",
      "o": [
       "maintains",
@@ -548,7 +548,7 @@ registerLesson({
   {
    "name": "Health benefits in detail",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which physical benefit does the lesson mention?",
      "o": [
       "a stronger immune system",
@@ -558,7 +558,7 @@ registerLesson({
      ],
      "e": "تقوية المناعة."
     },
-    {
+    { "a": 0,
      "q": "Which mental benefit does the lesson mention?",
      "o": [
       "less anxiety and depression",
@@ -568,7 +568,7 @@ registerLesson({
      ],
      "e": "أقلّ قلقًا واكتئابًا."
     },
-    {
+    { "a": 0,
      "q": "Why do hormones released during socializing matter?",
      "o": [
       "they reduce stress",
@@ -578,7 +578,7 @@ registerLesson({
      ],
      "e": "تُقلّل التوتّر."
     },
-    {
+    { "a": 0,
      "q": "What does a strong friendship give a person in hard times?",
      "o": [
       "support",
@@ -588,7 +588,7 @@ registerLesson({
      ],
      "e": "الدعم."
     },
-    {
+    { "a": 0,
      "q": "Which group is likely to live longer, according to the lesson?",
      "o": [
       "people with friends",
@@ -598,7 +598,7 @@ registerLesson({
      ],
      "e": "من لديهم أصدقاء."
     },
-    {
+    { "a": 0,
      "q": "How does socializing affect confidence?",
      "o": [
       "it builds it",
@@ -608,7 +608,7 @@ registerLesson({
      ],
      "e": "تبني الثقة."
     },
-    {
+    { "a": 0,
      "q": "What is a sign of good well-being?",
      "o": [
       "feeling comfortable, healthy and happy",
@@ -618,7 +618,7 @@ registerLesson({
      ],
      "e": "الراحة والصحة والسعادة."
     },
-    {
+    { "a": 0,
      "q": "Why is face-to-face contact powerful?",
      "o": [
       "it gives real presence, tone and emotion",
@@ -628,7 +628,7 @@ registerLesson({
      ],
      "e": "حضور حقيقي ونبرة ومشاعر."
     },
-    {
+    { "a": 0,
      "q": "What can loneliness do, according to the lesson's logic?",
      "o": [
       "increase stress and sadness",
@@ -638,7 +638,7 @@ registerLesson({
      ],
      "e": "يزيد التوتّر والحزن."
     },
-    {
+    { "a": 0,
      "q": "Which habit best follows the lesson's advice?",
      "o": [
       "accepting an invitation to meet friends",
@@ -653,7 +653,7 @@ registerLesson({
   {
    "name": "Quality over quantity",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is more valuable according to the lesson?",
      "o": [
       "one close friend",
@@ -663,7 +663,7 @@ registerLesson({
      ],
      "e": "صديق مقرّب واحد."
     },
-    {
+    { "a": 0,
      "q": "What does «superficial» friendship lack?",
      "o": [
       "depth and sincerity",
@@ -673,7 +673,7 @@ registerLesson({
      ],
      "e": "العمق والصدق."
     },
-    {
+    { "a": 0,
      "q": "What do close friendships need to grow?",
      "o": [
       "time, trust and honesty",
@@ -683,7 +683,7 @@ registerLesson({
      ],
      "e": "وقت وثقة وصدق."
     },
-    {
+    { "a": 0,
      "q": "What can online connections do, according to the lesson?",
      "o": [
       "provide some support",
@@ -693,7 +693,7 @@ registerLesson({
      ],
      "e": "تقدّم بعض الدعم."
     },
-    {
+    { "a": 0,
      "q": "Why is face-to-face time stronger than chatting online?",
      "o": [
       "it includes body language and shared activity",
@@ -703,7 +703,7 @@ registerLesson({
      ],
      "e": "لغة الجسد والنشاط المشترك."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best expresses the lesson's idea about friends?",
      "o": [
       "A few true friends are worth more than many shallow ones.",
@@ -713,7 +713,7 @@ registerLesson({
      ],
      "e": "قليل من الأصدقاء الحقيقيين أفضل."
     },
-    {
+    { "a": 0,
      "q": "What should you do if a friendship is only superficial?",
      "o": [
       "invest in closer relationships instead",
@@ -723,7 +723,7 @@ registerLesson({
      ],
      "e": "الاستثمار في علاقات أعمق."
     },
-    {
+    { "a": 0,
      "q": "How can students build close friendships at university?",
      "o": [
       "by joining activities and spending real time together",
@@ -733,7 +733,7 @@ registerLesson({
      ],
      "e": "الأنشطة والوقت الحقيقي."
     },
-    {
+    { "a": 0,
      "q": "Which quality matters most in a close friend?",
      "o": [
       "reliability",
@@ -743,7 +743,7 @@ registerLesson({
      ],
      "e": "الموثوقية."
     },
-    {
+    { "a": 0,
      "q": "What does «support» mean in this lesson?",
      "o": [
       "help and encouragement in hard times",
@@ -758,7 +758,7 @@ registerLesson({
   {
    "name": "Role-play: convincing a friend",
    "questions": [
-    {
+    { "a": 0,
      "q": "Choose the correct word: «The lecture was so ...... that several students nearly fell asleep.»",
      "o": [
       "dull",
@@ -768,7 +768,7 @@ registerLesson({
      ],
      "e": "غير مقتنع بالاختلاط."
     },
-    {
+    { "a": 0,
      "q": "What should Student B use to convince Student A?",
      "o": [
       "information from the listening",
@@ -778,7 +778,7 @@ registerLesson({
      ],
      "e": "معلومات من الاستماع."
     },
-    {
+    { "a": 0,
      "q": "Which argument is strongest for Student B?",
      "o": [
       "socializing releases hormones that reduce stress",
@@ -788,7 +788,7 @@ registerLesson({
      ],
      "e": "حجّة علمية."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 85: «The little boy ...... the plate because he was ..............»",
      "o": [
       "dropped",
@@ -798,7 +798,7 @@ registerLesson({
      ],
      "e": "From the book, page 85."
     },
-    {
+    { "a": 0,
      "q": "Which sentence offers a compromise to a busy friend?",
      "o": [
       "How about a short coffee once a week?",
@@ -808,7 +808,7 @@ registerLesson({
      ],
      "e": "حلّ وسط."
     },
-    {
+    { "a": 0,
      "q": "What tone works best when convincing someone?",
      "o": [
       "friendly and evidence-based",
@@ -818,7 +818,7 @@ registerLesson({
      ],
      "e": "ودّي ومبني على دليل."
     },
-    {
+    { "a": 0,
      "q": "Which benefit would convince a stressed student most?",
      "o": [
       "lower stress and anxiety",
@@ -828,7 +828,7 @@ registerLesson({
      ],
      "e": "تقليل التوتّر."
     },
-    {
+    { "a": 0,
      "q": "What does Student A need to hear about time?",
      "o": [
       "short, regular meetings are enough",
@@ -838,7 +838,7 @@ registerLesson({
      ],
      "e": "لقاءات قصيرة منتظمة."
     },
-    {
+    { "a": 0,
      "q": "How should Student B end the role-play?",
      "o": [
       "with a concrete invitation",
@@ -848,7 +848,7 @@ registerLesson({
      ],
      "e": "بدعوة عملية."
     },
-    {
+    { "a": 0,
      "q": "Which reply shows Student A is partly convinced?",
      "o": [
       "Maybe you're right. Let's try coffee on Thursday.",
@@ -863,7 +863,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The adjective from «socialize» is ...",
      "o": [
       "social",
@@ -873,7 +873,7 @@ registerLesson({
      ],
      "e": "social."
     },
-    {
+    { "a": 0,
      "q": "The noun from «anxious» is ...",
      "o": [
       "anxiety",
@@ -883,7 +883,7 @@ registerLesson({
      ],
      "e": "anxiety."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «depression» is ...",
      "o": [
       "depressed",
@@ -893,7 +893,7 @@ registerLesson({
      ],
      "e": "depressed: مكتئب."
     },
-    {
+    { "a": 0,
      "q": "The noun from «strong» is ...",
      "o": [
       "strength",
@@ -903,7 +903,7 @@ registerLesson({
      ],
      "e": "strength."
     },
-    {
+    { "a": 0,
      "q": "Socializing is good ... our health.",
      "o": [
       "for",
@@ -913,7 +913,7 @@ registerLesson({
      ],
      "e": "good for."
     },
-    {
+    { "a": 0,
      "q": "She is interested ... making new friends.",
      "o": [
       "in",
@@ -923,7 +923,7 @@ registerLesson({
      ],
      "e": "interested in."
     },
-    {
+    { "a": 0,
      "q": "Friendship can protect us ... stress.",
      "o": [
       "from",
@@ -933,7 +933,7 @@ registerLesson({
      ],
      "e": "protect from."
     },
-    {
+    { "a": 0,
      "q": "He suffers ... anxiety before exams.",
      "o": [
       "from",
@@ -943,7 +943,7 @@ registerLesson({
      ],
      "e": "suffer from."
     },
-    {
+    { "a": 0,
      "q": "Regular contact contributes ... better well-being.",
      "o": [
       "to",
@@ -953,7 +953,7 @@ registerLesson({
      ],
      "e": "contribute to."
     },
-    {
+    { "a": 0,
      "q": "They depend ... each other in hard times.",
      "o": [
       "on",
@@ -968,7 +968,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what does the body release during social contact?",
      "o": [
       "stress-reducing hormones",
@@ -978,7 +978,7 @@ registerLesson({
      ],
      "e": "هرمونات تُقلّل التوتّر."
     },
-    {
+    { "a": 0,
      "q": "Choose the correct word: «He was completely ...... of the danger ahead and kept walking.»",
      "o": [
       "unaware",
@@ -988,7 +988,7 @@ registerLesson({
      ],
      "e": "maintain."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is more important in friendship?",
      "o": [
       "quality",
@@ -998,7 +998,7 @@ registerLesson({
      ],
      "e": "النوعية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which two problems do strong friendships reduce?",
      "o": [
       "depression and anxiety",
@@ -1008,7 +1008,7 @@ registerLesson({
      ],
      "e": "الاكتئاب والقلق."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which type of interaction is strongest?",
      "o": [
       "face-to-face",
@@ -1018,7 +1018,7 @@ registerLesson({
      ],
      "e": "وجهًا لوجه."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «superficially» mean?",
      "o": [
       "on the surface only",
@@ -1028,7 +1028,7 @@ registerLesson({
      ],
      "e": "سطحيًا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «well-being» include?",
      "o": [
       "comfort, health and happiness",
@@ -1038,7 +1038,7 @@ registerLesson({
      ],
      "e": "الراحة والصحة والسعادة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does the speaker encourage?",
      "o": [
       "accepting social invitations",
@@ -1048,7 +1048,7 @@ registerLesson({
      ],
      "e": "قبول الدعوات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which is a benefit of socializing for students?",
      "o": [
       "better communication skills",
@@ -1058,7 +1058,7 @@ registerLesson({
      ],
      "e": "مهارات تواصل أفضل."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «The Power of Socializing»: Lesson 2 belongs to the unit ...",
      "o": [
       "Let's Hang Out!",

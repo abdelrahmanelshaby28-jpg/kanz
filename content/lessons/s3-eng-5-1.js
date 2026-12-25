@@ -94,7 +94,7 @@ registerLesson({
   {
    "name": "Reading: comprehension (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What did many jobs depend on in the past?",
      "o": [
       "physical effort",
@@ -104,7 +104,7 @@ registerLesson({
      ],
      "e": "المجهود البدني."
     },
-    {
+    { "a": 0,
      "q": "Why do companies often get advanced systems today?",
      "o": [
       "to complete repetitive jobs",
@@ -114,7 +114,7 @@ registerLesson({
      ],
      "e": "لإنجاز الأعمال المتكرّرة."
     },
-    {
+    { "a": 0,
      "q": "Which of these are the soft skills mentioned in the text?",
      "o": [
       "critical thinking, communication and emotional intelligence",
@@ -124,7 +124,7 @@ registerLesson({
      ],
      "e": "التفكير النقدي والتواصل والذكاء العاطفي."
     },
-    {
+    { "a": 0,
      "q": "What does «digital literacy» mean?",
      "o": [
       "the ability to understand and use digital tools",
@@ -134,7 +134,7 @@ registerLesson({
      ],
      "e": "القدرة على استخدام الأدوات الرقمية."
     },
-    {
+    { "a": 0,
      "q": "According to the text, what does a person need to be employable in the future?",
      "o": [
       "continuous learning, mental flexibility and human insight",
@@ -144,7 +144,7 @@ registerLesson({
      ],
      "e": "تعلّم مستمر ومرونة ذهنية وبصيرة إنسانية."
     },
-    {
+    { "a": 0,
      "q": "Which industries are mentioned as depending on physical strength in the past?",
      "o": [
       "farming, manufacturing and construction",
@@ -154,7 +154,7 @@ registerLesson({
      ],
      "e": "الزراعة والتصنيع والبناء."
     },
-    {
+    { "a": 0,
      "q": "What are human workers allowed to focus on when machines do repetitive jobs?",
      "o": [
       "tasks that need creativity and judgment",
@@ -164,7 +164,7 @@ registerLesson({
      ],
      "e": "مهام الإبداع والحكم."
     },
-    {
+    { "a": 0,
      "q": "Why can't soft skills be replaced by machines?",
      "o": [
       "they depend on human judgement and emotion",
@@ -174,7 +174,7 @@ registerLesson({
      ],
      "e": "لأنها تعتمد على الإنسان."
     },
-    {
+    { "a": 0,
      "q": "Which tools for remote work are named in the text?",
      "o": [
       "Zoom and Google Meet",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "Zoom وGoogle Meet."
     },
-    {
+    { "a": 0,
      "q": "What do governments and educational institutions do, according to the passage?",
      "o": [
       "they get training programs designed to prepare students",
@@ -199,7 +199,7 @@ registerLesson({
   {
    "name": "Vocabulary: match the meanings (b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «repetitive» mean?",
      "o": [
       "happening again and again in the same way",
@@ -209,7 +209,7 @@ registerLesson({
      ],
      "e": "متكرّر."
     },
-    {
+    { "a": 0,
      "q": "What does «human insight» mean?",
      "o": [
       "knowledge or understanding that comes from human experience",
@@ -219,7 +219,7 @@ registerLesson({
      ],
      "e": "بصيرة إنسانية."
     },
-    {
+    { "a": 0,
      "q": "What does «mindset» mean?",
      "o": [
       "a way of thinking or attitude",
@@ -229,7 +229,7 @@ registerLesson({
      ],
      "e": "عقلية/طريقة تفكير."
     },
-    {
+    { "a": 0,
      "q": "What does «collaboration» mean?",
      "o": [
       "working together with other people to achieve a goal",
@@ -239,7 +239,7 @@ registerLesson({
      ],
      "e": "تعاون."
     },
-    {
+    { "a": 0,
      "q": "What does «construction» mean?",
      "o": [
       "building or creating structures",
@@ -249,7 +249,7 @@ registerLesson({
      ],
      "e": "البناء."
     },
-    {
+    { "a": 0,
      "q": "Which meaning fits «digital literacy» in the vocabulary list?",
      "o": [
       "the ability to understand and use digital tools and technology",
@@ -259,7 +259,7 @@ registerLesson({
      ],
      "e": "المحوّدية الرقمية."
     },
-    {
+    { "a": 0,
      "q": "A person with a growth mindset believes that ...",
      "o": [
       "abilities can improve with learning",
@@ -269,7 +269,7 @@ registerLesson({
      ],
      "e": "القدرات تتحسّن بالتعلّم."
     },
-    {
+    { "a": 0,
      "q": "«Mental flexibility» means the ability to ...",
      "o": [
       "adapt your thinking to new situations",
@@ -279,7 +279,7 @@ registerLesson({
      ],
      "e": "المرونة الذهنية."
     },
-    {
+    { "a": 0,
      "q": "An «employable» person is one who ...",
      "o": [
       "can get and keep a job",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "قابل للتوظيف."
     },
-    {
+    { "a": 0,
      "q": "«Emotional intelligence» is the ability to ...",
      "o": [
       "manage your own and others' feelings",
@@ -304,7 +304,7 @@ registerLesson({
   {
    "name": "Idioms",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «stay ahead of the curve» mean?",
      "o": [
       "be more advanced or better prepared than others",
@@ -314,7 +314,7 @@ registerLesson({
      ],
      "e": "تسبق الآخرين وتكون أكثر استعدادًا."
     },
-    {
+    { "a": 0,
      "q": "What does «think outside the box» mean?",
      "o": [
       "think in a creative and different way",
@@ -324,7 +324,7 @@ registerLesson({
      ],
      "e": "تفكير إبداعي خارج المألوف."
     },
-    {
+    { "a": 0,
      "q": "What does «climb the career ladder» mean?",
      "o": [
       "move up to higher positions in your job",
@@ -334,7 +334,7 @@ registerLesson({
      ],
      "e": "الترقّي في العمل."
     },
-    {
+    { "a": 0,
      "q": "«To stay ahead of the curve, workers must ...»",
      "o": [
       "be open to continuous learning",
@@ -344,7 +344,7 @@ registerLesson({
      ],
      "e": "التعلّم المستمر شرط للتقدّم."
     },
-    {
+    { "a": 0,
      "q": "A worker who is «ready to think outside the box» is likely to ...",
      "o": [
       "يفكر بطريقة إبداعية ومختلفة",
@@ -354,7 +354,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "Someone who wants to «climb the career ladder» must ...",
      "o": [
       "build a mindset of growth and learning",
@@ -364,7 +364,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "Which idiom fits: «She learned coding at night to ... at work.»?",
      "o": [
       "stay ahead of the curve",
@@ -374,7 +374,7 @@ registerLesson({
      ],
      "e": "لتسبق الآخرين."
     },
-    {
+    { "a": 0,
      "q": "Which idiom fits: «Our team needs someone who can ... and find new ideas.»?",
      "o": [
       "think outside the box",
@@ -384,7 +384,7 @@ registerLesson({
      ],
      "e": "تفكير إبداعي."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «think outside the box» is ...",
      "o": [
       "following the same routine way of thinking",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the three idioms correctly?",
      "o": [
       "She kept learning to stay ahead of the curve, thought outside the box, and climbed the career ladder.",
@@ -409,7 +409,7 @@ registerLesson({
   {
    "name": "Soft skills in the workplace",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of these is a soft skill?",
      "o": [
       "communication",
@@ -419,7 +419,7 @@ registerLesson({
      ],
      "e": "التواصل مهارة ناعمة."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a hard (technical) skill?",
      "o": [
       "data management",
@@ -429,7 +429,7 @@ registerLesson({
      ],
      "e": "إدارة البيانات مهارة تقنية."
     },
-    {
+    { "a": 0,
      "q": "Critical thinking means ...",
      "o": [
       "examining ideas carefully before judging",
@@ -439,7 +439,7 @@ registerLesson({
      ],
      "e": "التفكير النقدي."
     },
-    {
+    { "a": 0,
      "q": "Why do employers value emotional intelligence?",
      "o": [
       "it helps staff work well with others",
@@ -449,7 +449,7 @@ registerLesson({
      ],
      "e": "لأنه يحسّن العمل مع الآخرين."
     },
-    {
+    { "a": 0,
      "q": "Problem-solving workshops are used to ...",
      "o": [
       "improve collaboration between team members",
@@ -459,7 +459,7 @@ registerLesson({
      ],
      "e": "تحسين التعاون."
     },
-    {
+    { "a": 0,
      "q": "Which task would a machine do best?",
      "o": [
       "repeating the same step thousands of times",
@@ -469,7 +469,7 @@ registerLesson({
      ],
      "e": "المهام المتكرّرة."
     },
-    {
+    { "a": 0,
      "q": "Which task needs human insight most?",
      "o": [
       "understanding a customer's real worry",
@@ -479,7 +479,7 @@ registerLesson({
      ],
      "e": "فهم مشاعر الآخرين."
     },
-    {
+    { "a": 0,
      "q": "Continuous learning means ...",
      "o": [
       "keeping on learning new skills throughout your career",
@@ -489,7 +489,7 @@ registerLesson({
      ],
      "e": "التعلّم المستمر."
     },
-    {
+    { "a": 0,
      "q": "Online training programs help employees to ...",
      "o": [
       "update their skills without leaving work",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "تحديث المهارات."
     },
-    {
+    { "a": 0,
      "q": "A «future-proof» skill is one that ...",
      "o": [
       "remains useful as technology changes",
@@ -514,7 +514,7 @@ registerLesson({
   {
    "name": "Causative: have and get",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Companies often ... advanced systems ... repetitive jobs.» Which fits?",
      "o": [
       "get / done",
@@ -524,7 +524,7 @@ registerLesson({
      ],
      "e": "get + object + p.p.: get the job done."
     },
-    {
+    { "a": 0,
      "q": "The causative «have» with a person takes ...",
      "o": [
       "have + person + infinitive without to",
@@ -534,7 +534,7 @@ registerLesson({
      ],
      "e": "have someone do: بدون to."
     },
-    {
+    { "a": 0,
      "q": "The causative «get» with a person takes ...",
      "o": [
       "get + person + to + infinitive",
@@ -544,7 +544,7 @@ registerLesson({
      ],
      "e": "get someone to do: بـ to."
     },
-    {
+    { "a": 0,
      "q": "«I ... a mechanic repair my car yesterday.»",
      "o": [
       "had",
@@ -554,7 +554,7 @@ registerLesson({
      ],
      "e": "had + person + inf."
     },
-    {
+    { "a": 0,
      "q": "«I ... a mechanic to repair my car yesterday.»",
      "o": [
       "got",
@@ -564,7 +564,7 @@ registerLesson({
      ],
      "e": "got + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "In «She is getting her eyes checked now», the structure is ...",
      "o": [
       "get + object + past participle",
@@ -574,7 +574,7 @@ registerLesson({
      ],
      "e": "سببية مبنية للمجهول."
     },
-    {
+    { "a": 0,
      "q": "In «Discover Your Future!»: which sentence is correct?",
      "o": [
       "They have their office cleaned every day.",
@@ -584,7 +584,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "The causative is used when ...",
      "o": [
       "someone else does the action for you",
@@ -594,7 +594,7 @@ registerLesson({
      ],
      "e": "عندما يقوم غيرك بالعمل."
     },
-    {
+    { "a": 0,
      "q": "أكمل حسب تركيب الكتاب: The manager had the team ...... a report.",
      "o": [
       "write",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "«She ... her brother ... her with the project.» (get)",
      "o": [
       "got / to help",
@@ -619,7 +619,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Today, many companies ... repetitive tasks ... by machines.",
      "o": [
       "get / done",
@@ -629,7 +629,7 @@ registerLesson({
      ],
      "e": "get … done."
     },
-    {
+    { "a": 0,
      "q": "Workers who want to stay ahead of the curve should ...",
      "o": [
       "learn continuously and follow new trends",
@@ -639,7 +639,7 @@ registerLesson({
      ],
      "e": "التعلّم المستمر."
     },
-    {
+    { "a": 0,
      "q": "A person with a growth mindset is someone who ...",
      "o": [
       "welcomes learning and improvement",
@@ -649,7 +649,7 @@ registerLesson({
      ],
      "e": "يرحّب بالتعلّم."
     },
-    {
+    { "a": 0,
      "q": "The focus in modern work is no longer on ...",
      "o": [
       "physical strength",
@@ -659,7 +659,7 @@ registerLesson({
      ],
      "e": "لم يبقَ التركيز على القوة البدنية."
     },
-    {
+    { "a": 0,
      "q": "Digital transformation means businesses ...",
      "o": [
       "train staff in digital literacy and data management",
@@ -669,7 +669,7 @@ registerLesson({
      ],
      "e": "تدريب على المهارات الرقمية."
     },
-    {
+    { "a": 0,
      "q": "Roles in the modern workplace are changing because ...",
      "o": [
       "machines can do repetitive work",
@@ -679,7 +679,7 @@ registerLesson({
      ],
      "e": "الآلات تنجز العمل المتكرّر."
     },
-    {
+    { "a": 0,
      "q": "Which is NOT a soft skill?",
      "o": [
       "welding metal",
@@ -689,7 +689,7 @@ registerLesson({
      ],
      "e": "اللحام مهارة تقنية."
     },
-    {
+    { "a": 0,
      "q": "Educational institutions design training programs to ...",
      "o": [
       "prepare students for jobs technology cannot fully handle",
@@ -699,7 +699,7 @@ registerLesson({
      ],
      "e": "لتهيئة الطلاب لوظائف لا تغطّيها التقنية."
     },
-    {
+    { "a": 0,
      "q": "To climb the career ladder, a worker must build ...",
      "o": [
       "a mindset of growth and learning",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "عقلية نمو وتعلّم."
     },
-    {
+    { "a": 0,
      "q": "The unit title «From Muscles to Mindset» suggests a shift from ...",
      "o": [
       "physical strength to mental skills",
@@ -724,7 +724,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The adjective from «repetition» is ...",
      "o": [
       "repetitive",
@@ -734,7 +734,7 @@ registerLesson({
      ],
      "e": "repetitive."
     },
-    {
+    { "a": 0,
      "q": "The verb from «collaboration» is ...",
      "o": [
       "collaborate",
@@ -744,7 +744,7 @@ registerLesson({
      ],
      "e": "collaborate."
     },
-    {
+    { "a": 0,
      "q": "The noun from «employ» for a person is ...",
      "o": [
       "employee",
@@ -754,7 +754,7 @@ registerLesson({
      ],
      "e": "employee: موظّف."
     },
-    {
+    { "a": 0,
      "q": "What does «From Muscles to Mindset» suggest about the unit’s focus?",
      "o": [
       "التحول من القوة البدنية إلى طريقة التفكير",
@@ -764,7 +764,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "Jobs in the past depended ... physical effort.",
      "o": [
       "on",
@@ -774,7 +774,7 @@ registerLesson({
      ],
      "e": "depend on."
     },
-    {
+    { "a": 0,
      "q": "Workers must be open ... continuous learning.",
      "o": [
       "to",
@@ -784,7 +784,7 @@ registerLesson({
      ],
      "e": "open to."
     },
-    {
+    { "a": 0,
      "q": "Companies focus ... creativity and judgment now.",
      "o": [
       "on",
@@ -794,7 +794,7 @@ registerLesson({
      ],
      "e": "focus on."
     },
-    {
+    { "a": 0,
      "q": "She participated ... a problem-solving workshop.",
      "o": [
       "in",
@@ -804,7 +804,7 @@ registerLesson({
      ],
      "e": "participate in."
     },
-    {
+    { "a": 0,
      "q": "He is ready ... think outside the box.",
      "o": [
       "to",
@@ -814,7 +814,7 @@ registerLesson({
      ],
      "e": "ready to + inf."
     },
-    {
+    { "a": 0,
      "q": "The training prepares students ... future roles.",
      "o": [
       "for",
@@ -884,7 +884,7 @@ registerLesson({
   {
    "name": "Debate: AI and jobs",
    "questions": [
-    {
+    { "a": 0,
      "q": "The debate question is «Will AI create more jobs than it displaces?» What does «displaces» mean here?",
      "o": [
       "replaces workers",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "يستبدل العاملين."
     },
-    {
+    { "a": 0,
      "q": "Which new jobs are being created by AI?",
      "o": [
       "data analysts and AI trainers",
@@ -904,7 +904,7 @@ registerLesson({
      ],
      "e": "وظائف جديدة في البيانات والذكاء الاصطناعي."
     },
-    {
+    { "a": 0,
      "q": "How can AI help a business grow and hire more workers?",
      "o": [
       "by speeding up routine work so the business can expand",
@@ -914,7 +914,7 @@ registerLesson({
      ],
      "e": "تسريع العمل المتكرّر يسمح بالتوسّع."
     },
-    {
+    { "a": 0,
      "q": "Why is it good that AI replaces dangerous or repetitive jobs?",
      "o": [
       "it protects people from harm and boredom",
@@ -924,7 +924,7 @@ registerLesson({
      ],
      "e": "لحماية الإنسان من الخطر والرتابة."
     },
-    {
+    { "a": 0,
      "q": "How can people prepare to work in AI-related fields?",
      "o": [
       "by learning digital skills and continuous study",
@@ -934,7 +934,7 @@ registerLesson({
      ],
      "e": "بتعلّم المهارات الرقمية والاستمرار في التعلّم."
     },
-    {
+    { "a": 0,
      "q": "Which argument supports the debate question «Will AI create more jobs than it displaces?»",
      "o": [
       "الذكاء الاصطناعي يخلق وظائف جديدة",
@@ -944,7 +944,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "Which side of the debate says machines replace workers?",
      "o": [
       "AI will displace jobs",
@@ -954,7 +954,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "In a debate, the best way to answer an opponent is to ...",
      "o": [
       "give evidence and respond to their point",
@@ -964,7 +964,7 @@ registerLesson({
      ],
      "e": "الردّ بالدليل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses a personal opinion politely in a debate?",
      "o": [
       "In my view, retraining matters more than the number of jobs.",
@@ -974,7 +974,7 @@ registerLesson({
      ],
      "e": "التعبير المهذّب عن الرأي."
     },
-    {
+    { "a": 0,
      "q": "Which skill helps most in a debate about AI?",
      "o": [
       "critical thinking",
@@ -989,7 +989,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what do machines do best in the workplace?",
      "o": [
       "repetitive tasks",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "المهام المتكرّرة."
     },
-    {
+    { "a": 0,
      "q": "What does «stay ahead of the curve» mean in the text?",
      "o": [
       "أن تكون أفضل استعدادًا من الآخرين",
@@ -1009,7 +1009,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "What does «mindset» mean in the unit title?",
      "o": [
       "طريقة تفكير",
@@ -1019,7 +1019,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 69–77."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 69: «The focus is no longer on physical strength, but on mental ...... and human insight.»",
      "o": [
       "flexibility",
@@ -1029,7 +1029,7 @@ registerLesson({
      ],
      "e": "From the book, page 69."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which pair are both soft skills?",
      "o": [
       "communication and critical thinking",
@@ -1039,7 +1039,7 @@ registerLesson({
      ],
      "e": "مهارتان ناعمتان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the opposite of «repetitive»?",
      "o": [
       "varied",
@@ -1049,7 +1049,7 @@ registerLesson({
      ],
      "e": "varied: متنوّع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «digital literacy» is closest in meaning to ...",
      "o": [
       "the ability to use digital tools well",
@@ -1059,7 +1059,7 @@ registerLesson({
      ],
      "e": "إجادة الأدوات الرقمية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who plays a role in preparing students for future jobs?",
      "o": [
       "governments and educational institutions",
@@ -1069,7 +1069,7 @@ registerLesson({
      ],
      "e": "الحكومات والمؤسسات التعليمية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence is correct?",
      "o": [
       "She got a technician to install the internet.",
@@ -1079,7 +1079,7 @@ registerLesson({
      ],
      "e": "get + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Discover Your Future!»: Lesson 1 belongs to the unit ...",
      "o": [
       "From Muscles to Mindset",

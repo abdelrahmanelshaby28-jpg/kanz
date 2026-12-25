@@ -78,7 +78,7 @@ registerLesson({
   {
    "name": "Listening: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "Where did the traveller intend to go?",
      "o": [
       "Paris",
@@ -88,7 +88,7 @@ registerLesson({
      ],
      "e": "باريس."
     },
-    {
+    { "a": 0,
      "q": "Why did the traveller go to the check-in desk?",
      "o": [
       "because he was worried",
@@ -98,7 +98,7 @@ registerLesson({
      ],
      "e": "لأنه كان قلقًا."
     },
-    {
+    { "a": 0,
      "q": "What had happened to the flight?",
      "o": [
       "it was changed to Berlin instead of Paris",
@@ -108,7 +108,7 @@ registerLesson({
      ],
      "e": "حُوّلت إلى برلين."
     },
-    {
+    { "a": 0,
      "q": "What did the attendant give the traveller?",
      "o": [
       "a new ticket to Paris",
@@ -118,7 +118,7 @@ registerLesson({
      ],
      "e": "تذكرة جديدة إلى باريس."
     },
-    {
+    { "a": 0,
      "q": "How did the traveller react?",
      "o": [
       "he thanked the attendant",
@@ -128,7 +128,7 @@ registerLesson({
      ],
      "e": "شكر الموظّف."
     },
-    {
+    { "a": 0,
      "q": "Where did the traveller discover the problem?",
      "o": [
       "at the check-in desk",
@@ -138,7 +138,7 @@ registerLesson({
      ],
      "e": "مكتب التسجيل."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 19: «It shows that a ...... action happened before another action or a specific point in the past.»",
      "o": [
       "completed",
@@ -148,7 +148,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "What is the traveller's problem type?",
      "o": [
       "a wrong destination on his booking",
@@ -158,7 +158,7 @@ registerLesson({
      ],
      "e": "وجهة خاطئة في الحجز."
     },
-    {
+    { "a": 0,
      "q": "What did the attendant do to solve it?",
      "o": [
       "he rebooked the traveller on a flight to Paris",
@@ -168,7 +168,7 @@ registerLesson({
      ],
      "e": "أعاد حجزه إلى باريس."
     },
-    {
+    { "a": 0,
      "q": "What does the story show about airport staff?",
      "o": [
       "they can fix many travel problems",
@@ -183,7 +183,7 @@ registerLesson({
   {
    "name": "Past perfect: form and use",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the form of the past perfect?",
      "o": [
       "subject + had + past participle",
@@ -193,7 +193,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "What does the past perfect show?",
      "o": [
       "a completed action before another past action",
@@ -203,7 +203,7 @@ registerLesson({
      ],
      "e": "حدث مكتمل قبل آخر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past perfect?",
      "o": [
       "The train had already left when I arrived.",
@@ -213,7 +213,7 @@ registerLesson({
      ],
      "e": "had left."
     },
-    {
+    { "a": 0,
      "q": "Which time conjunctions often go with the past perfect?",
      "o": [
       "before, after, by the time, already, just",
@@ -223,7 +223,7 @@ registerLesson({
      ],
      "e": "before/after/by the time/already/just."
     },
-    {
+    { "a": 0,
      "q": "«The traveller realized that there ... a problem with his flight.»",
      "o": [
       "had been",
@@ -233,7 +233,7 @@ registerLesson({
      ],
      "e": "had been."
     },
-    {
+    { "a": 0,
      "q": "«After the traveller ... his passport over, the attendant checked the system.»",
      "o": [
       "had handed",
@@ -243,7 +243,7 @@ registerLesson({
      ],
      "e": "had handed."
     },
-    {
+    { "a": 0,
      "q": "«He ... a new car before he sold the old one.»",
      "o": [
       "had bought",
@@ -253,7 +253,7 @@ registerLesson({
      ],
      "e": "had bought."
     },
-    {
+    { "a": 0,
      "q": "«The sun ... brightly by the time we left the house.»",
      "o": [
       "had shone",
@@ -263,7 +263,7 @@ registerLesson({
      ],
      "e": "had shone."
     },
-    {
+    { "a": 0,
      "q": "In «When I got to the station, the train had left», which action happened first?",
      "o": [
       "the train left",
@@ -273,7 +273,7 @@ registerLesson({
      ],
      "e": "مغادرة القطار أولًا."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 19: «We often use time ...... like before, after, by the time, already, and just with the past perfect.»",
      "o": [
       "conjunctions",
@@ -288,7 +288,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The traveller realized that there ... a problem with his flight.",
      "o": [
       "had been",
@@ -298,7 +298,7 @@ registerLesson({
      ],
      "e": "had been."
     },
-    {
+    { "a": 0,
      "q": "After the traveller ... his passport over, the attendant checked the system.",
      "o": [
       "had handed",
@@ -308,7 +308,7 @@ registerLesson({
      ],
      "e": "had handed."
     },
-    {
+    { "a": 0,
      "q": "They ... video games for three hours when their mom called them for dinner.",
      "o": [
       "had been playing",
@@ -318,7 +318,7 @@ registerLesson({
      ],
      "e": "had been playing (مدة)."
     },
-    {
+    { "a": 0,
      "q": "He ... a new car before he sold the old one.",
      "o": [
       "had bought",
@@ -328,7 +328,7 @@ registerLesson({
      ],
      "e": "had bought."
     },
-    {
+    { "a": 0,
      "q": "The sun ... brightly by the time we left the house this morning.",
      "o": [
       "had shone",
@@ -338,7 +338,7 @@ registerLesson({
      ],
      "e": "had shone."
     },
-    {
+    { "a": 0,
      "q": "I ... in Paris for five years before I moved to Rome.",
      "o": [
       "had been living",
@@ -348,7 +348,7 @@ registerLesson({
      ],
      "e": "had been living (مدة)."
     },
-    {
+    { "a": 0,
      "q": "By the time the police arrived, the thief ... .",
      "o": [
       "had escaped",
@@ -358,7 +358,7 @@ registerLesson({
      ],
      "e": "had escaped."
     },
-    {
+    { "a": 0,
      "q": "She ... for two hours when the flight was finally announced.",
      "o": [
       "had been waiting",
@@ -368,7 +368,7 @@ registerLesson({
      ],
      "e": "had been waiting."
     },
-    {
+    { "a": 0,
      "q": "He told me he ... the ticket the day before.",
      "o": [
       "had booked",
@@ -378,7 +378,7 @@ registerLesson({
      ],
      "e": "had booked."
     },
-    {
+    { "a": 0,
      "q": "We ... dinner before the guests arrived.",
      "o": [
       "had finished",
@@ -393,7 +393,7 @@ registerLesson({
   {
    "name": "Write the correct form (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "I was tired because I ... (study) for my exams all day.",
      "o": [
       "had been studying",
@@ -403,7 +403,7 @@ registerLesson({
      ],
      "e": "had been studying (مدة)."
     },
-    {
+    { "a": 0,
      "q": "By the time he arrived, we ... (eat) all the pizza.",
      "o": [
       "had eaten",
@@ -413,7 +413,7 @@ registerLesson({
      ],
      "e": "had eaten."
     },
-    {
+    { "a": 0,
      "q": "She was upset because she ... (wait) for him for an hour.",
      "o": [
       "had been waiting",
@@ -423,7 +423,7 @@ registerLesson({
      ],
      "e": "had been waiting."
     },
-    {
+    { "a": 0,
      "q": "They ... (live) in that house for ten years before they sold it.",
      "o": [
       "had been living",
@@ -433,7 +433,7 @@ registerLesson({
      ],
      "e": "had been living."
     },
-    {
+    { "a": 0,
      "q": "He was angry because someone ... (steal) his bicycle.",
      "o": [
       "had stolen",
@@ -443,7 +443,7 @@ registerLesson({
      ],
      "e": "had stolen."
     },
-    {
+    { "a": 0,
      "q": "How long ... (you/work) at the company when you got the promotion?",
      "o": [
       "had you been working",
@@ -453,7 +453,7 @@ registerLesson({
      ],
      "e": "had you been working."
     },
-    {
+    { "a": 0,
      "q": "When I got to the party, I realized I ... (forget) the invitation.",
      "o": [
       "had forgotten",
@@ -463,7 +463,7 @@ registerLesson({
      ],
      "e": "had forgotten."
     },
-    {
+    { "a": 0,
      "q": "Her phone was busy because she ... (talk) to someone for a long time.",
      "o": [
       "had been talking",
@@ -473,7 +473,7 @@ registerLesson({
      ],
      "e": "had been talking."
     },
-    {
+    { "a": 0,
      "q": "I was cold because I ... (not/put on) my coat.",
      "o": [
       "hadn't put on",
@@ -483,7 +483,7 @@ registerLesson({
      ],
      "e": "hadn't put on."
     },
-    {
+    { "a": 0,
      "q": "I was disappointed because I ... (look forward) to the party all week.",
      "o": [
       "had been looking forward",
@@ -498,7 +498,7 @@ registerLesson({
   {
    "name": "Complete the story (5)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«When I got there, I realized I ... the invitation.»",
      "o": [
       "had forgotten",
@@ -508,7 +508,7 @@ registerLesson({
      ],
      "e": "had forgotten."
     },
-    {
+    { "a": 0,
      "q": "أكمل حسب مثال الكتاب: When I got to the station, the train ...... .",
      "o": [
       "had already left",
@@ -518,7 +518,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "أكمل حسب قاعدة الكتاب: The traveler realized that there ...... a problem with his flight.",
      "o": [
       "had been",
@@ -528,7 +528,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "«I was disappointed because I ... to this party all week.»",
      "o": [
       "had been looking forward",
@@ -538,7 +538,7 @@ registerLesson({
      ],
      "e": "had been looking forward."
     },
-    {
+    { "a": 0,
      "q": "Which tense dominates the story's background events?",
      "o": [
       "past perfect and past perfect continuous",
@@ -548,7 +548,7 @@ registerLesson({
      ],
      "e": "الماضي التام والماضي التام المستمر."
     },
-    {
+    { "a": 0,
      "q": "Why did the traveler go to the check-in desk attendant?",
      "o": [
       "لأن هناك مشكلة في رحلته",
@@ -558,7 +558,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "What did the writer decide to do?",
      "o": [
       "go home",
@@ -568,7 +568,7 @@ registerLesson({
      ],
      "e": "العودة إلى البيت."
     },
-    {
+    { "a": 0,
      "q": "Which sentence explains why the phone was busy?",
      "o": [
       "She had been talking to someone for a long time.",
@@ -578,7 +578,7 @@ registerLesson({
      ],
      "e": "had been talking."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a cause with the past perfect?",
      "o": [
       "I was cold because I hadn't put on my coat.",
@@ -588,7 +588,7 @@ registerLesson({
      ],
      "e": "سبب في الماضي التام."
     },
-    {
+    { "a": 0,
      "q": "What is the best title for the story?",
      "o": [
       "A Party Disaster",
@@ -603,7 +603,7 @@ registerLesson({
   {
    "name": "Past perfect continuous",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the form of the past perfect continuous?",
      "o": [
       "subject + had been + verb-ing",
@@ -613,7 +613,7 @@ registerLesson({
      ],
      "e": "had been + V-ing."
     },
-    {
+    { "a": 0,
      "q": "What does the past perfect continuous emphasise?",
      "o": [
       "the duration of an action up to a point in the past",
@@ -623,7 +623,7 @@ registerLesson({
      ],
      "e": "مدة الفعل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses it correctly?",
      "o": [
       "She had been running for an hour before she stopped.",
@@ -633,7 +633,7 @@ registerLesson({
      ],
      "e": "had been running."
     },
-    {
+    { "a": 0,
      "q": "«They ... for an hour and the store had just closed.»",
      "o": [
       "had been queuing",
@@ -643,7 +643,7 @@ registerLesson({
      ],
      "e": "had been queuing."
     },
-    {
+    { "a": 0,
      "q": "Which sentence stresses duration?",
      "o": [
       "He had been cooking dinner for a few minutes when the alarm went off.",
@@ -653,7 +653,7 @@ registerLesson({
      ],
      "e": "التأكيد على المدة."
     },
-    {
+    { "a": 0,
      "q": "Which verb form never follows «had been»?",
      "o": [
       "past participle",
@@ -663,7 +663,7 @@ registerLesson({
      ],
      "e": "لا يأتي التصريف الثالث بعد had been."
     },
-    {
+    { "a": 0,
      "q": "«I ... for the bus for twenty minutes when it finally came.»",
      "o": [
       "had been waiting",
@@ -673,7 +673,7 @@ registerLesson({
      ],
      "e": "had been waiting."
     },
-    {
+    { "a": 0,
      "q": "Past Perfect form: Subject + ...... + past participle.",
      "o": [
       "had",
@@ -683,7 +683,7 @@ registerLesson({
      ],
      "e": "للتأكيد على استمرار المدة."
     },
-    {
+    { "a": 0,
      "q": "Which time expression suits the past perfect continuous?",
      "o": [
       "for two hours",
@@ -693,7 +693,7 @@ registerLesson({
      ],
      "e": "for two hours."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 19: «The ...... realized that there had been a problem with his flight.»",
      "o": [
       "traveler",
@@ -708,7 +708,7 @@ registerLesson({
   {
    "name": "Find and correct the mistake (6)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Correct: «We had been finished our homework before our friends came over.»",
      "o": [
       "We had finished our homework before our friends came over.",
@@ -718,7 +718,7 @@ registerLesson({
      ],
      "e": "had + p.p. لا had been + p.p."
     },
-    {
+    { "a": 0,
      "q": "Correct: «They were angry because they had been queuing for an hour and the store had just closed.»",
      "o": [
       "correct as it is",
@@ -728,7 +728,7 @@ registerLesson({
      ],
      "e": "الجملة صحيحة."
     },
-    {
+    { "a": 0,
      "q": "Correct: «She had been read the book, so she knew how the story ended.»",
      "o": [
       "She had read the book, so she knew how the story ended.",
@@ -738,7 +738,7 @@ registerLesson({
      ],
      "e": "had read."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He had been cooking dinner for a few minutes when the smoke alarm went off.»",
      "o": [
       "correct as it is",
@@ -748,7 +748,7 @@ registerLesson({
      ],
      "e": "الجملة صحيحة."
     },
-    {
+    { "a": 0,
      "q": "Correct: «I had been forgetting to lock the door before I left, so I had to go back.»",
      "o": [
       "I had forgotten to lock the door before I left, so I had to go back.",
@@ -758,7 +758,7 @@ registerLesson({
      ],
      "e": "had forgotten."
     },
-    {
+    { "a": 0,
      "q": "Correct: «By the time we arrived, the film had start.»",
      "o": [
       "By the time we arrived, the film had started.",
@@ -768,7 +768,7 @@ registerLesson({
      ],
      "e": "had started."
     },
-    {
+    { "a": 0,
      "q": "Correct: «She had been work there for years.»",
      "o": [
       "She had been working there for years.",
@@ -778,7 +778,7 @@ registerLesson({
      ],
      "e": "had been working."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He had already eat when I came.»",
      "o": [
       "He had already eaten when I came.",
@@ -788,7 +788,7 @@ registerLesson({
      ],
      "e": "had already eaten."
     },
-    {
+    { "a": 0,
      "q": "Correct: «They had been knowing each other for years.»",
      "o": [
       "They had known each other for years.",
@@ -798,7 +798,7 @@ registerLesson({
      ],
      "e": "know لا يُستخدم في المستمر."
     },
-    {
+    { "a": 0,
      "q": "Correct: «I had been wait for two hours.»",
      "o": [
       "I had been waiting for two hours.",
@@ -813,7 +813,7 @@ registerLesson({
   {
    "name": "Time conjunctions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which conjunction introduces the earlier action?",
      "o": [
       "after",
@@ -823,7 +823,7 @@ registerLesson({
      ],
      "e": "after يربط الحدث الأسبق."
     },
-    {
+    { "a": 0,
      "q": "أكمل بأداة الربط الصحيحة كما في الكتاب: ...... he had eaten, he went out.",
      "o": [
       "After",
@@ -833,7 +833,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "أكمل: He had eaten ...... he went out.",
      "o": [
       "before",
@@ -843,7 +843,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "What does «by the time» mean?",
      "o": [
       "before or when a certain moment arrived",
@@ -853,7 +853,7 @@ registerLesson({
      ],
      "e": "بحلول الوقت."
     },
-    {
+    { "a": 0,
      "q": "«By the time we got to the gate, boarding ... .»",
      "o": [
       "had finished",
@@ -863,7 +863,7 @@ registerLesson({
      ],
      "e": "had finished."
     },
-    {
+    { "a": 0,
      "q": "Where does «already» go in a past perfect sentence?",
      "o": [
       "between had and the past participle",
@@ -873,7 +873,7 @@ registerLesson({
      ],
      "e": "had already + p.p."
     },
-    {
+    { "a": 0,
      "q": "What does «just» add in «he had just left»?",
      "o": [
       "a very short time before",
@@ -883,7 +883,7 @@ registerLesson({
      ],
      "e": "قبل قليل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «when» correctly with the past perfect?",
      "o": [
       "When I arrived, she had already left.",
@@ -893,7 +893,7 @@ registerLesson({
      ],
      "e": "when + past perfect."
     },
-    {
+    { "a": 0,
      "q": "«As soon as he ... the news, he called his family.»",
      "o": [
       "had heard",
@@ -903,7 +903,7 @@ registerLesson({
      ],
      "e": "had heard."
     },
-    {
+    { "a": 0,
      "q": "Which pair shows correct sequencing?",
      "o": [
       "first: had checked in; second: boarded",
@@ -918,7 +918,7 @@ registerLesson({
   {
    "name": "Speaking: travel problems",
    "questions": [
-    {
+    { "a": 0,
      "q": "How would you start asking about a wrong destination politely?",
      "o": [
       "Excuse me, I think there is a mistake with my flight.",
@@ -928,7 +928,7 @@ registerLesson({
      ],
      "e": "طلب مهذّب."
     },
-    {
+    { "a": 0,
      "q": "What information should you give at the check-in desk?",
      "o": [
       "your booking reference and passport",
@@ -938,7 +938,7 @@ registerLesson({
      ],
      "e": "رقم الحجز والجواز."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows gratitude?",
      "o": [
       "Thank you for solving the problem so quickly.",
@@ -948,7 +948,7 @@ registerLesson({
      ],
      "e": "شكر."
     },
-    {
+    { "a": 0,
      "q": "What should you do if a flight is changed to the wrong city?",
      "o": [
       "speak to the airline desk and ask to be rebooked",
@@ -958,7 +958,7 @@ registerLesson({
      ],
      "e": "اطلب إعادة الحجز."
     },
-    {
+    { "a": 0,
      "q": "Which phrase explains a past event clearly?",
      "o": [
       "By the time I reached the desk, the flight had already changed.",
@@ -968,7 +968,7 @@ registerLesson({
      ],
      "e": "ترتيب زمني صحيح."
     },
-    {
+    { "a": 0,
      "q": "How can you check that you understood the new booking?",
      "o": [
       "repeat the details back to the attendant",
@@ -978,7 +978,7 @@ registerLesson({
      ],
      "e": "أعد التفاصيل للتأكيد."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a duration before a past event?",
      "o": [
       "I had been waiting for an hour before they called my name.",
@@ -988,7 +988,7 @@ registerLesson({
      ],
      "e": "had been waiting."
     },
-    {
+    { "a": 0,
      "q": "What is the best way to stay calm at the airport?",
      "o": [
       "check the screens, ask staff and keep your documents ready",
@@ -998,7 +998,7 @@ registerLesson({
      ],
      "e": "الهدوء والتنظيم."
     },
-    {
+    { "a": 0,
      "q": "Which question asks for a solution politely?",
      "o": [
       "Could you tell me what I should do next?",
@@ -1008,7 +1008,7 @@ registerLesson({
      ],
      "e": "سؤال مهذّب عن الحل."
     },
-    {
+    { "a": 0,
      "q": "What is the main lesson of this lesson's story?",
      "o": [
       "airport problems can be solved by asking the right person",
@@ -1023,7 +1023,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: where did the traveller want to go?",
      "o": [
       "Paris",
@@ -1033,7 +1033,7 @@ registerLesson({
      ],
      "e": "باريس."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did the attendant give him?",
      "o": [
       "a new ticket to Paris",
@@ -1043,7 +1043,7 @@ registerLesson({
      ],
      "e": "تذكرة جديدة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which form is the past perfect?",
      "o": [
       "had + past participle",
@@ -1053,7 +1053,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which form is the past perfect continuous?",
      "o": [
       "had been + V-ing",
@@ -1063,7 +1063,7 @@ registerLesson({
      ],
      "e": "had been + V-ing."
     },
-    {
+    { "a": 0,
      "q": "أكمل: They had played video games for three hours ...... their mom called them for dinner.",
      "o": [
       "when",
@@ -1073,7 +1073,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "أكمل: The sun ...... brightly by the time we left the house this morning.",
      "o": [
       "had shone",
@@ -1083,7 +1083,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "Which time conjunction does the book list with the past perfect?",
      "o": [
       "by the time",
@@ -1093,7 +1093,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence orders events correctly?",
      "o": [
       "He had booked the ticket before he packed.",
@@ -1103,7 +1103,7 @@ registerLesson({
      ],
      "e": "had booked."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which tense emphasises how long an action had continued?",
      "o": [
       "past perfect continuous",
@@ -1113,7 +1113,7 @@ registerLesson({
      ],
      "e": "الماضي التام المستمر."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Paris or Berlin? (Past Perfect & Past Perfect Continuous)»: Lesson 3 belongs to the unit ...",
      "o": [
       "At the Airport",

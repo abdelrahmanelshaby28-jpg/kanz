@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Weather expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "«scorching hot» means ...",
      "o": [
       "very hot",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "حار جدًا."
     },
-    {
+    { "a": 0,
      "q": "«boiling» means ...",
      "o": [
       "extremely hot",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "حار جدًا."
     },
-    {
+    { "a": 0,
      "q": "«baking» means ...",
      "o": [
       "very sunny and hot",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "مشمس وحار."
     },
-    {
+    { "a": 0,
      "q": "«freezing cold» means ...",
      "o": [
       "very cold",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "بارد جدًا."
     },
-    {
+    { "a": 0,
      "q": "«chilly» means ...",
      "o": [
       "a little cold",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "بارد قليلًا."
     },
-    {
+    { "a": 0,
      "q": "«pouring with rain» means ...",
      "o": [
       "raining heavily",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "مطر غزير."
     },
-    {
+    { "a": 0,
      "q": "«humid» means ...",
      "o": [
       "hot and wet",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "رطب."
     },
-    {
+    { "a": 0,
      "q": "«stormy» means ...",
      "o": [
       "with strong winds and rain",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "عاصف."
     },
-    {
+    { "a": 0,
      "q": "«foggy» means ...",
      "o": [
       "with thick mist in the air",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "ضبابي."
     },
-    {
+    { "a": 0,
      "q": "«overcast» means ...",
      "o": [
       "cloudy and grey",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Key vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "a meteorologist =",
      "o": [
       "someone who studies or predicts the weather",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "عالم أرصاد."
     },
-    {
+    { "a": 0,
      "q": "a forecast =",
      "o": [
       "the prediction of future weather conditions",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "توقعات."
     },
-    {
+    { "a": 0,
      "q": "a heat wave =",
      "o": [
       "a very long period of dangerously hot weather",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "موجة حارة."
     },
-    {
+    { "a": 0,
      "q": "extreme weather =",
      "o": [
       "weather that is unusually strong, dangerous or destructive",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "طقس متطرف."
     },
-    {
+    { "a": 0,
      "q": "pessimistic =",
      "o": [
       "expecting a bad or negative outcome",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "متشائم."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «pessimistic» is ...",
      "o": [
       "optimistic",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "optimistic."
     },
-    {
+    { "a": 0,
      "q": "«scorching» is closest in meaning to ...",
      "o": [
       "extremely hot",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "حارق."
     },
-    {
+    { "a": 0,
      "q": "Which word describes weather with thick mist?",
      "o": [
       "foggy",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "foggy."
     },
-    {
+    { "a": 0,
      "q": "Which word describes weather with strong winds and rain?",
      "o": [
       "stormy",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "stormy."
     },
-    {
+    { "a": 0,
      "q": "Which word describes a cloudy grey sky?",
      "o": [
       "overcast",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "The ...... predicted thunderstorms across the northern region.",
      "o": [
       "meteorologist",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "meteorologist."
     },
-    {
+    { "a": 0,
      "q": "It's absolutely ...... today — don't forget sunscreen and water!",
      "o": [
       "scorching",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "scorching."
     },
-    {
+    { "a": 0,
      "q": "The country experienced a deadly ...... that lasted for two weeks.",
      "o": [
       "heat wave",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "heat wave."
     },
-    {
+    { "a": 0,
      "q": "Floods, hurricanes and sandstorms are all examples of ...... .",
      "o": [
       "extreme weather",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "extreme weather."
     },
-    {
+    { "a": 0,
      "q": "According to the five-day ...... , temperatures will remain high.",
      "o": [
       "forecast",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "forecast."
     },
-    {
+    { "a": 0,
      "q": "Some scientists feel ...... about the future of our climate.",
      "o": [
       "pessimistic",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "pessimistic."
     },
-    {
+    { "a": 0,
      "q": "The air was so ...... that we could not see the road.",
      "o": [
       "foggy",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "foggy."
     },
-    {
+    { "a": 0,
      "q": "It was ...... cold, so we wore heavy coats.",
      "o": [
       "freezing",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "freezing."
     },
-    {
+    { "a": 0,
      "q": "The weather was ...... — hot and wet at the same time.",
      "o": [
       "humid",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "humid."
     },
-    {
+    { "a": 0,
      "q": "It has been ...... with rain all night.",
      "o": [
       "pouring",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "The interview: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does a meteorologist do?",
      "o": [
       "studies and predicts the weather",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "يدرس الطقس ويتوقعه."
     },
-    {
+    { "a": 0,
      "q": "Why is predicting the weather important?",
      "o": [
       "it helps people prepare for storms, heat waves and floods",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "للاستعداد."
     },
-    {
+    { "a": 0,
      "q": "What can a forecast warn people about?",
      "o": [
       "extreme weather such as storms and heat waves",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "الطقس المتطرف."
     },
-    {
+    { "a": 0,
      "q": "Why do scientists study climate change?",
      "o": [
       "to understand long-term changes and their effects",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "فهم التغيرات."
     },
-    {
+    { "a": 0,
      "q": "What might happen if we don't take action?",
      "o": [
       "more extreme weather and higher temperatures",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "طقس أكثر تطرفًا."
     },
-    {
+    { "a": 0,
      "q": "Why are some scientists pessimistic?",
      "o": [
       "they expect serious negative effects from climate change",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "يتوقعون آثارًا سلبية."
     },
-    {
+    { "a": 0,
      "q": "Which question would you ask a meteorologist in an interview?",
      "o": [
       "How far ahead can the weather be predicted?",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "سؤال مهني."
     },
-    {
+    { "a": 0,
      "q": "What does «prediction» mean?",
      "o": [
       "saying what is likely to happen in the future",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "التوقع."
     },
-    {
+    { "a": 0,
      "q": "Which is a heat wave?",
      "o": [
       "two weeks of dangerously hot weather",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "موجة حارة."
     },
-    {
+    { "a": 0,
      "q": "Why do meteorologists use computers?",
      "o": [
       "to analyse data and produce forecasts",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Word forms and families",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «predict» is ...",
      "o": [
       "prediction",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "prediction."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «optimism» is ...",
      "o": [
       "optimistic",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "optimistic."
     },
-    {
+    { "a": 0,
      "q": "The noun from «pessimistic» is ...",
      "o": [
       "pessimism",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "pessimism."
     },
-    {
+    { "a": 0,
      "q": "The person who studies weather is a ...",
      "o": [
       "meteorologist",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "meteorologist."
     },
-    {
+    { "a": 0,
      "q": "The science of the weather is ...",
      "o": [
       "meteorology",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "meteorology."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «humidity» is ...",
      "o": [
       "humid",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "humid."
     },
-    {
+    { "a": 0,
      "q": "The noun from «stormy» is ...",
      "o": [
       "storm",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "storm."
     },
-    {
+    { "a": 0,
      "q": "The noun from «foggy» is ...",
      "o": [
       "fog",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "fog."
     },
-    {
+    { "a": 0,
      "q": "Which weather word means «very hot» as in the book’s list?",
      "o": [
       "scorching hot",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "From the book, page 39."
     },
-    {
+    { "a": 0,
      "q": "«dangerous» — the noun is ...",
      "o": [
       "danger",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The meteorologist ...... thunderstorms across the northern region.» (past simple)",
      "o": [
       "predicted",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "predicted."
     },
-    {
+    { "a": 0,
      "q": "«According to the forecast, temperatures ...... high.»",
      "o": [
       "will remain",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "will remain."
     },
-    {
+    { "a": 0,
      "q": "«It ...... been pouring with rain all night.»",
      "o": [
       "has",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "has been pouring."
     },
-    {
+    { "a": 0,
      "q": "«If we don't take action, the weather ...... worse.»",
      "o": [
       "will get",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "si + présent → futur."
     },
-    {
+    { "a": 0,
      "q": "«Some scientists feel pessimistic ...... the future.»",
      "o": [
       "about",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "pessimistic about."
     },
-    {
+    { "a": 0,
      "q": "«Egypt ...... a very hot summer last year.» (past simple of «have»)",
      "o": [
       "had",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "had."
     },
-    {
+    { "a": 0,
      "q": "«The weather ...... changing in the last ten years.»",
      "o": [
       "has been",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "has been."
     },
-    {
+    { "a": 0,
      "q": "Which weather word means «raining heavily» as in the book’s list?",
      "o": [
       "pouring with rain",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "From the book, page 39."
     },
-    {
+    { "a": 0,
      "q": "«The heat wave ...... two weeks.»",
      "o": [
       "lasted",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "lasted."
     },
-    {
+    { "a": 0,
      "q": "«...... is the weather like in summer in Egypt?»",
      "o": [
       "What",
@@ -755,7 +755,7 @@ registerLesson({
   {
    "name": "Speaking and discussion",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence describes Egypt's summer weather?",
      "o": [
       "It's scorching hot and humid.",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "حار ورطب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives an opinion?",
      "o": [
       "We should do something to stop global warming.",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "رأي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence agrees with a speaker?",
      "o": [
       "I agree with you.",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "موافقة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence disagrees politely?",
      "o": [
       "I see your point, but I think differently.",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "اختلاف مؤدب."
     },
-    {
+    { "a": 0,
      "q": "Which question asks about a change over time?",
      "o": [
       "Has Egypt's weather changed much in the last ten years?",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "سؤال عن التغير."
     },
-    {
+    { "a": 0,
      "q": "What might happen if the government doesn't act on climate change?",
      "o": [
       "more heat waves and extreme weather",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "موجات حارة أكثر."
     },
-    {
+    { "a": 0,
      "q": "Which phrase asks for someone's view?",
      "o": [
       "Do you agree with Tamer's view?",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "طلب رأي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a weather expression correctly?",
      "o": [
       "It's boiling today; let's stay indoors.",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "الاستخدام الصحيح."
     },
-    {
+    { "a": 0,
      "q": "Which is the best way to start a discussion about weather?",
      "o": [
       "Have you noticed any unusual weather this year?",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "بداية نقاش."
     },
-    {
+    { "a": 0,
      "q": "Why is it useful to know weather expressions?",
      "o": [
       "to describe conditions clearly in conversation",
@@ -860,7 +860,7 @@ registerLesson({
   {
    "name": "Weather collocations and forecast language",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which collocation with «rain» is correct?",
      "o": [
       "heavy rain",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "heavy rain."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «wind» is correct?",
      "o": [
       "strong winds",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "strong winds."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «storm» is correct?",
      "o": [
       "a severe storm",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "a severe storm."
     },
-    {
+    { "a": 0,
      "q": "«Temperatures will ...... around 35 degrees.»",
      "o": [
       "reach",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "reach."
     },
-    {
+    { "a": 0,
      "q": "Which weather word means «cloudy and grey» as in the book’s list?",
      "o": [
       "overcast",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "From the book, page 39."
     },
-    {
+    { "a": 0,
      "q": "«The forecast ...... thunderstorms for the north.»",
      "o": [
       "predicts",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "predicts."
     },
-    {
+    { "a": 0,
      "q": "Which weather word means «hot and wet» as in the book’s list?",
      "o": [
       "humid",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "From the book, page 39."
     },
-    {
+    { "a": 0,
      "q": "Which phrase warns about heat?",
      "o": [
       "Take extra care in the sun.",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "تحذير من الحرارة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase describes a gradual change?",
      "o": [
       "It is getting hotter day by day.",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "تغير تدريجي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a forecast, not a fact about the past?",
      "o": [
       "It will be hot and humid tomorrow.",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the title of Lesson 2 — in «An Interview with a Meteorologist»?",
      "o": [
       "An Interview with a Meteorologist",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which word means «عالم أرصاد»?",
      "o": [
       "meteorologist",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "meteorologist."
     },
-    {
+    { "a": 0,
      "q": "Which word means «توقعات الطقس»?",
      "o": [
       "forecast",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "forecast."
     },
-    {
+    { "a": 0,
      "q": "Which word means «موجة حارة»?",
      "o": [
       "heat wave",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "heat wave."
     },
-    {
+    { "a": 0,
      "q": "Which expression means «مطر غزير»?",
      "o": [
       "pouring with rain",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "pouring with rain."
     },
-    {
+    { "a": 0,
      "q": "Which expression means «حار ورطب»?",
      "o": [
       "humid",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "humid."
     },
-    {
+    { "a": 0,
      "q": "What is the opposite of «pessimistic»?",
      "o": [
       "optimistic",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "optimistic."
     },
-    {
+    { "a": 0,
      "q": "What does a forecast predict?",
      "o": [
       "future weather conditions",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "الطقس المستقبلي."
     },
-    {
+    { "a": 0,
      "q": "Which is extreme weather?",
      "o": [
       "a hurricane",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "إعصار."
     },
-    {
+    { "a": 0,
      "q": "Lesson 2 belongs to the unit ... — in «An Interview with a Meteorologist»?",
      "o": [
       "Protect Nature, Protect Future",

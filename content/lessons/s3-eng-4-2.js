@@ -81,7 +81,7 @@ registerLesson({
   {
    "name": "Vocabulary: matching",
    "questions": [
-    {
+    { "a": 0,
      "q": "haunting =",
      "o": [
       "something that stays in your mind, often in a sad or memorable way",
@@ -91,7 +91,7 @@ registerLesson({
      ],
      "e": "يظل في الذاكرة."
     },
-    {
+    { "a": 0,
      "q": "struggle =",
      "o": [
       "to try very hard to do something difficult",
@@ -101,7 +101,7 @@ registerLesson({
      ],
      "e": "يكافح."
     },
-    {
+    { "a": 0,
      "q": "disrupt =",
      "o": [
       "to interrupt or break up something, causing disorder",
@@ -111,7 +111,7 @@ registerLesson({
      ],
      "e": "يعطّل."
     },
-    {
+    { "a": 0,
      "q": "hazardous =",
      "o": [
       "dangerous or risky",
@@ -121,7 +121,7 @@ registerLesson({
      ],
      "e": "خطير."
     },
-    {
+    { "a": 0,
      "q": "dedicated =",
      "o": [
       "giving a lot of time and effort because you care",
@@ -131,7 +131,7 @@ registerLesson({
      ],
      "e": "متفانٍ."
     },
-    {
+    { "a": 0,
      "q": "non-invasive =",
      "o": [
       "not entering the body",
@@ -141,7 +141,7 @@ registerLesson({
      ],
      "e": "غير تدخّلي."
     },
-    {
+    { "a": 0,
      "q": "entangled =",
      "o": [
       "twisted or scrambled together in a complicated way",
@@ -151,7 +151,7 @@ registerLesson({
      ],
      "e": "متشابك."
     },
-    {
+    { "a": 0,
      "q": "magnificent =",
      "o": [
       "very impressive, beautiful or splendid",
@@ -161,7 +161,7 @@ registerLesson({
      ],
      "e": "مهيب."
     },
-    {
+    { "a": 0,
      "q": "Which word means «متفانٍ»?",
      "o": [
       "dedicated",
@@ -171,7 +171,7 @@ registerLesson({
      ],
      "e": "dedicated."
     },
-    {
+    { "a": 0,
      "q": "Which word means «خطير»?",
      "o": [
       "hazardous",
@@ -186,7 +186,7 @@ registerLesson({
   {
    "name": "Human-made dangers",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which danger comes from plastic?",
      "o": [
       "animals swallow it or get trapped",
@@ -196,7 +196,7 @@ registerLesson({
      ],
      "e": "البلع أو الاحتباس."
     },
-    {
+    { "a": 0,
      "q": "What harm do oil spills cause?",
      "o": [
       "oil covers animals and poisons the water",
@@ -206,7 +206,7 @@ registerLesson({
      ],
      "e": "تلوث وسموم."
     },
-    {
+    { "a": 0,
      "q": "Which word from the list means «twisted or scrambled together in a complicated way»؟",
      "o": [
       "entangled",
@@ -216,7 +216,7 @@ registerLesson({
      ],
      "e": "From the book, page 58."
     },
-    {
+    { "a": 0,
      "q": "How does noise pollution affect whales?",
      "o": [
       "it disrupts their communication",
@@ -226,7 +226,7 @@ registerLesson({
      ],
      "e": "تعطيل التواصل."
     },
-    {
+    { "a": 0,
      "q": "What happens when whales are entangled?",
      "o": [
       "they are trapped in nets and cannot escape",
@@ -236,7 +236,7 @@ registerLesson({
      ],
      "e": "تعلق في الشباك."
     },
-    {
+    { "a": 0,
      "q": "Which danger is described as «deadly fishing nets»?",
      "o": [
       "nets that trap whales accidentally",
@@ -246,7 +246,7 @@ registerLesson({
      ],
      "e": "شباك الصيد."
     },
-    {
+    { "a": 0,
      "q": "Which of these is NOT a human-made danger?",
      "o": [
       "volcanic eruptions",
@@ -256,7 +256,7 @@ registerLesson({
      ],
      "e": "البراكين طبيعية."
     },
-    {
+    { "a": 0,
      "q": "Why is noise from ships a serious problem?",
      "o": [
       "whales depend on sound to communicate",
@@ -266,7 +266,7 @@ registerLesson({
      ],
      "e": "الحيتان تعتمد على الصوت."
     },
-    {
+    { "a": 0,
      "q": "What can reduce ship strikes?",
      "o": [
       "changing shipping routes and slowing ships",
@@ -276,7 +276,7 @@ registerLesson({
      ],
      "e": "تعديل المسارات."
     },
-    {
+    { "a": 0,
      "q": "How can public awareness campaigns help?",
      "o": [
       "they teach people to reduce plastic and protect whales",
@@ -291,7 +291,7 @@ registerLesson({
   {
    "name": "Listening comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the podcast clip about?",
      "o": [
       "saving the whales",
@@ -301,7 +301,7 @@ registerLesson({
      ],
      "e": "إنقاذ الحيتان."
     },
-    {
+    { "a": 0,
      "q": "How do scientists study whales without disturbing them?",
      "o": [
       "by using non-invasive drones",
@@ -311,7 +311,7 @@ registerLesson({
      ],
      "e": "طائرات مسيّرة غير تدخّلية."
     },
-    {
+    { "a": 0,
      "q": "Are all whale species safe today?",
      "o": [
       "no, many face serious threats",
@@ -321,7 +321,7 @@ registerLesson({
      ],
      "e": "لا، مهددة."
     },
-    {
+    { "a": 0,
      "q": "Do whales affect the ocean ecosystem?",
      "o": [
       "yes, they play a vital role",
@@ -331,7 +331,7 @@ registerLesson({
      ],
      "e": "دور حيوي."
     },
-    {
+    { "a": 0,
      "q": "Why are drones better than older methods?",
      "o": [
       "they do not disturb or harm the animals",
@@ -341,7 +341,7 @@ registerLesson({
      ],
      "e": "غير مؤذية."
     },
-    {
+    { "a": 0,
      "q": "What does «dedicated scientists» suggest about them?",
      "o": [
       "they work hard because they care",
@@ -351,7 +351,7 @@ registerLesson({
      ],
      "e": "تفانٍ."
     },
-    {
+    { "a": 0,
      "q": "What kind of songs do whales sing?",
      "o": [
       "haunting songs",
@@ -361,7 +361,7 @@ registerLesson({
      ],
      "e": "أغانٍ مؤثرة."
     },
-    {
+    { "a": 0,
      "q": "What does «their survival ensures healthier oceans» mean?",
      "o": [
       "protecting whales helps the whole ocean",
@@ -371,7 +371,7 @@ registerLesson({
      ],
      "e": "حماية الحيتان تحمي المحيط."
     },
-    {
+    { "a": 0,
      "q": "Which action would most directly protect whales from nets?",
      "o": [
       "using safer fishing equipment",
@@ -381,7 +381,7 @@ registerLesson({
      ],
      "e": "معدات صيد أأمن."
     },
-    {
+    { "a": 0,
      "q": "Why does the lesson focus on human-made dangers?",
      "o": [
       "because people can act to reduce them",
@@ -396,7 +396,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "Whales are some of the ocean's most ...... creatures, known for their songs and size.",
      "o": [
       "magnificent",
@@ -406,7 +406,7 @@ registerLesson({
      ],
      "e": "magnificent."
     },
-    {
+    { "a": 0,
      "q": "Noisy ship traffic ...... their communication.",
      "o": [
       "disrupts",
@@ -416,7 +416,7 @@ registerLesson({
      ],
      "e": "disrupts."
     },
-    {
+    { "a": 0,
      "q": "Deadly fishing nets trap them ...... .",
      "o": [
       "accidentally",
@@ -426,7 +426,7 @@ registerLesson({
      ],
      "e": "accidentally."
     },
-    {
+    { "a": 0,
      "q": "Dedicated scientists are working ...... to protect whales.",
      "o": [
       "tirelessly",
@@ -436,7 +436,7 @@ registerLesson({
      ],
      "e": "tirelessly."
     },
-    {
+    { "a": 0,
      "q": "Whales play a ...... role in our ecosystem.",
      "o": [
       "vital",
@@ -446,7 +446,7 @@ registerLesson({
      ],
      "e": "vital."
     },
-    {
+    { "a": 0,
      "q": "The whale was ...... in a fishing net and could not move.",
      "o": [
       "entangled",
@@ -456,7 +456,7 @@ registerLesson({
      ],
      "e": "entangled."
     },
-    {
+    { "a": 0,
      "q": "The whale's song was ...... ; it stayed in my mind for days.",
      "o": [
       "haunting",
@@ -466,7 +466,7 @@ registerLesson({
      ],
      "e": "haunting."
     },
-    {
+    { "a": 0,
      "q": "Drones allow ...... observation of whales.",
      "o": [
       "non-invasive",
@@ -476,7 +476,7 @@ registerLesson({
      ],
      "e": "non-invasive."
     },
-    {
+    { "a": 0,
      "q": "Whales ...... to survive in polluted waters.",
      "o": [
       "struggle",
@@ -486,7 +486,7 @@ registerLesson({
      ],
      "e": "struggle."
     },
-    {
+    { "a": 0,
      "q": "Oil spills are ...... for marine life.",
      "o": [
       "hazardous",
@@ -501,7 +501,7 @@ registerLesson({
   {
    "name": "Word forms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «dedicated» is ...",
      "o": [
       "dedication",
@@ -511,7 +511,7 @@ registerLesson({
      ],
      "e": "dedication."
     },
-    {
+    { "a": 0,
      "q": "The noun from «disrupt» is ...",
      "o": [
       "disruption",
@@ -521,7 +521,7 @@ registerLesson({
      ],
      "e": "disruption."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «hazard» is ...",
      "o": [
       "hazardous",
@@ -531,7 +531,7 @@ registerLesson({
      ],
      "e": "hazardous."
     },
-    {
+    { "a": 0,
      "q": "The noun from «struggle» is ...",
      "o": [
       "struggle",
@@ -541,7 +541,7 @@ registerLesson({
      ],
      "e": "struggle."
     },
-    {
+    { "a": 0,
      "q": "The verb from «entangled» is ...",
      "o": [
       "entangle",
@@ -551,7 +551,7 @@ registerLesson({
      ],
      "e": "entangle."
     },
-    {
+    { "a": 0,
      "q": "The noun from «magnificent» is ...",
      "o": [
       "magnificence",
@@ -561,7 +561,7 @@ registerLesson({
      ],
      "e": "magnificence."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «invasive» is ...",
      "o": [
       "non-invasive",
@@ -571,7 +571,7 @@ registerLesson({
      ],
      "e": "non-invasive."
     },
-    {
+    { "a": 0,
      "q": "«pollution» comes from the verb ...",
      "o": [
       "pollute",
@@ -581,7 +581,7 @@ registerLesson({
      ],
      "e": "pollute."
     },
-    {
+    { "a": 0,
      "q": "The noun from «survive» is ...",
      "o": [
       "survival",
@@ -591,7 +591,7 @@ registerLesson({
      ],
      "e": "survival."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «ecosystem» is ...",
      "o": [
       "ecosystemic",
@@ -606,7 +606,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Whales ...... some of the ocean's most magnificent creatures.»",
      "o": [
       "are",
@@ -616,7 +616,7 @@ registerLesson({
      ],
      "e": "are."
     },
-    {
+    { "a": 0,
      "q": "«Noisy ship traffic ...... their communication.»",
      "o": [
       "disrupts",
@@ -626,7 +626,7 @@ registerLesson({
      ],
      "e": "disrupts."
     },
-    {
+    { "a": 0,
      "q": "«Scientists are working tirelessly ...... whales.»",
      "o": [
       "to protect",
@@ -636,7 +636,7 @@ registerLesson({
      ],
      "e": "to + inf."
     },
-    {
+    { "a": 0,
      "q": "«Whales ...... a vital role in our ecosystem.»",
      "o": [
       "play",
@@ -646,7 +646,7 @@ registerLesson({
      ],
      "e": "play."
     },
-    {
+    { "a": 0,
      "q": "«If we don't reduce plastic, more whales ...... .",
      "o": [
       "will die",
@@ -656,7 +656,7 @@ registerLesson({
      ],
      "e": "will die."
     },
-    {
+    { "a": 0,
      "q": "«Drones ...... scientists to study whales safely.»",
      "o": [
       "allow",
@@ -666,7 +666,7 @@ registerLesson({
      ],
      "e": "allow."
     },
-    {
+    { "a": 0,
      "q": "«The whale was ...... in a net.» (passive)",
      "o": [
       "trapped",
@@ -676,7 +676,7 @@ registerLesson({
      ],
      "e": "trapped."
     },
-    {
+    { "a": 0,
      "q": "Which word from the list means «dangerous or risky»؟",
      "o": [
       "hazardous",
@@ -686,7 +686,7 @@ registerLesson({
      ],
      "e": "From the book, page 58."
     },
-    {
+    { "a": 0,
      "q": "«Whales' survival ...... healthier oceans for all.»",
      "o": [
       "ensures",
@@ -696,7 +696,7 @@ registerLesson({
      ],
      "e": "ensures."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct — in «The Ocean's Gentle Giants (Whales)»?",
      "o": [
       "Scientists use drones to study whales.",
@@ -766,7 +766,7 @@ registerLesson({
   {
    "name": "Speaking: protecting whales",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is the most serious danger to whales in your opinion?",
      "o": [
       "fishing nets that entangle them",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "شباك الصيد."
     },
-    {
+    { "a": 0,
      "q": "Which action can governments take?",
      "o": [
       "create marine protected areas",
@@ -786,7 +786,7 @@ registerLesson({
      ],
      "e": "محميات بحرية."
     },
-    {
+    { "a": 0,
      "q": "Which action can individuals take?",
      "o": [
       "use less plastic and join clean-up campaigns",
@@ -796,7 +796,7 @@ registerLesson({
      ],
      "e": "تقليل البلاستيك."
     },
-    {
+    { "a": 0,
      "q": "How can technology help whales?",
      "o": [
       "drones can track and protect them",
@@ -806,7 +806,7 @@ registerLesson({
      ],
      "e": "الطائرات المسيّرة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase gives a reason?",
      "o": [
       "because whales are essential to the ecosystem",
@@ -816,7 +816,7 @@ registerLesson({
      ],
      "e": "سبب."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces a suggestion?",
      "o": [
       "A possible solution could be to reduce ship speed.",
@@ -826,7 +826,7 @@ registerLesson({
      ],
      "e": "اقتراح."
     },
-    {
+    { "a": 0,
      "q": "Why are awareness campaigns useful?",
      "o": [
       "they change people's behaviour",
@@ -836,7 +836,7 @@ registerLesson({
      ],
      "e": "تغيير السلوك."
     },
-    {
+    { "a": 0,
      "q": "Which behaviour is harmful to whales?",
      "o": [
       "throwing plastic into the sea",
@@ -846,7 +846,7 @@ registerLesson({
      ],
      "e": "إلقاء البلاستيك."
     },
-    {
+    { "a": 0,
      "q": "Which sentence states an opinion?",
      "o": [
       "I think noise pollution is the worst danger.",
@@ -856,7 +856,7 @@ registerLesson({
      ],
      "e": "رأي."
     },
-    {
+    { "a": 0,
      "q": "Why should we protect whales?",
      "o": [
       "they keep the ocean healthy and are part of biodiversity",
@@ -871,7 +871,7 @@ registerLesson({
   {
    "name": "Cause, effect and solutions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is the cause in «noise disrupts communication»?",
      "o": [
       "noise from ships",
@@ -881,7 +881,7 @@ registerLesson({
      ],
      "e": "السبب: الضجيج."
     },
-    {
+    { "a": 0,
      "q": "Which is the effect of entanglement?",
      "o": [
       "whales cannot swim or feed properly",
@@ -891,7 +891,7 @@ registerLesson({
      ],
      "e": "النتيجة."
     },
-    {
+    { "a": 0,
      "q": "Which is a solution to plastic pollution?",
      "o": [
       "using reusable bags and recycling",
@@ -901,7 +901,7 @@ registerLesson({
      ],
      "e": "حل."
     },
-    {
+    { "a": 0,
      "q": "Which is a solution to ship strikes?",
      "o": [
       "slower ship speeds in whale areas",
@@ -911,7 +911,7 @@ registerLesson({
      ],
      "e": "حل."
     },
-    {
+    { "a": 0,
      "q": "Which is a solution to oil spills?",
      "o": [
       "stricter safety rules for tankers",
@@ -921,7 +921,7 @@ registerLesson({
      ],
      "e": "حل."
     },
-    {
+    { "a": 0,
      "q": "Why do whales matter economically to coastal countries?",
      "o": [
       "whale watching supports tourism",
@@ -931,7 +931,7 @@ registerLesson({
      ],
      "e": "سياحة مشاهدة الحيتان."
     },
-    {
+    { "a": 0,
      "q": "What is «bycatch»?",
      "o": [
       "animals caught accidentally in fishing nets",
@@ -941,7 +941,7 @@ registerLesson({
      ],
      "e": "صيد عرضي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a result?",
      "o": [
       "Ship noise is loud, so whales cannot hear each other.",
@@ -951,7 +951,7 @@ registerLesson({
      ],
      "e": "نتيجة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a condition?",
      "o": [
       "If we reduce plastic, fewer whales will be harmed.",
@@ -961,7 +961,7 @@ registerLesson({
      ],
      "e": "شرط."
     },
-    {
+    { "a": 0,
      "q": "Which is the best summary of the lesson's message?",
      "o": [
       "Human activity threatens whales, but people can act to protect them.",
@@ -976,7 +976,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In «The Ocean's Gentle Giants (Whales)»: what is the title of Lesson 2?",
      "o": [
       "The Ocean's Gentle Giants",
@@ -986,7 +986,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which animal is the lesson about?",
      "o": [
       "whales",
@@ -996,7 +996,7 @@ registerLesson({
      ],
      "e": "الحيتان."
     },
-    {
+    { "a": 0,
      "q": "Which word means «مهيب»?",
      "o": [
       "magnificent",
@@ -1006,7 +1006,7 @@ registerLesson({
      ],
      "e": "magnificent."
     },
-    {
+    { "a": 0,
      "q": "Which word means «متشابك/عالق»?",
      "o": [
       "entangled",
@@ -1016,7 +1016,7 @@ registerLesson({
      ],
      "e": "entangled."
     },
-    {
+    { "a": 0,
      "q": "Which word means «يعطّل»?",
      "o": [
       "disrupt",
@@ -1026,7 +1026,7 @@ registerLesson({
      ],
      "e": "disrupt."
     },
-    {
+    { "a": 0,
      "q": "What do drones help scientists do?",
      "o": [
       "study whales without disturbing them",
@@ -1036,7 +1036,7 @@ registerLesson({
      ],
      "e": "دراسة دون إزعاج."
     },
-    {
+    { "a": 0,
      "q": "Which danger traps whales accidentally?",
      "o": [
       "fishing nets",
@@ -1046,7 +1046,7 @@ registerLesson({
      ],
      "e": "شباك الصيد."
     },
-    {
+    { "a": 0,
      "q": "What role do whales play in the ecosystem?",
      "o": [
       "a vital role",
@@ -1056,7 +1056,7 @@ registerLesson({
      ],
      "e": "دور حيوي."
     },
-    {
+    { "a": 0,
      "q": "Which is a human-made danger?",
      "o": [
       "oil spills",
@@ -1066,7 +1066,7 @@ registerLesson({
      ],
      "e": "oil spills."
     },
-    {
+    { "a": 0,
      "q": "In «The Ocean's Gentle Giants (Whales)»: lesson 2 belongs to the unit ...",
      "o": [
       "Marine Life",

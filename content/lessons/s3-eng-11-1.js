@@ -78,7 +78,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Literature comes in many forms, each offering a different window into ...",
      "o": [
       "human experience",
@@ -88,7 +88,7 @@ registerLesson({
      ],
      "e": "التجربة الإنسانية."
     },
-    {
+    { "a": 0,
      "q": "Novels are ... works of fiction.",
      "o": [
       "long and detailed",
@@ -98,7 +98,7 @@ registerLesson({
      ],
      "e": "طويلة ومفصّلة."
     },
-    {
+    { "a": 0,
      "q": "Poetry uses rhythm, imagery and ... words.",
      "o": [
       "carefully chosen",
@@ -108,7 +108,7 @@ registerLesson({
      ],
      "e": "كلمات مختارة بعناية."
     },
-    {
+    { "a": 0,
      "q": "Drama is written to be ...",
      "o": [
       "performed",
@@ -118,7 +118,7 @@ registerLesson({
      ],
      "e": "تُؤدَّى."
     },
-    {
+    { "a": 0,
      "q": "Folktales are passed from one ... to another.",
      "o": [
       "generation",
@@ -128,7 +128,7 @@ registerLesson({
      ],
      "e": "جيل."
     },
-    {
+    { "a": 0,
      "q": "Essays are works of ...",
      "o": [
       "non-fiction",
@@ -138,7 +138,7 @@ registerLesson({
      ],
      "e": "غير قصصية."
     },
-    {
+    { "a": 0,
      "q": "A good essay helps readers see a subject in a ... light.",
      "o": [
       "new",
@@ -148,7 +148,7 @@ registerLesson({
      ],
      "e": "جديد."
     },
-    {
+    { "a": 0,
      "q": "Which type of literature is written to be performed?",
      "o": [
       "drama",
@@ -158,7 +158,7 @@ registerLesson({
      ],
      "e": "المسرحية."
     },
-    {
+    { "a": 0,
      "q": "Which type carries lessons or morals?",
      "o": [
       "folktales",
@@ -168,7 +168,7 @@ registerLesson({
      ],
      "e": "الحكايات الشعبية."
     },
-    {
+    { "a": 0,
      "q": "All kinds of literature share one purpose: to connect people through ...",
      "o": [
       "words",
@@ -183,7 +183,7 @@ registerLesson({
   {
    "name": "Reading: types and features",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why is drama written?",
      "o": [
       "to be performed on stage",
@@ -193,7 +193,7 @@ registerLesson({
      ],
      "e": "لتُؤدَّى على المسرح."
     },
-    {
+    { "a": 0,
      "q": "Novels usually focus on ...",
      "o": [
       "detailed stories and characters",
@@ -203,7 +203,7 @@ registerLesson({
      ],
      "e": "قصص وشخصيات."
     },
-    {
+    { "a": 0,
      "q": "Poetry expresses emotions mainly through ...",
      "o": [
       "rhythm and imagery",
@@ -213,7 +213,7 @@ registerLesson({
      ],
      "e": "الإيقاع والصور."
     },
-    {
+    { "a": 0,
      "q": "Folktales are important because they ...",
      "o": [
       "teach morals and preserve culture",
@@ -223,7 +223,7 @@ registerLesson({
      ],
      "e": "تعليم القيم وحفظ الثقافة."
     },
-    {
+    { "a": 0,
      "q": "Essays are usually written to ...",
      "o": [
       "argue an idea or explain something",
@@ -233,7 +233,7 @@ registerLesson({
      ],
      "e": "شرح فكرة أو الدفاع عنها."
     },
-    {
+    { "a": 0,
      "q": "A novel can bring the reader into ...",
      "o": [
       "a historical past, a modern city or an imagined future",
@@ -243,7 +243,7 @@ registerLesson({
      ],
      "e": "عوالم مختلفة."
     },
-    {
+    { "a": 0,
      "q": "What can a short poem express?",
      "o": [
       "a deep feeling that might take pages of prose",
@@ -253,7 +253,7 @@ registerLesson({
      ],
      "e": "شعور عميق."
     },
-    {
+    { "a": 0,
      "q": "Drama can make audiences ...",
      "o": [
       "laugh, cry or think deeply",
@@ -263,7 +263,7 @@ registerLesson({
      ],
      "e": "تأثير عاطفي."
     },
-    {
+    { "a": 0,
      "q": "Folktales show how people understood the world ...",
      "o": [
       "before modern science and technology",
@@ -273,7 +273,7 @@ registerLesson({
      ],
      "e": "قبل العلم الحديث."
     },
-    {
+    { "a": 0,
      "q": "In «The Many Kinds of Literature»: what is the main idea of the passage?",
      "o": [
       "Literature has many forms, each with its own way of expressing ideas and emotions.",
@@ -288,7 +288,7 @@ registerLesson({
   {
    "name": "Collocations (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which verb collocates with «ideas»?",
      "o": [
       "express ideas",
@@ -298,7 +298,7 @@ registerLesson({
      ],
      "e": "express ideas."
     },
-    {
+    { "a": 0,
      "q": "Which verb collocates with «emotions»?",
      "o": [
       "capture emotions",
@@ -308,7 +308,7 @@ registerLesson({
      ],
      "e": "capture emotions."
     },
-    {
+    { "a": 0,
      "q": "Which adjective collocates with «feeling»?",
      "o": [
       "deep feeling",
@@ -318,7 +318,7 @@ registerLesson({
      ],
      "e": "deep feeling."
     },
-    {
+    { "a": 0,
      "q": "Which adverb collocates with «think»?",
      "o": [
       "think deeply",
@@ -328,7 +328,7 @@ registerLesson({
      ],
      "e": "think deeply."
     },
-    {
+    { "a": 0,
      "q": "Which verb in the text goes with «a different window into human experience»?",
      "o": [
       "offering",
@@ -338,7 +338,7 @@ registerLesson({
      ],
      "e": "From the book, page 69."
     },
-    {
+    { "a": 0,
      "q": "Which verb goes with «imagery»?",
      "o": [
       "create",
@@ -348,7 +348,7 @@ registerLesson({
      ],
      "e": "create imagery."
     },
-    {
+    { "a": 0,
      "q": "Which verb in the text goes with «lessons or morals»?",
      "o": [
       "carry",
@@ -358,7 +358,7 @@ registerLesson({
      ],
      "e": "From the book, page 69."
     },
-    {
+    { "a": 0,
      "q": "Which verb goes with «a novel»?",
      "o": [
       "write",
@@ -368,7 +368,7 @@ registerLesson({
      ],
      "e": "write a novel."
     },
-    {
+    { "a": 0,
      "q": "Which verb in the text goes with «stories to life on stage»?",
      "o": [
       "bring",
@@ -378,7 +378,7 @@ registerLesson({
      ],
      "e": "From the book, page 69."
     },
-    {
+    { "a": 0,
      "q": "Which collocation is correct — in «The Many Kinds of Literature»?",
      "o": [
       "preserve culture",
@@ -393,7 +393,7 @@ registerLesson({
   {
    "name": "Vocabulary meanings (3b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which meaning matches «imagery»?",
      "o": [
       "language that creates pictures in the reader's mind",
@@ -403,7 +403,7 @@ registerLesson({
      ],
      "e": "لغة مصوّرة."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «dialog»?",
      "o": [
       "a conversation between characters in a play",
@@ -413,7 +413,7 @@ registerLesson({
      ],
      "e": "حوار."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «morals»?",
      "o": [
       "lessons about right and wrong",
@@ -423,7 +423,7 @@ registerLesson({
      ],
      "e": "عِبَر."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «non-fiction»?",
      "o": [
       "writing based on facts, not imagination",
@@ -433,7 +433,7 @@ registerLesson({
      ],
      "e": "واقعي."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «root»?",
      "o": [
       "the beginning or origin of something",
@@ -443,7 +443,7 @@ registerLesson({
      ],
      "e": "الجذر/الأصل."
     },
-    {
+    { "a": 0,
      "q": "Which word means «writing in ordinary language, not verse»?",
      "o": [
       "prose",
@@ -453,7 +453,7 @@ registerLesson({
      ],
      "e": "prose."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a long work of fiction»?",
      "o": [
       "novel",
@@ -463,7 +463,7 @@ registerLesson({
      ],
      "e": "novel."
     },
-    {
+    { "a": 0,
      "q": "Which word means «difficulties a character faces»?",
      "o": [
       "struggles",
@@ -473,7 +473,7 @@ registerLesson({
      ],
      "e": "struggles."
     },
-    {
+    { "a": 0,
      "q": "Which word means «good judgement gained through experience»?",
      "o": [
       "wisdom",
@@ -483,7 +483,7 @@ registerLesson({
      ],
      "e": "wisdom."
     },
-    {
+    { "a": 0,
      "q": "Which word means «stories passed down through generations»?",
      "o": [
       "folktales",
@@ -498,7 +498,7 @@ registerLesson({
   {
    "name": "Fill in the blanks (3c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The hero in this novel ... to overcome the challenges.",
      "o": [
       "struggles",
@@ -508,7 +508,7 @@ registerLesson({
      ],
      "e": "struggles."
     },
-    {
+    { "a": 0,
      "q": "Poetry, drama and legends are forms of ... that reflect human culture.",
      "o": [
       "literature",
@@ -518,7 +518,7 @@ registerLesson({
      ],
      "e": "literature."
     },
-    {
+    { "a": 0,
      "q": "Unlike poetry, ... is written in ordinary language and follows natural speech patterns.",
      "o": [
       "prose",
@@ -528,7 +528,7 @@ registerLesson({
      ],
      "e": "prose."
     },
-    {
+    { "a": 0,
      "q": "Through the old man's stories, the young hero gained the ... needed to complete his quest.",
      "o": [
       "wisdom",
@@ -538,7 +538,7 @@ registerLesson({
      ],
      "e": "wisdom."
     },
-    {
+    { "a": 0,
      "q": "Although it's a work of ... , the characters feel incredibly real.",
      "o": [
       "fiction",
@@ -548,7 +548,7 @@ registerLesson({
      ],
      "e": "fiction."
     },
-    {
+    { "a": 0,
      "q": "The ... of the story lies in an ancient Egyptian myth.",
      "o": [
       "root",
@@ -558,7 +558,7 @@ registerLesson({
      ],
      "e": "root."
     },
-    {
+    { "a": 0,
      "q": "The play's ... is full of short, sharp exchanges.",
      "o": [
       "dialog",
@@ -568,7 +568,7 @@ registerLesson({
      ],
      "e": "dialog."
     },
-    {
+    { "a": 0,
      "q": "The poem's ... creates a picture of a golden field.",
      "o": [
       "imagery",
@@ -578,7 +578,7 @@ registerLesson({
      ],
      "e": "imagery."
     },
-    {
+    { "a": 0,
      "q": "Every folktale ends with a ... about honesty or kindness.",
      "o": [
       "moral",
@@ -588,7 +588,7 @@ registerLesson({
      ],
      "e": "moral."
     },
-    {
+    { "a": 0,
      "q": "A biography is a work of ... because it is based on facts.",
      "o": [
       "non-fiction",
@@ -603,7 +603,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (3d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the main feature of a novel?",
      "o": [
       "a long, detailed story with characters",
@@ -613,7 +613,7 @@ registerLesson({
      ],
      "e": "رواية."
     },
-    {
+    { "a": 0,
      "q": "Which type of literature is performed by actors?",
      "o": [
       "drama",
@@ -623,7 +623,7 @@ registerLesson({
      ],
      "e": "drama."
     },
-    {
+    { "a": 0,
      "q": "Which type uses imagery and rhythm to capture emotion?",
      "o": [
       "poetry",
@@ -633,7 +633,7 @@ registerLesson({
      ],
      "e": "poetry."
     },
-    {
+    { "a": 0,
      "q": "Which type is a short work of non-fiction?",
      "o": [
       "essay",
@@ -643,7 +643,7 @@ registerLesson({
      ],
      "e": "essay."
     },
-    {
+    { "a": 0,
      "q": "Which type connects us with our cultural roots?",
      "o": [
       "folktales",
@@ -653,7 +653,7 @@ registerLesson({
      ],
      "e": "folktales."
     },
-    {
+    { "a": 0,
      "q": "What do all types of literature share?",
      "o": [
       "the purpose of connecting people through words",
@@ -663,7 +663,7 @@ registerLesson({
      ],
      "e": "الغاية المشتركة."
     },
-    {
+    { "a": 0,
      "q": "Which statement about poetry is true?",
      "o": [
       "A short poem can express a deep feeling.",
@@ -673,7 +673,7 @@ registerLesson({
      ],
      "e": "الشعر."
     },
-    {
+    { "a": 0,
      "q": "Which statement about folktales is true?",
      "o": [
       "They are passed from one generation to another.",
@@ -683,7 +683,7 @@ registerLesson({
      ],
      "e": "تُنقل بين الأجيال."
     },
-    {
+    { "a": 0,
      "q": "Which statement about essays is true?",
      "o": [
       "They help readers see a subject in a new light.",
@@ -693,7 +693,7 @@ registerLesson({
      ],
      "e": "مقال."
     },
-    {
+    { "a": 0,
      "q": "Literature allows us to understand ... more deeply.",
      "o": [
       "both ourselves and others",
@@ -708,7 +708,7 @@ registerLesson({
   {
    "name": "Answer the questions (3e)",
    "questions": [
-    {
+    { "a": 0,
      "q": "How can folktales connect us to our ancestors?",
      "o": [
       "they carry the values and stories people passed down",
@@ -718,7 +718,7 @@ registerLesson({
      ],
      "e": "قيم وأحكام مُورَّثة."
     },
-    {
+    { "a": 0,
      "q": "Is literature more for entertainment or learning?",
      "o": [
       "both: it entertains and teaches",
@@ -728,7 +728,7 @@ registerLesson({
      ],
      "e": "الاثنان معًا."
     },
-    {
+    { "a": 0,
      "q": "Which type of literature would you choose to perform with friends?",
      "o": [
       "a play (drama)",
@@ -738,7 +738,7 @@ registerLesson({
      ],
      "e": "مسرحية."
     },
-    {
+    { "a": 0,
      "q": "Which type would you read to learn a moral quickly?",
      "o": [
       "a folktale",
@@ -748,7 +748,7 @@ registerLesson({
      ],
      "e": "حكاية شعبية."
     },
-    {
+    { "a": 0,
      "q": "Which type would you write to argue a point?",
      "o": [
       "an essay",
@@ -758,7 +758,7 @@ registerLesson({
      ],
      "e": "مقال."
     },
-    {
+    { "a": 0,
      "q": "Which type would you write to capture a strong feeling briefly?",
      "o": [
       "a poem",
@@ -768,7 +768,7 @@ registerLesson({
      ],
      "e": "قصيدة."
     },
-    {
+    { "a": 0,
      "q": "What does «a different window into human experience» mean?",
      "o": [
       "a different way of seeing people's lives",
@@ -778,7 +778,7 @@ registerLesson({
      ],
      "e": "نافذة مجازية."
     },
-    {
+    { "a": 0,
      "q": "Why do novels take readers «on a journey»?",
      "o": [
       "because they develop a long story and characters",
@@ -788,7 +788,7 @@ registerLesson({
      ],
      "e": "رحلة في القصة."
     },
-    {
+    { "a": 0,
      "q": "What does «plays bring stories to life on stage» mean?",
      "o": [
       "المسرحيات تجعل القصص حية على المسرح",
@@ -798,7 +798,7 @@ registerLesson({
      ],
      "e": "From the book, page 69."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the passage's purpose?",
      "o": [
       "to describe the main types of literature and their features",
@@ -813,7 +813,7 @@ registerLesson({
   {
    "name": "Word forms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The adjective from «drama» is ...",
      "o": [
       "dramatic",
@@ -823,7 +823,7 @@ registerLesson({
      ],
      "e": "dramatic."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «poetry» is ...",
      "o": [
       "poetic",
@@ -833,7 +833,7 @@ registerLesson({
      ],
      "e": "poetic."
     },
-    {
+    { "a": 0,
      "q": "The person who writes plays is a ...",
      "o": [
       "playwright",
@@ -843,7 +843,7 @@ registerLesson({
      ],
      "e": "playwright."
     },
-    {
+    { "a": 0,
      "q": "The person who writes novels is a ...",
      "o": [
       "novelist",
@@ -853,7 +853,7 @@ registerLesson({
      ],
      "e": "novelist."
     },
-    {
+    { "a": 0,
      "q": "The noun from «imagine» is ...",
      "o": [
       "imagination",
@@ -863,7 +863,7 @@ registerLesson({
      ],
      "e": "imagination."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «fiction» is ...",
      "o": [
       "fictional",
@@ -873,7 +873,7 @@ registerLesson({
      ],
      "e": "fictional."
     },
-    {
+    { "a": 0,
      "q": "The noun from «perform» is ...",
      "o": [
       "performance",
@@ -883,7 +883,7 @@ registerLesson({
      ],
      "e": "performance."
     },
-    {
+    { "a": 0,
      "q": "The noun from «entertain» is ...",
      "o": [
       "entertainment",
@@ -893,7 +893,7 @@ registerLesson({
      ],
      "e": "entertainment."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «culture» is ...",
      "o": [
       "cultural",
@@ -903,7 +903,7 @@ registerLesson({
      ],
      "e": "cultural."
     },
-    {
+    { "a": 0,
      "q": "The noun from «traditional» is ...",
      "o": [
       "tradition",
@@ -918,7 +918,7 @@ registerLesson({
   {
    "name": "Literature in the classroom",
    "questions": [
-    {
+    { "a": 0,
      "q": "Your class performs a story with dialog and actions. You are studying ...",
      "o": [
       "drama",
@@ -928,7 +928,7 @@ registerLesson({
      ],
      "e": "drama."
     },
-    {
+    { "a": 0,
      "q": "You read a short text that argues why reading is important. This is ...",
      "o": [
       "an essay",
@@ -938,7 +938,7 @@ registerLesson({
      ],
      "e": "essay."
     },
-    {
+    { "a": 0,
      "q": "You hear a story about a clever fox that teaches honesty. This is ...",
      "o": [
       "a folktale",
@@ -948,7 +948,7 @@ registerLesson({
      ],
      "e": "folktale."
     },
-    {
+    { "a": 0,
      "q": "You read a 300-page story about a family in Alexandria. This is ...",
      "o": [
       "a novel",
@@ -958,7 +958,7 @@ registerLesson({
      ],
      "e": "novel."
     },
-    {
+    { "a": 0,
      "q": "You read a short text with rhyme and strong images about the Nile. This is ...",
      "o": [
       "a poem",
@@ -968,7 +968,7 @@ registerLesson({
      ],
      "e": "poem."
     },
-    {
+    { "a": 0,
      "q": "Which question would help you identify a text type?",
      "o": [
       "Is it written to be performed, to rhyme, or to explain?",
@@ -978,7 +978,7 @@ registerLesson({
      ],
      "e": "سؤال تحديد النوع."
     },
-    {
+    { "a": 0,
      "q": "Which feature belongs to a novel but not a poem?",
      "o": [
       "long development of characters",
@@ -988,7 +988,7 @@ registerLesson({
      ],
      "e": "تطوير الشخصيات."
     },
-    {
+    { "a": 0,
      "q": "Which feature belongs to a poem but not an essay?",
      "o": [
       "rhythm and imagery",
@@ -998,7 +998,7 @@ registerLesson({
      ],
      "e": "إيقاع وصور."
     },
-    {
+    { "a": 0,
      "q": "Which feature belongs to drama but not a novel?",
      "o": [
       "stage directions and dialog for actors",
@@ -1008,7 +1008,7 @@ registerLesson({
      ],
      "e": "إرشادات المسرح."
     },
-    {
+    { "a": 0,
      "q": "Which feature belongs to a folktale but not a news report?",
      "o": [
       "a moral lesson passed down orally",
@@ -1023,7 +1023,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which type is written to be performed?",
      "o": [
       "drama",
@@ -1033,7 +1033,7 @@ registerLesson({
      ],
      "e": "drama."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which type uses rhythm and imagery?",
      "o": [
       "poetry",
@@ -1043,7 +1043,7 @@ registerLesson({
      ],
      "e": "poetry."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which type teaches morals and preserves culture?",
      "o": [
       "folktales",
@@ -1053,7 +1053,7 @@ registerLesson({
      ],
      "e": "folktales."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which type is a short work of non-fiction?",
      "o": [
       "essay",
@@ -1063,7 +1063,7 @@ registerLesson({
      ],
      "e": "essay."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «imagery» mean?",
      "o": [
       "language that creates pictures in the mind",
@@ -1073,7 +1073,7 @@ registerLesson({
      ],
      "e": "لغة مصوّرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «prose» mean?",
      "o": [
       "ordinary language, not verse",
@@ -1083,7 +1083,7 @@ registerLesson({
      ],
      "e": "نثر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what do all types of literature share?",
      "o": [
       "connecting people through words",
@@ -1093,7 +1093,7 @@ registerLesson({
      ],
      "e": "الغاية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: novels often explore characters' ...",
      "o": [
       "inner thoughts and struggles",
@@ -1103,7 +1103,7 @@ registerLesson({
      ],
      "e": "أفكار وصراعات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word means «good judgement from experience»?",
      "o": [
       "wisdom",
@@ -1113,7 +1113,7 @@ registerLesson({
      ],
      "e": "wisdom."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «The Many Kinds of Literature»: Lesson 1 is called ...",
      "o": [
       "The Many Kinds of Literature",

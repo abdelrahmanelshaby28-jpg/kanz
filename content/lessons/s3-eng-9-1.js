@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Reading: answer the questions (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why does the writer describe black holes as «doors to the unknown»?",
      "o": [
       "they may lead to other dimensions and are full of mystery",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "قد تؤدي إلى أبعاد أخرى."
     },
-    {
+    { "a": 0,
      "q": "How do writers and moviemakers use black holes?",
      "o": [
       "as symbols of the unknown, danger or opportunity",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "رموز للمجهول والخطر والفرصة."
     },
-    {
+    { "a": 0,
      "q": "What feelings do black holes create for many people?",
      "o": [
       "a mix of fear and wonder",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "خوف ودهشة."
     },
-    {
+    { "a": 0,
      "q": "What two things do black holes remind us of?",
      "o": [
       "the universe is full of mysteries and curiosity is the key",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "الأسرار والفضول."
     },
-    {
+    { "a": 0,
      "q": "What is a black hole, according to the passage?",
      "o": [
       "a place where gravity is so strong that light cannot escape",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "جاذبية لا يهرب منها الضوء."
     },
-    {
+    { "a": 0,
      "q": "What is the «event horizon»?",
      "o": [
       "the edge of a black hole",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "حدّ الثقب الأسود."
     },
-    {
+    { "a": 0,
      "q": "What happens to time at the edge of a black hole?",
      "o": [
       "it slows down",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "يتباطأ الزمن."
     },
-    {
+    { "a": 0,
      "q": "What do black holes do to galaxies, according to the text?",
      "o": [
       "they silently shape them",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "تُشكّلها في صمت."
     },
-    {
+    { "a": 0,
      "q": "How does the writer suggest we should see black holes?",
      "o": [
       "with curiosity rather than only fear",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "بفضول لا بخوف فقط."
     },
-    {
+    { "a": 0,
      "q": "What does the passage say about visiting a black hole?",
      "o": [
       "no human has ever visited one and perhaps never will",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Vocabulary: match the meanings (b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «boundary» mean?",
      "o": [
       "the edge or limit of an area",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "الحدّ."
     },
-    {
+    { "a": 0,
      "q": "What does «dimension» mean?",
      "o": [
       "a measurement or aspect of something",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "بُعد."
     },
-    {
+    { "a": 0,
      "q": "What does «opportunity» mean?",
      "o": [
       "a chance to do something",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "فرصة."
     },
-    {
+    { "a": 0,
      "q": "What does «curiosity» mean?",
      "o": [
       "a strong desire to know or learn something",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "فضول."
     },
-    {
+    { "a": 0,
      "q": "What does «mystery» mean?",
      "o": [
       "something difficult to explain or understand",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "سرّ/لغز."
     },
-    {
+    { "a": 0,
      "q": "What does «gravity» do?",
      "o": [
       "it pulls objects towards each other",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "تجذب الأجسام."
     },
-    {
+    { "a": 0,
      "q": "What is a «galaxy»?",
      "o": [
       "a huge system of stars",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "مجرّة."
     },
-    {
+    { "a": 0,
      "q": "What is a «symbol»?",
      "o": [
       "something that represents an idea",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "رمز."
     },
-    {
+    { "a": 0,
      "q": "What does «invisible» mean?",
      "o": [
       "impossible to see",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "غير مرئي."
     },
-    {
+    { "a": 0,
      "q": "What does «escape» mean?",
      "o": [
       "get away from a place or situation",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the passage mainly about?",
      "o": [
       "black holes as mysterious and symbolic places",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "الثقوب السوداء كمكان غامض ورمزي."
     },
-    {
+    { "a": 0,
      "q": "According to the passage, the «event horizon» is ...",
      "o": [
       "the edge of a black hole",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "حدّ الثقب الأسود."
     },
-    {
+    { "a": 0,
      "q": "The writer suggests black holes remind us ...",
      "o": [
       "of mystery and curiosity",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "السرّ والفضول."
     },
-    {
+    { "a": 0,
      "q": "What cannot escape a black hole?",
      "o": [
       "light",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "الضوء."
     },
-    {
+    { "a": 0,
      "q": "What does the writer compare crossing the event horizon to?",
      "o": [
       "stepping into another world",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "الخطوة إلى عالم آخر."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the writer's attitude to black holes?",
      "o": [
       "curious and admiring",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "فضولي ومُعجَب."
     },
-    {
+    { "a": 0,
      "q": "What do black holes represent for some people?",
      "o": [
       "opportunity",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "فرصة."
     },
-    {
+    { "a": 0,
      "q": "What is the key to understanding the universe's mysteries?",
      "o": [
       "curiosity",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "الفضول."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the main idea of the passage?",
      "o": [
       "Black holes are mysterious places that inspire curiosity.",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "الفكرة الرئيسية."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer call the black hole «a silent guardian of secrets»?",
      "o": [
       "لأنه يحفظ أسرار الكون في صمت",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Synonyms and antonyms (d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is a synonym of «chance»?",
      "o": [
       "opportunity",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "opportunity."
     },
-    {
+    { "a": 0,
      "q": "What is an antonym of «chance»?",
      "o": [
       "certainty",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "certainty."
     },
-    {
+    { "a": 0,
      "q": "What is a synonym of «hidden»?",
      "o": [
       "invisible",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "invisible."
     },
-    {
+    { "a": 0,
      "q": "What is an antonym of «hidden»?",
      "o": [
       "visible",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "visible."
     },
-    {
+    { "a": 0,
      "q": "What is a synonym of «fear»?",
      "o": [
       "terror",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "terror."
     },
-    {
+    { "a": 0,
      "q": "What is an antonym of «fear»?",
      "o": [
       "courage",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "courage."
     },
-    {
+    { "a": 0,
      "q": "What is a synonym of «beginning»?",
      "o": [
       "start",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "start."
     },
-    {
+    { "a": 0,
      "q": "What is an antonym of «beginning»?",
      "o": [
       "end",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "end."
     },
-    {
+    { "a": 0,
      "q": "What is a synonym of «mystery»?",
      "o": [
       "secret",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "secret."
     },
-    {
+    { "a": 0,
      "q": "What is a synonym of «curiosity»?",
      "o": [
       "interest",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Black holes: science details",
    "questions": [
-    {
+    { "a": 0,
      "q": "What force makes a black hole so powerful?",
      "o": [
       "gravity",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "الجاذبية."
     },
-    {
+    { "a": 0,
      "q": "Why can't light escape a black hole?",
      "o": [
       "gravity is too strong",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "الجاذبية أقوى من الضوء."
     },
-    {
+    { "a": 0,
      "q": "What happens to time near the edge of a black hole, in the writer's description?",
      "o": [
       "it slows down",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "يتباطأ."
     },
-    {
+    { "a": 0,
      "q": "Has a human ever visited a black hole?",
      "o": [
       "no, and perhaps never will",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "لا."
     },
-    {
+    { "a": 0,
      "q": "Where are black holes now, according to the text?",
      "o": [
       "far away, hidden among the stars",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "بعيدة بين النجوم."
     },
-    {
+    { "a": 0,
      "q": "What do black holes do to galaxies?",
      "o": [
       "they silently shape them",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "تُشكّلها في صمت."
     },
-    {
+    { "a": 0,
      "q": "Why can we not see a black hole directly?",
      "o": [
       "light cannot escape it",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "لا يفلت منه الضوء."
     },
-    {
+    { "a": 0,
      "q": "What does «event horizon» describe?",
      "o": [
       "the boundary beyond which nothing returns",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "الحدّ الذي لا رجوع بعده."
     },
-    {
+    { "a": 0,
      "q": "Which statement about black holes is accurate?",
      "o": [
       "they are regions of extremely strong gravity",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "مناطق جاذبية هائلة."
     },
-    {
+    { "a": 0,
      "q": "Why do scientists study black holes?",
      "o": [
       "to understand how the universe works",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Symbolism in stories",
    "questions": [
-    {
+    { "a": 0,
      "q": "What do black holes often symbolise in films and books?",
      "o": [
       "the unknown",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "المجهول."
     },
-    {
+    { "a": 0,
      "q": "For some people, black holes represent ...",
      "o": [
       "danger",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "الخطر."
     },
-    {
+    { "a": 0,
      "q": "For others, black holes represent ...",
      "o": [
       "opportunity",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "الفرصة."
     },
-    {
+    { "a": 0,
      "q": "What might black holes become in the far future, according to the writer?",
      "o": [
       "a gateway to other dimensions",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "بوابة إلى أبعاد أخرى."
     },
-    {
+    { "a": 0,
      "q": "Why do writers use symbols?",
      "o": [
       "to give deeper meaning to a story",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "لمعنى أعمق."
     },
-    {
+    { "a": 0,
      "q": "What does «dark monsters in space swallowing everything around them» describe?",
      "o": [
       "الصورة الشائعة عن الثقوب السوداء",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 192–195."
     },
-    {
+    { "a": 0,
      "q": "What does «like doors leading to new adventures» mean?",
      "o": [
       "أبوابًا إلى مغامرات جديدة",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 192–195."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a black hole as a symbol?",
      "o": [
       "The black hole in the story stood for everything the hero feared.",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "استخدام رمزي."
     },
-    {
+    { "a": 0,
      "q": "Why do different readers see different meanings in a symbol?",
      "o": [
       "symbols depend on personal experience and feeling",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "المعنى يعتمد على التجربة."
     },
-    {
+    { "a": 0,
      "q": "Which is the best symbol for curiosity in a story?",
      "o": [
       "a telescope pointed at the stars",
@@ -700,7 +700,7 @@ registerLesson({
   {
    "name": "Fear or admiration?",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence expresses fear of black holes?",
      "o": [
       "They frighten me because nothing can escape them.",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "تعبير عن الخوف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses admiration?",
      "o": [
       "They are awe-inspiring and show how vast the universe is.",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "تعبير عن الإعجاب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a balanced view?",
      "o": [
       "They are both frightening and fascinating.",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "رأي متوازن."
     },
-    {
+    { "a": 0,
      "q": "Which question would start a «Myth or Fact?» discussion?",
      "o": [
       "Is it true that black holes swallow everything nearby?",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "سؤال عن حقيقة أو خرافة."
     },
-    {
+    { "a": 0,
      "q": "Which statement is a myth, not a fact?",
      "o": [
       "Black holes will swallow the earth tomorrow.",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "خرافة."
     },
-    {
+    { "a": 0,
      "q": "How can you justify an opinion with evidence?",
      "o": [
       "by quoting a fact from the text or science",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "بذكر دليل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows curiosity?",
      "o": [
       "I wonder what is beyond the event horizon.",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "فضول."
     },
-    {
+    { "a": 0,
      "q": "What is a polite way to disagree in a discussion?",
      "o": [
       "I see your point, but I think black holes are fascinating.",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "اعتراض مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Why is curiosity important for scientists?",
      "o": [
       "it drives them to ask questions and test ideas",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "تدفعهم للسؤال والاختبار."
     },
-    {
+    { "a": 0,
      "q": "What is the writer's final advice to the reader?",
      "o": [
       "look up at the sky with curiosity",
@@ -805,7 +805,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «swallowing everything around them» suggest?",
      "o": [
       "taking in everything completely",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "ابتلاع كل شيء."
     },
-    {
+    { "a": 0,
      "q": "What does «a silent guardian of secrets» mean?",
      "o": [
       "something that keeps mysteries without speaking",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "حارس صامت للأسرار."
     },
-    {
+    { "a": 0,
      "q": "What does «in the face of the universe» mean?",
      "o": [
       "when compared with the universe",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "أمام عظمة الكون."
     },
-    {
+    { "a": 0,
      "q": "What does «left to discover» mean?",
      "o": [
       "still unknown and waiting to be found",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "لم يُكتشف بعد."
     },
-    {
+    { "a": 0,
      "q": "What does «shaping galaxies» mean?",
      "o": [
       "influencing how galaxies form and develop",
@@ -855,7 +855,7 @@ registerLesson({
      ],
      "e": "التأثير في تكوّن المجرّات."
     },
-    {
+    { "a": 0,
      "q": "What does «hidden among the stars» mean?",
      "o": [
       "not visible, far away in space",
@@ -865,7 +865,7 @@ registerLesson({
      ],
      "e": "خفيّ بين النجوم."
     },
-    {
+    { "a": 0,
      "q": "What does «the key to understanding them» mean?",
      "o": [
       "the way to understand them",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "مفتاح الفهم."
     },
-    {
+    { "a": 0,
      "q": "What does «without us even noticing» mean?",
      "o": [
       "we do not realise it is happening",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "دون أن نلاحظ."
     },
-    {
+    { "a": 0,
      "q": "What does «a gateway to other dimensions» mean?",
      "o": [
       "a way into other parts of reality",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "بوابة إلى أبعاد أخرى."
     },
-    {
+    { "a": 0,
      "q": "What does «a mystery» in this lesson mean?",
      "o": [
       "something we do not yet understand",
@@ -910,7 +910,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «curious» is ...",
      "o": [
       "curiosity",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "curiosity."
     },
-    {
+    { "a": 0,
      "q": "The noun from «mysterious» is ...",
      "o": [
       "mystery",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "mystery."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «gravity» is ...",
      "o": [
       "gravitational",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "gravitational."
     },
-    {
+    { "a": 0,
      "q": "The noun from «discover» is ...",
      "o": [
       "discovery",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "discovery."
     },
-    {
+    { "a": 0,
      "q": "Light cannot escape ... a black hole.",
      "o": [
       "from",
@@ -960,7 +960,7 @@ registerLesson({
      ],
      "e": "escape from."
     },
-    {
+    { "a": 0,
      "q": "They remind us ... the size of the universe.",
      "o": [
       "of",
@@ -970,7 +970,7 @@ registerLesson({
      ],
      "e": "remind somebody of."
     },
-    {
+    { "a": 0,
      "q": "He is curious ... space.",
      "o": [
       "about",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "curious about."
     },
-    {
+    { "a": 0,
      "q": "The boundary ... the black hole is called the event horizon.",
      "o": [
       "of",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "boundary of."
     },
-    {
+    { "a": 0,
      "q": "Black holes are hidden ... the stars.",
      "o": [
       "among",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "among."
     },
-    {
+    { "a": 0,
      "q": "She is interested ... astronomy.",
      "o": [
       "in",
@@ -1015,7 +1015,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is a black hole?",
      "o": [
       "a place with gravity so strong light cannot escape",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "جاذبية لا يفلت منها الضوء."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the «event horizon»?",
      "o": [
       "the edge of a black hole",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "حدّ الثقب الأسود."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what two things do black holes remind us of?",
      "o": [
       "mystery and curiosity",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "السرّ والفضول."
     },
-    {
+    { "a": 0,
      "q": "A black hole is a place in space where gravity is so strong that not even ...... can escape.",
      "o": [
       "light",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 192–195."
     },
-    {
+    { "a": 0,
      "q": "What does «the edge of a black hole» refer to in the passage?",
      "o": [
       "حدود الثقب الأسود (event horizon)",
@@ -1065,7 +1065,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 192–195."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how do writers use black holes?",
      "o": [
       "as symbols of the unknown",
@@ -1075,7 +1075,7 @@ registerLesson({
      ],
      "e": "رموز للمجهول."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is a synonym of «hidden»?",
      "o": [
       "invisible",
@@ -1085,7 +1085,7 @@ registerLesson({
      ],
      "e": "invisible."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is an antonym of «fear»?",
      "o": [
       "courage",
@@ -1095,7 +1095,7 @@ registerLesson({
      ],
      "e": "courage."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence uses the passive voice?",
      "o": [
       "Black holes are hidden among the stars.",
@@ -1105,7 +1105,7 @@ registerLesson({
      ],
      "e": "are hidden."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «A Journey to a Black Hole»: Lesson 1 belongs to the unit ...",
      "o": [
       "The Universe's Mysteries",

@@ -85,7 +85,7 @@ registerLesson({
   {
    "name": "Reading: comprehension (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Where did Hazem's problems begin?",
      "o": [
       "at Orly Airport in Paris",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "مطار Orly في باريس."
     },
-    {
+    { "a": 0,
      "q": "What time did Hazem arrive at the airport?",
      "o": [
       "6:00 a.m.",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "السادسة صباحًا."
     },
-    {
+    { "a": 0,
      "q": "What caused Hazem's problem at security?",
      "o": [
       "he had a bottle of perfume in his carry-on bag",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "زجاجة عطر في حقيبة اليد."
     },
-    {
+    { "a": 0,
      "q": "How long was the flight delay?",
      "o": [
       "two hours",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "ساعتان."
     },
-    {
+    { "a": 0,
      "q": "Where was Hazem travelling to?",
      "o": [
       "Barcelona",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "برشلونة."
     },
-    {
+    { "a": 0,
      "q": "What had Hazem done the night before?",
      "o": [
       "checked in online and printed his boarding pass",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "أنهى الإجراءات وطبع بطاقة الصعود."
     },
-    {
+    { "a": 0,
      "q": "What did the security officer tell Hazem to do?",
      "o": [
       "throw the perfume away or check it in separately",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "يرميها أو يسجّلها منفصلة."
     },
-    {
+    { "a": 0,
      "q": "Why was the departure lounge difficult?",
      "o": [
       "it was packed with travellers and seats were hard to find",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "مزدحمة ويصعب إيجاد مقعد."
     },
-    {
+    { "a": 0,
      "q": "Who did Hazem meet at the coffee shop?",
      "o": [
       "Jack, a traveller heading to Madrid",
@@ -175,7 +175,7 @@ registerLesson({
      ],
      "e": "Jack المتوجّه إلى مدريد."
     },
-    {
+    { "a": 0,
      "q": "What caused the delay?",
      "o": [
       "air traffic control issues",
@@ -245,7 +245,7 @@ registerLesson({
   {
    "name": "Airport vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is a «boarding pass»?",
      "o": [
       "a document allowing you to enter the plane",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "بطاقة الصعود."
     },
-    {
+    { "a": 0,
      "q": "What is the «departure lounge»?",
      "o": [
       "the waiting area before your flight",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "صالة المغادرة."
     },
-    {
+    { "a": 0,
      "q": "What is a «terminal»?",
      "o": [
       "a building where passengers arrive, depart or transfer",
@@ -275,7 +275,7 @@ registerLesson({
      ],
      "e": "مبنى/صالة المطار."
     },
-    {
+    { "a": 0,
      "q": "What is the «security checkpoint»?",
      "o": [
       "where your bags are examined for safety",
@@ -285,7 +285,7 @@ registerLesson({
      ],
      "e": "نقطة التفتيش الأمني."
     },
-    {
+    { "a": 0,
      "q": "What is a «carry-on bag»?",
      "o": [
       "a small bag you take onto the plane",
@@ -295,7 +295,7 @@ registerLesson({
      ],
      "e": "حقيبة اليد."
     },
-    {
+    { "a": 0,
      "q": "What does «checked in online» mean?",
      "o": [
       "أنجز إجراءات السفر عبر الإنترنت",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 168–169."
     },
-    {
+    { "a": 0,
      "q": "What is a «gate» at an airport?",
      "o": [
       "the place where you board your flight",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "بوابة الصعود."
     },
-    {
+    { "a": 0,
      "q": "What does «boarding pass» mean in the story?",
      "o": [
       "بطاقة الصعود إلى الطائرة",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 168–169."
     },
-    {
+    { "a": 0,
      "q": "What does «air traffic control» do?",
      "o": [
       "it directs planes in the sky and on the ground",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "المراقبة الجوية."
     },
-    {
+    { "a": 0,
      "q": "What are «liquid restrictions»?",
      "o": [
       "rules about how much liquid you can carry",
@@ -350,7 +350,7 @@ registerLesson({
   {
    "name": "Idioms",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «in hot water» mean?",
      "o": [
       "in trouble or difficulty",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "في ورطة."
     },
-    {
+    { "a": 0,
      "q": "What does «someone's heart sinks» mean?",
      "o": [
       "they feel disappointed or worried",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "خيبة أمل أو قلق."
     },
-    {
+    { "a": 0,
      "q": "What does «go with the flow» mean?",
      "o": [
       "accept situations as they happen without trying to control them",
@@ -380,7 +380,7 @@ registerLesson({
      ],
      "e": "المضي مع التيار."
     },
-    {
+    { "a": 0,
      "q": "What does «update them on his travel plans» mean?",
      "o": [
       "يخبرهم بمستجدات خططه",
@@ -390,7 +390,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 168–169."
     },
-    {
+    { "a": 0,
      "q": "Complete: «When I forgot my passport at home, I knew I was ...»",
      "o": [
       "in hot water",
@@ -400,7 +400,7 @@ registerLesson({
      ],
      "e": "in hot water."
     },
-    {
+    { "a": 0,
      "q": "Complete: «The weather changed our picnic plans, but we decided to ...»",
      "o": [
       "go with the flow",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "go with the flow."
     },
-    {
+    { "a": 0,
      "q": "Complete: «After breaking the expensive vase, Tamer was ... with his mother.»",
      "o": [
       "in hot water",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "in hot water."
     },
-    {
+    { "a": 0,
      "q": "Complete: «Instead of getting upset about the cancelled concert, Lisa chose to ...»",
      "o": [
       "go with the flow",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "go with the flow."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «felt his heart sink» correctly?",
      "o": [
       "Hazem felt his heart sink when he saw the officer.",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 168–169."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «update someone on» correctly?",
      "o": [
       "She updated me on the new gate number.",
@@ -455,7 +455,7 @@ registerLesson({
   {
    "name": "Airport procedures: order and detail",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the first step before a flight?",
      "o": [
       "checking in and getting a boarding pass",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "تسجيل السفر."
     },
-    {
+    { "a": 0,
      "q": "What comes right after security?",
      "o": [
       "going to the departure lounge",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "صالة المغادرة."
     },
-    {
+    { "a": 0,
      "q": "What do you need to show at the gate?",
      "o": [
       "your boarding pass",
@@ -485,7 +485,7 @@ registerLesson({
      ],
      "e": "بطاقة الصعود."
     },
-    {
+    { "a": 0,
      "q": "Why was Hazem's perfume a problem?",
      "o": [
       "liquids are restricted in carry-on bags",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "قيود السوائل."
     },
-    {
+    { "a": 0,
      "q": "What could Hazem have done to keep the perfume?",
      "o": [
       "checked it in as hold luggage",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "تسجيلها مع الأمتعة."
     },
-    {
+    { "a": 0,
      "q": "What should a passenger do if a flight is delayed?",
      "o": [
       "check the new time and use the time sensibly",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "يتابع الوقت ويستفيد منه."
     },
-    {
+    { "a": 0,
      "q": "Where do passengers wait before boarding?",
      "o": [
       "in the departure lounge",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "صالة المغادرة."
     },
-    {
+    { "a": 0,
      "q": "What information does an announcement usually give?",
      "o": [
       "gate numbers, delays and boarding times",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "البوابات والتأخير والمواعيد."
     },
-    {
+    { "a": 0,
      "q": "What should you keep with you at all times?",
      "o": [
       "your passport and boarding pass",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "الجواز وبطاقة الصعود."
     },
-    {
+    { "a": 0,
      "q": "Which action is NOT allowed at security?",
      "o": [
       "carrying a large bottle of liquid",
@@ -560,7 +560,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «bustling» mean in «the airport was bustling»?",
      "o": [
       "full of busy activity",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "يعجّ بالحركة."
     },
-    {
+    { "a": 0,
      "q": "What does «looking forward to» mean?",
      "o": [
       "waiting for something with excitement",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "يتشوّق."
     },
-    {
+    { "a": 0,
      "q": "What does «seemed like a complete disaster» mean?",
      "o": [
       "it felt like everything was going wrong",
@@ -590,7 +590,7 @@ registerLesson({
      ],
      "e": "كأنها كارثة كاملة."
     },
-    {
+    { "a": 0,
      "q": "What does «struck up a conversation» mean?",
      "o": [
       "started talking to someone",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "بدأ حديثًا."
     },
-    {
+    { "a": 0,
      "q": "What does «used the time productively» mean?",
      "o": [
       "did useful things with the time",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "استفاد من الوقت."
     },
-    {
+    { "a": 0,
      "q": "What does «packed with travelers» mean?",
      "o": [
       "مزدحم بالمسافرين",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 168–169."
     },
-    {
+    { "a": 0,
      "q": "What does «variety of shops» mean?",
      "o": [
       "many different kinds of shops",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "تنوّع المحالّ."
     },
-    {
+    { "a": 0,
      "q": "What does «quick-service restaurants» mean?",
      "o": [
       "places serving food fast",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "مطاعم سريعة."
     },
-    {
+    { "a": 0,
      "q": "What does «proved valuable» mean?",
      "o": [
       "turned out to be very useful",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "ثبت أنه نافع."
     },
-    {
+    { "a": 0,
      "q": "What does «instead of getting frustrated» mean?",
      "o": [
       "rather than becoming annoyed",
@@ -665,7 +665,7 @@ registerLesson({
   {
    "name": "Grammar: past perfect",
    "questions": [
-    {
+    { "a": 0,
      "q": "«He had checked in online the night before.» The past perfect shows ...",
      "o": [
       "an action completed before he arrived",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "حدث أسبق."
     },
-    {
+    { "a": 0,
      "q": "«In his excitement, he had packed his perfume.» The form is ...",
      "o": [
       "had + past participle",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "«Hazem had been looking forward to his vacation for months.» This is ...",
      "o": [
       "past perfect continuous",
@@ -695,7 +695,7 @@ registerLesson({
      ],
      "e": "ماضٍ تام مستمر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct — in «Airport Adventures»?",
      "o": [
       "The plane had already left when we reached the gate.",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "«By the time he reached security, he had realised his mistake.» Which action happened first?",
      "o": [
       "realising the mistake",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "الإدراك أولًا."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 14: «His trip began with what seemed like a ...... disaster at Orly Airport in Paris.»",
      "o": [
       "complete",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "From the book, page 14."
     },
-    {
+    { "a": 0,
      "q": "«She was tired because she had been travelling all night.» This is ...",
      "o": [
       "past perfect continuous",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "ماضٍ تام مستمر."
     },
-    {
+    { "a": 0,
      "q": "Complete: «Instead of getting frustrated, Hazem ... the time productively.»",
      "o": [
       "used",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 168–169."
     },
-    {
+    { "a": 0,
      "q": "Why do we use the past perfect in narratives?",
      "o": [
       "to show which event happened earlier",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "لترتيب الأحداث."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past perfect continuous correctly?",
      "o": [
       "They had been waiting for two hours when the gate opened.",
@@ -770,7 +770,7 @@ registerLesson({
   {
    "name": "Travel problems and solutions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the best response to a two-hour delay?",
      "o": [
       "use the time to rest, shop or call family",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "الاستفادة من الوقت."
     },
-    {
+    { "a": 0,
      "q": "What should you do if your bag is too heavy?",
      "o": [
       "move items to your carry-on or pay for extra weight",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "توزيع الوزن."
     },
-    {
+    { "a": 0,
      "q": "What should you do if you lose your boarding pass?",
      "o": [
       "ask the airline desk to print another one",
@@ -800,7 +800,7 @@ registerLesson({
      ],
      "e": "طلب إعادة طباعتها."
     },
-    {
+    { "a": 0,
      "q": "What is a polite way to ask airport staff for help?",
      "o": [
       "Excuse me, could you help me find my gate?",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "طلب مهذّب."
     },
-    {
+    { "a": 0,
      "q": "What should you check before packing a carry-on?",
      "o": [
       "the airline's liquid and item restrictions",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "قيود الشركة."
     },
-    {
+    { "a": 0,
      "q": "How did Hazem turn the delay into something good?",
      "o": [
       "he bought souvenirs and called his family",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "تذكارات ومكالمة."
     },
-    {
+    { "a": 0,
      "q": "What did Jack's advice help Hazem do?",
      "o": [
       "stay calm and accept the unexpected",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "الهدوء وقبول المفاجآت."
     },
-    {
+    { "a": 0,
      "q": "What is the best way to avoid frustration at airports?",
      "o": [
       "arrive early and expect possible changes",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "الوصول مبكرًا وتوقّع التغيّر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives advice?",
      "o": [
       "You should check the gate number on the screen.",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "نصيحة بـ should."
     },
-    {
+    { "a": 0,
      "q": "What is the main lesson of Hazem's story?",
      "o": [
       "staying calm makes travel problems easier",
@@ -875,7 +875,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «depart» is ...",
      "o": [
       "departure",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "departure."
     },
-    {
+    { "a": 0,
      "q": "The noun from «arrive» is ...",
      "o": [
       "arrival",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "arrival."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «security» is ...",
      "o": [
       "secure",
@@ -905,7 +905,7 @@ registerLesson({
      ],
      "e": "secure."
     },
-    {
+    { "a": 0,
      "q": "The noun from «frustrated» is ...",
      "o": [
       "frustration",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "frustration."
     },
-    {
+    { "a": 0,
      "q": "Hazem was looking forward ... his holiday.",
      "o": [
       "to",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "look forward to."
     },
-    {
+    { "a": 0,
      "q": "He arrived ... the airport early.",
      "o": [
       "at",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "arrive at the airport."
     },
-    {
+    { "a": 0,
      "q": "She updated me ... the new gate.",
      "o": [
       "on",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "update on."
     },
-    {
+    { "a": 0,
      "q": "They were waiting ... line at the coffee shop.",
      "o": [
       "in",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "wait in line."
     },
-    {
+    { "a": 0,
      "q": "The flight was delayed ... two hours.",
      "o": [
       "by",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "delayed by two hours."
     },
-    {
+    { "a": 0,
      "q": "He was amazed ... the variety of shops.",
      "o": [
       "by",
@@ -980,7 +980,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which airport did Hazem start from?",
      "o": [
       "Orly in Paris",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "Orly بباريس."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what was in Hazem's carry-on that caused trouble?",
      "o": [
       "a bottle of perfume",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "زجاجة عطر."
     },
-    {
+    { "a": 0,
      "q": "What does «in hot water» mean in the story?",
      "o": [
       "in trouble",
@@ -1010,7 +1010,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 168–169."
     },
-    {
+    { "a": 0,
      "q": "What does «Instead of getting frustrated» suggest about Hazem?",
      "o": [
       "he stayed calm and used the time",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 168–169."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where do passengers wait before their flight?",
      "o": [
       "the departure lounge",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "صالة المغادرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Hazem buy during the delay?",
      "o": [
       "souvenirs for his friends",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "تذكارات."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Airport Adventures»: which sentence uses the past perfect?",
      "o": [
       "He had printed his boarding pass the night before.",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "had printed."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why did Jack's advice help?",
      "o": [
       "it kept Hazem calm about the delay",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "أبقاه هادئًا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «heart sinks» describe?",
      "o": [
       "disappointment",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "خيبة الأمل."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Airport Adventures»: Lesson 1 belongs to the unit ...",
      "o": [
       "At the Airport",

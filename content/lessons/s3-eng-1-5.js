@@ -64,7 +64,7 @@ registerLesson({
   {
    "name": "Structure of a blog post",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the purpose of a catchy title?",
      "o": [
       "to make people want to click and read",
@@ -74,7 +74,7 @@ registerLesson({
      ],
      "e": "جذب القارئ."
     },
-    {
+    { "a": 0,
      "q": "How long is the introduction usually?",
      "o": [
       "1–2 paragraphs",
@@ -84,7 +84,7 @@ registerLesson({
      ],
      "e": "١–٢ فقرة."
     },
-    {
+    { "a": 0,
      "q": "What is the purpose of the introduction?",
      "o": [
       "to introduce the topic and hook the reader",
@@ -94,7 +94,7 @@ registerLesson({
      ],
      "e": "تقديم الموضوع وجذب القارئ."
     },
-    {
+    { "a": 0,
      "q": "How many paragraphs does the main body usually have?",
      "o": [
       "2–4",
@@ -104,7 +104,7 @@ registerLesson({
      ],
      "e": "٢–٤."
     },
-    {
+    { "a": 0,
      "q": "What does the main body do?",
      "o": [
       "develops ideas and gives details",
@@ -114,7 +114,7 @@ registerLesson({
      ],
      "e": "تطوير الأفكار."
     },
-    {
+    { "a": 0,
      "q": "What does the conclusion do?",
      "o": [
       "summarises the main points and gives a final thought",
@@ -124,7 +124,7 @@ registerLesson({
      ],
      "e": "تلخيص وخاتمة."
     },
-    {
+    { "a": 0,
      "q": "A blog post is usually written in ...",
      "o": [
       "an informal or semi-formal style",
@@ -134,7 +134,7 @@ registerLesson({
      ],
      "e": "أسلوب غير رسمي."
     },
-    {
+    { "a": 0,
      "q": "A good blog post is ...",
      "o": [
       "engaging and about a specific topic",
@@ -144,7 +144,7 @@ registerLesson({
      ],
      "e": "جاذب ومحدد الموضوع."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a catchy title?",
      "o": [
       "My First Time Trying Sushi (and Why I Loved It!)",
@@ -154,7 +154,7 @@ registerLesson({
      ],
      "e": "عنوان جاذب."
     },
-    {
+    { "a": 0,
      "q": "A blog is ...",
      "o": [
       "an online journal or website",
@@ -169,7 +169,7 @@ registerLesson({
   {
    "name": "Understanding the model post",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the model blog post about?",
      "o": [
       "a recent cold experience",
@@ -179,7 +179,7 @@ registerLesson({
      ],
      "e": "تجربة زكام."
     },
-    {
+    { "a": 0,
      "q": "When did the writer start to feel tired?",
      "o": [
       "about two weeks ago",
@@ -189,7 +189,7 @@ registerLesson({
      ],
      "e": "منذ أسبوعين."
     },
-    {
+    { "a": 0,
      "q": "What was the writer's first symptom?",
      "o": [
       "feeling tired and a small cough",
@@ -199,7 +199,7 @@ registerLesson({
      ],
      "e": "تعب وكحة خفيفة."
     },
-    {
+    { "a": 0,
      "q": "Which symptoms got worse?",
      "o": [
       "sore throat, running nose, headache and tiredness",
@@ -209,7 +209,7 @@ registerLesson({
      ],
      "e": "التهاب الحلق والزكام والصداع."
     },
-    {
+    { "a": 0,
      "q": "Why was it difficult to sleep at night?",
      "o": [
       "because of the cough",
@@ -219,7 +219,7 @@ registerLesson({
      ],
      "e": "بسبب الكحة."
     },
-    {
+    { "a": 0,
      "q": "What did the writer decide after a few days?",
      "o": [
       "to see a doctor",
@@ -229,7 +229,7 @@ registerLesson({
      ],
      "e": "زيارة الطبيب."
     },
-    {
+    { "a": 0,
      "q": "What did the doctor do during the examination?",
      "o": [
       "checked the throat, listened to the chest and took the temperature",
@@ -239,7 +239,7 @@ registerLesson({
      ],
      "e": "فحص الحلق والصدر والحرارة."
     },
-    {
+    { "a": 0,
      "q": "What was the diagnosis?",
      "o": [
       "a severe viral cold",
@@ -249,7 +249,7 @@ registerLesson({
      ],
      "e": "زكام فيروسي شديد."
     },
-    {
+    { "a": 0,
      "q": "What advice did the doctor give?",
      "o": [
       "rest and drink warm liquids",
@@ -259,7 +259,7 @@ registerLesson({
      ],
      "e": "الراحة والسوائل الدافئة."
     },
-    {
+    { "a": 0,
      "q": "How long did it take to feel much better?",
      "o": [
       "about three or four days",
@@ -274,7 +274,7 @@ registerLesson({
   {
    "name": "Purpose of each part",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Hello everyone! I want to share something that happened to me recently.» This sentence is part of the ...",
      "o": [
       "introduction",
@@ -284,7 +284,7 @@ registerLesson({
      ],
      "e": "المقدمة."
     },
-    {
+    { "a": 0,
      "q": "«Have you ever had a very bad cold? How do you usually recover?» This belongs to the ...",
      "o": [
       "conclusion",
@@ -294,7 +294,7 @@ registerLesson({
      ],
      "e": "الخاتمة."
     },
-    {
+    { "a": 0,
      "q": "«My Unwelcome Visitor: A Recent Cold Experience» is the ...",
      "o": [
       "title",
@@ -304,7 +304,7 @@ registerLesson({
      ],
      "e": "العنوان."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer ask questions at the end?",
      "o": [
       "to invite readers to comment and interact",
@@ -314,7 +314,7 @@ registerLesson({
      ],
      "e": "للدعوة للتفاعل."
     },
-    {
+    { "a": 0,
      "q": "The sentence «This experience reminded me how important our health is» is ...",
      "o": [
       "a final thought in the conclusion",
@@ -324,7 +324,7 @@ registerLesson({
      ],
      "e": "فكرة ختامية."
     },
-    {
+    { "a": 0,
      "q": "The detailed description of symptoms belongs to ...",
      "o": [
       "the main body",
@@ -334,7 +334,7 @@ registerLesson({
      ],
      "e": "المتن."
     },
-    {
+    { "a": 0,
      "q": "Which part usually contains the writer's main experience in detail?",
      "o": [
       "the main body",
@@ -344,7 +344,7 @@ registerLesson({
      ],
      "e": "المتن."
     },
-    {
+    { "a": 0,
      "q": "Which part would you label «Title» when analysing the model?",
      "o": [
       "My Unwelcome Visitor: A Recent Cold Experience",
@@ -354,7 +354,7 @@ registerLesson({
      ],
      "e": "العنوان."
     },
-    {
+    { "a": 0,
      "q": "Which part would you label «Introduction»?",
      "o": [
       "Hello everyone! I want to share something that happened to me recently…",
@@ -364,7 +364,7 @@ registerLesson({
      ],
      "e": "المقدمة."
     },
-    {
+    { "a": 0,
      "q": "Why does a blog post avoid being too long?",
      "o": [
       "it is easier to read online",
@@ -379,7 +379,7 @@ registerLesson({
   {
    "name": "Vocabulary: health and illness",
    "questions": [
-    {
+    { "a": 0,
      "q": "symptoms (n.) =",
      "o": [
       "signs of an illness",
@@ -389,7 +389,7 @@ registerLesson({
      ],
      "e": "أعراض."
     },
-    {
+    { "a": 0,
      "q": "sore throat =",
      "o": [
       "a throat that hurts",
@@ -399,7 +399,7 @@ registerLesson({
      ],
      "e": "التهاب الحلق."
     },
-    {
+    { "a": 0,
      "q": "«My nose is running» means ...",
      "o": [
       "I have a cold and my nose is producing liquid",
@@ -409,7 +409,7 @@ registerLesson({
      ],
      "e": "زكام وسيلان الأنف."
     },
-    {
+    { "a": 0,
      "q": "a prescription (n.) =",
      "o": [
       "a doctor's written order for medicine",
@@ -419,7 +419,7 @@ registerLesson({
      ],
      "e": "روشتة."
     },
-    {
+    { "a": 0,
      "q": "a stethoscope (n.) =",
      "o": [
       "a tool for listening to the chest",
@@ -429,7 +429,7 @@ registerLesson({
      ],
      "e": "سماعة الطبيب."
     },
-    {
+    { "a": 0,
      "q": "miserable (adj.) =",
      "o": [
       "very unhappy and uncomfortable",
@@ -439,7 +439,7 @@ registerLesson({
      ],
      "e": "بائس."
     },
-    {
+    { "a": 0,
      "q": "severe (adj.) =",
      "o": [
       "very serious",
@@ -449,7 +449,7 @@ registerLesson({
      ],
      "e": "شديد."
     },
-    {
+    { "a": 0,
      "q": "to recover (v.) =",
      "o": [
       "to become healthy again",
@@ -459,7 +459,7 @@ registerLesson({
      ],
      "e": "يتعافى."
     },
-    {
+    { "a": 0,
      "q": "an appointment (n.) =",
      "o": [
       "an arranged time to see a doctor",
@@ -469,7 +469,7 @@ registerLesson({
      ],
      "e": "موعد."
     },
-    {
+    { "a": 0,
      "q": "«viral» in «a viral cold» means ...",
      "o": [
       "caused by a virus",
@@ -484,7 +484,7 @@ registerLesson({
   {
    "name": "Writing a hook and a title",
    "questions": [
-    {
+    { "a": 0,
      "q": "A good hook is ...",
      "o": [
       "an opening sentence that makes the reader want to continue",
@@ -494,7 +494,7 @@ registerLesson({
      ],
      "e": "جملة جاذبة."
     },
-    {
+    { "a": 0,
      "q": "Which opening is the best hook for a post about relaxing?",
      "o": [
       "Have you ever finished a long day and felt you had no energy left?",
@@ -504,7 +504,7 @@ registerLesson({
      ],
      "e": "سؤال جاذب."
     },
-    {
+    { "a": 0,
      "q": "Which title is the most engaging?",
      "o": [
       "Five Simple Ways I Relax After a Busy Day",
@@ -514,7 +514,7 @@ registerLesson({
      ],
      "e": "عنوان جاذب."
     },
-    {
+    { "a": 0,
      "q": "A title with a question can ...",
      "o": [
       "make readers curious",
@@ -524,7 +524,7 @@ registerLesson({
      ],
      "e": "يثير الفضول."
     },
-    {
+    { "a": 0,
      "q": "Which title matches the model post?",
      "o": [
       "My Unwelcome Visitor: A Recent Cold Experience",
@@ -534,7 +534,7 @@ registerLesson({
      ],
      "e": "عنوان النموذج."
     },
-    {
+    { "a": 0,
      "q": "Using «I» in a blog post is ...",
      "o": [
       "acceptable because it is personal",
@@ -544,7 +544,7 @@ registerLesson({
      ],
      "e": "مقبول."
     },
-    {
+    { "a": 0,
      "q": "A catchy title should be ...",
      "o": [
       "short and interesting",
@@ -554,7 +554,7 @@ registerLesson({
      ],
      "e": "قصير ومثير."
     },
-    {
+    { "a": 0,
      "q": "Which is a good final thought?",
      "o": [
       "This experience taught me to value my health.",
@@ -564,7 +564,7 @@ registerLesson({
      ],
      "e": "فكرة ختامية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence invites comments?",
      "o": [
       "Let me know in the comments!",
@@ -574,7 +574,7 @@ registerLesson({
      ],
      "e": "دعوة للتعليق."
     },
-    {
+    { "a": 0,
      "q": "A blog post should focus on ...",
      "o": [
       "one specific topic",
@@ -589,7 +589,7 @@ registerLesson({
   {
    "name": "Linking words and cohesion",
    "questions": [
-    {
+    { "a": 0,
      "q": "«At first I didn't think it was serious. ...... , the symptoms got worse.»",
      "o": [
       "But then",
@@ -599,7 +599,7 @@ registerLesson({
      ],
      "e": "لكن بعد ذلك."
     },
-    {
+    { "a": 0,
      "q": "«I felt terrible. ...... , I decided to see a doctor.»",
      "o": [
       "So",
@@ -609,7 +609,7 @@ registerLesson({
      ],
      "e": "لذلك."
     },
-    {
+    { "a": 0,
      "q": "«...... , after three or four days, I started to feel better.»",
      "o": [
       "Slowly",
@@ -619,7 +619,7 @@ registerLesson({
      ],
      "e": "تدريجيًا."
     },
-    {
+    { "a": 0,
      "q": "«I had a cough. ...... , I had a bad headache.»",
      "o": [
       "In addition",
@@ -629,7 +629,7 @@ registerLesson({
      ],
      "e": "بالإضافة."
     },
-    {
+    { "a": 0,
      "q": "«I rested a lot. ...... , I drank warm liquids.»",
      "o": [
       "Moreover",
@@ -639,7 +639,7 @@ registerLesson({
      ],
      "e": "علاوة على ذلك."
     },
-    {
+    { "a": 0,
      "q": "«...... the medicine, I felt much better.»",
      "o": [
       "Thanks to",
@@ -649,7 +649,7 @@ registerLesson({
      ],
      "e": "بفضل."
     },
-    {
+    { "a": 0,
      "q": "«I was tired, ...... I could not sleep because of the cough.»",
      "o": [
       "and",
@@ -659,7 +659,7 @@ registerLesson({
      ],
      "e": "and = إضافة."
     },
-    {
+    { "a": 0,
      "q": "Which linker shows a result?",
      "o": [
       "so",
@@ -669,7 +669,7 @@ registerLesson({
      ],
      "e": "so."
     },
-    {
+    { "a": 0,
      "q": "Which linker shows contrast?",
      "o": [
       "however",
@@ -679,7 +679,7 @@ registerLesson({
      ],
      "e": "however."
     },
-    {
+    { "a": 0,
      "q": "Which linker introduces an example?",
      "o": [
       "for example",
@@ -749,7 +749,7 @@ registerLesson({
   {
    "name": "Grammar for writing",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the model, which tense tells the main story?",
      "o": [
       "the past simple",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "الماضي البسيط."
     },
-    {
+    { "a": 0,
      "q": "«He asked me how long I ...... bad.» (past perfect)",
      "o": [
       "had felt",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "had felt."
     },
-    {
+    { "a": 0,
      "q": "«I ...... to feel much better after a few days.» (past simple of «start»)",
      "o": [
       "started",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "started."
     },
-    {
+    { "a": 0,
      "q": "«The waiting room ...... full of sick people.»",
      "o": [
       "was",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "was."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct — in «My Blog Post»?",
      "o": [
       "I didn't think it was very serious at first.",
@@ -799,7 +799,7 @@ registerLesson({
      ],
      "e": "didn't + inf."
     },
-    {
+    { "a": 0,
      "q": "«The doctor gave me a prescription ...... some medicine.»",
      "o": [
       "for",
@@ -809,7 +809,7 @@ registerLesson({
      ],
      "e": "prescription for."
     },
-    {
+    { "a": 0,
      "q": "«I made an appointment ...... my clinic.»",
      "o": [
       "with",
@@ -819,7 +819,7 @@ registerLesson({
      ],
      "e": "with my clinic."
     },
-    {
+    { "a": 0,
      "q": "«He listened to my chest ...... a stethoscope.»",
      "o": [
       "with",
@@ -829,7 +829,7 @@ registerLesson({
      ],
      "e": "with."
     },
-    {
+    { "a": 0,
      "q": "«It was difficult to sleep ...... the cough.»",
      "o": [
       "because of",
@@ -839,7 +839,7 @@ registerLesson({
      ],
      "e": "because of + noun."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the present perfect correctly in a blog post?",
      "o": [
       "I have never felt so tired.",
@@ -854,7 +854,7 @@ registerLesson({
   {
    "name": "Plan your own post",
    "questions": [
-    {
+    { "a": 0,
      "q": "The writing task asks for a post of ...",
      "o": [
       "180–200 words",
@@ -864,7 +864,7 @@ registerLesson({
      ],
      "e": "١٨٠–٢٠٠ كلمة."
     },
-    {
+    { "a": 0,
      "q": "The writing task title is ...",
      "o": [
       "My Favorite Way to Relax After a Busy Day",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "عنوان المهمة."
     },
-    {
+    { "a": 0,
      "q": "Which plan fits the task best?",
      "o": [
       "title, introduction, two body paragraphs, conclusion",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "خطة مناسبة."
     },
-    {
+    { "a": 0,
      "q": "Which detail belongs in a post about relaxing?",
      "o": [
       "I listen to music and walk by the river.",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "تفصيل مناسب."
     },
-    {
+    { "a": 0,
      "q": "Which opening sentence fits the task?",
      "o": [
       "After a long day, everyone needs a way to switch off.",
@@ -904,7 +904,7 @@ registerLesson({
      ],
      "e": "افتتاحية مناسبة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a good final thought for that post?",
      "o": [
       "Finding time to relax makes the next day easier.",
@@ -914,7 +914,7 @@ registerLesson({
      ],
      "e": "خاتمة مناسبة."
     },
-    {
+    { "a": 0,
      "q": "How many main ideas should a 180-word post develop?",
      "o": [
       "one or two",
@@ -924,7 +924,7 @@ registerLesson({
      ],
      "e": "فكرة أو فكرتان."
     },
-    {
+    { "a": 0,
      "q": "Which register suits the post?",
      "o": [
       "informal or semi-formal",
@@ -934,7 +934,7 @@ registerLesson({
      ],
      "e": "غير رسمي."
     },
-    {
+    { "a": 0,
      "q": "Why should you read your post aloud before publishing?",
      "o": [
       "to check the flow and catch mistakes",
@@ -944,7 +944,7 @@ registerLesson({
      ],
      "e": "لمراجعة السلاسة."
     },
-    {
+    { "a": 0,
      "q": "What makes a blog post engaging?",
      "o": [
       "personal details, questions and a clear structure",
@@ -959,7 +959,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What are the four parts of a blog post?",
      "o": [
       "title, introduction, main body, conclusion",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "أربعة أجزاء."
     },
-    {
+    { "a": 0,
      "q": "What is the purpose of the headline?",
      "o": [
       "to attract readers to click",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "جذب القارئ."
     },
-    {
+    { "a": 0,
      "q": "What did the model writer catch?",
      "o": [
       "a severe viral cold",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "زكام فيروسي."
     },
-    {
+    { "a": 0,
      "q": "What did the doctor tell the writer to do?",
      "o": [
       "rest and drink warm liquids",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "الراحة والسوائل."
     },
-    {
+    { "a": 0,
      "q": "Which word means «very serious»?",
      "o": [
       "severe",
@@ -1009,7 +1009,7 @@ registerLesson({
      ],
      "e": "severe."
     },
-    {
+    { "a": 0,
      "q": "Which word from the unit means a doctor’s order for medicine?",
      "o": [
       "prescription",
@@ -1019,7 +1019,7 @@ registerLesson({
      ],
      "e": "From the book, Unit 1."
     },
-    {
+    { "a": 0,
      "q": "A blog post should end with ...",
      "o": [
       "a conclusion and often a question",
@@ -1029,7 +1029,7 @@ registerLesson({
      ],
      "e": "خاتمة وسؤال."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the best hook?",
      "o": [
       "Have you ever wondered how to relax after a busy day?",
@@ -1039,7 +1039,7 @@ registerLesson({
      ],
      "e": "سؤال جاذب."
     },
-    {
+    { "a": 0,
      "q": "How many words does the writing task require?",
      "o": [
       "180–200",
@@ -1049,7 +1049,7 @@ registerLesson({
      ],
      "e": "١٨٠–٢٠٠."
     },
-    {
+    { "a": 0,
      "q": "Lesson 5 focuses on ...",
      "o": [
       "writing a blog post",

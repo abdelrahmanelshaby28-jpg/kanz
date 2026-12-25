@@ -73,7 +73,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Hospitality means ...",
      "o": [
       "friendly and welcoming treatment of guests",
@@ -83,7 +83,7 @@ registerLesson({
      ],
      "e": "الضيافة."
     },
-    {
+    { "a": 0,
      "q": "In an individualistic society, people usually put ... first.",
      "o": [
       "the individual",
@@ -93,7 +93,7 @@ registerLesson({
      ],
      "e": "الفرد."
     },
-    {
+    { "a": 0,
      "q": "In a collectivist society, people usually put ... first.",
      "o": [
       "the group",
@@ -103,7 +103,7 @@ registerLesson({
      ],
      "e": "الجماعة."
     },
-    {
+    { "a": 0,
      "q": "A «spontaneous» gesture is one that is ...",
      "o": [
       "done naturally without planning",
@@ -113,7 +113,7 @@ registerLesson({
      ],
      "e": "عفوي."
     },
-    {
+    { "a": 0,
      "q": "Which word means «behaving as if you are better than others»?",
      "o": [
       "patronizing",
@@ -123,7 +123,7 @@ registerLesson({
      ],
      "e": "patronizing."
     },
-    {
+    { "a": 0,
      "q": "To «go to great lengths» means to ...",
      "o": [
       "make a great effort",
@@ -133,7 +133,7 @@ registerLesson({
      ],
      "e": "يبذل جهدًا كبيرًا."
     },
-    {
+    { "a": 0,
      "q": "Which word is the opposite of «polite»?",
      "o": [
       "impolite",
@@ -143,7 +143,7 @@ registerLesson({
      ],
      "e": "impolite."
     },
-    {
+    { "a": 0,
      "q": "Which drink is mentioned as a sign of hospitality in Morocco?",
      "o": [
       "mint tea",
@@ -153,7 +153,7 @@ registerLesson({
      ],
      "e": "شاي النعناع."
     },
-    {
+    { "a": 0,
      "q": "A dinner party is an example of ... hospitality.",
      "o": [
       "planned",
@@ -163,7 +163,7 @@ registerLesson({
      ],
      "e": "مخطَّطة."
     },
-    {
+    { "a": 0,
      "q": "Understanding other customs helps us show ...",
      "o": [
       "respect",
@@ -178,7 +178,7 @@ registerLesson({
   {
    "name": "Reading: individualistic vs collectivist",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the main difference between individualistic and collectivist societies regarding hospitality?",
      "o": [
       "Hospitality is planned in individualistic societies, while it is a way of life in collectivist societies.",
@@ -188,7 +188,7 @@ registerLesson({
      ],
      "e": "مخطَّطة مقابل أسلوب حياة."
     },
-    {
+    { "a": 0,
      "q": "In individualistic countries like the United States, hospitality is often planned on ...",
      "o": [
       "a specific event such as a dinner party",
@@ -198,7 +198,7 @@ registerLesson({
      ],
      "e": "مناسبة محدّدة."
     },
-    {
+    { "a": 0,
      "q": "In individualistic countries, guests might be expected to ...",
      "o": [
       "pay for their own meals at a restaurant",
@@ -208,7 +208,7 @@ registerLesson({
      ],
      "e": "يدفعوا لأنفسهم."
     },
-    {
+    { "a": 0,
      "q": "In collectivist societies, hospitality is extended to ...",
      "o": [
       "everyone, including strangers",
@@ -218,7 +218,7 @@ registerLesson({
      ],
      "e": "الجميع."
     },
-    {
+    { "a": 0,
      "q": "In collectivist societies, refusing food can be considered ...",
      "o": [
       "impolite",
@@ -228,7 +228,7 @@ registerLesson({
      ],
      "e": "غير مهذّب."
     },
-    {
+    { "a": 0,
      "q": "In individualistic societies, kindness is often ...",
      "o": [
       "a one-on-one act shown to friends and family",
@@ -238,7 +238,7 @@ registerLesson({
      ],
      "e": "فعل فردي."
     },
-    {
+    { "a": 0,
      "q": "According to the passage, refusing a host's offer of mint tea in Morocco is seen as ...",
      "o": [
       "rude",
@@ -248,7 +248,7 @@ registerLesson({
      ],
      "e": "وقاحة."
     },
-    {
+    { "a": 0,
      "q": "Finishing all the food on your plate shows that ...",
      "o": [
       "you enjoyed the meal",
@@ -258,7 +258,7 @@ registerLesson({
      ],
      "e": "استمتعت."
     },
-    {
+    { "a": 0,
      "q": "Why is paying for someone seen as patronizing in some cultures?",
      "o": [
       "because it can suggest they cannot pay for themselves",
@@ -268,7 +268,7 @@ registerLesson({
      ],
      "e": "قد يُفهم كتعالٍ."
     },
-    {
+    { "a": 0,
      "q": "What is the writer's main purpose?",
      "o": [
       "to explain cultural differences in hospitality and why they matter",
@@ -283,7 +283,7 @@ registerLesson({
   {
    "name": "Reading: details and inference",
    "questions": [
-    {
+    { "a": 0,
      "q": "According to the passage, which culture might see refusing food as impolite?",
      "o": [
       "Middle-Eastern",
@@ -293,7 +293,7 @@ registerLesson({
      ],
      "e": "الشرق الأوسط."
     },
-    {
+    { "a": 0,
      "q": "What is given as a reason for differences in hospitality around the world?",
      "o": [
       "climate, history and social customs",
@@ -303,7 +303,7 @@ registerLesson({
      ],
      "e": "المناخ والتاريخ والعادات."
     },
-    {
+    { "a": 0,
      "q": "... is a common gesture of hospitality in Morocco.",
      "o": [
       "Offering mint tea",
@@ -313,7 +313,7 @@ registerLesson({
      ],
      "e": "شاي النعناع."
     },
-    {
+    { "a": 0,
      "q": "In ... society, kindness is often a one-on-one act.",
      "o": [
       "individualistic",
@@ -323,7 +323,7 @@ registerLesson({
      ],
      "e": "individualistic."
     },
-    {
+    { "a": 0,
      "q": "Which of these is NOT mentioned as a reason for differences in hospitality?",
      "o": [
       "the country's government",
@@ -333,7 +333,7 @@ registerLesson({
      ],
      "e": "الحكومة."
     },
-    {
+    { "a": 0,
      "q": "In collectivist societies, hosts often ...",
      "o": [
       "go to great lengths to make guests comfortable",
@@ -343,7 +343,7 @@ registerLesson({
      ],
      "e": "يبذلون جهدًا."
     },
-    {
+    { "a": 0,
      "q": "The passage suggests that a traveller who refuses mint tea in Morocco may ...",
      "o": [
       "seem rude without meaning to",
@@ -353,7 +353,7 @@ registerLesson({
      ],
      "e": "قد يبدو وقحًا."
     },
-    {
+    { "a": 0,
      "q": "What does the writer say about understanding cultural differences?",
      "o": [
       "it helps us show respect and connect more meaningfully",
@@ -363,7 +363,7 @@ registerLesson({
      ],
      "e": "يساعد على الاحترام."
     },
-    {
+    { "a": 0,
      "q": "Which statement is true about a dinner party in the USA?",
      "o": [
       "Hospitality is usually planned around the event.",
@@ -373,7 +373,7 @@ registerLesson({
      ],
      "e": "مخطَّطة."
     },
-    {
+    { "a": 0,
      "q": "What does «hospitality is a way of life» mean?",
      "o": [
       "it is part of daily life, not a special occasion",
@@ -388,7 +388,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "According to the passage, hospitality in collectivist societies is ...",
      "o": [
       "spontaneous and generous",
@@ -398,7 +398,7 @@ registerLesson({
      ],
      "e": "عفوية وكريمة."
     },
-    {
+    { "a": 0,
      "q": "Which example of a planned hospitality event is given?",
      "o": [
       "a dinner party",
@@ -408,7 +408,7 @@ registerLesson({
      ],
      "e": "dinner party."
     },
-    {
+    { "a": 0,
      "q": "In individualistic countries, paying for someone can be seen as ...",
      "o": [
       "patronizing",
@@ -418,7 +418,7 @@ registerLesson({
      ],
      "e": "patronizing."
     },
-    {
+    { "a": 0,
      "q": "What can refusing a host's food show in some cultures?",
      "o": [
       "disrespect",
@@ -428,7 +428,7 @@ registerLesson({
      ],
      "e": "عدم احترام."
     },
-    {
+    { "a": 0,
      "q": "Which two kinds of society are compared?",
      "o": [
       "individualistic and collectivist",
@@ -438,7 +438,7 @@ registerLesson({
      ],
      "e": "فردية وجماعية."
     },
-    {
+    { "a": 0,
      "q": "What should a traveller do when offered food in a collectivist home?",
      "o": [
       "accept it politely",
@@ -448,7 +448,7 @@ registerLesson({
      ],
      "e": "يقبل بمهذّبية."
     },
-    {
+    { "a": 0,
      "q": "Which detail shows generosity in collectivist societies?",
      "o": [
       "hosts make sure guests are well-fed",
@@ -458,7 +458,7 @@ registerLesson({
      ],
      "e": "إشباع الضيف."
     },
-    {
+    { "a": 0,
      "q": "The passage compares hospitality in ...",
      "o": [
       "the United States and parts of Africa",
@@ -468,7 +468,7 @@ registerLesson({
      ],
      "e": "أمريكا وأفريقيا."
     },
-    {
+    { "a": 0,
      "q": "Which statement is NOT supported by the passage?",
      "o": [
       "Collectivist societies dislike strangers.",
@@ -478,7 +478,7 @@ registerLesson({
      ],
      "e": "غير مدعوم."
     },
-    {
+    { "a": 0,
      "q": "What is the best title for the passage?",
      "o": [
       "Hospitality Across Cultures",
@@ -493,7 +493,7 @@ registerLesson({
   {
    "name": "Answer the questions (3b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "How does hospitality in the United States differ from that in Egypt, based on the passage?",
      "o": [
       "US hospitality is planned around events, while in Egypt it is a way of life extended to strangers.",
@@ -503,7 +503,7 @@ registerLesson({
      ],
      "e": "مقارنة."
     },
-    {
+    { "a": 0,
      "q": "Why is refusing food and drink in some cultures considered rude?",
      "o": [
       "because it can seem to reject the host's generosity",
@@ -513,7 +513,7 @@ registerLesson({
      ],
      "e": "رفض الكرم."
     },
-    {
+    { "a": 0,
      "q": "What does the passage say about the role of food in hospitality?",
      "o": [
       "food and drink are key parts of generosity",
@@ -523,7 +523,7 @@ registerLesson({
      ],
      "e": "جوهر الكرم."
     },
-    {
+    { "a": 0,
      "q": "Why is it important to understand cultural differences in hospitality?",
      "o": [
       "it helps us show respect and connect meaningfully",
@@ -533,7 +533,7 @@ registerLesson({
      ],
      "e": "الاحترام والتواصل."
     },
-    {
+    { "a": 0,
      "q": "Which cultural practice would surprise a visitor from an individualistic country?",
      "o": [
       "hosts insisting that a stranger stay for dinner",
@@ -543,7 +543,7 @@ registerLesson({
      ],
      "e": "إصرار المضيف."
     },
-    {
+    { "a": 0,
      "q": "What does «refusing food can be considered impolite» tell us?",
      "o": [
       "accepting food is a way of showing respect",
@@ -553,7 +553,7 @@ registerLesson({
      ],
      "e": "القبول احترام."
     },
-    {
+    { "a": 0,
      "q": "Which behaviour would be polite in a collectivist home?",
      "o": [
       "eating what the host offers and thanking them",
@@ -563,7 +563,7 @@ registerLesson({
      ],
      "e": "تناول ما يُقدَّم."
     },
-    {
+    { "a": 0,
      "q": "Which behaviour would be normal in an individualistic restaurant?",
      "o": [
       "each person paying for their own meal",
@@ -573,7 +573,7 @@ registerLesson({
      ],
      "e": "الدفع المنفصل."
     },
-    {
+    { "a": 0,
      "q": "What is the connection between climate and hospitality in the passage?",
      "o": [
       "differences are linked to climate among other factors",
@@ -583,7 +583,7 @@ registerLesson({
      ],
      "e": "أحد العوامل."
     },
-    {
+    { "a": 0,
      "q": "What does the writer want travellers to do?",
      "o": [
       "be aware of different customs and respect them",
@@ -598,7 +598,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Individualistic» societies stress ...",
      "o": [
       "personal independence",
@@ -608,7 +608,7 @@ registerLesson({
      ],
      "e": "الاستقلال الشخصي."
     },
-    {
+    { "a": 0,
      "q": "«Collectivist» societies stress ...",
      "o": [
       "the group and shared responsibility",
@@ -618,7 +618,7 @@ registerLesson({
      ],
      "e": "الجماعة."
     },
-    {
+    { "a": 0,
      "q": "A «spontaneous» invitation is one you ...",
      "o": [
       "did not plan",
@@ -628,7 +628,7 @@ registerLesson({
      ],
      "e": "غير مخطَّطة."
     },
-    {
+    { "a": 0,
      "q": "Calling someone «patronizing» means they ...",
      "o": [
       "talk down to others",
@@ -638,7 +638,7 @@ registerLesson({
      ],
      "e": "يتعالى."
     },
-    {
+    { "a": 0,
      "q": "«To go to great lengths» is closest in meaning to ...",
      "o": [
       "to make every effort",
@@ -648,7 +648,7 @@ registerLesson({
      ],
      "e": "يبذل كل جهد."
     },
-    {
+    { "a": 0,
      "q": "«Well-fed» means ...",
      "o": [
       "given plenty of good food",
@@ -658,7 +658,7 @@ registerLesson({
      ],
      "e": "مُطعَم جيدًا."
     },
-    {
+    { "a": 0,
      "q": "«Impolite» is the opposite of ...",
      "o": [
       "polite",
@@ -668,7 +668,7 @@ registerLesson({
      ],
      "e": "polite."
     },
-    {
+    { "a": 0,
      "q": "Which phrase in the passage is linked to a country’s history and customs?",
      "o": [
       "social customs",
@@ -678,7 +678,7 @@ registerLesson({
      ],
      "e": "From the book, page 64."
     },
-    {
+    { "a": 0,
      "q": "«One-on-one act» means an act ...",
      "o": [
       "between one person and another",
@@ -688,7 +688,7 @@ registerLesson({
      ],
      "e": "بين شخصين."
     },
-    {
+    { "a": 0,
      "q": "«Meaningfully» means ...",
      "o": [
       "in a way that has real importance",
@@ -703,7 +703,7 @@ registerLesson({
   {
    "name": "Comparison language",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which word introduces a contrast?",
      "o": [
       "In contrast",
@@ -713,7 +713,7 @@ registerLesson({
      ],
      "e": "In contrast."
     },
-    {
+    { "a": 0,
      "q": "Which word can replace «whereas»?",
      "o": [
       "while",
@@ -723,7 +723,7 @@ registerLesson({
      ],
      "e": "while."
     },
-    {
+    { "a": 0,
      "q": "«Hospitality is planned in the US, ... in Africa it is a way of life.»",
      "o": [
       "whereas",
@@ -733,7 +733,7 @@ registerLesson({
      ],
      "e": "whereas."
     },
-    {
+    { "a": 0,
      "q": "Which sentence compares two cultures correctly?",
      "o": [
       "Unlike the US, parts of Africa extend hospitality to strangers.",
@@ -743,7 +743,7 @@ registerLesson({
      ],
      "e": "Unlike."
     },
-    {
+    { "a": 0,
      "q": "Which word shows similarity?",
      "o": [
       "Similarly",
@@ -753,7 +753,7 @@ registerLesson({
      ],
      "e": "Similarly."
     },
-    {
+    { "a": 0,
      "q": "«..., for instance, refusing mint tea is rude.» Which phrase fits?",
      "o": [
       "In Morocco",
@@ -763,7 +763,7 @@ registerLesson({
      ],
      "e": "In Morocco."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «while» correctly?",
      "o": [
       "While American hospitality is planned, African hospitality is spontaneous.",
@@ -773,7 +773,7 @@ registerLesson({
      ],
      "e": "while = بينما."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «in contrast» correctly?",
      "o": [
       "In contrast, collectivist societies welcome strangers.",
@@ -783,7 +783,7 @@ registerLesson({
      ],
      "e": "In contrast."
     },
-    {
+    { "a": 0,
      "q": "Which phrase means «on the other hand»?",
      "o": [
       "By contrast",
@@ -793,7 +793,7 @@ registerLesson({
      ],
      "e": "By contrast."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «both» correctly?",
      "o": [
       "Both cultures value hospitality, but they express it differently.",
@@ -808,7 +808,7 @@ registerLesson({
   {
    "name": "Passive and impersonal forms",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Paying for someone can be seen as patronizing.» This is ...",
      "o": [
       "a passive construction",
@@ -818,7 +818,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«Refusing food can be considered impolite.» Which form is used?",
      "o": [
       "passive with «considered»",
@@ -828,7 +828,7 @@ registerLesson({
      ],
      "e": "passive."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about hospitality being appreciated is correct?",
      "o": [
       "Hospitality is appreciated around the world.",
@@ -838,7 +838,7 @@ registerLesson({
      ],
      "e": "is appreciated."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the differences being linked is correct?",
      "o": [
       "These differences are often linked to history.",
@@ -848,7 +848,7 @@ registerLesson({
      ],
      "e": "are linked."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about mint tea is correct?",
      "o": [
       "Mint tea is offered to every guest in Morocco.",
@@ -858,7 +858,7 @@ registerLesson({
      ],
      "e": "is offered."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about guests being expected is correct?",
      "o": [
       "Guests are expected to arrive on time.",
@@ -868,7 +868,7 @@ registerLesson({
      ],
      "e": "are expected."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about finishing food is correct?",
      "o": [
       "Finishing all the food shows that you enjoyed the meal.",
@@ -878,7 +878,7 @@ registerLesson({
      ],
      "e": "subject + shows."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «can be» correctly?",
      "o": [
       "It can be considered rude to refuse tea.",
@@ -888,7 +888,7 @@ registerLesson({
      ],
      "e": "can be + p.p."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about understanding differences is correct?",
      "o": [
       "Understanding these differences is important.",
@@ -898,7 +898,7 @@ registerLesson({
      ],
      "e": "Gerund + is."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct — in «Welcoming Strangers»?",
      "o": [
       "Hosts often go to great lengths to make guests comfortable.",
@@ -913,7 +913,7 @@ registerLesson({
   {
    "name": "Etiquette situations",
    "questions": [
-    {
+    { "a": 0,
      "q": "You are offered mint tea in a Moroccan home. The polite response is to ...",
      "o": [
       "accept it and thank your host",
@@ -923,7 +923,7 @@ registerLesson({
      ],
      "e": "القبول."
     },
-    {
+    { "a": 0,
      "q": "Your host in a collectivist culture keeps filling your plate. You should ...",
      "o": [
       "eat what you can and thank them warmly",
@@ -933,7 +933,7 @@ registerLesson({
      ],
      "e": "بمهذّبية."
     },
-    {
+    { "a": 0,
      "q": "You invite friends for dinner at home in an individualistic country. This is ...",
      "o": [
       "planned hospitality",
@@ -943,7 +943,7 @@ registerLesson({
      ],
      "e": "ضيافة مخطَّطة."
     },
-    {
+    { "a": 0,
      "q": "A guest arrives at your door unexpectedly. Hospitality shown now is ...",
      "o": [
       "spontaneous",
@@ -953,7 +953,7 @@ registerLesson({
      ],
      "e": "عفوية."
     },
-    {
+    { "a": 0,
      "q": "You visit a country where shoes are removed at the door. You should ...",
      "o": [
       "follow the custom",
@@ -963,7 +963,7 @@ registerLesson({
      ],
      "e": "اتّباع العرف."
     },
-    {
+    { "a": 0,
      "q": "In a restaurant with friends in the US, splitting the bill is ...",
      "o": [
       "normal and acceptable",
@@ -973,7 +973,7 @@ registerLesson({
      ],
      "e": "عادي."
     },
-    {
+    { "a": 0,
      "q": "Which action would be most respectful to a host who cooked for hours?",
      "o": [
       "complimenting the food and eating it",
@@ -983,7 +983,7 @@ registerLesson({
      ],
      "e": "المجاملة والأكل."
     },
-    {
+    { "a": 0,
      "q": "What should you do if you cannot eat a dish for health reasons?",
      "o": [
       "explain politely and thank the host",
@@ -993,7 +993,7 @@ registerLesson({
      ],
      "e": "شرح مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows respect for a custom?",
      "o": [
       "I'll take my shoes off, as everyone here does.",
@@ -1003,7 +1003,7 @@ registerLesson({
      ],
      "e": "احترام العرف."
     },
-    {
+    { "a": 0,
      "q": "What is the best way to learn a country's customs before travelling?",
      "o": [
       "read about them and ask people who have been there",
@@ -1018,7 +1018,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is the key difference between the two kinds of society?",
      "o": [
       "planned hospitality vs a way of life",
@@ -1028,7 +1028,7 @@ registerLesson({
      ],
      "e": "الفرق الأساسي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: in which society is kindness a one-on-one act?",
      "o": [
       "individualistic",
@@ -1038,7 +1038,7 @@ registerLesson({
      ],
      "e": "individualistic."
     },
-    {
+    { "a": 0,
      "q": "In the revision: refusing mint tea in Morocco is ...",
      "o": [
       "rude",
@@ -1048,7 +1048,7 @@ registerLesson({
      ],
      "e": "وقاحة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: finishing all your food shows ...",
      "o": [
       "you enjoyed the meal",
@@ -1058,7 +1058,7 @@ registerLesson({
      ],
      "e": "استمتاع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what are the differences in hospitality linked to?",
      "o": [
       "history, social customs and climate",
@@ -1068,7 +1068,7 @@ registerLesson({
      ],
      "e": "عدة عوامل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «spontaneous» mean?",
      "o": [
       "not planned",
@@ -1078,7 +1078,7 @@ registerLesson({
      ],
      "e": "عفوي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «patronizing» mean?",
      "o": [
       "talking down to others",
@@ -1088,7 +1088,7 @@ registerLesson({
      ],
      "e": "متعالٍ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why should travellers learn about customs?",
      "o": [
       "to show respect and connect",
@@ -1098,7 +1098,7 @@ registerLesson({
      ],
      "e": "الاحترام."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which drink is a sign of hospitality in Morocco?",
      "o": [
       "mint tea",
@@ -1108,7 +1108,7 @@ registerLesson({
      ],
      "e": "شاي النعناع."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Welcoming Strangers»: Lesson 4 is called ...",
      "o": [
       "Welcoming Strangers",

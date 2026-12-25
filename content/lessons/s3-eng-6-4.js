@@ -86,7 +86,7 @@ registerLesson({
   {
    "name": "Reading: comprehension (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What challenges do people face when making plans?",
      "o": [
       "packed schedules and too many entertainment options",
@@ -96,7 +96,7 @@ registerLesson({
      ],
      "e": "جداول مزدحمة وخيارات كثيرة."
     },
-    {
+    { "a": 0,
      "q": "What happens in our brains when we socialize with friends?",
      "o": [
       "they release chemicals that make us feel happy and relaxed",
@@ -106,7 +106,7 @@ registerLesson({
      ],
      "e": "كيماويات تُسعد وتُريح."
     },
-    {
+    { "a": 0,
      "q": "How does hanging out help us develop as people?",
      "o": [
       "we practise communication, compromise and empathy",
@@ -116,7 +116,7 @@ registerLesson({
      ],
      "e": "نتعلّم التواصل والتسوية والتعاطف."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of the final paragraph?",
      "o": [
       "the effort to hang out is worth it because connection makes life meaningful",
@@ -126,7 +126,7 @@ registerLesson({
      ],
      "e": "الجهد يستحق."
     },
-    {
+    { "a": 0,
      "q": "According to the text, socializing is ...",
      "o": [
       "essential for mental and physical well-being",
@@ -136,7 +136,7 @@ registerLesson({
      ],
      "e": "أساسي للصحة."
     },
-    {
+    { "a": 0,
      "q": "What does regular social interaction do to the immune system?",
      "o": [
       "it boosts it",
@@ -146,7 +146,7 @@ registerLesson({
      ],
      "e": "يقوّيه."
     },
-    {
+    { "a": 0,
      "q": "What do people with strong friendships tend to be better at?",
      "o": [
       "handling life challenges",
@@ -156,7 +156,7 @@ registerLesson({
      ],
      "e": "مواجهة تحديات الحياة."
     },
-    {
+    { "a": 0,
      "q": "Why do friend groups change as we get older?",
      "o": [
       "people move away, start jobs or develop new interests",
@@ -166,7 +166,7 @@ registerLesson({
      ],
      "e": "الانتقال والعمل والاهتمامات."
     },
-    {
+    { "a": 0,
      "q": "What does the writer advise us to do when a friend suggests hanging out?",
      "o": [
       "remember that we are investing in our health and happiness",
@@ -176,7 +176,7 @@ registerLesson({
      ],
      "e": "نتذكّر أننا نستثمر في صحتنا."
     },
-    {
+    { "a": 0,
      "q": "Which examples of hanging out does the text give?",
      "o": [
       "having coffee, going to a movie or talking on a park bench",
@@ -191,7 +191,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "According to the text, what is the main benefit of socializing with friends?",
      "o": [
       "it reduces stress and boosts our immune system",
@@ -201,7 +201,7 @@ registerLesson({
      ],
      "e": "يقلّل التوتّر ويقوّي المناعة."
     },
-    {
+    { "a": 0,
      "q": "How does technology affect friendships, according to the passage?",
      "o": [
       "it helps people stay connected but can replace in-person meetings",
@@ -211,7 +211,7 @@ registerLesson({
      ],
      "e": "تساعد لكن قد تحلّ محلّ اللقاء المباشر."
     },
-    {
+    { "a": 0,
      "q": "Why do friend groups sometimes change as people get older?",
      "o": [
       "life changes like moving or new jobs can shift social circles",
@@ -221,7 +221,7 @@ registerLesson({
      ],
      "e": "تغيّرات الحياة تُبدّل الدوائر الاجتماعية."
     },
-    {
+    { "a": 0,
      "q": "The writer's attitude towards hanging out is ...",
      "o": [
       "strongly positive",
@@ -231,7 +231,7 @@ registerLesson({
      ],
      "e": "إيجابي بقوة."
     },
-    {
+    { "a": 0,
      "q": "What does the passage say about technology and face-to-face meetings?",
      "o": [
       "some people prefer online interaction to face-to-face meetings",
@@ -241,7 +241,7 @@ registerLesson({
      ],
      "e": "بعضهم يفضّل الإلكتروني."
     },
-    {
+    { "a": 0,
      "q": "What is described as «overwhelming»?",
      "o": [
       "choosing from many entertainment options",
@@ -251,7 +251,7 @@ registerLesson({
      ],
      "e": "كثرة خيارات الترفيه."
     },
-    {
+    { "a": 0,
      "q": "The text suggests that maintaining old friendships requires ...",
      "o": [
       "effort",
@@ -261,7 +261,7 @@ registerLesson({
      ],
      "e": "جهد."
     },
-    {
+    { "a": 0,
      "q": "Which statement best matches the passage?",
      "o": [
       "Socializing is an investment in health and happiness.",
@@ -271,7 +271,7 @@ registerLesson({
      ],
      "e": "استثمار في الصحة والسعادة."
     },
-    {
+    { "a": 0,
      "q": "What does the passage say about chemicals released in the brain?",
      "o": [
       "they make us feel happy and relaxed",
@@ -281,7 +281,7 @@ registerLesson({
      ],
      "e": "تُسعد وتُريح."
     },
-    {
+    { "a": 0,
      "q": "The tone of the last paragraph is ...",
      "o": [
       "encouraging",
@@ -296,7 +296,7 @@ registerLesson({
   {
    "name": "Vocabulary: match the definitions (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «interaction» mean?",
      "o": [
       "communication or involvement between people",
@@ -306,7 +306,7 @@ registerLesson({
      ],
      "e": "تفاعل بين الناس."
     },
-    {
+    { "a": 0,
      "q": "What does «compromise» mean?",
      "o": [
       "an agreement where each side gives up part of what they want",
@@ -316,7 +316,7 @@ registerLesson({
      ],
      "e": "تسوية."
     },
-    {
+    { "a": 0,
      "q": "What does «packed» mean?",
      "o": [
       "very full; crowded",
@@ -326,7 +326,7 @@ registerLesson({
      ],
      "e": "مزدحم."
     },
-    {
+    { "a": 0,
      "q": "What does «destructive» mean?",
      "o": [
       "causing great damage or harm",
@@ -336,7 +336,7 @@ registerLesson({
      ],
      "e": "مدمّر."
     },
-    {
+    { "a": 0,
      "q": "What does «overwhelming» mean?",
      "o": [
       "so strong that it is hard to deal with",
@@ -346,7 +346,7 @@ registerLesson({
      ],
      "e": "مربك/طاغٍ."
     },
-    {
+    { "a": 0,
      "q": "What does «entertainment» mean?",
      "o": [
       "activities that amuse or interest people",
@@ -356,7 +356,7 @@ registerLesson({
      ],
      "e": "ترفيه."
     },
-    {
+    { "a": 0,
      "q": "What does «empathy» mean?",
      "o": [
       "understanding and sharing another person's feelings",
@@ -366,7 +366,7 @@ registerLesson({
      ],
      "e": "تعاطف."
     },
-    {
+    { "a": 0,
      "q": "What does «boost» mean?",
      "o": [
       "improve or increase something",
@@ -376,7 +376,7 @@ registerLesson({
      ],
      "e": "يرفع/يقوّي."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 90: «Another ...... is that as we get older, our friend groups often change.»",
      "o": [
       "challenge",
@@ -386,7 +386,7 @@ registerLesson({
      ],
      "e": "From the book, page 90."
     },
-    {
+    { "a": 0,
      "q": "What does «worth it» mean?",
      "o": [
       "good enough to justify the effort",
@@ -401,7 +401,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Our brains release chemicals that make us feel happy.» The chemicals are ...",
      "o": [
       "natural substances produced by the body",
@@ -411,7 +411,7 @@ registerLesson({
      ],
      "e": "مواد طبيعية في الجسم."
     },
-    {
+    { "a": 0,
      "q": "The text says that as we get older, our friend groups often ......",
      "o": [
       "change",
@@ -421,7 +421,7 @@ registerLesson({
      ],
      "e": "يجدون صعوبة."
     },
-    {
+    { "a": 0,
      "q": "«It's easier to stay in touch through social media.» «Stay in touch» means ...",
      "o": [
       "keep in contact",
@@ -431,7 +431,7 @@ registerLesson({
      ],
      "e": "البقاء على تواصل."
     },
-    {
+    { "a": 0,
      "q": "«These moments of connection are what make life meaningful.» «Meaningful» means ...",
      "o": [
       "full of importance and value",
@@ -441,7 +441,7 @@ registerLesson({
      ],
      "e": "ذات معنى."
     },
-    {
+    { "a": 0,
      "q": "«You're investing in your health.» Here «investing» means ...",
      "o": [
       "putting effort in for future benefit",
@@ -451,7 +451,7 @@ registerLesson({
      ],
      "e": "الاستثمار في المستقبل."
     },
-    {
+    { "a": 0,
      "q": "«Technology can be both beneficial and harmful.» Which pair matches?",
      "o": [
       "beneficial = helpful, harmful = damaging",
@@ -461,7 +461,7 @@ registerLesson({
      ],
      "e": "نافع/ضارّ."
     },
-    {
+    { "a": 0,
      "q": "«Some people prefer online interaction to face-to-face meetings.» This means they ...",
      "o": [
       "like online contact more than meeting in person",
@@ -471,7 +471,7 @@ registerLesson({
      ],
      "e": "يفضّلون الإلكتروني."
     },
-    {
+    { "a": 0,
      "q": "«We sometimes need to make an effort to maintain old friendships.» «Make an effort» means ...",
      "o": [
       "try hard",
@@ -481,7 +481,7 @@ registerLesson({
      ],
      "e": "يبذل جهدًا."
     },
-    {
+    { "a": 0,
      "q": "«Our friend groups often change.» Here «groups» means ...",
      "o": [
       "circles of friends",
@@ -491,7 +491,7 @@ registerLesson({
      ],
      "e": "دوائر الأصدقاء."
     },
-    {
+    { "a": 0,
      "q": "«The effort is always worth it.» This sentence expresses ...",
      "o": [
       "a strong recommendation",
@@ -506,7 +506,7 @@ registerLesson({
   {
    "name": "Health benefits",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which benefit of socializing is physical?",
      "o": [
       "a stronger immune system",
@@ -516,7 +516,7 @@ registerLesson({
      ],
      "e": "مناعة أقوى."
     },
-    {
+    { "a": 0,
      "q": "Which benefit of socializing is mental?",
      "o": [
       "less stress and better mood",
@@ -526,7 +526,7 @@ registerLesson({
      ],
      "e": "أقلّ توتّرًا."
     },
-    {
+    { "a": 0,
      "q": "What does the text say about life length?",
      "o": [
       "social people may live longer",
@@ -536,7 +536,7 @@ registerLesson({
      ],
      "e": "قد يعيشون أطول."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 90: «We sometimes need to make an effort to maintain old ...... while also being open to forming new ones.»",
      "o": [
       "friendships",
@@ -546,7 +546,7 @@ registerLesson({
      ],
      "e": "From the book, page 90."
     },
-    {
+    { "a": 0,
      "q": "What do happy brain chemicals do?",
      "o": [
       "make us feel relaxed",
@@ -556,7 +556,7 @@ registerLesson({
      ],
      "e": "تُريح."
     },
-    {
+    { "a": 0,
      "q": "Which is a physical sign of well-being?",
      "o": [
       "feeling healthy and comfortable",
@@ -566,7 +566,7 @@ registerLesson({
      ],
      "e": "الصحة والراحة."
     },
-    {
+    { "a": 0,
      "q": "Why is face-to-face contact good for health?",
      "o": [
       "it lowers stress through real human presence",
@@ -576,7 +576,7 @@ registerLesson({
      ],
      "e": "حضور إنساني حقيقي."
     },
-    {
+    { "a": 0,
      "q": "What can too little social contact lead to, based on the text?",
      "o": [
       "more stress and loneliness",
@@ -586,7 +586,7 @@ registerLesson({
      ],
      "e": "توتّر ووحدة."
     },
-    {
+    { "a": 0,
      "q": "Which activity gives both fun and health benefits?",
      "o": [
       "playing football with friends",
@@ -596,7 +596,7 @@ registerLesson({
      ],
      "e": "لعب كرة مع الأصدقاء."
     },
-    {
+    { "a": 0,
      "q": "What is the best summary of the health section?",
      "o": [
       "Socializing is medicine for body and mind.",
@@ -611,7 +611,7 @@ registerLesson({
   {
    "name": "Social skills we learn",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which skill do we practise by chatting with friends?",
      "o": [
       "communication",
@@ -621,7 +621,7 @@ registerLesson({
      ],
      "e": "التواصل."
     },
-    {
+    { "a": 0,
      "q": "What does «compromise» look like between friends?",
      "o": [
       "choosing a film both like",
@@ -631,7 +631,7 @@ registerLesson({
      ],
      "e": "تسوية يرضى بها الطرفان."
     },
-    {
+    { "a": 0,
      "q": "What does «empathy» help us do?",
      "o": [
       "understand how a friend feels",
@@ -641,7 +641,7 @@ registerLesson({
      ],
      "e": "فهم مشاعر الآخر."
     },
-    {
+    { "a": 0,
      "q": "Where do these social skills help us later?",
      "o": [
       "in school, at work and in relationships",
@@ -651,7 +651,7 @@ registerLesson({
      ],
      "e": "في الدراسة والعمل والعلاقات."
     },
-    {
+    { "a": 0,
      "q": "Which behaviour shows compromise?",
      "o": [
       "Let's meet at six instead of five, as you asked.",
@@ -661,7 +661,7 @@ registerLesson({
      ],
      "e": "تنازل متبادل."
     },
-    {
+    { "a": 0,
      "q": "Which behaviour shows empathy?",
      "o": [
       "You seem upset. Do you want to talk?",
@@ -671,7 +671,7 @@ registerLesson({
      ],
      "e": "التعاطف."
     },
-    {
+    { "a": 0,
      "q": "Which behaviour shows good communication?",
      "o": [
       "listening, then answering clearly",
@@ -681,7 +681,7 @@ registerLesson({
      ],
      "e": "الاستماع ثم الردّ."
     },
-    {
+    { "a": 0,
      "q": "Why is teamwork easier after practising social skills?",
      "o": [
       "people understand and trust each other",
@@ -691,7 +691,7 @@ registerLesson({
      ],
      "e": "فهم وثقة."
     },
-    {
+    { "a": 0,
      "q": "What does a friend learn by resolving a small conflict?",
      "o": [
       "how to negotiate and forgive",
@@ -701,7 +701,7 @@ registerLesson({
      ],
      "e": "التفاوض والمسامحة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best states the lesson's idea about social skills?",
      "o": [
       "Friendship is practice for life.",
@@ -716,7 +716,7 @@ registerLesson({
   {
    "name": "Challenges: time and technology",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the biggest practical challenge for adults?",
      "o": [
       "packed schedules",
@@ -726,7 +726,7 @@ registerLesson({
      ],
      "e": "الجداول المزدحمة."
     },
-    {
+    { "a": 0,
      "q": "How can technology be beneficial for friendships?",
      "o": [
       "it makes staying in touch easier",
@@ -736,7 +736,7 @@ registerLesson({
      ],
      "e": "تسهّل التواصل."
     },
-    {
+    { "a": 0,
      "q": "How can technology be harmful for friendships?",
      "o": [
       "it may replace in-person meetings",
@@ -746,7 +746,7 @@ registerLesson({
      ],
      "e": "قد تحلّ محلّ اللقاء المباشر."
     },
-    {
+    { "a": 0,
      "q": "What do some people find overwhelming today?",
      "o": [
       "the number of entertainment options",
@@ -756,7 +756,7 @@ registerLesson({
      ],
      "e": "كثرة خيارات الترفيه."
     },
-    {
+    { "a": 0,
      "q": "What is a sensible solution to a packed schedule?",
      "o": [
       "plan short, regular meet-ups",
@@ -766,7 +766,7 @@ registerLesson({
      ],
      "e": "لقاءات قصيرة منتظمة."
     },
-    {
+    { "a": 0,
      "q": "What is a healthy way to use social media?",
      "o": [
       "use it to arrange real meetings",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "لترتيب لقاءات حقيقية."
     },
-    {
+    { "a": 0,
      "q": "Why is choosing an activity sometimes difficult?",
      "o": [
       "too many options make decisions hard",
@@ -786,7 +786,7 @@ registerLesson({
      ],
      "e": "كثرة الخيارات."
     },
-    {
+    { "a": 0,
      "q": "Which sentence offers a balanced view of technology?",
      "o": [
       "It helps us stay connected, but real meetings matter more.",
@@ -796,7 +796,7 @@ registerLesson({
      ],
      "e": "رأي متوازن."
     },
-    {
+    { "a": 0,
      "q": "What should you do if a friend moves to another city?",
      "o": [
       "keep in touch and plan visits",
@@ -806,7 +806,7 @@ registerLesson({
      ],
      "e": "البقاء على تواصل."
     },
-    {
+    { "a": 0,
      "q": "Which challenge is about changing life stages?",
      "o": [
       "new jobs and different interests",
@@ -821,7 +821,7 @@ registerLesson({
   {
    "name": "Essay: how sociable should we be?",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the essay topic in the lesson?",
      "o": [
       "how important it is for a person to be sociable",
@@ -831,7 +831,7 @@ registerLesson({
      ],
      "e": "أهمية أن يكون الإنسان اجتماعيًا."
     },
-    {
+    { "a": 0,
      "q": "How long should the essay be?",
      "o": [
       "about 180 to 200 words",
@@ -841,7 +841,7 @@ registerLesson({
      ],
      "e": "١٨٠–٢٠٠ كلمة."
     },
-    {
+    { "a": 0,
      "q": "Which introduction sentence fits the topic best?",
      "o": [
       "Being sociable is more than a hobby; it shapes our health and our character.",
@@ -851,7 +851,7 @@ registerLesson({
      ],
      "e": "مقدمة مرتبطة بالموضوع."
     },
-    {
+    { "a": 0,
      "q": "Which body paragraph point is strongest?",
      "o": [
       "socializing reduces stress and builds social skills",
@@ -861,7 +861,7 @@ registerLesson({
      ],
      "e": "حجّة قوية."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 90: «Despite these ......, the effort to hang out with friends is always worth it.»",
      "o": [
       "challenges",
@@ -871,7 +871,7 @@ registerLesson({
      ],
      "e": "From the book, page 90."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 90: «You’re not just having fun, you’re ...... in your health and happiness.»",
      "o": [
       "investing",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "From the book, page 90."
     },
-    {
+    { "a": 0,
      "q": "Which conclusion best fits the essay?",
      "o": [
       "In short, a sociable life supports both health and happiness, so balance is worth the effort.",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "خاتمة تلخّص."
     },
-    {
+    { "a": 0,
      "q": "Which vocabulary from the text fits the essay?",
      "o": [
       "well-being, interaction, empathy",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "مفردات الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «compromise» correctly?",
      "o": [
       "A good friendship needs compromise from both sides.",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "compromise from both sides."
     },
-    {
+    { "a": 0,
      "q": "What should a balanced essay include?",
      "o": [
       "benefits and challenges",
@@ -925,7 +925,7 @@ registerLesson({
   {
    "name": "Debate: is online contact enough?",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which argument supports preferring online interaction?",
      "o": [
       "“it’s easier to stay in touch through social media and texting”",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 90–91."
     },
-    {
+    { "a": 0,
      "q": "Which argument supports face-to-face meetings?",
      "o": [
       "“these moments of connection are what make life meaningful”",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 90–91."
     },
-    {
+    { "a": 0,
      "q": "Which sentence politely disagrees in a debate?",
      "o": [
       "I understand that view, but face-to-face contact builds trust faster.",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "اعتراض مهذّب."
     },
-    {
+    { "a": 0,
      "q": "What does the lesson say about online support?",
      "o": [
       "it can provide some support but is not the same as meeting",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "دعم محدود."
     },
-    {
+    { "a": 0,
      "q": "Which evidence from the text could you use in the debate?",
      "o": [
       "socializing reduces stress and boosts the immune system",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "دليل من النصّ."
     },
-    {
+    { "a": 0,
      "q": "What is a fair conclusion for the debate?",
      "o": [
       "online contact helps, but real meetings remain essential",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "خلاصة متوازنة."
     },
-    {
+    { "a": 0,
      "q": "Which question would move the debate forward?",
      "o": [
       "How does a video call differ from sitting together?",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "سؤال بنّاء."
     },
-    {
+    { "a": 0,
      "q": "Which group benefits most from face-to-face time, according to the lesson's logic?",
      "o": [
       "people who feel lonely or anxious",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "من يشعرون بالوحدة."
     },
-    {
+    { "a": 0,
      "q": "Which habit combines technology and real contact well?",
      "o": [
       "messaging friends to arrange a walk together",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "التقنية وسيلة للقاء."
     },
-    {
+    { "a": 0,
      "q": "Which statement about balance is best?",
      "o": [
       "Use technology to keep in touch, and protect time for real meetings.",
@@ -1030,7 +1030,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what does the brain release when we socialize?",
      "o": [
       "chemicals that make us feel happy and relaxed",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "كيماويات تُسعد."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 90: «From the book, pages 90–91: Technology can be both beneficial and harmful – while it’s easier to stay in touch through social media and texting, some people prefer online interaction to face-to-face .......»",
      "o": [
       "meetings",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "From the book, page 90."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «compromise» require?",
      "o": [
       "each side giving up part of what they want",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "تسوية متبادلة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which skill is NOT mentioned as learned from friends?",
      "o": [
       "driving",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "القيادة ليست من الدرس."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what makes plans difficult today?",
      "o": [
       "packed schedules",
@@ -1080,7 +1080,7 @@ registerLesson({
      ],
      "e": "الجداول المزدحمة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does the text say about online interaction?",
      "o": [
       "some people prefer it to face-to-face meetings",
@@ -1090,7 +1090,7 @@ registerLesson({
      ],
      "e": "بعضهم يفضّله."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why do friendships need effort over time?",
      "o": [
       "people move, change jobs and interests",
@@ -1100,7 +1100,7 @@ registerLesson({
      ],
      "e": "تغيّرات الحياة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the main idea of the last paragraph?",
      "o": [
       "connection makes life meaningful, so the effort is worth it",
@@ -1110,7 +1110,7 @@ registerLesson({
      ],
      "e": "التواصل يستحق الجهد."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word means «hard to deal with because it is so strong»?",
      "o": [
       "overwhelming",
@@ -1120,7 +1120,7 @@ registerLesson({
      ],
      "e": "overwhelming."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Why Hanging Out Matters»: Lesson 4 belongs to the unit ...",
      "o": [
       "Let's Hang Out!",

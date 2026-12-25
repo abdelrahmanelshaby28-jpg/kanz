@@ -73,7 +73,7 @@ registerLesson({
   {
    "name": "Reading: answer the questions (5)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which Chinese invention had the greatest impact on the world?",
      "o": [
       "printing, because it spread knowledge",
@@ -83,7 +83,7 @@ registerLesson({
      ],
      "e": "الطباعة لنشر المعرفة."
     },
-    {
+    { "a": 0,
      "q": "How did the Silk Road help connect civilizations?",
      "o": [
       "it carried goods, ideas and technology between distant lands",
@@ -93,7 +93,7 @@ registerLesson({
      ],
      "e": "نقل البضائع والأفكار والتقنية."
     },
-    {
+    { "a": 0,
      "q": "What role did Confucianism play in society?",
      "o": [
       "it shaped morals, respect and good government",
@@ -103,7 +103,7 @@ registerLesson({
      ],
      "e": "شكّلت الأخلاق والاحترام والحكم."
     },
-    {
+    { "a": 0,
      "q": "Why is the Terracotta Army an important archaeological find?",
      "o": [
       "it shows the power, beliefs and craftsmanship of the time",
@@ -113,7 +113,7 @@ registerLesson({
      ],
      "e": "تكشف القوة والمعتقدات والحِرفية."
     },
-    {
+    { "a": 0,
      "q": "What makes Ancient China unique compared to other civilizations?",
      "o": [
       "its long continuous civilisation and many inventions",
@@ -123,7 +123,7 @@ registerLesson({
      ],
      "e": "حضارة طويلة ومخترعات كثيرة."
     },
-    {
+    { "a": 0,
      "q": "Why was China called «The Middle Kingdom»?",
      "o": [
       "it believed itself to be the centre of the world",
@@ -133,7 +133,7 @@ registerLesson({
      ],
      "e": "اعتقدت أنها مركز العالم."
     },
-    {
+    { "a": 0,
      "q": "Which dynasties are mentioned?",
      "o": [
       "Shang, Zhou and Han",
@@ -143,7 +143,7 @@ registerLesson({
      ],
      "e": "Shang وZhou وHan."
     },
-    {
+    { "a": 0,
      "q": "Which rivers helped Chinese agriculture?",
      "o": [
       "the Yellow and the Yangtze",
@@ -153,7 +153,7 @@ registerLesson({
      ],
      "e": "الأصفر واليانغتسي."
     },
-    {
+    { "a": 0,
      "q": "What did merchants carry along the Silk Road?",
      "o": [
       "silk, tea and porcelain",
@@ -163,7 +163,7 @@ registerLesson({
      ],
      "e": "حرير وشاي وخزف."
     },
-    {
+    { "a": 0,
      "q": "What did scholars do with ancient texts?",
      "o": [
       "they studied them and kept knowledge alive",
@@ -178,7 +178,7 @@ registerLesson({
   {
    "name": "Vocabulary: match the meanings (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is a «dynasty»?",
      "o": [
       "a ruler's family line",
@@ -188,7 +188,7 @@ registerLesson({
      ],
      "e": "أسرة حاكمة."
     },
-    {
+    { "a": 0,
      "q": "What is «innovation»?",
      "o": [
       "the act of creating something new",
@@ -198,7 +198,7 @@ registerLesson({
      ],
      "e": "ابتكار."
     },
-    {
+    { "a": 0,
      "q": "What was the «Silk Road»?",
      "o": [
       "a long-distance trade route connecting East and West",
@@ -208,7 +208,7 @@ registerLesson({
      ],
      "e": "طريق الحرير."
     },
-    {
+    { "a": 0,
      "q": "What is «terracotta»?",
      "o": [
       "a type of baked clay used for sculptures",
@@ -218,7 +218,7 @@ registerLesson({
      ],
      "e": "طين محروق."
     },
-    {
+    { "a": 0,
      "q": "What is «porcelain»?",
      "o": [
       "fine ceramic material used for art and dishes",
@@ -228,7 +228,7 @@ registerLesson({
      ],
      "e": "خزف صيني."
     },
-    {
+    { "a": 0,
      "q": "What does «invasion» mean?",
      "o": [
       "an attack by an army entering a country",
@@ -238,7 +238,7 @@ registerLesson({
      ],
      "e": "غزو."
     },
-    {
+    { "a": 0,
      "q": "What is «gunpowder»?",
      "o": [
       "an explosive powder invented in China",
@@ -248,7 +248,7 @@ registerLesson({
      ],
      "e": "بارود."
     },
-    {
+    { "a": 0,
      "q": "What is a «compass» used for?",
      "o": [
       "finding direction",
@@ -258,7 +258,7 @@ registerLesson({
      ],
      "e": "تحديد الاتجاه."
     },
-    {
+    { "a": 0,
      "q": "What is «philosophy»?",
      "o": [
       "the study of ideas about life and knowledge",
@@ -268,7 +268,7 @@ registerLesson({
      ],
      "e": "فلسفة."
     },
-    {
+    { "a": 0,
      "q": "What does «craftsmanship» mean?",
      "o": [
       "skill in making things by hand",
@@ -283,7 +283,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The Great Wall was built mainly to ...",
      "o": [
       "protect China against invasions",
@@ -293,7 +293,7 @@ registerLesson({
      ],
      "e": "الحماية من الغزوات."
     },
-    {
+    { "a": 0,
      "q": "Which invention did not come from Ancient China?",
      "o": [
       "the steam engine",
@@ -303,7 +303,7 @@ registerLesson({
      ],
      "e": "المحرّك البخاري."
     },
-    {
+    { "a": 0,
      "q": "The Silk Road connected China to ...",
      "o": [
       "Asia, Africa and Europe",
@@ -313,7 +313,7 @@ registerLesson({
      ],
      "e": "آسيا وأفريقيا وأوروبا."
     },
-    {
+    { "a": 0,
      "q": "The Terracotta Army was created to ...",
      "o": [
       "guard a tomb",
@@ -323,7 +323,7 @@ registerLesson({
      ],
      "e": "حراسة مقبرة."
     },
-    {
+    { "a": 0,
      "q": "Which four inventions are named in the passage?",
      "o": [
       "paper, printing, gunpowder and the compass",
@@ -333,7 +333,7 @@ registerLesson({
      ],
      "e": "ورق وطباعة وبارود وبوصلة."
     },
-    {
+    { "a": 0,
      "q": "Who was Qin Shi Huang?",
      "o": [
       "China's first emperor",
@@ -343,7 +343,7 @@ registerLesson({
      ],
      "e": "أول إمبراطور للصين."
     },
-    {
+    { "a": 0,
      "q": "What is the Terracotta Army made of?",
      "o": [
       "clay",
@@ -353,7 +353,7 @@ registerLesson({
      ],
      "e": "طين."
     },
-    {
+    { "a": 0,
      "q": "What does the Great Wall symbolise today?",
      "o": [
       "China's long history and power",
@@ -363,7 +363,7 @@ registerLesson({
      ],
      "e": "تاريخ الصين وقوتها."
     },
-    {
+    { "a": 0,
      "q": "Which good came from China to the world?",
      "o": [
       "silk",
@@ -373,7 +373,7 @@ registerLesson({
      ],
      "e": "الحرير."
     },
-    {
+    { "a": 0,
      "q": "Which statement about Ancient China is correct?",
      "o": [
       "its influence continues today in philosophy, inventions and art",
@@ -388,7 +388,7 @@ registerLesson({
   {
    "name": "Inventions and their impact",
    "questions": [
-    {
+    { "a": 0,
      "q": "How did paper change the world?",
      "o": [
       "it made writing and recording knowledge easier",
@@ -398,7 +398,7 @@ registerLesson({
      ],
      "e": "سهّل الكتابة وحفظ المعرفة."
     },
-    {
+    { "a": 0,
      "q": "How did printing help civilisation?",
      "o": [
       "it allowed many copies of texts to spread knowledge",
@@ -408,7 +408,7 @@ registerLesson({
      ],
      "e": "نشر المعرفة بنسخ كثيرة."
     },
-    {
+    { "a": 0,
      "q": "What was gunpowder first used for?",
      "o": [
       "fireworks and later weapons",
@@ -418,7 +418,7 @@ registerLesson({
      ],
      "e": "ألعاب نارية ثم أسلحة."
     },
-    {
+    { "a": 0,
      "q": "Why was the compass important for trade?",
      "o": [
       "it helped sailors find direction at sea",
@@ -428,7 +428,7 @@ registerLesson({
      ],
      "e": "تحديد الاتجاه في البحر."
     },
-    {
+    { "a": 0,
      "q": "Which Chinese product gave its name to a trade route?",
      "o": [
       "silk",
@@ -438,7 +438,7 @@ registerLesson({
      ],
      "e": "الحرير."
     },
-    {
+    { "a": 0,
      "q": "Which invention is connected with navigation?",
      "o": [
       "the compass",
@@ -448,7 +448,7 @@ registerLesson({
      ],
      "e": "البوصلة."
     },
-    {
+    { "a": 0,
      "q": "Which invention is connected with knowledge?",
      "o": [
       "printing",
@@ -458,7 +458,7 @@ registerLesson({
      ],
      "e": "الطباعة."
     },
-    {
+    { "a": 0,
      "q": "Why do historians value Chinese inventions?",
      "o": [
       "they changed the course of world history",
@@ -468,7 +468,7 @@ registerLesson({
      ],
      "e": "غيّرت مسار التاريخ."
     },
-    {
+    { "a": 0,
      "q": "Which of these came from China according to the passage?",
      "o": [
       "porcelain",
@@ -478,7 +478,7 @@ registerLesson({
      ],
      "e": "الخزف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the effect of Chinese inventions?",
      "o": [
       "They changed the course of world history.",
@@ -493,7 +493,7 @@ registerLesson({
   {
    "name": "The Silk Road",
    "questions": [
-    {
+    { "a": 0,
      "q": "What was carried along the Silk Road besides goods?",
      "o": [
       "ideas and technology",
@@ -503,7 +503,7 @@ registerLesson({
      ],
      "e": "أفكار وتقنية."
     },
-    {
+    { "a": 0,
      "q": "Which goods does the passage mention?",
      "o": [
       "silk, tea and porcelain",
@@ -513,7 +513,7 @@ registerLesson({
      ],
      "e": "حرير وشاي وخزف."
     },
-    {
+    { "a": 0,
      "q": "What landscapes did merchants cross?",
      "o": [
       "deserts and mountains",
@@ -523,7 +523,7 @@ registerLesson({
      ],
      "e": "صحارى وجبال."
     },
-    {
+    { "a": 0,
      "q": "Why was the Silk Road important for civilizations?",
      "o": [
       "it connected distant cultures and economies",
@@ -533,7 +533,7 @@ registerLesson({
      ],
      "e": "ربط الثقافات والاقتصادات."
     },
-    {
+    { "a": 0,
      "q": "Which direction did the Silk Road mainly connect?",
      "o": [
       "East and West",
@@ -543,7 +543,7 @@ registerLesson({
      ],
      "e": "الشرق والغرب."
     },
-    {
+    { "a": 0,
      "q": "What did merchants exchange besides products?",
      "o": [
       "knowledge and beliefs",
@@ -553,7 +553,7 @@ registerLesson({
      ],
      "e": "معرفة ومعتقدات."
     },
-    {
+    { "a": 0,
      "q": "Why would a merchant travel such a long route?",
      "o": [
       "to trade goods for profit",
@@ -563,7 +563,7 @@ registerLesson({
      ],
      "e": "للتجارة والربح."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best describes the Silk Road?",
      "o": [
       "It was a long-distance trade route connecting East and West.",
@@ -573,7 +573,7 @@ registerLesson({
      ],
      "e": "طريق تجاري طويل."
     },
-    {
+    { "a": 0,
      "q": "What does the Silk Road show about ancient people?",
      "o": [
       "they were willing to travel far to trade and learn",
@@ -583,7 +583,7 @@ registerLesson({
      ],
      "e": "كانوا يسافرون للتجارة والتعلّم."
     },
-    {
+    { "a": 0,
      "q": "Which modern idea is similar to the Silk Road?",
      "o": [
       "international trade routes",
@@ -598,7 +598,7 @@ registerLesson({
   {
    "name": "Dynasties, emperors and armies",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which dynasties does the passage name?",
      "o": [
       "Shang, Zhou and Han",
@@ -608,7 +608,7 @@ registerLesson({
      ],
      "e": "Shang وZhou وHan."
     },
-    {
+    { "a": 0,
      "q": "What did the dynasties shape?",
      "o": [
       "Chinese culture and traditions",
@@ -618,7 +618,7 @@ registerLesson({
      ],
      "e": "الثقافة والتقاليد."
     },
-    {
+    { "a": 0,
      "q": "Who was China's first emperor?",
      "o": [
       "Qin Shi Huang",
@@ -628,7 +628,7 @@ registerLesson({
      ],
      "e": "Qin Shi Huang."
     },
-    {
+    { "a": 0,
      "q": "What guarded his tomb?",
      "o": [
       "thousands of clay soldiers",
@@ -638,7 +638,7 @@ registerLesson({
      ],
      "e": "آلاف الجنود الطينيين."
     },
-    {
+    { "a": 0,
      "q": "What does the Terracotta Army symbolise?",
      "o": [
       "China's power and craftsmanship",
@@ -648,7 +648,7 @@ registerLesson({
      ],
      "e": "القوة والحِرفية."
     },
-    {
+    { "a": 0,
      "q": "Why did rulers build a huge wall in the north?",
      "o": [
       "to defend against northern invasions",
@@ -658,7 +658,7 @@ registerLesson({
      ],
      "e": "الدفاع من الغزوات الشمالية."
     },
-    {
+    { "a": 0,
      "q": "Complete the text: «The Suez Canal ...... in the 19th century.»",
      "o": [
       "was constructed",
@@ -668,7 +668,7 @@ registerLesson({
      ],
      "e": "From the book, page 33."
     },
-    {
+    { "a": 0,
      "q": "Why is an emperor's tomb important to historians?",
      "o": [
       "it shows beliefs, art and organisation of the time",
@@ -678,7 +678,7 @@ registerLesson({
      ],
      "e": "تكشف المعتقدات والفن والتنظيم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the wall is correct?",
      "o": [
       "The Great Wall was built to protect China from invasions.",
@@ -688,7 +688,7 @@ registerLesson({
      ],
      "e": "الحماية من الغزوات."
     },
-    {
+    { "a": 0,
      "q": "Which pair are both Chinese achievements?",
      "o": [
       "the Great Wall and the Terracotta Army",
@@ -703,7 +703,7 @@ registerLesson({
   {
    "name": "Philosophy and knowledge",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «philosophy» study?",
      "o": [
       "ideas about life, knowledge and right behaviour",
@@ -713,7 +713,7 @@ registerLesson({
      ],
      "e": "الأفكار عن الحياة والمعرفة."
     },
-    {
+    { "a": 0,
      "q": "What did Chinese scholars do with ancient texts?",
      "o": [
       "they studied and preserved them",
@@ -723,7 +723,7 @@ registerLesson({
      ],
      "e": "درسوها وحافظوا عليها."
     },
-    {
+    { "a": 0,
      "q": "Why is preserving texts important?",
      "o": [
       "knowledge passes to later generations",
@@ -733,7 +733,7 @@ registerLesson({
      ],
      "e": "انتقال المعرفة للأجيال."
     },
-    {
+    { "a": 0,
      "q": "What did Confucianism emphasise?",
      "o": [
       "respect, morality and good government",
@@ -743,7 +743,7 @@ registerLesson({
      ],
      "e": "الاحترام والأخلاق والحكم الرشيد."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the role of religion and philosophy?",
      "o": [
       "They played an important role in Chinese society.",
@@ -753,7 +753,7 @@ registerLesson({
      ],
      "e": "دور مهم في المجتمع."
     },
-    {
+    { "a": 0,
      "q": "Why do civilizations need scholars?",
      "o": [
       "they keep and develop knowledge",
@@ -763,7 +763,7 @@ registerLesson({
      ],
      "e": "يحفظون المعرفة ويطوّرونها."
     },
-    {
+    { "a": 0,
      "q": "Complete the text: «The country ...... by Libya to the west and Sudan to the south.»",
      "o": [
       "is bordered",
@@ -773,7 +773,7 @@ registerLesson({
      ],
      "e": "From the book, page 33."
     },
-    {
+    { "a": 0,
      "q": "Which is a philosophical question?",
      "o": [
       "How should people treat each other?",
@@ -783,7 +783,7 @@ registerLesson({
      ],
      "e": "سؤال فلسفي."
     },
-    {
+    { "a": 0,
      "q": "Why did rulers support scholars?",
      "o": [
       "educated people helped govern and record the state",
@@ -793,7 +793,7 @@ registerLesson({
      ],
      "e": "المتعلمون يساعدون في الحكم والتسجيل."
     },
-    {
+    { "a": 0,
      "q": "What does «traditions» mean?",
      "o": [
       "customs passed down through generations",
@@ -808,7 +808,7 @@ registerLesson({
   {
    "name": "Speaking: a Silk Road merchant",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does the speaking task ask you to imagine?",
      "o": [
       "being a merchant travelling the Silk Road",
@@ -818,7 +818,7 @@ registerLesson({
      ],
      "e": "تاجرًا في طريق الحرير."
     },
-    {
+    { "a": 0,
      "q": "What should you describe first?",
      "o": [
       "your journey and route",
@@ -828,7 +828,7 @@ registerLesson({
      ],
      "e": "الرحلة والمسار."
     },
-    {
+    { "a": 0,
      "q": "Which goods would a Silk Road merchant trade?",
      "o": [
       "silk, tea and porcelain",
@@ -838,7 +838,7 @@ registerLesson({
      ],
      "e": "حرير وشاي وخزف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a meeting with new people?",
      "o": [
       "I met traders from lands I had never seen, and we exchanged stories.",
@@ -848,7 +848,7 @@ registerLesson({
      ],
      "e": "لقاء تجّار من بلاد أخرى."
     },
-    {
+    { "a": 0,
      "q": "Which challenge might a merchant face?",
      "o": [
       "deserts, mountains and thieves",
@@ -858,7 +858,7 @@ registerLesson({
      ],
      "e": "صحارى وجبال ولصوص."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the passive well in a travel account?",
      "o": [
       "My goods were carried by camels across the desert.",
@@ -868,7 +868,7 @@ registerLesson({
      ],
      "e": "were carried."
     },
-    {
+    { "a": 0,
      "q": "Which opening suits the task?",
      "o": [
       "I left the city at dawn with forty camels loaded with silk.",
@@ -878,7 +878,7 @@ registerLesson({
      ],
      "e": "افتتاحية وصفية."
     },
-    {
+    { "a": 0,
      "q": "Which detail makes the story vivid?",
      "o": [
       "the smell of spices and the sound of market voices",
@@ -888,7 +888,7 @@ registerLesson({
      ],
      "e": "تفاصيل حسّية."
     },
-    {
+    { "a": 0,
      "q": "How should the account end?",
      "o": [
       "with what the journey taught you",
@@ -898,7 +898,7 @@ registerLesson({
      ],
      "e": "بما تعلّمته من الرحلة."
     },
-    {
+    { "a": 0,
      "q": "Which tone suits a personal travel account?",
      "o": [
       "descriptive and reflective",
@@ -913,7 +913,7 @@ registerLesson({
   {
    "name": "Geography and protection",
    "questions": [
-    {
+    { "a": 0,
      "q": "How might geography help a civilization grow?",
      "o": [
       "rivers give water and fertile land for farming",
@@ -923,7 +923,7 @@ registerLesson({
      ],
      "e": "الأنهار توفر الماء والتربة."
     },
-    {
+    { "a": 0,
      "q": "How might geography help a civilization protect itself?",
      "o": [
       "mountains, deserts and walls make invasion harder",
@@ -933,7 +933,7 @@ registerLesson({
      ],
      "e": "الجبال والصحارى والسور تصعّب الغزو."
     },
-    {
+    { "a": 0,
      "q": "Why was a wall needed in northern China?",
      "o": [
       "the north was open to invasion",
@@ -943,7 +943,7 @@ registerLesson({
      ],
      "e": "الشمال مفتوح للغزو."
     },
-    {
+    { "a": 0,
      "q": "Which natural feature helped Chinese farming most?",
      "o": [
       "the fertile land along two great rivers",
@@ -953,7 +953,7 @@ registerLesson({
      ],
      "e": "الأراضي الخصبة عند النهرين."
     },
-    {
+    { "a": 0,
      "q": "What does a river provide for a growing population?",
      "o": [
       "water, food and transport",
@@ -963,7 +963,7 @@ registerLesson({
      ],
      "e": "ماء وغذاء ونقل."
     },
-    {
+    { "a": 0,
      "q": "Why did the Great Wall take so long to build?",
      "o": [
       "it covered huge distances across difficult land",
@@ -973,7 +973,7 @@ registerLesson({
      ],
      "e": "مسافات هائلة وأرض صعبة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence links geography and history?",
      "o": [
       "Because two rivers gave fertile land, Chinese farming thrived.",
@@ -983,7 +983,7 @@ registerLesson({
      ],
      "e": "سبب جغرافي ونتيجة تاريخية."
     },
-    {
+    { "a": 0,
      "q": "What does «thrived» mean?",
      "o": [
       "grew and did well",
@@ -993,7 +993,7 @@ registerLesson({
      ],
      "e": "ازدهر."
     },
-    {
+    { "a": 0,
      "q": "Which pair are natural defences?",
      "o": [
       "mountains and deserts",
@@ -1003,7 +1003,7 @@ registerLesson({
      ],
      "e": "جبال وصحارى."
     },
-    {
+    { "a": 0,
      "q": "Why do many ancient civilizations begin near rivers?",
      "o": [
       "rivers make farming, trade and cities possible",
@@ -1018,7 +1018,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: why was China called the Middle Kingdom?",
      "o": [
       "it saw itself as the centre of the world",
@@ -1028,7 +1028,7 @@ registerLesson({
      ],
      "e": "مركز العالم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what was the Great Wall built for?",
      "o": [
       "protection from northern invasions",
@@ -1038,7 +1038,7 @@ registerLesson({
      ],
      "e": "الحماية من الغزوات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which four inventions are named?",
      "o": [
       "paper, printing, gunpowder, the compass",
@@ -1048,7 +1048,7 @@ registerLesson({
      ],
      "e": "ورق وطباعة وبارود وبوصلة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «dynasty» mean?",
      "o": [
       "a ruler's family line",
@@ -1058,7 +1058,7 @@ registerLesson({
      ],
      "e": "أسرة حاكمة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which rivers supported Chinese farming?",
      "o": [
       "the Yellow and the Yangtze",
@@ -1068,7 +1068,7 @@ registerLesson({
      ],
      "e": "الأصفر واليانغتسي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who did the Terracotta Army guard?",
      "o": [
       "Qin Shi Huang's tomb",
@@ -1078,7 +1078,7 @@ registerLesson({
      ],
      "e": "مقبرة Qin Shi Huang."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «porcelain» mean?",
      "o": [
       "fine ceramic material",
@@ -1088,7 +1088,7 @@ registerLesson({
      ],
      "e": "خزف رقيق."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why is the Silk Road important?",
      "o": [
       "it connected East and West through trade and ideas",
@@ -1098,7 +1098,7 @@ registerLesson({
      ],
      "e": "ربط الشرق والغرب."
     },
-    {
+    { "a": 0,
      "q": "Choose the correct answer: «The packages ...... by the delivery service.»",
      "o": [
       "are being delivered",
@@ -1108,7 +1108,7 @@ registerLesson({
      ],
      "e": "was built."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Ancient China: The Middle Kingdom»: Lesson 4 belongs to the unit ...",
      "o": [
       "A Journey Through Time",

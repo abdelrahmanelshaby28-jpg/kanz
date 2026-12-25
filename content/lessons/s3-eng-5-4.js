@@ -86,7 +86,7 @@ registerLesson({
   {
    "name": "Story: comprehension (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What year is the story set in?",
      "o": [
       "2045",
@@ -96,7 +96,7 @@ registerLesson({
      ],
      "e": "٢٠٤٥."
     },
-    {
+    { "a": 0,
      "q": "How did the world try to respond to job loss caused by new technologies?",
      "o": [
       "governments introduced basic income and schools taught future-proof skills",
@@ -106,7 +106,7 @@ registerLesson({
      ],
      "e": "دخل أساسي ومهارات للمستقبل."
     },
-    {
+    { "a": 0,
      "q": "What made Amina's storytelling powerful even without special tools?",
      "o": [
       "deep emotion and a human spark",
@@ -116,7 +116,7 @@ registerLesson({
      ],
      "e": "العاطفة والشرارة الإنسانية."
     },
-    {
+    { "a": 0,
      "q": "What lesson did Dr. Sami learn by the end of the story?",
      "o": [
       "machines can copy words but not passion",
@@ -126,7 +126,7 @@ registerLesson({
      ],
      "e": "تُنسخ الكلمات لا الشغف."
     },
-    {
+    { "a": 0,
      "q": "What is Dr. Sami's job?",
      "o": [
       "he is a leading engineer",
@@ -136,7 +136,7 @@ registerLesson({
      ],
      "e": "مهندس بارز."
     },
-    {
+    { "a": 0,
      "q": "Where does Amina tell her stories?",
      "o": [
       "in a small café in Cairo",
@@ -146,7 +146,7 @@ registerLesson({
      ],
      "e": "مقهى صغير في القاهرة."
     },
-    {
+    { "a": 0,
      "q": "When do the children gather around Amina?",
      "o": [
       "every Friday afternoon",
@@ -156,7 +156,7 @@ registerLesson({
      ],
      "e": "كل جمعة بعد الظهر."
     },
-    {
+    { "a": 0,
      "q": "Why did Dr. Sami visit the café?",
      "o": [
       "to understand what made Amina's stories special",
@@ -166,7 +166,7 @@ registerLesson({
      ],
      "e": "ليفهم سرّ قصصها."
     },
-    {
+    { "a": 0,
      "q": "What did Dr. Sami's newest creation win?",
      "o": [
       "a prize for storytelling",
@@ -176,7 +176,7 @@ registerLesson({
      ],
      "e": "جائزة في رواية القصص."
     },
-    {
+    { "a": 0,
      "q": "What did the readers say about Dr. Sami's system?",
      "o": [
       "something was missing",
@@ -191,7 +191,7 @@ registerLesson({
   {
    "name": "Complete with a word from the box (b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The children felt a sense of ... when they listened to Amina's stories.",
      "o": [
       "warmth",
@@ -201,7 +201,7 @@ registerLesson({
      ],
      "e": "warmth: دفء."
     },
-    {
+    { "a": 0,
      "q": "Machines couldn't ... the expressions on the children's faces.",
      "o": [
       "capture",
@@ -211,7 +211,7 @@ registerLesson({
      ],
      "e": "capture: يلتقط."
     },
-    {
+    { "a": 0,
      "q": "Dr. Sami was ... about what made Amina's stories special.",
      "o": [
       "curious",
@@ -221,7 +221,7 @@ registerLesson({
      ],
      "e": "curious: فضولي."
     },
-    {
+    { "a": 0,
      "q": "The moon in her story was ... , just like some people in the modern world.",
      "o": [
       "lonely",
@@ -231,7 +231,7 @@ registerLesson({
      ],
      "e": "lonely: وحيد."
     },
-    {
+    { "a": 0,
      "q": "The café was a place full of human ... and connection.",
      "o": [
       "warmth",
@@ -241,7 +241,7 @@ registerLesson({
      ],
      "e": "warmth: دفء."
     },
-    {
+    { "a": 0,
      "q": "The storytelling had a kind of ... that technology couldn't explain.",
      "o": [
       "magic",
@@ -251,7 +251,7 @@ registerLesson({
      ],
      "e": "magic: سحر."
     },
-    {
+    { "a": 0,
      "q": "Technology has become very ... and replaced many jobs.",
      "o": [
       "advanced",
@@ -261,7 +261,7 @@ registerLesson({
      ],
      "e": "advanced: متقدّم."
     },
-    {
+    { "a": 0,
      "q": "Amina's story showed deep ... that moved the listeners.",
      "o": [
       "emotion",
@@ -271,7 +271,7 @@ registerLesson({
      ],
      "e": "emotion: عاطفة."
     },
-    {
+    { "a": 0,
      "q": "The children's wide eyes showed their ...",
      "o": [
       "emotion",
@@ -281,7 +281,7 @@ registerLesson({
      ],
      "e": "العاطفة."
     },
-    {
+    { "a": 0,
      "q": "The small café felt full of ... and humanity.",
      "o": [
       "warmth",
@@ -296,7 +296,7 @@ registerLesson({
   {
    "name": "Find the sentence (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence shows that technology replaced many human jobs?",
      "o": [
       "Many jobs in factories, offices, and even creative fields disappeared.",
@@ -306,7 +306,7 @@ registerLesson({
      ],
      "e": "اختفاء الوظائف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows that Amina's story had emotional impact?",
      "o": [
       "Her stories had a deep emotion, a human spark, and a magic no program could imitate.",
@@ -316,7 +316,7 @@ registerLesson({
      ],
      "e": "تأثير عاطفي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows that machines couldn't copy true human feelings?",
      "o": [
       "«We can copy the words, but we can't restore the passion.»",
@@ -326,7 +326,7 @@ registerLesson({
      ],
      "e": "لا يمكن نسخ الشغف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows how the audience reacted to Amina's storytelling?",
      "o": [
       "The system couldn't capture the gasps, smiles, and wide eyes of the children.",
@@ -336,7 +336,7 @@ registerLesson({
      ],
      "e": "ردّ فعل الجمهور."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows that digital systems are very accurate?",
      "o": [
       "Digital systems diagnosed illnesses with perfect accuracy.",
@@ -346,7 +346,7 @@ registerLesson({
      ],
      "e": "دقة التشخيص."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows that automated assistants write well?",
      "o": [
       "Automated assistants wrote flawless contracts.",
@@ -356,7 +356,7 @@ registerLesson({
      ],
      "e": "عقود بلا عيب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows that machines could create art?",
      "o": [
       "Machines composed music that moved people to tears.",
@@ -366,7 +366,7 @@ registerLesson({
      ],
      "e": "آلات تؤلّف موسيقى."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows that governments reacted to job loss?",
      "o": [
       "Governments introduced basic income.",
@@ -376,7 +376,7 @@ registerLesson({
      ],
      "e": "الدخل الأساسي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence introduces the setting of Amina's storytelling?",
      "o": [
       "In a quiet corner of Cairo, a small café remained a place of warmth and humanity.",
@@ -386,7 +386,7 @@ registerLesson({
      ],
      "e": "المكان."
     },
-    {
+    { "a": 0,
      "q": "Which sentence contains the story's main message?",
      "o": [
       "«We can copy the words, but we can't restore the passion.»",
@@ -401,7 +401,7 @@ registerLesson({
   {
    "name": "Vocabulary and meanings",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «imitate» mean?",
      "o": [
       "copy the way someone does something",
@@ -411,7 +411,7 @@ registerLesson({
      ],
      "e": "يقلّد."
     },
-    {
+    { "a": 0,
      "q": "What does «flawless» mean?",
      "o": [
       "perfect, with no mistakes",
@@ -421,7 +421,7 @@ registerLesson({
      ],
      "e": "بلا عيب."
     },
-    {
+    { "a": 0,
      "q": "What does «diagnose» mean?",
      "o": [
       "identify an illness",
@@ -431,7 +431,7 @@ registerLesson({
      ],
      "e": "يشخّص."
     },
-    {
+    { "a": 0,
      "q": "What does «restore» mean in «restore the passion»?",
      "o": [
       "bring something back",
@@ -441,7 +441,7 @@ registerLesson({
      ],
      "e": "يستعيد."
     },
-    {
+    { "a": 0,
      "q": "A «human spark» is ...",
      "o": [
       "the warm human quality machines lack",
@@ -451,7 +451,7 @@ registerLesson({
      ],
      "e": "الشرارة الإنسانية."
     },
-    {
+    { "a": 0,
      "q": "«Basic income» means ...",
      "o": [
       "money the government pays everyone regularly",
@@ -461,7 +461,7 @@ registerLesson({
      ],
      "e": "دخل أساسي."
     },
-    {
+    { "a": 0,
      "q": "What does «gasp» mean?",
      "o": [
       "a sudden breath of surprise",
@@ -471,7 +471,7 @@ registerLesson({
      ],
      "e": "لهفة/شهقة."
     },
-    {
+    { "a": 0,
      "q": "What does «flawless contracts» mean in the story?",
      "o": [
       "عقود بلا أخطاء",
@@ -481,7 +481,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 77–78."
     },
-    {
+    { "a": 0,
      "q": "What does «metaphor» mean?",
      "o": [
       "a comparison without «like» or «as»",
@@ -491,7 +491,7 @@ registerLesson({
      ],
      "e": "استعارة."
     },
-    {
+    { "a": 0,
      "q": "«Future-proof skills» are skills that ...",
      "o": [
       "stay useful as the future changes",
@@ -506,7 +506,7 @@ registerLesson({
   {
    "name": "Characters and plot",
    "questions": [
-    {
+    { "a": 0,
      "q": "How is Amina described in the story?",
      "o": [
       "an elderly woman who tells stories",
@@ -516,7 +516,7 @@ registerLesson({
      ],
      "e": "سيدة مسنّة تحكي القصص."
     },
-    {
+    { "a": 0,
      "q": "How is Dr. Sami described?",
      "o": [
       "a leading engineer",
@@ -526,7 +526,7 @@ registerLesson({
      ],
      "e": "مهندس بارز."
     },
-    {
+    { "a": 0,
      "q": "What does Dr. Sami ask Amina to do?",
      "o": [
       "let his system analyse her storytelling",
@@ -536,7 +536,7 @@ registerLesson({
      ],
      "e": "أن يسمح نظامه بتحليل حكاياتها."
     },
-    {
+    { "a": 0,
      "q": "What story does Amina tell?",
      "o": [
       "a story about a lonely moon and a brave firefly",
@@ -546,7 +546,7 @@ registerLesson({
      ],
      "e": "قمر وحيد ويراعة شجاعة."
     },
-    {
+    { "a": 0,
      "q": "What did the system manage to collect?",
      "o": [
       "metaphors, plot twists and emotions",
@@ -556,7 +556,7 @@ registerLesson({
      ],
      "e": "الاستعارات والحبكة والعواطف."
     },
-    {
+    { "a": 0,
      "q": "What could the system NOT collect?",
      "o": [
       "the children's gasps, smiles and wide eyes",
@@ -566,7 +566,7 @@ registerLesson({
      ],
      "e": "ردود فعل الأطفال."
     },
-    {
+    { "a": 0,
      "q": "How does the story end?",
      "o": [
       "Dr. Sami realises passion cannot be copied",
@@ -576,7 +576,7 @@ registerLesson({
      ],
      "e": "إدراك أن الشغف لا يُنسخ."
     },
-    {
+    { "a": 0,
      "q": "What is Dr. Sami's attitude at the start?",
      "o": [
       "confident that his system can analyse everything",
@@ -586,7 +586,7 @@ registerLesson({
      ],
      "e": "واثق من قدرة نظامه."
     },
-    {
+    { "a": 0,
      "q": "What changes Dr. Sami's mind?",
      "o": [
       "watching the children's real reactions",
@@ -596,7 +596,7 @@ registerLesson({
      ],
      "e": "تفاعل الأطفال الحقيقي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best describes the conflict in the story?",
      "o": [
       "human warmth against machine accuracy",
@@ -611,7 +611,7 @@ registerLesson({
   {
    "name": "Theme and message",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the main theme of the story?",
      "o": [
       "human connection cannot be fully replaced by technology",
@@ -621,7 +621,7 @@ registerLesson({
      ],
      "e": "العلاقة الإنسانية لا تُستبدل."
     },
-    {
+    { "a": 0,
      "q": "What does the story suggest about AI and art?",
      "o": [
       "AI can produce art but may miss real feeling",
@@ -631,7 +631,7 @@ registerLesson({
      ],
      "e": "تنتج فنًّا لكنها قد تفتقد الشعور."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer set the story in a café?",
      "o": [
       "to show a place of human warmth",
@@ -641,7 +641,7 @@ registerLesson({
      ],
      "e": "مكان دفء إنساني."
     },
-    {
+    { "a": 0,
      "q": "What does «we can't restore the passion» imply about technology?",
      "o": [
       "it can copy form but not feeling",
@@ -651,7 +651,7 @@ registerLesson({
      ],
      "e": "تنسخ الشكل لا الشعور."
     },
-    {
+    { "a": 0,
      "q": "Which statement would Amina most likely agree with?",
      "o": [
       "A story lives in the listeners' faces, not in its words alone.",
@@ -661,7 +661,7 @@ registerLesson({
      ],
      "e": "القصة تعيش في تفاعل المستمعين."
     },
-    {
+    { "a": 0,
      "q": "What does the story say about the future of work?",
      "o": [
       "many jobs disappeared and people needed new skills",
@@ -671,7 +671,7 @@ registerLesson({
      ],
      "e": "اختفاء وظائف ومهارات جديدة."
     },
-    {
+    { "a": 0,
      "q": "What is the message of «a human spark»?",
      "o": [
       "people add something machines cannot",
@@ -681,7 +681,7 @@ registerLesson({
      ],
      "e": "الإنسان يضيف ما لا تستطيعه الآلة."
     },
-    {
+    { "a": 0,
      "q": "How does the story treat technology?",
      "o": [
       "as useful but incomplete",
@@ -691,7 +691,7 @@ registerLesson({
      ],
      "e": "مفيدة لكنها ناقصة."
     },
-    {
+    { "a": 0,
      "q": "Which title best fits the story's theme?",
      "o": [
       "The Power of Human Connection",
@@ -701,7 +701,7 @@ registerLesson({
      ],
      "e": "قوة التواصل الإنساني."
     },
-    {
+    { "a": 0,
      "q": "What does the children's reaction prove?",
      "o": [
       "that real emotion reaches people",
@@ -716,7 +716,7 @@ registerLesson({
   {
    "name": "Machines or humans?",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which task can a machine do well?",
      "o": [
       "cleaning streets on a fixed route",
@@ -726,7 +726,7 @@ registerLesson({
      ],
      "e": "المهام المتكرّرة."
     },
-    {
+    { "a": 0,
      "q": "Which task must be done by humans?",
      "o": [
       "performing heart surgery with judgement and care",
@@ -736,7 +736,7 @@ registerLesson({
      ],
      "e": "العمليات الجراحية تحتاج حكمًا ورعاية."
     },
-    {
+    { "a": 0,
      "q": "Which task needs human emotion most?",
      "o": [
       "teaching small children",
@@ -746,7 +746,7 @@ registerLesson({
      ],
      "e": "تعليم الأطفال."
     },
-    {
+    { "a": 0,
      "q": "Which task is most creative in a human way?",
      "o": [
       "writing a novel about personal loss",
@@ -756,7 +756,7 @@ registerLesson({
      ],
      "e": "كتابة رواية."
     },
-    {
+    { "a": 0,
      "q": "Which task combines skill and human touch?",
      "o": [
       "painting a family portrait",
@@ -766,7 +766,7 @@ registerLesson({
      ],
      "e": "رسم بورتريه عائلي."
     },
-    {
+    { "a": 0,
      "q": "Which task can machines already do with high accuracy?",
      "o": [
       "diagnosing illnesses from scans",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "التشخيص من الأشعة."
     },
-    {
+    { "a": 0,
      "q": "Why is a live orchestra hard to replace?",
      "o": [
       "live performance carries human feeling",
@@ -786,7 +786,7 @@ registerLesson({
      ],
      "e": "الأداء الحيّ فيه شعور إنساني."
     },
-    {
+    { "a": 0,
      "q": "Which job needs both technology and human connection?",
      "o": [
       "a nurse using monitors while reassuring a patient",
@@ -796,7 +796,7 @@ registerLesson({
      ],
      "e": "تقنية + تواصل إنساني."
     },
-    {
+    { "a": 0,
      "q": "What does the lesson's discussion ask you to decide?",
      "o": [
       "which tasks machines can do and which must be human",
@@ -806,7 +806,7 @@ registerLesson({
      ],
      "e": "أي المهام للآلة وأيها للإنسان."
     },
-    {
+    { "a": 0,
      "q": "Which statement is most balanced?",
      "o": [
       "Machines handle repetition; humans bring feeling and judgement.",
@@ -821,7 +821,7 @@ registerLesson({
   {
    "name": "Grammar in context: past perfect",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The world had changed in ways no one expected.» The past perfect shows ...",
      "o": [
       "an earlier action before another past moment",
@@ -831,7 +831,7 @@ registerLesson({
      ],
      "e": "حدث أسبق في الماضي."
     },
-    {
+    { "a": 0,
      "q": "«Technology had advanced so far that it could do almost everything.» The form is ...",
      "o": [
       "had + past participle",
@@ -841,7 +841,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "«His newest creation had just won a prize.» This means the prize was won ...",
      "o": [
       "before he visited the café",
@@ -851,7 +851,7 @@ registerLesson({
      ],
      "e": "قبل زيارته المقهى."
     },
-    {
+    { "a": 0,
      "q": "In «The Power of Human Connection»: which sentence uses the past perfect correctly?",
      "o": [
       "She had told the story before the engineer arrived.",
@@ -861,7 +861,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "«When she finished, Dr. Sami stared at his results.» Which tense is «finished»?",
      "o": [
       "past simple",
@@ -871,7 +871,7 @@ registerLesson({
      ],
      "e": "ماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "Complete: «By 2045, many jobs ... .»",
      "o": [
       "had disappeared",
@@ -881,7 +881,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "Complete: «The system collected everything, but it ... the children's smiles.»",
      "o": [
       "hadn't captured",
@@ -891,7 +891,7 @@ registerLesson({
      ],
      "e": "النفي: hadn't + p.p."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes an action before another past action?",
      "o": [
       "Governments had introduced basic income before schools changed their lessons.",
@@ -901,7 +901,7 @@ registerLesson({
      ],
      "e": "الحدث الأسبق."
     },
-    {
+    { "a": 0,
      "q": "«Schools began teaching future-proof skills» — this happened ...",
      "o": [
       "in the past, after jobs disappeared",
@@ -911,7 +911,7 @@ registerLesson({
      ],
      "e": "في الماضي بعد اختفاء الوظائف."
     },
-    {
+    { "a": 0,
      "q": "Which time expression fits the past perfect?",
      "o": [
       "by the time",
@@ -981,7 +981,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what can machines copy, according to Dr. Sami?",
      "o": [
       "the words",
@@ -991,7 +991,7 @@ registerLesson({
      ],
      "e": "الكلمات."
     },
-    {
+    { "a": 0,
      "q": "What does «we can’t restore the passion» imply about technology?",
      "o": [
       "التكنولوجيا تستطيع نسخ الكلمات لكن لا تعيد الشغف",
@@ -1001,7 +1001,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 77–78."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did the system collect from Amina's story?",
      "o": [
       "metaphors, plot twists and emotions",
@@ -1011,7 +1011,7 @@ registerLesson({
      ],
      "e": "الاستعارات والحبكة والعواطف."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which job does Amina do in the story?",
      "o": [
       "she tells stories to children",
@@ -1021,7 +1021,7 @@ registerLesson({
      ],
      "e": "تحكي القصص."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence shows a past perfect?",
      "o": [
       "Technology had advanced so far.",
@@ -1031,7 +1031,7 @@ registerLesson({
      ],
      "e": "had advanced."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is «basic income»?",
      "o": [
       "regular money paid by the government",
@@ -1041,7 +1041,7 @@ registerLesson({
      ],
      "e": "دخل أساسي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why did the parents call Amina's stories special?",
      "o": [
       "they had deep emotion and a human spark",
@@ -1051,7 +1051,7 @@ registerLesson({
      ],
      "e": "عاطفة وشرارة إنسانية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word describes the moon in Amina's story?",
      "o": [
       "lonely",
@@ -1061,7 +1061,7 @@ registerLesson({
      ],
      "e": "lonely."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the story's main message?",
      "o": [
       "human connection has power technology cannot copy",
@@ -1071,7 +1071,7 @@ registerLesson({
      ],
      "e": "قوة التواصل الإنساني."
     },
-    {
+    { "a": 0,
      "q": "Revision of «The Power of Human Connection» — Lesson 4 belongs to the unit ...",
      "o": [
       "From Muscles to Mindset",

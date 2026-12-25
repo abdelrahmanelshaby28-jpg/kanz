@@ -90,7 +90,7 @@ registerLesson({
   {
    "name": "Reading: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "How does Edmond feel after Faria's death?",
      "o": [
       "deep sorrow mixed with new determination",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "حزن وتصميم."
     },
-    {
+    { "a": 0,
      "q": "What does the parchment describe?",
      "o": [
       "the hiding place of a treasure on Monte Cristo",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "مكان الكنز."
     },
-    {
+    { "a": 0,
      "q": "Whose treasure is it said to be?",
      "o": [
       "the Spada family's",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "كنز عائلة Spada."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond decide the treasure is for?",
      "o": [
       "rewarding the good and punishing the guilty",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "مكافأة الأخيار ومعاقبة المذنبين."
     },
-    {
+    { "a": 0,
      "q": "What do the guards plan to do with the abbé's body?",
      "o": [
       "sew it into a sack and throw it into the sea",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "خيطه في كيس وإلقاؤه في البحر."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond escape?",
      "o": [
       "he takes the abbé's place in the sack",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "يحلّ محلّ الكاهن في الكيس."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond hold to cut the sack?",
      "o": [
       "a sharp piece of iron",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "قطعة حديد حادّة."
     },
-    {
+    { "a": 0,
      "q": "What nearly makes him drown?",
      "o": [
       "cannonballs tied to the sack",
@@ -170,7 +170,7 @@ registerLesson({
      ],
      "e": "كرات المدفع."
     },
-    {
+    { "a": 0,
      "q": "How does he find his way at night?",
      "o": [
       "by the stars",
@@ -180,7 +180,7 @@ registerLesson({
      ],
      "e": "بالنجوم."
     },
-    {
+    { "a": 0,
      "q": "Who rescues him the next morning?",
      "o": [
       "fishermen in a fishing boat",
@@ -195,7 +195,7 @@ registerLesson({
   {
    "name": "The treasure and its meaning",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does Edmond first think about the treasure?",
      "o": [
       "that it is too fantastic to be real",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "حلم بعيد عن الواقع."
     },
-    {
+    { "a": 0,
      "q": "Why does he believe the treasure exists?",
      "o": [
       "the abbé was neither a liar nor a fool",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "لأن الكاهن صادق وعاقل."
     },
-    {
+    { "a": 0,
      "q": "What does he swear about the treasure?",
      "o": [
       "that he will find it",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "أن يجده."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond say the treasure is?",
      "o": [
       "a tool given to him by God",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "أداة من الله."
     },
-    {
+    { "a": 0,
      "q": "Which things does he imagine in the treasure?",
      "o": [
       "gold, silver, jewels, statues and crowns",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "ذهب وفضة وجواهر وتماثيل وتيجان."
     },
-    {
+    { "a": 0,
      "q": "What does «not for greed» show about Edmond's purpose?",
      "o": [
       "he wants justice, not just wealth",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "العدالة لا الطمع."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond force himself to do?",
      "o": [
       "wait: first escape, then treasure, then justice",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "الانتظار والترتيب."
     },
-    {
+    { "a": 0,
      "q": "What does «anger burned like a hidden fire» show?",
      "o": [
       "he controls his anger but still feels it",
@@ -275,7 +275,7 @@ registerLesson({
      ],
      "e": "غضب مكتوم."
     },
-    {
+    { "a": 0,
      "q": "What names echo in his mind?",
      "o": [
       "Danglars, Fernand and Villefort",
@@ -285,7 +285,7 @@ registerLesson({
      ],
      "e": "أسماء أعدائه."
     },
-    {
+    { "a": 0,
      "q": "Why is the treasure important for the plot?",
      "o": [
       "it will give Edmond the power to act as the Count",
@@ -300,7 +300,7 @@ registerLesson({
   {
    "name": "The escape plan",
    "questions": [
-    {
+    { "a": 0,
      "q": "What opportunity does Faria's death give Edmond?",
      "o": [
       "a chance to take the dead man's place",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "فرصة أخذ مكان الميت."
     },
-    {
+    { "a": 0,
      "q": "Where does Edmond put Faria's body?",
      "o": [
       "in his own bed, covered",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "في سريره مغطّى."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond do before moving the body?",
      "o": [
       "he kisses the abbé's forehead",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "يقبّل جبهته."
     },
-    {
+    { "a": 0,
      "q": "Why does he tie the rope from inside?",
      "o": [
       "so he can open the sack later",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "ليفتحه لاحقًا."
     },
-    {
+    { "a": 0,
      "q": "What is the risk of the plan?",
      "o": [
       "being thrown into the sea alive and drowning",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "الإلقاء حيًّا والغرق."
     },
-    {
+    { "a": 0,
      "q": "Who carries the sack to the wall?",
      "o": [
       "two guards",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "حارسان."
     },
-    {
+    { "a": 0,
      "q": "Why do the guards not notice the trick?",
      "o": [
       "it is dark and they do not check",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "الظلام وعدم التحقّق."
     },
-    {
+    { "a": 0,
      "q": "What sound does Edmond hear on the wall?",
      "o": [
       "the waves below",
@@ -380,7 +380,7 @@ registerLesson({
      ],
      "e": "أمواج البحر."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond avoid screaming in the cold water?",
      "o": [
       "he bites his lips",
@@ -390,7 +390,7 @@ registerLesson({
      ],
      "e": "يعضّ شفتيه."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the escape plan?",
      "o": [
       "desperate but clever",
@@ -405,7 +405,7 @@ registerLesson({
   {
    "name": "The burial at sea",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does Edmond see behind him after surfacing?",
      "o": [
       "the black shadow of the Château d'If",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "ظلّ القلعة الأسود."
     },
-    {
+    { "a": 0,
      "q": "What does he see in front of him?",
      "o": [
       "the endless sea and his path to freedom",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "البحر وطريق الحرية."
     },
-    {
+    { "a": 0,
      "q": "How long does he swim?",
      "o": [
       "all night",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "الليل كله."
     },
-    {
+    { "a": 0,
      "q": "What guides him as he swims?",
      "o": [
       "the stars",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "النجوم."
     },
-    {
+    { "a": 0,
      "q": "Where does he rest?",
      "o": [
       "on a small deserted island",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "جزيرة مهجورة."
     },
-    {
+    { "a": 0,
      "q": "How does he signal the fishing boat?",
      "o": [
       "with a piece of wood",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "بقطعة خشب."
     },
-    {
+    { "a": 0,
      "q": "What story does Edmond tell the fishermen?",
      "o": [
       "that he is a poor sailor shipwrecked in a storm",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "بحّار غرق به العاصفة."
     },
-    {
+    { "a": 0,
      "q": "Why does Edmond hide his real identity?",
      "o": [
       "to stay safe and reach Monte Cristo",
@@ -485,7 +485,7 @@ registerLesson({
      ],
      "e": "ليصل إلى الكنز بأمان."
     },
-    {
+    { "a": 0,
      "q": "What does «half-dead but alive» express?",
      "o": [
       "extreme exhaustion and survival",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "إنهاك ونجاة."
     },
-    {
+    { "a": 0,
      "q": "What is the result of the escape?",
      "o": [
       "Edmond is free and back at sea under a false name",
@@ -510,7 +510,7 @@ registerLesson({
   {
    "name": "Vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «buried» mean?",
      "o": [
       "placed under the ground or hidden",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "مدفون."
     },
-    {
+    { "a": 0,
      "q": "What does «beyond measure» mean?",
      "o": [
       "too great to be measured",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "لا يُقاس."
     },
-    {
+    { "a": 0,
      "q": "What does «greed» mean?",
      "o": [
       "a strong selfish wish for more money or things",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "طمع."
     },
-    {
+    { "a": 0,
      "q": "What does «reward» mean?",
      "o": [
       "give something good in return for good behaviour",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "يكافئ."
     },
-    {
+    { "a": 0,
      "q": "What does «sack» mean here?",
      "o": [
       "a large bag made of cloth",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "كيس كبير."
     },
-    {
+    { "a": 0,
      "q": "What are «cannonballs»?",
      "o": [
       "heavy metal balls fired from cannons",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "كرات مدفع."
     },
-    {
+    { "a": 0,
      "q": "What does «shipwrecked» mean?",
      "o": [
       "having lost your ship in an accident at sea",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "تحطّمت سفينته."
     },
-    {
+    { "a": 0,
      "q": "What does «deserted island» mean?",
      "o": [
       "an island with no people",
@@ -590,7 +590,7 @@ registerLesson({
      ],
      "e": "جزيرة مهجورة."
     },
-    {
+    { "a": 0,
      "q": "What does «false name» mean?",
      "o": [
       "a name that is not your real one",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "اسم مستعار."
     },
-    {
+    { "a": 0,
      "q": "What does «plunged» mean in «plunged into the icy sea»?",
      "o": [
       "fell suddenly into the water",
@@ -615,7 +615,7 @@ registerLesson({
   {
    "name": "Idioms and expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «a new power rising in his heart» mean?",
      "o": [
       "he felt strong new purpose",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "قوة جديدة في قلبه."
     },
-    {
+    { "a": 0,
      "q": "What does «anger burned like a hidden fire» mean?",
      "o": [
       "he hid strong anger inside",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "غضب مكتوم."
     },
-    {
+    { "a": 0,
      "q": "What does «his heart jumped» mean?",
      "o": [
       "he felt sudden excitement",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "قفز قلبه من الفرح."
     },
-    {
+    { "a": 0,
      "q": "What does «until it was too late» mean?",
      "o": [
       "until nobody could stop what had happened",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "حتى فات الأوان."
     },
-    {
+    { "a": 0,
      "q": "What does «he bit his lips» show?",
      "o": [
       "he was controlling pain or a scream",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "كتم صرخة الألم."
     },
-    {
+    { "a": 0,
      "q": "What does «his head broke the surface» mean?",
      "o": [
       "he reached the top of the water",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "ظهر فوق الماء."
     },
-    {
+    { "a": 0,
      "q": "What does «the prison of his nightmares» mean?",
      "o": [
       "the place that haunted his dreams",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "سجن كوابيسه."
     },
-    {
+    { "a": 0,
      "q": "What does «a poor sailor shipwrecked in the storm» mean in the story?",
      "o": [
       "a cover story that saved him",
@@ -695,7 +695,7 @@ registerLesson({
      ],
      "e": "قصة تغطية أنقذته."
     },
-    {
+    { "a": 0,
      "q": "What does «He waited, watching for the chance» mean?",
      "o": [
       "ينتظر مترقبًا الفرصة",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 142–146."
     },
-    {
+    { "a": 0,
      "q": "What does «first escape, then treasure, then justice» show?",
      "o": [
       "his clear order of priorities",
@@ -720,7 +720,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The death of Abbé Faria left him in deep sorrow.» The verb «left» here means ...",
      "o": [
       "caused him to remain in a state",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "تركه في حالة."
     },
-    {
+    { "a": 0,
      "q": "«If the plan failed, he would be thrown into the sea.» This is ...",
      "o": [
       "a second conditional",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "شرط غير واقعي."
     },
-    {
+    { "a": 0,
      "q": "«He swore that he would find it.» The reported speech uses ...",
      "o": [
       "would + infinitive",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "would + مصدر."
     },
-    {
+    { "a": 0,
      "q": "«We'll sew him into a sack tonight,» one said. This is ...",
      "o": [
       "direct speech",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "كلام مباشر."
     },
-    {
+    { "a": 0,
      "q": "«Without checking, they lifted the sack.» The word «without» is followed by ...",
      "o": [
       "V-ing",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "without + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«He was exhausted, but he was alive.» «but» introduces ...",
      "o": [
       "a contrast",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "تضاد."
     },
-    {
+    { "a": 0,
      "q": "«Guided by the stars, he swam all night.» The phrase «Guided by the stars» is ...",
      "o": [
       "a past participle phrase",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "عبارة اسم مفعول."
     },
-    {
+    { "a": 0,
      "q": "«He worked with sailors, hiding his real identity.» «hiding» is ...",
      "o": [
       "a present participle showing simultaneous action",
@@ -800,7 +800,7 @@ registerLesson({
      ],
      "e": "اسم فاعل."
     },
-    {
+    { "a": 0,
      "q": "«The treasure is said to be beyond measure.» This is ...",
      "o": [
       "passive reporting structure",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "تركيب مبني للمجهول للتقرير."
     },
-    {
+    { "a": 0,
      "q": "«He filled his lungs with air.» The preposition «with» shows ...",
      "o": [
       "what filled them",
@@ -880,7 +880,7 @@ registerLesson({
   {
    "name": "Themes and quotes",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence shows Edmond's purpose?",
      "o": [
       "«With it, I shall reward the good and punish the guilty.»",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "مكافأة ومعاقبة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence repeats Faria's moral lesson?",
      "o": [
       "«Use the treasure for justice, not for vengeance alone.»",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "العدالة لا الانتقام."
     },
-    {
+    { "a": 0,
      "q": "What does the escape show about Edmond?",
      "o": [
       "courage and quick thinking",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "شجاعة وذكاء."
     },
-    {
+    { "a": 0,
      "q": "What theme does the sea represent in this chapter?",
      "o": [
       "danger and freedom at the same time",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "خطر وحرية معًا."
     },
-    {
+    { "a": 0,
      "q": "Why does Edmond hide his identity?",
      "o": [
       "his enemies are still powerful",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "أعداؤه ما زالوا أقوياء."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter's title suggest?",
      "o": [
       "the treasure is now a real secret he must reach",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "سرّ الكنز أصبح هدفًا."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 36: «(...... 6): Edmond felt a new power rising in his heart, a sense of purpose.»",
      "o": [
       "Chapter",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "From the book, page 36."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's first act after the escape show?",
      "o": [
       "he returns to being a sailor",
@@ -960,7 +960,7 @@ registerLesson({
      ],
      "e": "يعود بحّارًا."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the chapter's ending?",
      "o": [
       "hopeful",
@@ -970,7 +970,7 @@ registerLesson({
      ],
      "e": "مليء بالأمل."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 36: «In his heart, anger ...... like a hidden fire.»",
      "o": [
       "burned",
@@ -985,7 +985,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what does the parchment describe?",
      "o": [
       "the place where the treasure is buried",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "مكان الكنز."
     },
-    {
+    { "a": 0,
      "q": "In the revision: whose treasure is it said to be?",
      "o": [
       "the Spada family's",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "عائلة Spada."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how does Edmond leave the prison?",
      "o": [
       "in the sack of the dead abbé",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "في كيس الميت."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what nearly drowns him?",
      "o": [
       "cannonballs tied to the sack",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "كرات المدفع."
     },
-    {
+    { "a": 0,
      "q": "Where did Edmond plunge to escape?",
      "o": [
       "into the icy sea",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 142–146."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who rescues Edmond?",
      "o": [
       "fishermen",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "صيّادون."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what name does Edmond use?",
      "o": [
       "a false name",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "اسم مستعار."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Edmond plan to do first?",
      "o": [
       "escape, then find the treasure, then bring justice",
@@ -1065,7 +1065,7 @@ registerLesson({
      ],
      "e": "الهروب ثم الكنز ثم العدالة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence uses a second conditional?",
      "o": [
       "If the plan failed, he would drown.",
@@ -1075,7 +1075,7 @@ registerLesson({
      ],
      "e": "شرط غير واقعي."
     },
-    {
+    { "a": 0,
      "q": "Revision of «The Secret of the Treasure» — Chapter 6 is titled ...",
      "o": [
       "The Secret of the Treasure",

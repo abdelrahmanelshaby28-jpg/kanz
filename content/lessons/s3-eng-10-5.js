@@ -65,7 +65,7 @@ registerLesson({
   {
    "name": "Structure of a diary (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What do you write at the top of a diary entry?",
      "o": [
       "the day and full date",
@@ -75,7 +75,7 @@ registerLesson({
      ],
      "e": "اليوم والتاريخ."
     },
-    {
+    { "a": 0,
      "q": "After the date, a diary should have ...",
      "o": [
       "a clear opening sentence",
@@ -85,7 +85,7 @@ registerLesson({
      ],
      "e": "جملة افتتاحية."
     },
-    {
+    { "a": 0,
      "q": "The events of the day should be described ...",
      "o": [
       "in order",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "بالترتيب."
     },
-    {
+    { "a": 0,
      "q": "A diary should end with ...",
      "o": [
       "positive lines or a wish",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "خاتمة إيجابية."
     },
-    {
+    { "a": 0,
      "q": "Which is the example closing line in the book?",
      "o": [
       "I hope tomorrow will be even better.",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "خاتمة إيجابية."
     },
-    {
+    { "a": 0,
      "q": "A diary is a personal record of ...",
      "o": [
       "daily life, thoughts and feelings",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "الحياة اليومية والمشاعر."
     },
-    {
+    { "a": 0,
      "q": "Which part contains the main events and feelings?",
      "o": [
       "the body",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "الجسم."
     },
-    {
+    { "a": 0,
      "q": "Which greeting is suggested for a diary?",
      "o": [
       "Dear diary,",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "Dear diary."
     },
-    {
+    { "a": 0,
      "q": "The conclusion of a diary usually contains ...",
      "o": [
       "a closing thought, wish or reflection",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "تأمّل ختامي."
     },
-    {
+    { "a": 0,
      "q": "A diary is written mainly for ...",
      "o": [
       "yourself",
@@ -170,7 +170,7 @@ registerLesson({
   {
    "name": "Date, day and greeting",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is a correctly written diary date?",
      "o": [
       "Monday, 29th September 2025",
@@ -180,7 +180,7 @@ registerLesson({
      ],
      "e": "ترتيب صحيح."
     },
-    {
+    { "a": 0,
      "q": "Which day comes after Tuesday?",
      "o": [
       "Wednesday",
@@ -190,7 +190,7 @@ registerLesson({
      ],
      "e": "الأربعاء."
     },
-    {
+    { "a": 0,
      "q": "Which month comes after August?",
      "o": [
       "September",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "سبتمبر."
     },
-    {
+    { "a": 0,
      "q": "Which is a correct greeting for a diary?",
      "o": [
       "Dear diary,",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "Dear diary."
     },
-    {
+    { "a": 0,
      "q": "Which punctuation follows the greeting «Dear diary»?",
      "o": [
       "a comma",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "فاصلة."
     },
-    {
+    { "a": 0,
      "q": "In British English, the date 3/10/2025 means ...",
      "o": [
       "3 October 2025",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "٣ أكتوبر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence opens a diary entry well?",
      "o": [
       "Today was a very unusual day.",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "افتتاحية."
     },
-    {
+    { "a": 0,
      "q": "A diary entry about a past day uses ...",
      "o": [
       "the past simple",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "الماضي البسيط."
     },
-    {
+    { "a": 0,
      "q": "Which word tells the order of events?",
      "o": [
       "then",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "then."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces the last event of the day?",
      "o": [
       "Finally, ...",
@@ -275,7 +275,7 @@ registerLesson({
   {
    "name": "Opening and closing lines",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is a good opening frame from the book?",
      "o": [
       "Today, I felt ... because ...",
@@ -285,7 +285,7 @@ registerLesson({
      ],
      "e": "إطار افتتاحي."
     },
-    {
+    { "a": 0,
      "q": "Which diary line ends the entry well, كما في الكتاب؟",
      "o": [
       "“I hope tomorrow will be even better.”",
@@ -295,7 +295,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the day’s events in order كما في مثال الكتاب؟",
      "o": [
       "“Today I played football at break. My team won! I felt very proud.”",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "Which emoji sentence matches «I was happy, then sad, then surprised» كما في الكتاب؟",
      "o": [
       "“I was happy, then sad, then surprised when I got a gift!”",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "What does the diary tip say to write at the top of the page?",
      "o": [
       "the day and full date",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "Which is a positive closing line?",
      "o": [
       "I hope tomorrow will be even better.",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "خاتمة إيجابية."
     },
-    {
+    { "a": 0,
      "q": "Which closing line shows gratitude?",
      "o": [
       "I will never forget their kindness.",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "امتنان."
     },
-    {
+    { "a": 0,
      "q": "Which opening line clearly states the topic?",
      "o": [
       "Today I want to write about a stranger who helped me.",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "وضوح الموضوع."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a reflection?",
      "o": [
       "I realised that small acts can change a whole day.",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "تأمّل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is NOT suitable for the ending of a diary?",
      "o": [
       "To sum up the introduction and body paragraphs ...",
@@ -380,7 +380,7 @@ registerLesson({
   {
    "name": "Body: describing the day in order",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence comes first in a story of a lost traveller?",
      "o": [
       "I arrived at the bus station and realised I had no money.",
@@ -390,7 +390,7 @@ registerLesson({
      ],
      "e": "البداية."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows the next event?",
      "o": [
       "After that",
@@ -400,7 +400,7 @@ registerLesson({
      ],
      "e": "After that."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a feeling in the body?",
      "o": [
       "I felt worried and alone.",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "وصف شعور."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past simple correctly?",
      "o": [
       "They invited me to their home.",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past continuous correctly?",
      "o": [
       "I was looking for my bag when a woman spoke to me.",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "past continuous."
     },
-    {
+    { "a": 0,
      "q": "According to the diary tip, how do we end the writing?",
      "o": [
       "with positive lines",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "Which sentence keeps events in a logical order?",
      "o": [
       "First I lost my way, then a family helped me, and finally I found my hotel.",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "ترتيب منطقي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the best description of an event?",
      "o": [
       "They made tea and asked me about my country.",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "وصف محدّد."
     },
-    {
+    { "a": 0,
      "q": "Which word shows a contrast inside the body?",
      "o": [
       "but",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "but."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a reason?",
      "o": [
       "I was grateful because they helped me find my way.",
@@ -485,7 +485,7 @@ registerLesson({
   {
    "name": "Feelings (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence matches «grateful»?",
      "o": [
       "I will never forget their kindness.",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "امتنان."
     },
-    {
+    { "a": 0,
      "q": "Which sentence matches «surprised»?",
      "o": [
       "They invited me to their home — I didn't expect that!",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "مفاجأة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence matches «moved»?",
      "o": [
       "I didn't know what to say — I was so touched.",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "تأثّر."
     },
-    {
+    { "a": 0,
      "q": "In the matching exercise, which feeling goes with «I will never forget their kindness»?",
      "o": [
       "Grateful",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "In the matching exercise, which feeling goes with «I didn’t know what to say — I was so touched»?",
      "o": [
       "Moved",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "In the matching exercise, which feeling goes with «They invited me to their home — I didn’t expect that!»?",
      "o": [
       "Surprised",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "In the diary box, which word completes «They were so ...... .»؟",
      "o": [
       "kind",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "In the diary box, which word completes «I ...... very lucky»؟",
      "o": [
       "felt",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 220–221."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a mixture of feelings?",
      "o": [
       "I was happy, then sad, then surprised when I got a gift.",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "مشاعر متتابعة."
     },
-    {
+    { "a": 0,
      "q": "Which feeling fits: «I didn't know what to say — I was so ...»",
      "o": [
       "touched",
@@ -590,7 +590,7 @@ registerLesson({
   {
    "name": "Complete the diary entry (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Today I ... a local family when I was lost at the bus station.»",
      "o": [
       "met",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "met."
     },
-    {
+    { "a": 0,
      "q": "«They ... me find my way and even invited me to their home.»",
      "o": [
       "helped",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "helped."
     },
-    {
+    { "a": 0,
      "q": "«I ... with them for the night.»",
      "o": [
       "stayed",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "stayed."
     },
-    {
+    { "a": 0,
      "q": "«They were so ... . They made me food and smiled the whole time.»",
      "o": [
       "kind",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "kind."
     },
-    {
+    { "a": 0,
      "q": "«I ... very lucky and grateful for their help.»",
      "o": [
       "felt",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "felt."
     },
-    {
+    { "a": 0,
      "q": "«I felt very lucky and ... for their help.»",
      "o": [
       "grateful",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "grateful."
     },
-    {
+    { "a": 0,
      "q": "Which word completes: «They made me food and smiled the whole ...»",
      "o": [
       "time",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "the whole time."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the best ending for this entry?",
      "o": [
       "I hope I can repay their kindness one day.",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "خاتمة مناسبة."
     },
-    {
+    { "a": 0,
      "q": "In the entry, where was the writer lost?",
      "o": [
       "at the bus station",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "محطة الحافلات."
     },
-    {
+    { "a": 0,
      "q": "In the entry, how long did the writer stay with the family?",
      "o": [
       "for the night",
@@ -695,7 +695,7 @@ registerLesson({
   {
    "name": "Diary language: tense and time",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which tense is used to describe what happened today in a diary?",
      "o": [
       "past simple",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«Today I ... football at break.»",
      "o": [
       "played",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "played."
     },
-    {
+    { "a": 0,
      "q": "«My team ...! I felt very proud.»",
      "o": [
       "won",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "won."
     },
-    {
+    { "a": 0,
      "q": "In «A Diary»: which sentence is correct?",
      "o": [
       "I met a kind family and they helped me.",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which time expression belongs to a past diary?",
      "o": [
       "yesterday",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "yesterday."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 66: «...... → They invited me to their home — I didn’t expect that!»",
      "o": [
       "Surprised",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "From the book, page 66."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past perfect correctly — in «A Diary»?",
      "o": [
       "I realised I had left my bag on the bus.",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "had left."
     },
-    {
+    { "a": 0,
      "q": "Which word shows that something happened after something else?",
      "o": [
       "after",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "after."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is written in the first person?",
      "o": [
       "I felt grateful for their help.",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "المتكلّم."
     },
-    {
+    { "a": 0,
      "q": "Which adverb means «in the end»?",
      "o": [
       "finally",
@@ -800,7 +800,7 @@ registerLesson({
   {
    "name": "Planning a travel diary",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which question helps you plan a travel diary entry?",
      "o": [
       "Where were you?",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "المكان."
     },
-    {
+    { "a": 0,
      "q": "Which planning question asks about the problem?",
      "o": [
       "What problem did you have?",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "المشكلة."
     },
-    {
+    { "a": 0,
      "q": "Which planning question asks about the helper?",
      "o": [
       "Who helped you?",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "المساعد."
     },
-    {
+    { "a": 0,
      "q": "Which planning question asks about feelings?",
      "o": [
       "How did you feel?",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "الشعور."
     },
-    {
+    { "a": 0,
      "q": "A diary entry of 5–6 sentences should be ...",
      "o": [
       "short, clear and personal",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "قصيرة وواضحة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the writer's voice best?",
      "o": [
       "I couldn't believe how kind they were!",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "صوت شخصي."
     },
-    {
+    { "a": 0,
      "q": "Which detail makes a travel diary believable?",
      "o": [
       "the name of the place and the time",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "تفاصيل محدّدة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes an unexpected act of kindness?",
      "o": [
       "A stranger paid for my ticket without asking for anything.",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "لطف غير متوقّع."
     },
-    {
+    { "a": 0,
      "q": "Which order is best for a diary entry?",
      "o": [
       "date, greeting, opening, events, feelings, closing",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "الترتيب."
     },
-    {
+    { "a": 0,
      "q": "Which emoji choice matches «I was happy, then sad, then surprised»?",
      "o": [
       "😊 😢 😲",
@@ -905,7 +905,7 @@ registerLesson({
   {
    "name": "Writing your own entry",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which opening sentence is best for an entry about unexpected kindness?",
      "o": [
       "Today something happened that I will never forget.",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "افتتاحية جاذبة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the problem clearly?",
      "o": [
       "I had no money and no way to get to my hotel.",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "وضوح المشكلة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes what the helper did?",
      "o": [
       "A shop owner gave me tea and walked me to the hotel.",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "وصف الفعل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses gratitude naturally?",
      "o": [
       "I don't know how to thank them enough.",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "امتنان طبيعي."
     },
-    {
+    { "a": 0,
      "q": "Which closing sentence fits a positive diary entry?",
      "o": [
       "I went to bed feeling that the world is kind.",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "خاتمة إيجابية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence avoids repetition?",
      "o": [
       "They were kind, and their kindness changed my day.",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "تنوّع الألفاظ."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correctly punctuated?",
      "o": [
       "I was lost; a kind woman helped me.",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "فاصلة منقوطة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence keeps the diary personal?",
      "o": [
       "I will never forget how they made me feel.",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "أسلوب شخصي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence adds a reflection?",
      "o": [
       "I learned that kindness needs no common language.",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "تأمّل."
     },
-    {
+    { "a": 0,
      "q": "Which detail should a diary include to feel real?",
      "o": [
       "the time, the place and the person's actions",
@@ -1010,7 +1010,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what goes at the top of a diary entry?",
      "o": [
       "the day and full date",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "اليوم والتاريخ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which greeting may a diary start with?",
      "o": [
       "Dear diary,",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "Dear diary."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how should events be described?",
      "o": [
       "in order",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "بالترتيب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: a diary should end with ...",
      "o": [
       "positive lines or a wish",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "خاتمة إيجابية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «grateful» mean?",
      "o": [
       "thankful",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "ممتن."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «moved» mean?",
      "o": [
       "emotionally touched",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "متأثّر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which tense is used for the day's events?",
      "o": [
       "past simple",
@@ -1080,7 +1080,7 @@ registerLesson({
      ],
      "e": "الماضي البسيط."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which part holds the main events and feelings?",
      "o": [
       "the body",
@@ -1090,7 +1090,7 @@ registerLesson({
      ],
      "e": "الجسم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why do people keep diaries?",
      "o": [
       "to record daily life, thoughts and feelings",
@@ -1100,7 +1100,7 @@ registerLesson({
      ],
      "e": "لتسجيل الحياة والمشاعر."
     },
-    {
+    { "a": 0,
      "q": "Revision of «A Diary» — Lesson 5 is called ...",
      "o": [
       "A Diary",

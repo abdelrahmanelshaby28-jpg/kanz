@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Vocabulary: synonyms and antonyms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The synonym of «inspiring» is ...",
      "o": [
       "motivational",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "motivational."
     },
-    {
+    { "a": 0,
      "q": "Which word is also a synonym of «inspiring»?",
      "o": [
       "moving",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "moving."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «terrified» is ...",
      "o": [
       "frightened",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "frightened."
     },
-    {
+    { "a": 0,
      "q": "Which word is also a synonym of «terrified»?",
      "o": [
       "frantic",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "frantic."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «touching» in «his kind words were touching» is ...",
      "o": [
       "moving",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "moving."
     },
-    {
+    { "a": 0,
      "q": "Which word is also a synonym of «touching»?",
      "o": [
       "influential",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "influential (في سياق التأثير العاطفي)."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «hesitatingly» is ...",
      "o": [
       "unhesitatingly",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "unhesitatingly."
     },
-    {
+    { "a": 0,
      "q": "Which word is also an antonym of «hesitatingly»?",
      "o": [
       "confidently",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "confidently."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «cheerful» is ...",
      "o": [
       "gloomy",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "gloomy."
     },
-    {
+    { "a": 0,
      "q": "Which word is also an antonym of «cheerful»?",
      "o": [
       "sad",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Vocabulary in context (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "His ... made him thank his hosts many times.",
      "o": [
       "politeness",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "politeness."
     },
-    {
+    { "a": 0,
      "q": "People in ... societies focus on group harmony.",
      "o": [
       "collectivist",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "collectivist."
     },
-    {
+    { "a": 0,
      "q": "Good ... helps workers improve their performance.",
      "o": [
       "feedback",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "feedback."
     },
-    {
+    { "a": 0,
      "q": "Offering food and a warm welcome to guests shows ...",
      "o": [
       "hospitality",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "hospitality."
     },
-    {
+    { "a": 0,
      "q": "She spoke ... , without waiting or hesitating.",
      "o": [
       "unhesitatingly",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "unhesitatingly."
     },
-    {
+    { "a": 0,
      "q": "His kind words during my struggles were truly ...",
      "o": [
       "touching",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "touching."
     },
-    {
+    { "a": 0,
      "q": "A student may start as an apprentice before beginning a full ...",
      "o": [
       "career",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "career."
     },
-    {
+    { "a": 0,
      "q": "Many people spend hours ... through social media feeds.",
      "o": [
       "scrolling",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "scrolling."
     },
-    {
+    { "a": 0,
      "q": "A school ... helps students with problems.",
      "o": [
       "counselor",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "counselor."
     },
-    {
+    { "a": 0,
      "q": "The company has a strong ... for quality service.",
      "o": [
       "reputation",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Vocabulary in context (2)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Old photographs often bring back happy ...",
      "o": [
       "memories",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "memories."
     },
-    {
+    { "a": 0,
      "q": "Water will ... smoothly down the river.",
      "o": [
       "flow",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "flow."
     },
-    {
+    { "a": 0,
      "q": "She felt sad after receiving a job application ...",
      "o": [
       "rejection",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "rejection."
     },
-    {
+    { "a": 0,
      "q": "The speaker's ... of voice was calm and friendly.",
      "o": [
       "tone",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "tone."
     },
-    {
+    { "a": 0,
      "q": "The poem is divided into four ...",
      "o": [
       "stanzas",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "stanzas."
     },
-    {
+    { "a": 0,
      "q": "A ... is the story of a person's life written by someone else.",
      "o": [
       "biography",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "biography."
     },
-    {
+    { "a": 0,
      "q": "His ... for hard work impressed the whole team.",
      "o": [
       "discipline",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "discipline."
     },
-    {
+    { "a": 0,
      "q": "The village is famous for its ... to travellers.",
      "o": [
       "hospitality",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "hospitality."
     },
-    {
+    { "a": 0,
      "q": "The teacher's advice was full of ... and experience.",
      "o": [
       "wisdom",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "wisdom."
     },
-    {
+    { "a": 0,
      "q": "She sent an ... for the scholarship.",
      "o": [
       "application",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Language: relative pronouns",
    "questions": [
-    {
+    { "a": 0,
      "q": "The man ... fixed our car is very kind.",
      "o": [
       "who",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "The city ... we visited last summer was beautiful.",
      "o": [
       "which",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "which."
     },
-    {
+    { "a": 0,
      "q": "She is the girl ... brother plays football with me.",
      "o": [
       "whose",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "whose."
     },
-    {
+    { "a": 0,
      "q": "That's the restaurant ... serves the best pizza.",
      "o": [
       "which",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "which."
     },
-    {
+    { "a": 0,
      "q": "The hotel ... we stayed in was very expensive.",
      "o": [
       "where",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is structurally correct about the man next door?",
      "o": [
       "The man who lives next door is a doctor.",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is structurally correct about the movie?",
      "o": [
       "That's the movie which won an Oscar.",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "which."
     },
-    {
+    { "a": 0,
      "q": "The day ... we met was rainy.",
      "o": [
       "when",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "when."
     },
-    {
+    { "a": 0,
      "q": "The teacher ... helped me was very patient.",
      "o": [
       "who",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "The book ... cover is red is mine.",
      "o": [
       "whose",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Language: comparatives and superlatives",
    "questions": [
-    {
+    { "a": 0,
      "q": "My house is ... than yours.",
      "o": [
       "bigger",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "bigger."
     },
-    {
+    { "a": 0,
      "q": "Today is the ... day of the year.",
      "o": [
       "hottest",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "the hottest."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 91: «(Review 4): The ...... story was so inspiring that students wanted to try harder.»",
      "o": [
       "teacher’s",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "From the book, page 91."
     },
-    {
+    { "a": 0,
      "q": "Mount Everest is the ... mountain in the world.",
      "o": [
       "highest",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "the highest."
     },
-    {
+    { "a": 0,
      "q": "My new phone is ... than the old one.",
      "o": [
       "more modern",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "more modern."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the student is structurally correct?",
      "o": [
       "She is the smartest student in the class.",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "the smartest."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the bag is structurally correct?",
      "o": [
       "This bag is much heavier than that one.",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "much heavier."
     },
-    {
+    { "a": 0,
      "q": "This problem is difficult, but the next one is even ...",
      "o": [
       "more difficult",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "more difficult."
     },
-    {
+    { "a": 0,
      "q": "Sarah is ... than all the other girls in the class.",
      "o": [
       "cleverer",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "cleverer."
     },
-    {
+    { "a": 0,
      "q": "That movie was bad, but this one is ...",
      "o": [
       "worse",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Language: question tags",
    "questions": [
-    {
+    { "a": 0,
      "q": "You're coming to the party, ... you?",
      "o": [
       "aren't",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "aren't."
     },
-    {
+    { "a": 0,
      "q": "He speaks French, ... he?",
      "o": [
       "doesn't",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "doesn't."
     },
-    {
+    { "a": 0,
      "q": "You've met them before, ... you?",
      "o": [
       "haven't",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "haven't."
     },
-    {
+    { "a": 0,
      "q": "There is some milk in the fridge, ... ?",
      "o": [
       "isn't there",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "isn't there."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the teacher is structurally correct?",
      "o": [
       "You are a teacher, aren't you?",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "aren't you."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about swimming is structurally correct?",
      "o": [
       "She can swim, can't she?",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "can't she."
     },
-    {
+    { "a": 0,
      "q": "Nobody has attended the party, ... they?",
      "o": [
       "have",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "have."
     },
-    {
+    { "a": 0,
      "q": "Let's go out tonight, ... ?",
      "o": [
       "shall we",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "shall we."
     },
-    {
+    { "a": 0,
      "q": "They won't be late, ... ?",
      "o": [
       "will they",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "will they."
     },
-    {
+    { "a": 0,
      "q": "He hardly ever complains, ... ?",
      "o": [
       "does he",
@@ -700,7 +700,7 @@ registerLesson({
   {
    "name": "Rewriting with the word in brackets",
    "questions": [
-    {
+    { "a": 0,
      "q": "«I like the car. You bought it last week.» (which) →",
      "o": [
       "I like the car which you bought last week.",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "which."
     },
-    {
+    { "a": 0,
      "q": "«The hotel was expensive. We stayed there.» (where) →",
      "o": [
       "The hotel where we stayed was expensive.",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "«The day was rainy. We got married on that day.» (when) →",
      "o": [
       "The day when we got married was rainy.",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "when."
     },
-    {
+    { "a": 0,
      "q": "«The students are hard-working. They study English every day.» (who) →",
      "o": [
       "The students who study English every day are hard-working.",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "«This restaurant is good, but that one is better.» (the best) →",
      "o": [
       "That one is the best of the two restaurants.",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "the best."
     },
-    {
+    { "a": 0,
      "q": "أكمل بصيغة التفضيل كما في المراجعة: My house is ...... .",
      "o": [
       "the smallest",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "From the book, page 91."
     },
-    {
+    { "a": 0,
      "q": "«Mount Everest is higher than all the other mountains.» (the highest) →",
      "o": [
       "Mount Everest is the highest mountain in the world.",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "the highest."
     },
-    {
+    { "a": 0,
      "q": "«We think it's a good idea to go out tonight.» (suggested) →",
      "o": [
       "She suggested going out tonight.",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«Nobody has attended the party, have they?» (Everybody) →",
      "o": [
       "Everybody has attended the party, haven't they?",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "haven't they."
     },
-    {
+    { "a": 0,
      "q": "«He must be joking, mustn't he?» (can't) →",
      "o": [
       "He can't be joking, can he?",
@@ -805,7 +805,7 @@ registerLesson({
   {
    "name": "Translation",
    "questions": [
-    {
+    { "a": 0,
      "q": "Choose the closest Arabic translation: «From traditional tea ceremonies in Japan to the generous feasts of Middle Eastern homes, cultural hospitality reflects a universal truth.»",
      "o": [
       "من مراسم الشاي التقليدية في اليابان إلى الولائم السخية في منازل الشرق الأوسط، تعكس الضيافة الثقافية حقيقة عالمية.",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "الترجمة الدقيقة."
     },
-    {
+    { "a": 0,
      "q": "Which English phrase means «بغض النظر عن الحدود»؟",
      "o": [
       "regardless of borders",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "From the book, page 91."
     },
-    {
+    { "a": 0,
      "q": "Which English sentence means «الضيافة تعكس حقيقة عالمية»؟",
      "o": [
       "Hospitality reflects a universal truth.",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "From the book, page 91."
     },
-    {
+    { "a": 0,
      "q": "Which sentence translates «التعاطف يربطنا أكثر مما تفرقنا الاختلافات»?",
      "o": [
       "Compassion binds us more than differences divide us.",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "المعنى."
     },
-    {
+    { "a": 0,
      "q": "Which English phrase means «ترحيب بالغرباء بأذرع مفتوحة»؟",
      "o": [
       "welcoming strangers with open arms",
@@ -855,7 +855,7 @@ registerLesson({
      ],
      "e": "From the book, page 91."
     },
-    {
+    { "a": 0,
      "q": "Which English phrase means «بغض النظر عن الحدود» (second review item)؟",
      "o": [
       "regardless of borders",
@@ -865,7 +865,7 @@ registerLesson({
      ],
      "e": "From the book, page 91."
     },
-    {
+    { "a": 0,
      "q": "Which sentence translates «الحكايات الشعبية تُنقل شفهيًا عبر الأجيال»?",
      "o": [
       "Folk tales are passed down orally across generations.",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "passive."
     },
-    {
+    { "a": 0,
      "q": "Which sentence translates «الجشع يؤدي إلى السقوط»?",
      "o": [
       "Greed leads to downfall.",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "leads to."
     },
-    {
+    { "a": 0,
      "q": "Which sentence translates «اللطف يُكافأ»?",
      "o": [
       "Kindness is rewarded.",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "passive."
     },
-    {
+    { "a": 0,
      "q": "Which sentence translates «الغرور يجلب الكارثة»?",
      "o": [
       "Arrogance invites disaster.",
@@ -910,7 +910,7 @@ registerLesson({
   {
    "name": "Reading: folk stories",
    "questions": [
-    {
+    { "a": 0,
      "q": "Folk stories are primarily transmitted ...",
      "o": [
       "orally across generations",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "شفهيًا."
     },
-    {
+    { "a": 0,
      "q": "The main purpose of folk tales is often to teach ...",
      "o": [
       "moral lessons",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "عِبَر."
     },
-    {
+    { "a": 0,
      "q": "Which character type commonly appears in folk tales to represent cleverness?",
      "o": [
       "tricksters",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "المحتال."
     },
-    {
+    { "a": 0,
      "q": "Folk stories often use animals to represent human traits, a technique called ...",
      "o": [
       "personification",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "personification."
     },
-    {
+    { "a": 0,
      "q": "UNESCO classifies many folk traditions as ... heritage.",
      "o": [
       "intangible",
@@ -960,7 +960,7 @@ registerLesson({
      ],
      "e": "intangible."
     },
-    {
+    { "a": 0,
      "q": "... makes folk stories adaptable over time.",
      "o": [
       "Evolving details with each telling",
@@ -970,7 +970,7 @@ registerLesson({
      ],
      "e": "التطوّر مع كل رواية."
     },
-    {
+    { "a": 0,
      "q": "Folk stories help preserve a community's ...",
      "o": [
       "collective memory",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "الذاكرة الجماعية."
     },
-    {
+    { "a": 0,
      "q": "Folk stories are described as ...",
      "o": [
       "cultural anchors",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "مراسٍ ثقافية."
     },
-    {
+    { "a": 0,
      "q": "According to the passage, folk tales use simple language and ...",
      "o": [
       "repetitive structures",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "تراكيب مكرّرة."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 91: «The synonym of “inspiring” is ...... / moving.»",
      "o": [
       "motivational",
@@ -1015,7 +1015,7 @@ registerLesson({
   {
    "name": "Writing and punctuation",
    "questions": [
-    {
+    { "a": 0,
      "q": "A diary usually uses the ... person point of view.",
      "o": [
       "first",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "first."
     },
-    {
+    { "a": 0,
      "q": "A diary entry is often organized by ...",
      "o": [
       "date",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "date."
     },
-    {
+    { "a": 0,
      "q": "Diaries typically include the ... feelings, thoughts and daily events.",
      "o": [
       "writer's",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "writer's."
     },
-    {
+    { "a": 0,
      "q": "Poems are often divided into sections called ...",
      "o": [
       "stanzas",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "stanzas."
     },
-    {
+    { "a": 0,
      "q": "The repeating pattern of sounds in a poem is called ...",
      "o": [
       "rhyme",
@@ -1065,7 +1065,7 @@ registerLesson({
      ],
      "e": "rhyme."
     },
-    {
+    { "a": 0,
      "q": "The mood or attitude of a poem is referred to as its ...",
      "o": [
       "tone",
@@ -1075,7 +1075,7 @@ registerLesson({
      ],
      "e": "tone."
     },
-    {
+    { "a": 0,
      "q": "A biography usually presents events in ... order.",
      "o": [
       "chronological",
@@ -1085,7 +1085,7 @@ registerLesson({
      ],
      "e": "chronological."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with a relative clause is correctly punctuated?",
      "o": [
       "My brother, who lives in Toronto, is visiting next week.",
@@ -1095,7 +1095,7 @@ registerLesson({
      ],
      "e": "فاصلتان."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with a list is correctly punctuated?",
      "o": [
       "I bought apples, oranges, and bananas, but I forgot to buy milk.",
@@ -1105,7 +1105,7 @@ registerLesson({
      ],
      "e": "فاصلة قبل but."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with direct speech is correctly punctuated?",
      "o": [
       "She said, “I'll be there in five minutes,” and hung up the phone.",

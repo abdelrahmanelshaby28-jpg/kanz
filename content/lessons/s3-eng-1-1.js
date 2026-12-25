@@ -78,7 +78,7 @@ registerLesson({
   {
    "name": "Reading for details",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does Nurse Sarah do before her shift begins?",
      "o": [
       "She drinks a strong cup of coffee.",
@@ -88,7 +88,7 @@ registerLesson({
      ],
      "e": "تشرب قهوة قوية قبل النوبة."
     },
-    {
+    { "a": 0,
      "q": "How long is Sarah's shift?",
      "o": [
       "12 hours",
@@ -98,7 +98,7 @@ registerLesson({
      ],
      "e": "١٢ ساعة."
     },
-    {
+    { "a": 0,
      "q": "What does Sarah check as soon as she arrives?",
      "o": [
       "patients' charts and night-shift updates",
@@ -108,7 +108,7 @@ registerLesson({
      ],
      "e": "ملفات المرضى وتحديثات نوبة الليل."
     },
-    {
+    { "a": 0,
      "q": "What is Sarah's first task?",
      "o": [
       "administering medication",
@@ -118,7 +118,7 @@ registerLesson({
      ],
      "e": "إعطاء الدواء."
     },
-    {
+    { "a": 0,
      "q": "Who is Mr. Ramy?",
      "o": [
       "an elderly patient recovering from surgery",
@@ -128,7 +128,7 @@ registerLesson({
      ],
      "e": "مريض مسنّ يتعافى من جراحة."
     },
-    {
+    { "a": 0,
      "q": "What emergency happens at midday?",
      "o": [
       "a car accident victim is rushed in",
@@ -138,7 +138,7 @@ registerLesson({
      ],
      "e": "حادث سيارة."
     },
-    {
+    { "a": 0,
      "q": "What does Sarah do during the emergency?",
      "o": [
       "she assists the doctors",
@@ -148,7 +148,7 @@ registerLesson({
      ],
      "e": "تساعد الأطباء."
     },
-    {
+    { "a": 0,
      "q": "How does Sarah feel by evening?",
      "o": [
       "exhausted but fulfilled",
@@ -158,7 +158,7 @@ registerLesson({
      ],
      "e": "مرهقة لكنها راضية."
     },
-    {
+    { "a": 0,
      "q": "What does Sarah do with her patients' progress?",
      "o": [
       "she documents it",
@@ -168,7 +168,7 @@ registerLesson({
      ],
      "e": "تسجّل تقدمهم."
     },
-    {
+    { "a": 0,
      "q": "What does Sarah compare nursing to?",
      "o": [
       "a never-ending rollercoaster",
@@ -183,7 +183,7 @@ registerLesson({
   {
    "name": "Reading between the lines",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why does Sarah prepare herself mentally before her shift?",
      "o": [
       "because the day brings challenges and surprises",
@@ -193,7 +193,7 @@ registerLesson({
      ],
      "e": "لأن اليوم مليء بالتحديات."
     },
-    {
+    { "a": 0,
      "q": "What does «the hospital is buzzing with activity» suggest?",
      "o": [
       "it is full of noise and movement",
@@ -203,7 +203,7 @@ registerLesson({
      ],
      "e": "ضجيج وحركة."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer mention «doctors rushing, monitors beeping»?",
      "o": [
       "to create a picture of a busy hospital",
@@ -213,7 +213,7 @@ registerLesson({
      ],
      "e": "لتصوير انشغال المستشفى."
     },
-    {
+    { "a": 0,
      "q": "What does the expression «Teamwork makes the dream work» tell us about Sarah?",
      "o": [
       "she relies on her colleagues",
@@ -223,7 +223,7 @@ registerLesson({
      ],
      "e": "تعتمد على زملائها."
     },
-    {
+    { "a": 0,
      "q": "Why does Sarah remain calm despite the chaos?",
      "o": [
       "she focuses on her duties",
@@ -233,7 +233,7 @@ registerLesson({
      ],
      "e": "تركّز على واجباتها."
     },
-    {
+    { "a": 0,
      "q": "Why is the job «heartbreaking» at times?",
      "o": [
       "some moments are very sad",
@@ -243,7 +243,7 @@ registerLesson({
      ],
      "e": "بعض اللحظات محزنة جدًا."
     },
-    {
+    { "a": 0,
      "q": "Why is the job also «rewarding»?",
      "o": [
       "she feels satisfaction from helping people",
@@ -253,7 +253,7 @@ registerLesson({
      ],
      "e": "الرضا من مساعدة الناس."
     },
-    {
+    { "a": 0,
      "q": "What does «Sarah wouldn't trade it for anything» mean?",
      "o": [
       "she would not change her job for another",
@@ -263,7 +263,7 @@ registerLesson({
      ],
      "e": "لا تستبدل مهنتها بأي شيء."
     },
-    {
+    { "a": 0,
      "q": "Which quality of a good nurse does the text suggest most strongly?",
      "o": [
       "calmness and responsibility",
@@ -273,7 +273,7 @@ registerLesson({
      ],
      "e": "الهدوء والمسؤولية."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of the article?",
      "o": [
       "a nurse's demanding but meaningful working day",
@@ -288,7 +288,7 @@ registerLesson({
   {
    "name": "Vocabulary: meanings",
    "questions": [
-    {
+    { "a": 0,
      "q": "shift (n.) =",
      "o": [
       "a set period of time that a person works",
@@ -298,7 +298,7 @@ registerLesson({
      ],
      "e": "نوبة عمل."
     },
-    {
+    { "a": 0,
      "q": "buzz (n./v.) =",
      "o": [
       "the sound of many people talking or machines working",
@@ -308,7 +308,7 @@ registerLesson({
      ],
      "e": "طنين/ضجيج."
     },
-    {
+    { "a": 0,
      "q": "administer (v.) =",
      "o": [
       "to give medicine or treatment to someone",
@@ -318,7 +318,7 @@ registerLesson({
      ],
      "e": "يعطي الدواء."
     },
-    {
+    { "a": 0,
      "q": "attention (n.) =",
      "o": [
       "care or notice given to someone",
@@ -328,7 +328,7 @@ registerLesson({
      ],
      "e": "عناية/انتباه."
     },
-    {
+    { "a": 0,
      "q": "victim (n.) =",
      "o": [
       "a person hurt or affected by an accident or crime",
@@ -338,7 +338,7 @@ registerLesson({
      ],
      "e": "مصاب/ضحية."
     },
-    {
+    { "a": 0,
      "q": "chaos (n.) =",
      "o": [
       "complete confusion and disorder",
@@ -348,7 +348,7 @@ registerLesson({
      ],
      "e": "فوضى."
     },
-    {
+    { "a": 0,
      "q": "heartbreaking (adj.) =",
      "o": [
       "very sad or upsetting",
@@ -358,7 +358,7 @@ registerLesson({
      ],
      "e": "مفجع."
     },
-    {
+    { "a": 0,
      "q": "rewarding (adj.) =",
      "o": [
       "giving satisfaction because you helped or achieved something",
@@ -368,7 +368,7 @@ registerLesson({
      ],
      "e": "مُجزٍ."
     },
-    {
+    { "a": 0,
      "q": "rollercoaster (n.) =",
      "o": [
       "an experience with many ups and downs",
@@ -378,7 +378,7 @@ registerLesson({
      ],
      "e": "تجربة متقلبة."
     },
-    {
+    { "a": 0,
      "q": "chart (n.) in the text =",
      "o": [
       "a record of a patient's medical information",
@@ -393,7 +393,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "The loud ...... from the car alarm woke up the entire neighbourhood.",
      "o": [
       "beep",
@@ -403,7 +403,7 @@ registerLesson({
      ],
      "e": "beep = صفير."
     },
-    {
+    { "a": 0,
      "q": "The football match will ...... at exactly 7 p.m.",
      "o": [
       "kick off",
@@ -413,7 +413,7 @@ registerLesson({
      ],
      "e": "kick off = يبدأ."
     },
-    {
+    { "a": 0,
      "q": "The nurse gave the patient the correct ...... to help relieve the pain.",
      "o": [
       "medication",
@@ -423,7 +423,7 @@ registerLesson({
      ],
      "e": "medication = دواء."
     },
-    {
+    { "a": 0,
      "q": "A sudden ...... broke out in the market when people started running randomly.",
      "o": [
       "chaos",
@@ -433,7 +433,7 @@ registerLesson({
      ],
      "e": "chaos = فوضى."
     },
-    {
+    { "a": 0,
      "q": "The rescue team worked quickly to help the accident ...... before the ambulance arrived.",
      "o": [
       "victim",
@@ -443,7 +443,7 @@ registerLesson({
      ],
      "e": "victim = مصاب."
     },
-    {
+    { "a": 0,
      "q": "There was an exciting ...... in the classroom when the students heard about the school trip.",
      "o": [
       "buzz",
@@ -453,7 +453,7 @@ registerLesson({
      ],
      "e": "buzz = ضجيج حماسي."
     },
-    {
+    { "a": 0,
      "q": "Sarah's ...... starts at seven in the morning and ends in the evening.",
      "o": [
       "shift",
@@ -463,7 +463,7 @@ registerLesson({
      ],
      "e": "shift = نوبة."
     },
-    {
+    { "a": 0,
      "q": "Monitors in the intensive care unit ...... all night long.",
      "o": [
       "beep",
@@ -473,7 +473,7 @@ registerLesson({
      ],
      "e": "beep = تصدر صفيرًا."
     },
-    {
+    { "a": 0,
      "q": "Doctors must ...... the right dose of medicine carefully.",
      "o": [
       "administer",
@@ -483,7 +483,7 @@ registerLesson({
      ],
      "e": "administer = يعطي."
     },
-    {
+    { "a": 0,
      "q": "The nurse checked the patient's ...... to see his temperature and blood pressure.",
      "o": [
       "chart",
@@ -498,7 +498,7 @@ registerLesson({
   {
    "name": "Idioms",
    "questions": [
-    {
+    { "a": 0,
      "q": "«spring into action» means ...",
      "o": [
       "to suddenly begin working or responding quickly",
@@ -508,7 +508,7 @@ registerLesson({
      ],
      "e": "يتحرك فورًا."
     },
-    {
+    { "a": 0,
      "q": "«The victim arrived and the team ...... into action.»",
      "o": [
       "sprang",
@@ -518,7 +518,7 @@ registerLesson({
      ],
      "e": "الماضي sprang."
     },
-    {
+    { "a": 0,
      "q": "«Teamwork makes the dream work» means ...",
      "o": [
       "people achieve more when they cooperate",
@@ -528,7 +528,7 @@ registerLesson({
      ],
      "e": "التعاون يحقق النجاح."
     },
-    {
+    { "a": 0,
      "q": "«kick off» in the text means ...",
      "o": [
       "to start",
@@ -538,7 +538,7 @@ registerLesson({
      ],
      "e": "يبدأ."
     },
-    {
+    { "a": 0,
      "q": "Which expression is an idiom?",
      "o": [
       "spring into action",
@@ -548,7 +548,7 @@ registerLesson({
      ],
      "e": "تعبير اصطلاحي."
     },
-    {
+    { "a": 0,
      "q": "An idiom is an expression whose meaning ...",
      "o": [
       "cannot be guessed from the individual words",
@@ -558,7 +558,7 @@ registerLesson({
      ],
      "e": "لا يُفهم من معنى كلماته."
     },
-    {
+    { "a": 0,
      "q": "What is Sarah’s first task of the day, according to the article?",
      "o": [
       "administering medication to her patients",
@@ -568,7 +568,7 @@ registerLesson({
      ],
      "e": "From the book, page 13."
     },
-    {
+    { "a": 0,
      "q": "How does Sarah describe nursing at the end of the article?",
      "o": [
       "a never-ending rollercoaster she wouldn’t trade",
@@ -578,7 +578,7 @@ registerLesson({
      ],
      "e": "From the book, page 13."
     },
-    {
+    { "a": 0,
      "q": "What does Sarah do when emergencies arise at midday?",
      "o": [
       "she assists the doctors and stays calm",
@@ -588,7 +588,7 @@ registerLesson({
      ],
      "e": "From the book, page 13."
     },
-    {
+    { "a": 0,
      "q": "Why does Mr. Ramy need extra attention?",
      "o": [
       "لأنه يتعافى من عملية جراحية",
@@ -603,7 +603,7 @@ registerLesson({
   {
    "name": "Word forms and collocations",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «administer» is ...",
      "o": [
       "administration",
@@ -613,7 +613,7 @@ registerLesson({
      ],
      "e": "administration."
     },
-    {
+    { "a": 0,
      "q": "«administer ...... to a patient»",
      "o": [
       "medication",
@@ -623,7 +623,7 @@ registerLesson({
      ],
      "e": "administer medication."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «reward» is ...",
      "o": [
       "rewarding",
@@ -633,7 +633,7 @@ registerLesson({
      ],
      "e": "rewarding."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «heartbreak» is ...",
      "o": [
       "heartbreaking",
@@ -643,7 +643,7 @@ registerLesson({
      ],
      "e": "heartbreaking."
     },
-    {
+    { "a": 0,
      "q": "«...... a shift» (to work a period of time)",
      "o": [
       "work",
@@ -653,7 +653,7 @@ registerLesson({
      ],
      "e": "work a shift."
     },
-    {
+    { "a": 0,
      "q": "«...... progress» (to record how a patient is improving)",
      "o": [
       "document",
@@ -663,7 +663,7 @@ registerLesson({
      ],
      "e": "document progress."
     },
-    {
+    { "a": 0,
      "q": "The person who is hurt in an accident is a ...",
      "o": [
       "victim",
@@ -673,7 +673,7 @@ registerLesson({
      ],
      "e": "victim."
     },
-    {
+    { "a": 0,
      "q": "«an elderly patient» means ...",
      "o": [
       "an old patient",
@@ -683,7 +683,7 @@ registerLesson({
      ],
      "e": "مريض مسنّ."
     },
-    {
+    { "a": 0,
      "q": "«runs smoothly» means ...",
      "o": [
       "happens without problems",
@@ -693,7 +693,7 @@ registerLesson({
      ],
      "e": "يسير بسلاسة."
     },
-    {
+    { "a": 0,
      "q": "What does Sarah rely on for support, according to her saying?",
      "o": [
       "her colleagues and teamwork",
@@ -708,7 +708,7 @@ registerLesson({
   {
    "name": "Prepositions and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "Sarah prepares herself mentally ...... the challenges ahead.",
      "o": [
       "for",
@@ -718,7 +718,7 @@ registerLesson({
      ],
      "e": "prepare for."
     },
-    {
+    { "a": 0,
      "q": "She reviews updates ...... the night shift.",
      "o": [
       "from",
@@ -728,7 +728,7 @@ registerLesson({
      ],
      "e": "updates from."
     },
-    {
+    { "a": 0,
      "q": "The hospital is buzzing ...... activity.",
      "o": [
       "with",
@@ -738,7 +738,7 @@ registerLesson({
      ],
      "e": "buzz with."
     },
-    {
+    { "a": 0,
      "q": "She has cared ...... many patients over the years.",
      "o": [
       "for",
@@ -748,7 +748,7 @@ registerLesson({
      ],
      "e": "care for."
     },
-    {
+    { "a": 0,
      "q": "Mr. Ramy has been recovering ...... surgery.",
      "o": [
       "from",
@@ -758,7 +758,7 @@ registerLesson({
      ],
      "e": "recover from."
     },
-    {
+    { "a": 0,
      "q": "Sarah makes sure he is comfortable ...... moving on.",
      "o": [
       "before",
@@ -768,7 +768,7 @@ registerLesson({
      ],
      "e": "before + V-ing."
     },
-    {
+    { "a": 0,
      "q": "The team springs ...... action.",
      "o": [
       "into",
@@ -778,7 +778,7 @@ registerLesson({
      ],
      "e": "spring into action."
     },
-    {
+    { "a": 0,
      "q": "She relies ...... her colleagues for support.",
      "o": [
       "on",
@@ -788,7 +788,7 @@ registerLesson({
      ],
      "e": "rely on."
     },
-    {
+    { "a": 0,
      "q": "She reflects ...... the day as she heads home.",
      "o": [
       "on",
@@ -798,7 +798,7 @@ registerLesson({
      ],
      "e": "reflect on."
     },
-    {
+    { "a": 0,
      "q": "Sarah wouldn't trade her job ...... anything.",
      "o": [
       "for",
@@ -868,7 +868,7 @@ registerLesson({
   {
    "name": "Language in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«She ...... for many patients over the years.» (present perfect)",
      "o": [
       "has cared",
@@ -878,7 +878,7 @@ registerLesson({
      ],
      "e": "has cared."
     },
-    {
+    { "a": 0,
      "q": "«Mr. Ramy ...... from surgery.» (present perfect continuous)",
      "o": [
       "has been recovering",
@@ -888,7 +888,7 @@ registerLesson({
      ],
      "e": "has been recovering."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer use the present simple for Sarah's routine?",
      "o": [
       "to describe repeated daily actions",
@@ -898,7 +898,7 @@ registerLesson({
      ],
      "e": "لروتين يومي متكرر."
     },
-    {
+    { "a": 0,
      "q": "«As soon as she arrives, she ...... the charts.»",
      "o": [
       "checks",
@@ -908,7 +908,7 @@ registerLesson({
      ],
      "e": "مضارع بسيط."
     },
-    {
+    { "a": 0,
      "q": "«Some have been waiting anxiously» suggests they have waited ...",
      "o": [
       "for some time and are still waiting",
@@ -918,7 +918,7 @@ registerLesson({
      ],
      "e": "انتظار مستمر."
     },
-    {
+    { "a": 0,
      "q": "«By evening, Sarah ...... on all her patients.»",
      "o": [
       "has checked",
@@ -928,7 +928,7 @@ registerLesson({
      ],
      "e": "present perfect بعد by + وقت."
     },
-    {
+    { "a": 0,
      "q": "Which tense shows an action that started in the past and continues?",
      "o": [
       "present perfect continuous",
@@ -938,7 +938,7 @@ registerLesson({
      ],
      "e": "المضارع التام المستمر."
     },
-    {
+    { "a": 0,
      "q": "«She feels exhausted but fulfilled.» The verb «feels» is ...",
      "o": [
       "a linking verb describing a state",
@@ -948,7 +948,7 @@ registerLesson({
      ],
      "e": "فعل حالة."
     },
-    {
+    { "a": 0,
      "q": "«Sarah wouldn't trade it for anything» uses ...",
      "o": [
       "the conditional",
@@ -958,7 +958,7 @@ registerLesson({
      ],
      "e": "الشرطية."
     },
-    {
+    { "a": 0,
      "q": "«the team springs into action» — «springs» here is ...",
      "o": [
       "present simple, third person singular",
@@ -973,7 +973,7 @@ registerLesson({
   {
    "name": "Revision and speaking",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which question would a nurse ask a new patient first?",
      "o": [
       "Are you feeling any pain right now?",
@@ -983,7 +983,7 @@ registerLesson({
      ],
      "e": "سؤال عن الألم."
     },
-    {
+    { "a": 0,
      "q": "A patient says «I have a sharp pain in my back». «Sharp» here means ...",
      "o": [
       "sudden and strong",
@@ -993,7 +993,7 @@ registerLesson({
      ],
      "e": "حادّ وقوي."
     },
-    {
+    { "a": 0,
      "q": "What information is important to collect from a new patient?",
      "o": [
       "name, age, symptoms and medical history",
@@ -1003,7 +1003,7 @@ registerLesson({
      ],
      "e": "بيانات المريض."
     },
-    {
+    { "a": 0,
      "q": "How can a nurse make a patient feel comfortable?",
      "o": [
       "by speaking kindly and explaining what will happen",
@@ -1013,7 +1013,7 @@ registerLesson({
      ],
      "e": "الطمأنة والشرح."
     },
-    {
+    { "a": 0,
      "q": "What is the Arabic for «shift» in a hospital?",
      "o": [
       "نوبة عمل",
@@ -1023,7 +1023,7 @@ registerLesson({
      ],
      "e": "نوبة."
     },
-    {
+    { "a": 0,
      "q": "Which word does NOT describe a nurse's quality?",
      "o": [
       "careless",
@@ -1033,7 +1033,7 @@ registerLesson({
      ],
      "e": "careless = غير مبالٍ."
     },
-    {
+    { "a": 0,
      "q": "«administer medication» is closest in meaning to ...",
      "o": [
       "give medicine",
@@ -1043,7 +1043,7 @@ registerLesson({
      ],
      "e": "إعطاء الدواء."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the nurse's day?",
      "o": [
       "She starts early, treats patients, faces emergencies and documents progress.",
@@ -1053,7 +1053,7 @@ registerLesson({
      ],
      "e": "ملخص اليوم."
     },
-    {
+    { "a": 0,
      "q": "What is the opposite of «chaos»?",
      "o": [
       "order",
@@ -1063,7 +1063,7 @@ registerLesson({
      ],
      "e": "order = نظام."
     },
-    {
+    { "a": 0,
      "q": "The unit title «Inside the World of Care» suggests the unit is about ...",
      "o": [
       "healthcare jobs and caring for people",

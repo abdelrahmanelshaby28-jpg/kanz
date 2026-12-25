@@ -81,7 +81,7 @@ registerLesson({
   {
    "name": "What is an expository essay?",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is an expository essay?",
      "o": [
       "an essay that explains a topic",
@@ -91,7 +91,7 @@ registerLesson({
      ],
      "e": "مقال يشرح موضوعًا."
     },
-    {
+    { "a": 0,
      "q": "What is the goal of an expository essay?",
      "o": [
       "to inform the reader",
@@ -101,7 +101,7 @@ registerLesson({
      ],
      "e": "إعلام القارئ."
     },
-    {
+    { "a": 0,
      "q": "Where does the word «expository» come from?",
      "o": [
       "«expose», meaning to show or reveal",
@@ -111,7 +111,7 @@ registerLesson({
      ],
      "e": "من expose: يكشف."
     },
-    {
+    { "a": 0,
      "q": "How does the lesson describe the writer of an expository essay?",
      "o": [
       "like a teacher or a tour guide who is the expert",
@@ -121,7 +121,7 @@ registerLesson({
      ],
      "e": "معلّم أو مرشد خبير."
     },
-    {
+    { "a": 0,
      "q": "What should an expository essay NOT do?",
      "o": [
       "tell a story or give only your opinion",
@@ -131,7 +131,7 @@ registerLesson({
      ],
      "e": "لا يحكي قصة ولا يعرض رأيًا فقط."
     },
-    {
+    { "a": 0,
      "q": "How many main parts does an expository essay have?",
      "o": [
       "three",
@@ -141,7 +141,7 @@ registerLesson({
      ],
      "e": "ثلاثة."
     },
-    {
+    { "a": 0,
      "q": "Which part introduces the topic?",
      "o": [
       "the introduction",
@@ -151,7 +151,7 @@ registerLesson({
      ],
      "e": "المقدمة."
     },
-    {
+    { "a": 0,
      "q": "How many body paragraphs are usual?",
      "o": [
       "two or three",
@@ -161,7 +161,7 @@ registerLesson({
      ],
      "e": "اثنتان أو ثلاث."
     },
-    {
+    { "a": 0,
      "q": "What does each body paragraph talk about?",
      "o": [
       "one main idea",
@@ -171,7 +171,7 @@ registerLesson({
      ],
      "e": "فكرة رئيسية واحدة."
     },
-    {
+    { "a": 0,
      "q": "What belongs in the conclusion?",
      "o": [
       "a summary of the main points",
@@ -186,7 +186,7 @@ registerLesson({
   {
    "name": "Structure: part by part",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the purpose of the introduction in the model essay?",
      "o": [
       "to introduce the topic and explain why preparation matters",
@@ -196,7 +196,7 @@ registerLesson({
      ],
      "e": "تقديم الموضوع وأهمية التحضير."
     },
-    {
+    { "a": 0,
      "q": "What is the purpose of body paragraph 1 in the model?",
      "o": [
       "to choose the destination and check the weather",
@@ -206,7 +206,7 @@ registerLesson({
      ],
      "e": "اختيار الوجهة والطقس."
     },
-    {
+    { "a": 0,
      "q": "What is the purpose of body paragraph 2?",
      "o": [
       "to make a checklist and check documents",
@@ -216,7 +216,7 @@ registerLesson({
      ],
      "e": "قائمة الأغراض والوثائق."
     },
-    {
+    { "a": 0,
      "q": "What is the purpose of body paragraph 3?",
      "o": [
       "tips for packing clothes, toiletries and medicines",
@@ -226,7 +226,7 @@ registerLesson({
      ],
      "e": "نصائح الحزم."
     },
-    {
+    { "a": 0,
      "q": "What is the purpose of body paragraph 4?",
      "o": [
       "sharing plans, checking transport and resting well",
@@ -236,7 +236,7 @@ registerLesson({
      ],
      "e": "مشاركة الخطط والراحة."
     },
-    {
+    { "a": 0,
      "q": "What is the purpose of the conclusion in the model?",
      "o": [
       "to remind the reader of the benefits of preparation",
@@ -246,7 +246,7 @@ registerLesson({
      ],
      "e": "تذكير بفوائد التحضير."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 23: «A good expository essay has three main parts: ......, body paragraphs, and conclusion.»",
      "o": [
       "introduction",
@@ -256,7 +256,7 @@ registerLesson({
      ],
      "e": "From the book, page 23."
     },
-    {
+    { "a": 0,
      "q": "Why does each body paragraph start with a clear sentence?",
      "o": [
       "to state its main idea",
@@ -266,7 +266,7 @@ registerLesson({
      ],
      "e": "لتحديد الفكرة الرئيسية."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 23: «......: summarise the steps so the reader can reduce stress.»",
      "o": [
       "Conclusion",
@@ -276,7 +276,7 @@ registerLesson({
      ],
      "e": "From the book, page 23."
     },
-    {
+    { "a": 0,
      "q": "What is the model essay's topic?",
      "o": [
       "how to prepare for a trip",
@@ -291,7 +291,7 @@ registerLesson({
   {
    "name": "Linking words",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which linking word introduces the first step?",
      "o": [
       "first of all",
@@ -301,7 +301,7 @@ registerLesson({
      ],
      "e": "first of all."
     },
-    {
+    { "a": 0,
      "q": "Which linking word adds another point?",
      "o": [
       "in addition",
@@ -311,7 +311,7 @@ registerLesson({
      ],
      "e": "in addition."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces the last step?",
      "o": [
       "finally",
@@ -321,7 +321,7 @@ registerLesson({
      ],
      "e": "finally."
     },
-    {
+    { "a": 0,
      "q": "In «An Expository Essay»: which linking word shows contrast?",
      "o": [
       "however",
@@ -331,7 +331,7 @@ registerLesson({
      ],
      "e": "however."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows purpose?",
      "o": [
       "so that",
@@ -341,7 +341,7 @@ registerLesson({
      ],
      "e": "so that."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces the conclusion?",
      "o": [
       "in conclusion",
@@ -351,7 +351,7 @@ registerLesson({
      ],
      "e": "in conclusion."
     },
-    {
+    { "a": 0,
      "q": "Which phrase shows a result?",
      "o": [
       "as a result",
@@ -361,7 +361,7 @@ registerLesson({
      ],
      "e": "as a result."
     },
-    {
+    { "a": 0,
      "q": "Which linking word does the book give for «to make sure»؟",
      "o": [
       "to make sure",
@@ -371,7 +371,7 @@ registerLesson({
      ],
      "e": "From the book, page 23."
     },
-    {
+    { "a": 0,
      "q": "Which word order is used in a list of steps?",
      "o": [
       "first, next, then, finally",
@@ -381,7 +381,7 @@ registerLesson({
      ],
      "e": "ترتيب منطقي."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces an additional suggestion?",
      "o": [
       "it is also a good idea to",
@@ -396,7 +396,7 @@ registerLesson({
   {
    "name": "The model essay: preparing for a trip",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the first step in preparing for a trip?",
      "o": [
       "choosing your destination and checking the weather",
@@ -406,7 +406,7 @@ registerLesson({
      ],
      "e": "اختيار الوجهة والطقس."
     },
-    {
+    { "a": 0,
      "q": "Why should you check the weather forecast?",
      "o": [
       "it helps you plan activities and clothes",
@@ -416,7 +416,7 @@ registerLesson({
      ],
      "e": "لتخطيط الأنشطة والملابس."
     },
-    {
+    { "a": 0,
      "q": "What should you make before packing?",
      "o": [
       "a checklist of items",
@@ -426,7 +426,7 @@ registerLesson({
      ],
      "e": "قائمة تحقّق."
     },
-    {
+    { "a": 0,
      "q": "Which documents should you check?",
      "o": [
       "passport, visa and tickets",
@@ -436,7 +436,7 @@ registerLesson({
      ],
      "e": "الجواز والتأشيرة والتذاكر."
     },
-    {
+    { "a": 0,
      "q": "Why should you book in advance?",
      "o": [
       "to get better prices and avoid problems",
@@ -446,7 +446,7 @@ registerLesson({
      ],
      "e": "أسعار أفضل وتجنّب مشكلات."
     },
-    {
+    { "a": 0,
      "q": "Which items does the lesson mention for packing?",
      "o": [
       "clothes, toiletries, medicines and chargers",
@@ -456,7 +456,7 @@ registerLesson({
      ],
      "e": "ملابس وأدوات نظافة وأدوية وشواحن."
     },
-    {
+    { "a": 0,
      "q": "Why should you inform your family about your plans?",
      "o": [
       "so they know where you are and can help",
@@ -466,7 +466,7 @@ registerLesson({
      ],
      "e": "ليعرفوا مكانك ويساعدوك."
     },
-    {
+    { "a": 0,
      "q": "What should you check about transportation?",
      "o": [
       "times and how to get to the airport",
@@ -476,7 +476,7 @@ registerLesson({
      ],
      "e": "المواعيد وطريقة الوصول."
     },
-    {
+    { "a": 0,
      "q": "Why does the model recommend resting well?",
      "o": [
       "to reduce stress and enjoy the trip",
@@ -486,7 +486,7 @@ registerLesson({
      ],
      "e": "لتقليل التوتّر."
     },
-    {
+    { "a": 0,
      "q": "What is the benefit of following these steps?",
      "o": [
       "less stress and a better travel experience",
@@ -501,7 +501,7 @@ registerLesson({
   {
    "name": "Writing skills: sentences and paragraphs",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is a topic sentence?",
      "o": [
       "the sentence that states a paragraph's main idea",
@@ -511,7 +511,7 @@ registerLesson({
      ],
      "e": "الجملة الموضوعية."
     },
-    {
+    { "a": 0,
      "q": "Where does the topic sentence usually come?",
      "o": [
       "at the beginning of the paragraph",
@@ -521,7 +521,7 @@ registerLesson({
      ],
      "e": "في بداية الفقرة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a good topic sentence about packing?",
      "o": [
       "Packing your suitcase is another important stage.",
@@ -531,7 +531,7 @@ registerLesson({
      ],
      "e": "جملة موضوعية."
     },
-    {
+    { "a": 0,
      "q": "What should follow a topic sentence?",
      "o": [
       "facts, details and examples",
@@ -541,7 +541,7 @@ registerLesson({
      ],
      "e": "حقائق وتفاصيل وأمثلة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives an example — in «An Expository Essay»?",
      "o": [
       "For example, take a charger for your phone.",
@@ -551,7 +551,7 @@ registerLesson({
      ],
      "e": "مثال."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is too informal for an expository essay?",
      "o": [
       "Packing is, like, super important, you know?",
@@ -561,7 +561,7 @@ registerLesson({
      ],
      "e": "غير رسمي."
     },
-    {
+    { "a": 0,
      "q": "Why should paragraphs be connected?",
      "o": [
       "so the reader can follow the explanation",
@@ -571,7 +571,7 @@ registerLesson({
      ],
      "e": "ليتابع القارئ."
     },
-    {
+    { "a": 0,
      "q": "Which sentence restates a topic in the conclusion?",
      "o": [
       "Overall, careful preparation makes travel easier.",
@@ -581,7 +581,7 @@ registerLesson({
      ],
      "e": "إعادة صياغة الموضوع."
     },
-    {
+    { "a": 0,
      "q": "Which is the best title for the model essay?",
      "o": [
       "How to Prepare for a Trip",
@@ -591,7 +591,7 @@ registerLesson({
      ],
      "e": "عنوان تفسيري."
     },
-    {
+    { "a": 0,
      "q": "Which sentence contains an opinion rather than an explanation?",
      "o": [
       "Travelling is the best thing in the world.",
@@ -606,7 +606,7 @@ registerLesson({
   {
    "name": "Vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «expository» mean?",
      "o": [
       "explaining or revealing information",
@@ -616,7 +616,7 @@ registerLesson({
      ],
      "e": "تفسيري/كاشف للمعلومات."
     },
-    {
+    { "a": 0,
      "q": "What does «forecast» mean?",
      "o": [
       "a statement about future weather",
@@ -626,7 +626,7 @@ registerLesson({
      ],
      "e": "توقّعات الطقس."
     },
-    {
+    { "a": 0,
      "q": "What is a «checklist»?",
      "o": [
       "a list of items to check or do",
@@ -636,7 +636,7 @@ registerLesson({
      ],
      "e": "قائمة تحقّق."
     },
-    {
+    { "a": 0,
      "q": "What are «toiletries»?",
      "o": [
       "things used for washing and personal care",
@@ -646,7 +646,7 @@ registerLesson({
      ],
      "e": "أدوات النظافة."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 23: «An expository essay is a type of essay where you explain a topic; the goal is to inform the reader, not to tell a story or give your .......»",
      "o": [
       "opinion",
@@ -656,7 +656,7 @@ registerLesson({
      ],
      "e": "From the book, page 23."
     },
-    {
+    { "a": 0,
      "q": "What does «destination» mean?",
      "o": [
       "the place you are travelling to",
@@ -666,7 +666,7 @@ registerLesson({
      ],
      "e": "الوجهة."
     },
-    {
+    { "a": 0,
      "q": "What does «stage» mean?",
      "o": [
       "a step in a process",
@@ -676,7 +676,7 @@ registerLesson({
      ],
      "e": "مرحلة."
     },
-    {
+    { "a": 0,
      "q": "What does «reduce» mean?",
      "o": [
       "make smaller or less",
@@ -686,7 +686,7 @@ registerLesson({
      ],
      "e": "يقلّل."
     },
-    {
+    { "a": 0,
      "q": "What does «benefit» mean?",
      "o": [
       "an advantage or good result",
@@ -696,7 +696,7 @@ registerLesson({
      ],
      "e": "فائدة."
     },
-    {
+    { "a": 0,
      "q": "What does «summarise» mean?",
      "o": [
       "give the main points briefly",
@@ -711,7 +711,7 @@ registerLesson({
   {
    "name": "Practice: complete the steps",
    "questions": [
-    {
+    { "a": 0,
      "q": "Introduction: «Preparing for a trip is exciting, ... it needs careful planning.»",
      "o": [
       "but",
@@ -721,7 +721,7 @@ registerLesson({
      ],
      "e": "but للاستدراك."
     },
-    {
+    { "a": 0,
      "q": "Body 1: «The first step is ... your destination.»",
      "o": [
       "to choose",
@@ -731,7 +731,7 @@ registerLesson({
      ],
      "e": "is to choose."
     },
-    {
+    { "a": 0,
      "q": "Body 2: «..., make a checklist of all the items you will need.»",
      "o": [
       "Next",
@@ -741,7 +741,7 @@ registerLesson({
      ],
      "e": "Next."
     },
-    {
+    { "a": 0,
      "q": "Body 3: «Packing your suitcase is ... important stage.»",
      "o": [
       "another",
@@ -751,7 +751,7 @@ registerLesson({
      ],
      "e": "another stage."
     },
-    {
+    { "a": 0,
      "q": "Body 4: «... leaving, inform your family about your plans.»",
      "o": [
       "Before",
@@ -761,7 +761,7 @@ registerLesson({
      ],
      "e": "Before."
     },
-    {
+    { "a": 0,
      "q": "Which sample starter does the book give for the introduction of the expository essay?",
      "o": [
       "“Preparing for a trip is exciting, but it needs careful planning.”",
@@ -771,7 +771,7 @@ registerLesson({
      ],
      "e": "From the book, page 23."
     },
-    {
+    { "a": 0,
      "q": "Which sentence starter introduces a warning about items?",
      "o": [
       "Don't forget to pack your medicines.",
@@ -781,7 +781,7 @@ registerLesson({
      ],
      "e": "Don't forget to."
     },
-    {
+    { "a": 0,
      "q": "Which sentence starter gives an extra suggestion?",
      "o": [
       "It is also a good idea to charge your devices.",
@@ -791,7 +791,7 @@ registerLesson({
      ],
      "e": "It is also a good idea to."
     },
-    {
+    { "a": 0,
      "q": "Which sentence starter states a purpose?",
      "o": [
       "Check the forecast so that you can pack the right clothes.",
@@ -801,7 +801,7 @@ registerLesson({
      ],
      "e": "so that."
     },
-    {
+    { "a": 0,
      "q": "Which sentence starter summarises benefits?",
      "o": [
       "Overall, good preparation makes travel easier.",
@@ -816,7 +816,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Complete from the book, page 23: «An expository essay is a type of essay where you explain a topic; the goal is to ...... the reader, not to tell a story or give your opinion.»",
      "o": [
       "inform",
@@ -826,7 +826,7 @@ registerLesson({
      ],
      "e": "From the book, page 23."
     },
-    {
+    { "a": 0,
      "q": "The noun from «explain» is ...",
      "o": [
       "explanation",
@@ -836,7 +836,7 @@ registerLesson({
      ],
      "e": "explanation."
     },
-    {
+    { "a": 0,
      "q": "The noun from «inform» is ...",
      "o": [
       "information",
@@ -846,7 +846,7 @@ registerLesson({
      ],
      "e": "information."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «benefit» is ...",
      "o": [
       "beneficial",
@@ -856,7 +856,7 @@ registerLesson({
      ],
      "e": "beneficial."
     },
-    {
+    { "a": 0,
      "q": "Prepare ... your trip early.",
      "o": [
       "for",
@@ -866,7 +866,7 @@ registerLesson({
      ],
      "e": "prepare for."
     },
-    {
+    { "a": 0,
      "q": "Check the forecast ... your destination.",
      "o": [
       "for",
@@ -876,7 +876,7 @@ registerLesson({
      ],
      "e": "for your destination."
     },
-    {
+    { "a": 0,
      "q": "Book your hotel ... advance.",
      "o": [
       "in",
@@ -886,7 +886,7 @@ registerLesson({
      ],
      "e": "in advance."
     },
-    {
+    { "a": 0,
      "q": "Inform your family ... your plans.",
      "o": [
       "of",
@@ -896,7 +896,7 @@ registerLesson({
      ],
      "e": "inform somebody of."
     },
-    {
+    { "a": 0,
      "q": "This helps you ... stress.",
      "o": [
       "reduce",
@@ -906,7 +906,7 @@ registerLesson({
      ],
      "e": "help somebody do."
     },
-    {
+    { "a": 0,
      "q": "An expository essay explains a topic ... clear steps.",
      "o": [
       "in",
@@ -921,7 +921,7 @@ registerLesson({
   {
    "name": "Essay types compared",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does a narrative essay do?",
      "o": [
       "it tells a story",
@@ -931,7 +931,7 @@ registerLesson({
      ],
      "e": "يحكي قصة."
     },
-    {
+    { "a": 0,
      "q": "What does a persuasive essay do?",
      "o": [
       "it tries to convince the reader of an opinion",
@@ -941,7 +941,7 @@ registerLesson({
      ],
      "e": "يحاول الإقناع."
     },
-    {
+    { "a": 0,
      "q": "What does an expository essay do?",
      "o": [
       "it explains information clearly",
@@ -951,7 +951,7 @@ registerLesson({
      ],
      "e": "يشرح المعلومات."
     },
-    {
+    { "a": 0,
      "q": "What is the goal of an expository essay, according to the book?",
      "o": [
       "أن تشرح موضوعًا وتُعلم القارئ",
@@ -961,7 +961,7 @@ registerLesson({
      ],
      "e": "From the book, page 23."
     },
-    {
+    { "a": 0,
      "q": "Which essay type would explain how to prepare for a trip?",
      "o": [
       "an expository essay",
@@ -971,7 +971,7 @@ registerLesson({
      ],
      "e": "تفسيري."
     },
-    {
+    { "a": 0,
      "q": "Which essay type would argue that travel is the best education?",
      "o": [
       "a persuasive essay",
@@ -981,7 +981,7 @@ registerLesson({
      ],
      "e": "إقناعي."
     },
-    {
+    { "a": 0,
      "q": "Which opening fits an expository essay?",
      "o": [
       "Preparing for a trip needs careful planning.",
@@ -991,7 +991,7 @@ registerLesson({
      ],
      "e": "افتتاحية تفسيرية."
     },
-    {
+    { "a": 0,
      "q": "Which opening fits a narrative essay?",
      "o": [
       "Last winter, I travelled abroad for the first time.",
@@ -1001,7 +1001,7 @@ registerLesson({
      ],
      "e": "افتتاحية سردية."
     },
-    {
+    { "a": 0,
      "q": "Which opening fits a persuasive essay?",
      "o": [
       "Everyone should prepare carefully before travelling.",
@@ -1011,7 +1011,7 @@ registerLesson({
      ],
      "e": "افتتاحية إقناعية."
     },
-    {
+    { "a": 0,
      "q": "Why is knowing the essay type important?",
      "o": [
       "it decides the purpose and structure",
@@ -1026,7 +1026,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is the purpose of an expository essay?",
      "o": [
       "to inform the reader about a topic",
@@ -1036,7 +1036,7 @@ registerLesson({
      ],
      "e": "إعلام القارئ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how many main parts does it have?",
      "o": [
       "three",
@@ -1046,7 +1046,7 @@ registerLesson({
      ],
      "e": "ثلاثة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what should the conclusion not include?",
      "o": [
       "new information",
@@ -1056,7 +1056,7 @@ registerLesson({
      ],
      "e": "معلومات جديدة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the model essay about?",
      "o": [
       "how to prepare for a trip",
@@ -1066,7 +1066,7 @@ registerLesson({
      ],
      "e": "التحضير للسفر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which linking word introduces the last step?",
      "o": [
       "finally",
@@ -1076,7 +1076,7 @@ registerLesson({
      ],
      "e": "finally."
     },
-    {
+    { "a": 0,
      "q": "Which sample starter does the book give for body paragraph 2?",
      "o": [
       "“Next, make a checklist of all the items you will need.”",
@@ -1086,7 +1086,7 @@ registerLesson({
      ],
      "e": "From the book, page 23."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what should each body paragraph contain?",
      "o": [
       "one main idea with details and examples",
@@ -1096,7 +1096,7 @@ registerLesson({
      ],
      "e": "فكرة واحدة بتفاصيل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why book in advance?",
      "o": [
       "to get better prices and avoid problems",
@@ -1106,7 +1106,7 @@ registerLesson({
      ],
      "e": "أسعار أفضل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence is a good conclusion starter?",
      "o": [
       "By following these steps, you can reduce stress.",
@@ -1116,7 +1116,7 @@ registerLesson({
      ],
      "e": "خاتمة."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «An Expository Essay»: Lesson 5 belongs to the unit ...",
      "o": [
       "At the Airport",

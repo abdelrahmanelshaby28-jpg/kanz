@@ -86,7 +86,7 @@ registerLesson({
   {
    "name": "Vocabulary: meanings (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «mind-blowing» mean in the passage?",
      "o": [
       "extremely impressive",
@@ -96,7 +96,7 @@ registerLesson({
      ],
      "e": "مذهل جدًا."
     },
-    {
+    { "a": 0,
      "q": "What are «glow-producing organs»?",
      "o": [
       "organs that give off light",
@@ -106,7 +106,7 @@ registerLesson({
      ],
      "e": "أعضاء تُصدر ضوءًا."
     },
-    {
+    { "a": 0,
      "q": "What does «awe-inspiring» describe?",
      "o": [
       "something that makes you feel wonder and respect",
@@ -116,7 +116,7 @@ registerLesson({
      ],
      "e": "يبعث الرهبة والإعجاب."
     },
-    {
+    { "a": 0,
      "q": "What does «hatching» refer to in the text?",
      "o": [
       "coming out of an egg",
@@ -126,7 +126,7 @@ registerLesson({
      ],
      "e": "الفقس."
     },
-    {
+    { "a": 0,
      "q": "What does the verb «detect» mean?",
      "o": [
       "notice or discover something",
@@ -136,7 +136,7 @@ registerLesson({
      ],
      "e": "يكتشف."
     },
-    {
+    { "a": 0,
      "q": "What does «literally» mean?",
      "o": [
       "in the real, exact sense",
@@ -146,7 +146,7 @@ registerLesson({
      ],
      "e": "بالمعنى الحرفي."
     },
-    {
+    { "a": 0,
      "q": "What does «figuratively» mean?",
      "o": [
       "in a symbolic, not real, sense",
@@ -156,7 +156,7 @@ registerLesson({
      ],
      "e": "بالمعنى المجازي."
     },
-    {
+    { "a": 0,
      "q": "What does «organized» mean in «coordinated, organized groups»?",
      "o": [
       "planned and arranged well",
@@ -166,7 +166,7 @@ registerLesson({
      ],
      "e": "منظّم."
     },
-    {
+    { "a": 0,
      "q": "What does «endangered» mean?",
      "o": [
       "at risk of no longer existing",
@@ -176,7 +176,7 @@ registerLesson({
      ],
      "e": "مهدَّد بالانقراض."
     },
-    {
+    { "a": 0,
      "q": "What does «underestimate» mean?",
      "o": [
       "think something is less important than it is",
@@ -191,7 +191,7 @@ registerLesson({
   {
    "name": "Choose the correct word (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The coral reef was so beautiful, it was ...",
      "o": [
       "amazing",
@@ -201,7 +201,7 @@ registerLesson({
      ],
      "e": "amazing: جميل ومذهل."
     },
-    {
+    { "a": 0,
      "q": "The scientist works as a marine ... studying whales.",
      "o": [
       "biologist",
@@ -211,7 +211,7 @@ registerLesson({
      ],
      "e": "marine biologist: عالم أحياء بحرية."
     },
-    {
+    { "a": 0,
      "q": "Baby sea turtles are ... on sandy beaches.",
      "o": [
       "hatched",
@@ -221,7 +221,7 @@ registerLesson({
      ],
      "e": "hatched: تفقس على الرمال."
     },
-    {
+    { "a": 0,
      "q": "The team will ... efforts to clean the polluted bay.",
      "o": [
       "coordinate",
@@ -231,7 +231,7 @@ registerLesson({
      ],
      "e": "coordinate: تنسيق الجهود."
     },
-    {
+    { "a": 0,
      "q": "Her ... as a leading ocean researcher is well known.",
      "o": [
       "reputation",
@@ -241,7 +241,7 @@ registerLesson({
      ],
      "e": "reputation: سمعة."
     },
-    {
+    { "a": 0,
      "q": "The sonar device can ... movement under the water.",
      "o": [
       "detect",
@@ -251,7 +251,7 @@ registerLesson({
      ],
      "e": "detect: يكتشف الحركة."
     },
-    {
+    { "a": 0,
      "q": "In the passage, what do deep-sea animals use to attract prey?",
      "o": [
       "glow-producing organs",
@@ -261,7 +261,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 63–64."
     },
-    {
+    { "a": 0,
      "q": "Coral reef ... is important to marine life.",
      "o": [
       "conservation",
@@ -271,7 +271,7 @@ registerLesson({
      ],
      "e": "conservation: الحفاظ على المرجان."
     },
-    {
+    { "a": 0,
      "q": "The baby dolphins will ... if the bay stays clean.",
      "o": [
       "thrive",
@@ -281,7 +281,7 @@ registerLesson({
      ],
      "e": "thrive: تنمو وتزدهر."
     },
-    {
+    { "a": 0,
      "q": "Sharks have an unbelievable ... of smell.",
      "o": [
       "sense",
@@ -296,7 +296,7 @@ registerLesson({
   {
    "name": "Reading: comprehension (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why are some marine animals able to produce light?",
      "o": [
       "to attract prey",
@@ -306,7 +306,7 @@ registerLesson({
      ],
      "e": "لجذب الفريسة في الظلام."
     },
-    {
+    { "a": 0,
      "q": "What is the main reason many shark species are endangered?",
      "o": [
       "overfishing and pollution",
@@ -316,7 +316,7 @@ registerLesson({
      ],
      "e": "الصيد الجائر والتلوث."
     },
-    {
+    { "a": 0,
      "q": "Why are coral reefs called «the rainforests of the sea»?",
      "o": [
       "they support thousands of marine species",
@@ -326,7 +326,7 @@ registerLesson({
      ],
      "e": "لأنها تدعم آلاف الأنواع."
     },
-    {
+    { "a": 0,
      "q": "What challenge do baby turtles face after they hatch?",
      "o": [
       "a hard journey to the sea that many do not survive",
@@ -336,7 +336,7 @@ registerLesson({
      ],
      "e": "رحلة صعبة إلى البحر."
     },
-    {
+    { "a": 0,
      "q": "What is the main message of the last paragraph?",
      "o": [
       "we must not underestimate the ocean and must act now",
@@ -346,7 +346,7 @@ registerLesson({
      ],
      "e": "لا نقلّل من قيمة المحيط ونعمل الآن."
     },
-    {
+    { "a": 0,
      "q": "What do dolphins often do when seen in the waves?",
      "o": [
       "dive in coordinated groups",
@@ -356,7 +356,7 @@ registerLesson({
      ],
      "e": "تغوص في مجموعات منسّقة."
     },
-    {
+    { "a": 0,
      "q": "What has caused coral bleaching?",
      "o": [
       "rising sea temperatures and human activities",
@@ -366,7 +366,7 @@ registerLesson({
      ],
      "e": "ارتفاع حرارة البحر والنشاط البشري."
     },
-    {
+    { "a": 0,
      "q": "What do sea turtles have a strong connection to?",
      "o": [
       "the beach where they were born",
@@ -376,7 +376,7 @@ registerLesson({
      ],
      "e": "الشاطئ الذي وُلدت فيه."
     },
-    {
+    { "a": 0,
      "q": "What do marine biologists do to protect the ocean?",
      "o": [
       "study changing environments and create awareness",
@@ -386,7 +386,7 @@ registerLesson({
      ],
      "e": "يدرسون البيئات وينشرون الوعي."
     },
-    {
+    { "a": 0,
      "q": "«We might find ourselves in deep water» suggests that we ...",
      "o": [
       "may get into serious trouble",
@@ -401,7 +401,7 @@ registerLesson({
   {
    "name": "Idioms and expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «in deep water» mean as an idiom?",
      "o": [
       "in serious trouble",
@@ -411,7 +411,7 @@ registerLesson({
      ],
      "e": "في ورطة كبيرة."
     },
-    {
+    { "a": 0,
      "q": "What does «turn a blind eye to» mean?",
      "o": [
       "to ignore something on purpose",
@@ -421,7 +421,7 @@ registerLesson({
      ],
      "e": "يتجاهل عن عمد."
     },
-    {
+    { "a": 0,
      "q": "«The rainforests of the sea» is used in the text to describe ...",
      "o": [
       "coral reefs",
@@ -431,7 +431,7 @@ registerLesson({
      ],
      "e": "الشعاب المرجانية."
     },
-    {
+    { "a": 0,
      "q": "Which phrase in the passage describes dolphins?",
      "o": [
       "intelligent and social",
@@ -441,7 +441,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 63–64."
     },
-    {
+    { "a": 0,
      "q": "The compound «life-saving» in «it's life-saving» means ...",
      "o": [
       "that saves lives",
@@ -451,7 +451,7 @@ registerLesson({
      ],
      "e": "منقذ للحياة."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer say «not just important—it's life-saving»?",
      "o": [
       "to emphasise how serious the issue is",
@@ -461,7 +461,7 @@ registerLesson({
      ],
      "e": "للتأكيد على خطورة الأمر."
     },
-    {
+    { "a": 0,
      "q": "«A single drop of blood» is mentioned to show ...",
      "o": [
       "how strong sharks' sense of smell is",
@@ -471,7 +471,7 @@ registerLesson({
      ],
      "e": "قوة حاسّة شمّ القرش."
     },
-    {
+    { "a": 0,
      "q": "«Despite their reputation» tells us that sharks ...",
      "o": [
       "are thought to be more dangerous than they are",
@@ -481,7 +481,7 @@ registerLesson({
      ],
      "e": "سُمعتهم أسوأ من حقيقتهم."
     },
-    {
+    { "a": 0,
      "q": "«We cannot afford to underestimate the ocean» means we ...",
      "o": [
       "must take the ocean seriously",
@@ -491,7 +491,7 @@ registerLesson({
      ],
      "e": "يجب أن نأخذ المحيط بجدية."
     },
-    {
+    { "a": 0,
      "q": "«In fact» in «In fact, many species are endangered» introduces ...",
      "o": [
       "a stronger or correcting fact",
@@ -506,7 +506,7 @@ registerLesson({
   {
    "name": "Compound adjectives in the text",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the form of the compound adjective «glow-producing»?",
      "o": [
       "noun + present participle",
@@ -516,7 +516,7 @@ registerLesson({
      ],
      "e": "اسم + V-ing."
     },
-    {
+    { "a": 0,
      "q": "What is the form of the compound adjective «awe-inspiring»?",
      "o": [
       "noun + present participle",
@@ -526,7 +526,7 @@ registerLesson({
      ],
      "e": "اسم + V-ing."
     },
-    {
+    { "a": 0,
      "q": "What is the form of «fast-changing» in «fast-changing environments»?",
      "o": [
       "adverb + present participle",
@@ -536,7 +536,7 @@ registerLesson({
      ],
      "e": "ظرف + V-ing."
     },
-    {
+    { "a": 0,
      "q": "What is the form of «life-saving»?",
      "o": [
       "noun + present participle",
@@ -546,7 +546,7 @@ registerLesson({
      ],
      "e": "اسم + V-ing."
     },
-    {
+    { "a": 0,
      "q": "What is the form of «deep-sea» in «deep-sea animals»?",
      "o": [
       "adjective + noun",
@@ -556,7 +556,7 @@ registerLesson({
      ],
      "e": "صفة + اسم."
     },
-    {
+    { "a": 0,
      "q": "What is the form of «long-distance» in «long-distance migrations»?",
      "o": [
       "adjective + noun",
@@ -566,7 +566,7 @@ registerLesson({
      ],
      "e": "صفة + اسم."
     },
-    {
+    { "a": 0,
      "q": "How is «hard to survive» written as a compound adjective before «journey»?",
      "o": [
       "a hard-to-survive journey",
@@ -576,7 +576,7 @@ registerLesson({
      ],
      "e": "شرطات تربط الكلمات: hard-to-survive."
     },
-    {
+    { "a": 0,
      "q": "Which compound adjective in the passage means «awe-inspiring»?",
      "o": [
       "awe-inspiring",
@@ -586,7 +586,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 63–64."
     },
-    {
+    { "a": 0,
      "q": "Why is the hyphen needed in «glow-producing organs»?",
      "o": [
       "لأنها صفة مركبة تقع قبل الاسم الموصوف",
@@ -596,7 +596,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 63–64."
     },
-    {
+    { "a": 0,
      "q": "Which is correctly written?",
      "o": [
       "a hard-to-survive journey",
@@ -611,7 +611,7 @@ registerLesson({
   {
    "name": "Collocations and word partners",
    "questions": [
-    {
+    { "a": 0,
      "q": "Complete the collocation: «a marine ...»",
      "o": [
       "biologist",
@@ -621,7 +621,7 @@ registerLesson({
      ],
      "e": "marine biologist: عالم أحياء بحرية."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «... sea temperatures»",
      "o": [
       "rising",
@@ -631,7 +631,7 @@ registerLesson({
      ],
      "e": "rising sea temperatures."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «create ... about conservation»",
      "o": [
       "awareness",
@@ -641,7 +641,7 @@ registerLesson({
      ],
      "e": "create awareness: نشر الوعي."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «coral ...»",
      "o": [
       "bleaching",
@@ -651,7 +651,7 @@ registerLesson({
      ],
      "e": "coral bleaching: ابيضاض المرجان."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «coordinated ...»",
      "o": [
       "groups",
@@ -661,7 +661,7 @@ registerLesson({
      ],
      "e": "coordinated groups: مجموعات منسّقة."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «a ... of smell»",
      "o": [
       "sense",
@@ -671,7 +671,7 @@ registerLesson({
      ],
      "e": "a sense of smell."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «endangered ...»",
      "o": [
       "species",
@@ -681,7 +681,7 @@ registerLesson({
      ],
      "e": "endangered species: أنواع مهدَّدة."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «... marine life»",
      "o": [
       "protect",
@@ -691,7 +691,7 @@ registerLesson({
      ],
      "e": "protect marine life: حماية الحياة البحرية."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «a wide ... of creatures»",
      "o": [
       "variety",
@@ -701,7 +701,7 @@ registerLesson({
      ],
      "e": "a wide variety of: تنوّع واسع."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «diving through the ...»",
      "o": [
       "waves",
@@ -716,7 +716,7 @@ registerLesson({
   {
    "name": "Synonyms and antonyms (d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the text, a synonym of «homes» is ...",
      "o": [
       "habitats",
@@ -726,7 +726,7 @@ registerLesson({
      ],
      "e": "habitats: مواطن."
     },
-    {
+    { "a": 0,
      "q": "In the text, a synonym of «animals» is ...",
      "o": [
       "creatures",
@@ -736,7 +736,7 @@ registerLesson({
      ],
      "e": "creatures: كائنات."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «believable» is ...",
      "o": [
       "unbelievable",
@@ -746,7 +746,7 @@ registerLesson({
      ],
      "e": "unbelievable."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «light» is ...",
      "o": [
       "darkness",
@@ -756,7 +756,7 @@ registerLesson({
      ],
      "e": "darkness: الظلام."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «endangered» is ...",
      "o": [
       "protected",
@@ -766,7 +766,7 @@ registerLesson({
      ],
      "e": "protected: محميّ."
     },
-    {
+    { "a": 0,
      "q": "A synonym of «awe-inspiring» is ...",
      "o": [
       "amazing",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "amazing."
     },
-    {
+    { "a": 0,
      "q": "A synonym of «detect» is ...",
      "o": [
       "notice",
@@ -786,7 +786,7 @@ registerLesson({
      ],
      "e": "notice: يلاحظ."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «underestimate» is ...",
      "o": [
       "overestimate",
@@ -796,7 +796,7 @@ registerLesson({
      ],
      "e": "overestimate: يبالغ في التقدير."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «literally» is ...",
      "o": [
       "figuratively",
@@ -806,7 +806,7 @@ registerLesson({
      ],
      "e": "figuratively."
     },
-    {
+    { "a": 0,
      "q": "A synonym of «complete darkness» is ...",
      "o": [
       "total darkness",
@@ -821,7 +821,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The person who studies biology is a ...",
      "o": [
       "biologist",
@@ -831,7 +831,7 @@ registerLesson({
      ],
      "e": "biologist."
     },
-    {
+    { "a": 0,
      "q": "The noun from the verb «conserve» is ...",
      "o": [
       "conservation",
@@ -841,7 +841,7 @@ registerLesson({
      ],
      "e": "conservation."
     },
-    {
+    { "a": 0,
      "q": "The adverb from the adjective «literal» is ...",
      "o": [
       "literally",
@@ -851,7 +851,7 @@ registerLesson({
      ],
      "e": "literally."
     },
-    {
+    { "a": 0,
      "q": "The adverb from the adjective «figurative» is ...",
      "o": [
       "figuratively",
@@ -861,7 +861,7 @@ registerLesson({
      ],
      "e": "figuratively."
     },
-    {
+    { "a": 0,
      "q": "The adjective from the verb «organize» is ...",
      "o": [
       "organized",
@@ -871,7 +871,7 @@ registerLesson({
      ],
      "e": "organized."
     },
-    {
+    { "a": 0,
      "q": "The ocean is home ... a wide variety of creatures.",
      "o": [
       "to",
@@ -881,7 +881,7 @@ registerLesson({
      ],
      "e": "home to: موطن لـ."
     },
-    {
+    { "a": 0,
      "q": "Sharks can detect a drop of blood ... miles away.",
      "o": [
       "from",
@@ -891,7 +891,7 @@ registerLesson({
      ],
      "e": "from miles away."
     },
-    {
+    { "a": 0,
      "q": "Sea turtles are known ... their long-distance migrations.",
      "o": [
       "for",
@@ -901,7 +901,7 @@ registerLesson({
      ],
      "e": "known for: مشهورة بـ."
     },
-    {
+    { "a": 0,
      "q": "Coral reefs are often referred ... as the rainforests of the sea.",
      "o": [
       "to",
@@ -911,7 +911,7 @@ registerLesson({
      ],
      "e": "referred to as."
     },
-    {
+    { "a": 0,
      "q": "Many shark species are endangered because ... overfishing.",
      "o": [
       "of",
@@ -981,7 +981,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what do glow-producing organs help deep-sea animals do?",
      "o": [
       "attract prey",
@@ -991,7 +991,7 @@ registerLesson({
      ],
      "e": "جذب الفريسة."
     },
-    {
+    { "a": 0,
      "q": "The passage says coral bleaching puts these habitats at «risk». What does that mean?",
      "o": [
       "in danger of disappearing",
@@ -1001,7 +1001,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 63–64."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did human activities and warm water do to reefs?",
      "o": [
       "caused coral bleaching",
@@ -1011,7 +1011,7 @@ registerLesson({
      ],
      "e": "سبّبا الابيضاض."
     },
-    {
+    { "a": 0,
      "q": "In the passage, what does «turn a blind eye» mean?",
      "o": [
       "to ignore something on purpose",
@@ -1021,7 +1021,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 63–64."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which is a compound adjective made of adjective + noun?",
      "o": [
       "deep-sea",
@@ -1031,7 +1031,7 @@ registerLesson({
      ],
      "e": "deep-sea."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is a synonym of «habitats»?",
      "o": [
       "homes",
@@ -1041,7 +1041,7 @@ registerLesson({
      ],
      "e": "homes."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «literally and figuratively» refers to being ...",
      "o": [
       "in real deep water and in trouble",
@@ -1051,7 +1051,7 @@ registerLesson({
      ],
      "e": "حرفيًا ومجازيًا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which is correctly punctuated as a compound adjective?",
      "o": [
       "a fast-changing environment",
@@ -1061,7 +1061,7 @@ registerLesson({
      ],
      "e": "fast-changing قبل الاسم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the person who studies marine life is a ...",
      "o": [
       "marine biologist",
@@ -1071,7 +1071,7 @@ registerLesson({
      ],
      "e": "marine biologist."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Into the Depth of the Ocean»: Lesson 4 belongs to the unit ...",
      "o": [
       "Marine Life",

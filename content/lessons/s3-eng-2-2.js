@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Technical vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "urgency (n.) =",
      "o": [
       "importance that requires quick action",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "إلحاح."
     },
-    {
+    { "a": 0,
      "q": "offline (adj.) =",
      "o": [
       "not connected to a network",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "غير متصل."
     },
-    {
+    { "a": 0,
      "q": "right-click (v.) =",
      "o": [
       "press the right button of the mouse",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "النقر بالزر الأيمن."
     },
-    {
+    { "a": 0,
      "q": "drivers (n.) =",
      "o": [
       "software that lets the computer communicate with a device",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "برامج التعريف."
     },
-    {
+    { "a": 0,
      "q": "troubleshoot (v.) =",
      "o": [
       "find and fix the cause of a problem",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "تشخيص وإصلاح."
     },
-    {
+    { "a": 0,
      "q": "A technician is ...",
      "o": [
       "a person trained to fix technical problems",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "فني."
     },
-    {
+    { "a": 0,
      "q": "settings (n.) =",
      "o": [
       "the options that control how a device works",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "إعدادات."
     },
-    {
+    { "a": 0,
      "q": "«to download» means ...",
      "o": [
       "to copy data from the internet to your device",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "يُنزّل."
     },
-    {
+    { "a": 0,
      "q": "«to plug in» means ...",
      "o": [
       "to connect a device to electricity",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "يوصل بالكهرباء."
     },
-    {
+    { "a": 0,
      "q": "«a cable» is ...",
      "o": [
       "a wire that connects devices",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The manager asked us to finish the report with urgency.» — ما نوع الفعل (asked) في هذا التركيب؟",
      "o": [
       "فعل ناقل يتبعه to + مصدر",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "The printer is ...... because it is not connected to the network.",
      "o": [
       "offline",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "offline."
     },
-    {
+    { "a": 0,
      "q": "To open the menu, ...... on the printer icon.",
      "o": [
       "right-click",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "right-click."
     },
-    {
+    { "a": 0,
      "q": "The computer cannot find the printer because the ...... are missing.",
      "o": [
       "drivers",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "drivers."
     },
-    {
+    { "a": 0,
      "q": "The technician tried to ...... the problem step by step.",
      "o": [
       "troubleshoot",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "troubleshoot."
     },
-    {
+    { "a": 0,
      "q": "Check the ...... to see if the printer is set as the default device.",
      "o": [
       "settings",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "settings."
     },
-    {
+    { "a": 0,
      "q": "You can ...... the new driver from the manufacturer's website.",
      "o": [
       "download",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "download."
     },
-    {
+    { "a": 0,
      "q": "Make sure the printer is ...... to the power socket.",
      "o": [
       "plugged in",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "plugged in."
     },
-    {
+    { "a": 0,
      "q": "The ...... asked her to describe the problem clearly.",
      "o": [
       "technician",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "technician."
     },
-    {
+    { "a": 0,
      "q": "A loose ...... can stop the printer from working.",
      "o": [
       "cable",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Reported statements",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The printer is offline,» she said. → She said ...",
      "o": [
       "the printer was offline",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "was offline."
     },
-    {
+    { "a": 0,
      "q": "«The manager asked us to finish the report with urgency.» — ما الذي يفعله الفعل (asked) بالجملة التالية؟",
      "o": [
       "يحوّلها إلى to + مصدر",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "«The customer had to download new printer drivers to fix the problem.» — ما معنى (had to)؟",
      "o": [
       "كان مضطرًا إلى",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "«We can fix it,» the technician said. → The technician said ...",
      "o": [
       "they could fix it",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "could fix."
     },
-    {
+    { "a": 0,
      "q": "«The software needs to be updated to the latest version.» — ما نوع (needs to be updated)؟",
      "o": [
       "مبني للمجهول بعد need",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "In reported speech, «this» usually becomes ...",
      "o": [
       "that",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "that."
     },
-    {
+    { "a": 0,
      "q": "In reported speech, «here» usually becomes ...",
      "o": [
       "there",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "there."
     },
-    {
+    { "a": 0,
      "q": "In reported speech, «yesterday» usually becomes ...",
      "o": [
       "the day before / the previous day",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "the previous day."
     },
-    {
+    { "a": 0,
      "q": "Which verb needs an object before the reported clause?",
      "o": [
       "tell",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "tell sb."
     },
-    {
+    { "a": 0,
      "q": "«She ...... me that the printer was fixed.»",
      "o": [
       "told",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Reported instructions and questions",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Check the printer settings.» → The technician asked her ...",
      "o": [
       "to check the printer settings",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "to check."
     },
-    {
+    { "a": 0,
      "q": "«Don't unplug the device.» → He told her ...",
      "o": [
       "not to unplug the device",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "not to unplug."
     },
-    {
+    { "a": 0,
      "q": "«Is the printer online?» → He asked ...",
      "o": [
       "if the printer was online",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "if + past."
     },
-    {
+    { "a": 0,
      "q": "«What is your name?» → He asked ...",
      "o": [
       "what her name was",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "what her name was."
     },
-    {
+    { "a": 0,
      "q": "كلمة «right-click» في قائمة الكتاب تعني ...",
      "o": [
       "press the right mouse button",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "كلمة «troubleshoot» في قائمة الكتاب تعني ...",
      "o": [
       "fix problems step by step",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "In reported questions, the word order is ...",
      "o": [
       "statement order (subject before verb)",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "ترتيب إخباري."
     },
-    {
+    { "a": 0,
      "q": "To report a request we use ...",
      "o": [
       "ask + object + to + infinitive",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "ask sb to."
     },
-    {
+    { "a": 0,
      "q": "To report a negative instruction we use ...",
      "o": [
       "tell + object + not to + infinitive",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "not to + inf."
     },
-    {
+    { "a": 0,
      "q": "In «Technical Support Call»: which sentence is correct?",
      "o": [
       "He asked me to check the cables.",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Solving the problem: procedure",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the first sensible step when a printer does not work?",
      "o": [
       "check that it is plugged in and switched on",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "التأكد من التوصيل."
     },
-    {
+    { "a": 0,
      "q": "If the printer shows as «offline», you should check ...",
      "o": [
       "the connection and the printer settings",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "الاتصال والإعدادات."
     },
-    {
+    { "a": 0,
      "q": "Why do we install drivers?",
      "o": [
       "so the computer can communicate with the device",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "للتواصل مع الجهاز."
     },
-    {
+    { "a": 0,
      "q": "كلمة «offline» في قائمة الكتاب تعني ...",
      "o": [
       "not connected to the network",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "What should a customer do to prevent the same problem in the future?",
      "o": [
       "follow the technician's advice and keep drivers updated",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "اتباع النصيحة والتحديث."
     },
-    {
+    { "a": 0,
      "q": "When you call technical support, you should first ...",
      "o": [
       "describe the problem clearly",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "وصف المشكلة."
     },
-    {
+    { "a": 0,
      "q": "A «loose cable» means the cable is ...",
      "o": [
       "not firmly connected",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "غير مثبت جيدًا."
     },
-    {
+    { "a": 0,
      "q": "Which question would a technician ask first?",
      "o": [
       "What exactly happens when you try to print?",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "سؤال تشخيصي."
     },
-    {
+    { "a": 0,
      "q": "عبارة «That should solve the issue.» في الحوار تعني ...",
      "o": [
       "هذا يحل المشكلة",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "Why is politeness important on a support call?",
      "o": [
       "it helps both sides solve the problem calmly",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Word forms and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «troubleshoot» is ...",
      "o": [
       "troubleshooting",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "troubleshooting."
     },
-    {
+    { "a": 0,
      "q": "The noun from «urgent» is ...",
      "o": [
       "urgency",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "urgency."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «technician» is ...",
      "o": [
       "technical",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "technical."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «online» is ...",
      "o": [
       "offline",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "offline."
     },
-    {
+    { "a": 0,
      "q": "«plug in» — the past simple is ...",
      "o": [
       "plugged in",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "plugged."
     },
-    {
+    { "a": 0,
      "q": "«download» — the past simple is ...",
      "o": [
       "downloaded",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "downloaded."
     },
-    {
+    { "a": 0,
      "q": "«print» — the noun for the machine is ...",
      "o": [
       "printer",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "printer."
     },
-    {
+    { "a": 0,
      "q": "كلمة «cables» في قائمة الكتاب تعني ...",
      "o": [
       "wires used to connect devices",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "«restart» means ...",
      "o": [
       "start again",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "إعادة التشغيل."
     },
-    {
+    { "a": 0,
      "q": "كلمة «version» في قائمة الكتاب تعني ...",
      "o": [
       "one form of something slightly different",
@@ -755,7 +755,7 @@ registerLesson({
   {
    "name": "Listening and speaking skills",
    "questions": [
-    {
+    { "a": 0,
      "q": "When listening to a support call, you should note ...",
      "o": [
       "the customer's problem, the steps and the solution",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "المشكلة والخطوات والحل."
     },
-    {
+    { "a": 0,
      "q": "Which phrase asks for repetition politely?",
      "o": [
       "Could you say that again, please?",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "طلب مؤدب."
     },
-    {
+    { "a": 0,
      "q": "Which phrase confirms understanding?",
      "o": [
       "I see, so I should check the cable first.",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "تأكيد الفهم."
     },
-    {
+    { "a": 0,
      "q": "Which phrase describes a problem clearly?",
      "o": [
       "The printer shows «offline» and nothing prints.",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "وصف واضح."
     },
-    {
+    { "a": 0,
      "q": "Which phrase offers help?",
      "o": [
       "Let me help you with that.",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "عرض المساعدة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase ends a call politely?",
      "o": [
       "Thank you for your help. Goodbye.",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "إنهاء مؤدب."
     },
-    {
+    { "a": 0,
      "q": "In a role-play of a support call, one student is the customer and the other is ...",
      "o": [
       "the technician",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "الفني."
     },
-    {
+    { "a": 0,
      "q": "Which is a good listening strategy?",
      "o": [
       "listen for key words such as «offline» and «drivers»",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "الكلمات المفتاحية."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 27: «The printer was showing as “offline.” The ...... had to download new printer drivers to fix the problem.»",
      "o": [
       "customer",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "From the book, page 27."
     },
-    {
+    { "a": 0,
      "q": "Why do we practise support calls?",
      "o": [
       "to learn to explain and solve problems clearly",
@@ -860,7 +860,7 @@ registerLesson({
   {
    "name": "Mixed reported speech practice",
    "questions": [
-    {
+    { "a": 0,
      "q": "«I am working on the printer now,» he said. → He said ...",
      "o": [
       "he was working on the printer then",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "was working … then."
     },
-    {
+    { "a": 0,
      "q": "«The printer problem was caused by a loose cable.» — ما نوع الجملة؟",
      "o": [
       "مبني للمجهول",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "«The technician asked Rania to check the printer settings.» — ما نوع الكلام؟",
      "o": [
       "كلام منقول بفعل ask + to",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "«Where is the technician?» → She asked ...",
      "o": [
       "where the technician was",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "ترتيب إخباري."
     },
-    {
+    { "a": 0,
      "q": "«The manager asked us to finish the report with urgency.» — ما الذي طلبه المدير؟",
      "o": [
       "إنهاء التقرير بسرعة",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "عبارة «Please try…» في الحوار — كيف تُنقل؟",
      "o": [
       "asked me to try",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "«The website was offline yesterday for maintenance.» — ما معنى maintenance؟",
      "o": [
       "الصيانة",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "«This printer is new,» he said. → He said ... printer was new.",
      "o": [
       "that",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "that."
     },
-    {
+    { "a": 0,
      "q": "عبارة «Can you check…?» في الحوار — أي صيغة نقل صحيحة؟",
      "o": [
       "He asked me to check",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 27–28."
     },
-    {
+    { "a": 0,
      "q": "Which is NOT changed in reported speech?",
      "o": [
       "the fact that a past perfect stays past perfect",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the topic of Lesson 2?",
      "o": [
       "a technical support call about a printer",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "مكالمة دعم فني."
     },
-    {
+    { "a": 0,
      "q": "Which word means «إلحاح»?",
      "o": [
       "urgency",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "urgency."
     },
-    {
+    { "a": 0,
      "q": "Which word means «غير متصل»?",
      "o": [
       "offline",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "offline."
     },
-    {
+    { "a": 0,
      "q": "Which word means «برامج تعريف الأجهزة»?",
      "o": [
       "drivers",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "drivers."
     },
-    {
+    { "a": 0,
      "q": "Which word means «تشخيص المشكلة وإصلاحها»?",
      "o": [
       "troubleshoot",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "troubleshoot."
     },
-    {
+    { "a": 0,
      "q": "«Check the settings» in reported speech becomes ...",
      "o": [
       "he asked her to check the settings",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "to check."
     },
-    {
+    { "a": 0,
      "q": "«Don't unplug it» in reported speech becomes ...",
      "o": [
       "he told her not to unplug it",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "not to unplug."
     },
-    {
+    { "a": 0,
      "q": "In reported speech «today» becomes ...",
      "o": [
       "that day",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "that day."
     },
-    {
+    { "a": 0,
      "q": "The grammar focus of Unit 2 is ...",
      "o": [
       "reported speech",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "reported speech."
     },
-    {
+    { "a": 0,
      "q": "In «Technical Support Call»: lesson 2 belongs to the unit ...",
      "o": [
       "The Power of Machines",

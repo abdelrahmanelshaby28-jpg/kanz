@@ -85,7 +85,7 @@ registerLesson({
   {
    "name": "Danglars: prisoner of greed",
    "questions": [
-    {
+    { "a": 0,
      "q": "What had finally reached the bottom of his ruin?",
      "o": [
       "Danglars",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "دانجلار."
     },
-    {
+    { "a": 0,
      "q": "What left Danglars surrounded by debts?",
      "o": [
       "his greed, encouraged by the Count's tricks",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "جشعه."
     },
-    {
+    { "a": 0,
      "q": "Where did Danglars try to escape?",
      "o": [
       "to Italy",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "إيطاليا."
     },
-    {
+    { "a": 0,
      "q": "Who caught Danglars in Italy?",
      "o": [
       "the Count's allies",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "حلفاء الكونت."
     },
-    {
+    { "a": 0,
      "q": "What did they do to him?",
      "o": [
       "robbed him and kept him prisoner, starving him",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "سلبوه وجوّعوه."
     },
-    {
+    { "a": 0,
      "q": "What broke in Danglars?",
      "o": [
       "his pride",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "كبرياؤه."
     },
-    {
+    { "a": 0,
      "q": "What did Danglars cry when he saw the Count?",
      "o": [
       "«Who are you?»",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "سؤاله."
     },
-    {
+    { "a": 0,
      "q": "How did the Count identify himself?",
      "o": [
       "«I am Edmond Dantès—the man you sent to die in prison.»",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "هويته."
     },
-    {
+    { "a": 0,
      "q": "What did the Count refuse to do?",
      "o": [
       "kill him",
@@ -175,7 +175,7 @@ registerLesson({
      ],
      "e": "قتله."
     },
-    {
+    { "a": 0,
      "q": "What was Danglars's punishment?",
      "o": [
       "to live empty, dishonoured and alone",
@@ -190,7 +190,7 @@ registerLesson({
   {
    "name": "Villefort: madness and despair",
    "questions": [
-    {
+    { "a": 0,
      "q": "If Danglars was ruined by greed, Villefort was destroyed by ...",
      "o": [
       "ambition",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "الطموح."
     },
-    {
+    { "a": 0,
      "q": "What had the Count revealed about Villefort?",
      "o": [
       "every secret of his past",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "أسراره."
     },
-    {
+    { "a": 0,
      "q": "Which crimes became public?",
      "o": [
       "his second wife's crimes and the poisoning in his house",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "السموم."
     },
-    {
+    { "a": 0,
      "q": "How did Villefort look in court?",
      "o": [
       "pale and broken",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "شاحب ومكسور."
     },
-    {
+    { "a": 0,
      "q": "How did society treat his name?",
      "o": [
       "they spat his name in disgust",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "بالقرف."
     },
-    {
+    { "a": 0,
      "q": "What did Villefort find at home?",
      "o": [
       "his wife had poisoned herself and their young son",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "انتحار الزوجة والابن بالسم."
     },
-    {
+    { "a": 0,
      "q": "Who remained alive?",
      "o": [
       "Valentine",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "Valentine."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 18: «(...... 11): The storm that Edmond Dantès had waited for broke through Paris.»",
      "o": [
       "Chapter",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "What did Villefort do in his ruined house?",
      "o": [
       "wandered and spoke to ghosts",
@@ -280,7 +280,7 @@ registerLesson({
      ],
      "e": "هيام."
     },
-    {
+    { "a": 0,
      "q": "What crushed his brilliant mind?",
      "o": [
       "the weight of guilt",
@@ -295,7 +295,7 @@ registerLesson({
   {
    "name": "The ghost of the past: Mercédès",
    "questions": [
-    {
+    { "a": 0,
      "q": "What had Mercédès lost?",
      "o": [
       "her husband to shame and death",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "زوجها."
     },
-    {
+    { "a": 0,
      "q": "Whom had she finally recognised in the Count?",
      "o": [
       "her lost fiancé",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "خطيبها."
     },
-    {
+    { "a": 0,
      "q": "How did she visit him?",
      "o": [
       "in secret",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "سرًّا."
     },
-    {
+    { "a": 0,
      "q": "What did she ask him?",
      "o": [
       "whether he had found peace in his revenge",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "سؤال السلام."
     },
-    {
+    { "a": 0,
      "q": "How did the Count answer?",
      "o": [
       "«Peace? No. I have seen justice done.»",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "جوابه."
     },
-    {
+    { "a": 0,
      "q": "What did Mercédès say about justice?",
      "o": [
       "«Justice without mercy is only another kind of cruelty.»",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "العدالة بلا رحمة."
     },
-    {
+    { "a": 0,
      "q": "What did she beg him not to do?",
      "o": [
       "let hatred destroy what was left of his heart",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "الكراهية."
     },
-    {
+    { "a": 0,
      "q": "How did the Count's face react?",
      "o": [
       "it hardened",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "تصلّب."
     },
-    {
+    { "a": 0,
      "q": "What does Mercédès represent in the chapter?",
      "o": [
       "the voice of mercy and the past",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "صوت الرحمة."
     },
-    {
+    { "a": 0,
      "q": "Why is she called «the ghost of the past»?",
      "o": [
       "because she brings back Edmond's lost life",
@@ -400,7 +400,7 @@ registerLesson({
   {
    "name": "Maximilien and Valentine",
    "questions": [
-    {
+    { "a": 0,
      "q": "Whom did Edmond find hope in?",
      "o": [
       "Maximilien and Valentine",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "الشابان."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 18: «“Your ...... is to live, empty, dishonored, and alone.” Madness overcame him.»",
      "o": [
       "punishment",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "What did Maximilien represent?",
      "o": [
       "loyalty and honour",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "الولاء والشرف."
     },
-    {
+    { "a": 0,
      "q": "What did Valentine represent?",
      "o": [
       "purity",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "النقاء."
     },
-    {
+    { "a": 0,
      "q": "What was Valentine a victim of?",
      "o": [
       "her stepmother's poison",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "سمّ زوجة أبيها."
     },
-    {
+    { "a": 0,
      "q": "What did Maximilien prepare to do in his grief?",
      "o": [
       "kill himself",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "الانتحار."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond reveal on the appointed day?",
      "o": [
       "that Valentine lived",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "أنها حيّة."
     },
-    {
+    { "a": 0,
      "q": "How did Maximilien react?",
      "o": [
       "he fell to his knees, overcome with joy",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "فرح شديد."
     },
-    {
+    { "a": 0,
      "q": "What kind of smile did Edmond give?",
      "o": [
       "the warm smile of hope",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "ابتسامة أمل."
     },
-    {
+    { "a": 0,
      "q": "What does this episode show about Edmond?",
      "o": [
       "he can still create happiness, not only destroy",
@@ -505,7 +505,7 @@ registerLesson({
   {
    "name": "The last visit",
    "questions": [
-    {
+    { "a": 0,
      "q": "Where did Edmond go before leaving Paris?",
      "o": [
       "to Mercédès",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "إلى Mercédès."
     },
-    {
+    { "a": 0,
      "q": "How did Mercédès live now?",
      "o": [
       "in quiet poverty with Albert",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "فقر هادئ."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond offer her?",
      "o": [
       "the fortune Fernand left behind",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "ثروة فرناند."
     },
-    {
+    { "a": 0,
      "q": "How did she answer?",
      "o": [
       "«I need no fortune. I only wish you peace.»",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "رفضت وتمنّت السلام."
     },
-    {
+    { "a": 0,
      "q": "What did her forgiveness do?",
      "o": [
       "it broke through the walls of anger around his heart",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "كسرت جدران الغضب."
     },
-    {
+    { "a": 0,
      "q": "What could Edmond not give back?",
      "o": [
       "the years they lost",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "السنوات."
     },
-    {
+    { "a": 0,
      "q": "What tone does the visit have?",
      "o": [
       "gentle and sad",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "هادئ وحزين."
     },
-    {
+    { "a": 0,
      "q": "What does Mercédès's refusal of money show?",
      "o": [
       "she values peace over wealth",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "السلام أغلى."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond speak to her?",
      "o": [
       "softly",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "بلطف."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of this chapter?",
      "o": [
       "the guilty fall, but mercy and hope begin to heal Edmond",
@@ -610,7 +610,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Ruin» means ...",
      "o": [
       "complete loss",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "خراب."
     },
-    {
+    { "a": 0,
      "q": "«Despair» means ...",
      "o": [
       "the feeling that there is no hope",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "يأس."
     },
-    {
+    { "a": 0,
      "q": "«Starved» means ...",
      "o": [
       "suffered from lack of food",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "جُوّع."
     },
-    {
+    { "a": 0,
      "q": "«Dishonoured» means ...",
      "o": [
       "having lost respect",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "مذلول."
     },
-    {
+    { "a": 0,
      "q": "«Ambition» means ...",
      "o": [
       "a strong desire to succeed",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "طموح."
     },
-    {
+    { "a": 0,
      "q": "«Guilt» means ...",
      "o": [
       "the knowledge that you have done wrong",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "ذنب."
     },
-    {
+    { "a": 0,
      "q": "«Madness» means ...",
      "o": [
       "serious mental illness",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "جنون."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 18: «He ...... his ruined house, speaking to ghosts.»",
      "o": [
       "wandered",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "«Forgiveness» means ...",
      "o": [
       "choosing to stop blaming someone",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "غفران."
     },
-    {
+    { "a": 0,
      "q": "«Purity» means ...",
      "o": [
       "being clean and innocent",
@@ -715,7 +715,7 @@ registerLesson({
   {
    "name": "Grammar in the chapter",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The storm ... through Paris.»",
      "o": [
       "swept",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«Danglars tried ... the city with the little gold he had.»",
      "o": [
       "to escape",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "try + to."
     },
-    {
+    { "a": 0,
      "q": "«He was kept prisoner and ... until his pride broke.»",
      "o": [
       "starved",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "passive + past."
     },
-    {
+    { "a": 0,
      "q": "«I will not kill you,» Edmond ... .",
      "o": [
       "replied",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«His wife ... poisoned herself and their son.»",
      "o": [
       "had",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "had poisoned (past perfect)."
     },
-    {
+    { "a": 0,
      "q": "«Justice without mercy ... only another kind of cruelty.»",
      "o": [
       "is",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "is."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a relative clause correctly — in «The Count of Monte Cristo, Chapter 11: The Fall of the Guilty»?",
      "o": [
       "Valentine, whom the Count had saved, was still alive.",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "whom."
     },
-    {
+    { "a": 0,
      "q": "«He had hidden her until the danger ... .»",
      "o": [
       "passed",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "passed."
     },
-    {
+    { "a": 0,
      "q": "«When Maximilien saw her alive, he ... to his knees.»",
      "o": [
       "fell",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is in the passive — in «The Count of Monte Cristo, Chapter 11: The Fall of the Guilty»?",
      "o": [
       "He was kept prisoner for days.",
@@ -820,7 +820,7 @@ registerLesson({
   {
    "name": "Theme and judgement",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which theme is strongest in Chapter 11?",
      "o": [
       "justice, mercy and forgiveness",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "العدالة والرحمة."
     },
-    {
+    { "a": 0,
      "q": "What is Danglars's punishment meant to show?",
      "o": [
       "that living without honour is worse than death",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "العار أشد."
     },
-    {
+    { "a": 0,
      "q": "What destroys Villefort?",
      "o": [
       "his own ambition and guilt",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "طموحه وذنبه."
     },
-    {
+    { "a": 0,
      "q": "What does Mercédès's line about mercy suggest?",
      "o": [
       "justice needs compassion to be truly just",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "الرحمة جزء من العدالة."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's smile at Maximilien show?",
      "o": [
       "hope returning",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "عودة الأمل."
     },
-    {
+    { "a": 0,
      "q": "What does Mercédès's forgiveness achieve?",
      "o": [
       "it softens Edmond's anger",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "تلطيف الغضب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best describes Edmond by the end?",
      "o": [
       "He is still wounded but no longer only angry.",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "جرح وتراجع الغضب."
     },
-    {
+    { "a": 0,
      "q": "What does Valentine's rescue symbolise?",
      "o": [
       "life and hope surviving destruction",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "الحياة والأمل."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 18: «His ...... mind collapsed under the weight of guilt.»",
      "o": [
       "brilliant",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter suggest about revenge at the end?",
      "o": [
       "it leaves the avenger wounded and in need of mercy",
@@ -925,7 +925,7 @@ registerLesson({
   {
    "name": "Quotations and meaning",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «Who are you?» show about Danglars?",
      "o": [
       "he did not recognise Edmond",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "لم يعرفه."
     },
-    {
+    { "a": 0,
      "q": "What does «Your punishment is to live» mean?",
      "o": [
       "living with shame is his punishment",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "الحياة عقاب."
     },
-    {
+    { "a": 0,
      "q": "What does «I have seen justice done» suggest?",
      "o": [
       "Edmond believes his acts were justice, not peace",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "عدالة لا سلام."
     },
-    {
+    { "a": 0,
      "q": "What does «Justice without mercy is only another kind of cruelty» criticise?",
      "o": [
       "punishment without compassion",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "القسوة بلا رحمة."
     },
-    {
+    { "a": 0,
      "q": "What does «Do not let hatred destroy what is left of your heart» ask of Edmond?",
      "o": [
       "to protect his remaining humanity",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "حماية إنسانيته."
     },
-    {
+    { "a": 0,
      "q": "What does «the warm smile of hope» contrast with?",
      "o": [
       "the cold smile of revenge",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "التضاد."
     },
-    {
+    { "a": 0,
      "q": "What does «I need no fortune» show about Mercédès?",
      "o": [
       "she values peace over money",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "السلام أغلى."
     },
-    {
+    { "a": 0,
      "q": "What does «the weight of guilt» mean?",
      "o": [
       "the heavy feeling of having done wrong",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "ثقل الذنب."
     },
-    {
+    { "a": 0,
      "q": "What does «overcome with joy» mean?",
      "o": [
       "so happy that he could not control himself",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "غلبه الفرح."
     },
-    {
+    { "a": 0,
      "q": "What does «speaking to ghosts» suggest about Villefort?",
      "o": [
       "his mind has collapsed",
@@ -1030,7 +1030,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: where was Danglars captured?",
      "o": [
       "in Italy",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "إيطاليا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Danglars's captors do?",
      "o": [
       "robbed him and starved him",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "سلبوه وجوّعوه."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what was Danglars's punishment?",
      "o": [
       "to live empty, dishonoured and alone",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "الحياة في العار."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what destroyed Villefort?",
      "o": [
       "ambition and guilt",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "الطموح والذنب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who died in Villefort's house?",
      "o": [
       "his wife and their young son",
@@ -1080,7 +1080,7 @@ registerLesson({
      ],
      "e": "الزوجة والابن."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Mercédès ask the Count?",
      "o": [
       "whether he had found peace",
@@ -1090,7 +1090,7 @@ registerLesson({
      ],
      "e": "السلام."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Mercédès say about justice?",
      "o": [
       "that justice without mercy is cruelty",
@@ -1100,7 +1100,7 @@ registerLesson({
      ],
      "e": "الرحمة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: whom did Edmond save for Maximilien?",
      "o": [
       "Valentine",
@@ -1110,7 +1110,7 @@ registerLesson({
      ],
      "e": "Valentine."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Mercédès refuse?",
      "o": [
       "Fernand's fortune",
@@ -1120,7 +1120,7 @@ registerLesson({
      ],
      "e": "الثروة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: Chapter 11 is called ...",
      "o": [
       "The Fall of the Guilty",

@@ -66,7 +66,7 @@ registerLesson({
   {
    "name": "Emergency vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "collapse (v.) =",
      "o": [
       "fall down suddenly, usually because of illness or weakness",
@@ -76,7 +76,7 @@ registerLesson({
      ],
      "e": "يسقط فجأة."
     },
-    {
+    { "a": 0,
      "q": "grab (v.) =",
      "o": [
       "take or hold something quickly and strongly",
@@ -86,7 +86,7 @@ registerLesson({
      ],
      "e": "يمسك بقوة."
     },
-    {
+    { "a": 0,
      "q": "chest (n.) =",
      "o": [
       "the front part of the body between the neck and the stomach",
@@ -96,7 +96,7 @@ registerLesson({
      ],
      "e": "الصدر."
     },
-    {
+    { "a": 0,
      "q": "pulse (n.) =",
      "o": [
       "the regular beating of the heart felt on the wrist or neck",
@@ -106,7 +106,7 @@ registerLesson({
      ],
      "e": "النبض."
     },
-    {
+    { "a": 0,
      "q": "CPR stands for ...",
      "o": [
       "Cardiopulmonary Resuscitation",
@@ -116,7 +116,7 @@ registerLesson({
      ],
      "e": "الإنعاش القلبي الرئوي."
     },
-    {
+    { "a": 0,
      "q": "CPR uses ...",
      "o": [
       "chest compressions",
@@ -126,7 +126,7 @@ registerLesson({
      ],
      "e": "ضغطات الصدر."
     },
-    {
+    { "a": 0,
      "q": "consciousness (n.) =",
      "o": [
       "the state of being awake and aware",
@@ -136,7 +136,7 @@ registerLesson({
      ],
      "e": "الوعي."
     },
-    {
+    { "a": 0,
      "q": "paramedics (n.) =",
      "o": [
       "medical professionals who give emergency care in an ambulance",
@@ -146,7 +146,7 @@ registerLesson({
      ],
      "e": "مسعفو الإسعاف."
     },
-    {
+    { "a": 0,
      "q": "An unconscious person is ...",
      "o": [
       "not awake and not aware",
@@ -156,7 +156,7 @@ registerLesson({
      ],
      "e": "فاقد الوعي."
     },
-    {
+    { "a": 0,
      "q": "The emergency number for an ambulance in Egypt is ...",
      "o": [
       "123",
@@ -171,7 +171,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "The lifeguard tried to check the man's ...... before starting first aid.",
      "o": [
       "pulse",
@@ -181,7 +181,7 @@ registerLesson({
      ],
      "e": "النبض أولًا."
     },
-    {
+    { "a": 0,
      "q": "You must start ...... immediately if the person is not breathing.",
      "o": [
       "CPR",
@@ -191,7 +191,7 @@ registerLesson({
      ],
      "e": "CPR فورًا."
     },
-    {
+    { "a": 0,
      "q": "The firefighter had to ...... the child's arm and pull her to safety.",
      "o": [
       "grab",
@@ -201,7 +201,7 @@ registerLesson({
      ],
      "e": "grab = يمسك."
     },
-    {
+    { "a": 0,
      "q": "After running up the stairs, he felt dizzy and nearly ...... .",
      "o": [
       "collapsed",
@@ -211,7 +211,7 @@ registerLesson({
      ],
      "e": "كاد يسقط."
     },
-    {
+    { "a": 0,
      "q": "The nurse pressed gently on the patient's ...... to check for pain.",
      "o": [
       "chest",
@@ -221,7 +221,7 @@ registerLesson({
      ],
      "e": "الصدر."
     },
-    {
+    { "a": 0,
      "q": "The ...... arrived within minutes to give emergency first aid.",
      "o": [
       "paramedics",
@@ -231,7 +231,7 @@ registerLesson({
      ],
      "e": "المسعفون."
     },
-    {
+    { "a": 0,
      "q": "He lost ...... after hitting his head and woke up in hospital.",
      "o": [
       "consciousness",
@@ -241,7 +241,7 @@ registerLesson({
      ],
      "e": "فقد الوعي."
     },
-    {
+    { "a": 0,
      "q": "The old man ...... in the street and a passer-by called an ambulance.",
      "o": [
       "collapsed",
@@ -251,7 +251,7 @@ registerLesson({
      ],
      "e": "سقط."
     },
-    {
+    { "a": 0,
      "q": "She ...... her bag and ran to catch the bus.",
      "o": [
       "grabbed",
@@ -261,7 +261,7 @@ registerLesson({
      ],
      "e": "أمسكت."
     },
-    {
+    { "a": 0,
      "q": "The doctor listened to the patient's ...... to check his breathing.",
      "o": [
       "chest",
@@ -276,7 +276,7 @@ registerLesson({
   {
    "name": "The emergency call",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the first thing you should give the emergency operator?",
      "o": [
       "the exact location",
@@ -286,7 +286,7 @@ registerLesson({
      ],
      "e": "المكان بدقة."
     },
-    {
+    { "a": 0,
      "q": "Which detail helps the operator most about the patient?",
      "o": [
       "whether he is conscious and breathing",
@@ -296,7 +296,7 @@ registerLesson({
      ],
      "e": "الوعي والتنفس."
     },
-    {
+    { "a": 0,
      "q": "Why should you not hang up quickly?",
      "o": [
       "the operator may need more information or give instructions",
@@ -306,7 +306,7 @@ registerLesson({
      ],
      "e": "قد يحتاج المشغّل تفاصيل."
     },
-    {
+    { "a": 0,
      "q": "«My neighbour has collapsed» — the neighbour ...",
      "o": [
       "has fallen down suddenly",
@@ -316,7 +316,7 @@ registerLesson({
      ],
      "e": "سقط فجأة."
     },
-    {
+    { "a": 0,
      "q": "If the person is not breathing, you should ...",
      "o": [
       "start CPR immediately",
@@ -326,7 +326,7 @@ registerLesson({
      ],
      "e": "ابدأ CPR."
     },
-    {
+    { "a": 0,
      "q": "What does the caller do while waiting for the ambulance?",
      "o": [
       "stays with the patient and follows the operator's instructions",
@@ -336,7 +336,7 @@ registerLesson({
      ],
      "e": "يبقى مع المريض."
     },
-    {
+    { "a": 0,
      "q": "Why do paramedics ask about the patient's medication?",
      "o": [
       "because it may explain the collapse",
@@ -346,7 +346,7 @@ registerLesson({
      ],
      "e": "قد تفسّر الحالة."
     },
-    {
+    { "a": 0,
      "q": "«He has a severe stomach pain due to contaminated food.» «severe» means ...",
      "o": [
       "very serious",
@@ -356,7 +356,7 @@ registerLesson({
      ],
      "e": "شديد."
     },
-    {
+    { "a": 0,
      "q": "In the role-play, extra details such as «Has he eaten anything unusual?» are asked ...",
      "o": [
       "to understand the cause of the problem",
@@ -366,7 +366,7 @@ registerLesson({
      ],
      "e": "لمعرفة السبب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the most suitable for an emergency call?",
      "o": [
       "Please send an ambulance to 15 Nile Street; a man has collapsed and is not breathing.",
@@ -436,7 +436,7 @@ registerLesson({
   {
    "name": "Word forms and related words",
    "questions": [
-    {
+    { "a": 0,
      "q": "The adjective from «consciousness» is ...",
      "o": [
       "conscious",
@@ -446,7 +446,7 @@ registerLesson({
      ],
      "e": "conscious."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «conscious» is ...",
      "o": [
       "unconscious",
@@ -456,7 +456,7 @@ registerLesson({
      ],
      "e": "unconscious."
     },
-    {
+    { "a": 0,
      "q": "The noun form of «collapse» is ...",
      "o": [
       "collapse",
@@ -466,7 +466,7 @@ registerLesson({
      ],
      "e": "collapse (n.)."
     },
-    {
+    { "a": 0,
      "q": "A person who receives emergency care is a ...",
      "o": [
       "patient",
@@ -476,7 +476,7 @@ registerLesson({
      ],
      "e": "patient."
     },
-    {
+    { "a": 0,
      "q": "The vehicle that takes patients to hospital is an ...",
      "o": [
       "ambulance",
@@ -486,7 +486,7 @@ registerLesson({
      ],
      "e": "ambulance."
     },
-    {
+    { "a": 0,
      "q": "كلمة «collapse» في قائمة الكتاب تعني ...",
      "o": [
       "fall down suddenly",
@@ -496,7 +496,7 @@ registerLesson({
      ],
      "e": "From the book, page 16."
     },
-    {
+    { "a": 0,
      "q": "«emergency» as an adjective appears in ...",
      "o": [
       "emergency care",
@@ -506,7 +506,7 @@ registerLesson({
      ],
      "e": "emergency care."
     },
-    {
+    { "a": 0,
      "q": "The verb «resuscitate» means ...",
      "o": [
       "to bring someone back to consciousness",
@@ -516,7 +516,7 @@ registerLesson({
      ],
      "e": "إنعاش."
     },
-    {
+    { "a": 0,
      "q": "«breathing» is the noun from the verb ...",
      "o": [
       "breathe",
@@ -526,7 +526,7 @@ registerLesson({
      ],
      "e": "breathe."
     },
-    {
+    { "a": 0,
      "q": "«compression» is the noun from the verb ...",
      "o": [
       "compress",
@@ -541,7 +541,7 @@ registerLesson({
   {
    "name": "Prepositions and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "He collapsed ...... the street.",
      "o": [
       "in",
@@ -551,7 +551,7 @@ registerLesson({
      ],
      "e": "in the street."
     },
-    {
+    { "a": 0,
      "q": "She grabbed ...... the child's arm.",
      "o": [
       "hold of",
@@ -561,7 +561,7 @@ registerLesson({
      ],
      "e": "grab hold of."
     },
-    {
+    { "a": 0,
      "q": "The paramedics arrived ...... minutes.",
      "o": [
       "within",
@@ -571,7 +571,7 @@ registerLesson({
      ],
      "e": "within minutes."
     },
-    {
+    { "a": 0,
      "q": "He is suffering ...... a severe stomach pain.",
      "o": [
       "from",
@@ -581,7 +581,7 @@ registerLesson({
      ],
      "e": "suffer from."
     },
-    {
+    { "a": 0,
      "q": "The pain is due ...... contaminated food.",
      "o": [
       "to",
@@ -591,7 +591,7 @@ registerLesson({
      ],
      "e": "due to."
     },
-    {
+    { "a": 0,
      "q": "She called ...... an ambulance immediately.",
      "o": [
       "for",
@@ -601,7 +601,7 @@ registerLesson({
      ],
      "e": "call for an ambulance."
     },
-    {
+    { "a": 0,
      "q": "He lost consciousness ...... hitting his head.",
      "o": [
       "after",
@@ -611,7 +611,7 @@ registerLesson({
      ],
      "e": "after + V-ing."
     },
-    {
+    { "a": 0,
      "q": "The nurse pressed gently ...... the patient's chest.",
      "o": [
       "on",
@@ -621,7 +621,7 @@ registerLesson({
      ],
      "e": "press on."
     },
-    {
+    { "a": 0,
      "q": "Check the pulse ...... the wrist or the neck.",
      "o": [
       "on",
@@ -631,7 +631,7 @@ registerLesson({
      ],
      "e": "on the wrist."
     },
-    {
+    { "a": 0,
      "q": "Start CPR if the person is not breathing ...... .",
      "o": [
       "at all",
@@ -646,7 +646,7 @@ registerLesson({
   {
    "name": "Listening and speaking skills",
    "questions": [
-    {
+    { "a": 0,
      "q": "When you listen to an emergency call, you should listen mainly for ...",
      "o": [
       "key details: place, condition, time",
@@ -656,7 +656,7 @@ registerLesson({
      ],
      "e": "التفاصيل المهمة."
     },
-    {
+    { "a": 0,
      "q": "Which is a detail, not an opinion?",
      "o": [
       "The man is 70 years old.",
@@ -666,7 +666,7 @@ registerLesson({
      ],
      "e": "تفصيل رقمي."
     },
-    {
+    { "a": 0,
      "q": "كلمة «grab» في قائمة الكتاب تعني ...",
      "o": [
       "take or hold something quickly and strongly",
@@ -676,7 +676,7 @@ registerLesson({
      ],
      "e": "From the book, page 16."
     },
-    {
+    { "a": 0,
      "q": "Which question asks about the patient's condition?",
      "o": [
       "Is he breathing?",
@@ -686,7 +686,7 @@ registerLesson({
      ],
      "e": "سؤال عن الحالة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase is polite on the phone?",
      "o": [
       "Could you repeat that, please?",
@@ -696,7 +696,7 @@ registerLesson({
      ],
      "e": "طلب مؤدب."
     },
-    {
+    { "a": 0,
      "q": "كلمة «chest» في قائمة الكتاب تعني ...",
      "o": [
       "the front part of the body between the neck and the stomach",
@@ -706,7 +706,7 @@ registerLesson({
      ],
      "e": "From the book, page 16."
     },
-    {
+    { "a": 0,
      "q": "To confirm information on the phone, you say ...",
      "o": [
       "So, the address is 15 Nile Street, correct?",
@@ -716,7 +716,7 @@ registerLesson({
      ],
      "e": "تأكيد المعلومات."
     },
-    {
+    { "a": 0,
      "q": "Which tense is used for background information in the role-play?",
      "o": [
       "present tenses",
@@ -726,7 +726,7 @@ registerLesson({
      ],
      "e": "الحاضر للخلفية."
     },
-    {
+    { "a": 0,
      "q": "A good speaking strategy in the role-play is ...",
      "o": [
       "using short clear sentences",
@@ -736,7 +736,7 @@ registerLesson({
      ],
      "e": "جمل قصيرة واضحة."
     },
-    {
+    { "a": 0,
      "q": "Why do we practise emergency calls in class?",
      "o": [
       "to be ready to act calmly in a real emergency",
@@ -751,7 +751,7 @@ registerLesson({
   {
    "name": "Unit vocabulary review",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which word belongs to the hospital, not to transport?",
      "o": [
       "paramedics",
@@ -761,7 +761,7 @@ registerLesson({
      ],
      "e": "paramedics."
     },
-    {
+    { "a": 0,
      "q": "Which word is NOT connected with emergencies?",
      "o": [
       "menu",
@@ -771,7 +771,7 @@ registerLesson({
      ],
      "e": "menu."
     },
-    {
+    { "a": 0,
      "q": "كلمة «pulse» في قائمة الكتاب تعني ...",
      "o": [
       "the regular beating of the heart",
@@ -781,7 +781,7 @@ registerLesson({
      ],
      "e": "From the book, page 16."
     },
-    {
+    { "a": 0,
      "q": "Which group belongs to the word family of «consciousness»?",
      "o": [
       "conscious, consciously, unconscious",
@@ -791,7 +791,7 @@ registerLesson({
      ],
      "e": "عائلة conscious."
     },
-    {
+    { "a": 0,
      "q": "Which pair are opposites?",
      "o": [
       "conscious / unconscious",
@@ -801,7 +801,7 @@ registerLesson({
      ],
      "e": "متضادان."
     },
-    {
+    { "a": 0,
      "q": "Which pair are synonyms?",
      "o": [
       "grab / take hold of",
@@ -811,7 +811,7 @@ registerLesson({
      ],
      "e": "مترادفان."
     },
-    {
+    { "a": 0,
      "q": "The word «chest» refers to a part of the ...",
      "o": [
       "body",
@@ -821,7 +821,7 @@ registerLesson({
      ],
      "e": "الجسم."
     },
-    {
+    { "a": 0,
      "q": "كلمة «CPR» في قائمة الكتاب تعني ...",
      "o": [
       "an emergency procedure that uses chest compressions",
@@ -831,7 +831,7 @@ registerLesson({
      ],
      "e": "From the book, page 16."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct order in first aid?",
      "o": [
       "check consciousness, check breathing, call for help / start CPR",
@@ -841,7 +841,7 @@ registerLesson({
      ],
      "e": "ترتيب الإسعاف."
     },
-    {
+    { "a": 0,
      "q": "The main aim of Lesson 2 is to ...",
      "o": [
       "deal with a medical emergency and call for help",
@@ -856,7 +856,7 @@ registerLesson({
   {
    "name": "Emergency situations in use",
    "questions": [
-    {
+    { "a": 0,
      "q": "A man is lying on the floor and does not answer. What do you do first?",
      "o": [
       "Check whether he is conscious and breathing.",
@@ -866,7 +866,7 @@ registerLesson({
      ],
      "e": "الوعي والتنفس أولًا."
     },
-    {
+    { "a": 0,
      "q": "«Call an ambulance» — who do you speak to?",
      "o": [
       "the emergency operator",
@@ -876,7 +876,7 @@ registerLesson({
      ],
      "e": "المشغّل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence reports an emergency in the present perfect?",
      "o": [
       "My father has fallen down the stairs.",
@@ -886,7 +886,7 @@ registerLesson({
      ],
      "e": "has fallen."
     },
-    {
+    { "a": 0,
      "q": "كلمة «consciousness» في قائمة الكتاب تعني ...",
      "o": [
       "the state of being awake and aware",
@@ -896,7 +896,7 @@ registerLesson({
      ],
      "e": "From the book, page 16."
     },
-    {
+    { "a": 0,
      "q": "Which item is NOT part of a first-aid kit?",
      "o": [
       "a television",
@@ -906,7 +906,7 @@ registerLesson({
      ],
      "e": "التلفاز."
     },
-    {
+    { "a": 0,
      "q": "«Stay calm» is important because ...",
      "o": [
       "it helps you think clearly and reassure the patient",
@@ -916,7 +916,7 @@ registerLesson({
      ],
      "e": "الهدوء يساعد."
     },
-    {
+    { "a": 0,
      "q": "Which verb describes giving information to the operator?",
      "o": [
       "report",
@@ -926,7 +926,7 @@ registerLesson({
      ],
      "e": "report = يبلّغ."
     },
-    {
+    { "a": 0,
      "q": "كلمة «paramedics» في قائمة الكتاب تعني ...",
      "o": [
       "medical professionals who give emergency care",
@@ -936,7 +936,7 @@ registerLesson({
      ],
      "e": "From the book, page 16."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «collapse» as a noun?",
      "o": [
       "The collapse happened in the street.",
@@ -946,7 +946,7 @@ registerLesson({
      ],
      "e": "اسم."
     },
-    {
+    { "a": 0,
      "q": "The best title for a report about a first-aid action is ...",
      "o": [
       "How I Helped an Injured Man",
@@ -961,7 +961,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What happened to the neighbour in the listening?",
      "o": [
       "he collapsed and needed an ambulance",
@@ -971,7 +971,7 @@ registerLesson({
      ],
      "e": "سقط واحتاج إسعافًا."
     },
-    {
+    { "a": 0,
      "q": "Which number do you call for an ambulance in Egypt?",
      "o": [
       "123",
@@ -981,7 +981,7 @@ registerLesson({
      ],
      "e": "١٢٣."
     },
-    {
+    { "a": 0,
      "q": "CPR is used when ...",
      "o": [
       "the heart has stopped",
@@ -991,7 +991,7 @@ registerLesson({
      ],
      "e": "توقف القلب."
     },
-    {
+    { "a": 0,
      "q": "The pulse is felt on the ...",
      "o": [
       "wrist or neck",
@@ -1001,7 +1001,7 @@ registerLesson({
      ],
      "e": "المعصم أو الرقبة."
     },
-    {
+    { "a": 0,
      "q": "Paramedics work in ...",
      "o": [
       "an ambulance",
@@ -1011,7 +1011,7 @@ registerLesson({
      ],
      "e": "الإسعاف."
     },
-    {
+    { "a": 0,
      "q": "في قائمة الكتاب، أي كلمة تعني «take or hold something quickly and strongly»؟",
      "o": [
       "grab",
@@ -1021,7 +1021,7 @@ registerLesson({
      ],
      "e": "From the book, page 16."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «unconscious» is ...",
      "o": [
       "conscious",
@@ -1031,7 +1031,7 @@ registerLesson({
      ],
      "e": "conscious."
     },
-    {
+    { "a": 0,
      "q": "Which detail is NOT needed in an emergency call?",
      "o": [
       "the caller's favourite colour",
@@ -1041,7 +1041,7 @@ registerLesson({
      ],
      "e": "غير مهم."
     },
-    {
+    { "a": 0,
      "q": "«Severe» is closest in meaning to ...",
      "o": [
       "very serious",
@@ -1051,7 +1051,7 @@ registerLesson({
      ],
      "e": "شديد."
     },
-    {
+    { "a": 0,
      "q": "In «Emergency Call»: lesson 2 belongs to the unit ...",
      "o": [
       "Inside the World of Care",

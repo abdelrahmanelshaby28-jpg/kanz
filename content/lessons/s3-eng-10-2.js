@@ -73,7 +73,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Being kind to a guest means ...",
      "o": [
       "making them feel welcome and comfortable",
@@ -83,7 +83,7 @@ registerLesson({
      ],
      "e": "الترحيب والراحة."
     },
-    {
+    { "a": 0,
      "q": "A hospitable person is someone who ...",
      "o": [
       "welcomes guests warmly",
@@ -93,7 +93,7 @@ registerLesson({
      ],
      "e": "مضياف."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a way to welcome visitors?",
      "o": [
       "offering them something to drink",
@@ -103,7 +103,7 @@ registerLesson({
      ],
      "e": "تقديم شراب."
     },
-    {
+    { "a": 0,
      "q": "A stranger is someone you ...",
      "o": [
       "do not know",
@@ -113,7 +113,7 @@ registerLesson({
      ],
      "e": "لا تعرفه."
     },
-    {
+    { "a": 0,
      "q": "Which word describes travel with a large bag on a small budget?",
      "o": [
       "backpacking",
@@ -123,7 +123,7 @@ registerLesson({
      ],
      "e": "backpacking."
     },
-    {
+    { "a": 0,
      "q": "If your car breaks down, it ...",
      "o": [
       "stops working",
@@ -133,7 +133,7 @@ registerLesson({
      ],
      "e": "تتعطّل."
     },
-    {
+    { "a": 0,
      "q": "An elderly couple is ...",
      "o": [
       "an old married pair",
@@ -143,7 +143,7 @@ registerLesson({
      ],
      "e": "زوجان مسنّان."
     },
-    {
+    { "a": 0,
      "q": "To do something «unhesitatingly» means to do it ...",
      "o": [
       "without stopping to think",
@@ -153,7 +153,7 @@ registerLesson({
      ],
      "e": "دون تردّد."
     },
-    {
+    { "a": 0,
      "q": "A thoughtful person ...",
      "o": [
       "thinks about what others need",
@@ -163,7 +163,7 @@ registerLesson({
      ],
      "e": "مراعٍ."
     },
-    {
+    { "a": 0,
      "q": "Which experience would you call «unforgettable»?",
      "o": [
       "one you will never forget",
@@ -178,7 +178,7 @@ registerLesson({
   {
    "name": "Listening: vocabulary (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which meaning matches «thoughtful»?",
      "o": [
       "a kind and caring person, showing you are thinking about what someone else needs",
@@ -188,7 +188,7 @@ registerLesson({
      ],
      "e": "مراعٍ."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «backpacking»?",
      "o": [
       "travelling with your clothes and things in a large backpack, usually on a budget",
@@ -198,7 +198,7 @@ registerLesson({
      ],
      "e": "السفر بحقيبة ظهر."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «unhesitatingly»?",
      "o": [
       "without stopping to think, doing something right away because you are happy to help",
@@ -208,7 +208,7 @@ registerLesson({
      ],
      "e": "دون تردّد."
     },
-    {
+    { "a": 0,
      "q": "Which word means «caring about what someone else needs»?",
      "o": [
       "thoughtful",
@@ -218,7 +218,7 @@ registerLesson({
      ],
      "e": "thoughtful."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening list means «traveling with your clothes and things in a large backpack, usually on a budget»?",
      "o": [
       "backpacking",
@@ -228,7 +228,7 @@ registerLesson({
      ],
      "e": "From the book, page 60."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening list means «doing something right away because you are happy to help»?",
      "o": [
       "unhesitatingly",
@@ -238,7 +238,7 @@ registerLesson({
      ],
      "e": "From the book, page 60."
     },
-    {
+    { "a": 0,
      "q": "Which word describes people who welcome guests warmly?",
      "o": [
       "hospitable",
@@ -248,7 +248,7 @@ registerLesson({
      ],
      "e": "hospitable."
     },
-    {
+    { "a": 0,
      "q": "Which word describes children who ask many questions about a visitor?",
      "o": [
       "curious",
@@ -258,7 +258,7 @@ registerLesson({
      ],
      "e": "curious."
     },
-    {
+    { "a": 0,
      "q": "Which word describes a memory you will never forget?",
      "o": [
       "unforgettable",
@@ -268,7 +268,7 @@ registerLesson({
      ],
      "e": "unforgettable."
     },
-    {
+    { "a": 0,
      "q": "Which phrase means «had no place to sleep»?",
      "o": [
       "had nowhere to stay",
@@ -283,7 +283,7 @@ registerLesson({
   {
    "name": "Maria in Greece",
    "questions": [
-    {
+    { "a": 0,
      "q": "Maria went to the elderly couple's home because ...",
      "o": [
       "her car broke down",
@@ -293,7 +293,7 @@ registerLesson({
      ],
      "e": "تعطّلت سيارتها."
     },
-    {
+    { "a": 0,
      "q": "What kind of help did the elderly couple give Maria?",
      "o": [
       "they took her in and looked after her",
@@ -303,7 +303,7 @@ registerLesson({
      ],
      "e": "استضافوها."
     },
-    {
+    { "a": 0,
      "q": "Where did Maria's problem happen?",
      "o": [
       "outside a big city",
@@ -313,7 +313,7 @@ registerLesson({
      ],
      "e": "خارج المدينة."
     },
-    {
+    { "a": 0,
      "q": "Maria's story shows that kindness can come from ...",
      "o": [
       "strangers",
@@ -323,7 +323,7 @@ registerLesson({
      ],
      "e": "الغرباء."
     },
-    {
+    { "a": 0,
      "q": "How did Maria probably feel after the couple helped her?",
      "o": [
       "grateful",
@@ -333,7 +333,7 @@ registerLesson({
      ],
      "e": "ممتنّة."
     },
-    {
+    { "a": 0,
      "q": "The elderly couple's help was ...",
      "o": [
       "generous and unhesitating",
@@ -343,7 +343,7 @@ registerLesson({
      ],
      "e": "كرم دون تردّد."
     },
-    {
+    { "a": 0,
      "q": "Which detail belongs to Maria's story?",
      "o": [
       "a broken-down car",
@@ -353,7 +353,7 @@ registerLesson({
      ],
      "e": "سيارة معطّلة."
     },
-    {
+    { "a": 0,
      "q": "The Greek couple showed hospitality by ...",
      "o": [
       "offering shelter and food",
@@ -363,7 +363,7 @@ registerLesson({
      ],
      "e": "مأوى وطعام."
     },
-    {
+    { "a": 0,
      "q": "Maria's experience happened in ...",
      "o": [
       "Greece",
@@ -373,7 +373,7 @@ registerLesson({
      ],
      "e": "اليونان."
     },
-    {
+    { "a": 0,
      "q": "Why is Maria's story a good example of hospitality?",
      "o": [
       "strangers shared their home with someone in trouble",
@@ -388,7 +388,7 @@ registerLesson({
   {
    "name": "James in Colombia",
    "questions": [
-    {
+    { "a": 0,
      "q": "When the Colombian family learned that James had nowhere to stay, they ...",
      "o": [
       "invited him to stay at their home",
@@ -398,7 +398,7 @@ registerLesson({
      ],
      "e": "دعوه للمبيت."
     },
-    {
+    { "a": 0,
      "q": "James noticed that the Colombian children ...",
      "o": [
       "were curious",
@@ -408,7 +408,7 @@ registerLesson({
      ],
      "e": "كانوا فضوليين."
     },
-    {
+    { "a": 0,
      "q": "How did the Colombian family make James feel welcome?",
      "o": [
       "by inviting him home and treating him like family",
@@ -418,7 +418,7 @@ registerLesson({
      ],
      "e": "كفرد من الأسرة."
     },
-    {
+    { "a": 0,
      "q": "James met the Colombian family ...",
      "o": [
       "while he was travelling with a backpack",
@@ -428,7 +428,7 @@ registerLesson({
      ],
      "e": "أثناء سفره."
     },
-    {
+    { "a": 0,
      "q": "James's way of travelling is called ...",
      "o": [
       "backpacking",
@@ -438,7 +438,7 @@ registerLesson({
      ],
      "e": "backpacking."
     },
-    {
+    { "a": 0,
      "q": "Which feeling did James most likely have?",
      "o": [
       "grateful and surprised",
@@ -448,7 +448,7 @@ registerLesson({
      ],
      "e": "امتنان ومفاجأة."
     },
-    {
+    { "a": 0,
      "q": "Which detail belongs to James's story?",
      "o": [
       "a family invited him to stay",
@@ -458,7 +458,7 @@ registerLesson({
      ],
      "e": "دعوة للمبيت."
     },
-    {
+    { "a": 0,
      "q": "The children's curiosity shows that they ...",
      "o": [
       "were interested in the visitor",
@@ -468,7 +468,7 @@ registerLesson({
      ],
      "e": "مهتمّون."
     },
-    {
+    { "a": 0,
      "q": "James's experience happened in ...",
      "o": [
       "Colombia",
@@ -478,7 +478,7 @@ registerLesson({
      ],
      "e": "كولومبيا."
     },
-    {
+    { "a": 0,
      "q": "What does James's story teach about hospitality?",
      "o": [
       "it can turn a stranger into a guest of honour",
@@ -493,7 +493,7 @@ registerLesson({
   {
    "name": "Kanokwan in Egypt",
    "questions": [
-    {
+    { "a": 0,
      "q": "The shop owner in Egypt ...",
      "o": [
       "gave Kanokwan a tour and made tea",
@@ -503,7 +503,7 @@ registerLesson({
      ],
      "e": "جولة وشاي."
     },
-    {
+    { "a": 0,
      "q": "Why did Kanokwan say her experience in Egypt was unforgettable?",
      "o": [
       "because of the unexpected kindness of a shop owner",
@@ -513,7 +513,7 @@ registerLesson({
      ],
      "e": "اللطف غير المتوقّع."
     },
-    {
+    { "a": 0,
      "q": "What did the shop owner offer Kanokwan?",
      "o": [
       "tea",
@@ -523,7 +523,7 @@ registerLesson({
      ],
      "e": "الشاي."
     },
-    {
+    { "a": 0,
      "q": "Kanokwan's story shows the kindness of ...",
      "o": [
       "a shop owner",
@@ -533,7 +533,7 @@ registerLesson({
      ],
      "e": "صاحب محلّ."
     },
-    {
+    { "a": 0,
      "q": "Which detail belongs to Kanokwan's story?",
      "o": [
       "a shop owner made tea",
@@ -543,7 +543,7 @@ registerLesson({
      ],
      "e": "الشاي."
     },
-    {
+    { "a": 0,
      "q": "The shop owner's behaviour was ...",
      "o": [
       "hospitable and generous",
@@ -553,7 +553,7 @@ registerLesson({
      ],
      "e": "مضياف."
     },
-    {
+    { "a": 0,
      "q": "Kanokwan's experience happened in ...",
      "o": [
       "Egypt",
@@ -563,7 +563,7 @@ registerLesson({
      ],
      "e": "مصر."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Kanokwan's memory of Egypt?",
      "o": [
       "unforgettable",
@@ -573,7 +573,7 @@ registerLesson({
      ],
      "e": "لا تُنسى."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of the three stories?",
      "o": [
       "people in different countries show unexpected kindness to strangers",
@@ -583,7 +583,7 @@ registerLesson({
      ],
      "e": "اللطف غير المتوقّع."
     },
-    {
+    { "a": 0,
      "q": "The people in the stories were ...",
      "o": [
       "hospitable",
@@ -653,7 +653,7 @@ registerLesson({
   {
    "name": "The information table (3e)",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the table, Maria's location is ...",
      "o": [
       "Greece",
@@ -663,7 +663,7 @@ registerLesson({
      ],
      "e": "اليونان."
     },
-    {
+    { "a": 0,
      "q": "In the table, Maria's problem was ...",
      "o": [
       "her car broke down",
@@ -673,7 +673,7 @@ registerLesson({
      ],
      "e": "سيارة معطّلة."
     },
-    {
+    { "a": 0,
      "q": "In the table, James's location is ...",
      "o": [
       "Colombia",
@@ -683,7 +683,7 @@ registerLesson({
      ],
      "e": "كولومبيا."
     },
-    {
+    { "a": 0,
      "q": "In the table, James's situation was ...",
      "o": [
       "he had nowhere to stay",
@@ -693,7 +693,7 @@ registerLesson({
      ],
      "e": "لا مكان للمبيت."
     },
-    {
+    { "a": 0,
      "q": "In the table, Kanokwan's location is ...",
      "o": [
       "Egypt",
@@ -703,7 +703,7 @@ registerLesson({
      ],
      "e": "مصر."
     },
-    {
+    { "a": 0,
      "q": "In the table, Kanokwan's act of kindness was ...",
      "o": [
       "a tour and tea",
@@ -713,7 +713,7 @@ registerLesson({
      ],
      "e": "جولة وشاي."
     },
-    {
+    { "a": 0,
      "q": "Which feeling fits Maria best?",
      "o": [
       "grateful",
@@ -723,7 +723,7 @@ registerLesson({
      ],
      "e": "ممتنّة."
     },
-    {
+    { "a": 0,
      "q": "Which feeling fits James best?",
      "o": [
       "surprised and grateful",
@@ -733,7 +733,7 @@ registerLesson({
      ],
      "e": "مفاجأة وامتنان."
     },
-    {
+    { "a": 0,
      "q": "Which feeling fits Kanokwan best?",
      "o": [
       "touched",
@@ -743,7 +743,7 @@ registerLesson({
      ],
      "e": "متأثّرة."
     },
-    {
+    { "a": 0,
      "q": "What do all three stories have in common?",
      "o": [
       "strangers helped a traveller",
@@ -758,7 +758,7 @@ registerLesson({
   {
    "name": "Speaking and retelling",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which tense is used most in retelling a past story?",
      "o": [
       "past simple",
@@ -768,7 +768,7 @@ registerLesson({
      ],
      "e": "الماضي البسيط."
     },
-    {
+    { "a": 0,
      "q": "Which sentence retells a past event correctly?",
      "o": [
       "Her car broke down while she was driving.",
@@ -778,7 +778,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a past ongoing action?",
      "o": [
       "They were driving through the countryside.",
@@ -788,7 +788,7 @@ registerLesson({
      ],
      "e": "past continuous."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows a result in a story?",
      "o": [
       "so",
@@ -798,7 +798,7 @@ registerLesson({
      ],
      "e": "so."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces a surprising event?",
      "o": [
       "suddenly",
@@ -808,7 +808,7 @@ registerLesson({
      ],
      "e": "suddenly."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a personal opinion about a story?",
      "o": [
       "I think the shop owner's kindness was the most touching part.",
@@ -818,7 +818,7 @@ registerLesson({
      ],
      "e": "رأي شخصي."
     },
-    {
+    { "a": 0,
      "q": "Which question asks about feelings?",
      "o": [
       "How did she feel when they helped her?",
@@ -828,7 +828,7 @@ registerLesson({
      ],
      "e": "سؤال عن الشعور."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces your own similar experience?",
      "o": [
       "Once, something similar happened to me ...",
@@ -838,7 +838,7 @@ registerLesson({
      ],
      "e": "تجربة شخصية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a good retelling opening?",
      "o": [
       "Maria was travelling in Greece when her car broke down.",
@@ -848,7 +848,7 @@ registerLesson({
      ],
      "e": "افتتاحية جيدة."
     },
-    {
+    { "a": 0,
      "q": "According to the lesson questions, what does it mean to be kind to a «stranger»?",
      "o": [
       "أن تكون لطيفًا مع شخص لا تعرفه",
@@ -863,7 +863,7 @@ registerLesson({
   {
    "name": "Word forms and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «hospitable» is ...",
      "o": [
       "hospitality",
@@ -873,7 +873,7 @@ registerLesson({
      ],
      "e": "hospitality."
     },
-    {
+    { "a": 0,
      "q": "The noun from «thoughtful» is ...",
      "o": [
       "thoughtfulness",
@@ -883,7 +883,7 @@ registerLesson({
      ],
      "e": "thoughtfulness."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «hospitable» is ...",
      "o": [
       "unhospitable / inhospitable",
@@ -893,7 +893,7 @@ registerLesson({
      ],
      "e": "inhospitable."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «forgettable» is ...",
      "o": [
       "unforgettable",
@@ -903,7 +903,7 @@ registerLesson({
      ],
      "e": "unforgettable."
     },
-    {
+    { "a": 0,
      "q": "Which phrase means «they invited him to sleep at their house»?",
      "o": [
       "they put him up for the night",
@@ -913,7 +913,7 @@ registerLesson({
      ],
      "e": "put up = يستضيف."
     },
-    {
+    { "a": 0,
      "q": "In «Hospitality Stories»: which collocation is correct?",
      "o": [
       "break down (a car)",
@@ -923,7 +923,7 @@ registerLesson({
      ],
      "e": "break down."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «welcome» is correct?",
      "o": [
       "make someone feel welcome",
@@ -933,7 +933,7 @@ registerLesson({
      ],
      "e": "make … feel welcome."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening list describes «a kind and caring person, showing you are thinking about what someone else needs»?",
      "o": [
       "thoughtful",
@@ -943,7 +943,7 @@ registerLesson({
      ],
      "e": "From the book, page 60."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 60: «How did the ...... family make James feel welcome?»",
      "o": [
       "Colombian",
@@ -953,7 +953,7 @@ registerLesson({
      ],
      "e": "From the book, page 60."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «curiosity» is ...",
      "o": [
       "curious",
@@ -968,7 +968,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: where did Maria's car break down?",
      "o": [
       "in Greece",
@@ -978,7 +978,7 @@ registerLesson({
      ],
      "e": "اليونان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did the Colombian family do for James?",
      "o": [
       "invited him to stay at their home",
@@ -988,7 +988,7 @@ registerLesson({
      ],
      "e": "دعوه للمبيت."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did the Egyptian shop owner give Kanokwan?",
      "o": [
       "a tour and tea",
@@ -998,7 +998,7 @@ registerLesson({
      ],
      "e": "جولة وشاي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «thoughtful» mean?",
      "o": [
       "caring about what others need",
@@ -1008,7 +1008,7 @@ registerLesson({
      ],
      "e": "مراعٍ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «backpacking» mean?",
      "o": [
       "travelling with a backpack on a budget",
@@ -1018,7 +1018,7 @@ registerLesson({
      ],
      "e": "سفر بحقيبة ظهر."
     },
-    {
+    { "a": 0,
      "q": "Which word from the list completes: He helped us ...... .",
      "o": [
       "unhesitatingly",
@@ -1028,7 +1028,7 @@ registerLesson({
      ],
      "e": "From the book, page 60."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did the children in Colombia behave?",
      "o": [
       "they were curious",
@@ -1038,7 +1038,7 @@ registerLesson({
      ],
      "e": "فضوليون."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word describes all three helpers?",
      "o": [
       "hospitable",
@@ -1048,7 +1048,7 @@ registerLesson({
      ],
      "e": "مضيافون."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which feeling did all three travellers share?",
      "o": [
       "gratitude",
@@ -1058,7 +1058,7 @@ registerLesson({
      ],
      "e": "الامتنان."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Hospitality Stories»: Lesson 2 is called ...",
      "o": [
       "Hospitality Stories",

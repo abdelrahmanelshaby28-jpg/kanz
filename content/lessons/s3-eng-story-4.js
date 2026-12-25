@@ -86,7 +86,7 @@ registerLesson({
   {
    "name": "Reading: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does the Château d'If look like from the sea?",
      "o": [
       "a dark sentinel rising from the rocks",
@@ -96,7 +96,7 @@ registerLesson({
      ],
      "e": "حارس أسود بين الصخور."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond try to measure time?",
      "o": [
       "by the thin ray of light through the tiny window",
@@ -106,7 +106,7 @@ registerLesson({
      ],
      "e": "بشعاع الضوء."
     },
-    {
+    { "a": 0,
      "q": "What did the guards answer when Edmond shouted his innocence?",
      "o": [
       "«everyone here is innocent» with cruel jokes",
@@ -116,7 +116,7 @@ registerLesson({
      ],
      "e": "سخروا منه."
     },
-    {
+    { "a": 0,
      "q": "What sound does Edmond hear one evening?",
      "o": [
       "a faint, steady scratching beneath the floor",
@@ -126,7 +126,7 @@ registerLesson({
      ],
      "e": "خربشة تحت الأرض."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond answer the sound?",
      "o": [
       "he taps on the stone with a piece of broken jug",
@@ -136,7 +136,7 @@ registerLesson({
      ],
      "e": "يطرق بكسر الكوز."
     },
-    {
+    { "a": 0,
      "q": "Who is digging the tunnel?",
      "o": [
       "Abbé Faria",
@@ -146,7 +146,7 @@ registerLesson({
      ],
      "e": "Abbé Faria."
     },
-    {
+    { "a": 0,
      "q": "Why was Faria imprisoned?",
      "o": [
       "for political reasons",
@@ -156,7 +156,7 @@ registerLesson({
      ],
      "e": "لأسباب سياسية."
     },
-    {
+    { "a": 0,
      "q": "What had Faria done with his years in prison?",
      "o": [
       "he turned his cell into a school and taught himself",
@@ -166,7 +166,7 @@ registerLesson({
      ],
      "e": "حوّل زنزانته إلى مدرسة."
     },
-    {
+    { "a": 0,
      "q": "What languages did Edmond learn?",
      "o": [
       "Italian, English and some Arabic",
@@ -176,7 +176,7 @@ registerLesson({
      ],
      "e": "الإيطالية والإنجليزية وبعض العربية."
     },
-    {
+    { "a": 0,
      "q": "What secret does Faria reveal?",
      "o": [
       "a vast treasure hidden on the island of Monte Cristo",
@@ -191,7 +191,7 @@ registerLesson({
   {
    "name": "The sound and the discovery",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why did Edmond first think the sound was rats?",
      "o": [
       "it came from beneath the floor like claws on stone",
@@ -201,7 +201,7 @@ registerLesson({
      ],
      "e": "صوت مخالب على الحجر."
     },
-    {
+    { "a": 0,
      "q": "What made Edmond sure it was not rats?",
      "o": [
       "the rhythm was too deliberate",
@@ -211,7 +211,7 @@ registerLesson({
      ],
      "e": "الإيقاع مقصود."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond help with the digging?",
      "o": [
       "he loosened stones with his hands and iron nails",
@@ -221,7 +221,7 @@ registerLesson({
      ],
      "e": "بيديه ومسامير السرير."
     },
-    {
+    { "a": 0,
      "q": "How long did it take before the tunnel opened?",
      "o": [
       "weeks of effort",
@@ -231,7 +231,7 @@ registerLesson({
      ],
      "e": "أسابيع."
     },
-    {
+    { "a": 0,
      "q": "What was Faria's mistake?",
      "o": [
       "he miscalculated and reached Edmond's cell instead of the outer wall",
@@ -241,7 +241,7 @@ registerLesson({
      ],
      "e": "أخطأ الحساب."
     },
-    {
+    { "a": 0,
      "q": "Why did Faria not regret his mistake?",
      "o": [
       "he had found a companion",
@@ -251,7 +251,7 @@ registerLesson({
      ],
      "e": "وجد رفيقًا."
     },
-    {
+    { "a": 0,
      "q": "How did the two men greet each other?",
      "o": [
       "they clasped hands tightly",
@@ -261,7 +261,7 @@ registerLesson({
      ],
      "e": "تصافحا بقوة."
     },
-    {
+    { "a": 0,
      "q": "Why did the guards suspect nothing?",
      "o": [
       "the prisoners hid their work carefully",
@@ -271,7 +271,7 @@ registerLesson({
      ],
      "e": "أخفيا عملهما."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond feel when he saw Faria?",
      "o": [
       "he felt reborn",
@@ -281,7 +281,7 @@ registerLesson({
      ],
      "e": "شعر أنه وُلد من جديد."
     },
-    {
+    { "a": 0,
      "q": "What does the scratching sound represent in the chapter?",
      "o": [
       "the return of hope",
@@ -296,7 +296,7 @@ registerLesson({
   {
    "name": "Abbé Faria",
    "questions": [
-    {
+    { "a": 0,
      "q": "How is Faria described physically?",
      "o": [
       "lined with age and wisdom, with bright intelligent eyes",
@@ -306,7 +306,7 @@ registerLesson({
      ],
      "e": "مسنّ حكيم بعينين ذكيتين."
     },
-    {
+    { "a": 0,
      "q": "What had Faria done before prison?",
      "o": [
       "he had served princes, kings and ministers",
@@ -316,7 +316,7 @@ registerLesson({
      ],
      "e": "خدم أمراء وملوكًا ووزراء."
     },
-    {
+    { "a": 0,
      "q": "Why was Faria dangerous to powerful enemies?",
      "o": [
       "his intelligence",
@@ -326,7 +326,7 @@ registerLesson({
      ],
      "e": "ذكاؤه."
     },
-    {
+    { "a": 0,
      "q": "What did Faria write in prison?",
      "o": [
       "books in his memory",
@@ -336,7 +336,7 @@ registerLesson({
      ],
      "e": "كتبًا في ذاكرته."
     },
-    {
+    { "a": 0,
      "q": "What did Faria solve in his head?",
      "o": [
       "problems and new sciences",
@@ -346,7 +346,7 @@ registerLesson({
      ],
      "e": "مسائل وعلومًا."
     },
-    {
+    { "a": 0,
      "q": "What is Faria's view of the true prison?",
      "o": [
       "losing your mind is the true prison",
@@ -356,7 +356,7 @@ registerLesson({
      ],
      "e": "فقدان العقل هو السجن الحقيقي."
     },
-    {
+    { "a": 0,
      "q": "What does Faria call Edmond?",
      "o": [
       "«my son»",
@@ -366,7 +366,7 @@ registerLesson({
      ],
      "e": "«يا ابني»."
     },
-    {
+    { "a": 0,
      "q": "What does Faria hope for?",
      "o": [
       "that together they may find freedom",
@@ -376,7 +376,7 @@ registerLesson({
      ],
      "e": "أن يجدا الحرية معًا."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Faria?",
      "o": [
       "wise",
@@ -386,7 +386,7 @@ registerLesson({
      ],
      "e": "حكيم."
     },
-    {
+    { "a": 0,
      "q": "What does Faria give Edmond besides knowledge?",
      "o": [
       "hope and a purpose",
@@ -401,7 +401,7 @@ registerLesson({
   {
    "name": "Lessons in the darkness",
    "questions": [
-    {
+    { "a": 0,
      "q": "What subjects does Faria teach Edmond?",
      "o": [
       "languages, mathematics, history and philosophy",
@@ -411,7 +411,7 @@ registerLesson({
      ],
      "e": "لغات ورياضيات وتاريخ وفلسفة."
     },
-    {
+    { "a": 0,
      "q": "What does Faria say about living in prison?",
      "o": [
       "«A man may lose his freedom, but he must never lose his mind.»",
@@ -421,7 +421,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 131–135."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond describe his change?",
      "o": [
       "«I entered a sailor, but I will leave a scholar»",
@@ -431,7 +431,7 @@ registerLesson({
      ],
      "e": "بحّارًا يدخل وعالِمًا يخرج."
     },
-    {
+    { "a": 0,
      "q": "Why was Edmond untrained in books?",
      "o": [
       "he had been a sailor all his life",
@@ -441,7 +441,7 @@ registerLesson({
      ],
      "e": "لأنه كان بحّارًا."
     },
-    {
+    { "a": 0,
      "q": "What does Faria mean by «doors in his mind wider than the ocean»?",
      "o": [
       "knowledge opens new mental horizons",
@@ -451,7 +451,7 @@ registerLesson({
      ],
      "e": "المعرفة توسّع الآفاق."
     },
-    {
+    { "a": 0,
      "q": "Which language is mentioned besides Italian and English?",
      "o": [
       "Arabic",
@@ -461,7 +461,7 @@ registerLesson({
      ],
      "e": "العربية."
     },
-    {
+    { "a": 0,
      "q": "What does strategy mean here?",
      "o": [
       "planning how to act in difficult situations",
@@ -471,7 +471,7 @@ registerLesson({
      ],
      "e": "التخطيط والاستراتيجية."
     },
-    {
+    { "a": 0,
      "q": "What effect do the lessons have on Edmond's mind?",
      "o": [
       "it grows sharp and disciplined",
@@ -481,7 +481,7 @@ registerLesson({
      ],
      "e": "يصبح حادًّا ومنظّمًا."
     },
-    {
+    { "a": 0,
      "q": "Why do the lessons matter for the story?",
      "o": [
       "they prepare Edmond to act cleverly later",
@@ -491,7 +491,7 @@ registerLesson({
      ],
      "e": "تُعِدّه للعمل بذكاء لاحقًا."
     },
-    {
+    { "a": 0,
      "q": "What is the greatest gift Faria gives Edmond, according to the chapter?",
      "o": [
       "knowledge",
@@ -506,7 +506,7 @@ registerLesson({
   {
    "name": "Vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «sentinel» mean?",
      "o": [
       "a guard or a watchtower",
@@ -516,7 +516,7 @@ registerLesson({
      ],
      "e": "حارس/برج حراسة."
     },
-    {
+    { "a": 0,
      "q": "What does «dreaded» mean?",
      "o": [
       "greatly feared",
@@ -526,7 +526,7 @@ registerLesson({
      ],
      "e": "مخيف."
     },
-    {
+    { "a": 0,
      "q": "What does «stale bread» mean?",
      "o": [
       "old bread that is no longer fresh",
@@ -536,7 +536,7 @@ registerLesson({
      ],
      "e": "خبز يابس."
     },
-    {
+    { "a": 0,
      "q": "What does «deliberate» mean in «the rhythm was too deliberate»?",
      "o": [
       "done on purpose, not by chance",
@@ -546,7 +546,7 @@ registerLesson({
      ],
      "e": "مقصود."
     },
-    {
+    { "a": 0,
      "q": "What does «miscalculated» mean?",
      "o": [
       "made a mistake in calculating",
@@ -556,7 +556,7 @@ registerLesson({
      ],
      "e": "أخطأ الحساب."
     },
-    {
+    { "a": 0,
      "q": "What does «scholar» mean?",
      "o": [
       "a person with deep knowledge from study",
@@ -566,7 +566,7 @@ registerLesson({
      ],
      "e": "عالِم."
     },
-    {
+    { "a": 0,
      "q": "What does «gnawed at him» mean in «hunger gnawed at him»?",
      "o": [
       "it troubled him constantly",
@@ -576,7 +576,7 @@ registerLesson({
      ],
      "e": "أرهقه باستمرار."
     },
-    {
+    { "a": 0,
      "q": "What does «a flicker of life» suggest?",
      "o": [
       "a small sign of hope",
@@ -586,7 +586,7 @@ registerLesson({
      ],
      "e": "بصيص أمل."
     },
-    {
+    { "a": 0,
      "q": "What does «sheer thought» mean?",
      "o": [
       "using only the mind",
@@ -596,7 +596,7 @@ registerLesson({
      ],
      "e": "بالفكر وحده."
     },
-    {
+    { "a": 0,
      "q": "What does «treasure» mean?",
      "o": [
       "a large amount of hidden wealth",
@@ -611,7 +611,7 @@ registerLesson({
   {
    "name": "Idioms and expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «time lost its meaning» mean?",
      "o": [
       "days and nights became impossible to tell apart",
@@ -621,7 +621,7 @@ registerLesson({
      ],
      "e": "فقد الزمن معناه."
     },
-    {
+    { "a": 0,
      "q": "What does «despair whispered dark thoughts into his ear» mean?",
      "o": [
       "he began to have hopeless thoughts",
@@ -631,7 +631,7 @@ registerLesson({
      ],
      "e": "أفكار يائسة."
     },
-    {
+    { "a": 0,
      "q": "What does «his heart leapt» mean?",
      "o": [
       "he felt sudden joy and excitement",
@@ -641,7 +641,7 @@ registerLesson({
      ],
      "e": "قفز قلبه فرحًا."
     },
-    {
+    { "a": 0,
      "q": "What does «a man may lose his freedom, but he must never lose his mind» mean?",
      "o": [
       "keep your mind strong even in prison",
@@ -651,7 +651,7 @@ registerLesson({
      ],
      "e": "احفظ عقلك."
     },
-    {
+    { "a": 0,
      "q": "What does «he felt reborn» mean?",
      "o": [
       "he felt new hope and life",
@@ -661,7 +661,7 @@ registerLesson({
      ],
      "e": "شعر بحياة جديدة."
     },
-    {
+    { "a": 0,
      "q": "What does «by sheer thought» mean?",
      "o": [
       "using only thinking, with no tools",
@@ -671,7 +671,7 @@ registerLesson({
      ],
      "e": "بالفكر وحده."
     },
-    {
+    { "a": 0,
      "q": "What does «turned his prison into a school» mean?",
      "o": [
       "أنه حوّل زنزانته إلى مكان للتعلم",
@@ -681,7 +681,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 131–135."
     },
-    {
+    { "a": 0,
      "q": "What does «if fate wills it» mean?",
      "o": [
       "if it is meant to happen",
@@ -691,7 +691,7 @@ registerLesson({
      ],
      "e": "إن شاء القدر."
     },
-    {
+    { "a": 0,
      "q": "What does «he did not regret it» mean?",
      "o": [
       "he was not sorry about it",
@@ -701,7 +701,7 @@ registerLesson({
      ],
      "e": "لم يندم."
     },
-    {
+    { "a": 0,
      "q": "What does «the silence began to crush his spirit» mean?",
      "o": [
       "the quiet made him feel hopeless",
@@ -716,7 +716,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The iron gates had swallowed him.» The past perfect shows ...",
      "o": [
       "an action completed before the events described",
@@ -726,7 +726,7 @@ registerLesson({
      ],
      "e": "حدث أسبق."
     },
-    {
+    { "a": 0,
      "q": "«He imagined that Monsieur Morrel would save him.» The reported thought uses ...",
      "o": [
       "would + infinitive",
@@ -736,7 +736,7 @@ registerLesson({
      ],
      "e": "would + مصدر."
     },
-    {
+    { "a": 0,
      "q": "«Someone was digging.» This is ...",
      "o": [
       "past continuous, active",
@@ -746,7 +746,7 @@ registerLesson({
      ],
      "e": "ماضٍ مستمر مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "«He had been a sailor, skilled at reading the winds.» «skilled at» is followed by ...",
      "o": [
       "V-ing",
@@ -756,7 +756,7 @@ registerLesson({
      ],
      "e": "skilled at + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«He began to loosen the stones.» After «begin» we can use ...",
      "o": [
       "to + infinitive or V-ing",
@@ -766,7 +766,7 @@ registerLesson({
      ],
      "e": "begin to do / begin doing."
     },
-    {
+    { "a": 0,
      "q": "«Since we cannot live free, let us at least live usefully.» «Since» here means ...",
      "o": [
       "because",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "بما أنّ."
     },
-    {
+    { "a": 0,
      "q": "«Night after night, Edmond listened.» This phrase shows ...",
      "o": [
       "repetition over time",
@@ -786,7 +786,7 @@ registerLesson({
      ],
      "e": "التكرار."
     },
-    {
+    { "a": 0,
      "q": "«He had spent years trying to dig an escape tunnel.» After «spent time» we use ...",
      "o": [
       "V-ing",
@@ -796,7 +796,7 @@ registerLesson({
      ],
      "e": "spend time doing."
     },
-    {
+    { "a": 0,
      "q": "«It seemed to come from beneath the floor.» «seemed» expresses ...",
      "o": [
       "an impression, not a fact",
@@ -806,7 +806,7 @@ registerLesson({
      ],
      "e": "انطباع لا يقين."
     },
-    {
+    { "a": 0,
      "q": "«His fingers bled, but he felt alive again.» «but» introduces ...",
      "o": [
       "a contrast",
@@ -876,7 +876,7 @@ registerLesson({
   {
    "name": "Themes and quotes",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence shows the power of knowledge?",
      "o": [
       "«I entered this prison a sailor, but I will leave it a scholar.»",
@@ -886,7 +886,7 @@ registerLesson({
      ],
      "e": "قوة المعرفة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Faria's philosophy?",
      "o": [
       "«a man may lose his freedom, but he must never lose his mind»",
@@ -896,7 +896,7 @@ registerLesson({
      ],
      "e": "فلسفة Faria."
     },
-    {
+    { "a": 0,
      "q": "What theme does the friendship of the two prisoners represent?",
      "o": [
       "hope and human connection in despair",
@@ -906,7 +906,7 @@ registerLesson({
      ],
      "e": "الأمل والتواصل."
     },
-    {
+    { "a": 0,
      "q": "What does the tunnel symbolise?",
      "o": [
       "the way from despair to hope",
@@ -916,7 +916,7 @@ registerLesson({
      ],
      "e": "الطريق من اليأس إلى الأمل."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond change in this chapter?",
      "o": [
       "from a hopeless prisoner to a hopeful student",
@@ -926,7 +926,7 @@ registerLesson({
      ],
      "e": "من يائس إلى طالب علم مليء بالأمل."
     },
-    {
+    { "a": 0,
      "q": "Why is Faria important to the plot?",
      "o": [
       "he gives Edmond knowledge and the secret of the treasure",
@@ -936,7 +936,7 @@ registerLesson({
      ],
      "e": "المعرفة وسرّ الكنز."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter suggest about suffering?",
      "o": [
       "it can be turned into learning and strength",
@@ -946,7 +946,7 @@ registerLesson({
      ],
      "e": "يمكن تحويل المعاناة إلى تعلّم وقوة."
     },
-    {
+    { "a": 0,
      "q": "Which contrast shapes the chapter?",
      "o": [
       "the dark prison against the light of knowledge",
@@ -956,7 +956,7 @@ registerLesson({
      ],
      "e": "الظلمة مقابل نور المعرفة."
     },
-    {
+    { "a": 0,
      "q": "What does «the true prison» refer to in Faria's words?",
      "o": [
       "losing your mind",
@@ -966,7 +966,7 @@ registerLesson({
      ],
      "e": "فقدان العقل."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's gratitude to Faria show?",
      "o": [
       "his humility and humanity",
@@ -981,7 +981,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is the name of Edmond's teacher?",
      "o": [
       "Abbé Faria",
@@ -991,7 +991,7 @@ registerLesson({
      ],
      "e": "Abbé Faria."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what sound first gave Edmond hope?",
      "o": [
       "scratching beneath the floor",
@@ -1001,7 +1001,7 @@ registerLesson({
      ],
      "e": "خربشة تحت الأرض."
     },
-    {
+    { "a": 0,
      "q": "What does «a dreaded sight» mean in the chapter?",
      "o": [
       "مكان يخافه البحارة",
@@ -1011,7 +1011,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 131–135."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did Faria spend his years in prison?",
      "o": [
       "studying and teaching himself",
@@ -1021,7 +1021,7 @@ registerLesson({
      ],
      "e": "بالدراسة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Edmond learn about languages?",
      "o": [
       "Italian, English and some Arabic",
@@ -1031,7 +1031,7 @@ registerLesson({
      ],
      "e": "الإيطالية والإنجليزية والعربية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where is the treasure hidden?",
      "o": [
       "on the island of Monte Cristo",
@@ -1041,7 +1041,7 @@ registerLesson({
      ],
      "e": "جزيرة Monte Cristo."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did the guards treat Edmond's shouts?",
      "o": [
       "with cruel jokes",
@@ -1051,7 +1051,7 @@ registerLesson({
      ],
      "e": "بسخرية."
     },
-    {
+    { "a": 0,
      "q": "Revision of «The Prison of Château d'If» — which sentence uses the past perfect?",
      "o": [
       "The gates had swallowed him.",
@@ -1061,7 +1061,7 @@ registerLesson({
      ],
      "e": "had swallowed."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Edmond use to answer the tapping?",
      "o": [
       "a piece of broken jug",
@@ -1071,7 +1071,7 @@ registerLesson({
      ],
      "e": "كسر الكوز."
     },
-    {
+    { "a": 0,
      "q": "Revision of «The Prison of Château d'If» — Chapter 4 is titled ...",
      "o": [
       "The Prison of Château d'If",

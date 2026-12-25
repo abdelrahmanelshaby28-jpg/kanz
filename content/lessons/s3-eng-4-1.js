@@ -89,7 +89,7 @@ registerLesson({
   {
    "name": "Reading for details",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is often called a «colorful underwater city»?",
      "o": [
       "the coral reef",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "الشعاب المرجانية."
     },
-    {
+    { "a": 0,
      "q": "What lives in the reef?",
      "o": [
       "thousands of marine species",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "آلاف الكائنات."
     },
-    {
+    { "a": 0,
      "q": "How long do coral reefs take to grow?",
      "o": [
       "thousands of years",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "آلاف السنين."
     },
-    {
+    { "a": 0,
      "q": "How are coral reefs described?",
      "o": [
       "surprisingly fragile",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "هشة."
     },
-    {
+    { "a": 0,
      "q": "Which threats are mentioned?",
      "o": [
       "pollution, climate change and destructive fishing",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "ثلاثة تهديدات."
     },
-    {
+    { "a": 0,
      "q": "What happens to corals when conditions are poor?",
      "o": [
       "they bleach and lose their colours",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "تبييض وفقدان اللون."
     },
-    {
+    { "a": 0,
      "q": "Who works to protect coral reefs?",
      "o": [
       "marine biologists",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "علماء الأحياء البحرية."
     },
-    {
+    { "a": 0,
      "q": "Which efforts are mentioned?",
      "o": [
       "educating communities and promoting eco-friendly tourism",
@@ -169,7 +169,7 @@ registerLesson({
      ],
      "e": "توعية وسياحة صديقة."
     },
-    {
+    { "a": 0,
      "q": "How do reefs protect coastal areas?",
      "o": [
       "from storms and erosion",
@@ -179,7 +179,7 @@ registerLesson({
      ],
      "e": "من العواصف والتعرية."
     },
-    {
+    { "a": 0,
      "q": "What does the writer say about action?",
      "o": [
       "we must act now before reefs become a thing of the past",
@@ -194,7 +194,7 @@ registerLesson({
   {
    "name": "Comprehension questions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why are coral reefs important to marine life?",
      "o": [
       "they provide shelter, food and protection",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "مأوى وغذاء وحماية."
     },
-    {
+    { "a": 0,
      "q": "Why are coral reefs important to humans?",
      "o": [
       "they protect coasts from storms and erosion",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "حماية السواحل."
     },
-    {
+    { "a": 0,
      "q": "What does «a stitch in time saves nine» mean here?",
      "o": [
       "acting early prevents bigger damage later",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "الوقاية المبكرة."
     },
-    {
+    { "a": 0,
      "q": "What does «a thing of the past» mean?",
      "o": [
       "something that no longer exists",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "شيء من الماضي."
     },
-    {
+    { "a": 0,
      "q": "What actions can people take to help reefs?",
      "o": [
       "reduce pollution, support eco-friendly tourism and raise awareness",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "تقليل التلوث والتوعية."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer say reefs are «priceless»?",
      "o": [
       "their value cannot be measured in money",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "لا تُقدّر بثمن."
     },
-    {
+    { "a": 0,
      "q": "What does «everything is connected» suggest?",
      "o": [
       "damage to one part affects the whole system",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "الترابط."
     },
-    {
+    { "a": 0,
      "q": "What contrast does the writer make?",
      "o": [
       "a bleached reef versus a healthy, colourful reef",
@@ -274,7 +274,7 @@ registerLesson({
      ],
      "e": "مقارنة."
     },
-    {
+    { "a": 0,
      "q": "Unit 4 language outcomes include using ...... as adjectives.",
      "o": [
       "participles",
@@ -284,7 +284,7 @@ registerLesson({
      ],
      "e": "الإعلام والحث على الحماية."
     },
-    {
+    { "a": 0,
      "q": "Unit 4 texts are about marine ecosystems, including coral reefs and ......",
      "o": [
       "various ocean creatures",
@@ -299,7 +299,7 @@ registerLesson({
   {
    "name": "Idioms",
    "questions": [
-    {
+    { "a": 0,
      "q": "«a stitch in time saves nine» means ...",
      "o": [
       "fixing a small problem early prevents bigger problems",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "الوقاية المبكرة."
     },
-    {
+    { "a": 0,
      "q": "«We must clean the reef now — a stitch in time saves nine.» This means ...",
      "o": [
       "early action prevents worse damage",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "العمل المبكر."
     },
-    {
+    { "a": 0,
      "q": "«a thing of the past» means ...",
      "o": [
       "something that no longer exists or is used",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "شيء من الماضي."
     },
-    {
+    { "a": 0,
      "q": "«If we don't protect reefs, they will become a thing of the past.» This means they will ...",
      "o": [
       "disappear completely",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "تختفي."
     },
-    {
+    { "a": 0,
      "q": "Which idiom warns about delay?",
      "o": [
       "a stitch in time saves nine",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "التحذير من التأجيل."
     },
-    {
+    { "a": 0,
      "q": "Which idiom describes something lost forever?",
      "o": [
       "a thing of the past",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "شيء من الماضي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «a thing of the past» correctly?",
      "o": [
       "Handwritten letters are becoming a thing of the past.",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "الاستخدام الصحيح."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «a stitch in time saves nine» correctly?",
      "o": [
       "Fix the leak now — a stitch in time saves nine.",
@@ -379,7 +379,7 @@ registerLesson({
      ],
      "e": "الاستخدام الصحيح."
     },
-    {
+    { "a": 0,
      "q": "An idiom's meaning ...",
      "o": [
       "cannot be guessed from the individual words",
@@ -389,7 +389,7 @@ registerLesson({
      ],
      "e": "غير حرفي."
     },
-    {
+    { "a": 0,
      "q": "Which pair are idioms?",
      "o": [
       "a stitch in time saves nine / a thing of the past",
@@ -404,7 +404,7 @@ registerLesson({
   {
    "name": "Vocabulary: meaning",
    "questions": [
-    {
+    { "a": 0,
      "q": "«vivid» means ...",
      "o": [
       "bright and strong in colour",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "زاهي."
     },
-    {
+    { "a": 0,
      "q": "«fragile» means ...",
      "o": [
       "easily damaged",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "هش."
     },
-    {
+    { "a": 0,
      "q": "«erosion» means ...",
      "o": [
       "the gradual wearing away of land by water or wind",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "تعرية."
     },
-    {
+    { "a": 0,
      "q": "«thrive» means ...",
      "o": [
       "to grow strong and healthy",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "ينمو بقوة."
     },
-    {
+    { "a": 0,
      "q": "«bleached» means ...",
      "o": [
       "made pale or white",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "مبيضّ."
     },
-    {
+    { "a": 0,
      "q": "«priceless» means ...",
      "o": [
       "too valuable to have a price",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "لا يُقدّر بثمن."
     },
-    {
+    { "a": 0,
      "q": "«diverse» means ...",
      "o": [
       "of many different kinds",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "متنوع."
     },
-    {
+    { "a": 0,
      "q": "«marine species» means ...",
      "o": [
       "kinds of animals and plants in the sea",
@@ -484,7 +484,7 @@ registerLesson({
      ],
      "e": "كائنات بحرية."
     },
-    {
+    { "a": 0,
      "q": "«eco-friendly tourism» means tourism that ...",
      "o": [
       "does not harm the environment",
@@ -494,7 +494,7 @@ registerLesson({
      ],
      "e": "صديق للبيئة."
     },
-    {
+    { "a": 0,
      "q": "«underestimate» means ...",
      "o": [
       "to think something is less important than it is",
@@ -509,7 +509,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "Some marine ecosystems are extremely ...... and can be damaged easily.",
      "o": [
       "fragile",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "fragile."
     },
-    {
+    { "a": 0,
      "q": "Sea turtles can only ...... in clean waters with plenty of food sources.",
      "o": [
       "thrive",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "thrive."
     },
-    {
+    { "a": 0,
      "q": "Rising sea levels and strong waves can cause severe coastal ...... over time.",
      "o": [
       "erosion",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "erosion."
     },
-    {
+    { "a": 0,
      "q": "Coral reefs are home to many fish whose ...... colours attract divers.",
      "o": [
       "vivid",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "vivid."
     },
-    {
+    { "a": 0,
      "q": "The sun ...... the old wooden fence a pale grey.",
      "o": [
       "bleached",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "bleached."
     },
-    {
+    { "a": 0,
      "q": "Corals ...... when the water becomes too warm.",
      "o": [
       "bleach",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "bleach."
     },
-    {
+    { "a": 0,
      "q": "Marine biologists try to ...... the reef from further damage.",
      "o": [
       "protect",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "protect."
     },
-    {
+    { "a": 0,
      "q": "The reef is home to a ...... range of species.",
      "o": [
       "diverse",
@@ -589,7 +589,7 @@ registerLesson({
      ],
      "e": "diverse."
     },
-    {
+    { "a": 0,
      "q": "Destructive fishing practices ...... a serious threat to reefs.",
      "o": [
       "pose",
@@ -599,7 +599,7 @@ registerLesson({
      ],
      "e": "pose a threat."
     },
-    {
+    { "a": 0,
      "q": "Widespread ...... can help people understand the problem.",
      "o": [
       "awareness",
@@ -614,7 +614,7 @@ registerLesson({
   {
    "name": "Word forms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «pollute» is ...",
      "o": [
       "pollution",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "pollution."
     },
-    {
+    { "a": 0,
      "q": "The noun from «protect» is ...",
      "o": [
       "protection",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "protection."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «diversity» is ...",
      "o": [
       "diverse",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "diverse."
     },
-    {
+    { "a": 0,
      "q": "The noun from «fragile» is ...",
      "o": [
       "fragility",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "fragility."
     },
-    {
+    { "a": 0,
      "q": "The noun from «aware» is ...",
      "o": [
       "awareness",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "awareness."
     },
-    {
+    { "a": 0,
      "q": "The noun from «thrive» is ...",
      "o": [
       "thriving (as a noun)",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "thriving."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «biology» is ...",
      "o": [
       "biological",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "biological."
     },
-    {
+    { "a": 0,
      "q": "A person who studies marine life is a ...",
      "o": [
       "marine biologist",
@@ -694,7 +694,7 @@ registerLesson({
      ],
      "e": "marine biologist."
     },
-    {
+    { "a": 0,
      "q": "The noun from «erode» is ...",
      "o": [
       "erosion",
@@ -704,7 +704,7 @@ registerLesson({
      ],
      "e": "erosion."
     },
-    {
+    { "a": 0,
      "q": "The adverb from «incredible» is ...",
      "o": [
       "incredibly",
@@ -719,7 +719,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The reef ...... home to thousands of marine species.»",
      "o": [
       "is",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "is."
     },
-    {
+    { "a": 0,
      "q": "«Coral reefs ...... slowly over thousands of years.»",
      "o": [
       "grow",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "grow."
     },
-    {
+    { "a": 0,
      "q": "«When conditions are poor, corals ...... their vivid colours.»",
      "o": [
       "lose",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "lose."
     },
-    {
+    { "a": 0,
      "q": "«Marine biologists ...... tirelessly to protect coral reefs.»",
      "o": [
       "work",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "work."
     },
-    {
+    { "a": 0,
      "q": "«We must ...... now, before the reefs disappear.»",
      "o": [
       "act",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "must + base."
     },
-    {
+    { "a": 0,
      "q": "«They not only support marine life, ...... also protect coastal areas.»",
      "o": [
       "but",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "not only … but also."
     },
-    {
+    { "a": 0,
      "q": "«Pollution, climate change and destructive fishing ...... serious threats.»",
      "o": [
       "pose",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "pose."
     },
-    {
+    { "a": 0,
      "q": "«Acting early can ...... long-term damage.»",
      "o": [
       "prevent",
@@ -799,7 +799,7 @@ registerLesson({
      ],
      "e": "can + base."
     },
-    {
+    { "a": 0,
      "q": "«...... renewed effort, we can help reefs recover.»",
      "o": [
       "With",
@@ -809,7 +809,7 @@ registerLesson({
      ],
      "e": "With renewed effort."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is passive — in «A Colorful Underwater City (Coral Reefs)»?",
      "o": [
       "The reef is protected by biologists.",
@@ -879,7 +879,7 @@ registerLesson({
   {
    "name": "Speaking and discussion",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which phrase expresses an opinion?",
      "o": [
       "I believe that eco-friendly tourism is good for the environment.",
@@ -889,7 +889,7 @@ registerLesson({
      ],
      "e": "رأي."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces a contrast?",
      "o": [
       "On the other hand, tourism can damage the reef.",
@@ -899,7 +899,7 @@ registerLesson({
      ],
      "e": "مقارنة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase suggests a solution?",
      "o": [
       "A possible solution could be to limit the number of boats.",
@@ -909,7 +909,7 @@ registerLesson({
      ],
      "e": "اقتراح حل."
     },
-    {
+    { "a": 0,
      "q": "Which question asks for another person's opinion?",
      "o": [
       "What do you think about eco-friendly tourism?",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "طلب رأي."
     },
-    {
+    { "a": 0,
      "q": "What is an advantage of tourism in the Red Sea?",
      "o": [
       "it creates jobs and income",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "ميزة."
     },
-    {
+    { "a": 0,
      "q": "What is a disadvantage of tourism in the Red Sea?",
      "o": [
       "damage to coral from boats and divers",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "عيب."
     },
-    {
+    { "a": 0,
      "q": "Which solution protects the environment while supporting tourism?",
      "o": [
       "regulated diving areas and eco-friendly hotels",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "حل متوازن."
     },
-    {
+    { "a": 0,
      "q": "Which is eco-friendly behaviour for a diver?",
      "o": [
       "not touching the coral",
@@ -959,7 +959,7 @@ registerLesson({
      ],
      "e": "سلوك صديق للبيئة."
     },
-    {
+    { "a": 0,
      "q": "Why is the Red Sea important for Egypt?",
      "o": [
       "it supports tourism, fishing and biodiversity",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "أهمية اقتصادية وبيئية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a polite disagreement?",
      "o": [
       "I see your point, but I think tourism must be controlled.",
@@ -984,7 +984,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the title of Unit 4?",
      "o": [
       "Marine Life",
@@ -994,7 +994,7 @@ registerLesson({
      ],
      "e": "عنوان الوحدة."
     },
-    {
+    { "a": 0,
      "q": "What is the title of Lesson 1 — in «A Colorful Underwater City (Coral Reefs)»?",
      "o": [
       "A Colorful Underwater City",
@@ -1004,7 +1004,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which word means «هش»?",
      "o": [
       "fragile",
@@ -1014,7 +1014,7 @@ registerLesson({
      ],
      "e": "fragile."
     },
-    {
+    { "a": 0,
      "q": "Which word means «تعرية»?",
      "o": [
       "erosion",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "erosion."
     },
-    {
+    { "a": 0,
      "q": "Which word means «زاهي اللون»?",
      "o": [
       "vivid",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "vivid."
     },
-    {
+    { "a": 0,
      "q": "Which idiom means «الوقاية المبكرة توفر الجهد»?",
      "o": [
       "a stitch in time saves nine",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "a stitch in time saves nine."
     },
-    {
+    { "a": 0,
      "q": "Which idiom means «شيء انتهى/من الماضي»?",
      "o": [
       "a thing of the past",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "a thing of the past."
     },
-    {
+    { "a": 0,
      "q": "What causes corals to bleach?",
      "o": [
       "poor conditions such as pollution and warming",
@@ -1064,7 +1064,7 @@ registerLesson({
      ],
      "e": "ظروف سيئة."
     },
-    {
+    { "a": 0,
      "q": "How do reefs help coastal areas?",
      "o": [
       "they reduce storms and erosion",
@@ -1074,7 +1074,7 @@ registerLesson({
      ],
      "e": "حماية السواحل."
     },
-    {
+    { "a": 0,
      "q": "Lesson 1 belongs to the unit ... — in «A Colorful Underwater City (Coral Reefs)»?",
      "o": [
       "Marine Life",

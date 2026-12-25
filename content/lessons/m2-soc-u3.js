@@ -4,7 +4,7 @@
   let seed = 1;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const C = (q, o, e) => ({ q, o, e: e || "" });
+  const C = (q, o, e) => ({ q, o, a: 0, e: e || "" });
   const T = (q, t, e) => ({ q, t, e: e || "" });
   const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 2147483646, 7) + 1;
   const LV = {

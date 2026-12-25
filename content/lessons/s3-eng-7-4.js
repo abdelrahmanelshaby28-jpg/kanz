@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Reading: choose the correct answer (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The writer travelled to ... for the first time.",
      "o": [
       "Japan",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "اليابان."
     },
-    {
+    { "a": 0,
      "q": "The writer had already ... before boarding the plane.",
      "o": [
       "packed essential things",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "حزم ما يحتاجه."
     },
-    {
+    { "a": 0,
      "q": "The airport staff had been helping travellers by ...",
      "o": [
       "helping them with their luggage and the terminal",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "مساعدتهم في الأمتعة والتنقّل."
     },
-    {
+    { "a": 0,
      "q": "The writer had been practising Japanese phrases for ...",
      "o": [
       "months",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "شهورًا."
     },
-    {
+    { "a": 0,
      "q": "What surprised the writer about the streets of Tokyo?",
      "o": [
       "their cleanliness and organization",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "النظافة والتنظيم."
     },
-    {
+    { "a": 0,
      "q": "The writer had never ... before the trip.",
      "o": [
       "tasted real Japanese ramen",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "لم يتذوّق رامن حقيقيًّا."
     },
-    {
+    { "a": 0,
      "q": "When did the writer travel to Japan?",
      "o": [
       "last winter",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "الشتاء الماضي."
     },
-    {
+    { "a": 0,
      "q": "How did the writer describe the airport experience?",
      "o": [
       "exciting but a little overwhelming",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "مثير ومربك قليلًا."
     },
-    {
+    { "a": 0,
      "q": "What made the station signs easier to understand?",
      "o": [
       "they were in Japanese and English",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "باليابانية والإنجليزية."
     },
-    {
+    { "a": 0,
      "q": "Where did the writer eat that evening?",
      "o": [
       "a small ramen shop",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Answer the questions (b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why was the airport experience exciting but overwhelming?",
      "o": [
       "it was very busy and full of travellers from everywhere",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "ازدحام ومسافرون من كل العالم."
     },
-    {
+    { "a": 0,
      "q": "How did practising Japanese phrases help the writer?",
      "o": [
       "he could use them and understand people better",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "استخدمها وفهم الناس."
     },
-    {
+    { "a": 0,
      "q": "What cultural observation did the writer make about people in Tokyo?",
      "o": [
       "they move quickly but politely, without pushing or shouting",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "سرعة مع أدب."
     },
-    {
+    { "a": 0,
      "q": "How did the trip change the writer's view of the world?",
      "o": [
       "it opened his mind to a different culture",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "فتح عقله على ثقافة مختلفة."
     },
-    {
+    { "a": 0,
      "q": "What had the writer read about before the trip?",
      "o": [
       "the politeness and order in Tokyo",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "الأدب والنظام في طوكيو."
     },
-    {
+    { "a": 0,
      "q": "Why did the writer buy a train ticket?",
      "o": [
       "to go from the airport to the city centre",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "إلى وسط المدينة."
     },
-    {
+    { "a": 0,
      "q": "What does the writer say about the ramen?",
      "o": [
       "it was better than he had imagined",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "أفضل مما تخيّل."
     },
-    {
+    { "a": 0,
      "q": "What did the writer do while eating?",
      "o": [
       "he thought about his day",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "فكّر في يومه."
     },
-    {
+    { "a": 0,
      "q": "Which words best describe the writer's feelings about the trip?",
      "o": [
       "excited and impressed",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "متحمّس ومُعجَب."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of the passage — in «A New Experience»?",
      "o": [
       "a first trip abroad can change how you see the world",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Past perfect in the passage",
    "questions": [
-    {
+    { "a": 0,
      "q": "«By the time I boarded the plane, I had already packed everything.» The past perfect shows ...",
      "o": [
       "the packing happened before boarding",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "الحزم قبل الصعود."
     },
-    {
+    { "a": 0,
      "q": "«I had never seen such a busy airport before.» The form is ...",
      "o": [
       "had + past participle",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "had seen."
     },
-    {
+    { "a": 0,
      "q": "«The staff had been helping travelers from all over the world.» This is ...",
      "o": [
       "الماضي التام المستمر",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "From the book, page 21."
     },
-    {
+    { "a": 0,
      "q": "«I had been practising Japanese phrases for months.» The tense emphasises ...",
      "o": [
       "the duration of the practice",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "مدة التدريب."
     },
-    {
+    { "a": 0,
      "q": "«I had read about this before.» Which action came first?",
      "o": [
       "reading about it",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "القراءة أولًا."
     },
-    {
+    { "a": 0,
      "q": "«I had never tasted real Japanese ramen before.» This sentence means ...",
      "o": [
       "it was his first time tasting it",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "أول مرة."
     },
-    {
+    { "a": 0,
      "q": "«It had been a new experience that changed the way I saw the world.» The tense shows ...",
      "o": [
       "a completed experience before the telling",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "تجربة مكتملة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past perfect correctly — in «A New Experience»?",
      "o": [
       "I had always dreamed of visiting Japan before I finally went.",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "had dreamed."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 21: «By the time I boarded the plane, I had already packed ...... I needed—my clothes, travel guide, and camera.»",
      "o": [
       "everything",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "From the book, page 21."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer use the past perfect so often?",
      "o": [
       "to compare earlier expectations with later experience",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «abroad» mean?",
      "o": [
       "in or to a foreign country",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "في الخارج."
     },
-    {
+    { "a": 0,
      "q": "What does «overwhelming» mean in the passage?",
      "o": [
       "so much that it is hard to deal with",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "مربك."
     },
-    {
+    { "a": 0,
      "q": "What does «navigate the terminal» mean?",
      "o": [
       "find your way around the airport building",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "التنقّل في الصالة."
     },
-    {
+    { "a": 0,
      "q": "What does «essential» mean?",
      "o": [
       "completely necessary",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "ضروري."
     },
-    {
+    { "a": 0,
      "q": "What does «in person» mean?",
      "o": [
       "by being there yourself",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "شخصيًّا."
     },
-    {
+    { "a": 0,
      "q": "What does «the rush» mean?",
      "o": [
       "a time of fast, busy movement",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "الزحام."
     },
-    {
+    { "a": 0,
      "q": "What does «organized» mean?",
      "o": [
       "arranged in a neat, planned way",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "منظّم."
     },
-    {
+    { "a": 0,
      "q": "What does «in advance» mean?",
      "o": [
       "before the time needed",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "مسبقًا."
     },
-    {
+    { "a": 0,
      "q": "What does «facilitate» mean?",
      "o": [
       "make something easier",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "يسهّل."
     },
-    {
+    { "a": 0,
      "q": "What does the writer pack along with clothes and a camera?",
      "o": [
       "travel guide",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Culture and observation",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which cultural observation does the writer make?",
      "o": [
       "people move quickly but politely",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "سرعة مع أدب."
     },
-    {
+    { "a": 0,
      "q": "What does «even in the rush, no one pushed or shouted» suggest?",
      "o": [
       "order and respect are part of daily life",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "نظام واحترام."
     },
-    {
+    { "a": 0,
      "q": "Why were the station signs helpful?",
      "o": [
       "they were bilingual",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "ثنائية اللغة."
     },
-    {
+    { "a": 0,
      "q": "What did the writer do before the trip to prepare culturally?",
      "o": [
       "he practised basic Japanese phrases",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "تدرّب على عبارات."
     },
-    {
+    { "a": 0,
      "q": "Which detail shows the writer's attention to local life?",
      "o": [
       "noticing how clean and organized the streets were",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "ملاحظة النظافة والتنظيم."
     },
-    {
+    { "a": 0,
      "q": "What does the writer mean by «experiencing it in person was completely different»?",
      "o": [
       "reading about a culture is not the same as living it",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "التجربة تختلف عن القراءة."
     },
-    {
+    { "a": 0,
      "q": "Which aspect of Tokyo surprised the writer most?",
      "o": [
       "the cleanliness and order",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "النظافة والنظام."
     },
-    {
+    { "a": 0,
      "q": "What can a traveller learn from such a trip?",
      "o": [
       "a new way of seeing daily habits and values",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "رؤية جديدة للعادات والقيم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a cultural observation, not an opinion?",
      "o": [
       "The signs were in Japanese and English.",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "ملاحظة واقعية."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer mention the ramen shop?",
      "o": [
       "to show a real local experience he had imagined",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Travel writing: description",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence describes a place vividly?",
      "o": [
       "The streets were clean and organized, and people moved quickly but politely.",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "وصف حيّ."
     },
-    {
+    { "a": 0,
      "q": "Which adjective best describes a busy airport?",
      "o": [
       "bustling",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "bustling."
     },
-    {
+    { "a": 0,
      "q": "Which phrase shows a personal reaction?",
      "o": [
       "It felt exciting but also a little overwhelming.",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "تفاعل شخصي."
     },
-    {
+    { "a": 0,
      "q": "Which linking word adds contrast?",
      "o": [
       "but",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "but."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past continuous well?",
      "o": [
       "As I was walking through the streets, I noticed how clean they were.",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "was walking + noticed."
     },
-    {
+    { "a": 0,
      "q": "Which detail appeals to the senses?",
      "o": [
       "the taste of real Japanese ramen",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "حاسّة التذوّق."
     },
-    {
+    { "a": 0,
      "q": "What is the best opening for a travel narrative?",
      "o": [
       "Last winter, I travelled abroad for the first time.",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "افتتاحية زمنية."
     },
-    {
+    { "a": 0,
      "q": "What is the best ending for a travel narrative?",
      "o": [
       "It changed the way I saw the world.",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "خاتمة تعكس أثرًا."
     },
-    {
+    { "a": 0,
      "q": "Which sentence avoids a cliché?",
      "o": [
       "No one pushed or shouted, even in the rush.",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "تفصيل محدّد."
     },
-    {
+    { "a": 0,
      "q": "Which tense combination suits a travel narrative?",
      "o": [
       "past simple for events, past perfect for earlier background",
@@ -700,7 +700,7 @@ registerLesson({
   {
    "name": "Speaking: my dream destination",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the speaking task about?",
      "o": [
       "my dream travel destination",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "وجهة السفر المفضّلة."
     },
-    {
+    { "a": 0,
      "q": "Which point should the presentation include?",
      "o": [
       "why you want to go there",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "سبب الرغبة في الذهاب."
     },
-    {
+    { "a": 0,
      "q": "How would you answer «What city would you like to visit one day?»",
      "o": [
       "I'd like to visit Paris to see the Eiffel Tower.",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "إجابة نموذجية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence states a challenge you might face?",
      "o": [
       "I might find the language difficult at first.",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "تحدٍّ محتمل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses what you hope to learn?",
      "o": [
       "I hope to learn how people live there day to day.",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "ما تأمل تعلّمه."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces a reason politely?",
      "o": [
       "The main reason I would like to go is...",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "تقديم سبب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the writer’s wish before the trip?",
      "o": [
       "“I had always dreamed of visiting Japan.”",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "From the book, page 21."
     },
-    {
+    { "a": 0,
      "q": "Which detail makes a presentation more interesting?",
      "o": [
       "a specific place you want to see",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "تفصيل محدّد."
     },
-    {
+    { "a": 0,
      "q": "How should you end a short presentation?",
      "o": [
       "with a sentence summarising your hope for the trip",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "خاتمة موجزة."
     },
-    {
+    { "a": 0,
      "q": "Which is the best opening for the presentation?",
      "o": [
       "If I could travel anywhere, I would choose Japan.",
@@ -805,7 +805,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «organize» is ...",
      "o": [
       "organization",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "organization."
     },
-    {
+    { "a": 0,
      "q": "The noun from «prepare» is ...",
      "o": [
       "preparation",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "preparation."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 21: «The staff had been helping ...... from all over the world find their luggage and navigate the terminal.»",
      "o": [
       "travelers",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "From the book, page 21."
     },
-    {
+    { "a": 0,
      "q": "The noun from «excite» is ...",
      "o": [
       "excitement",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "excitement."
     },
-    {
+    { "a": 0,
      "q": "He travelled ... Japan last winter.",
      "o": [
       "to",
@@ -855,7 +855,7 @@ registerLesson({
      ],
      "e": "travel to."
     },
-    {
+    { "a": 0,
      "q": "She arrived ... Tokyo in the morning.",
      "o": [
       "in",
@@ -865,7 +865,7 @@ registerLesson({
      ],
      "e": "arrive in a city."
     },
-    {
+    { "a": 0,
      "q": "They had been waiting ... the train for an hour.",
      "o": [
       "for",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "wait for."
     },
-    {
+    { "a": 0,
      "q": "I bought a ticket ... the city centre.",
      "o": [
       "to",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "a ticket to."
     },
-    {
+    { "a": 0,
      "q": "He was amazed ... the cleanliness of the streets.",
      "o": [
       "by",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "amazed by."
     },
-    {
+    { "a": 0,
      "q": "She is interested ... learning languages.",
      "o": [
       "in",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which country did the writer visit?",
      "o": [
       "Japan",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "اليابان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how long had the writer practised Japanese?",
      "o": [
       "for months",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "لأشهر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which tense shows the practice's duration?",
      "o": [
       "past perfect continuous",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "الماضي التام المستمر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what surprised the writer about the streets?",
      "o": [
       "their cleanliness and organization",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "النظافة والتنظيم."
     },
-    {
+    { "a": 0,
      "q": "What does «overwhelming» mean in «It felt exciting but also a little overwhelming»?",
      "o": [
       "أكثر من القدرة على الاستيعاب",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "From the book, page 21."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did the writer buy before leaving the airport?",
      "o": [
       "a train ticket",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "تذكرة قطار."
     },
-    {
+    { "a": 0,
      "q": "Revision of «A New Experience» — which sentence uses the past perfect?",
      "o": [
       "I had always dreamed of visiting Japan.",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "had dreamed."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did the writer think while eating?",
      "o": [
       "about his day and what he had learned",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "عن يومه وما تعلّمه."
     },
-    {
+    { "a": 0,
      "q": "What does «experiencing it in person» mean?",
      "o": [
       "تجربته بنفسك",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "From the book, page 21."
     },
-    {
+    { "a": 0,
      "q": "Revision of «A New Experience» — Lesson 4 belongs to the unit ...",
      "o": [
       "At the Airport",

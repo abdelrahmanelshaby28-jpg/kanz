@@ -85,7 +85,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Most black holes come from ...",
      "o": [
       "the collapse of very massive stars",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "من انهيار نجوم ضخمة."
     },
-    {
+    { "a": 0,
      "q": "If something falls into a black hole, it ...",
      "o": [
       "cannot escape",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "لا يفلت."
     },
-    {
+    { "a": 0,
      "q": "A black hole pulls things because of its ...",
      "o": [
       "gravity",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "جاذبيته."
     },
-    {
+    { "a": 0,
      "q": "Black holes are described in the text as ...",
      "o": [
       "mysterious objects",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "أجسام غامضة."
     },
-    {
+    { "a": 0,
      "q": "The text says black holes are among the most ... objects in the universe.",
      "o": [
       "fascinating",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "fascinating."
     },
-    {
+    { "a": 0,
      "q": "Stars that become black holes are at least ... times heavier than our sun.",
      "o": [
       "20",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "٢٠ مرة."
     },
-    {
+    { "a": 0,
      "q": "The centre of a black hole is called a ...",
      "o": [
       "singularity",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "singularity."
     },
-    {
+    { "a": 0,
      "q": "Our galaxy is called the ...",
      "o": [
       "Milky Way",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "Milky Way."
     },
-    {
+    { "a": 0,
      "q": "The first photograph of a black hole's shadow was taken in ...",
      "o": [
       "2019",
@@ -175,7 +175,7 @@ registerLesson({
      ],
      "e": "٢٠١٩."
     },
-    {
+    { "a": 0,
      "q": "Black holes help control how ... form and evolve.",
      "o": [
       "galaxies",
@@ -190,7 +190,7 @@ registerLesson({
   {
    "name": "Vocabulary: guess the meaning",
    "questions": [
-    {
+    { "a": 0,
      "q": "«compressed» means ...",
      "o": [
       "pressed into a smaller space",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "مضغوط."
     },
-    {
+    { "a": 0,
      "q": "«astronomers» are ...",
      "o": [
       "scientists who study space",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "علماء فلك."
     },
-    {
+    { "a": 0,
      "q": "To «bend» something means to ...",
      "o": [
       "curve it",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "يثنيه."
     },
-    {
+    { "a": 0,
      "q": "A «shadow» is ...",
      "o": [
       "a dark shape made when light is blocked",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "ظلّ."
     },
-    {
+    { "a": 0,
      "q": "«theories» are ...",
      "o": [
       "explanations based on evidence",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "نظريات."
     },
-    {
+    { "a": 0,
      "q": "«reputation» means ...",
      "o": [
       "the opinion people have of something",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "سمعة."
     },
-    {
+    { "a": 0,
      "q": "«cosmic» relates to ...",
      "o": [
       "the universe",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "كوني."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a huge system of stars, gas and dust»?",
      "o": [
       "galaxy",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "galaxy."
     },
-    {
+    { "a": 0,
      "q": "Which word means «the force that pulls objects toward each other»?",
      "o": [
       "gravity",
@@ -280,7 +280,7 @@ registerLesson({
      ],
      "e": "gravity."
     },
-    {
+    { "a": 0,
      "q": "Which word means «extremely small point of infinite density»?",
      "o": [
       "singularity",
@@ -295,7 +295,7 @@ registerLesson({
   {
    "name": "Match word and definition (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which definition matches «universe»?",
      "o": [
       "everything that exists - space, time, matter and energy",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "الكون."
     },
-    {
+    { "a": 0,
      "q": "Which definition matches «singularity»?",
      "o": [
       "the point in a black hole where matter is crushed to infinite density",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "التفرّد."
     },
-    {
+    { "a": 0,
      "q": "Which definition matches «gravity»?",
      "o": [
       "the force that pulls objects toward each other, like Earth pulling us down",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "الجاذبية."
     },
-    {
+    { "a": 0,
      "q": "Which definition matches «galaxy»?",
      "o": [
       "a huge system of stars, gas and dust held together by gravity",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "المجرّة."
     },
-    {
+    { "a": 0,
      "q": "Which definition matches «Milky Way»?",
      "o": [
       "the galaxy that contains our Solar System",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "درب التبّانة."
     },
-    {
+    { "a": 0,
      "q": "Which definition matches «cosmic»?",
      "o": [
       "another word for the universe, often used in poetry or science",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "كوني."
     },
-    {
+    { "a": 0,
      "q": "Which word means «the point of no return» in a black hole?",
      "o": [
       "event horizon",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "أفق الحدث."
     },
-    {
+    { "a": 0,
      "q": "Which word is closest in meaning to «cosmos»?",
      "o": [
       "universe",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "الكون."
     },
-    {
+    { "a": 0,
      "q": "Which word describes a star that has used up its fuel and fallen inward?",
      "o": [
       "collapsed",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "collapsed."
     },
-    {
+    { "a": 0,
      "q": "Which word means «an incredibly dense object»?",
      "o": [
       "compressed",
@@ -400,7 +400,7 @@ registerLesson({
   {
    "name": "Complete the sentences (3b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Scientists say the ... contains billions of stars, planets and galaxies.",
      "o": [
       "universe",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "universe."
     },
-    {
+    { "a": 0,
      "q": "A black hole's ... is the point of no return.",
      "o": [
       "event horizon",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "event horizon."
     },
-    {
+    { "a": 0,
      "q": "At the centre of a black hole lies a ... where density becomes infinite.",
      "o": [
       "singularity",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "singularity."
     },
-    {
+    { "a": 0,
      "q": "Without ..., people and objects would float away into space.",
      "o": [
       "gravity",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "gravity."
     },
-    {
+    { "a": 0,
      "q": "Our Solar System is part of a large spiral ... of stars and planets.",
      "o": [
       "galaxy",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "galaxy."
     },
-    {
+    { "a": 0,
      "q": "The ... is the name of the galaxy that contains Earth.",
      "o": [
       "Milky Way",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "Milky Way."
     },
-    {
+    { "a": 0,
      "q": "Poets sometimes use the word ... instead of «universe».",
      "o": [
       "cosmos",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "cosmos."
     },
-    {
+    { "a": 0,
      "q": "Nothing can escape once it crosses the ...",
      "o": [
       "event horizon",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "event horizon."
     },
-    {
+    { "a": 0,
      "q": "The star's mass is ... into an extremely small point.",
      "o": [
       "compressed",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "compressed."
     },
-    {
+    { "a": 0,
      "q": "Black holes act like cosmic vacuum cleaners that suck up nearby ...",
      "o": [
       "matter and energy",
@@ -505,7 +505,7 @@ registerLesson({
   {
    "name": "Comprehension: how they form",
    "questions": [
-    {
+    { "a": 0,
      "q": "How are most black holes created?",
      "o": [
       "when massive stars reach the end of their lives and collapse",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "انهيار النجوم الضخمة."
     },
-    {
+    { "a": 0,
      "q": "A star that becomes a black hole is at least ... heavier than our sun.",
      "o": [
       "20 times",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "٢٠ ضعفًا."
     },
-    {
+    { "a": 0,
      "q": "The collapse happens in ...",
      "o": [
       "less than a second",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "أقل من ثانية."
     },
-    {
+    { "a": 0,
      "q": "The star collapses under its own ...",
      "o": [
       "gravity",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "جاذبيته."
     },
-    {
+    { "a": 0,
      "q": "What is created when the star collapses?",
      "o": [
       "an incredibly dense object with a singularity",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "جسم كثيف جدًّا."
     },
-    {
+    { "a": 0,
      "q": "When do giant stars collapse?",
      "o": [
       "when they run out of fuel",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "عند نفاد الوقود."
     },
-    {
+    { "a": 0,
      "q": "What is compressed into the singularity?",
      "o": [
       "all the star's mass",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "كل كتلة النجم."
     },
-    {
+    { "a": 0,
      "q": "What makes a black hole so powerful?",
      "o": [
       "its extremely strong gravitational pull",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "جاذبيته القوية."
     },
-    {
+    { "a": 0,
      "q": "Once something crosses the event horizon, it ...",
      "o": [
       "cannot escape",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "لا يفلت."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the singularity's density?",
      "o": [
       "infinite",
@@ -610,7 +610,7 @@ registerLesson({
   {
    "name": "Comprehension: types of black holes",
    "questions": [
-    {
+    { "a": 0,
      "q": "What are the two main types of black holes mentioned?",
      "o": [
       "stellar and supermassive",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "نجمية وفائقة الضخامة."
     },
-    {
+    { "a": 0,
      "q": "Stellar black holes are formed from ...",
      "o": [
       "collapsed stars",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "انهيار النجوم."
     },
-    {
+    { "a": 0,
      "q": "Which type is the most common?",
      "o": [
       "stellar black holes",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "النجمية."
     },
-    {
+    { "a": 0,
      "q": "Supermassive black holes can be ... heavier than our sun.",
      "o": [
       "millions or billions of times",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "ملايين أو بلايين المرّات."
     },
-    {
+    { "a": 0,
      "q": "Where do supermassive black holes sit?",
      "o": [
       "at the centre of most galaxies",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "في مراكز المجرّات."
     },
-    {
+    { "a": 0,
      "q": "Which galaxy has a supermassive black hole at its centre?",
      "o": [
       "our own Milky Way",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "مجرّتنا."
     },
-    {
+    { "a": 0,
      "q": "Which statement about supermassive black holes is true?",
      "o": [
       "They are typically found at the centre of galaxies.",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "في المراكز."
     },
-    {
+    { "a": 0,
      "q": "Black holes can bend ...",
      "o": [
       "space and time around them",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "الفضاء والزمن."
     },
-    {
+    { "a": 0,
      "q": "Who predicted that black holes bend space and time?",
      "o": [
       "Einstein",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "أينشتاين."
     },
-    {
+    { "a": 0,
      "q": "When was the first photograph of a black hole's shadow captured?",
      "o": [
       "in 2019",
@@ -715,7 +715,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (3c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of the following is true about supermassive black holes?",
      "o": [
       "They are typically found at the centre of galaxies.",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "في المراكز."
     },
-    {
+    { "a": 0,
      "q": "What is the «singularity» of a black hole?",
      "o": [
       "The point where a star's mass is compressed into an extremely small point.",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "نقطة التكدّس."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 44: «When these giant stars run out of fuel, they ...... under their own gravity in less than a second.»",
      "o": [
       "collapse",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "From the book, page 44."
     },
-    {
+    { "a": 0,
      "q": "The photograph of 2019 helped to ...",
      "o": [
       "prove many theories about black holes",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "إثبات النظريات."
     },
-    {
+    { "a": 0,
      "q": "Despite their fearsome reputation, black holes ...",
      "o": [
       "play an important role in shaping the universe",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "دور مهم."
     },
-    {
+    { "a": 0,
      "q": "Black holes act like cosmic ...",
      "o": [
       "vacuum cleaners",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "مكانس كهربائية كونية."
     },
-    {
+    { "a": 0,
      "q": "What do black holes help control?",
      "o": [
       "how galaxies form and evolve",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "تكوّن المجرّات."
     },
-    {
+    { "a": 0,
      "q": "The text says modern technology has allowed us to ...",
      "o": [
       "observe the effect directly",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "المراقبة المباشرة."
     },
-    {
+    { "a": 0,
      "q": "Einstein predicted the bending of space and time over ... ago.",
      "o": [
       "100 years",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "أكثر من ١٠٠ عام."
     },
-    {
+    { "a": 0,
      "q": "Which of these is NOT mentioned as a type of black hole?",
      "o": [
       "planetary black hole",
@@ -820,7 +820,7 @@ registerLesson({
   {
    "name": "Answer the questions (3d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "How are most black holes created, according to the text?",
      "o": [
       "massive stars collapse at the end of their lives",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "انهيار النجوم."
     },
-    {
+    { "a": 0,
      "q": "Which two kinds of black holes does the passage describe?",
      "o": [
       "stellar and supermassive",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "نجمية وفائقة الضخامة."
     },
-    {
+    { "a": 0,
      "q": "What did scientists achieve in 2019?",
      "o": [
       "They captured the first photograph of a black hole's shadow.",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "أول صورة للظلّ."
     },
-    {
+    { "a": 0,
      "q": "What positive role do black holes play?",
      "o": [
       "They help control how galaxies form and evolve.",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "تشكيل المجرّات."
     },
-    {
+    { "a": 0,
      "q": "What did the 2019 photograph help to prove?",
      "o": [
       "many theories about black holes",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "نظريات كثيرة."
     },
-    {
+    { "a": 0,
      "q": "What happens when a giant star runs out of fuel?",
      "o": [
       "It collapses under its own gravity.",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "ينهار."
     },
-    {
+    { "a": 0,
      "q": "What is the difference between stellar and supermassive black holes?",
      "o": [
       "their mass and how they formed",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "الكتلة والتكوين."
     },
-    {
+    { "a": 0,
      "q": "Why is the event horizon important?",
      "o": [
       "It is the point of no return.",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "نقطة اللاعودة."
     },
-    {
+    { "a": 0,
      "q": "How do black holes affect nearby matter?",
      "o": [
       "They suck it up like cosmic vacuum cleaners.",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "تمتصّها."
     },
-    {
+    { "a": 0,
      "q": "Which statement best summarises the passage?",
      "o": [
       "Black holes are powerful, mysterious objects that shape the universe.",
@@ -925,7 +925,7 @@ registerLesson({
   {
    "name": "Word forms and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «compress» is ...",
      "o": [
       "compression",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "compression."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 44: «This creates an incredibly dense object where all the star’s mass is compressed into an extremely small point called a .......»",
      "o": [
       "singularity",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "From the book, page 44."
     },
-    {
+    { "a": 0,
      "q": "The noun from «observe» is ...",
      "o": [
       "observation",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "observation."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 44: «Stellar black holes, formed from ...... stars, are the most common.»",
      "o": [
       "collapsed",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "From the book, page 44."
     },
-    {
+    { "a": 0,
      "q": "Something that cannot be escaped is ...",
      "o": [
       "inescapable",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "inescapable."
     },
-    {
+    { "a": 0,
      "q": "«at least 20 times heavier» means ...",
      "o": [
       "20 times or more",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "٢٠ أو أكثر."
     },
-    {
+    { "a": 0,
      "q": "«in less than a second» means ...",
      "o": [
       "in under one second",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "أقل من ثانية."
     },
-    {
+    { "a": 0,
      "q": "«point of no return» means ...",
      "o": [
       "a point after which you cannot go back",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "نقطة اللاعودة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase means «despite their fearsome reputation»?",
      "o": [
       "although people think of them as frightening",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "رغم سمعتها المخيفة."
     },
-    {
+    { "a": 0,
      "q": "The plural of «galaxy» is ...",
      "o": [
       "galaxies",
@@ -1030,7 +1030,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: black holes form when massive stars ...",
      "o": [
       "collapse",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "تنهار."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the boundary nothing escapes is the ...",
      "o": [
       "event horizon",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "أفق الحدث."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the two types are ...",
      "o": [
       "stellar and supermassive",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "نجمية وفائقة الضخامة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: supermassive black holes sit at the centre of ...",
      "o": [
       "galaxies",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "المجرّات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the first photo of a black hole's shadow was taken in ...",
      "o": [
       "2019",
@@ -1080,7 +1080,7 @@ registerLesson({
      ],
      "e": "٢٠١٩."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who predicted the bending of space and time?",
      "o": [
       "Einstein",
@@ -1090,7 +1090,7 @@ registerLesson({
      ],
      "e": "أينشتاين."
     },
-    {
+    { "a": 0,
      "q": "In the revision: black holes help shape ...",
      "o": [
       "galaxies",
@@ -1100,7 +1100,7 @@ registerLesson({
      ],
      "e": "المجرّات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is compressed at the centre of a black hole?",
      "o": [
       "the star's mass",
@@ -1110,7 +1110,7 @@ registerLesson({
      ],
      "e": "كتلة النجم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word means «the force that pulls objects together»?",
      "o": [
       "gravity",
@@ -1120,7 +1120,7 @@ registerLesson({
      ],
      "e": "الجاذبية."
     },
-    {
+    { "a": 0,
      "q": "Revision of «The Mystery of Black Holes» — Lesson 4 is called ...",
      "o": [
       "The Mystery of Black Holes",

@@ -75,7 +75,7 @@ registerLesson({
   {
    "name": "Story structure: three parts",
    "questions": [
-    {
+    { "a": 0,
      "q": "How many main parts does the classic short story structure have?",
      "o": [
       "three",
@@ -85,7 +85,7 @@ registerLesson({
      ],
      "e": "ثلاثة: بداية، وسط، نهاية."
     },
-    {
+    { "a": 0,
      "q": "What is the first part of the story structure called?",
      "o": [
       "the beginning (introduction)",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "البداية/المقدمة."
     },
-    {
+    { "a": 0,
      "q": "What is the second part of the story structure called?",
      "o": [
       "the middle (development)",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "الوسط/التطوير."
     },
-    {
+    { "a": 0,
      "q": "What is the third part of the story structure called?",
      "o": [
       "the ending (resolution)",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "النهاية/الحل."
     },
-    {
+    { "a": 0,
      "q": "In which part do we introduce the main characters?",
      "o": [
       "the beginning",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "في البداية."
     },
-    {
+    { "a": 0,
      "q": "In which part do we show how the character tries to solve the problem?",
      "o": [
       "the middle",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "في الوسط."
     },
-    {
+    { "a": 0,
      "q": "In which part do we solve the problem clearly?",
      "o": [
       "the ending",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "في النهاية."
     },
-    {
+    { "a": 0,
      "q": "What do we call the time and place of a story?",
      "o": [
       "the setting",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "the setting."
     },
-    {
+    { "a": 0,
      "q": "What do we call the problem or struggle in a story?",
      "o": [
       "the conflict",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "the conflict: الصراع."
     },
-    {
+    { "a": 0,
      "q": "Which order is correct for a short story?",
      "o": [
       "beginning → middle → ending",
@@ -180,7 +180,7 @@ registerLesson({
   {
    "name": "The beginning (introduction)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of these belongs to the beginning of a story (1)?",
      "o": [
       "introducing the main characters",
@@ -190,7 +190,7 @@ registerLesson({
      ],
      "e": "تقديم الشخصيات."
     },
-    {
+    { "a": 0,
      "q": "Which of these belongs to the beginning of a story (2)?",
      "o": [
       "setting the time and place",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "تحديد الزمان والمكان."
     },
-    {
+    { "a": 0,
      "q": "Which of these belongs to the beginning of a story (3)?",
      "o": [
       "showing the situation or problem",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "عرض الموقف/المشكلة."
     },
-    {
+    { "a": 0,
      "q": "The questions «Where? When?» in the plan refer to ...",
      "o": [
       "the setting",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "المكان والزمان."
     },
-    {
+    { "a": 0,
      "q": "A good opening line should ...",
      "o": [
       "catch the reader's attention",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "تجذب انتباه القارئ."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the best opening for a sea story?",
      "o": [
       "Many years ago, in a quiet fishing village, people spoke of a strange legend.",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "بداية تحدّد الزمان والمكان."
     },
-    {
+    { "a": 0,
      "q": "In the model story, where does the action take place?",
      "o": [
       "in a quiet fishing village by the sea",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "قرية صيد هادئة."
     },
-    {
+    { "a": 0,
      "q": "In the model story, when does the main event happen?",
      "o": [
       "one summer evening",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "مساء صيفي."
     },
-    {
+    { "a": 0,
      "q": "Who is the main character of the model story?",
      "o": [
       "Elias, a young fisherman",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "Elias الشاب الصياد."
     },
-    {
+    { "a": 0,
      "q": "What problem starts the story's action?",
      "o": [
       "a sudden storm while Elias is fishing alone",
@@ -285,7 +285,7 @@ registerLesson({
   {
    "name": "The middle (development)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of these belongs to the middle of a story (1)?",
      "o": [
       "showing the action or conflict",
@@ -295,7 +295,7 @@ registerLesson({
      ],
      "e": "إظهار الحدث/الصراع."
     },
-    {
+    { "a": 0,
      "q": "Which of these belongs to the middle of a story (2)?",
      "o": [
       "describing how the character tries to solve the problem",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "محاولة الحل."
     },
-    {
+    { "a": 0,
      "q": "Which of these belongs to the middle of a story (3)?",
      "o": [
       "adding tension or surprise",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "إضافة توتّر أو مفاجأة."
     },
-    {
+    { "a": 0,
      "q": "In the model story, what does Elias hear through the roaring wind?",
      "o": [
       "soft, sweet singing",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "غناءً رقيقًا."
     },
-    {
+    { "a": 0,
      "q": "What does Elias do when he hears the singing?",
      "o": [
       "he follows the sound",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "يتبع الصوت."
     },
-    {
+    { "a": 0,
      "q": "What does he find on a rock in the stormy sea?",
      "o": [
       "a glowing figure with long silver hair",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "شخصًا متوهّجًا بشعر فضي طويل."
     },
-    {
+    { "a": 0,
      "q": "What does the sea woman tell Elias?",
      "o": [
       "«Go home. The sea is angry tonight.»",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "تطلب منه العودة لأن البحر غاضب."
     },
-    {
+    { "a": 0,
      "q": "How does Elias react to the sea woman's words?",
      "o": [
       "he turns his boat around and leaves",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "يعود بمركبه."
     },
-    {
+    { "a": 0,
      "q": "What happens as Elias sails away?",
      "o": [
       "the storm slowly fades",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "العاصفة تخفّ تدريجيًا."
     },
-    {
+    { "a": 0,
      "q": "Which detail adds surprise in the middle of the model story?",
      "o": [
       "hearing singing in the middle of a storm",
@@ -390,7 +390,7 @@ registerLesson({
   {
    "name": "The ending (resolution)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of these belongs to the ending of a story (1)?",
      "o": [
       "solving the problem",
@@ -400,7 +400,7 @@ registerLesson({
      ],
      "e": "حلّ المشكلة."
     },
-    {
+    { "a": 0,
      "q": "Which of these belongs to the ending of a story (2)?",
      "o": [
       "showing what the character learns or feels",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "ما تعلّمه البطل."
     },
-    {
+    { "a": 0,
      "q": "Which of these belongs to the ending of a story (3)?",
      "o": [
       "ending the story clearly",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "خاتمة واضحة."
     },
-    {
+    { "a": 0,
      "q": "A story ending can be ...",
      "o": [
       "happy, sad, or unexpected",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "سعيدة أو حزينة أو غير متوقّعة."
     },
-    {
+    { "a": 0,
      "q": "In the model story, how does the storm end?",
      "o": [
       "the sky is clear again by the time Elias reaches the shore",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "السماء تصفو عند وصوله."
     },
-    {
+    { "a": 0,
      "q": "What do the villagers do with Elias's story?",
      "o": [
       "no one believes him",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "لا أحد يصدّقه."
     },
-    {
+    { "a": 0,
      "q": "What does Elias become at the end of the story?",
      "o": [
       "a wise sailor who respects the ocean",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "بحّارًا حكيمًا."
     },
-    {
+    { "a": 0,
      "q": "What is the theme at the end of the model story?",
      "o": [
       "the sea is beautiful, powerful and full of secrets",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "البحر جميل وقويّ ومليء بالأسرار."
     },
-    {
+    { "a": 0,
      "q": "Which closing line suits the model story's theme?",
      "o": [
       "They say you can still hear the sea woman's song on stormy nights.",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "خاتمة تربط بالأسطورة."
     },
-    {
+    { "a": 0,
      "q": "What lesson does Elias learn?",
      "o": [
       "to respect the power of the ocean",
@@ -495,7 +495,7 @@ registerLesson({
   {
    "name": "Past simple and past continuous",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Elias ... out fishing alone one summer evening.» Which is correct?",
      "o": [
       "was",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "was: ماضٍ بسيط مع مفرد."
     },
-    {
+    { "a": 0,
      "q": "«The sea was calm, but suddenly dark clouds ...»",
      "o": [
       "gathered",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "gathered: حدث مفاجئ في الماضي البسيط."
     },
-    {
+    { "a": 0,
      "q": "«While he ... home, the storm faded.» Which is correct?",
      "o": [
       "was sailing",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "while + ماضٍ مستمر للفعل المستمر."
     },
-    {
+    { "a": 0,
      "q": "«He ... the sound and followed it.»",
      "o": [
       "heard",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "heard: ماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "«They ... a sea woman lived in the deepest part of the ocean.»",
      "o": [
       "believed",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "believed: ماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 66: «One summer ......, young Elias was out fishing alone.»",
      "o": [
       "evening",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "From the book, page 66."
     },
-    {
+    { "a": 0,
      "q": "أكمل: «While he was sailing home, the storm ...... .»",
      "o": [
       "faded",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 66–67."
     },
-    {
+    { "a": 0,
      "q": "Which tense do we usually use for the main events of a story?",
      "o": [
       "the past simple",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "الماضي البسيط للأحداث الرئيسية."
     },
-    {
+    { "a": 0,
      "q": "«The sea woman ... on a rock while Elias stared at her.»",
      "o": [
       "was sitting",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "was sitting: وصف مستمر."
     },
-    {
+    { "a": 0,
      "q": "«By the time he reached the shore, the sky ... clear again.»",
      "o": [
       "was",
@@ -600,7 +600,7 @@ registerLesson({
   {
    "name": "Linking words",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which linking word shows the next step in time?",
      "o": [
       "then",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "then: ثم."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces a sudden event?",
      "o": [
       "suddenly",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "suddenly: فجأة."
     },
-    {
+    { "a": 0,
      "q": "Which linking word means «after that»?",
      "o": [
       "after that",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "after that: بعد ذلك."
     },
-    {
+    { "a": 0,
      "q": "Which linking word joins two actions happening at the same time?",
      "o": [
       "while",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "while: بينما."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces the last event?",
      "o": [
       "finally",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "finally: أخيرًا."
     },
-    {
+    { "a": 0,
      "q": "Which linking phrase sums up how the story ends?",
      "o": [
       "in the end",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "in the end: في النهاية."
     },
-    {
+    { "a": 0,
      "q": "«... he heard singing. It was soft and sweet.» Choose the best link.",
      "o": [
       "Then",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "Then لترتيب الأحداث."
     },
-    {
+    { "a": 0,
      "q": "«He followed the sound. ..., he saw a glowing figure.»",
      "o": [
       "There",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "There: هناك (ظرف مكان)."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is linked correctly?",
      "o": [
       "While he was sailing, the storm faded.",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "while + جملة كاملة."
     },
-    {
+    { "a": 0,
      "q": "Which link would you use to show a contrast in a story?",
      "o": [
       "however",
@@ -705,7 +705,7 @@ registerLesson({
   {
    "name": "Writing tip and useful tools",
    "questions": [
-    {
+    { "a": 0,
      "q": "According to the writing tip, paragraphs in a short story should be ...",
      "o": [
       "short",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "قصيرة."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a feeling word to add to a story?",
      "o": [
       "scared",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "scared: مشاعر."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a compound adjective used in the writing tip?",
      "o": [
       "ice-cold",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "ice-cold rain."
     },
-    {
+    { "a": 0,
      "q": "«Heart-warming ending» is an example of ...",
      "o": [
       "a compound adjective",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "صفة مركّبة."
     },
-    {
+    { "a": 0,
      "q": "«She was over the moon» is an example of ...",
      "o": [
       "an idiom",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "تعبير مجازي."
     },
-    {
+    { "a": 0,
      "q": "What does «she was over the moon» mean?",
      "o": [
       "she was extremely happy",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "في غاية السعادة."
     },
-    {
+    { "a": 0,
      "q": "How do we write the characters' speech in a story?",
      "o": [
       "between quotation marks",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "بين علامتَي تنصيص."
     },
-    {
+    { "a": 0,
      "q": "Which adverb describes how someone speaks angrily?",
      "o": [
       "angrily",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "angrily: ظرف."
     },
-    {
+    { "a": 0,
      "q": "Which adjective would describe a scary story?",
      "o": [
       "exciting",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "exciting: صفة."
     },
-    {
+    { "a": 0,
      "q": "What should the last line of a short story do?",
      "o": [
       "end the story clearly",
@@ -810,7 +810,7 @@ registerLesson({
   {
    "name": "The model story: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What did the villagers believe about the sea woman?",
      "o": [
       "that she lived in the deepest part of the ocean",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "تعيش في أعمق نقطة في المحيط."
     },
-    {
+    { "a": 0,
      "q": "What could the sea woman's voice do?",
      "o": [
       "calm storms or cause them",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "تهدّئ العواصف أو تثيرها."
     },
-    {
+    { "a": 0,
      "q": "Why was Elias out at sea that evening?",
      "o": [
       "he was fishing alone",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "كان يصطاد وحده."
     },
-    {
+    { "a": 0,
      "q": "What happened to the weather while Elias was fishing?",
      "o": [
       "dark clouds gathered and thunder crashed",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "سحب داكنة ورعد."
     },
-    {
+    { "a": 0,
      "q": "What did the glowing figure look like?",
      "o": [
       "a woman with long silver hair",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "امرأة بشعر فضي طويل."
     },
-    {
+    { "a": 0,
      "q": "How did the sea woman speak to Elias?",
      "o": [
       "in a whisper",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "بهمس."
     },
-    {
+    { "a": 0,
      "q": "What does the sea woman's warning suggest?",
      "o": [
       "the sea is dangerous when it is angry",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "البحر خطير عند الغضب."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer say «no one believed his story»?",
      "o": [
       "to show that legends are hard to prove",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "الأساطير يصعب إثباتها."
     },
-    {
+    { "a": 0,
      "q": "What does the last paragraph add to the legend?",
      "o": [
       "that the song can still be heard on stormy nights",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "الأغنية تُسمع حتى الآن."
     },
-    {
+    { "a": 0,
      "q": "Which part of the story does the line «They say if you listen carefully...» belong to?",
      "o": [
       "the ending",
@@ -915,7 +915,7 @@ registerLesson({
   {
    "name": "Vocabulary from the story",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is a «legend»?",
      "o": [
       "an old story that may not be true",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "أسطورة."
     },
-    {
+    { "a": 0,
      "q": "What does «haunting» describe about the singing?",
      "o": [
       "it stays in your mind and moves you",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "مؤثّر يبقى في الذاكرة."
     },
-    {
+    { "a": 0,
      "q": "«Roaring wind» describes wind that is ...",
      "o": [
       "very loud and strong",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "عاصفة تزمجر."
     },
-    {
+    { "a": 0,
      "q": "What does «heart-stoppingly beautiful» mean?",
      "o": [
       "so beautiful that it amazes you",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "جميل إلى حدّ الذهول."
     },
-    {
+    { "a": 0,
      "q": "«He became a wise sailor» means he became ...",
      "o": [
       "a sailor with good judgement",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "بحّارًا حكيمًا."
     },
-    {
+    { "a": 0,
      "q": "«Always respectful of the ocean» means he always ...",
      "o": [
       "showed respect for the sea",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "يحترم المحيط."
     },
-    {
+    { "a": 0,
      "q": "What does «the storm slowly faded» mean?",
      "o": [
       "it became weaker and disappeared",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "خفت واختفى."
     },
-    {
+    { "a": 0,
      "q": "A «fishing village» is a village where people ...",
      "o": [
       "catch fish for a living",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "قرية صيد."
     },
-    {
+    { "a": 0,
      "q": "What does «unable to move» describe?",
      "o": [
       "being too surprised or afraid to move",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "مجمّد من الدهشة."
     },
-    {
+    { "a": 0,
      "q": "«The sea is angry tonight» is an example of ...",
      "o": [
       "figurative language",
@@ -1020,7 +1020,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which part of a story shows the conflict?",
      "o": [
       "the middle",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "الوسط."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which part introduces the characters and the setting?",
      "o": [
       "the beginning",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "البداية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which tense describes background actions in a story?",
      "o": [
       "the past continuous",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "الماضي المستمر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which linking word introduces the last event of a story?",
      "o": [
       "finally",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "finally."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what should you add to make a story feel real?",
      "o": [
       "feelings such as scared or proud",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "المشاعر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «ice-cold rain» is an example of ...",
      "o": [
       "a compound adjective",
@@ -1080,7 +1080,7 @@ registerLesson({
      ],
      "e": "صفة مركّبة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does the idiom «over the moon» express?",
      "o": [
       "great happiness",
@@ -1090,7 +1090,7 @@ registerLesson({
      ],
      "e": "سعادة كبيرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how is dialogue shown in a story?",
      "o": [
       "with quotation marks",
@@ -1100,7 +1100,7 @@ registerLesson({
      ],
      "e": "بعلامات التنصيص."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the main character's name in the model story?",
      "o": [
       "Elias",
@@ -1110,7 +1110,7 @@ registerLesson({
      ],
      "e": "Elias."
     },
-    {
+    { "a": 0,
      "q": "Revision of «Ocean Legends and Storytelling» — Lesson 5 belongs to the unit ...",
      "o": [
       "Marine Life",

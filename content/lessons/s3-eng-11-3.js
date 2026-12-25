@@ -77,7 +77,7 @@ registerLesson({
   {
    "name": "Listening (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Comparisons in literature help us see ...",
      "o": [
       "how different writers express similar ideas in different ways",
@@ -87,7 +87,7 @@ registerLesson({
      ],
      "e": "اختلاف التعبير عن أفكار متشابهة."
     },
-    {
+    { "a": 0,
      "q": "Emily Dickinson's poems are usually described as ...",
      "o": [
       "shorter but sometimes deeper",
@@ -97,7 +97,7 @@ registerLesson({
      ],
      "e": "أقصر وأعمق أحيانًا."
     },
-    {
+    { "a": 0,
      "q": "Shakespeare's plays are often considered the greatest because of ...",
      "o": [
       "their complex characters and language",
@@ -107,7 +107,7 @@ registerLesson({
      ],
      "e": "الشخصيات واللغة."
     },
-    {
+    { "a": 0,
      "q": "A novel can be ... a poem.",
      "o": [
       "as inspiring as",
@@ -117,7 +117,7 @@ registerLesson({
      ],
      "e": "as … as."
     },
-    {
+    { "a": 0,
      "q": "Comparisons help readers ...",
      "o": [
       "appreciate different styles",
@@ -127,7 +127,7 @@ registerLesson({
      ],
      "e": "تقدير الأساليب."
     },
-    {
+    { "a": 0,
      "q": "Which comparison is about two things?",
      "o": [
       "a comparative",
@@ -137,7 +137,7 @@ registerLesson({
      ],
      "e": "comparative."
     },
-    {
+    { "a": 0,
      "q": "Which comparison is about three or more things?",
      "o": [
       "a superlative",
@@ -147,7 +147,7 @@ registerLesson({
      ],
      "e": "superlative."
     },
-    {
+    { "a": 0,
      "q": "«Shorter but deeper» uses ...",
      "o": [
       "a contrast with two comparatives",
@@ -157,7 +157,7 @@ registerLesson({
      ],
      "e": "مقارنتان مع تضاد."
     },
-    {
+    { "a": 0,
      "q": "Which word introduces a comparative?",
      "o": [
       "than",
@@ -167,7 +167,7 @@ registerLesson({
      ],
      "e": "than."
     },
-    {
+    { "a": 0,
      "q": "Which article comes before a superlative?",
      "o": [
       "the",
@@ -237,7 +237,7 @@ registerLesson({
   {
    "name": "Choose the correct form (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "This movie is ... than the one we saw yesterday.",
      "o": [
       "more exciting",
@@ -247,7 +247,7 @@ registerLesson({
      ],
      "e": "more exciting than."
     },
-    {
+    { "a": 0,
      "q": "Ahmed is the ... student in the class.",
      "o": [
       "tallest",
@@ -257,7 +257,7 @@ registerLesson({
      ],
      "e": "the tallest."
     },
-    {
+    { "a": 0,
      "q": "My car is ... than yours.",
      "o": [
       "faster",
@@ -267,7 +267,7 @@ registerLesson({
      ],
      "e": "faster."
     },
-    {
+    { "a": 0,
      "q": "This exam was ... than the last one.",
      "o": [
       "better",
@@ -277,7 +277,7 @@ registerLesson({
      ],
      "e": "better."
     },
-    {
+    { "a": 0,
      "q": "Of all the shops, this one is the ...",
      "o": [
       "cheapest",
@@ -287,7 +287,7 @@ registerLesson({
      ],
      "e": "the cheapest."
     },
-    {
+    { "a": 0,
      "q": "This poem is ... than that one.",
      "o": [
       "more beautiful",
@@ -297,7 +297,7 @@ registerLesson({
      ],
      "e": "more beautiful."
     },
-    {
+    { "a": 0,
      "q": "She is the ... writer in the group.",
      "o": [
       "most talented",
@@ -307,7 +307,7 @@ registerLesson({
      ],
      "e": "the most talented."
     },
-    {
+    { "a": 0,
      "q": "Winter is ... than summer in Alexandria.",
      "o": [
       "cooler",
@@ -317,7 +317,7 @@ registerLesson({
      ],
      "e": "cooler."
     },
-    {
+    { "a": 0,
      "q": "That was the ... book I have ever read.",
      "o": [
       "best",
@@ -327,7 +327,7 @@ registerLesson({
      ],
      "e": "the best."
     },
-    {
+    { "a": 0,
      "q": "His latest play is ... than his first.",
      "o": [
       "more complex",
@@ -342,7 +342,7 @@ registerLesson({
   {
    "name": "Complete with the correct form (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "My house is ... (big) than yours.",
      "o": [
       "bigger",
@@ -352,7 +352,7 @@ registerLesson({
      ],
      "e": "bigger."
     },
-    {
+    { "a": 0,
      "q": "This street is the ... (busy) in the city.",
      "o": [
       "busiest",
@@ -362,7 +362,7 @@ registerLesson({
      ],
      "e": "the busiest."
     },
-    {
+    { "a": 0,
      "q": "Sara is ... (good) at English than Hala.",
      "o": [
       "better",
@@ -372,7 +372,7 @@ registerLesson({
      ],
      "e": "better."
     },
-    {
+    { "a": 0,
      "q": "Summer is ... (hot) than winter.",
      "o": [
       "hotter",
@@ -382,7 +382,7 @@ registerLesson({
      ],
      "e": "hotter."
     },
-    {
+    { "a": 0,
      "q": "Mount Everest is the ... (high) mountain in the world.",
      "o": [
       "highest",
@@ -392,7 +392,7 @@ registerLesson({
      ],
      "e": "the highest."
     },
-    {
+    { "a": 0,
      "q": "This novel is ... (interesting) than the film.",
      "o": [
       "more interesting",
@@ -402,7 +402,7 @@ registerLesson({
      ],
      "e": "more interesting."
     },
-    {
+    { "a": 0,
      "q": "She is the ... (careful) student in the class.",
      "o": [
       "most careful",
@@ -412,7 +412,7 @@ registerLesson({
      ],
      "e": "the most careful."
     },
-    {
+    { "a": 0,
      "q": "Today is ... (cold) than yesterday.",
      "o": [
       "colder",
@@ -422,7 +422,7 @@ registerLesson({
      ],
      "e": "colder."
     },
-    {
+    { "a": 0,
      "q": "This is the ... (easy) question in the exam.",
      "o": [
       "easiest",
@@ -432,7 +432,7 @@ registerLesson({
      ],
      "e": "the easiest."
     },
-    {
+    { "a": 0,
      "q": "His second poem is ... (deep) than his first.",
      "o": [
       "deeper",
@@ -447,7 +447,7 @@ registerLesson({
   {
    "name": "Rewrite with the words in brackets (5)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Sarah is the most intelligent student in the class.» (smarter than) →",
      "o": [
       "Sarah is smarter than every other student in the class.",
@@ -457,7 +457,7 @@ registerLesson({
      ],
      "e": "smarter than."
     },
-    {
+    { "a": 0,
      "q": "«No river in the world is longer than the Nile.» (the longest) →",
      "o": [
       "The Nile is the longest river in the world.",
@@ -467,7 +467,7 @@ registerLesson({
      ],
      "e": "the longest."
     },
-    {
+    { "a": 0,
      "q": "Complete the comparative: «My car is faster ...... yours.»",
      "o": [
       "than",
@@ -477,7 +477,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "«Egypt has the most beautiful tourist sites.» (than) →",
      "o": [
       "Egypt's tourist sites are more beautiful than any others.",
@@ -487,7 +487,7 @@ registerLesson({
      ],
      "e": "more beautiful than."
     },
-    {
+    { "a": 0,
      "q": "«This is the most interesting story I've ever read.» (never) →",
      "o": [
       "I have never read such an interesting story.",
@@ -497,7 +497,7 @@ registerLesson({
      ],
      "e": "never … such."
     },
-    {
+    { "a": 0,
      "q": "«Ali is taller than Omar.» (not as … as) →",
      "o": [
       "Omar is not as tall as Ali.",
@@ -507,7 +507,7 @@ registerLesson({
      ],
      "e": "not as … as."
     },
-    {
+    { "a": 0,
      "q": "«Gold is more expensive than silver.» (much) →",
      "o": [
       "Gold is much more expensive than silver.",
@@ -517,7 +517,7 @@ registerLesson({
      ],
      "e": "much more."
     },
-    {
+    { "a": 0,
      "q": "«The sooner, the better.» Which structure is this?",
      "o": [
       "the + comparative, the + comparative",
@@ -527,7 +527,7 @@ registerLesson({
      ],
      "e": "تركيب المقارنة المزدوجة."
     },
-    {
+    { "a": 0,
      "q": "«The more you study, the easier the test becomes.» means ...",
      "o": [
       "studying more makes the test easier",
@@ -537,7 +537,7 @@ registerLesson({
      ],
      "e": "المعنى."
     },
-    {
+    { "a": 0,
      "q": "«This design is unique.» Why is «more unique» wrong?",
      "o": [
       "«unique» is an absolute adjective",
@@ -552,7 +552,7 @@ registerLesson({
   {
    "name": "Comparing novels and stories (Speaking)",
    "questions": [
-    {
+    { "a": 0,
      "q": "A novel is usually ... a short story.",
      "o": [
       "longer than",
@@ -562,7 +562,7 @@ registerLesson({
      ],
      "e": "longer than."
     },
-    {
+    { "a": 0,
      "q": "A short story is usually ... a novel.",
      "o": [
       "shorter than",
@@ -572,7 +572,7 @@ registerLesson({
      ],
      "e": "shorter than."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct superlative?",
      "o": [
       "the most exciting",
@@ -582,7 +582,7 @@ registerLesson({
      ],
      "e": "the most exciting."
     },
-    {
+    { "a": 0,
      "q": "Which sentence compares two short stories?",
      "o": [
       "This story is funnier than the other one.",
@@ -592,7 +592,7 @@ registerLesson({
      ],
      "e": "مقارنة بين اثنين."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a superlative?",
      "o": [
       "This is the best story in the book.",
@@ -602,7 +602,7 @@ registerLesson({
      ],
      "e": "the best."
     },
-    {
+    { "a": 0,
      "q": "Which sentence comparing novels and short stories is correct?",
      "o": [
       "Novels give more detail than short stories.",
@@ -612,7 +612,7 @@ registerLesson({
      ],
      "e": "more … than."
     },
-    {
+    { "a": 0,
      "q": "Which sentence using «as … as» is correct?",
      "o": [
       "A short story can be as moving as a novel.",
@@ -622,7 +622,7 @@ registerLesson({
      ],
      "e": "as … as."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct — in «Comparing Works (Comparatives and Superlatives)»?",
      "o": [
       "Of the two, the novel is the longer.",
@@ -632,7 +632,7 @@ registerLesson({
      ],
      "e": "the longer من اثنين."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «slightly» correctly?",
      "o": [
       "This story is slightly shorter than that one.",
@@ -642,7 +642,7 @@ registerLesson({
      ],
      "e": "slightly + comparative."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses a preference with a reason?",
      "o": [
       "I prefer short stories because they are quicker to read.",
@@ -657,7 +657,7 @@ registerLesson({
   {
    "name": "Adjective forms and irregulars",
    "questions": [
-    {
+    { "a": 0,
      "q": "The comparative of «good» is ...",
      "o": [
       "better",
@@ -667,7 +667,7 @@ registerLesson({
      ],
      "e": "better."
     },
-    {
+    { "a": 0,
      "q": "The superlative of «good» is ...",
      "o": [
       "the best",
@@ -677,7 +677,7 @@ registerLesson({
      ],
      "e": "the best."
     },
-    {
+    { "a": 0,
      "q": "The comparative of «bad» is ...",
      "o": [
       "worse",
@@ -687,7 +687,7 @@ registerLesson({
      ],
      "e": "worse."
     },
-    {
+    { "a": 0,
      "q": "The superlative of «bad» is ...",
      "o": [
       "the worst",
@@ -697,7 +697,7 @@ registerLesson({
      ],
      "e": "the worst."
     },
-    {
+    { "a": 0,
      "q": "The comparative of «far» is ...",
      "o": [
       "farther / further",
@@ -707,7 +707,7 @@ registerLesson({
      ],
      "e": "farther/further."
     },
-    {
+    { "a": 0,
      "q": "The comparative of «little» is ...",
      "o": [
       "less",
@@ -717,7 +717,7 @@ registerLesson({
      ],
      "e": "less."
     },
-    {
+    { "a": 0,
      "q": "The superlative of «many» is ...",
      "o": [
       "the most",
@@ -727,7 +727,7 @@ registerLesson({
      ],
      "e": "the most."
     },
-    {
+    { "a": 0,
      "q": "The comparative of «easy» is ...",
      "o": [
       "easier",
@@ -737,7 +737,7 @@ registerLesson({
      ],
      "e": "easier."
     },
-    {
+    { "a": 0,
      "q": "The superlative of «big» is ...",
      "o": [
       "the biggest",
@@ -747,7 +747,7 @@ registerLesson({
      ],
      "e": "the biggest."
     },
-    {
+    { "a": 0,
      "q": "The comparative of «interesting» is ...",
      "o": [
       "more interesting",
@@ -762,7 +762,7 @@ registerLesson({
   {
    "name": "Comparisons in literary talk",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Dickinson's poems are shorter but deeper» means ...",
      "o": [
       "they are short yet have more depth",
@@ -772,7 +772,7 @@ registerLesson({
      ],
      "e": "أقصر وأعمق."
     },
-    {
+    { "a": 0,
      "q": "Which sentence compares two writers' styles?",
      "o": [
       "Dickinson writes more briefly than Shakespeare.",
@@ -782,7 +782,7 @@ registerLesson({
      ],
      "e": "مقارنة أساليب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a superlative about Shakespeare?",
      "o": [
       "He is often considered the greatest playwright.",
@@ -792,7 +792,7 @@ registerLesson({
      ],
      "e": "the greatest."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is NOT correct?",
      "o": [
       "This poem is more unique than that one.",
@@ -802,7 +802,7 @@ registerLesson({
      ],
      "e": "unique لا تُقارَن."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «as … as» to show equality?",
      "o": [
       "A novel can be as inspiring as a poem.",
@@ -812,7 +812,7 @@ registerLesson({
      ],
      "e": "as … as."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a small difference?",
      "o": [
       "This story is a bit longer than that one.",
@@ -822,7 +822,7 @@ registerLesson({
      ],
      "e": "a bit + comparative."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a big difference?",
      "o": [
       "This novel is far more detailed than that story.",
@@ -832,7 +832,7 @@ registerLesson({
      ],
      "e": "far more."
     },
-    {
+    { "a": 0,
      "q": "Which sentence compares three works?",
      "o": [
       "Of the three, this poem is the deepest.",
@@ -842,7 +842,7 @@ registerLesson({
      ],
      "e": "superlative لثلاثة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «the … the …» correctly?",
      "o": [
       "The more you read, the better you write.",
@@ -852,7 +852,7 @@ registerLesson({
      ],
      "e": "التركيب المزدوج."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the most formal way to compare?",
      "o": [
       "Shakespeare's plays are considered greater than those of his contemporaries.",
@@ -867,7 +867,7 @@ registerLesson({
   {
    "name": "Comparing literary forms",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which form usually takes the longest to read?",
      "o": [
       "a novel",
@@ -877,7 +877,7 @@ registerLesson({
      ],
      "e": "رواية."
     },
-    {
+    { "a": 0,
      "q": "Which form is usually the shortest?",
      "o": [
       "a poem",
@@ -887,7 +887,7 @@ registerLesson({
      ],
      "e": "قصيدة."
     },
-    {
+    { "a": 0,
      "q": "Which form is written to be acted, not read quietly?",
      "o": [
       "a play",
@@ -897,7 +897,7 @@ registerLesson({
      ],
      "e": "مسرحية."
     },
-    {
+    { "a": 0,
      "q": "Which form is most likely to carry a moral for children?",
      "o": [
       "a folktale",
@@ -907,7 +907,7 @@ registerLesson({
      ],
      "e": "حكاية شعبية."
     },
-    {
+    { "a": 0,
      "q": "Which form argues a point with facts?",
      "o": [
       "an essay",
@@ -917,7 +917,7 @@ registerLesson({
      ],
      "e": "مقال."
     },
-    {
+    { "a": 0,
      "q": "A poem can be ... a novel in length.",
      "o": [
       "much shorter than",
@@ -927,7 +927,7 @@ registerLesson({
      ],
      "e": "much shorter than."
     },
-    {
+    { "a": 0,
      "q": "A novel is usually ... than a folktale.",
      "o": [
       "more detailed",
@@ -937,7 +937,7 @@ registerLesson({
      ],
      "e": "more detailed."
     },
-    {
+    { "a": 0,
      "q": "Of all the forms, which one is performed?",
      "o": [
       "drama",
@@ -947,7 +947,7 @@ registerLesson({
      ],
      "e": "drama."
     },
-    {
+    { "a": 0,
      "q": "Which sentence compares three forms correctly?",
      "o": [
       "Of the three, the novel is the longest.",
@@ -957,7 +957,7 @@ registerLesson({
      ],
      "e": "superlative."
     },
-    {
+    { "a": 0,
      "q": "Which sentence states an equality between two forms?",
      "o": [
       "A folktale can be as powerful as a novel.",
@@ -972,7 +972,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which form compares two things?",
      "o": [
       "comparative",
@@ -982,7 +982,7 @@ registerLesson({
      ],
      "e": "comparative."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which form compares three or more?",
      "o": [
       "superlative",
@@ -992,7 +992,7 @@ registerLesson({
      ],
      "e": "superlative."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what comes before a superlative?",
      "o": [
       "the",
@@ -1002,7 +1002,7 @@ registerLesson({
      ],
      "e": "the."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word follows a comparative?",
      "o": [
       "than",
@@ -1012,7 +1012,7 @@ registerLesson({
      ],
      "e": "than."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «This book is ... than that one.»",
      "o": [
       "more interesting",
@@ -1022,7 +1022,7 @@ registerLesson({
      ],
      "e": "more interesting."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «She is the ... in the class.»",
      "o": [
       "tallest",
@@ -1032,7 +1032,7 @@ registerLesson({
      ],
      "e": "the tallest."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which adjective does NOT take more/most?",
      "o": [
       "unique",
@@ -1042,7 +1042,7 @@ registerLesson({
      ],
      "e": "unique."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «much» before a comparative shows ...",
      "o": [
       "a big difference",
@@ -1052,7 +1052,7 @@ registerLesson({
      ],
      "e": "فرق كبير."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how are Dickinson's poems described?",
      "o": [
       "shorter but sometimes deeper",
@@ -1062,7 +1062,7 @@ registerLesson({
      ],
      "e": "أقصر وأعمق."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Comparing Works (Comparatives and Superlatives)»: Lesson 3 is called ...",
      "o": [
       "Comparing Works",

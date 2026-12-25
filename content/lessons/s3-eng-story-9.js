@@ -77,7 +77,7 @@ registerLesson({
   {
    "name": "Arrival in Paris",
    "questions": [
-    {
+    { "a": 0,
      "q": "The world knew Edmond Dantès only by a different ...",
      "o": [
       "name",
@@ -87,7 +87,7 @@ registerLesson({
      ],
      "e": "اسم."
     },
-    {
+    { "a": 0,
      "q": "The poor sailor had disappeared, buried in ...",
      "o": [
       "the darkness of Château d'If",
@@ -97,7 +97,7 @@ registerLesson({
      ],
      "e": "ظلام السجن."
     },
-    {
+    { "a": 0,
      "q": "Where did the Count rent a magnificent house?",
      "o": [
       "in the Champs-Élysées",
@@ -107,7 +107,7 @@ registerLesson({
      ],
      "e": "Champs-Élysées."
     },
-    {
+    { "a": 0,
      "q": "What did people whisper about the Count?",
      "o": [
       "that he was a foreign nobleman from the East",
@@ -117,7 +117,7 @@ registerLesson({
      ],
      "e": "نبيل أجنبي."
     },
-    {
+    { "a": 0,
      "q": "In Paris, appearances ...",
      "o": [
       "mattered",
@@ -127,7 +127,7 @@ registerLesson({
      ],
      "e": "كانت مهمة."
     },
-    {
+    { "a": 0,
      "q": "To survive in Paris, one needed money, connections and ...",
      "o": [
       "an old family name",
@@ -137,7 +137,7 @@ registerLesson({
      ],
      "e": "اسم عريق."
     },
-    {
+    { "a": 0,
      "q": "What filled the Count's house?",
      "o": [
       "rare paintings, rich carpets and shining silver",
@@ -147,7 +147,7 @@ registerLesson({
      ],
      "e": "تحف وسجاد وفضة."
     },
-    {
+    { "a": 0,
      "q": "Nobody could discover ...",
      "o": [
       "the true source of his fortune",
@@ -157,7 +157,7 @@ registerLesson({
      ],
      "e": "مصدر الثروة."
     },
-    {
+    { "a": 0,
      "q": "The mystery of his fortune ...",
      "o": [
       "increased his fame",
@@ -167,7 +167,7 @@ registerLesson({
      ],
      "e": "زادت شهرته."
     },
-    {
+    { "a": 0,
      "q": "Which word describes the Count's arrival in Paris?",
      "o": [
       "dramatic",
@@ -182,7 +182,7 @@ registerLesson({
   {
    "name": "Masks and disguises",
    "questions": [
-    {
+    { "a": 0,
      "q": "To win his secret battle, the Count needed more than ...",
      "o": [
       "wealth",
@@ -192,7 +192,7 @@ registerLesson({
      ],
      "e": "الثروة."
     },
-    {
+    { "a": 0,
      "q": "Which disguise did he use to gather information?",
      "o": [
       "Abbé Busoni, an Italian priest",
@@ -202,7 +202,7 @@ registerLesson({
      ],
      "e": "القسّ بوزوني."
     },
-    {
+    { "a": 0,
      "q": "Which English identity did he use?",
      "o": [
       "Lord Wilmore",
@@ -212,7 +212,7 @@ registerLesson({
      ],
      "e": "Lord Wilmore."
     },
-    {
+    { "a": 0,
      "q": "Lord Wilmore was known for ...",
      "o": [
       "acts of generosity",
@@ -222,7 +222,7 @@ registerLesson({
      ],
      "e": "الكرم."
     },
-    {
+    { "a": 0,
      "q": "Each mask gave the Count access to ...",
      "o": [
       "different worlds",
@@ -232,7 +232,7 @@ registerLesson({
      ],
      "e": "عوالم مختلفة."
     },
-    {
+    { "a": 0,
      "q": "Which worlds are mentioned?",
      "o": [
       "the aristocracy and the business community",
@@ -242,7 +242,7 @@ registerLesson({
      ],
      "e": "الأرستقراطية والأعمال."
     },
-    {
+    { "a": 0,
      "q": "Why would enemies not suspect him?",
      "o": [
       "the generous Englishman and the powerful Count seemed different men",
@@ -252,7 +252,7 @@ registerLesson({
      ],
      "e": "اختلاف الشخصيات."
     },
-    {
+    { "a": 0,
      "q": "How many identities does the chapter describe?",
      "o": [
       "three: the Count, Busoni and Wilmore",
@@ -262,7 +262,7 @@ registerLesson({
      ],
      "e": "ثلاث."
     },
-    {
+    { "a": 0,
      "q": "The Count appeared «charming and untouchable» as ...",
      "o": [
       "the mysterious Count",
@@ -272,7 +272,7 @@ registerLesson({
      ],
      "e": "الكونت."
     },
-    {
+    { "a": 0,
      "q": "What does «to wear masks» mean in the chapter?",
      "o": [
       "أن يلعب أدوارًا ويخفي حقيقته",
@@ -287,7 +287,7 @@ registerLesson({
   {
    "name": "Meeting old names",
    "questions": [
-    {
+    { "a": 0,
      "q": "What had Danglars become?",
      "o": [
       "a wealthy banker",
@@ -297,7 +297,7 @@ registerLesson({
      ],
      "e": "مصرفي ثري."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 11: «(Chapter 9): Paris was a city where ...... mattered.»",
      "o": [
       "appearances",
@@ -307,7 +307,7 @@ registerLesson({
      ],
      "e": "From the book, page 11."
     },
-    {
+    { "a": 0,
      "q": "What had Villefort become?",
      "o": [
       "a powerful man in the legal world",
@@ -317,7 +317,7 @@ registerLesson({
      ],
      "e": "في القضاء."
     },
-    {
+    { "a": 0,
      "q": "What had Caderousse become?",
      "o": [
       "a greedy innkeeper and criminal",
@@ -327,7 +327,7 @@ registerLesson({
      ],
      "e": "صاحب حانة."
     },
-    {
+    { "a": 0,
      "q": "Who was Caderousse?",
      "o": [
       "the neighbour who stayed silent during Edmond's arrest",
@@ -337,7 +337,7 @@ registerLesson({
      ],
      "e": "الجار الصامت."
     },
-    {
+    { "a": 0,
      "q": "To Edmond, his enemies were ...",
      "o": [
       "thieves of his youth and happiness",
@@ -347,7 +347,7 @@ registerLesson({
      ],
      "e": "لصوص شبابه."
     },
-    {
+    { "a": 0,
      "q": "Who had stolen Mercédès from Edmond?",
      "o": [
       "Fernand",
@@ -357,7 +357,7 @@ registerLesson({
      ],
      "e": "فرناند."
     },
-    {
+    { "a": 0,
      "q": "Who had sent Edmond to prison?",
      "o": [
       "Villefort",
@@ -367,7 +367,7 @@ registerLesson({
      ],
      "e": "فيلفور."
     },
-    {
+    { "a": 0,
      "q": "Who had accused Edmond out of jealousy?",
      "o": [
       "Danglars",
@@ -377,7 +377,7 @@ registerLesson({
      ],
      "e": "دانجلار."
     },
-    {
+    { "a": 0,
      "q": "Which statement about the four men is true?",
      "o": [
       "each had built a new life",
@@ -392,7 +392,7 @@ registerLesson({
   {
    "name": "First impressions in society",
    "questions": [
-    {
+    { "a": 0,
      "q": "The Count's arrival caused ...",
      "o": [
       "a storm of curiosity",
@@ -402,7 +402,7 @@ registerLesson({
      ],
      "e": "عاصفة فضول."
     },
-    {
+    { "a": 0,
      "q": "People spoke of his strange knowledge of ...",
      "o": [
       "the East",
@@ -412,7 +412,7 @@ registerLesson({
      ],
      "e": "الشرق."
     },
-    {
+    { "a": 0,
      "q": "Some feared him; others ...",
      "o": [
       "admired him",
@@ -422,7 +422,7 @@ registerLesson({
      ],
      "e": "أُعجبوا به."
     },
-    {
+    { "a": 0,
      "q": "How did the Count accept invitations?",
      "o": [
       "with polite coldness",
@@ -432,7 +432,7 @@ registerLesson({
      ],
      "e": "برود مهذّب."
     },
-    {
+    { "a": 0,
      "q": "What made him even more interesting?",
      "o": [
       "his silence about himself",
@@ -442,7 +442,7 @@ registerLesson({
      ],
      "e": "صمته عن نفسه."
     },
-    {
+    { "a": 0,
      "q": "Who was Madame de Morcerf?",
      "o": [
       "Mercédès",
@@ -452,7 +452,7 @@ registerLesson({
      ],
      "e": "Mercédès."
     },
-    {
+    { "a": 0,
      "q": "How did Mercédès feel when she first saw the Count?",
      "o": [
       "a strange pain in her heart",
@@ -462,7 +462,7 @@ registerLesson({
      ],
      "e": "ألم غريب."
     },
-    {
+    { "a": 0,
      "q": "Why did she not recognise him?",
      "o": [
       "twenty-four years of sorrow and change",
@@ -472,7 +472,7 @@ registerLesson({
      ],
      "e": "٢٤ سنة من التغيّر."
     },
-    {
+    { "a": 0,
      "q": "The Count's silence about himself was ...",
      "o": [
       "a deliberate strategy",
@@ -482,7 +482,7 @@ registerLesson({
      ],
      "e": "استراتيجية."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Parisian society in the chapter?",
      "o": [
       "curious and appearance-driven",
@@ -497,7 +497,7 @@ registerLesson({
   {
    "name": "The power of wealth",
    "questions": [
-    {
+    { "a": 0,
      "q": "The Count used money to ...",
      "o": [
       "test the weakness of Parisian society",
@@ -507,7 +507,7 @@ registerLesson({
      ],
      "e": "اختبار الضعف."
     },
-    {
+    { "a": 0,
      "q": "He lent huge sums to ...",
      "o": [
       "Danglars",
@@ -517,7 +517,7 @@ registerLesson({
      ],
      "e": "دانجلار."
     },
-    {
+    { "a": 0,
      "q": "What happened to Danglars with the loans?",
      "o": [
       "he became greedy and careless",
@@ -527,7 +527,7 @@ registerLesson({
      ],
      "e": "جشع وإهمال."
     },
-    {
+    { "a": 0,
      "q": "Why did the Count give rich gifts to influential families?",
      "o": [
       "so they would open their doors to him",
@@ -537,7 +537,7 @@ registerLesson({
      ],
      "e": "فتح الأبواب."
     },
-    {
+    { "a": 0,
      "q": "Whom did he secretly help as a silent guardian?",
      "o": [
       "Maximilien Morrel",
@@ -547,7 +547,7 @@ registerLesson({
      ],
      "e": "Maximilien Morrel."
     },
-    {
+    { "a": 0,
      "q": "Who was Maximilien Morrel?",
      "o": [
       "the son of the man who had been kind to Edmond",
@@ -557,7 +557,7 @@ registerLesson({
      ],
      "e": "ابن Morrel."
     },
-    {
+    { "a": 0,
      "q": "Edmond had learned that money was ...",
      "o": [
       "a weapon sharper than any sword",
@@ -567,7 +567,7 @@ registerLesson({
      ],
      "e": "سلاح."
     },
-    {
+    { "a": 0,
      "q": "Why did the Count visit Caderousse's inn?",
      "o": [
       "to see what had become of him",
@@ -577,7 +577,7 @@ registerLesson({
      ],
      "e": "معرفة حاله."
     },
-    {
+    { "a": 0,
      "q": "In what disguise did the Count visit the inn?",
      "o": [
       "Abbé Busoni",
@@ -587,7 +587,7 @@ registerLesson({
      ],
      "e": "بوزوني."
     },
-    {
+    { "a": 0,
      "q": "What did Caderousse confess?",
      "o": [
       "he had seen Edmond's arrest and done nothing",
@@ -602,7 +602,7 @@ registerLesson({
   {
    "name": "A cold heart",
    "questions": [
-    {
+    { "a": 0,
      "q": "The more the Count played roles, the more he felt ...",
      "o": [
       "himself changing inside",
@@ -612,7 +612,7 @@ registerLesson({
      ],
      "e": "التغيّر الداخلي."
     },
-    {
+    { "a": 0,
      "q": "Who was gone, according to the chapter?",
      "o": [
       "the warm-hearted sailor who dreamed of a simple life",
@@ -622,7 +622,7 @@ registerLesson({
      ],
      "e": "البحّار الطيّب."
     },
-    {
+    { "a": 0,
      "q": "Every meeting, word and smile became ...",
      "o": [
       "part of a plan",
@@ -632,7 +632,7 @@ registerLesson({
      ],
      "e": "جزءًا من خطة."
     },
-    {
+    { "a": 0,
      "q": "He had friends but ...",
      "o": [
       "did not love them",
@@ -642,7 +642,7 @@ registerLesson({
      ],
      "e": "لا يحبّهم."
     },
-    {
+    { "a": 0,
      "q": "His heart was a prisoner of ...",
      "o": [
       "revenge",
@@ -652,7 +652,7 @@ registerLesson({
      ],
      "e": "الانتقام."
     },
-    {
+    { "a": 0,
      "q": "What awoke in him when he saw Mercédès?",
      "o": [
       "something old",
@@ -662,7 +662,7 @@ registerLesson({
      ],
      "e": "شيء قديم."
     },
-    {
+    { "a": 0,
      "q": "How did Mercédès's eyes appear?",
      "o": [
       "softer, older and touched with sadness",
@@ -672,7 +672,7 @@ registerLesson({
      ],
      "e": "أكثر حزنًا ونعومة."
     },
-    {
+    { "a": 0,
      "q": "Why did the Count push the memory aside?",
      "o": [
       "the Count could not afford weakness",
@@ -682,7 +682,7 @@ registerLesson({
      ],
      "e": "لا مجال للضعف."
     },
-    {
+    { "a": 0,
      "q": "The Count's reputation included ...",
      "o": [
       "sudden acts of generosity and cold intelligence",
@@ -692,7 +692,7 @@ registerLesson({
      ],
      "e": "كرم وذكاء بارد."
     },
-    {
+    { "a": 0,
      "q": "At night, before the mirror, the Count still felt ...",
      "o": [
       "the shadow of Edmond Dantès",
@@ -707,7 +707,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Appearances mattered» in Paris means ...",
      "o": [
       "how things looked was important",
@@ -717,7 +717,7 @@ registerLesson({
      ],
      "e": "أهمية المظاهر."
     },
-    {
+    { "a": 0,
      "q": "«Connections» means ...",
      "o": [
       "useful people you know",
@@ -727,7 +727,7 @@ registerLesson({
      ],
      "e": "علاقات."
     },
-    {
+    { "a": 0,
      "q": "«Aristocracy» means ...",
      "o": [
       "the highest social class",
@@ -737,7 +737,7 @@ registerLesson({
      ],
      "e": "الأرستقراطية."
     },
-    {
+    { "a": 0,
      "q": "«Bitterness» means ...",
      "o": [
       "angry disappointment",
@@ -747,7 +747,7 @@ registerLesson({
      ],
      "e": "مرارة."
     },
-    {
+    { "a": 0,
      "q": "A «guardian» is someone who ...",
      "o": [
       "protects someone",
@@ -757,7 +757,7 @@ registerLesson({
      ],
      "e": "حامٍ."
     },
-    {
+    { "a": 0,
      "q": "«Reputation» means ...",
      "o": [
       "what people think of you",
@@ -767,7 +767,7 @@ registerLesson({
      ],
      "e": "سمعة."
     },
-    {
+    { "a": 0,
      "q": "A «weakness» is ...",
      "o": [
       "a fault or point of fragility",
@@ -777,7 +777,7 @@ registerLesson({
      ],
      "e": "ضعف."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 11: «At times, he appeared as the mysterious Count, charming and .......»",
      "o": [
       "untouchable",
@@ -787,7 +787,7 @@ registerLesson({
      ],
      "e": "From the book, page 11."
     },
-    {
+    { "a": 0,
      "q": "What does «he confessed his bitterness and greed» mean?",
      "o": [
       "اعترف بمرارته وطمعه",
@@ -797,7 +797,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 263–265."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 11: «Masks and ......: he had learned to play roles, to wear masks.»",
      "o": [
       "Disguises",
@@ -812,7 +812,7 @@ registerLesson({
   {
    "name": "Grammar in the chapter",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The world ... Edmond only by a different name.»",
      "o": [
       "knew",
@@ -822,7 +822,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«No one could discover where his fortune ... from.»",
      "o": [
       "came",
@@ -832,7 +832,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«He rented a house and ... it with paintings.»",
      "o": [
       "filled",
@@ -842,7 +842,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«Each mask ... him access to different worlds.»",
      "o": [
       "gave",
@@ -852,7 +852,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«He had friends, but he ... not love them.»",
      "o": [
       "did",
@@ -862,7 +862,7 @@ registerLesson({
      ],
      "e": "did not."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a relative clause correctly — in «A New Identity»?",
      "o": [
       "Caderousse, who had stayed silent, lived in misery.",
@@ -872,7 +872,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "«The more he played his roles, the more he felt himself ... .»",
      "o": [
       "changing",
@@ -882,7 +882,7 @@ registerLesson({
      ],
      "e": "changing."
     },
-    {
+    { "a": 0,
      "q": "«Some feared him; others admired him.» The semicolon joins ...",
      "o": [
       "two related clauses",
@@ -892,7 +892,7 @@ registerLesson({
      ],
      "e": "جملتان مرتبطتان."
     },
-    {
+    { "a": 0,
      "q": "«He decided Caderousse would not need punishment.» This is ...",
      "o": [
       "reported decision about the future in the past",
@@ -902,7 +902,7 @@ registerLesson({
      ],
      "e": "قرار في الماضي عن المستقبل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is in the passive — in «A New Identity»?",
      "o": [
       "The house was filled with rare paintings.",
@@ -917,7 +917,7 @@ registerLesson({
   {
    "name": "Theme and character",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which theme dominates Chapter 9?",
      "o": [
       "identity and disguise",
@@ -927,7 +927,7 @@ registerLesson({
      ],
      "e": "الهوية والتنكّر."
     },
-    {
+    { "a": 0,
      "q": "What does the mirror scene suggest?",
      "o": [
       "Edmond is split between two identities",
@@ -937,7 +937,7 @@ registerLesson({
      ],
      "e": "انقسام الهوية."
     },
-    {
+    { "a": 0,
      "q": "What does the Count's treatment of Caderousse show?",
      "o": [
       "he lets people destroy themselves",
@@ -947,7 +947,7 @@ registerLesson({
      ],
      "e": "ترك الناس لاختياراتهم."
     },
-    {
+    { "a": 0,
      "q": "What does his help to Maximilien show?",
      "o": [
       "he still rewards goodness",
@@ -957,7 +957,7 @@ registerLesson({
      ],
      "e": "مكافأة الخير."
     },
-    {
+    { "a": 0,
      "q": "How does wealth function in the chapter?",
      "o": [
       "as a weapon and a key",
@@ -967,7 +967,7 @@ registerLesson({
      ],
      "e": "سلاح ومفتاح."
     },
-    {
+    { "a": 0,
      "q": "What does Mercédès's reaction suggest?",
      "o": [
       "love and memory survive change",
@@ -977,7 +977,7 @@ registerLesson({
      ],
      "e": "بقاء الأثر."
     },
-    {
+    { "a": 0,
      "q": "What is the Count's attitude to his own feelings?",
      "o": [
       "he suppresses them as weakness",
@@ -987,7 +987,7 @@ registerLesson({
      ],
      "e": "كبت المشاعر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best describes the Count's inner state?",
      "o": [
       "He is powerful outside but a prisoner inside.",
@@ -997,7 +997,7 @@ registerLesson({
      ],
      "e": "قوة خارجية وسجن داخلي."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter suggest about revenge?",
      "o": [
       "it changes the person who seeks it",
@@ -1007,7 +1007,7 @@ registerLesson({
      ],
      "e": "الانتقام يغيّر صاحبه."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 11: «From the book, pages 11–13 (Chapter 9): Paris was a city where appearances .......»",
      "o": [
       "mattered",
@@ -1022,7 +1022,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: where did the Count rent a house?",
      "o": [
       "in the Champs-Élysées",
@@ -1032,7 +1032,7 @@ registerLesson({
      ],
      "e": "Champs-Élysées."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which priest identity did he use?",
      "o": [
       "Abbé Busoni",
@@ -1042,7 +1042,7 @@ registerLesson({
      ],
      "e": "بوزوني."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which English identity did he use?",
      "o": [
       "Lord Wilmore",
@@ -1052,7 +1052,7 @@ registerLesson({
      ],
      "e": "Wilmore."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what had Danglars become?",
      "o": [
       "a wealthy banker",
@@ -1062,7 +1062,7 @@ registerLesson({
      ],
      "e": "مصرفي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what had Fernand become?",
      "o": [
       "Count de Morcerf",
@@ -1072,7 +1072,7 @@ registerLesson({
      ],
      "e": "الكونت دي مورسيرف."
     },
-    {
+    { "a": 0,
      "q": "In the revision: whom did the Count secretly protect?",
      "o": [
       "Maximilien Morrel",
@@ -1082,7 +1082,7 @@ registerLesson({
      ],
      "e": "Maximilien."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Caderousse confess?",
      "o": [
       "he had watched Edmond's arrest and done nothing",
@@ -1092,7 +1092,7 @@ registerLesson({
      ],
      "e": "الاعتراف."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did the Count call money?",
      "o": [
       "a weapon sharper than any sword",
@@ -1102,7 +1102,7 @@ registerLesson({
      ],
      "e": "سلاح."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what was the Count's heart a prisoner of?",
      "o": [
       "revenge",
@@ -1112,7 +1112,7 @@ registerLesson({
      ],
      "e": "الانتقام."
     },
-    {
+    { "a": 0,
      "q": "In the revision: Chapter 9 is called ...",
      "o": [
       "A New Identity",

@@ -73,7 +73,7 @@ registerLesson({
   {
    "name": "Chapter events",
    "questions": [
-    {
+    { "a": 0,
      "q": "The name Monte Cristo became a symbol of ...",
      "o": [
       "destiny",
@@ -83,7 +83,7 @@ registerLesson({
      ],
      "e": "القدر."
     },
-    {
+    { "a": 0,
      "q": "The island became Edmond's ...",
      "o": [
       "refuge and secret base",
@@ -93,7 +93,7 @@ registerLesson({
      ],
      "e": "ملجأ وقاعدة."
     },
-    {
+    { "a": 0,
      "q": "When Edmond returned to the island, he came as ...",
      "o": [
       "the master of untold riches",
@@ -103,7 +103,7 @@ registerLesson({
      ],
      "e": "سيد الثروة."
     },
-    {
+    { "a": 0,
      "q": "The hired sailors thought Edmond was ...",
      "o": [
       "a rich adventurer wanting a private place",
@@ -113,7 +113,7 @@ registerLesson({
      ],
      "e": "مغامر ثري."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond find in the secret caverns?",
      "o": [
       "mountains of coins, diamonds, rubies and pearls",
@@ -123,7 +123,7 @@ registerLesson({
      ],
      "e": "الكنز."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond build on the island?",
      "o": [
       "hidden storerooms, secret locks and a hidden dock",
@@ -133,7 +133,7 @@ registerLesson({
      ],
      "e": "مخازن وأرصفة."
     },
-    {
+    { "a": 0,
      "q": "What title did Edmond choose?",
      "o": [
       "Count of Monte Cristo",
@@ -143,7 +143,7 @@ registerLesson({
      ],
      "e": "الكونت."
     },
-    {
+    { "a": 0,
      "q": "Where did Edmond plan to go next?",
      "o": [
       "Paris",
@@ -153,7 +153,7 @@ registerLesson({
      ],
      "e": "باريس."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond do with a handful of golden coins?",
      "o": [
       "he let them fall into the waves",
@@ -163,7 +163,7 @@ registerLesson({
      ],
      "e": "أسقطها في الأمواج."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond divide his treasure before leaving?",
      "o": [
       "into parts in different banks across Europe",
@@ -178,7 +178,7 @@ registerLesson({
   {
    "name": "Details and reasons",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why did Edmond return to the island?",
      "o": [
       "to turn it into a base for his plans",
@@ -188,7 +188,7 @@ registerLesson({
      ],
      "e": "قاعدة لخططه."
     },
-    {
+    { "a": 0,
      "q": "Why did the smugglers not know what the island meant to Edmond?",
      "o": [
       "they thought it was only a hiding place for cargo",
@@ -198,7 +198,7 @@ registerLesson({
      ],
      "e": "لم يعرفوا."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond create secret passages?",
      "o": [
       "to move small amounts without suspicion",
@@ -208,7 +208,7 @@ registerLesson({
      ],
      "e": "نقل المال سرًّا."
     },
-    {
+    { "a": 0,
      "q": "Why was mystery part of his weapon?",
      "o": [
       "people would never know the full size of his fortune",
@@ -218,7 +218,7 @@ registerLesson({
      ],
      "e": "الغموض سلاح."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond choose the title «Count»?",
      "o": [
       "a count had power, respect and influence in society",
@@ -228,7 +228,7 @@ registerLesson({
      ],
      "e": "قوة ومكانة."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond practise on the island?",
      "o": [
       "noble manners, calm speech and controlled movements",
@@ -238,7 +238,7 @@ registerLesson({
      ],
      "e": "اللباقة."
     },
-    {
+    { "a": 0,
      "q": "What did the treasure give Edmond, and what did it not give?",
      "o": [
       "freedom but not peace",
@@ -248,7 +248,7 @@ registerLesson({
      ],
      "e": "حرية بلا سلام."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond use his wealth to gain power?",
      "o": [
       "he lent money, funded ships and made investments",
@@ -258,7 +258,7 @@ registerLesson({
      ],
      "e": "استثمارات."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond place his money in different banks?",
      "o": [
       "so no single government or thief could take everything",
@@ -268,7 +268,7 @@ registerLesson({
      ],
      "e": "توزيع المخاطر."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond pay experts for documents?",
      "o": [
       "to prove noble ancestry",
@@ -283,7 +283,7 @@ registerLesson({
   {
    "name": "The oath",
    "questions": [
-    {
+    { "a": 0,
      "q": "What did Edmond whisper as the coins fell into the waves?",
      "o": [
       "«Gold is nothing without purpose.»",
@@ -293,7 +293,7 @@ registerLesson({
      ],
      "e": "العبارة."
     },
-    {
+    { "a": 0,
      "q": "Whom did Edmond swear to reward?",
      "o": [
       "the faithful",
@@ -303,7 +303,7 @@ registerLesson({
      ],
      "e": "الأمناء."
     },
-    {
+    { "a": 0,
      "q": "Whom did Edmond swear to punish?",
      "o": [
       "the wicked",
@@ -313,7 +313,7 @@ registerLesson({
      ],
      "e": "الأشرار."
     },
-    {
+    { "a": 0,
      "q": "Which three names did Edmond mention in his oath?",
      "o": [
       "Danglars, Fernand and Villefort",
@@ -323,7 +323,7 @@ registerLesson({
      ],
      "e": "الأعداء الثلاثة."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond say he was no longer?",
      "o": [
       "Edmond Dantès",
@@ -333,7 +333,7 @@ registerLesson({
      ],
      "e": "إدمون دانتيس."
     },
-    {
+    { "a": 0,
      "q": "What did the oath give Edmond?",
      "o": [
       "strength",
@@ -343,7 +343,7 @@ registerLesson({
      ],
      "e": "قوة."
     },
-    {
+    { "a": 0,
      "q": "What does «Gold is nothing without purpose» mean?",
      "o": [
       "money is useless unless it is used for a goal",
@@ -353,7 +353,7 @@ registerLesson({
      ],
      "e": "المعنى."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond throw coins into the sea?",
      "o": [
       "as a symbolic act with his oath",
@@ -363,7 +363,7 @@ registerLesson({
      ],
      "e": "فعل رمزي."
     },
-    {
+    { "a": 0,
      "q": "What did the waves do with the gold?",
      "o": [
       "they carried it away",
@@ -373,7 +373,7 @@ registerLesson({
      ],
      "e": "حملته."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the oath?",
      "o": [
       "solemn",
@@ -388,7 +388,7 @@ registerLesson({
   {
    "name": "The transformation",
    "questions": [
-    {
+    { "a": 0,
      "q": "Whom had the young sailor dreamed of marrying?",
      "o": [
       "Mercédès",
@@ -398,7 +398,7 @@ registerLesson({
      ],
      "e": "Mercédès."
     },
-    {
+    { "a": 0,
      "q": "Where was that young man «destroyed»?",
      "o": [
       "in the dark prison of Château d'If",
@@ -408,7 +408,7 @@ registerLesson({
      ],
      "e": "في السجن."
     },
-    {
+    { "a": 0,
      "q": "What kind of man was born on the island?",
      "o": [
       "mysterious, wealthy and untouchable",
@@ -418,7 +418,7 @@ registerLesson({
      ],
      "e": "غامض وثري."
     },
-    {
+    { "a": 0,
      "q": "Why could a count move freely in Parisian society?",
      "o": [
       "sailors had no place there, but counts had influence",
@@ -428,7 +428,7 @@ registerLesson({
      ],
      "e": "مكانة الكونت."
     },
-    {
+    { "a": 0,
      "q": "Where had Edmond studied noble manners?",
      "o": [
       "in Italy and France",
@@ -438,7 +438,7 @@ registerLesson({
      ],
      "e": "إيطاليا وفرنسا."
     },
-    {
+    { "a": 0,
      "q": "His face became ...",
      "o": [
       "unreadable",
@@ -448,7 +448,7 @@ registerLesson({
      ],
      "e": "لا تُقرأ تعبيراته."
     },
-    {
+    { "a": 0,
      "q": "What kind of mask was Edmond creating?",
      "o": [
       "one no enemy could see through",
@@ -458,7 +458,7 @@ registerLesson({
      ],
      "e": "قناع محصّن."
     },
-    {
+    { "a": 0,
      "q": "In Rome, what role did Edmond play?",
      "o": [
       "a rich banker",
@@ -468,7 +468,7 @@ registerLesson({
      ],
      "e": "مصرفي ثري."
     },
-    {
+    { "a": 0,
      "q": "In Paris, what did Edmond appear as?",
      "o": [
       "a foreign aristocrat",
@@ -478,7 +478,7 @@ registerLesson({
      ],
      "e": "أرستقراطي أجنبي."
     },
-    {
+    { "a": 0,
      "q": "What did the «game of masks» show Edmond?",
      "o": [
       "how easily society could be deceived",
@@ -493,7 +493,7 @@ registerLesson({
   {
    "name": "Memories and doubts",
    "questions": [
-    {
+    { "a": 0,
      "q": "Even with the treasure, Edmond could not escape ...",
      "o": [
       "his memories",
@@ -503,7 +503,7 @@ registerLesson({
      ],
      "e": "ذكرياته."
     },
-    {
+    { "a": 0,
      "q": "Which memory is NOT mentioned?",
      "o": [
       "his wedding day",
@@ -513,7 +513,7 @@ registerLesson({
      ],
      "e": "يوم زفافه."
     },
-    {
+    { "a": 0,
      "q": "The treasure gave him freedom but not ...",
      "o": [
       "peace",
@@ -523,7 +523,7 @@ registerLesson({
      ],
      "e": "سلامًا."
     },
-    {
+    { "a": 0,
      "q": "What would bring Edmond peace, according to the chapter?",
      "o": [
       "justice",
@@ -533,7 +533,7 @@ registerLesson({
      ],
      "e": "العدالة."
     },
-    {
+    { "a": 0,
      "q": "What did Faria warn Edmond about?",
      "o": [
       "letting hatred eat his heart",
@@ -543,7 +543,7 @@ registerLesson({
      ],
      "e": "الكراهية."
     },
-    {
+    { "a": 0,
      "q": "What questions troubled Edmond?",
      "o": [
       "whether he was becoming too focused on revenge",
@@ -553,7 +553,7 @@ registerLesson({
      ],
      "e": "الانتقام."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond justify his plans to himself?",
      "o": [
       "he was carrying out justice where the law had failed",
@@ -563,7 +563,7 @@ registerLesson({
      ],
      "e": "العدالة."
     },
-    {
+    { "a": 0,
      "q": "What did a part of Edmond fear?",
      "o": [
       "that he was slowly turning into something darker",
@@ -573,7 +573,7 @@ registerLesson({
      ],
      "e": "الظلام الداخلي."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond describe himself in this chapter?",
      "o": [
       "as the instrument of justice",
@@ -583,7 +583,7 @@ registerLesson({
      ],
      "e": "أداة العدالة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best shows Edmond's inner conflict?",
      "o": [
       "He told himself he sought justice, yet feared revenge was consuming him.",
@@ -598,7 +598,7 @@ registerLesson({
   {
    "name": "Leaving the island",
    "questions": [
-    {
+    { "a": 0,
      "q": "How did Edmond leave Monte Cristo?",
      "o": [
       "on his yacht",
@@ -608,7 +608,7 @@ registerLesson({
      ],
      "e": "بيخته."
     },
-    {
+    { "a": 0,
      "q": "What did the island stand behind him like?",
      "o": [
       "a silent guardian",
@@ -618,7 +618,7 @@ registerLesson({
      ],
      "e": "حارس صامت."
     },
-    {
+    { "a": 0,
      "q": "Where did his enemies build their lives?",
      "o": [
       "in Paris",
@@ -628,7 +628,7 @@ registerLesson({
      ],
      "e": "باريس."
     },
-    {
+    { "a": 0,
      "q": "How is Edmond described as he sails away?",
      "o": [
       "as the mysterious Count of Monte Cristo",
@@ -638,7 +638,7 @@ registerLesson({
      ],
      "e": "الكونت الغامض."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond swear to do with the treasure as the coins fell into the waves?",
      "o": [
       "أن يكافئ الأوفياء ويعاقب الأشرار",
@@ -648,7 +648,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 259–261."
     },
-    {
+    { "a": 0,
      "q": "What would remain Edmond's secret?",
      "o": [
       "the island",
@@ -658,7 +658,7 @@ registerLesson({
      ],
      "e": "الجزيرة."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the ending of the chapter?",
      "o": [
       "anticipatory",
@@ -668,7 +668,7 @@ registerLesson({
      ],
      "e": "مشوب بالترقّب."
     },
-    {
+    { "a": 0,
      "q": "What does «his kingdom» refer to?",
      "o": [
       "the island and his secret base",
@@ -678,7 +678,7 @@ registerLesson({
      ],
      "e": "الجزيرة."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond leave on the island?",
      "o": [
       "his secret, his fortress and his name",
@@ -688,7 +688,7 @@ registerLesson({
      ],
      "e": "سرّه وحصنه."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of Chapter 8?",
      "o": [
       "Edmond turns the island into his base and becomes the Count, ready for Paris.",
@@ -703,7 +703,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "A «refuge» is ...",
      "o": [
       "a safe place",
@@ -713,7 +713,7 @@ registerLesson({
      ],
      "e": "ملجأ."
     },
-    {
+    { "a": 0,
      "q": "A «fortress» is ...",
      "o": [
       "a strong, protected building",
@@ -723,7 +723,7 @@ registerLesson({
      ],
      "e": "حصن."
     },
-    {
+    { "a": 0,
      "q": "«Barren» rocks are ...",
      "o": [
       "bare, with no plants",
@@ -733,7 +733,7 @@ registerLesson({
      ],
      "e": "قاحلة."
     },
-    {
+    { "a": 0,
      "q": "«Caverns» are ...",
      "o": [
       "large caves",
@@ -743,7 +743,7 @@ registerLesson({
      ],
      "e": "كهوف."
     },
-    {
+    { "a": 0,
      "q": "An «unreadable» face shows ...",
      "o": [
       "no clear emotion",
@@ -753,7 +753,7 @@ registerLesson({
      ],
      "e": "بلا تعبير واضح."
     },
-    {
+    { "a": 0,
      "q": "«Ancestry» refers to ...",
      "o": [
       "your family line",
@@ -763,7 +763,7 @@ registerLesson({
      ],
      "e": "نسب."
     },
-    {
+    { "a": 0,
      "q": "An «oath» is ...",
      "o": [
       "a serious promise",
@@ -773,7 +773,7 @@ registerLesson({
      ],
      "e": "قسم."
     },
-    {
+    { "a": 0,
      "q": "«Investments» are ...",
      "o": [
       "money put into business to gain more",
@@ -783,7 +783,7 @@ registerLesson({
      ],
      "e": "استثمارات."
     },
-    {
+    { "a": 0,
      "q": "An «aristocrat» is ...",
      "o": [
       "a noble person",
@@ -793,7 +793,7 @@ registerLesson({
      ],
      "e": "أرستقراطي."
     },
-    {
+    { "a": 0,
      "q": "A «guardian» is ...",
      "o": [
       "someone or something that protects",
@@ -808,7 +808,7 @@ registerLesson({
   {
    "name": "Grammar in the chapter",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Edmond ... to the island once again.»",
      "o": [
       "returned",
@@ -818,7 +818,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«The smugglers had no idea that their trip ... his life.»",
      "o": [
       "had changed",
@@ -828,7 +828,7 @@ registerLesson({
      ],
      "e": "past perfect."
     },
-    {
+    { "a": 0,
      "q": "«He ordered them ... the supplies.»",
      "o": [
       "to unload",
@@ -838,7 +838,7 @@ registerLesson({
      ],
      "e": "order + to."
     },
-    {
+    { "a": 0,
      "q": "«Jewels were sorted and gold ... .»",
      "o": [
       "was weighed",
@@ -848,7 +848,7 @@ registerLesson({
      ],
      "e": "passive."
     },
-    {
+    { "a": 0,
      "q": "«He prepared secret passages ... small amounts without suspicion.»",
      "o": [
       "to move",
@@ -858,7 +858,7 @@ registerLesson({
      ],
      "e": "to + مصدر."
     },
-    {
+    { "a": 0,
      "q": "«No matter how many times he looked, he ... believe it was real.»",
      "o": [
       "could hardly",
@@ -868,7 +868,7 @@ registerLesson({
      ],
      "e": "could hardly."
     },
-    {
+    { "a": 0,
      "q": "In «The Island of Monte Cristo»: which sentence uses a relative clause correctly?",
      "o": [
       "The island where the treasure rested became his base.",
@@ -878,7 +878,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "«A count could move freely in society, ... a sailor could not.»",
      "o": [
       "while",
@@ -888,7 +888,7 @@ registerLesson({
      ],
      "e": "while."
     },
-    {
+    { "a": 0,
      "q": "«He told himself he was not seeking pleasure but ... justice.»",
      "o": [
       "carrying out",
@@ -898,7 +898,7 @@ registerLesson({
      ],
      "e": "carrying out."
     },
-    {
+    { "a": 0,
      "q": "In «The Island of Monte Cristo»: which sentence is in the passive?",
      "o": [
       "The treasure was divided into parts.",
@@ -913,7 +913,7 @@ registerLesson({
   {
    "name": "Theme and symbol",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does the island symbolise?",
      "o": [
       "Edmond's secret power and freedom",
@@ -923,7 +923,7 @@ registerLesson({
      ],
      "e": "القوة السرية."
     },
-    {
+    { "a": 0,
      "q": "What does the treasure symbolise?",
      "o": [
       "power, freedom and the promise of revenge",
@@ -933,7 +933,7 @@ registerLesson({
      ],
      "e": "القوة والوعد."
     },
-    {
+    { "a": 0,
      "q": "What does the mask symbolise?",
      "o": [
       "a new identity that hides the past",
@@ -943,7 +943,7 @@ registerLesson({
      ],
      "e": "الهوية الجديدة."
     },
-    {
+    { "a": 0,
      "q": "What does the falling gold into the waves symbolise?",
      "o": [
       "money gaining meaning through purpose",
@@ -953,7 +953,7 @@ registerLesson({
      ],
      "e": "المعنى والهدف."
     },
-    {
+    { "a": 0,
      "q": "What theme is strongest in Edmond's doubts?",
      "o": [
       "the danger of revenge",
@@ -963,7 +963,7 @@ registerLesson({
      ],
      "e": "خطر الانتقام."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's «unreadable face» suggest?",
      "o": [
       "he has learned to hide his feelings",
@@ -973,7 +973,7 @@ registerLesson({
      ],
      "e": "إخفاء المشاعر."
     },
-    {
+    { "a": 0,
      "q": "What is the chapter's view of society?",
      "o": [
       "it can easily be deceived by appearances",
@@ -983,7 +983,7 @@ registerLesson({
      ],
      "e": "خداع المظاهر."
     },
-    {
+    { "a": 0,
      "q": "Why does Edmond keep his fortune's size secret?",
      "o": [
       "mystery makes him stronger and safer",
@@ -993,7 +993,7 @@ registerLesson({
      ],
      "e": "الغموض قوة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best describes Edmond at the end of the chapter?",
      "o": [
       "He is powerful and prepared, but not at peace.",
@@ -1003,7 +1003,7 @@ registerLesson({
      ],
      "e": "قوي غير مطمئن."
     },
-    {
+    { "a": 0,
      "q": "What is the chapter mostly about?",
      "o": [
       "preparation and transformation",
@@ -1018,7 +1018,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what did the island become for Edmond?",
      "o": [
       "his refuge and secret base",
@@ -1028,7 +1028,7 @@ registerLesson({
      ],
      "e": "ملجأ وقاعدة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who did the sailors think Edmond was?",
      "o": [
       "a rich adventurer",
@@ -1038,7 +1038,7 @@ registerLesson({
      ],
      "e": "مغامر ثري."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Edmond find in the caverns?",
      "o": [
       "coins, diamonds, rubies and pearls",
@@ -1048,7 +1048,7 @@ registerLesson({
      ],
      "e": "الكنز."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Edmond swear on the rock?",
      "o": [
       "to reward the faithful and punish the wicked",
@@ -1058,7 +1058,7 @@ registerLesson({
      ],
      "e": "القسم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where did he place his money?",
      "o": [
       "in different banks across Europe",
@@ -1068,7 +1068,7 @@ registerLesson({
      ],
      "e": "بنوك أوروبا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did experts create for him?",
      "o": [
       "documents proving noble ancestry",
@@ -1078,7 +1078,7 @@ registerLesson({
      ],
      "e": "وثائق النسب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Faria warn him about?",
      "o": [
       "hatred eating his heart",
@@ -1088,7 +1088,7 @@ registerLesson({
      ],
      "e": "الكراهية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where did Edmond sail at the end?",
      "o": [
       "to Paris",
@@ -1098,7 +1098,7 @@ registerLesson({
      ],
      "e": "باريس."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «refuge» mean?",
      "o": [
       "a safe place",
@@ -1108,7 +1108,7 @@ registerLesson({
      ],
      "e": "ملجأ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: Chapter 8 is called ...",
      "o": [
       "The Island of Monte Cristo",

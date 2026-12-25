@@ -82,7 +82,7 @@ registerLesson({
   {
    "name": "Listening: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which two civilizations did the tourist visit?",
      "o": [
       "Egypt and Greece",
@@ -92,7 +92,7 @@ registerLesson({
      ],
      "e": "مصر واليونان."
     },
-    {
+    { "a": 0,
      "q": "Where was Tutankhamun's tomb discovered?",
      "o": [
       "in the Valley of the Kings",
@@ -102,7 +102,7 @@ registerLesson({
      ],
      "e": "وادي الملوك."
     },
-    {
+    { "a": 0,
      "q": "What famous temple did the tourist see in Athens?",
      "o": [
       "the Parthenon",
@@ -112,7 +112,7 @@ registerLesson({
      ],
      "e": "البارثينون."
     },
-    {
+    { "a": 0,
      "q": "What did the tourist eat in Greece?",
      "o": [
       "Greek food such as local dishes",
@@ -122,7 +122,7 @@ registerLesson({
      ],
      "e": "أطعمة يونانية."
     },
-    {
+    { "a": 0,
      "q": "What do the two civilizations have in common?",
      "o": [
       "both are remembered for art and culture",
@@ -132,7 +132,7 @@ registerLesson({
      ],
      "e": "الفن والثقافة."
     },
-    {
+    { "a": 0,
      "q": "Which Egyptian site is mentioned?",
      "o": [
       "the Temple of Karnak",
@@ -142,7 +142,7 @@ registerLesson({
      ],
      "e": "معبد الكرنك."
     },
-    {
+    { "a": 0,
      "q": "Which Greek site is mentioned?",
      "o": [
       "the Acropolis",
@@ -152,7 +152,7 @@ registerLesson({
      ],
      "e": "الأكروبول."
     },
-    {
+    { "a": 0,
      "q": "What kind of text is «A Tourist Diary»?",
      "o": [
       "a personal record of a journey",
@@ -162,7 +162,7 @@ registerLesson({
      ],
      "e": "مذكّرات رحلة."
     },
-    {
+    { "a": 0,
      "q": "Which country has the Valley of the Kings?",
      "o": [
       "Egypt",
@@ -172,7 +172,7 @@ registerLesson({
      ],
      "e": "مصر."
     },
-    {
+    { "a": 0,
      "q": "Which city has the Parthenon?",
      "o": [
       "Athens",
@@ -242,7 +242,7 @@ registerLesson({
   {
    "name": "Active or passive? (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Egypt borders three countries.» This is ...",
      "o": [
       "active",
@@ -252,7 +252,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "«The Suez Canal was opened in 1869.» This is ...",
      "o": [
       "passive",
@@ -262,7 +262,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«Tourists visit the Pyramids every year.» This is ...",
      "o": [
       "active",
@@ -272,7 +272,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "«Arabic is spoken throughout Egypt.» This is ...",
      "o": [
       "passive",
@@ -282,7 +282,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«The Nile River has been called Egypt's lifeline.» This is ...",
      "o": [
       "passive",
@@ -292,7 +292,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is passive (1)?",
      "o": [
       "The tomb was discovered in 1922.",
@@ -302,7 +302,7 @@ registerLesson({
      ],
      "e": "was discovered."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is active (1)?",
      "o": [
       "The tourist visited the Acropolis.",
@@ -312,7 +312,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is passive (2)?",
      "o": [
       "Greek food was enjoyed by the tourist.",
@@ -322,7 +322,7 @@ registerLesson({
      ],
      "e": "was enjoyed."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is active (2)?",
      "o": [
       "Ships carry millions of tons through the canal.",
@@ -332,7 +332,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is passive (3)?",
      "o": [
       "The Pyramids are visited by thousands of tourists.",
@@ -347,7 +347,7 @@ registerLesson({
   {
    "name": "Active → passive (b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Ferdinand de Lesseps designed the Suez Canal.» → The Suez Canal ...",
      "o": [
       "was designed by Ferdinand de Lesseps",
@@ -357,7 +357,7 @@ registerLesson({
      ],
      "e": "was designed by."
     },
-    {
+    { "a": 0,
      "q": "«Workers completed the project in 1869.» → The project ...",
      "o": [
       "was completed in 1869",
@@ -367,7 +367,7 @@ registerLesson({
      ],
      "e": "was completed."
     },
-    {
+    { "a": 0,
      "q": "«Ships carry millions of tons of cargo through the canal.» → Millions of tons of cargo ...",
      "o": [
       "are carried through the canal",
@@ -377,7 +377,7 @@ registerLesson({
      ],
      "e": "are carried."
     },
-    {
+    { "a": 0,
      "q": "«Ancient Egyptians built the Pyramids.» → The Pyramids ...",
      "o": [
       "were built by ancient Egyptians",
@@ -387,7 +387,7 @@ registerLesson({
      ],
      "e": "were built."
     },
-    {
+    { "a": 0,
      "q": "«Tourists visit the Valley of the Kings.» → The Valley of the Kings ...",
      "o": [
       "is visited by tourists",
@@ -397,7 +397,7 @@ registerLesson({
      ],
      "e": "is visited."
     },
-    {
+    { "a": 0,
      "q": "«The packages are being delivered by the delivery service.» — ما نوع الجملة؟",
      "o": [
       "مبني للمجهول",
@@ -407,7 +407,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "«They played the new song on the radio.» — ما نوع الجملة؟",
      "o": [
       "مبني للمعلوم",
@@ -417,7 +417,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "«The Egyptian government collects significant revenue from canal fees.» — ما نوع الجملة؟",
      "o": [
       "مبني للمعلوم",
@@ -427,7 +427,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "«The chef prepared a meal.» → A meal ...",
      "o": [
       "was prepared by the chef",
@@ -437,7 +437,7 @@ registerLesson({
      ],
      "e": "was prepared."
     },
-    {
+    { "a": 0,
      "q": "«Fans enjoyed the concert.» → The concert ...",
      "o": [
       "was enjoyed by fans",
@@ -452,7 +452,7 @@ registerLesson({
   {
    "name": "Passive → active (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The concert was enjoyed by thousands of fans.» — من الذي قام بالفعل في المعنى؟",
      "o": [
       "thousands of fans",
@@ -462,7 +462,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "«The packages are being delivered by the delivery service.» — ما صيغة الفعل (are being delivered)؟",
      "o": [
       "مضارع مبني للمجهول في صيغة الاستمرار",
@@ -472,7 +472,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "«The Pyramids were built by ancient Egyptians thousands of years ago.» — من الفاعل في الأصل؟",
      "o": [
       "ancient Egyptians",
@@ -482,7 +482,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "«This portrait has been drawn by my sister.» → My sister ...",
      "o": [
       "has drawn this portrait",
@@ -492,7 +492,7 @@ registerLesson({
      ],
      "e": "has drawn."
     },
-    {
+    { "a": 0,
      "q": "«The Pyramids were built by the Egyptians.» → The Egyptians ...",
      "o": [
       "built the Pyramids",
@@ -502,7 +502,7 @@ registerLesson({
      ],
      "e": "built."
     },
-    {
+    { "a": 0,
      "q": "«Arabic is spoken by millions.» → Millions ...",
      "o": [
       "speak Arabic",
@@ -512,7 +512,7 @@ registerLesson({
      ],
      "e": "speak."
     },
-    {
+    { "a": 0,
      "q": "«The Suez Canal was constructed in the 19th century and transformed global shipping.» — ما نوع (was constructed)؟",
      "o": [
       "ماض مبني للمجهول",
@@ -522,7 +522,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "«The canal was opened by Lesseps's company.» → Lesseps's company ...",
      "o": [
       "opened the canal",
@@ -532,7 +532,7 @@ registerLesson({
      ],
      "e": "opened."
     },
-    {
+    { "a": 0,
      "q": "«The concert was enjoyed by thousands of fans.» — What is the correct active form?",
      "o": [
       "Thousands of fans enjoyed the concert.",
@@ -542,7 +542,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "Why is the active voice often clearer?",
      "o": [
       "it names who did the action",
@@ -557,7 +557,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The new library ... last year.",
      "o": [
       "was built",
@@ -567,7 +567,7 @@ registerLesson({
      ],
      "e": "was built."
     },
-    {
+    { "a": 0,
      "q": "The chef ... a five-star meal.",
      "o": [
       "has prepared",
@@ -577,7 +577,7 @@ registerLesson({
      ],
      "e": "has prepared."
     },
-    {
+    { "a": 0,
      "q": "The packages ... by the delivery service.",
      "o": [
       "are being delivered",
@@ -587,7 +587,7 @@ registerLesson({
      ],
      "e": "are being delivered."
     },
-    {
+    { "a": 0,
      "q": "They ... the new song on the radio.",
      "o": [
       "played",
@@ -597,7 +597,7 @@ registerLesson({
      ],
      "e": "played."
     },
-    {
+    { "a": 0,
      "q": "The concert ... by thousands of fans.",
      "o": [
       "was enjoyed",
@@ -607,7 +607,7 @@ registerLesson({
      ],
      "e": "was enjoyed."
     },
-    {
+    { "a": 0,
      "q": "The tomb ... in 1922.",
      "o": [
       "was discovered",
@@ -617,7 +617,7 @@ registerLesson({
      ],
      "e": "was discovered."
     },
-    {
+    { "a": 0,
      "q": "Tourists ... the temple every morning.",
      "o": [
       "visit",
@@ -627,7 +627,7 @@ registerLesson({
      ],
      "e": "visit."
     },
-    {
+    { "a": 0,
      "q": "The bridge ... at the moment.",
      "o": [
       "is being repaired",
@@ -637,7 +637,7 @@ registerLesson({
      ],
      "e": "is being repaired."
     },
-    {
+    { "a": 0,
      "q": "Millions of tons of cargo ... through the canal every year.",
      "o": [
       "are carried",
@@ -647,7 +647,7 @@ registerLesson({
      ],
      "e": "are carried."
     },
-    {
+    { "a": 0,
      "q": "Someone ... my bag on the train.",
      "o": [
       "stole",
@@ -662,7 +662,7 @@ registerLesson({
   {
    "name": "Complete the text (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Egypt ... (situate) at the crossroads of Africa and Asia.»",
      "o": [
       "is situated",
@@ -672,7 +672,7 @@ registerLesson({
      ],
      "e": "is situated."
     },
-    {
+    { "a": 0,
      "q": "«The country ... (border) by Libya to the west and Sudan to the south.»",
      "o": [
       "is bordered",
@@ -682,7 +682,7 @@ registerLesson({
      ],
      "e": "is bordered."
     },
-    {
+    { "a": 0,
      "q": "«The Suez Canal ... (construct) in the 19th century.»",
      "o": [
       "was constructed",
@@ -692,7 +692,7 @@ registerLesson({
      ],
      "e": "was constructed."
     },
-    {
+    { "a": 0,
      "q": "«... and ... (transform) global shipping.»",
      "o": [
       "transformed",
@@ -702,7 +702,7 @@ registerLesson({
      ],
      "e": "transformed."
     },
-    {
+    { "a": 0,
      "q": "«Today, thousands of ships ... (pass) through the canal each year.»",
      "o": [
       "pass",
@@ -712,7 +712,7 @@ registerLesson({
      ],
      "e": "pass."
     },
-    {
+    { "a": 0,
      "q": "«The Egyptian government ... (collect) significant revenue from canal fees.»",
      "o": [
       "collects",
@@ -722,7 +722,7 @@ registerLesson({
      ],
      "e": "collects."
     },
-    {
+    { "a": 0,
      "q": "Why is the passive used in «Egypt is situated at the crossroads»?",
      "o": [
       "the position is the important information, not the doer",
@@ -732,7 +732,7 @@ registerLesson({
      ],
      "e": "التركيز على الموقع."
     },
-    {
+    { "a": 0,
      "q": "Why is the active used in «thousands of ships pass through the canal»?",
      "o": [
       "the doer (ships) is the important information",
@@ -742,7 +742,7 @@ registerLesson({
      ],
      "e": "الفاعل مهم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the canal is passive?",
      "o": [
       "The canal was constructed in the 19th century.",
@@ -752,7 +752,7 @@ registerLesson({
      ],
      "e": "was constructed."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about revenue is active?",
      "o": [
       "The government collects revenue.",
@@ -767,7 +767,7 @@ registerLesson({
   {
    "name": "Find and correct the mistake (5)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Correct: «The Pyramids built by ancient Egyptians thousands of years ago.»",
      "o": [
       "The Pyramids were built by ancient Egyptians thousands of years ago.",
@@ -777,7 +777,7 @@ registerLesson({
      ],
      "e": "were built."
     },
-    {
+    { "a": 0,
      "q": "Correct: «Many tourists are visited the Nile River every year.»",
      "o": [
       "Many tourists visit the Nile River every year.",
@@ -787,7 +787,7 @@ registerLesson({
      ],
      "e": "visit (معلوم)."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The tomb was discover in 1922.»",
      "o": [
       "The tomb was discovered in 1922.",
@@ -797,7 +797,7 @@ registerLesson({
      ],
      "e": "was discovered."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The temple is visited by tourists every day by them.»",
      "o": [
       "The temple is visited by tourists every day.",
@@ -807,7 +807,7 @@ registerLesson({
      ],
      "e": "حذف التكرار."
     },
-    {
+    { "a": 0,
      "q": "Correct: «A new museum will opened next year.»",
      "o": [
       "A new museum will be opened next year.",
@@ -817,7 +817,7 @@ registerLesson({
      ],
      "e": "will be opened."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The song was wrote by a famous singer.»",
      "o": [
       "The song was written by a famous singer.",
@@ -827,7 +827,7 @@ registerLesson({
      ],
      "e": "was written."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The canal is opened in 1869.»",
      "o": [
       "The canal was opened in 1869.",
@@ -837,7 +837,7 @@ registerLesson({
      ],
      "e": "was opened."
     },
-    {
+    { "a": 0,
      "q": "Correct: «Greek food was enjoy by the tourist.»",
      "o": [
       "Greek food was enjoyed by the tourist.",
@@ -847,7 +847,7 @@ registerLesson({
      ],
      "e": "was enjoyed."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The Pyramids are visited for thousands of tourists.»",
      "o": [
       "The Pyramids are visited by thousands of tourists.",
@@ -857,7 +857,7 @@ registerLesson({
      ],
      "e": "by للفاعل."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The project was completed by workers in 1869 year.»",
      "o": [
       "The project was completed by workers in 1869.",
@@ -872,7 +872,7 @@ registerLesson({
   {
    "name": "Writing a tourist diary",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which point of view suits a diary?",
      "o": [
       "first person (I)",
@@ -882,7 +882,7 @@ registerLesson({
      ],
      "e": "ضمير المتكلّم."
     },
-    {
+    { "a": 0,
      "q": "Which tense usually dominates a diary about a past trip?",
      "o": [
       "the past simple",
@@ -892,7 +892,7 @@ registerLesson({
      ],
      "e": "الماضي البسيط."
     },
-    {
+    { "a": 0,
      "q": "Which sentence belongs in a diary about Egypt?",
      "o": [
       "Today I saw the Temple of Karnak and it was enormous.",
@@ -902,7 +902,7 @@ registerLesson({
      ],
      "e": "جملة شخصية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a personal feeling?",
      "o": [
       "Standing in the Valley of the Kings gave me goosebumps.",
@@ -912,7 +912,7 @@ registerLesson({
      ],
      "e": "شعور شخصي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the passive correctly in a diary?",
      "o": [
       "The tomb was discovered in 1922 by Howard Carter.",
@@ -922,7 +922,7 @@ registerLesson({
      ],
      "e": "was discovered."
     },
-    {
+    { "a": 0,
      "q": "Which detail makes a diary more vivid?",
      "o": [
       "the taste of local food and the sound of the streets",
@@ -932,7 +932,7 @@ registerLesson({
      ],
      "e": "تفاصيل حسّية."
     },
-    {
+    { "a": 0,
      "q": "How should a diary entry start?",
      "o": [
       "with a date or a time phrase",
@@ -942,7 +942,7 @@ registerLesson({
      ],
      "e": "تاريخ أو ظرف زمن."
     },
-    {
+    { "a": 0,
      "q": "Which sentence compares two civilizations?",
      "o": [
       "Both Egypt and Greece are remembered for art and culture.",
@@ -952,7 +952,7 @@ registerLesson({
      ],
      "e": "مقارنة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence would end a diary entry well?",
      "o": [
       "I will never forget this day.",
@@ -962,7 +962,7 @@ registerLesson({
      ],
      "e": "خاتمة شخصية."
     },
-    {
+    { "a": 0,
      "q": "Why do readers enjoy diaries?",
      "o": [
       "they feel the writer's real experience and emotions",
@@ -977,7 +977,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which two civilizations did the tourist visit?",
      "o": [
       "Egypt and Greece",
@@ -987,7 +987,7 @@ registerLesson({
      ],
      "e": "مصر واليونان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where was Tutankhamun's tomb discovered?",
      "o": [
       "the Valley of the Kings",
@@ -997,7 +997,7 @@ registerLesson({
      ],
      "e": "وادي الملوك."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the passive structure?",
      "o": [
       "be + past participle",
@@ -1007,7 +1007,7 @@ registerLesson({
      ],
      "e": "be + p.p."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «The canal was built by engineers» is ...",
      "o": [
       "passive",
@@ -1017,7 +1017,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «Engineers built the canal» is ...",
      "o": [
       "active",
@@ -1027,7 +1027,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "In «Engineers built the canal», who does the action?",
      "o": [
       "Engineers",
@@ -1037,7 +1037,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 185–186."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «The packages ... by the service.»",
      "o": [
       "are being delivered",
@@ -1047,7 +1047,7 @@ registerLesson({
      ],
      "e": "are being delivered."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 31: «...... de Lesseps designed the Suez Canal.»",
      "o": [
       "Ferdinand",
@@ -1057,7 +1057,7 @@ registerLesson({
      ],
      "e": "From the book, page 31."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what do Egypt and Greece have in common?",
      "o": [
       "a rich heritage of art and culture",
@@ -1067,7 +1067,7 @@ registerLesson({
      ],
      "e": "تراث فني وثقافي."
     },
-    {
+    { "a": 0,
      "q": "Revision of «A Tourist Diary (Active and Passive Voice)» — Lesson 3 belongs to the unit ...",
      "o": [
       "A Journey Through Time",

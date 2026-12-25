@@ -69,7 +69,7 @@ registerLesson({
   {
    "name": "Reading: answer the questions (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why has Egypt always been considered strategically important?",
      "o": [
       "its geographical position connects three continents",
@@ -79,7 +79,7 @@ registerLesson({
      ],
      "e": "موقعها يربط ثلاث قارات."
     },
-    {
+    { "a": 0,
      "q": "What role does the Sinai Peninsula play?",
      "o": [
       "it is Egypt's only land bridge to Asia",
@@ -89,7 +89,7 @@ registerLesson({
      ],
      "e": "الجسر البرّي الوحيد إلى آسيا."
     },
-    {
+    { "a": 0,
      "q": "How did the Suez Canal revolutionize global trade?",
      "o": [
       "it created a direct water route between Europe and Asia",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "طريق مائي مباشر بين أوروبا وآسيا."
     },
-    {
+    { "a": 0,
      "q": "Why is the Nile Delta so productive agriculturally?",
      "o": [
       "it is formed by fertile soil where the Nile meets the sea",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "تربة خصبة عند التقاء النيل بالبحر."
     },
-    {
+    { "a": 0,
      "q": "Where is Egypt situated?",
      "o": [
       "at the northeastern corner of Africa",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "الركن الشمالي الشرقي من أفريقيا."
     },
-    {
+    { "a": 0,
      "q": "Which three continents does Egypt connect?",
      "o": [
       "Africa, Asia and Europe",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "أفريقيا وآسيا وأوروبا."
     },
-    {
+    { "a": 0,
      "q": "Which seas does Egypt control?",
      "o": [
       "the Mediterranean and the Red Sea",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "المتوسط والأحمر."
     },
-    {
+    { "a": 0,
      "q": "How long has Egypt been a gateway for trade and culture?",
      "o": [
       "for thousands of years",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "آلاف السنين."
     },
-    {
+    { "a": 0,
      "q": "Why is the Nile called Egypt's lifeline?",
      "o": [
       "it has supported life and farming since ancient times",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "شريان حياة منذ القدم."
     },
-    {
+    { "a": 0,
      "q": "What did the Suez Canal eliminate?",
      "o": [
       "the long journey around Africa",
@@ -174,7 +174,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The Sinai Peninsula connects Egypt to ...",
      "o": [
       "Asia",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "آسيا."
     },
-    {
+    { "a": 0,
      "q": "The Suez Canal was completed in ...",
      "o": [
       "1869",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "١٨٦٩."
     },
-    {
+    { "a": 0,
      "q": "The Nile River flows north for over ... miles.",
      "o": [
       "4,000",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "٤٠٠٠ ميل."
     },
-    {
+    { "a": 0,
      "q": "Egypt lies at the ... corner of Africa.",
      "o": [
       "northeastern",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "الشمالي الشرقي."
     },
-    {
+    { "a": 0,
      "q": "The Nile Delta is formed where the Nile meets the ...",
      "o": [
       "Mediterranean Sea",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "البحر المتوسط."
     },
-    {
+    { "a": 0,
      "q": "Egypt's position has made it important ...",
      "o": [
       "throughout history",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "عبر التاريخ."
     },
-    {
+    { "a": 0,
      "q": "The Suez Canal connects ...",
      "o": [
       "the Mediterranean and the Red Sea",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "المتوسط والأحمر."
     },
-    {
+    { "a": 0,
      "q": "Which is Egypt's only land bridge to Asia?",
      "o": [
       "the Sinai Peninsula",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "سيناء."
     },
-    {
+    { "a": 0,
      "q": "The Nile flows from ...",
      "o": [
       "East Africa",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "شرق أفريقيا."
     },
-    {
+    { "a": 0,
      "q": "Egypt's geographical position is described as ...",
      "o": [
       "unique and strategically important",
@@ -279,7 +279,7 @@ registerLesson({
   {
    "name": "Vocabulary: match the meanings (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «geographical» mean?",
      "o": [
       "related to the physical features of the earth's surface",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "جغرافي."
     },
-    {
+    { "a": 0,
      "q": "What does «strategically» mean?",
      "o": [
       "in a way that is important for planning and position",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "استراتيجيًا."
     },
-    {
+    { "a": 0,
      "q": "What is a «peninsula»?",
      "o": [
       "a piece of land almost surrounded by water",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "شبه جزيرة."
     },
-    {
+    { "a": 0,
      "q": "What does «maritime» mean?",
      "o": [
       "related to the sea, shipping or navigation",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "بحري."
     },
-    {
+    { "a": 0,
      "q": "What is a «confluence»?",
      "o": [
       "the coming together of two rivers or streams",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "التقاء مجريين."
     },
-    {
+    { "a": 0,
      "q": "What is a «land bridge»?",
      "o": [
       "a narrow strip of land connecting two larger areas",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "جسر برّي."
     },
-    {
+    { "a": 0,
      "q": "What does «fertile» mean?",
      "o": [
       "able to produce good crops",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "خصيب."
     },
-    {
+    { "a": 0,
      "q": "What does «lifeline» mean?",
      "o": [
       "something a place depends on to survive",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "شريان حياة."
     },
-    {
+    { "a": 0,
      "q": "What does «revolutionize» mean?",
      "o": [
       "change something completely",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "يُحدث تغييرًا جذريًّا."
     },
-    {
+    { "a": 0,
      "q": "What does «gateway» mean?",
      "o": [
       "an entrance or way in",
@@ -384,7 +384,7 @@ registerLesson({
   {
    "name": "Egypt's advantages in detail",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which advantage does the Sinai Peninsula provide?",
      "o": [
       "a land route to Asia",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "طريق برّي إلى آسيا."
     },
-    {
+    { "a": 0,
      "q": "Which advantage do Egypt's two seas provide?",
      "o": [
       "access to major shipping routes",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "الوصول إلى طرق الشحن."
     },
-    {
+    { "a": 0,
      "q": "What did the Suez Canal save ships from doing?",
      "o": [
       "sailing around the whole continent of Africa",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "الدوران حول أفريقيا."
     },
-    {
+    { "a": 0,
      "q": "Why is the Nile Delta important economically?",
      "o": [
       "it is one of the world's most productive farming regions",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "من أغنى مناطق الزراعة."
     },
-    {
+    { "a": 0,
      "q": "What does «bridge connecting three continents» describe?",
      "o": [
       "Egypt's role as a meeting point",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "دور مصر كملتقى."
     },
-    {
+    { "a": 0,
      "q": "Which factor has NOT made Egypt important?",
      "o": [
       "its large oil reserves only",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "النفط فقط ليس مذكورًا."
     },
-    {
+    { "a": 0,
      "q": "What does the Nile provide besides water?",
      "o": [
       "fertile soil for farming",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "تربة خصبة."
     },
-    {
+    { "a": 0,
      "q": "Why is Egypt described as a «gateway»?",
      "o": [
       "people and goods pass through it between regions",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "يمرّ عبرها الناس والبضائع."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the article?",
      "o": [
       "Egypt's geography made it a crossroads of trade and culture.",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "الجغرافيا جعلتها ملتقى."
     },
-    {
+    { "a": 0,
      "q": "Which detail shows long-term importance?",
      "o": [
       "trade and migration passed through Egypt for thousands of years",
@@ -489,7 +489,7 @@ registerLesson({
   {
    "name": "The Suez Canal and world trade",
    "questions": [
-    {
+    { "a": 0,
      "q": "When was the Suez Canal completed?",
      "o": [
       "1869",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "١٨٦٩."
     },
-    {
+    { "a": 0,
      "q": "What does the Suez Canal connect?",
      "o": [
       "the Mediterranean Sea and the Red Sea",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "المتوسط والأحمر."
     },
-    {
+    { "a": 0,
      "q": "Why was the canal revolutionary for trade?",
      "o": [
       "it created a direct water route between Europe and Asia",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "طريق مباشر بين أوروبا وآسيا."
     },
-    {
+    { "a": 0,
      "q": "What did ships do before the canal existed?",
      "o": [
       "they sailed around Africa",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "كانوا يدورون حول أفريقيا."
     },
-    {
+    { "a": 0,
      "q": "Which continent was no longer a detour after 1869?",
      "o": [
       "Africa",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "أفريقيا."
     },
-    {
+    { "a": 0,
      "q": "What does a canal do for a country's economy?",
      "o": [
       "it brings shipping traffic and income",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "تجلب حركة شحن ودخلًا."
     },
-    {
+    { "a": 0,
      "q": "Egypt serves as a natural bridge connecting three continents: Africa, Asia, and ......",
      "o": [
       "Europe",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "From the book, page 27."
     },
-    {
+    { "a": 0,
      "q": "Which is a synonym of «eliminating»?",
      "o": [
       "removing",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "removing."
     },
-    {
+    { "a": 0,
      "q": "Why is the canal described as a «direct water route»?",
      "o": [
       "ships pass without going around a continent",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "بلا دوران حول قارة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the canal is correct?",
      "o": [
       "The canal made the journey between Europe and Asia much shorter.",
@@ -594,7 +594,7 @@ registerLesson({
   {
    "name": "The Nile and the Delta",
    "questions": [
-    {
+    { "a": 0,
      "q": "How long does the Nile flow north?",
      "o": [
       "over 4,000 miles",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "أكثر من ٤٠٠٠ ميل."
     },
-    {
+    { "a": 0,
      "q": "Where does the Nile come from?",
      "o": [
       "East Africa",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "شرق أفريقيا."
     },
-    {
+    { "a": 0,
      "q": "Where is the Nile Delta?",
      "o": [
       "where the Nile meets the Mediterranean Sea",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "عند التقاء النيل بالمتوسط."
     },
-    {
+    { "a": 0,
      "q": "Why is the Delta fertile?",
      "o": [
       "the river brings rich soil to the area",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "الطمي الغني."
     },
-    {
+    { "a": 0,
      "q": "What does «one of the world’s most productive agricultural regions» mean?",
      "o": [
       "من أكثر مناطق الزراعة إنتاجية",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "From the book, page 27."
     },
-    {
+    { "a": 0,
      "q": "Why is the Nile called a lifeline?",
      "o": [
       "people and farms depend on it",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "يعتمد عليه الناس والزراعة."
     },
-    {
+    { "a": 0,
      "q": "Which crop-growing advantage does the Delta give Egypt?",
      "o": [
       "rich soil and water for farming",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "تربة وماء."
     },
-    {
+    { "a": 0,
      "q": "What does «flowing north» tell us about the Nile?",
      "o": [
       "its direction of movement",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "اتجاه الجريان."
     },
-    {
+    { "a": 0,
      "q": "Which is a synonym of «fertile»?",
      "o": [
       "productive",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "productive."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the Nile is correct?",
      "o": [
       "It has supported Egypt since ancient times.",
@@ -699,7 +699,7 @@ registerLesson({
   {
    "name": "Active and passive voice",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Egypt's position has made it important.» This sentence is ...",
      "o": [
       "active",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "«The Suez Canal was completed in 1869.» This sentence is ...",
      "o": [
       "passive",
@@ -719,7 +719,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "What is the passive form of «The Nile provides water»?",
      "o": [
       "Water is provided by the Nile.",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "is provided by."
     },
-    {
+    { "a": 0,
      "q": "Why do writers use the passive in informational texts?",
      "o": [
       "to focus on the action or result rather than the doer",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "للتركيز على النتيجة."
     },
-    {
+    { "a": 0,
      "q": "«The Delta is formed by the river.» The doer is ...",
      "o": [
       "the river",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "النهر هو الفاعل."
     },
-    {
+    { "a": 0,
      "q": "In «The Crossroads of Civilizations»: which sentence is passive?",
      "o": [
       "The canal was opened in 1869.",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "was opened."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is active?",
      "o": [
       "Engineers built the canal.",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "Complete the passive: «Crops ... in the Delta.»",
      "o": [
       "are grown",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "are grown."
     },
-    {
+    { "a": 0,
      "q": "Complete the passive: «The Nile ... as a lifeline.»",
      "o": [
       "is described",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "is described."
     },
-    {
+    { "a": 0,
      "q": "Egypt’s position has made it one of the most strategically important countries in the world throughout ......",
      "o": [
       "history",
@@ -804,7 +804,7 @@ registerLesson({
   {
    "name": "Speaking: promoting tourism in Egypt",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the speaking task?",
      "o": [
       "a short presentation to convince people to visit Egypt",
@@ -814,7 +814,7 @@ registerLesson({
      ],
      "e": "عرض للترويج للسياحة."
     },
-    {
+    { "a": 0,
      "q": "Which three kinds of reasons must the presentation include?",
      "o": [
       "historical, geographical and cultural",
@@ -824,7 +824,7 @@ registerLesson({
      ],
      "e": "تاريخية وجغرافية وثقافية."
     },
-    {
+    { "a": 0,
      "q": "Which is a geographical reason to visit Egypt?",
      "o": [
       "it connects three continents and has two seas",
@@ -834,7 +834,7 @@ registerLesson({
      ],
      "e": "سبب جغرافي."
     },
-    {
+    { "a": 0,
      "q": "Which is a historical reason to visit Egypt?",
      "o": [
       "its ancient monuments and long civilisation",
@@ -844,7 +844,7 @@ registerLesson({
      ],
      "e": "سبب تاريخي."
     },
-    {
+    { "a": 0,
      "q": "Which is a cultural reason to visit Egypt?",
      "o": [
       "its traditions, food and festivals",
@@ -854,7 +854,7 @@ registerLesson({
      ],
      "e": "سبب ثقافي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence convinces an audience best?",
      "o": [
       "You can walk through monuments that are thousands of years old.",
@@ -864,7 +864,7 @@ registerLesson({
      ],
      "e": "جملة مقنعة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces a strong reason?",
      "o": [
       "The most important reason is...",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "تقديم سبب قوي."
     },
-    {
+    { "a": 0,
      "q": "How should a presentation begin?",
      "o": [
       "with a clear statement of purpose",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "بيان واضح للهدف."
     },
-    {
+    { "a": 0,
      "q": "How should a presentation end?",
      "o": [
       "with a clear call to visit",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "دعوة واضحة للزيارة."
     },
-    {
+    { "a": 0,
      "q": "Which detail would impress tourists most?",
      "o": [
       "the Nile, the monuments and the Red Sea coast",
@@ -909,7 +909,7 @@ registerLesson({
   {
    "name": "Culture, trade and migration",
    "questions": [
-    {
+    { "a": 0,
      "q": "What has passed through Egypt for thousands of years?",
      "o": [
       "trade, culture and human migration",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "تجارة وثقافة وهجرة."
     },
-    {
+    { "a": 0,
      "q": "What does «cultural exchange» mean?",
      "o": [
       "people sharing ideas, art and customs",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "تبادل ثقافي."
     },
-    {
+    { "a": 0,
      "q": "Why do traders value Egypt's position?",
      "o": [
       "goods can move between three continents easily",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "نقل البضائع بين ثلاث قارات."
     },
-    {
+    { "a": 0,
      "q": "Which example shows cultural exchange in Egypt's history?",
      "o": [
       "different peoples left their marks on its art and language",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "تأثيرات شعوب مختلفة."
     },
-    {
+    { "a": 0,
      "q": "Why might people want to travel to Egypt today?",
      "o": [
       "to see ancient monuments and enjoy the Nile and the sea",
@@ -959,7 +959,7 @@ registerLesson({
      ],
      "e": "الآثار والنيل والبحر."
     },
-    {
+    { "a": 0,
      "q": "What does «human migration» mean?",
      "o": [
       "people moving from one place to another",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "هجرة البشر."
     },
-    {
+    { "a": 0,
      "q": "Which factor made Egypt a natural meeting point?",
      "o": [
       "its position between continents and seas",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "الموقع بين القارات والبحار."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the effect of the Nile on culture?",
      "o": [
       "People settled and farmed along the river for thousands of years.",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "استقرار وزراعة منذ القدم."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a place where people meet and pass»?",
      "o": [
       "crossroads",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "crossroads."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best explains why geography matters to culture?",
      "o": [
       "Places where routes meet exchange ideas as well as goods.",
@@ -1014,7 +1014,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what makes Egypt a crossroads?",
      "o": [
       "its position connecting three continents",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "موقعها بين ثلاث قارات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which peninsula is Egypt's land bridge to Asia?",
      "o": [
       "Sinai",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "سيناء."
     },
-    {
+    { "a": 0,
      "q": "In the revision: in which year was the Suez Canal completed?",
      "o": [
       "1869",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "١٨٦٩."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word means «related to the sea and shipping»?",
      "o": [
       "maritime",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "maritime."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is a «confluence»?",
      "o": [
       "the meeting of two rivers",
@@ -1064,7 +1064,7 @@ registerLesson({
      ],
      "e": "التقاء نهرين."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sea lies to Egypt's north?",
      "o": [
       "the Mediterranean",
@@ -1074,7 +1074,7 @@ registerLesson({
      ],
      "e": "المتوسط."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how long is the Nile's northward flow?",
      "o": [
       "over 4,000 miles",
@@ -1084,7 +1084,7 @@ registerLesson({
      ],
      "e": "أكثر من ٤٠٠٠ ميل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence is passive?",
      "o": [
       "The Delta is formed by the Nile.",
@@ -1094,7 +1094,7 @@ registerLesson({
      ],
      "e": "is formed."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why is the Delta important for Egypt's economy?",
      "o": [
       "it is one of the world's most productive farming regions",
@@ -1104,7 +1104,7 @@ registerLesson({
      ],
      "e": "من أغنى مناطق الزراعة."
     },
-    {
+    { "a": 0,
      "q": "Revision of «The Crossroads of Civilizations» — Lesson 1 belongs to the unit ...",
      "o": [
       "A Journey Through Time",

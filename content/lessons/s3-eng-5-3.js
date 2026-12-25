@@ -75,7 +75,7 @@ registerLesson({
   {
    "name": "Listening: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "How are smartphones described in the text?",
      "o": [
       "as pocket-sized computers",
@@ -85,7 +85,7 @@ registerLesson({
      ],
      "e": "حواسيب بحجم الكفّ."
     },
-    {
+    { "a": 0,
      "q": "What did the engineer say about new machines?",
      "o": [
       "they can do many tasks very accurately",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "تنجز مهام كثيرة بدقة."
     },
-    {
+    { "a": 0,
      "q": "Why must workers learn new skills?",
      "o": [
       "to keep up with technology",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "ليلحقوا بالتقنية."
     },
-    {
+    { "a": 0,
      "q": "What risks come with technology?",
      "o": [
       "some jobs may disappear and it must be used wisely",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "اختفاء بعض الوظائف والحاجة إلى استخدام حكيم."
     },
-    {
+    { "a": 0,
      "q": "What does the future depend on, according to the text?",
      "o": [
       "how wisely people use technology",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "حسن استخدام الناس للتقنية."
     },
-    {
+    { "a": 0,
      "q": "What do doctors say machines help them do?",
      "o": [
       "diagnose patients",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "تشخيص المرضى."
     },
-    {
+    { "a": 0,
      "q": "What did a manager say about robots?",
      "o": [
       "they can work all day without rest",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "تعمل بلا راحة."
     },
-    {
+    { "a": 0,
      "q": "What do scientists warn about?",
      "o": [
       "people should use technology wisely",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "الاستخدام الحكيم للتقنية."
     },
-    {
+    { "a": 0,
      "q": "Which statement sums up the lesson?",
      "o": [
       "technology makes life easier but needs learning and care",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "أسهل لكن تحتاج تعلّمًا وحذرًا."
     },
-    {
+    { "a": 0,
      "q": "What must workers do to keep their jobs as technology changes?",
      "o": [
       "learn new skills",
@@ -180,7 +180,7 @@ registerLesson({
   {
    "name": "Fill in the blank",
    "questions": [
-    {
+    { "a": 0,
      "q": "Smartphones are now ...-sized computers.",
      "o": [
       "pocket",
@@ -190,7 +190,7 @@ registerLesson({
      ],
      "e": "pocket-sized."
     },
-    {
+    { "a": 0,
      "q": "Doctors explain that machines help them ... patients.",
      "o": [
       "diagnose",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "تشخيص المرضى."
     },
-    {
+    { "a": 0,
      "q": "A manager said robots could work all day without ...",
      "o": [
       "rest",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "بلا راحة."
     },
-    {
+    { "a": 0,
      "q": "Workers must learn new ... to keep up with technology.",
      "o": [
       "skills",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "مهارات جديدة."
     },
-    {
+    { "a": 0,
      "q": "Scientists warn that people should use technology ...",
      "o": [
       "wisely",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "بحكمة."
     },
-    {
+    { "a": 0,
      "q": "Technology makes our life ...",
      "o": [
       "easier",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "أسهل."
     },
-    {
+    { "a": 0,
      "q": "Some jobs ... because of technology.",
      "o": [
       "disappear",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "تختفي."
     },
-    {
+    { "a": 0,
      "q": "Experts say technology can ... life.",
      "o": [
       "improve",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "تحسّن الحياة."
     },
-    {
+    { "a": 0,
      "q": "New machines can do many tasks ...",
      "o": [
       "accurately",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "بدقة."
     },
-    {
+    { "a": 0,
      "q": "People must ... their skills all the time.",
      "o": [
       "update",
@@ -340,7 +340,7 @@ registerLesson({
   {
    "name": "Causative: active forms",
    "questions": [
-    {
+    { "a": 0,
      "q": "«I had a mechanic ... my car yesterday.»",
      "o": [
       "repair",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "have + person + inf."
     },
-    {
+    { "a": 0,
      "q": "«I got a mechanic ... my car yesterday.»",
      "o": [
       "to repair",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "get + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "«She had the gardener ... the grass yesterday.»",
      "o": [
       "cut",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "had + person + inf."
     },
-    {
+    { "a": 0,
      "q": "أكمل حسب تركيب get + person + to + inf.: I got a mechanic ...... my car yesterday.",
      "o": [
       "to repair",
@@ -380,7 +380,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "أكمل حسب تركيب have + person + inf.: I had a mechanic ...... my car yesterday.",
      "o": [
       "repair",
@@ -390,7 +390,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "«He got the teacher ... the instructions again.»",
      "o": [
       "to explain",
@@ -400,7 +400,7 @@ registerLesson({
      ],
      "e": "got + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "The causative «have» shows that ...",
      "o": [
       "you arranged for someone else to do it",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "رتّبت لغيرك أن يفعله."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «have» correctly?",
      "o": [
       "We had the plumber fix the tap.",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "have + person + inf."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «get» correctly?",
      "o": [
       "She got her brother to help her.",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "get + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "«We ... the house ... next month.» (have/paint)",
      "o": [
       "are having / painted",
@@ -445,7 +445,7 @@ registerLesson({
   {
    "name": "Causative: passive forms",
    "questions": [
-    {
+    { "a": 0,
      "q": "«She is getting her eyes ... now.»",
      "o": [
       "checked",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«I had my car ... yesterday.»",
      "o": [
       "fixed",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "أكمل حسب الصيغة المبنية للمجهول: She is getting her eyes ...... now.",
      "o": [
       "checked",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "أكمل: I had my car ...... yesterday.",
      "o": [
       "fixed",
@@ -485,7 +485,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "«They are getting the contract ... by a lawyer.»",
      "o": [
       "reviewed",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "In «I had my car fixed», who fixed the car?",
      "o": [
       "someone else",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "شخص آخر."
     },
-    {
+    { "a": 0,
      "q": "The passive causative focuses on ...",
      "o": [
       "the thing that is done, not the doer",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "التركيز على الشيء."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct — in «The Rapid Change in Technology (Causative Verbs)»?",
      "o": [
       "They get the carpets cleaned every three months.",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«He had his phone ... at the service centre.»",
      "o": [
       "repaired",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "Which pair is correct?",
      "o": [
       "have the roof repaired / get the roof repaired",
@@ -550,7 +550,7 @@ registerLesson({
   {
    "name": "Make, let and allow",
    "questions": [
-    {
+    { "a": 0,
      "q": "«My mother makes Sama ... her room.»",
      "o": [
       "tidy",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "make + person + inf."
     },
-    {
+    { "a": 0,
      "q": "«Mr Nasser lets Asmaa ... for walks.»",
      "o": [
       "go",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "let + person + inf."
     },
-    {
+    { "a": 0,
      "q": "«Mr Nasser allows Asmaa ... for walks.»",
      "o": [
       "to go",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "allow + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "«Make» expresses ...",
      "o": [
       "forcing someone to do something",
@@ -590,7 +590,7 @@ registerLesson({
      ],
      "e": "الإجبار/الدفع."
     },
-    {
+    { "a": 0,
      "q": "«Let» and «allow» express ...",
      "o": [
       "giving permission",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "السماح."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct here 1?",
      "o": [
       "The teacher made us rewrite the essay.",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "make + inf. بدون to."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct here 2?",
      "o": [
       "They allowed us to leave early.",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "allow + to + inf."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correct here 3?",
      "o": [
       "She let me use her laptop.",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "let + inf. بدون to."
     },
-    {
+    { "a": 0,
      "q": "«Let» in the passive becomes ...",
      "o": [
       "be allowed to",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "في المبني للمجهول: be allowed to."
     },
-    {
+    { "a": 0,
      "q": "أكمل حسب تركيب allow: Mr. Nasser sometimes allows Asmaa ...... for walks.",
      "o": [
       "to go",
@@ -655,7 +655,7 @@ registerLesson({
   {
    "name": "Choose the correct answer",
    "questions": [
-    {
+    { "a": 0,
      "q": "I had the mechanic ... my brakes yesterday.",
      "o": [
       "fix",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "have + person + inf."
     },
-    {
+    { "a": 0,
      "q": "She got her brother ... her with her project.",
      "o": [
       "to help",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "get + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "We get the carpets ... every three months.",
      "o": [
       "cleaned",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "They got the teacher ... the instructions again.",
      "o": [
       "to explain",
@@ -695,7 +695,7 @@ registerLesson({
      ],
      "e": "get + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "He had his phone ... at the service centre.",
      "o": [
       "repaired",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "The technician ... our internet ... yesterday.",
      "o": [
       "got / installed",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "My father ... me ... the car last week.",
      "o": [
       "made / wash",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "make + person + inf."
     },
-    {
+    { "a": 0,
      "q": "The school ... students ... their phones in class.",
      "o": [
       "doesn't allow / to use",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "allow + to + inf."
     },
-    {
+    { "a": 0,
      "q": "She ... her hair ... at the salon tomorrow.",
      "o": [
       "is having / cut",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "We ... a decorator ... the living room.",
      "o": [
       "got / to paint",
@@ -760,7 +760,7 @@ registerLesson({
   {
    "name": "Find and correct the mistake",
    "questions": [
-    {
+    { "a": 0,
      "q": "Correct: «I had the electrician fixes the lights yesterday.»",
      "o": [
       "I had the electrician fix the lights yesterday.",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "had + person + inf."
     },
-    {
+    { "a": 0,
      "q": "Correct: «She got her laptop repair at the shop.»",
      "o": [
       "She got her laptop repaired at the shop.",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "Correct: «We will have the gardener to water the plants tomorrow.»",
      "o": [
       "We will have the gardener water the plants tomorrow.",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "have + person + inf. بدون to."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He is getting the mechanic to repaired his car now.»",
      "o": [
       "He is getting the mechanic to repair his car now.",
@@ -800,7 +800,7 @@ registerLesson({
      ],
      "e": "get + person + to + inf."
     },
-    {
+    { "a": 0,
      "q": "Correct: «They have the teacher explains the rules again.»",
      "o": [
       "They have the teacher explain the rules again.",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "have + person + inf."
     },
-    {
+    { "a": 0,
      "q": "Correct: «I had my hair cutted yesterday.»",
      "o": [
       "I had my hair cut yesterday.",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "cut لا تتغيّر: cut-cut-cut."
     },
-    {
+    { "a": 0,
      "q": "Correct: «She made me to wait for an hour.»",
      "o": [
       "She made me wait for an hour.",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "make + inf. بدون to."
     },
-    {
+    { "a": 0,
      "q": "Correct: «They didn't let us to enter.»",
      "o": [
       "They didn't let us enter.",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "let + inf. بدون to."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He allowed me use his car.»",
      "o": [
       "He allowed me to use his car.",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "allow + to + inf."
     },
-    {
+    { "a": 0,
      "q": "Correct: «We get the windows clean every month.»",
      "o": [
       "We get the windows cleaned every month.",
@@ -865,7 +865,7 @@ registerLesson({
   {
    "name": "Rewrite with the causative",
    "questions": [
-    {
+    { "a": 0,
      "q": "«A mechanic fixed my car.» →",
      "o": [
       "I had my car fixed.",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "had + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«A technician is installing their internet.» → They ...",
      "o": [
       "are having their internet installed",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "في الصيغة السببية: She will have her dress ...... by a tailor.",
      "o": [
       "made",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "في الصيغة السببية: I had my teeth ...... by a dentist.",
      "o": [
       "checked",
@@ -905,7 +905,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "في الصيغة السببية: We are having our website ...... by a friend.",
      "o": [
       "designed",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "في الصيغة السببية: They had their house ...... last week.",
      "o": [
       "painted",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "في الصيغة السببية: We will have the tap ...... by a plumber.",
      "o": [
       "repaired",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "في الصيغة السببية: We had our photos ...... by a photographer.",
      "o": [
       "taken",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "في الصيغة السببية: She is having her carpets ...... .",
      "o": [
       "cleaned",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "Which rewrite keeps the original meaning?",
      "o": [
       "«A mechanic fixed my car» = «I had my car fixed.»",
@@ -970,7 +970,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "أي تركيب في الكتاب يعني أنك رتّبت لشخص آخر أن يفعل الشيء؟",
      "o": [
       "have/get + object + past participle",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "From the book, page 74."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «get someone ...» takes which form?",
      "o": [
       "to + infinitive",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "to + inf."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «make someone ...» takes which form?",
      "o": [
       "infinitive without to",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "بدون to."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which verb means «give permission» with «to»?",
      "o": [
       "allow",
@@ -1010,7 +1010,7 @@ registerLesson({
      ],
      "e": "allow + to."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «She is getting her eyes checked» is ...",
      "o": [
       "passive causative",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "سببية مجهولة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what do robots do without rest?",
      "o": [
       "work all day",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "تعمل طوال اليوم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why must workers keep learning?",
      "o": [
       "technology changes quickly",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "التقنية تتغيّر بسرعة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence is correct in form 1?",
      "o": [
       "We had the gardener water the plants.",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "have + person + inf."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence is correct in form 2?",
      "o": [
       "He got his laptop repaired at the shop.",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «The Rapid Change in Technology (Causative Verbs)»: Lesson 3 belongs to the unit ...",
      "o": [
       "From Muscles to Mindset",

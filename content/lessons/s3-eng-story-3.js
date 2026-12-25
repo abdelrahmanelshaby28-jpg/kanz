@@ -86,7 +86,7 @@ registerLesson({
   {
    "name": "Reading: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What was the night of the arrest like for those who celebrated?",
      "o": [
       "a nightmare after the happiest evening",
@@ -96,7 +96,7 @@ registerLesson({
      ],
      "e": "كابوس بعد أسعد ليلة."
     },
-    {
+    { "a": 0,
      "q": "What did Danglars and Fernand write?",
      "o": [
       "a treacherous letter of denunciation",
@@ -106,7 +106,7 @@ registerLesson({
      ],
      "e": "رسالة وشاية."
     },
-    {
+    { "a": 0,
      "q": "How did the plotters make the lie seem real?",
      "o": [
       "they used just enough truth",
@@ -116,7 +116,7 @@ registerLesson({
      ],
      "e": "استخدموا قدرًا من الحقيقة."
     },
-    {
+    { "a": 0,
      "q": "What did Villefort reply when Edmond said he was innocent?",
      "o": [
       "«the law does not ask for innocence. It asks for proof»",
@@ -126,7 +126,7 @@ registerLesson({
      ],
      "e": "القانون يسأل عن الدليل."
     },
-    {
+    { "a": 0,
      "q": "Who refused to believe the accusations?",
      "o": [
       "his father, Mercédès and Morrel",
@@ -136,7 +136,7 @@ registerLesson({
      ],
      "e": "أبوه وMercédès وMorrel."
     },
-    {
+    { "a": 0,
      "q": "What did Morrel do for Edmond?",
      "o": [
       "he went personally to the authorities to defend him",
@@ -146,7 +146,7 @@ registerLesson({
      ],
      "e": "دافع عنه بنفسه."
     },
-    {
+    { "a": 0,
      "q": "How is the Château d'If described?",
      "o": [
       "a stone fortress with barred windows and damp corridors",
@@ -156,7 +156,7 @@ registerLesson({
      ],
      "e": "قلعة حجرية رطبة."
     },
-    {
+    { "a": 0,
      "q": "What did the guard call Edmond?",
      "o": [
       "«captain» as a sneer",
@@ -166,7 +166,7 @@ registerLesson({
      ],
      "e": "«قبطان» على سبيل السخرية."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond's father die?",
      "o": [
       "alone, whispering his son's name",
@@ -176,7 +176,7 @@ registerLesson({
      ],
      "e": "وحده يهمس باسم ابنه."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond ask in his cell?",
      "o": [
       "why he is there and what crime he committed",
@@ -191,7 +191,7 @@ registerLesson({
   {
    "name": "Who did what?",
    "questions": [
-    {
+    { "a": 0,
      "q": "Who wrote the letter of denunciation?",
      "o": [
       "Danglars",
@@ -201,7 +201,7 @@ registerLesson({
      ],
      "e": "Danglars."
     },
-    {
+    { "a": 0,
      "q": "Who delivered the letter to the authorities?",
      "o": [
       "Fernand",
@@ -211,7 +211,7 @@ registerLesson({
      ],
      "e": "Fernand."
     },
-    {
+    { "a": 0,
      "q": "Who burned the letter to protect himself?",
      "o": [
       "Villefort",
@@ -221,7 +221,7 @@ registerLesson({
      ],
      "e": "Villefort."
     },
-    {
+    { "a": 0,
      "q": "Who pleaded with every official she could reach?",
      "o": [
       "Mercédès",
@@ -231,7 +231,7 @@ registerLesson({
      ],
      "e": "Mercédès."
     },
-    {
+    { "a": 0,
      "q": "Who offered his word as a man of honour?",
      "o": [
       "Morrel",
@@ -241,7 +241,7 @@ registerLesson({
      ],
      "e": "Morrel."
     },
-    {
+    { "a": 0,
      "q": "Who visited Mercédès pretending to comfort her?",
      "o": [
       "Fernand",
@@ -251,7 +251,7 @@ registerLesson({
      ],
      "e": "Fernand."
     },
-    {
+    { "a": 0,
      "q": "Who dreamed of shaping the future of the Pharaon?",
      "o": [
       "Danglars",
@@ -261,7 +261,7 @@ registerLesson({
      ],
      "e": "Danglars."
     },
-    {
+    { "a": 0,
      "q": "Who said «I belong to Edmond»?",
      "o": [
       "Mercédès",
@@ -271,7 +271,7 @@ registerLesson({
      ],
      "e": "Mercédès."
     },
-    {
+    { "a": 0,
      "q": "Who brought Edmond bread and water?",
      "o": [
       "the guards",
@@ -281,7 +281,7 @@ registerLesson({
      ],
      "e": "الحرّاس."
     },
-    {
+    { "a": 0,
      "q": "Who told the old man «I will not abandon him»?",
      "o": [
       "Morrel",
@@ -296,7 +296,7 @@ registerLesson({
   {
    "name": "Vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «denunciation» mean?",
      "o": [
       "an act of informing against someone",
@@ -306,7 +306,7 @@ registerLesson({
      ],
      "e": "وشاية."
     },
-    {
+    { "a": 0,
      "q": "What does «betrayal» mean?",
      "o": [
       "the act of being disloyal to someone who trusts you",
@@ -316,7 +316,7 @@ registerLesson({
      ],
      "e": "خيانة."
     },
-    {
+    { "a": 0,
      "q": "What does «etched in the memory» mean?",
      "o": [
       "impossible to forget",
@@ -326,7 +326,7 @@ registerLesson({
      ],
      "e": "محفور في الذاكرة."
     },
-    {
+    { "a": 0,
      "q": "What is a «jailer»?",
      "o": [
       "a person who guards prisoners",
@@ -336,7 +336,7 @@ registerLesson({
      ],
      "e": "سجّان."
     },
-    {
+    { "a": 0,
      "q": "What does «mildew» mean?",
      "o": [
       "a damp, unpleasant growth on walls",
@@ -346,7 +346,7 @@ registerLesson({
      ],
      "e": "عفن."
     },
-    {
+    { "a": 0,
      "q": "What does «sneered» mean?",
      "o": [
       "spoke with mocking contempt",
@@ -356,7 +356,7 @@ registerLesson({
      ],
      "e": "سخر."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 19: «Until the day he returns, I will not listen to another.” In the Château d’If, Edmond ...... the slow death of hope.»",
      "o": [
       "experienced",
@@ -366,7 +366,7 @@ registerLesson({
      ],
      "e": "From the book, page 19."
     },
-    {
+    { "a": 0,
      "q": "What does «frail» mean?",
      "o": [
       "weak and delicate",
@@ -376,7 +376,7 @@ registerLesson({
      ],
      "e": "ضعيف/هشّ."
     },
-    {
+    { "a": 0,
      "q": "What does «loyalty» mean?",
      "o": [
       "faithfulness to a person or cause",
@@ -386,7 +386,7 @@ registerLesson({
      ],
      "e": "ولاء."
     },
-    {
+    { "a": 0,
      "q": "What does «proof» mean?",
      "o": [
       "evidence that shows something is true",
@@ -401,7 +401,7 @@ registerLesson({
   {
    "name": "Idioms and expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «where there is smoke, there is fire» suggest?",
      "o": [
       "if people talk about something, there may be some truth in it",
@@ -411,7 +411,7 @@ registerLesson({
      ],
      "e": "لا دخان بلا نار."
     },
-    {
+    { "a": 0,
      "q": "What does «her words met closed doors and deaf ears» mean?",
      "o": [
       "nobody was willing to listen or help",
@@ -421,7 +421,7 @@ registerLesson({
      ],
      "e": "لم يجد كلامها آذانًا."
     },
-    {
+    { "a": 0,
      "q": "What does «his voice carried no weight» mean?",
      "o": [
       "his opinion had no influence",
@@ -431,7 +431,7 @@ registerLesson({
      ],
      "e": "لم يكن لكلامه تأثير."
     },
-    {
+    { "a": 0,
      "q": "What does «let him rot in the Château d'If» mean?",
      "o": [
       "let him stay there and suffer forever",
@@ -441,7 +441,7 @@ registerLesson({
      ],
      "e": "دعه يتعفّن في السجن."
     },
-    {
+    { "a": 0,
      "q": "What does «the slow death of hope» describe?",
      "o": [
       "hope fading gradually in prison",
@@ -451,7 +451,7 @@ registerLesson({
      ],
      "e": "أمل يذوب ببطء."
     },
-    {
+    { "a": 0,
      "q": "What does «this is your palace, captain» show?",
      "o": [
       "cruel sarcasm",
@@ -461,7 +461,7 @@ registerLesson({
      ],
      "e": "سخرية قاسية."
     },
-    {
+    { "a": 0,
      "q": "What does «he had lost his freedom, his father, his love, and his future» express?",
      "o": [
       "total loss in a single day",
@@ -471,7 +471,7 @@ registerLesson({
      ],
      "e": "خسارة كاملة."
     },
-    {
+    { "a": 0,
      "q": "What does «her eyes filled with fire» mean?",
      "o": [
       "she looked determined and passionate",
@@ -481,7 +481,7 @@ registerLesson({
      ],
      "e": "عيناها تتوهّجان عزيمة."
     },
-    {
+    { "a": 0,
      "q": "What does «grief was stronger than charity» mean?",
      "o": [
       "sorrow destroyed him despite Morrel's help",
@@ -491,7 +491,7 @@ registerLesson({
      ],
      "e": "الحزن أقوى من العطاء."
     },
-    {
+    { "a": 0,
      "q": "What does «his frail heart gave out» mean?",
      "o": [
       "he died",
@@ -506,7 +506,7 @@ registerLesson({
   {
    "name": "Prison life: detail and effect",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the prison built of, according to the text?",
      "o": [
       "stone",
@@ -516,7 +516,7 @@ registerLesson({
      ],
      "e": "الحجر."
     },
-    {
+    { "a": 0,
      "q": "What is in Edmond's cell?",
      "o": [
       "a straw bed and a broken jug",
@@ -526,7 +526,7 @@ registerLesson({
      ],
      "e": "سرير قشّ وكوز مكسور."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond do to pass the time?",
      "o": [
       "counts the stones and traces patterns in the cracks",
@@ -536,7 +536,7 @@ registerLesson({
      ],
      "e": "يعدّ الحجارة."
     },
-    {
+    { "a": 0,
      "q": "What sound does he hear endlessly?",
      "o": [
       "the sea pounding against the rocks",
@@ -546,7 +546,7 @@ registerLesson({
      ],
      "e": "هدير البحر."
     },
-    {
+    { "a": 0,
      "q": "How do the guards treat Edmond?",
      "o": [
       "they mock him",
@@ -556,7 +556,7 @@ registerLesson({
      ],
      "e": "يسخرون منه."
     },
-    {
+    { "a": 0,
      "q": "What does the smell of the prison include?",
      "o": [
       "salt and mildew",
@@ -566,7 +566,7 @@ registerLesson({
      ],
      "e": "ملح وعفن."
     },
-    {
+    { "a": 0,
      "q": "Which detail shows Edmond's despair?",
      "o": [
       "he collapses on the straw and covers his face",
@@ -576,7 +576,7 @@ registerLesson({
      ],
      "e": "ينهار على القش."
     },
-    {
+    { "a": 0,
      "q": "What does the word «captain» mean to Edmond now?",
      "o": [
       "a painful reminder of what he lost",
@@ -586,7 +586,7 @@ registerLesson({
      ],
      "e": "تذكير مؤلم."
     },
-    {
+    { "a": 0,
      "q": "Who visits Edmond?",
      "o": [
       "only the guards with bread and water",
@@ -596,7 +596,7 @@ registerLesson({
      ],
      "e": "الحرّاس فقط."
     },
-    {
+    { "a": 0,
      "q": "How do the walls respond to his questions?",
      "o": [
       "with silence",
@@ -611,7 +611,7 @@ registerLesson({
   {
    "name": "The father, Mercédès and Morrel",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why does Edmond's father fall into poverty?",
      "o": [
       "he loses his son's support",
@@ -621,7 +621,7 @@ registerLesson({
      ],
      "e": "يفقد سند ابنه."
     },
-    {
+    { "a": 0,
      "q": "What does the old man refuse?",
      "o": [
       "food",
@@ -631,7 +631,7 @@ registerLesson({
      ],
      "e": "الطعام."
     },
-    {
+    { "a": 0,
      "q": "What is his only comfort?",
      "o": [
       "the memory of Edmond's voice",
@@ -641,7 +641,7 @@ registerLesson({
      ],
      "e": "ذكرى صوت ابنه."
     },
-    {
+    { "a": 0,
      "q": "What does Morrel swear to the old man?",
      "o": [
       "that he will not abandon Edmond",
@@ -651,7 +651,7 @@ registerLesson({
      ],
      "e": "لن يتخلى عن Edmond."
     },
-    {
+    { "a": 0,
      "q": "What are the old man's last words about?",
      "o": [
       "telling Edmond that he loved him",
@@ -661,7 +661,7 @@ registerLesson({
      ],
      "e": "أن يبلغ Edmond حبّه."
     },
-    {
+    { "a": 0,
      "q": "How does Mercédès show her loyalty?",
      "o": [
       "she refuses to listen to any other man",
@@ -671,7 +671,7 @@ registerLesson({
      ],
      "e": "ترفض الاستماع لغيره."
     },
-    {
+    { "a": 0,
      "q": "What does Fernand tell Mercédès to convince her?",
      "o": [
       "that Edmond will never be freed and she must not waste her youth",
@@ -681,7 +681,7 @@ registerLesson({
      ],
      "e": "أن Edmond لن يُفرج عنه."
     },
-    {
+    { "a": 0,
      "q": "How does Mercédès' loyalty affect Fernand?",
      "o": [
       "it causes him pain and feeds his anger",
@@ -691,7 +691,7 @@ registerLesson({
      ],
      "e": "ألم وغضب."
     },
-    {
+    { "a": 0,
      "q": "What does Morrel represent in the chapter?",
      "o": [
       "loyalty and decency in a corrupt world",
@@ -701,7 +701,7 @@ registerLesson({
      ],
      "e": "الوفاء والنزاهة."
     },
-    {
+    { "a": 0,
      "q": "Why is the father's death important to the story?",
      "o": [
       "it deepens the injustice Edmond will later avenge",
@@ -716,7 +716,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The night of the arrest remained etched in the memory of all.» The verb «remained» is followed by ...",
      "o": [
       "a past participle used as an adjective",
@@ -726,7 +726,7 @@ registerLesson({
      ],
      "e": "اسم مفعول كصفة."
     },
-    {
+    { "a": 0,
      "q": "«If the letter were revealed, his career would collapse.» This is ...",
      "o": [
       "a second conditional",
@@ -736,7 +736,7 @@ registerLesson({
      ],
      "e": "شرط غير واقعي."
     },
-    {
+    { "a": 0,
      "q": "«Edmond had indeed received a letter on Elba.» The past perfect shows ...",
      "o": [
       "an action before the arrest",
@@ -746,7 +746,7 @@ registerLesson({
      ],
      "e": "حدث أسبق."
     },
-    {
+    { "a": 0,
      "q": "«That innocent act of loyalty became twisted into proof of treason.» This is ...",
      "o": [
       "passive voice",
@@ -756,7 +756,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«The law does not ask for innocence. It asks for proof.» The two sentences are joined by ...",
      "o": [
       "parallel structure",
@@ -766,7 +766,7 @@ registerLesson({
      ],
      "e": "تركيب متوازٍ."
     },
-    {
+    { "a": 0,
      "q": "«He refused food, his only comfort the memory of Edmond's voice.» This structure is ...",
      "o": [
       "a participle phrase giving extra information",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "عبارة وصفية."
     },
-    {
+    { "a": 0,
      "q": "«Morrel tried to help him, but grief was stronger.» «but» expresses ...",
      "o": [
       "contrast",
@@ -786,7 +786,7 @@ registerLesson({
      ],
      "e": "تضاد."
     },
-    {
+    { "a": 0,
      "q": "«He cried out to the heavens.» The preposition «to» shows ...",
      "o": [
       "direction of the cry",
@@ -796,7 +796,7 @@ registerLesson({
      ],
      "e": "اتجاه النداء."
     },
-    {
+    { "a": 0,
      "q": "«Days passed into weeks, weeks into months.» This sentence shows ...",
      "o": [
       "the passing of time through repetition",
@@ -806,7 +806,7 @@ registerLesson({
      ],
      "e": "مرور الوقت بالتكرار."
     },
-    {
+    { "a": 0,
      "q": "«I will not listen to another.» Here «another» means ...",
      "o": [
       "any other man",
@@ -876,7 +876,7 @@ registerLesson({
   {
    "name": "Themes and quotes",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence shows the misuse of law?",
      "o": [
       "«the law does not ask for innocence. It asks for proof»",
@@ -886,7 +886,7 @@ registerLesson({
      ],
      "e": "إساءة استخدام القانون."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Mercédès' devotion?",
      "o": [
       "«Until the day he returns, I will not listen to another.»",
@@ -896,7 +896,7 @@ registerLesson({
      ],
      "e": "إخلاص Mercédès."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Danglars' ambition?",
      "o": [
       "«With Dantès gone, I can shape the future of the Pharaon as I please.»",
@@ -906,7 +906,7 @@ registerLesson({
      ],
      "e": "طمع Danglars."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the father's love?",
      "o": [
       "«tell my Edmond… that I loved him»",
@@ -916,7 +916,7 @@ registerLesson({
      ],
      "e": "حبّ الأب."
     },
-    {
+    { "a": 0,
      "q": "What does the crowd's comment «where there is smoke, there is fire» show?",
      "o": [
       "how easily people believe accusations",
@@ -926,7 +926,7 @@ registerLesson({
      ],
      "e": "سهولة تصديق الاتّهام."
     },
-    {
+    { "a": 0,
      "q": "What is the main theme of Chapter 3?",
      "o": [
       "injustice and the suffering it causes",
@@ -936,7 +936,7 @@ registerLesson({
      ],
      "e": "الظلم ومعاناة الضحية."
     },
-    {
+    { "a": 0,
      "q": "Why is the detail of the broken jug effective?",
      "o": [
       "it shows the harshness and poverty of prison life",
@@ -946,7 +946,7 @@ registerLesson({
      ],
      "e": "يبيّن قسوة السجن."
     },
-    {
+    { "a": 0,
      "q": "What does Morrel's failure to help show?",
      "o": [
       "honesty alone cannot defeat a written lie",
@@ -956,7 +956,7 @@ registerLesson({
      ],
      "e": "الصدق وحده لا يكفي أمام الكذب المكتوب."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Villefort's behaviour?",
      "o": [
       "hypocritical",
@@ -966,7 +966,7 @@ registerLesson({
      ],
      "e": "منافق."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter prepare the reader for?",
      "o": [
       "Edmond's long imprisonment and later revenge",
@@ -981,7 +981,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which chapter describes prison life in detail?",
      "o": [
       "Chapter 3",
@@ -991,7 +991,7 @@ registerLesson({
      ],
      "e": "الفصل ٣."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who is the jailer?",
      "o": [
       "the man who guards the prisoners",
@@ -1001,7 +1001,7 @@ registerLesson({
      ],
      "e": "السجّان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Edmond count in his cell?",
      "o": [
       "the stones",
@@ -1011,7 +1011,7 @@ registerLesson({
      ],
      "e": "الحجارة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is Villefort torn between?",
      "o": [
       "duty and ambition",
@@ -1021,7 +1021,7 @@ registerLesson({
      ],
      "e": "الواجب والطمع."
     },
-    {
+    { "a": 0,
      "q": "Which saying do some people use about the accusations?",
      "o": [
       "Where there is smoke, there is fire.",
@@ -1031,7 +1031,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 125–128."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Mercédès refuse to do?",
      "o": [
       "listen to another man",
@@ -1041,7 +1041,7 @@ registerLesson({
      ],
      "e": "الاستماع لرجل آخر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who dies in this chapter?",
      "o": [
       "Edmond's father",
@@ -1051,7 +1051,7 @@ registerLesson({
      ],
      "e": "والد Edmond."
     },
-    {
+    { "a": 0,
      "q": "What does the crowd mean by «Where there is smoke, there is fire»?",
      "o": [
       "قد يكون في الشائعة بعض الحقيقة",
@@ -1061,7 +1061,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 125–128."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how does Edmond respond to the guards' mockery?",
      "o": [
       "he collapses on the straw in despair",
@@ -1071,7 +1071,7 @@ registerLesson({
      ],
      "e": "ينهار في يأس."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Betrayal and Arrest»: Chapter 3 is titled ...",
      "o": [
       "Betrayal and Arrest",

@@ -85,7 +85,7 @@ registerLesson({
   {
    "name": "Listening: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is Mr Ahmed's job at the airport?",
      "o": [
       "he works as an airport official who advises travellers",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "موظّف يقدّم النصائح للمسافرين."
     },
-    {
+    { "a": 0,
      "q": "Where should you report a lost item at the airport?",
      "o": [
       "the Lost and Found desk",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "مكتب المفقودات."
     },
-    {
+    { "a": 0,
      "q": "What is Mr Ahmed's final piece of advice?",
      "o": [
       "stay calm and ask for help when you need it",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "ابقَ هادئًا واطلب المساعدة."
     },
-    {
+    { "a": 0,
      "q": "Why can arriving early reduce travel stress?",
      "o": [
       "it gives time for security, delays and problems",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "يوفّر وقتًا للتفتيش والمشكلات."
     },
-    {
+    { "a": 0,
      "q": "What is the first thing Mr Ahmed advises travellers to prepare?",
      "o": [
       "travel documents",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "وثائق السفر."
     },
-    {
+    { "a": 0,
      "q": "How early should passengers arrive for an international flight?",
      "o": [
       "at least three hours",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "ثلاث ساعات على الأقل."
     },
-    {
+    { "a": 0,
      "q": "What does the lesson say about problems at the airport?",
      "o": [
       "they can happen and should be handled calmly",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "يمكن حلّها بهدوء."
     },
-    {
+    { "a": 0,
      "q": "Which document is NOT mentioned as a travel document?",
      "o": [
       "a school report",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "الشهادة المدرسية ليست من وثائق السفر."
     },
-    {
+    { "a": 0,
      "q": "What should you do if you lose your passport abroad?",
      "o": [
       "go to your embassy",
@@ -175,7 +175,7 @@ registerLesson({
      ],
      "e": "اذهب إلى السفارة."
     },
-    {
+    { "a": 0,
      "q": "What is the main topic of the listening?",
      "o": [
       "advice for handling problems at the airport",
@@ -190,7 +190,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The first thing Mr Ahmed advises travellers to prepare is ...",
      "o": [
       "travel documents",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "وثائق السفر."
     },
-    {
+    { "a": 0,
      "q": "Passengers should arrive at the airport at least ... before an international flight.",
      "o": [
       "three hours",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "ثلاث ساعات."
     },
-    {
+    { "a": 0,
      "q": "If you lose an item at the airport, you should go to ...",
      "o": [
       "the Lost and Found desk",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "مكتب المفقودات."
     },
-    {
+    { "a": 0,
      "q": "Where do you register for your flight?",
      "o": [
       "the check-in desk",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "مكتب تسجيل السفر."
     },
-    {
+    { "a": 0,
      "q": "What should you do if your luggage is lost?",
      "o": [
       "report it at the airline desk",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "الإبلاغ لدى شركة الطيران."
     },
-    {
+    { "a": 0,
      "q": "What should you do if your flight is delayed?",
      "o": [
       "ask about the new time or another flight",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "اسأل عن الوقت الجديد أو رحلة بديلة."
     },
-    {
+    { "a": 0,
      "q": "What should you do if you have no hotel booking?",
      "o": [
       "find a hotel or use a booking app",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "ابحث عن فندق أو استخدم تطبيقًا."
     },
-    {
+    { "a": 0,
      "q": "What should you do if the taxi is too expensive?",
      "o": [
       "use public transportation",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "استخدم المواصلات العامة."
     },
-    {
+    { "a": 0,
      "q": "Which desk gives information about missing bags?",
      "o": [
       "the Lost and Found desk",
@@ -280,7 +280,7 @@ registerLesson({
      ],
      "e": "مكتب المفقودات."
     },
-    {
+    { "a": 0,
      "q": "Who can help you if you cannot find your travel agent?",
      "o": [
       "airport information staff",
@@ -295,7 +295,7 @@ registerLesson({
   {
    "name": "Documents and preparation",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of these is a travel document?",
      "o": [
       "a passport",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "جواز السفر."
     },
-    {
+    { "a": 0,
      "q": "What is a visa?",
      "o": [
       "official permission to enter a country",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "تأشيرة."
     },
-    {
+    { "a": 0,
      "q": "Why should you keep documents in a safe place?",
      "o": [
       "so they are not lost or stolen",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "لئلا تُفقد أو تُسرق."
     },
-    {
+    { "a": 0,
      "q": "Where is the best place for a passport while travelling?",
      "o": [
       "in a secure bag close to your body",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "في حقيبة آمنة قريبة منك."
     },
-    {
+    { "a": 0,
      "q": "What should you check before leaving for the airport?",
      "o": [
       "your flight time and terminal",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "وقت الرحلة والصالة."
     },
-    {
+    { "a": 0,
      "q": "Why should you print or save a copy of your documents?",
      "o": [
       "to help if the originals are lost",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "نسخة احتياطية عند الفقد."
     },
-    {
+    { "a": 0,
      "q": "What is a boarding pass used for?",
      "o": [
       "entering the plane",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "الصعود إلى الطائرة."
     },
-    {
+    { "a": 0,
      "q": "Which document is needed to travel abroad?",
      "o": [
       "a passport",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "جواز السفر."
     },
-    {
+    { "a": 0,
      "q": "What should you do if your visa is missing?",
      "o": [
       "check the requirements before travelling",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "تحقّق من الشروط قبل السفر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a strong piece of advice?",
      "o": [
       "You must keep your documents safe.",
@@ -400,7 +400,7 @@ registerLesson({
   {
    "name": "Lost items and problems",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the Lost and Found desk for?",
      "o": [
       "reporting and collecting lost items",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "المفقودات."
     },
-    {
+    { "a": 0,
      "q": "What should you do first if you lose your bag?",
      "o": [
       "report it and describe it clearly",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "أبلغ وصف الحقيبة."
     },
-    {
+    { "a": 0,
      "q": "What details help when reporting a lost item?",
      "o": [
       "colour, size and contents",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "اللون والحجم والمحتويات."
     },
-    {
+    { "a": 0,
      "q": "Where should you go if your luggage does not arrive?",
      "o": [
       "the airline's baggage desk",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "مكتب الأمتعة لدى الشركة."
     },
-    {
+    { "a": 0,
      "q": "What should you do if you lose your passport in another country?",
      "o": [
       "contact your embassy and the police",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "السفارة والشرطة."
     },
-    {
+    { "a": 0,
      "q": "Why is it useful to keep a photo of your documents?",
      "o": [
       "it can help you replace them quickly",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "يسرّع الاستبدال."
     },
-    {
+    { "a": 0,
      "q": "What should you do if your flight is cancelled?",
      "o": [
       "ask for the next available flight",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "اطلب الرحلة التالية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence asks for help politely?",
      "o": [
       "Could you help me find my bag, please?",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "طلب مهذّب."
     },
-    {
+    { "a": 0,
      "q": "What should you do if you feel stressed about a delay?",
      "o": [
       "take a walk, sit down and check the new time",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "ابقَ هادئًا وتابع الوقت."
     },
-    {
+    { "a": 0,
      "q": "Why is a calm attitude useful in travel problems?",
      "o": [
       "it helps you think and get help faster",
@@ -505,7 +505,7 @@ registerLesson({
   {
    "name": "Giving advice",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which phrase gives advice?",
      "o": [
       "You should check the departure screen.",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "You should."
     },
-    {
+    { "a": 0,
      "q": "Which phrase makes a suggestion politely?",
      "o": [
       "I suggest you arrive early.",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "I suggest you."
     },
-    {
+    { "a": 0,
      "q": "Which phrase reassures someone?",
      "o": [
       "Don't worry, you can take the next flight.",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "Don't worry."
     },
-    {
+    { "a": 0,
      "q": "Which is the most polite request?",
      "o": [
       "Excuse me, could you help me?",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "Excuse me, could you…?"
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives advice about documents?",
      "o": [
       "You should keep your passport with you at all times.",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "should + مصدر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «I suggest» correctly?",
      "o": [
       "I suggest you use public transport.",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "I suggest you + فعل."
     },
-    {
+    { "a": 0,
      "q": "Which phrase offers a solution?",
      "o": [
       "You could ask the information desk.",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "You could…"
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a warning, not advice?",
      "o": [
       "Be careful, the floor is wet.",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "تحذير."
     },
-    {
+    { "a": 0,
      "q": "Which reply accepts advice politely?",
      "o": [
       "That's a good idea, thank you.",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "قبول النصيحة."
     },
-    {
+    { "a": 0,
      "q": "According to the listening tip, what should you write down during listening?",
      "o": [
       "key words, names, or numbers that stand out",
@@ -610,7 +610,7 @@ registerLesson({
   {
    "name": "Travel problems and solutions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Lost luggage → ...",
      "o": [
       "report it at the airline desk",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "أبلغ مكتب الشركة."
     },
-    {
+    { "a": 0,
      "q": "Flight delay → ...",
      "o": [
       "ask for a new flight or wait",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "اطلب رحلة جديدة أو انتظر."
     },
-    {
+    { "a": 0,
      "q": "Lost passport → ...",
      "o": [
       "go to your embassy or call your family",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "السفارة أو الأسرة."
     },
-    {
+    { "a": 0,
      "q": "No hotel booking → ...",
      "o": [
       "find a hotel or use an app",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "فندق أو تطبيق."
     },
-    {
+    { "a": 0,
      "q": "Taxi too expensive → ...",
      "o": [
       "use public transportation",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "المواصلات العامة."
     },
-    {
+    { "a": 0,
      "q": "Missed connection → ...",
      "o": [
       "speak to the airline staff about the next flight",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "كلّم موظفي الشركة."
     },
-    {
+    { "a": 0,
      "q": "Overweight suitcase → ...",
      "o": [
       "move items to your carry-on or pay the fee",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "توزيع الوزن أو دفع الرسوم."
     },
-    {
+    { "a": 0,
      "q": "Wrong gate → ...",
      "o": [
       "check the screens and ask the information desk",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "راجع الشاشات واسأل."
     },
-    {
+    { "a": 0,
      "q": "Sick during the flight → ...",
      "o": [
       "tell the cabin crew",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "أبلغ طاقم الطائرة."
     },
-    {
+    { "a": 0,
      "q": "Which solution shows good planning?",
      "o": [
       "arriving three hours early",
@@ -715,7 +715,7 @@ registerLesson({
   {
    "name": "Listening skills and note-taking",
    "questions": [
-    {
+    { "a": 0,
      "q": "What should you do during listening?",
      "o": [
       "stay focused and take quick notes",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "التركيز وتدوين ملاحظات سريعة."
     },
-    {
+    { "a": 0,
      "q": "What kind of information should you write down?",
      "o": [
       "key words, names and numbers",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "كلمات مفتاحية وأسماء وأرقام."
     },
-    {
+    { "a": 0,
      "q": "Why are numbers important in airport announcements?",
      "o": [
       "they give times, gates and flight numbers",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "أوقات وبوابات وأرقام رحلات."
     },
-    {
+    { "a": 0,
      "q": "What should you do if you miss part of an announcement?",
      "o": [
       "check the screens or ask staff",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "راجع الشاشات أو اسأل."
     },
-    {
+    { "a": 0,
      "q": "Which is a good note for a flight announcement?",
      "o": [
       "Gate B12 – 14:30 – delayed 40 min",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "ملاحظة دقيقة."
     },
-    {
+    { "a": 0,
      "q": "Why should notes be short?",
      "o": [
       "so you can keep up with the audio",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "لتواكب سرعة الصوت."
     },
-    {
+    { "a": 0,
      "q": "What does the listening tip say to do first during listening?",
      "o": [
       "stay focused",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 171–172."
     },
-    {
+    { "a": 0,
      "q": "Which words are usually stressed in announcements?",
      "o": [
       "names, times and gate numbers",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "الأسماء والأوقات وأرقام البوابات."
     },
-    {
+    { "a": 0,
      "q": "What is a «key word»?",
      "o": [
       "an important word that carries the main meaning",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "كلمة مفتاحية."
     },
-    {
+    { "a": 0,
      "q": "Which habit improves listening comprehension?",
      "o": [
       "listening again and checking your notes",
@@ -820,7 +820,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «announce» is ...",
      "o": [
       "announcement",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "announcement."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 17: «...... tip: During listening — stay focused, take quick notes, write down key words, names, or numbers that stand out.»",
      "o": [
       "Listening",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "From the book, page 17."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 17: «Ahmed advises travelers to prepare travel documents first, and passengers should arrive at the airport at least three hours before an ...... flight.»",
      "o": [
       "international",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "From the book, page 17."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «nation» is ...",
      "o": [
       "national",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "national."
     },
-    {
+    { "a": 0,
      "q": "You should arrive ... the airport early.",
      "o": [
       "at",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "arrive at."
     },
-    {
+    { "a": 0,
      "q": "Report your lost bag ... the airline desk.",
      "o": [
       "at",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "at the desk."
     },
-    {
+    { "a": 0,
      "q": "She advised me ... keeping documents safe.",
      "o": [
       "on",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "advise on/about."
     },
-    {
+    { "a": 0,
      "q": "He apologised ... the delay.",
      "o": [
       "for",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "apologise for."
     },
-    {
+    { "a": 0,
      "q": "They waited ... the departure lounge.",
      "o": [
       "in",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "in the lounge."
     },
-    {
+    { "a": 0,
      "q": "The flight to Berlin was changed ... a later time.",
      "o": [
       "to",
@@ -925,7 +925,7 @@ registerLesson({
   {
    "name": "Airport signs and notices",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does the sign «Departures» mean?",
      "o": [
       "flights leaving the airport",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "المغادرات."
     },
-    {
+    { "a": 0,
      "q": "What does the sign «Arrivals» mean?",
      "o": [
       "passengers coming into the airport",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "القادمون."
     },
-    {
+    { "a": 0,
      "q": "What does «Baggage claim» mean?",
      "o": [
       "the place to collect your luggage",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "استلام الأمتعة."
     },
-    {
+    { "a": 0,
      "q": "What does «Gate B12» tell a passenger?",
      "o": [
       "where to board the flight",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "بوابة الصعود."
     },
-    {
+    { "a": 0,
      "q": "What does «Final call» mean?",
      "o": [
       "boarding is about to close",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "النداء الأخير للصعود."
     },
-    {
+    { "a": 0,
      "q": "What does «Delayed» mean on a screen?",
      "o": [
       "the flight will leave later than planned",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "مؤجّلة."
     },
-    {
+    { "a": 0,
      "q": "What does «Boarding» mean?",
      "o": [
       "passengers are getting on the plane",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "الصعود إلى الطائرة."
     },
-    {
+    { "a": 0,
      "q": "What should you do when you hear your flight's final call?",
      "o": [
       "go to the gate immediately",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "اذهب للبوابة فورًا."
     },
-    {
+    { "a": 0,
      "q": "What does «Transfer» mean at an airport?",
      "o": [
       "changing to another flight",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "التحويل إلى رحلة أخرى."
     },
-    {
+    { "a": 0,
      "q": "Which notice would help if you cannot find your gate?",
      "o": [
       "a departure board",
@@ -1030,7 +1030,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: who gives advice in the listening?",
      "o": [
       "Mr Ahmed, an airport official",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "Mr Ahmed."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how early should you arrive for an international flight?",
      "o": [
       "three hours",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "ثلاث ساعات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which desk helps with lost items?",
      "o": [
       "Lost and Found",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "Lost and Found."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the first thing to prepare?",
      "o": [
       "travel documents",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "وثائق السفر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which phrase gives advice?",
      "o": [
       "You should…",
@@ -1080,7 +1080,7 @@ registerLesson({
      ],
      "e": "You should."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what should you do during listening?",
      "o": [
       "take quick notes",
@@ -1090,7 +1090,7 @@ registerLesson({
      ],
      "e": "ملاحظات سريعة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where do you go if you lose your passport abroad?",
      "o": [
       "your embassy",
@@ -1100,7 +1100,7 @@ registerLesson({
      ],
      "e": "السفارة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which is the most polite request?",
      "o": [
       "Could you help me, please?",
@@ -1110,7 +1110,7 @@ registerLesson({
      ],
      "e": "طلب مهذّب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what reduces travel stress most?",
      "o": [
       "arriving early and staying calm",
@@ -1120,7 +1120,7 @@ registerLesson({
      ],
      "e": "الحضور المبكر والهدوء."
     },
-    {
+    { "a": 0,
      "q": "Revision of «Airport Announcements» — Lesson 2 belongs to the unit ...",
      "o": [
       "At the Airport",

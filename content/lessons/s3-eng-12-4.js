@@ -69,7 +69,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which subject is about designing buildings?",
      "o": [
       "architecture",
@@ -79,7 +79,7 @@ registerLesson({
      ],
      "e": "العمارة."
     },
-    {
+    { "a": 0,
      "q": "Which subject is about teeth?",
      "o": [
       "dentistry",
@@ -89,7 +89,7 @@ registerLesson({
      ],
      "e": "طب الأسنان."
     },
-    {
+    { "a": 0,
      "q": "Which subject is about rocks and the Earth?",
      "o": [
       "geology",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "الجيولوجيا."
     },
-    {
+    { "a": 0,
      "q": "Which subject is about caring for patients?",
      "o": [
       "nursing",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "التمريض."
     },
-    {
+    { "a": 0,
      "q": "Which subject is about companies and trade?",
      "o": [
       "business studies",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "إدارة الأعمال."
     },
-    {
+    { "a": 0,
      "q": "Which subject is about rules and courts?",
      "o": [
       "law",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "القانون."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 87: «We even look at things like the ...... and ethical sides of social media.»",
      "o": [
       "philosophical",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "From the book, page 87."
     },
-    {
+    { "a": 0,
      "q": "To «specialise» in a subject means to ...",
      "o": [
       "focus your study on it",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "يتخصّص."
     },
-    {
+    { "a": 0,
      "q": "Which word means «useful in real work»?",
      "o": [
       "practical",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "practical."
     },
-    {
+    { "a": 0,
      "q": "Which word in the text means «the study of right and wrong»?",
      "o": [
       "ethics",
@@ -174,7 +174,7 @@ registerLesson({
   {
    "name": "Reading: Rana",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is Rana studying?",
      "o": [
       "Digital and Social Media",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "الإعلام الرقمي."
     },
-    {
+    { "a": 0,
      "q": "What do most people think Rana does all day?",
      "o": [
       "scrolls on social media",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "التمرير على المنصّات."
     },
-    {
+    { "a": 0,
      "q": "What else does her course cover besides practical work?",
      "o": [
       "the philosophical and ethical sides of social media",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "الجوانب الأخلاقية."
     },
-    {
+    { "a": 0,
      "q": "What percentage of students on her course land a job after graduation?",
      "o": [
       "91%",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "٩١٪."
     },
-    {
+    { "a": 0,
      "q": "How long is the work experience in a digital agency?",
      "o": [
       "12 weeks",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "١٢ أسبوعًا."
     },
-    {
+    { "a": 0,
      "q": "What does Rana love most about the course?",
      "o": [
       "how practical it is",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "عمليته."
     },
-    {
+    { "a": 0,
      "q": "Where do Rana's students get real work experience?",
      "o": [
       "in a digital agency",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "وكالة رقمية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about Rana's course is true?",
      "o": [
       "It goes much deeper than using social media.",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "أعمق من الاستخدام."
     },
-    {
+    { "a": 0,
      "q": "Which word describes Rana's course?",
      "o": [
       "practical",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "عملي."
     },
-    {
+    { "a": 0,
      "q": "What does «land a job» mean?",
      "o": [
       "get a job",
@@ -279,7 +279,7 @@ registerLesson({
   {
    "name": "Reading: Adel",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is Adel studying?",
      "o": [
       "Ancient Egyptian history",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "تاريخ مصر القديمة."
     },
-    {
+    { "a": 0,
      "q": "What is the first thing people ask Adel?",
      "o": [
       "«Where's your Pharaoh's hat?»",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "سؤال القبّعة."
     },
-    {
+    { "a": 0,
      "q": "Why did Adel choose his subject?",
      "o": [
       "he has always been fascinated by Ancient Egypt",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "شغفه بمصر القديمة."
     },
-    {
+    { "a": 0,
      "q": "What do people wrongly think about his subject?",
      "o": [
       "that it is too narrow",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "أنه ضيّق."
     },
-    {
+    { "a": 0,
      "q": "What do students of his subject study?",
      "o": [
       "hieroglyphics and modern Egyptian culture",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "هيروغليفية وثقافة."
     },
-    {
+    { "a": 0,
      "q": "What happens in the third year?",
      "o": [
       "they spend time at a university in Egypt",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "جامعة في مصر."
     },
-    {
+    { "a": 0,
      "q": "What joke does Adel make about mummies?",
      "o": [
       "students do not have to walk around wrapped up like mummies",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "نكتة المومياء."
     },
-    {
+    { "a": 0,
      "q": "What does Adel think about his subject's opportunities?",
      "o": [
       "there is more to do with it than people think",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "فرص أوسع."
     },
-    {
+    { "a": 0,
      "q": "Which word describes how Adel feels about his subject?",
      "o": [
       "fascinated",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "مفتون."
     },
-    {
+    { "a": 0,
      "q": "Which statement about Adel's subject is true?",
      "o": [
       "People misunderstand it.",
@@ -384,7 +384,7 @@ registerLesson({
   {
    "name": "Reading: Hind",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is Hind studying?",
      "o": [
       "Red Sea Diving Science and Technology",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "علوم الغوص."
     },
-    {
+    { "a": 0,
      "q": "How do people usually react when Hind tells them her subject?",
      "o": [
       "they get really jealous",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "يشعرون بالغيرة."
     },
-    {
+    { "a": 0,
      "q": "How long is her course?",
      "o": [
       "two years",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "سنتان."
     },
-    {
+    { "a": 0,
      "q": "What do students learn on the course?",
      "o": [
       "the history of diving, marine psychology and designing equipment",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "تاريخ الغوص وعلم النفس البحري."
     },
-    {
+    { "a": 0,
      "q": "What does Hind love most?",
      "o": [
       "the other students and the teamwork",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "روح الفريق."
     },
-    {
+    { "a": 0,
      "q": "What do the students share?",
      "o": [
       "a passion for diving",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "الشغف بالغوص."
     },
-    {
+    { "a": 0,
      "q": "What does «we click right away» mean?",
      "o": [
       "they like each other immediately",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "توافق فوري."
     },
-    {
+    { "a": 0,
      "q": "What does «marine» relate to?",
      "o": [
       "the sea",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "البحر."
     },
-    {
+    { "a": 0,
      "q": "Which word describes Hind's class?",
      "o": [
       "a solid team",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "فريق متماسك."
     },
-    {
+    { "a": 0,
      "q": "Which statement about Hind's course is true?",
      "o": [
       "It combines history, psychology and practical design.",
@@ -489,7 +489,7 @@ registerLesson({
   {
    "name": "Who says it? (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Who loves the teamwork on their course?",
      "o": [
       "Hind",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "Hind."
     },
-    {
+    { "a": 0,
      "q": "Who thinks people misunderstand their subject?",
      "o": [
       "Adel",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "Adel."
     },
-    {
+    { "a": 0,
      "q": "Who will spend time at a university in another city or country?",
      "o": [
       "Adel",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "Adel."
     },
-    {
+    { "a": 0,
      "q": "Who believes the practical side helps students get jobs?",
      "o": [
       "Rana",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "Rana."
     },
-    {
+    { "a": 0,
      "q": "Who says people often feel jealous of their course?",
      "o": [
       "Hind",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "Hind."
     },
-    {
+    { "a": 0,
      "q": "Who studies a degree that is still pretty new?",
      "o": [
       "Rana",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "Rana."
     },
-    {
+    { "a": 0,
      "q": "Who is fascinated by Ancient Egypt?",
      "o": [
       "Adel",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "Adel."
     },
-    {
+    { "a": 0,
      "q": "Who mentions designing new equipment?",
      "o": [
       "Hind",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "Hind."
     },
-    {
+    { "a": 0,
      "q": "Who mentions a percentage of graduates finding jobs?",
      "o": [
       "Rana",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "Rana."
     },
-    {
+    { "a": 0,
      "q": "Who mentions studying hieroglyphics?",
      "o": [
       "Adel",
@@ -594,7 +594,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (3b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "In Text A, what percentage of students get jobs after graduation?",
      "o": [
       "91%",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "٩١٪."
     },
-    {
+    { "a": 0,
      "q": "What is the first thing people usually ask Adel?",
      "o": [
       "«Where's your Pharaoh's hat?»",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "سؤال القبّعة."
     },
-    {
+    { "a": 0,
      "q": "What do people who study Red Sea Diving share?",
      "o": [
       "passion",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "الشغف."
     },
-    {
+    { "a": 0,
      "q": "What is Rana's degree called?",
      "o": [
       "Digital and Social Media",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "الاسم."
     },
-    {
+    { "a": 0,
      "q": "What does Adel's course include besides hieroglyphics?",
      "o": [
       "modern Egyptian culture",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "الثقافة الحديثة."
     },
-    {
+    { "a": 0,
      "q": "Which course is the shortest?",
      "o": [
       "Hind's two-year course",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "سنتان."
     },
-    {
+    { "a": 0,
      "q": "Which course offers 12 weeks of work experience?",
      "o": [
       "Rana's",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "Rana."
     },
-    {
+    { "a": 0,
      "q": "What do all three students have in common?",
      "o": [
       "they are passionate about their subjects",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "الشغف."
     },
-    {
+    { "a": 0,
      "q": "Which student mentions marine psychology?",
      "o": [
       "Hind",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "Hind."
     },
-    {
+    { "a": 0,
      "q": "What is the purpose of these three texts?",
      "o": [
       "to show different real study paths and why students chose them",
@@ -699,7 +699,7 @@ registerLesson({
   {
    "name": "Complete the sentences (3c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "In Text A, students spend 12 weeks working in a ...",
      "o": [
       "digital agency",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "وكالة رقمية."
     },
-    {
+    { "a": 0,
      "q": "In Text B, the student is fascinated by ... Egypt.",
      "o": [
       "Ancient",
@@ -719,7 +719,7 @@ registerLesson({
      ],
      "e": "Ancient."
     },
-    {
+    { "a": 0,
      "q": "In Text C, students learn about marine ...",
      "o": [
       "psychology",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "علم النفس البحري."
     },
-    {
+    { "a": 0,
      "q": "In Text A, the course also covers ... and ethical sides of social media.",
      "o": [
       "philosophical",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "فلسفية."
     },
-    {
+    { "a": 0,
      "q": "In Text B, people joke that students should walk around dressed like ...",
      "o": [
       "mummies",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "مومياء."
     },
-    {
+    { "a": 0,
      "q": "In Text C, the course includes designing new diving ...",
      "o": [
       "equipment",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "معدّات."
     },
-    {
+    { "a": 0,
      "q": "In Text B, students study ... in their course.",
      "o": [
       "hieroglyphics",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "الهيروغليفية."
     },
-    {
+    { "a": 0,
      "q": "In Text A, Rana says the degree goes much ... than using social media.",
      "o": [
       "deeper",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "أعمق."
     },
-    {
+    { "a": 0,
      "q": "In Text C, students work together as a solid ...",
      "o": [
       "team",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "فريق."
     },
-    {
+    { "a": 0,
      "q": "In Text B, Adel cannot wait to ...",
      "o": [
       "spend time at a university in Egypt",
@@ -804,7 +804,7 @@ registerLesson({
   {
    "name": "Vocabulary and word forms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «practical» is ...",
      "o": [
       "practice",
@@ -814,7 +814,7 @@ registerLesson({
      ],
      "e": "practice."
     },
-    {
+    { "a": 0,
      "q": "The noun from «ethical» is ...",
      "o": [
       "ethics",
@@ -824,7 +824,7 @@ registerLesson({
      ],
      "e": "ethics."
     },
-    {
+    { "a": 0,
      "q": "The noun from «graduate» is ...",
      "o": [
       "graduation",
@@ -834,7 +834,7 @@ registerLesson({
      ],
      "e": "graduation."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «passion» is ...",
      "o": [
       "passionate",
@@ -844,7 +844,7 @@ registerLesson({
      ],
      "e": "passionate."
     },
-    {
+    { "a": 0,
      "q": "The noun from «specialise» is ...",
      "o": [
       "specialist / specialisation",
@@ -854,7 +854,7 @@ registerLesson({
      ],
      "e": "specialist."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «marine» stays ...",
      "o": [
       "marine",
@@ -864,7 +864,7 @@ registerLesson({
      ],
      "e": "marine."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a person who has finished a degree»?",
      "o": [
       "graduate",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "graduate."
     },
-    {
+    { "a": 0,
      "q": "Which word means «the study of right and wrong»?",
      "o": [
       "ethics",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "ethics."
     },
-    {
+    { "a": 0,
      "q": "Which word means «the study of the mind and behaviour»?",
      "o": [
       "psychology",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "psychology."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a subject area you focus on»?",
      "o": [
       "specialisation",
@@ -909,7 +909,7 @@ registerLesson({
   {
    "name": "Talking about your path (Speaking)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence explains why a subject interests you?",
      "o": [
       "I've always been fascinated by how the sea works.",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "سبب الاهتمام."
     },
-    {
+    { "a": 0,
      "q": "Which sentence corrects a misunderstanding?",
      "o": [
       "Actually, it's the opposite: the subject is broader than people think.",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "تصحيح مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a course's practical part?",
      "o": [
       "We spend 12 weeks working in a real company.",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "الجانب العملي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes teamwork?",
      "o": [
       "We get along really well and work as a solid team.",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "عمل جماعي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses a future plan?",
      "o": [
       "In my third year, I'll study at a university in Egypt.",
@@ -959,7 +959,7 @@ registerLesson({
      ],
      "e": "خطة مستقبلية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a tag correctly about a course?",
      "o": [
       "The course is very practical, isn't it?",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "isn't it."
     },
-    {
+    { "a": 0,
      "q": "In «Real Paths, Real Passions»: which sentence gives an example?",
      "o": [
       "For example, we design new diving equipment.",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "مثال."
     },
-    {
+    { "a": 0,
      "q": "Which sentence states a statistic?",
      "o": [
       "91% of students land a job after graduation.",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "إحصاء."
     },
-    {
+    { "a": 0,
      "q": "Which sentence politely disagrees?",
      "o": [
       "I see your point, but I think the practical side matters more.",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "اختلاف مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Which question asks a partner about their choice?",
      "o": [
       "Which of these subjects would you like to study, and why?",
@@ -1014,7 +1014,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is Rana studying?",
      "o": [
       "Digital and Social Media",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "الإعلام الرقمي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how many weeks of work experience does Rana's course include?",
      "o": [
       "12",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "١٢."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what percentage of Rana's classmates get jobs?",
      "o": [
       "91%",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "٩١٪."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is Adel studying?",
      "o": [
       "Ancient Egyptian history",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "تاريخ مصر القديمة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Adel's third year include?",
      "o": [
       "time at a university in Egypt",
@@ -1064,7 +1064,7 @@ registerLesson({
      ],
      "e": "جامعة في مصر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how long is Hind's course?",
      "o": [
       "two years",
@@ -1074,7 +1074,7 @@ registerLesson({
      ],
      "e": "سنتان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Hind love most?",
      "o": [
       "the teamwork and shared passion",
@@ -1084,7 +1084,7 @@ registerLesson({
      ],
      "e": "روح الفريق."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «marine psychology» study?",
      "o": [
       "the behaviour of sea life and divers",
@@ -1094,7 +1094,7 @@ registerLesson({
      ],
      "e": "علم النفس البحري."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which subject is described as «narrow» by people but is not?",
      "o": [
       "Ancient Egyptian history",
@@ -1104,7 +1104,7 @@ registerLesson({
      ],
      "e": "تاريخ مصر القديمة."
     },
-    {
+    { "a": 0,
      "q": "Revision of «Real Paths, Real Passions» — Lesson 4 is called ...",
      "o": [
       "Real Paths, Real Passions",

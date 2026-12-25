@@ -89,7 +89,7 @@ registerLesson({
   {
    "name": "The first blow: Caderousse",
    "questions": [
-    {
+    { "a": 0,
      "q": "Who was the first test for the Count?",
      "o": [
       "Caderousse",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "Caderousse."
     },
-    {
+    { "a": 0,
      "q": "What had Caderousse done during Edmond's arrest?",
      "o": [
       "kept silent",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "بقي صامتًا."
     },
-    {
+    { "a": 0,
      "q": "What did Caderousse try to steal?",
      "o": [
       "a diamond from a jeweler",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "ألماسة."
     },
-    {
+    { "a": 0,
      "q": "What happened during the struggle?",
      "o": [
       "he killed a man",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "قتل رجلًا."
     },
-    {
+    { "a": 0,
      "q": "How did Caderousse die?",
      "o": [
       "he was stabbed by an accomplice while escaping",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "طُعن."
     },
-    {
+    { "a": 0,
      "q": "In what disguise did the Count visit the dying man?",
      "o": [
       "Abbé Busoni",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "بوزوني."
     },
-    {
+    { "a": 0,
      "q": "What did the Count say to Caderousse?",
      "o": [
       "«Your greed destroyed you.»",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "الجشع أهلكك."
     },
-    {
+    { "a": 0,
      "q": "What did Caderousse whisper with his last breath?",
      "o": [
       "«You… you are Edmond Dantès!»",
@@ -169,7 +169,7 @@ registerLesson({
      ],
      "e": "الحقيقة."
     },
-    {
+    { "a": 0,
      "q": "What did the Count say to himself after Caderousse died?",
      "o": [
       "«Justice had been served.»",
@@ -179,7 +179,7 @@ registerLesson({
      ],
      "e": "العدالة أُنجزت."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the Count's manner at the deathbed?",
      "o": [
       "cold",
@@ -194,7 +194,7 @@ registerLesson({
   {
    "name": "Danglars the banker",
    "questions": [
-    {
+    { "a": 0,
      "q": "What had Danglars accused Edmond of?",
      "o": [
       "treason",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "الخيانة العظمى."
     },
-    {
+    { "a": 0,
      "q": "What did Danglars care about most as a banker?",
      "o": [
       "money",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "المال."
     },
-    {
+    { "a": 0,
      "q": "How did the Count attack Danglars?",
      "o": [
       "through his fortune",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "ثروته."
     },
-    {
+    { "a": 0,
      "q": "What did the Count trick Danglars into doing?",
      "o": [
       "lending enormous sums of money",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "إقراض مبالغ ضخمة."
     },
-    {
+    { "a": 0,
      "q": "What did the Count do to the market?",
      "o": [
       "manipulated it so Danglars lost millions",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "تلاعب بالسوق."
     },
-    {
+    { "a": 0,
      "q": "What did the Count praise at dinner parties?",
      "o": [
       "Danglars's «wisdom»",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "«حكمته»."
     },
-    {
+    { "a": 0,
      "q": "Where did the proud banker find himself?",
      "o": [
       "drowning in debts",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "غارقًا في الديون."
     },
-    {
+    { "a": 0,
      "q": "Why is Danglars's punishment described as financial?",
      "o": [
       "because money was all he cared about",
@@ -274,7 +274,7 @@ registerLesson({
      ],
      "e": "لأن المال كل اهتمامه."
     },
-    {
+    { "a": 0,
      "q": "Which word describes the Count's method with Danglars?",
      "o": [
       "clever",
@@ -284,7 +284,7 @@ registerLesson({
      ],
      "e": "ماكر."
     },
-    {
+    { "a": 0,
      "q": "What was Danglars's position before the Count's attack?",
      "o": [
       "a rich and proud banker",
@@ -299,7 +299,7 @@ registerLesson({
   {
    "name": "Villefort the prosecutor",
    "questions": [
-    {
+    { "a": 0,
      "q": "What had Villefort done to Edmond?",
      "o": [
       "sent him to prison without trial",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "سجنه بلا محاكمة."
     },
-    {
+    { "a": 0,
      "q": "Why had Villefort destroyed Edmond's life?",
      "o": [
       "to protect his own career",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "لحماية مسيرته."
     },
-    {
+    { "a": 0,
      "q": "What punishment did the Count prepare for Villefort?",
      "o": [
       "destroying his family honour",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "تدمير شرف أسرته."
     },
-    {
+    { "a": 0,
      "q": "How did the Count reveal Villefort's crimes?",
      "o": [
       "step by step to society and the newspapers",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "تدريجيًا."
     },
-    {
+    { "a": 0,
      "q": "What happened to Villefort's daughter Valentine?",
      "o": [
       "she was poisoned by his second wife",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "سُمّمت."
     },
-    {
+    { "a": 0,
      "q": "What happened to Villefort's wife?",
      "o": [
       "she was caught in lies",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "افتُضحت أكاذيبها."
     },
-    {
+    { "a": 0,
      "q": "What happened to Villefort's mind?",
      "o": [
       "it broke and he wandered like a madman",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "انهار عقله."
     },
-    {
+    { "a": 0,
      "q": "Why is Villefort's punishment called «worse than death»?",
      "o": [
       "because it destroyed his honour and his family",
@@ -379,7 +379,7 @@ registerLesson({
      ],
      "e": "أشدّ من الموت."
     },
-    {
+    { "a": 0,
      "q": "What does Villefort's end show?",
      "o": [
       "that he could not face the justice he had denied Edmond",
@@ -389,7 +389,7 @@ registerLesson({
      ],
      "e": "العدالة."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Villefort's fate?",
      "o": [
       "tragic",
@@ -404,7 +404,7 @@ registerLesson({
   {
    "name": "Fernand the traitor",
    "questions": [
-    {
+    { "a": 0,
      "q": "Who was Fernand to Edmond originally?",
      "o": [
       "his best friend",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "أفضل صديق."
     },
-    {
+    { "a": 0,
      "q": "Whom had Fernand married?",
      "o": [
       "Mercédès",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "Mercédès."
     },
-    {
+    { "a": 0,
      "q": "What title had Fernand taken?",
      "o": [
       "Count de Morcerf",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "الكونت دي مورسيرف."
     },
-    {
+    { "a": 0,
      "q": "What secret did the Count reveal about Fernand?",
      "o": [
       "he had betrayed his commander Ali Pasha and sold him to the enemy",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "خيانة Ali Pasha."
     },
-    {
+    { "a": 0,
      "q": "How did the Count prove Fernand's crime?",
      "o": [
       "with witnesses, letters and proof at a government trial",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "شهود ورسائل وأدلة."
     },
-    {
+    { "a": 0,
      "q": "How did Paris react at the trial?",
      "o": [
       "it gasped in horror",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "صدمة."
     },
-    {
+    { "a": 0,
      "q": "What happened to Fernand after the trial?",
      "o": [
       "he was branded a traitor and shot himself",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "انتحر بالعار."
     },
-    {
+    { "a": 0,
      "q": "Who challenged the Count to a duel?",
      "o": [
       "Albert, Fernand's son",
@@ -484,7 +484,7 @@ registerLesson({
      ],
      "e": "ألبرت."
     },
-    {
+    { "a": 0,
      "q": "What did Mercédès beg the Count to do?",
      "o": [
       "spare her son",
@@ -494,7 +494,7 @@ registerLesson({
      ],
      "e": "أن يبقي ابنها."
     },
-    {
+    { "a": 0,
      "q": "Why did the Count spare Albert?",
      "o": [
       "because Mercédès asked him, recalling their love",
@@ -509,7 +509,7 @@ registerLesson({
   {
    "name": "The weight of revenge",
    "questions": [
-    {
+    { "a": 0,
      "q": "Each act of justice gave Edmond ...",
      "o": [
       "a strange satisfaction and a new emptiness",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "رضا وفراغ."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond ask himself at night?",
      "o": [
       "«Am I the hand of justice, or another sinner blinded by hatred?»",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "سؤال الذات."
     },
-    {
+    { "a": 0,
      "q": "Who reminded Edmond of goodness?",
      "o": [
       "Maximilien Morrel",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "Maximilien."
     },
-    {
+    { "a": 0,
      "q": "Who was Maximilien's father?",
      "o": [
       "the shipowner who had tried to save Edmond",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "صاحب السفن."
     },
-    {
+    { "a": 0,
      "q": "Whom did Maximilien love?",
      "o": [
       "Valentine",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "Valentine."
     },
-    {
+    { "a": 0,
      "q": "How did the Count save Valentine?",
      "o": [
       "with medicine that made her appear dead but kept her alive",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "دواء."
     },
-    {
+    { "a": 0,
      "q": "For the first time, Edmond used his power for ...",
      "o": [
       "protection",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "الحماية."
     },
-    {
+    { "a": 0,
      "q": "What did Paris rumour about the Count?",
      "o": [
       "some said angel, others devil",
@@ -589,7 +589,7 @@ registerLesson({
      ],
      "e": "ملاك أم شيطان."
     },
-    {
+    { "a": 0,
      "q": "What did people feel wherever he appeared?",
      "o": [
       "awe and fear",
@@ -599,7 +599,7 @@ registerLesson({
      ],
      "e": "رهبة وخوف."
     },
-    {
+    { "a": 0,
      "q": "What did only Edmond know?",
      "o": [
       "that he was a deeply hurt man punishing those who stole his life",
@@ -614,7 +614,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Treason» means ...",
      "o": [
       "the crime of betraying your country or leader",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "خيانة عظمى."
     },
-    {
+    { "a": 0,
      "q": "To «betray» someone means to ...",
      "o": [
       "break their trust",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "يخون."
     },
-    {
+    { "a": 0,
      "q": "To «manipulate» a market means to ...",
      "o": [
       "control it unfairly",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "يتلاعب."
     },
-    {
+    { "a": 0,
      "q": "«Debts» are ...",
      "o": [
       "money you owe",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "ديون."
     },
-    {
+    { "a": 0,
      "q": "«Dishonour» means ...",
      "o": [
       "loss of respect",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "عار."
     },
-    {
+    { "a": 0,
      "q": "A «duel» is ...",
      "o": [
       "a formal fight between two people",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "مبارزة."
     },
-    {
+    { "a": 0,
      "q": "A «sinner» is someone who ...",
      "o": [
       "has done wrong",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "خاطئ."
     },
-    {
+    { "a": 0,
      "q": "«Emptiness» means ...",
      "o": [
       "a feeling that nothing matters",
@@ -694,7 +694,7 @@ registerLesson({
      ],
      "e": "فراغ."
     },
-    {
+    { "a": 0,
      "q": "«Mercy» means ...",
      "o": [
       "kindness shown by not punishing",
@@ -704,7 +704,7 @@ registerLesson({
      ],
      "e": "رحمة."
     },
-    {
+    { "a": 0,
      "q": "«Branded a traitor» means ...",
      "o": [
       "publicly named as a traitor",
@@ -719,7 +719,7 @@ registerLesson({
   {
    "name": "Grammar in the chapter",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The Count ... to strike.»",
      "o": [
       "began",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«Caderousse ... a diamond from a jeweler.»",
      "o": [
       "attempted to steal",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«The Count had ... his wealth, his masks and his patience.»",
      "o": [
       "used",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "past perfect."
     },
-    {
+    { "a": 0,
      "q": "«Villefort had destroyed Edmond's life ... his own career.»",
      "o": [
       "to protect",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "to + مصدر."
     },
-    {
+    { "a": 0,
      "q": "«The crimes ... aloud at a government trial.»",
      "o": [
       "were read",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "passive."
     },
-    {
+    { "a": 0,
      "q": "In «Justice and Revenge»: which sentence uses a relative clause correctly?",
      "o": [
       "Caderousse, who had kept silent, died that night.",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "«If you ever loved me, ... my son.»",
      "o": [
       "spare",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "imperative."
     },
-    {
+    { "a": 0,
      "q": "«He secretly gave her medicine that ... her appear dead.»",
      "o": [
       "made",
@@ -799,7 +799,7 @@ registerLesson({
      ],
      "e": "made."
     },
-    {
+    { "a": 0,
      "q": "«With each victory, he felt a new emptiness.» This sentence shows ...",
      "o": [
       "a contrast between success and feeling",
@@ -809,7 +809,7 @@ registerLesson({
      ],
      "e": "تناقض."
     },
-    {
+    { "a": 0,
      "q": "In «Justice and Revenge»: which sentence is in the passive?",
      "o": [
       "Valentine was poisoned by his second wife.",
@@ -824,7 +824,7 @@ registerLesson({
   {
    "name": "Theme and judgement",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which theme dominates Chapter 10?",
      "o": [
       "justice versus revenge",
@@ -834,7 +834,7 @@ registerLesson({
      ],
      "e": "العدالة مقابل الانتقام."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's emptiness suggest?",
      "o": [
       "revenge does not bring peace",
@@ -844,7 +844,7 @@ registerLesson({
      ],
      "e": "الانتقام لا يجلب السلام."
     },
-    {
+    { "a": 0,
      "q": "What does saving Valentine show?",
      "o": [
       "Edmond can still choose protection over punishment",
@@ -854,7 +854,7 @@ registerLesson({
      ],
      "e": "اختيار الحماية."
     },
-    {
+    { "a": 0,
      "q": "Which punishment is described as worse than death?",
      "o": [
       "Villefort's",
@@ -864,7 +864,7 @@ registerLesson({
      ],
      "e": "فيلفور."
     },
-    {
+    { "a": 0,
      "q": "Which enemy is destroyed through money?",
      "o": [
       "Danglars",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "دانجلار."
     },
-    {
+    { "a": 0,
      "q": "Which enemy is destroyed through public shame?",
      "o": [
       "Fernand",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "فرناند."
     },
-    {
+    { "a": 0,
      "q": "Which enemy destroys himself through greed?",
      "o": [
       "Caderousse",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "Caderousse."
     },
-    {
+    { "a": 0,
      "q": "What does Mercédès's plea show?",
      "o": [
       "love can still move Edmond",
@@ -904,7 +904,7 @@ registerLesson({
      ],
      "e": "الحب يحرّكه."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter suggest about revenge's cost?",
      "o": [
       "it costs the avenger his peace",
@@ -914,7 +914,7 @@ registerLesson({
      ],
      "e": "ثمن نفسي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the chapter?",
      "o": [
       "The Count destroys his enemies one by one, yet feels empty and chooses mercy once.",
@@ -929,7 +929,7 @@ registerLesson({
   {
    "name": "Reactions and consequences",
    "questions": [
-    {
+    { "a": 0,
      "q": "How did the Count feel as he left Caderousse's room?",
      "o": [
       "silent and cold",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "صامت وبارد."
     },
-    {
+    { "a": 0,
      "q": "What did Danglars lose because of the Count?",
      "o": [
       "millions",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "الملايين."
     },
-    {
+    { "a": 0,
      "q": "What did Villefort lose first?",
      "o": [
       "his reputation",
@@ -959,7 +959,7 @@ registerLesson({
      ],
      "e": "سمعته."
     },
-    {
+    { "a": 0,
      "q": "Who was Albert?",
      "o": [
       "Fernand and Mercédès's son",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "ابن فرناند وميرسيديس."
     },
-    {
+    { "a": 0,
      "q": "What did Albert want after the trial?",
      "o": [
       "to fight the Count in a duel",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "مبارزة."
     },
-    {
+    { "a": 0,
      "q": "What did the Count give up by sparing Albert?",
      "o": [
       "his duel and his chance to hurt Mercédès further",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "المبارزة."
     },
-    {
+    { "a": 0,
      "q": "Which word describes Paris's reaction to the Count?",
      "o": [
       "divided",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "منقسم."
     },
-    {
+    { "a": 0,
      "q": "What did Maximilien's honesty and courage show the Count?",
      "o": [
       "that goodness still existed",
@@ -1009,7 +1009,7 @@ registerLesson({
      ],
      "e": "الخير موجود."
     },
-    {
+    { "a": 0,
      "q": "What does the Count's secret medicine reveal about him?",
      "o": [
       "he can create life as well as destroy it",
@@ -1019,7 +1019,7 @@ registerLesson({
      ],
      "e": "قدرة على الحماية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best describes the Count's power in this chapter?",
      "o": [
       "He controls events from behind the scenes.",
@@ -1034,7 +1034,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: who was the first enemy to fall?",
      "o": [
       "Caderousse",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "Caderousse."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did Danglars lose his money?",
      "o": [
       "through trickery and market manipulation",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "تلاعب مالي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what was Villefort's worst punishment?",
      "o": [
       "the destruction of his family honour",
@@ -1064,7 +1064,7 @@ registerLesson({
      ],
      "e": "شرف الأسرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what crime of Fernand was revealed?",
      "o": [
       "betraying Ali Pasha",
@@ -1074,7 +1074,7 @@ registerLesson({
      ],
      "e": "خيانة Ali Pasha."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who begged the Count for mercy?",
      "o": [
       "Mercédès",
@@ -1084,7 +1084,7 @@ registerLesson({
      ],
      "e": "Mercédès."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did Fernand die?",
      "o": [
       "he shot himself",
@@ -1094,7 +1094,7 @@ registerLesson({
      ],
      "e": "انتحر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: whom did the Count save with medicine?",
      "o": [
       "Valentine",
@@ -1104,7 +1104,7 @@ registerLesson({
      ],
      "e": "Valentine."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did people in Paris think of the Count?",
      "o": [
       "some thought him an angel, others a devil",
@@ -1114,7 +1114,7 @@ registerLesson({
      ],
      "e": "ملاك أم شيطان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Edmond feel after each victory?",
      "o": [
       "emptiness",
@@ -1124,7 +1124,7 @@ registerLesson({
      ],
      "e": "فراغ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: Chapter 10 is called ...",
      "o": [
       "Justice and Revenge",

@@ -85,7 +85,7 @@ registerLesson({
   {
    "name": "Reading for details",
    "questions": [
-    {
+    { "a": 0,
      "q": "What kind of machines did ancient Egyptians use to build the pyramids?",
      "o": [
       "simple machines like levers and ramps",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "روافع ومنحدرات."
     },
-    {
+    { "a": 0,
      "q": "According to the article, what did machines do for the nation?",
      "o": [
       "they played an important role in shaping it",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "شكّلت الأمة."
     },
-    {
+    { "a": 0,
      "q": "What happened during the Industrial Revolution in Egypt?",
      "o": [
       "Egypt began importing advanced machinery from Europe",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "استيراد آلات متقدمة."
     },
-    {
+    { "a": 0,
      "q": "Which two machines does the article mention as revolutionary?",
      "o": [
       "cotton gins and steam engines",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "محالج القطن والمحركات البخارية."
     },
-    {
+    { "a": 0,
      "q": "What happened to some traditional crafts?",
      "o": [
       "they disappeared as machines took over",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "اختفت."
     },
-    {
+    { "a": 0,
      "q": "What modern technologies does Egypt adopt today?",
      "o": [
       "computerized factories and renewable energy",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "مصانع محوسبة وطاقة متجددة."
     },
-    {
+    { "a": 0,
      "q": "What are government initiatives and private partnerships driving?",
      "o": [
       "projects in automation and smart infrastructure",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "الأتمتة والبنية الذكية."
     },
-    {
+    { "a": 0,
      "q": "How do museums use modern technology?",
      "o": [
       "3D scanning to preserve ancient artifacts",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "المسح ثلاثي الأبعاد."
     },
-    {
+    { "a": 0,
      "q": "What does one engineer say about machines?",
      "o": [
       "they are tools, not replacements for human skills",
@@ -175,7 +175,7 @@ registerLesson({
      ],
      "e": "أدوات لا بدائل."
     },
-    {
+    { "a": 0,
      "q": "What does a historian say about Egypt?",
      "o": [
       "it is strong because it respects the past and looks to the future",
@@ -190,7 +190,7 @@ registerLesson({
   {
    "name": "Comprehension questions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What do historians believe about early Egyptian innovations?",
      "o": [
       "they laid the groundwork for future engineering marvels",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "مهّدت للهندسة الحديثة."
     },
-    {
+    { "a": 0,
      "q": "Why were levers and ramps important?",
      "o": [
       "they helped move and lift heavy stones",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "نقل الحجارة الثقيلة."
     },
-    {
+    { "a": 0,
      "q": "Why does the article say «not all changes were smooth»?",
      "o": [
       "some traditional crafts disappeared",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "اختفاء الحرف التقليدية."
     },
-    {
+    { "a": 0,
      "q": "What do some people fear about modern machines?",
      "o": [
       "that they may replace human labour",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "استبدال العمالة."
     },
-    {
+    { "a": 0,
      "q": "What do others argue about machines?",
      "o": [
       "they enhance productivity",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "تزيد الإنتاجية."
     },
-    {
+    { "a": 0,
      "q": "How is Egypt «blending old and new» today?",
      "o": [
       "museums use 3D scanning to preserve ancient artifacts",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "المسح ثلاثي الأبعاد للآثار."
     },
-    {
+    { "a": 0,
      "q": "What does «charging full steam ahead into the digital age» suggest?",
      "o": [
       "moving forward quickly and with energy",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "التقدم السريع."
     },
-    {
+    { "a": 0,
      "q": "Which statement best summarises the article?",
      "o": [
       "Egypt's relationship with machines has developed from simple tools to AI, while keeping its heritage.",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "ملخص."
     },
-    {
+    { "a": 0,
      "q": "What does the article suggest about the effect of machines on jobs?",
      "o": [
       "there is a debate between fear of replacement and belief in higher productivity",
@@ -280,7 +280,7 @@ registerLesson({
      ],
      "e": "جدل قائم."
     },
-    {
+    { "a": 0,
      "q": "Why does the article quote an expert, an engineer and a historian?",
      "o": [
       "to support the ideas with authority",
@@ -295,7 +295,7 @@ registerLesson({
   {
    "name": "Vocabulary: matching",
    "questions": [
-    {
+    { "a": 0,
      "q": "dynasty =",
      "o": [
       "a ruling family that holds power for several generations",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "أسرة حاكمة."
     },
-    {
+    { "a": 0,
      "q": "sophisticated =",
      "o": [
       "complex or advanced in design or technology",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "متقدم."
     },
-    {
+    { "a": 0,
      "q": "cotton gin =",
      "o": [
       "a machine that separates cotton fibres from seeds",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "محلج القطن."
     },
-    {
+    { "a": 0,
      "q": "adopt =",
      "o": [
       "to accept or support an idea or way of doing something",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "يتبنّى."
     },
-    {
+    { "a": 0,
      "q": "initiative =",
      "o": [
       "an important first step or plan to achieve a goal",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "مبادرة."
     },
-    {
+    { "a": 0,
      "q": "infrastructure =",
      "o": [
       "the basic systems and structures a country needs to operate",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "البنية التحتية."
     },
-    {
+    { "a": 0,
      "q": "Which word means «منحدر»?",
      "o": [
       "ramp",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "ramp."
     },
-    {
+    { "a": 0,
      "q": "Which word means «رافعة»?",
      "o": [
       "lever",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "lever."
     },
-    {
+    { "a": 0,
      "q": "Which term in the Unit 2 outcomes means the background of something?",
      "o": [
       "historical context",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "traditional crafts."
     },
-    {
+    { "a": 0,
      "q": "Which word means «الذكاء الاصطناعي»?",
      "o": [
       "artificial intelligence",
@@ -400,7 +400,7 @@ registerLesson({
   {
    "name": "Idioms",
    "questions": [
-    {
+    { "a": 0,
      "q": "«lay the groundwork» means ...",
      "o": [
       "to make the preparations necessary for later success",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "يمهّد الطريق."
     },
-    {
+    { "a": 0,
      "q": "«Early innovations laid the groundwork for future marvels» means they ...",
      "o": [
       "prepared the way for later achievements",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "مهّدت للاحق."
     },
-    {
+    { "a": 0,
      "q": "«full steam ahead» means ...",
      "o": [
       "to proceed with as much speed and energy as possible",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "بأقصى سرعة."
     },
-    {
+    { "a": 0,
      "q": "«Egypt charges full steam ahead into the digital age» suggests ...",
      "o": [
       "rapid and energetic progress",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "تقدم سريع."
     },
-    {
+    { "a": 0,
      "q": "Which Unit 2 outcome is about telling someone how to do something?",
      "o": [
       "Give and follow instructions",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "From the book, Unit 2."
     },
-    {
+    { "a": 0,
      "q": "Which idiom suggests speed and energy?",
      "o": [
       "full steam ahead",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "full steam ahead."
     },
-    {
+    { "a": 0,
      "q": "The idiom «full steam ahead» comes from ...",
      "o": [
       "steam engines and trains",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "المحركات البخارية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «lay the groundwork» correctly?",
      "o": [
       "The new research laid the groundwork for a cure.",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "الاستخدام الصحيح."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «full steam ahead» correctly?",
      "o": [
       "After the budget was approved, the project went full steam ahead.",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "الاستخدام الصحيح."
     },
-    {
+    { "a": 0,
      "q": "Unit 2 reading outcomes include identifying key details and understanding ......",
      "o": [
       "idioms",
@@ -505,7 +505,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "The pharaohs of the Fourth ...... built the Great Pyramid.",
      "o": [
       "Dynasty",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "dynasty."
     },
-    {
+    { "a": 0,
      "q": "Modern smartphones are very ...... devices.",
      "o": [
       "sophisticated",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "sophisticated."
     },
-    {
+    { "a": 0,
      "q": "The ...... separated cotton fibres from the seeds much faster than hands.",
      "o": [
       "cotton gin",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "cotton gin."
     },
-    {
+    { "a": 0,
      "q": "Many Egyptian companies have ...... digital payment systems.",
      "o": [
       "adopted",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "adopted."
     },
-    {
+    { "a": 0,
      "q": "The government launched an ...... to teach coding in schools.",
      "o": [
       "initiative",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "initiative."
     },
-    {
+    { "a": 0,
      "q": "Roads, bridges and power networks are part of a country's ...... .",
      "o": [
       "infrastructure",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "infrastructure."
     },
-    {
+    { "a": 0,
      "q": "Workers used a ...... to lift the heavy stone block.",
      "o": [
       "lever",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "lever."
     },
-    {
+    { "a": 0,
      "q": "The builders used a ...... to move materials up the pyramid.",
      "o": [
       "ramp",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "ramp."
     },
-    {
+    { "a": 0,
      "q": "Some traditional ...... such as handmade pottery, are disappearing.",
      "o": [
       "crafts",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "crafts."
     },
-    {
+    { "a": 0,
      "q": "Solar panels produce ...... energy.",
      "o": [
       "renewable",
@@ -610,7 +610,7 @@ registerLesson({
   {
    "name": "Word forms and synonyms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The adjective from «history» is ...",
      "o": [
       "historical / historic",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "historical."
     },
-    {
+    { "a": 0,
      "q": "A person who studies history is a ...",
      "o": [
       "historian",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "historian."
     },
-    {
+    { "a": 0,
      "q": "The noun from «innovate» is ...",
      "o": [
       "innovation",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "innovation."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «innovation» is ...",
      "o": [
       "innovative",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "innovative."
     },
-    {
+    { "a": 0,
      "q": "«revolutionized» is closest in meaning to ...",
      "o": [
       "completely changed",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "غيّر جذريًا."
     },
-    {
+    { "a": 0,
      "q": "«monumental» means ...",
      "o": [
       "very large and impressive",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "ضخم."
     },
-    {
+    { "a": 0,
      "q": "«fascinating» means ...",
      "o": [
       "extremely interesting",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "شيّق."
     },
-    {
+    { "a": 0,
      "q": "«enhance» is closest in meaning to ...",
      "o": [
       "improve",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "يحسّن."
     },
-    {
+    { "a": 0,
      "q": "«preserve» is closest in meaning to ...",
      "o": [
       "protect and keep",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "يحفظ."
     },
-    {
+    { "a": 0,
      "q": "«labour» (n.) means ...",
      "o": [
       "work / workers",
@@ -715,7 +715,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Egypt ...... a long history with machines.» (present simple)",
      "o": [
       "has",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "has."
     },
-    {
+    { "a": 0,
      "q": "«Historians ...... that these innovations laid the groundwork.»",
      "o": [
       "believe",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "believe."
     },
-    {
+    { "a": 0,
      "q": "«Cotton gins ...... agriculture.» (past simple of «revolutionize»)",
      "o": [
       "revolutionized",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "revolutionized."
     },
-    {
+    { "a": 0,
      "q": "«Some traditional crafts ...... as machines took over.» (past simple of «disappear»)",
      "o": [
       "disappeared",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "disappeared."
     },
-    {
+    { "a": 0,
      "q": "«Machines have ...... an important role in shaping the nation.»",
      "o": [
       "played",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "have played."
     },
-    {
+    { "a": 0,
      "q": "«Egypt continues ...... modern technology.»",
      "o": [
       "to adopt",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "continue to + inf."
     },
-    {
+    { "a": 0,
      "q": "«Museums now use 3D scanning ...... ancient artifacts.»",
      "o": [
       "to preserve",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "to + inf (purpose)."
     },
-    {
+    { "a": 0,
      "q": "«While some fear that machines may replace labour, others argue they ...... productivity.»",
      "o": [
       "enhance",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "enhance."
     },
-    {
+    { "a": 0,
      "q": "«The Egyptians were masters of mechanics long before the modern era.» This is ...",
      "o": [
       "a quotation from an expert",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "اقتباس."
     },
-    {
+    { "a": 0,
      "q": "«Machines are tools, not replacements for human skills.» The verb in this quotation is ...",
      "o": [
       "are (present simple)",
@@ -875,7 +875,7 @@ registerLesson({
   {
    "name": "Machines and society: discussion",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is a benefit of machines?",
      "o": [
       "higher productivity",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "زيادة الإنتاجية."
     },
-    {
+    { "a": 0,
      "q": "Which is a risk of automation?",
      "o": [
       "loss of jobs for some workers",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "فقدان وظائف."
     },
-    {
+    { "a": 0,
      "q": "Which machine changed agriculture in the Industrial Revolution?",
      "o": [
       "the cotton gin",
@@ -905,7 +905,7 @@ registerLesson({
      ],
      "e": "محلج القطن."
     },
-    {
+    { "a": 0,
      "q": "Which modern technology helps preserve heritage?",
      "o": [
       "3D scanning",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "المسح ثلاثي الأبعاد."
     },
-    {
+    { "a": 0,
      "q": "A «smart infrastructure» project might include ...",
      "o": [
       "sensor-based traffic and energy systems",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "أنظمة ذكية."
     },
-    {
+    { "a": 0,
      "q": "What does «automation» mean?",
      "o": [
       "using machines to do work with little human effort",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "الأتمتة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives an opinion, not a fact?",
      "o": [
       "Machines are tools, not replacements for human skills.",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "رأي."
     },
-    {
+    { "a": 0,
      "q": "Which question is best for a class discussion about machines?",
      "o": [
       "Do machines help or harm traditional ways of life?",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "سؤال نقاش."
     },
-    {
+    { "a": 0,
      "q": "If you invented a solar-powered irrigation tool, its purpose would be ...",
      "o": [
       "to water crops using solar energy",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "ري بالطاقة الشمسية."
     },
-    {
+    { "a": 0,
      "q": "Why does Egypt combine old and new technology?",
      "o": [
       "to protect its heritage while modernising",
@@ -980,7 +980,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the title of Unit 2?",
      "o": [
       "The Power of Machines",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "عنوان الوحدة."
     },
-    {
+    { "a": 0,
      "q": "In «Machines in Egypt: Past and Present»: what is the title of Lesson 1?",
      "o": [
       "Machines in Egypt: Past and Present",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which word means «أسرة حاكمة»?",
      "o": [
       "dynasty",
@@ -1010,7 +1010,7 @@ registerLesson({
      ],
      "e": "dynasty."
     },
-    {
+    { "a": 0,
      "q": "Which word means «متقدم/معقد»?",
      "o": [
       "sophisticated",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "sophisticated."
     },
-    {
+    { "a": 0,
      "q": "Which idiom means «يمهّد الطريق»?",
      "o": [
       "lay the groundwork",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "lay the groundwork."
     },
-    {
+    { "a": 0,
      "q": "Which idiom means «بأقصى سرعة»?",
      "o": [
       "full steam ahead",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "full steam ahead."
     },
-    {
+    { "a": 0,
      "q": "What simple machines are mentioned in the article?",
      "o": [
       "levers and ramps",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "levers and ramps."
     },
-    {
+    { "a": 0,
      "q": "What did Egypt import during the Industrial Revolution?",
      "o": [
       "advanced machinery",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "آلات متقدمة."
     },
-    {
+    { "a": 0,
      "q": "What does the article say about human skills?",
      "o": [
       "machines do not replace them",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "لا تحل مكانها."
     },
-    {
+    { "a": 0,
      "q": "The main idea of Lesson 1 is ...",
      "o": [
       "Egypt's long relationship with machines, from ancient tools to modern technology",

@@ -65,7 +65,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Choosing a university can influence a student's ...",
      "o": [
       "career, friendships and lifestyle",
@@ -75,7 +75,7 @@ registerLesson({
      ],
      "e": "المهنة والصداقات ونمط الحياة."
     },
-    {
+    { "a": 0,
      "q": "Which factor is mentioned in the book's question?",
      "o": [
       "subject, location, reputation and cost",
@@ -85,7 +85,7 @@ registerLesson({
      ],
      "e": "عوامل متعددة."
     },
-    {
+    { "a": 0,
      "q": "Studying abroad requires ...",
      "o": [
       "courage and financial planning",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "شجاعة وتخطيط مالي."
     },
-    {
+    { "a": 0,
      "q": "A «reputation» is ...",
      "o": [
       "the opinion people have about something",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "سمعة."
     },
-    {
+    { "a": 0,
      "q": "«Independence» means ...",
      "o": [
       "freedom to make your own decisions",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "استقلالية."
     },
-    {
+    { "a": 0,
      "q": "A career counselor gives ...",
      "o": [
       "advice and guidance",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "مشورة."
     },
-    {
+    { "a": 0,
      "q": "«Facilities» at a university include ...",
      "o": [
       "libraries and sports centres",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "مرافق."
     },
-    {
+    { "a": 0,
      "q": "Which is a personal factor in choosing a subject?",
      "o": [
       "your interests and strengths",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "الميول والقوة."
     },
-    {
+    { "a": 0,
      "q": "Which is a university factor?",
      "o": [
       "its reputation in a subject",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "سمعة التخصّص."
     },
-    {
+    { "a": 0,
      "q": "Who can give useful advice besides teachers?",
      "o": [
       "older students who have been to university",
@@ -170,7 +170,7 @@ registerLesson({
   {
    "name": "Reading: main ideas and details",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why is choosing a university such an important decision?",
      "o": [
       "it can influence careers, friendships and lifestyle",
@@ -180,7 +180,7 @@ registerLesson({
      ],
      "e": "تأثير طويل المدى."
     },
-    {
+    { "a": 0,
      "q": "What should students consider first?",
      "o": [
       "the subject they want to study",
@@ -190,7 +190,7 @@ registerLesson({
      ],
      "e": "الموضوع أولًا."
     },
-    {
+    { "a": 0,
      "q": "A student who loves science may be interested in ...",
      "o": [
       "medicine, engineering or computer science",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "العلوم."
     },
-    {
+    { "a": 0,
      "q": "A student who enjoys literature might choose ...",
      "o": [
       "languages, history or education",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "الأدب."
     },
-    {
+    { "a": 0,
      "q": "Why should a subject match personal interests?",
      "o": [
       "because studying something you dislike makes university life difficult",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "لصعوبة دراسة ما تكرهه."
     },
-    {
+    { "a": 0,
      "q": "What should students look at besides rankings?",
      "o": [
       "the support the university offers",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "الدعم والمرافق."
     },
-    {
+    { "a": 0,
      "q": "Which support does the text mention?",
      "o": [
       "libraries, sports facilities and international opportunities",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "مكتبات وملاعب وفرص دولية."
     },
-    {
+    { "a": 0,
      "q": "Studying abroad can give students ...",
      "o": [
       "independence and cultural awareness",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "استقلالية ووعي ثقافي."
     },
-    {
+    { "a": 0,
      "q": "What is the conclusion of the passage?",
      "o": [
       "there is no single best university for everyone",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "لا أفضلية مطلقة."
     },
-    {
+    { "a": 0,
      "q": "Who can provide helpful suggestions?",
      "o": [
       "teachers, parents and career counselors",
@@ -275,7 +275,7 @@ registerLesson({
   {
    "name": "Answer the questions (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Give two examples of factors related to the university itself.",
      "o": [
       "its reputation in a subject and the support it offers",
@@ -285,7 +285,7 @@ registerLesson({
      ],
      "e": "السمعة والدعم."
     },
-    {
+    { "a": 0,
      "q": "What skills can students gain by studying abroad?",
      "o": [
       "independence and cultural awareness",
@@ -295,7 +295,7 @@ registerLesson({
      ],
      "e": "استقلالية ووعي ثقافي."
     },
-    {
+    { "a": 0,
      "q": "Who can students ask for advice?",
      "o": [
       "teachers, parents, career counselors and older students",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "أشخاص موثوقون."
     },
-    {
+    { "a": 0,
      "q": "What makes university life difficult, according to the text?",
      "o": [
       "studying something you dislike",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "دراسة ما تكرهه."
     },
-    {
+    { "a": 0,
      "q": "Why should students take their time before choosing?",
      "o": [
       "because the choice affects their future",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "تأثير المستقبل."
     },
-    {
+    { "a": 0,
      "q": "What can a university's ranking tell you?",
      "o": [
       "how it is judged compared with others",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "مقارنة بالآخرين."
     },
-    {
+    { "a": 0,
      "q": "Why might a student prefer to stay near family?",
      "o": [
       "for support and comfort",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "الدعم."
     },
-    {
+    { "a": 0,
      "q": "What does the text say about the «best» university?",
      "o": [
       "there is no single best one for everyone",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "لا أفضلية مطلقة."
     },
-    {
+    { "a": 0,
      "q": "Which factor is NOT mentioned in the passage?",
      "o": [
       "the university's sports team results",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "نتائج الفريق غير مذكورة."
     },
-    {
+    { "a": 0,
      "q": "What does good planning lead to?",
      "o": [
       "a decision that benefits students for life",
@@ -435,7 +435,7 @@ registerLesson({
   {
    "name": "Vocabulary matching (3c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which meaning matches «reputation»?",
      "o": [
       "the opinion people have about something or someone",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "سمعة."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «independence»?",
      "o": [
       "freedom to make your own decisions",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "استقلالية."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «cultural awareness»?",
      "o": [
       "knowledge about different traditions and lifestyles",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "وعي ثقافي."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «career»?",
      "o": [
       "a job or professional path in life",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "مسار مهني."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «counselor»?",
      "o": [
       "a person who gives advice and guidance",
@@ -485,7 +485,7 @@ registerLesson({
      ],
      "e": "مرشد."
     },
-    {
+    { "a": 0,
      "q": "Which word means «the standing a university has»?",
      "o": [
       "reputation",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "reputation."
     },
-    {
+    { "a": 0,
      "q": "Which word means «the ability to decide for yourself»?",
      "o": [
       "independence",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "independence."
     },
-    {
+    { "a": 0,
      "q": "Which word means «understanding of other cultures»?",
      "o": [
       "cultural awareness",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "cultural awareness."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a professional path»?",
      "o": [
       "career",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "career."
     },
-    {
+    { "a": 0,
      "q": "Which word means «someone who guides students»?",
      "o": [
       "counselor",
@@ -540,7 +540,7 @@ registerLesson({
   {
    "name": "Word forms and collocations",
    "questions": [
-    {
+    { "a": 0,
      "q": "The verb from «decision» is ...",
      "o": [
       "decide",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "decide."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «independence» is ...",
      "o": [
       "independent",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "independent."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «reputation» is ...",
      "o": [
       "reputable",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "reputable."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 81: «The second step is to consider the ...... itself.»",
      "o": [
       "university",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "From the book, page 81."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «decision» is correct?",
      "o": [
       "make a decision",
@@ -590,7 +590,7 @@ registerLesson({
      ],
      "e": "make a decision."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «career» is correct?",
      "o": [
       "choose a career",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "choose a career."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «university» is correct?",
      "o": [
       "apply to a university",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "apply to a university."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «abroad» is correct?",
      "o": [
       "study abroad",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "study abroad."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «advice» is correct?",
      "o": [
       "take advice",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "take advice."
     },
-    {
+    { "a": 0,
      "q": "Which collocation is correct — in «How Should Secondary Students Choose Their Universities?»?",
      "o": [
       "a strong reputation",
@@ -645,7 +645,7 @@ registerLesson({
   {
    "name": "Choosing a subject and a place",
    "questions": [
-    {
+    { "a": 0,
      "q": "A student who wants to be a doctor should study ...",
      "o": [
       "medicine",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "الطب."
     },
-    {
+    { "a": 0,
      "q": "A student who wants to teach should study ...",
      "o": [
       "education",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "التربية."
     },
-    {
+    { "a": 0,
      "q": "A student who loves numbers and design might study ...",
      "o": [
       "engineering",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "الهندسة."
     },
-    {
+    { "a": 0,
      "q": "A student who enjoys writing might study ...",
      "o": [
       "journalism",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "الصحافة."
     },
-    {
+    { "a": 0,
      "q": "Which question helps you check a university's support?",
      "o": [
       "Does it have good libraries and labs?",
@@ -695,7 +695,7 @@ registerLesson({
      ],
      "e": "سؤال عن الدعم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a reason for choosing a subject?",
      "o": [
       "I chose biology because I want to understand living things.",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "سبب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives an example of a university's strength?",
      "o": [
       "For example, it is well known for engineering.",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "مثال."
     },
-    {
+    { "a": 0,
      "q": "Which sentence justifies a choice with a comparison?",
      "o": [
       "This university is better for me because its programme is stronger.",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "تفسير بالمقارنة."
     },
-    {
+    { "a": 0,
      "q": "Which factor does the text say students should consider besides rankings?",
      "o": [
       "الدعم الذي تقدمه الجامعة (مكتبات ومرافق وأنشطة دولية)",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "From the book, page 81."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses a personal opinion politely?",
      "o": [
       "In my view, the subject matters most.",
@@ -750,7 +750,7 @@ registerLesson({
   {
    "name": "Planning an opinion essay (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "An opinion essay should state a ...",
      "o": [
       "clear claim",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "رأي واضح."
     },
-    {
+    { "a": 0,
      "q": "After the claim, an opinion essay gives ...",
      "o": [
       "reasons and an example",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "أسباب ومثال."
     },
-    {
+    { "a": 0,
      "q": "The essay task asks about ...",
      "o": [
       "the most important factor in choosing a university",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "موضوع المقال."
     },
-    {
+    { "a": 0,
      "q": "How many words should the essay have?",
      "o": [
       "180–200",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "١٨٠–٢٠٠ كلمة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the best claim?",
      "o": [
       "The most important factor is the subject, because you will study it for years.",
@@ -800,7 +800,7 @@ registerLesson({
      ],
      "e": "claim واضح."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 81: «Some ...... are well-known for particular subjects; another has a strong reputation in engineering.»",
      "o": [
       "universities",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "From the book, page 81."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives an example — in «How Should Secondary Students Choose Their Universities?»?",
      "o": [
       "For instance, a student who hates biology will struggle in medical school.",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "مثال."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a conclusion?",
      "o": [
       "In conclusion, the subject should guide the choice.",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "خاتمة."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces an additional reason?",
      "o": [
       "Moreover",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "Moreover."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces a contrasting view?",
      "o": [
       "On the other hand",
@@ -855,7 +855,7 @@ registerLesson({
   {
    "name": "University life situations",
    "questions": [
-    {
+    { "a": 0,
      "q": "You are unsure which subject suits you. The best step is to ...",
      "o": [
       "talk to a career counselor",
@@ -865,7 +865,7 @@ registerLesson({
      ],
      "e": "استشارة مرشد."
     },
-    {
+    { "a": 0,
      "q": "You want to study abroad but money is tight. You should ...",
      "o": [
       "look for scholarships and plan financially",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "منح وتخطيط."
     },
-    {
+    { "a": 0,
      "q": "You found a university famous for engineering. Which question matters next?",
      "o": [
       "Does its programme suit my interests and strengths?",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "ملاءمة البرنامج."
     },
-    {
+    { "a": 0,
      "q": "A friend says the highest-ranked university is always best. You reply ...",
      "o": [
       "Ranking matters, but the right fit matters more.",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "توازن."
     },
-    {
+    { "a": 0,
      "q": "Which sentence asks for advice politely?",
      "o": [
       "Could you tell me what you think about this choice?",
@@ -905,7 +905,7 @@ registerLesson({
      ],
      "e": "طلب مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Which is a good reason to visit a campus before deciding?",
      "o": [
       "to see the facilities and the atmosphere",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "زيارة الجامعة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a financial factor?",
      "o": [
       "Tuition fees and living costs are high in that city.",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "عامل مالي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a social factor?",
      "o": [
       "The university has many student clubs.",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "عامل اجتماعي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes an academic factor?",
      "o": [
       "The programme offers strong laboratory work.",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "عامل أكاديمي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows good planning?",
      "o": [
       "I compared three universities and listed my priorities.",
@@ -960,7 +960,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is the first step in choosing a university?",
      "o": [
       "thinking about the subject",
@@ -970,7 +970,7 @@ registerLesson({
      ],
      "e": "الموضوع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which support does the text mention?",
      "o": [
       "libraries and sports facilities",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "المرافق."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what can studying abroad give you?",
      "o": [
       "independence and cultural awareness",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "استقلالية ووعي ثقافي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who can advise students?",
      "o": [
       "teachers, parents and counselors",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "معلّمون وأسرة ومرشدون."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «reputation» mean?",
      "o": [
       "the opinion people have about something",
@@ -1010,7 +1010,7 @@ registerLesson({
      ],
      "e": "سمعة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: is there one best university for everyone?",
      "o": [
       "no",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "لا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: studying something you dislike makes university life ...",
      "o": [
       "difficult",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "صعبة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «career» mean?",
      "o": [
       "a job or professional path",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "مسار مهني."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «counselor» mean?",
      "o": [
       "a person who gives advice and guidance",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "مرشد."
     },
-    {
+    { "a": 0,
      "q": "Revision of «How Should Secondary Students Choose Their Universities?» — Lesson 1 belongs to the unit ...",
      "o": [
       "University Life",

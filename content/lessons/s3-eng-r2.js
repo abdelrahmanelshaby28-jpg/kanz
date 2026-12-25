@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Vocabulary: synonyms and antonyms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The antonym of «pale» is ...",
      "o": [
       "bright",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "bright: مشرق (عكس شاحب)."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «fragile» is ...",
      "o": [
       "frail",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "frail: هشّ."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «construction» is ...",
      "o": [
       "destruction",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "destruction: هدم/تدمير."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «repetitive» is ...",
      "o": [
       "varied",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "varied: متنوّع."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «ignorant» is ...",
      "o": [
       "unaware",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "unaware: غير مدرك."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «mortifying» is ...",
      "o": [
       "embarrassing",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "embarrassing: محرج."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «boring» is ...",
      "o": [
       "lively",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "lively: حيوي."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «mistake» is ...",
      "o": [
       "error",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "error: خطأ."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «glamorous» is ...",
      "o": [
       "stylish and exciting",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "أنيق ومثير."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «breathtaking» is ...",
      "o": [
       "amazing",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Vocabulary: choose the correct word",
    "questions": [
-    {
+    { "a": 0,
      "q": "The view from the mountain was so ... that everyone stopped to take photos.",
      "o": [
       "breathtaking",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "breathtaking: خلاب."
     },
-    {
+    { "a": 0,
      "q": "Cairo is known for its ... nightlife, with music and dancing everywhere.",
      "o": [
       "vibrant",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "vibrant: نابض بالحياة."
     },
-    {
+    { "a": 0,
      "q": "Our city is very ... , with people from many cultures living together.",
      "o": [
       "diverse",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "diverse: متنوّع."
     },
-    {
+    { "a": 0,
      "q": "Be careful with that glass vase; it's ...",
      "o": [
       "fragile",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "fragile: هشّ."
     },
-    {
+    { "a": 0,
      "q": "Before the exam, students should ... revision to prepare well.",
      "o": [
       "do",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "do revision: يُراجع."
     },
-    {
+    { "a": 0,
      "q": "The painting was full of ... colours that caught my eye.",
      "o": [
       "vivid",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "vivid: زاهية."
     },
-    {
+    { "a": 0,
      "q": "Don't ... her abilities; she is very talented.",
      "o": [
       "underestimate",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "underestimate: يقلّل من."
     },
-    {
+    { "a": 0,
      "q": "Coastal ... is destroying the beaches year by year.",
      "o": [
       "erosion",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "erosion: تآكل."
     },
-    {
+    { "a": 0,
      "q": "Plants will ... if they get enough sunlight and water.",
      "o": [
       "thrive",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "thrive: تزدهر."
     },
-    {
+    { "a": 0,
      "q": "The melody was so ... that it stayed in my mind for days.",
      "o": [
       "haunting",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Vocabulary: more word choice",
    "questions": [
-    {
+    { "a": 0,
      "q": "They had to ... to carry the heavy box up the stairs.",
      "o": [
       "struggle",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "struggle: يكافح."
     },
-    {
+    { "a": 0,
      "q": "The loud noise will ... the meeting.",
      "o": [
       "disrupt",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "disrupt: يعطّل."
     },
-    {
+    { "a": 0,
      "q": "She is ... to helping the poor in her community.",
      "o": [
       "dedicated",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "dedicated to: مكرّسة لـ."
     },
-    {
+    { "a": 0,
      "q": "An ultrasound is a ... medical test.",
      "o": [
       "non-invasive",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "non-invasive: غير تداخلي."
     },
-    {
+    { "a": 0,
      "q": "Please pass me the ... for my fries.",
      "o": [
       "salt shaker",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "salt shaker: المِلّاحة."
     },
-    {
+    { "a": 0,
      "q": "Let's ... at the new mall shop after class.",
      "o": [
       "hang out",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "hang out: نتسكّع/نتقابل."
     },
-    {
+    { "a": 0,
      "q": "The movie's special effects were ...",
      "o": [
       "mind-blowing",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "mind-blowing: مذهلة."
     },
-    {
+    { "a": 0,
      "q": "He explained the joke ... , word for word.",
      "o": [
       "literally",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "literally: حرفيًا."
     },
-    {
+    { "a": 0,
      "q": "Hossam went to the hospital to ... his uncle after the surgery.",
      "o": [
       "check on",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "check on: يطمئن على."
     },
-    {
+    { "a": 0,
      "q": "The scientist's discovery was a real ... in medicine.",
      "o": [
       "innovation",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Idioms and expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Complete from the book, page 99: «in deep water — literally and ......, in trouble.»",
      "o": [
       "figuratively",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "From the book, page 99."
     },
-    {
+    { "a": 0,
      "q": "What does «hang out» mean?",
      "o": [
       "spend time relaxing with friends",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "التسكّع مع الأصدقاء."
     },
-    {
+    { "a": 0,
      "q": "What does «check on» mean?",
      "o": [
       "visit to see if someone is well",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "الاطمئنان على."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 99: «I will have the dentist check my teeth .......»",
      "o": [
       "tomorrow",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "From the book, page 99."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 99: «He is a person who thinks only about .......»",
      "o": [
       "himself",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "From the book, page 99."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 99: «“Did you watch the match ......?” he asked.»",
      "o": [
       "yesterday",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "From the book, page 99."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 99: «→ He asked if I had ...... the match the day before.»",
      "o": [
       "watched",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "From the book, page 99."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 99: «stand by your side — to support someone ...... in difficult times.»",
      "o": [
       "especially",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "From the book, page 99."
     },
-    {
+    { "a": 0,
      "q": "What does «in deep water» mean?",
      "o": [
       "in serious trouble",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "في ورطة."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 99: «climb the career ladder — move up to higher .......»",
      "o": [
       "positions",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Compound adjectives",
    "questions": [
-    {
+    { "a": 0,
      "q": "The journey took ten hours. It was a ... journey.",
      "o": [
       "ten-hour",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "ten-hour: رقم + اسم مفرد."
     },
-    {
+    { "a": 0,
      "q": "Compound adjectives are often joined by a ... before the noun.",
      "o": [
       "hyphen",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "hyphen: شرطة."
     },
-    {
+    { "a": 0,
      "q": "He is ... boy.",
      "o": [
       "an eight-year-old",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "an + eight-year-old."
     },
-    {
+    { "a": 0,
      "q": "We stayed in a ... hotel.",
      "o": [
       "five-star",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "five-star."
     },
-    {
+    { "a": 0,
      "q": "He is a ... man.",
      "o": [
       "self-made",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "self-made."
     },
-    {
+    { "a": 0,
      "q": "«He drives a car with four doors.» → He drives a ...",
      "o": [
       "four-door car",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "four-door car."
     },
-    {
+    { "a": 0,
      "q": "«This is a machine that saves time.» → This is a ...",
      "o": [
       "time-saving machine",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "time-saving."
     },
-    {
+    { "a": 0,
      "q": "«She wore shoes with high heels.» → She wore ...",
      "o": [
       "high-heeled shoes",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "high-heeled."
     },
-    {
+    { "a": 0,
      "q": "«He is a person who thinks only about himself.» → He is a ... person.",
      "o": [
       "self-centered",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "self-centered."
     },
-    {
+    { "a": 0,
      "q": "«He is a boy with curly hair.» → He is a ... boy.",
      "o": [
       "curly-haired",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Causative verbs",
    "questions": [
-    {
+    { "a": 0,
      "q": "«A hairdresser cut my hair this morning.» → I ...",
      "o": [
       "got my hair cut",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«Someone fixed their computer.» → They ...",
      "o": [
       "had their computer fixed",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«Someone washed my car yesterday.» → I ...",
      "o": [
       "got my car washed yesterday",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«A mechanic changed the tires.» → I ...",
      "o": [
       "had the tires changed",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«A cleaner cleaned the office.» → We ...",
      "o": [
       "got the office cleaned",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "In «English – Review 2 (Units 4–6)»: which sentence is grammatically correct 1?",
      "o": [
       "I had my car cleaned yesterday.",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is grammatically correct 2 — in «English – Review 2 (Units 4–6)»?",
      "o": [
       "I will have the dentist check my teeth tomorrow.",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "have + person + inf."
     },
-    {
+    { "a": 0,
      "q": "In «English – Review 2 (Units 4–6)»: which sentence is grammatically correct 3?",
      "o": [
       "We are having our website designed.",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "have + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«I will have the dentist check my teeth tomorrow.» — Which structure is correct?",
      "o": [
       "have + person + bare infinitive",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 99–100."
     },
-    {
+    { "a": 0,
      "q": "«The manager made the staff ... the report again.»",
      "o": [
       "write",
@@ -700,7 +700,7 @@ registerLesson({
   {
    "name": "Reported questions",
    "questions": [
-    {
+    { "a": 0,
      "q": "«He asked me where ... to eat.» Which is correct?",
      "o": [
       "I wanted",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "ترتيب خبري ورجوع زمني."
     },
-    {
+    { "a": 0,
      "q": "«She asked ... to go hiking.» Which is correct?",
      "o": [
       "if I wanted",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "if + wanted."
     },
-    {
+    { "a": 0,
      "q": "«They asked if ... meet earlier.» Which is correct?",
      "o": [
       "we could",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "if + could وترتيب خبري."
     },
-    {
+    { "a": 0,
      "q": "«She asked me why ... to the party.» Which is correct?",
      "o": [
       "I hadn't come",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "hadn't + p.p."
     },
-    {
+    { "a": 0,
      "q": "«Are you coming to the party?» he asked. → He asked ...",
      "o": [
       "if I was coming to the party",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "are → was."
     },
-    {
+    { "a": 0,
      "q": "«Where do you live?» the teacher asked me. → The teacher asked me ...",
      "o": [
       "where I lived",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "do you live → I lived."
     },
-    {
+    { "a": 0,
      "q": "«Do you like Italian food?» she asked. → She asked ...",
      "o": [
       "if I liked Italian food",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "if + ماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "«Did you watch the match yesterday?» he asked. → He asked ...",
      "o": [
       "if I had watched the match the day before",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "did → had + p.p."
     },
-    {
+    { "a": 0,
      "q": "«What are you doing now?» she asked me. → She asked me ...",
      "o": [
       "what I was doing then",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "now → then."
     },
-    {
+    { "a": 0,
      "q": "Which reported question is correct?",
      "o": [
       "He asked whether I had finished the work.",
@@ -805,7 +805,7 @@ registerLesson({
   {
    "name": "Verb patterns: admit and suggest",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence is structurally correct here 1?",
      "o": [
       "He admitted breaking my favourite mug.",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "admit + V-ing."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is structurally correct here 2?",
      "o": [
       "She suggested going bowling.",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing."
     },
-    {
+    { "a": 0,
      "q": "After «admit», we use ...",
      "o": [
       "V-ing or that + clause",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "admit + V-ing / that."
     },
-    {
+    { "a": 0,
      "q": "After «suggest», we use ...",
      "o": [
       "V-ing or that + subject + verb",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing / that."
     },
-    {
+    { "a": 0,
      "q": "Which is correct with «admit»?",
      "o": [
       "She admitted making a mistake.",
@@ -855,7 +855,7 @@ registerLesson({
      ],
      "e": "admit + V-ing."
     },
-    {
+    { "a": 0,
      "q": "Which is correct with «suggest»?",
      "o": [
       "He suggested that we should leave early.",
@@ -865,7 +865,7 @@ registerLesson({
      ],
      "e": "suggest that + clause."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is grammatically correct 4 — in «English – Review 2 (Units 4–6)»?",
      "o": [
       "They admitted stealing the money.",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "admit + V-ing."
     },
-    {
+    { "a": 0,
      "q": "In «English – Review 2 (Units 4–6)»: which sentence is grammatically correct 5?",
      "o": [
       "I suggest taking a taxi.",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«He admitted breaking my favorite mug.» This structure is ...",
      "o": [
       "verb + gerund",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 99–100."
     },
-    {
+    { "a": 0,
      "q": "Which pair of verbs both take V-ing?",
      "o": [
       "admit / suggest",
@@ -910,7 +910,7 @@ registerLesson({
   {
    "name": "Translation practice",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is the correct Arabic for «coral reefs»?",
      "o": [
       "الشعاب المرجانية",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "coral reefs = الشعاب المرجانية."
     },
-    {
+    { "a": 0,
      "q": "What does «teeming with» mean in the review text about coral reefs?",
      "o": [
       "very full; crowded",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 99–100."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct Arabic for «entertainment offers a wide range of benefits»?",
      "o": [
       "يوفر الترفيه مجموعة واسعة من الفوائد",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "benefits = فوائد."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct Arabic for «fostering creativity»?",
      "o": [
       "تعزيز الإبداع",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "fostering = تعزيز."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct English for «البقاء في الطليعة»?",
      "o": [
       "stay ahead of the curve",
@@ -960,7 +960,7 @@ registerLesson({
      ],
      "e": "stay ahead of the curve."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct English for «عقلية النمو»?",
      "o": [
       "a growth mindset",
@@ -970,7 +970,7 @@ registerLesson({
      ],
      "e": "growth mindset."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct English for «الإلمام الرقمي»?",
      "o": [
       "digital literacy",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "digital literacy."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct English for «التعلم المستمر»?",
      "o": [
       "continuous learning",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "continuous learning."
     },
-    {
+    { "a": 0,
      "q": "Which sentence correctly translates «التقنية تساعدنا لكنها قد تحلّ محلّ اللقاء المباشر»?",
      "o": [
       "Technology helps us, but it can replace face-to-face meetings.",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "ترجمة سليمة."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct Arabic for «a breathtaking, vibrant world»?",
      "o": [
       "عالم خلاب نابض بالحياة",
@@ -1015,7 +1015,7 @@ registerLesson({
   {
    "name": "Revision: mixed",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Coastal erosion is destroying the beaches year by year.» — What does erosion mean?",
      "o": [
       "the gradual wearing away of rock and soil",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 99–100."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which is a compound adjective used correctly?",
      "o": [
       "a two-hour film",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "two-hour film."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «I got my car ... yesterday.»",
      "o": [
       "repaired",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "get + object + p.p."
     },
-    {
+    { "a": 0,
      "q": "«Did you watch the match yesterday?» he asked. — Reported: He asked ...",
      "o": [
       "if I had watched the match the day before",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 99–100."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which idiom means «ignore on purpose»?",
      "o": [
       "turn a blind eye to",
@@ -1065,7 +1065,7 @@ registerLesson({
      ],
      "e": "turn a blind eye to."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word is an antonym of «dull»?",
      "o": [
       "lively",
@@ -1075,7 +1075,7 @@ registerLesson({
      ],
      "e": "lively."
     },
-    {
+    { "a": 0,
      "q": "Which English phrase in the review means التعلم المستمر؟",
      "o": [
       "continuous learning",
@@ -1085,7 +1085,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 99–100."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence uses «suggest» correctly?",
      "o": [
       "She suggested meeting at six.",
@@ -1095,7 +1095,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word means «the state of being comfortable, healthy and happy»?",
      "o": [
       "well-being",
@@ -1105,7 +1105,7 @@ registerLesson({
      ],
      "e": "well-being."
     },
-    {
+    { "a": 0,
      "q": "In the revision: Review 2 covers units ...",
      "o": [
       "4, 5 and 6",

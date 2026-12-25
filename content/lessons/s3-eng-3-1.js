@@ -69,7 +69,7 @@ registerLesson({
   {
    "name": "Reading for details",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is climate change described as in the article?",
      "o": [
       "both an environmental crisis and an issue of global justice",
@@ -79,7 +79,7 @@ registerLesson({
      ],
      "e": "أزمة بيئية وقضية عدالة."
     },
-    {
+    { "a": 0,
      "q": "Who is largely responsible for most greenhouse gas emissions?",
      "o": [
       "industrialized nations",
@@ -89,7 +89,7 @@ registerLesson({
      ],
      "e": "الدول الصناعية."
     },
-    {
+    { "a": 0,
      "q": "Who bears the brunt of climate change consequences?",
      "o": [
       "low-income and marginalized communities",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "المجتمعات المهمشة."
     },
-    {
+    { "a": 0,
      "q": "Which consequences are mentioned?",
      "o": [
       "rising sea levels, long droughts, food shortage and extreme weather",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "كوارث مناخية."
     },
-    {
+    { "a": 0,
      "q": "What does climate justice call for?",
      "o": [
       "fair policies, shared decisions and cooperation",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "سياسات عادلة وتعاون."
     },
-    {
+    { "a": 0,
      "q": "What is the «Youth Climate Lab»?",
      "o": [
       "an initiative empowering young innovators",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "مبادرة للشباب."
     },
-    {
+    { "a": 0,
      "q": "Which solutions do young innovators develop?",
      "o": [
       "sustainable energy projects and waste reduction programmes",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "طاقة مستدامة وتقليل النفايات."
     },
-    {
+    { "a": 0,
      "q": "Which tangible changes are mentioned?",
      "o": [
       "community solar projects and recycling campaigns",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "مشروعات شمسية وحملات إعادة تدوير."
     },
-    {
+    { "a": 0,
      "q": "What is climate justice about at its core?",
      "o": [
       "equity, responsibility and giving a voice to the unheard",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "الإنصاف والمسؤولية."
     },
-    {
+    { "a": 0,
      "q": "What does the writer say about justice and solutions?",
      "o": [
       "without justice there can be no true solution",
@@ -174,7 +174,7 @@ registerLesson({
   {
    "name": "Comprehension questions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which communities suffer the most from climate change?",
      "o": [
       "low-income and marginalized communities in the Global South",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "المجتمعات الفقيرة."
     },
-    {
+    { "a": 0,
      "q": "What does «climate justice» emphasize?",
      "o": [
       "the unequal burdens of climate change must be fixed fairly",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "معالجة الأعباء غير المتساوية."
     },
-    {
+    { "a": 0,
      "q": "Why is the situation described as unfair?",
      "o": [
       "those who cause the least damage suffer the most",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "الأقل تسببًا يعاني أكثر."
     },
-    {
+    { "a": 0,
      "q": "According to the text, young people are demanding ...",
      "o": [
       "immediate and ambitious climate action",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "تحرك مناخي فوري."
     },
-    {
+    { "a": 0,
      "q": "How do young people show leadership?",
      "o": [
       "by developing solutions and campaigns",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "بالحلول والحملات."
     },
-    {
+    { "a": 0,
      "q": "What does «people who are often unheard» refer to?",
      "o": [
       "marginalized communities",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "المهمشون."
     },
-    {
+    { "a": 0,
      "q": "Which cause-and-effect relationship does the text show?",
      "o": [
       "industrialized nations cause emissions → poorer communities suffer",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "علاقة سبب ونتيجة."
     },
-    {
+    { "a": 0,
      "q": "Unit 3 texts are about climate change, climate justice, and ......",
      "o": [
       "global environmental issues",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "الفكرة الرئيسية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the first paragraph?",
      "o": [
       "Climate change affects poorer communities more, even though they cause less damage.",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "ملخص الفقرة الأولى."
     },
-    {
+    { "a": 0,
      "q": "What is the writer's attitude?",
      "o": [
       "concerned and supportive of climate action",
@@ -279,7 +279,7 @@ registerLesson({
   {
    "name": "Idioms",
    "questions": [
-    {
+    { "a": 0,
      "q": "«bear the brunt» means ...",
      "o": [
       "to suffer the worst part of something bad",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "يتحمل الأذى الأكبر."
     },
-    {
+    { "a": 0,
      "q": "Which idiom is formal?",
      "o": [
       "bear the brunt",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "formal."
     },
-    {
+    { "a": 0,
      "q": "«take the heat» means ...",
      "o": [
       "to accept criticism or blame",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "يتحمل اللوم."
     },
-    {
+    { "a": 0,
      "q": "Which idiom is informal?",
      "o": [
       "face the music",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "informal."
     },
-    {
+    { "a": 0,
      "q": "«shoulder the burden» means ...",
      "o": [
       "to take responsibility for something difficult",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "يتحمل المسؤولية."
     },
-    {
+    { "a": 0,
      "q": "«face the music» means ...",
      "o": [
       "to accept the unpleasant results of your actions",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "يواجه النتائج."
     },
-    {
+    { "a": 0,
      "q": "«Poorer countries bear the brunt of climate change.» The idiom shows that they ...",
      "o": [
       "suffer the worst effects",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "يعانون أكثر."
     },
-    {
+    { "a": 0,
      "q": "«The minister had to face the music after the decision.» This means he had to ...",
      "o": [
       "accept criticism for his action",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "يواجه النتائج."
     },
-    {
+    { "a": 0,
      "q": "Which idiom means «to accept blame»?",
      "o": [
       "take the heat",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "take the heat."
     },
-    {
+    { "a": 0,
      "q": "Which pair are both formal?",
      "o": [
       "bear the brunt / shoulder the burden",
@@ -384,7 +384,7 @@ registerLesson({
   {
    "name": "Vocabulary: matching",
    "questions": [
-    {
+    { "a": 0,
      "q": "bear the brunt =",
      "o": [
       "suffer the worst part of something",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "أشد الأذى."
     },
-    {
+    { "a": 0,
      "q": "greenhouse gas emissions =",
      "o": [
       "pollution that traps heat in the Earth's atmosphere",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "انبعاثات دفيئة."
     },
-    {
+    { "a": 0,
      "q": "marginalized communities =",
      "o": [
       "groups with little power or resources",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "مجتمعات مهمشة."
     },
-    {
+    { "a": 0,
      "q": "equity =",
      "o": [
       "fairness or equal treatment",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "إنصاف."
     },
-    {
+    { "a": 0,
      "q": "«profound» means ...",
      "o": [
       "very deep and serious",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "عميق."
     },
-    {
+    { "a": 0,
      "q": "«tangible» means ...",
      "o": [
       "real and noticeable",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "ملموس."
     },
-    {
+    { "a": 0,
      "q": "«empowers» means ...",
      "o": [
       "gives power or confidence to",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "يمكّن."
     },
-    {
+    { "a": 0,
      "q": "«sustainable» means ...",
      "o": [
       "able to continue without damaging the environment",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "مستدام."
     },
-    {
+    { "a": 0,
      "q": "«droughts» are ...",
      "o": [
       "long periods without rain",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "جفاف."
     },
-    {
+    { "a": 0,
      "q": "«implementation» means ...",
      "o": [
       "putting a plan into action",
@@ -489,7 +489,7 @@ registerLesson({
   {
    "name": "Compound nouns",
    "questions": [
-    {
+    { "a": 0,
      "q": "A compound noun is made of ...",
      "o": [
       "two nouns used together as one word",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "اسمان معًا."
     },
-    {
+    { "a": 0,
      "q": "In a compound noun, the first noun ...",
      "o": [
       "describes the second",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "يصف الثاني."
     },
-    {
+    { "a": 0,
      "q": "Which of these is the compound noun built with «climate»?",
      "o": [
       "climate change",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "climate change."
     },
-    {
+    { "a": 0,
      "q": "Which of these is the compound noun meaning «غاز الدفيئة»?",
      "o": [
       "greenhouse gas",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "greenhouse gas."
     },
-    {
+    { "a": 0,
      "q": "Which of these is the compound noun built with «carbon»?",
      "o": [
       "carbon footprint",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "carbon footprint."
     },
-    {
+    { "a": 0,
      "q": "Which of these is the compound noun built with «energy»?",
      "o": [
       "energy efficiency",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "energy efficiency."
     },
-    {
+    { "a": 0,
      "q": "Which of these is the compound noun built with «rainfall»?",
      "o": [
       "rainfall pattern",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "rainfall pattern."
     },
-    {
+    { "a": 0,
      "q": "Which compound noun in the lesson means the average height of the sea?",
      "o": [
       "sea level",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "From the book, Unit 3."
     },
-    {
+    { "a": 0,
      "q": "«food shortage» means ...",
      "o": [
       "not enough food",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "نقص الغذاء."
     },
-    {
+    { "a": 0,
      "q": "Unit 3 is called «Protect Nature, Protect Future»; which outcome is about modal verbs?",
      "o": [
       "Use modal verbs for logical deduction",
@@ -594,7 +594,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "Industrialized nations must ...... for most emissions.",
      "o": [
       "take responsibility",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "المسؤولية على الدول الصناعية."
     },
-    {
+    { "a": 0,
      "q": "Poorer communities ...... the worst effects of the crisis.",
      "o": [
       "bear the brunt of",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "يتحملون الأشد."
     },
-    {
+    { "a": 0,
      "q": "Reducing ...... is essential to slow global warming.",
      "o": [
       "greenhouse gas emissions",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "تقليل الانبعاثات."
     },
-    {
+    { "a": 0,
      "q": "The initiative ...... young people to lead change.",
      "o": [
       "empowers",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "empowers."
     },
-    {
+    { "a": 0,
      "q": "Community solar projects are a ...... result of the campaign.",
      "o": [
       "tangible",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "tangible."
     },
-    {
+    { "a": 0,
      "q": "The region suffered long ...... and food shortage.",
      "o": [
       "droughts",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "droughts."
     },
-    {
+    { "a": 0,
      "q": "Climate justice demands ...... policies for all countries.",
      "o": [
       "fair",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "fair."
     },
-    {
+    { "a": 0,
      "q": "The ...... of the new recycling programme began last month.",
      "o": [
       "implementation",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "implementation."
     },
-    {
+    { "a": 0,
      "q": "The report describes a ...... crisis, not a small problem.",
      "o": [
       "profound",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "profound."
     },
-    {
+    { "a": 0,
      "q": "We need ...... energy projects to protect the future.",
      "o": [
       "sustainable",
@@ -699,7 +699,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Climate change ...... be seen as a justice issue.» (modal of obligation)",
      "o": [
       "must",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "must + inf."
     },
-    {
+    { "a": 0,
      "q": "«...... industrialized nations are largely responsible, poorer communities suffer most.»",
      "o": [
       "While",
@@ -719,7 +719,7 @@ registerLesson({
      ],
      "e": "While = بينما."
     },
-    {
+    { "a": 0,
      "q": "«These populations ...... face rising sea levels.»",
      "o": [
       "might",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "might + inf."
     },
-    {
+    { "a": 0,
      "q": "«Their efforts ...... in tangible changes.» (present perfect)",
      "o": [
       "have resulted",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "have resulted."
     },
-    {
+    { "a": 0,
      "q": "«People who cause the least damage ...... not suffer the most.»",
      "o": [
       "must",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "must not."
     },
-    {
+    { "a": 0,
      "q": "«Youth around the world ...... actively working to stop climate change.»",
      "o": [
       "are",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "are."
     },
-    {
+    { "a": 0,
      "q": "«Without justice, there ...... be no true solution.»",
      "o": [
       "can",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "can + inf."
     },
-    {
+    { "a": 0,
      "q": "«It is often poorer communities that ...... the brunt.»",
      "o": [
       "bear",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "bear."
     },
-    {
+    { "a": 0,
      "q": "Which connector shows cause?",
      "o": [
       "as a result",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "as a result."
     },
-    {
+    { "a": 0,
      "q": "Which connector shows contrast?",
      "o": [
       "even though",
@@ -859,7 +859,7 @@ registerLesson({
   {
    "name": "Activism and discussion",
    "questions": [
-    {
+    { "a": 0,
      "q": "How can young people in your community take part in climate action?",
      "o": [
       "by starting recycling and energy-saving projects",
@@ -869,7 +869,7 @@ registerLesson({
      ],
      "e": "مشروعات إعادة تدوير وتوفير طاقة."
     },
-    {
+    { "a": 0,
      "q": "Which action reduces waste?",
      "o": [
       "recycling campaigns",
@@ -879,7 +879,7 @@ registerLesson({
      ],
      "e": "حملات إعادة التدوير."
     },
-    {
+    { "a": 0,
      "q": "Which action reduces emissions?",
      "o": [
       "using community solar projects",
@@ -889,7 +889,7 @@ registerLesson({
      ],
      "e": "الطاقة الشمسية."
     },
-    {
+    { "a": 0,
      "q": "Why is «giving a voice to the unheard» important?",
      "o": [
       "decisions affect them most",
@@ -899,7 +899,7 @@ registerLesson({
      ],
      "e": "لأنهم الأكثر تأثرًا."
     },
-    {
+    { "a": 0,
      "q": "What does «fair policies» mean?",
      "o": [
       "policies that treat all communities justly",
@@ -909,7 +909,7 @@ registerLesson({
      ],
      "e": "سياسات عادلة."
     },
-    {
+    { "a": 0,
      "q": "Which is a cause-and-effect sentence?",
      "o": [
       "Because emissions rose, temperatures increased.",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "سبب ونتيجة."
     },
-    {
+    { "a": 0,
      "q": "Which is an opinion?",
      "o": [
       "People who cause the least damage must not suffer the most.",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "رأي."
     },
-    {
+    { "a": 0,
      "q": "What is a «carbon footprint»?",
      "o": [
       "the amount of carbon dioxide your actions produce",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "بصمة الكربون."
     },
-    {
+    { "a": 0,
      "q": "Which group is «marginalized»?",
      "o": [
       "a group with little power or resources",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "مهمشة."
     },
-    {
+    { "a": 0,
      "q": "What is the best way to summarise the article in one sentence?",
      "o": [
       "Climate change is also a justice issue, and young activists are pushing for fair solutions.",
@@ -964,7 +964,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the title of Unit 3?",
      "o": [
       "Protect Nature, Protect Future",
@@ -974,7 +974,7 @@ registerLesson({
      ],
      "e": "عنوان الوحدة."
     },
-    {
+    { "a": 0,
      "q": "What is Lesson 1 about?",
      "o": [
       "global climate justice and activism",
@@ -984,7 +984,7 @@ registerLesson({
      ],
      "e": "العدالة المناخية."
     },
-    {
+    { "a": 0,
      "q": "Which idiom means «يتحمل أشد الأذى»?",
      "o": [
       "bear the brunt",
@@ -994,7 +994,7 @@ registerLesson({
      ],
      "e": "bear the brunt."
     },
-    {
+    { "a": 0,
      "q": "Which idiom means «يواجه النتائج»?",
      "o": [
       "face the music",
@@ -1004,7 +1004,7 @@ registerLesson({
      ],
      "e": "face the music."
     },
-    {
+    { "a": 0,
      "q": "Which word means «إنصاف»?",
      "o": [
       "equity",
@@ -1014,7 +1014,7 @@ registerLesson({
      ],
      "e": "equity."
     },
-    {
+    { "a": 0,
      "q": "Which word means «انبعاثات»?",
      "o": [
       "emissions",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "emissions."
     },
-    {
+    { "a": 0,
      "q": "Which is a compound noun?",
      "o": [
       "greenhouse gas",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "greenhouse gas."
     },
-    {
+    { "a": 0,
      "q": "Who suffers most according to the article?",
      "o": [
       "low-income and marginalized communities",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "المجتمعات الفقيرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the «Youth Climate Lab»?",
      "o": [
       "an initiative empowering young innovators",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "مبادرة شبابية."
     },
-    {
+    { "a": 0,
      "q": "The main message of Lesson 1 is ...",
      "o": [
       "climate change is a justice issue and action must be fair",

@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Listening: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "Do scientists know everything about black holes?",
      "o": [
       "no, they still find them mysterious",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "لا، ما زالت غامضة."
     },
-    {
+    { "a": 0,
      "q": "Why do scientists find black holes mysterious?",
      "o": [
       "they cannot see them directly and much is unknown",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "لا يرونها مباشرة."
     },
-    {
+    { "a": 0,
      "q": "What might black holes hide, according to the scientist?",
      "o": [
       "secrets about how the universe works",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "أسرار عن الكون."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of the broadcast?",
      "o": [
       "black holes are both mysterious and important",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "غامضة ومهمة معًا."
     },
-    {
+    { "a": 0,
      "q": "What is the event horizon described as?",
      "o": [
       "the edge of a black hole",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "حدّ الثقب الأسود."
     },
-    {
+    { "a": 0,
      "q": "Why are black holes important, according to the broadcast?",
      "o": [
       "they keep galaxies together",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "تُبقي المجرّات متماسكة."
     },
-    {
+    { "a": 0,
      "q": "Can light escape from a black hole?",
      "o": [
       "no",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "لا."
     },
-    {
+    { "a": 0,
      "q": "Can scientists see black holes directly with telescopes?",
      "o": [
       "no",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "لا."
     },
-    {
+    { "a": 0,
      "q": "What does the lesson warn against?",
      "o": [
       "believing myths without evidence",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "تصديق الخرافات بلا دليل."
     },
-    {
+    { "a": 0,
      "q": "What kind of text is the lesson based on?",
      "o": [
       "a broadcast about black holes",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Vocabulary: match the meanings (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Complete from the book, page 40: «Black holes are dark, so they don’t give off any .......»",
      "o": [
       "energy",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "From the book, page 40."
     },
-    {
+    { "a": 0,
      "q": "What is a «trapdoor»?",
      "o": [
       "a secret or hidden door",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "باب خفيّ."
     },
-    {
+    { "a": 0,
      "q": "What does «horizon» mean?",
      "o": [
       "the line where the earth or the sky seem to meet",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "الأفق/الحدّ."
     },
-    {
+    { "a": 0,
      "q": "What is a «misconception»?",
      "o": [
       "a wrong idea people believe",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "فهم خاطئ."
     },
-    {
+    { "a": 0,
      "q": "What is a «myth»?",
      "o": [
       "a false belief or story",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "خرافة."
     },
-    {
+    { "a": 0,
      "q": "What is an «orbit»?",
      "o": [
       "the path an object follows around another",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "مدار."
     },
-    {
+    { "a": 0,
      "q": "What is a «telescope» used for?",
      "o": [
       "observing distant objects in space",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "رصد الأجسام البعيدة."
     },
-    {
+    { "a": 0,
      "q": "What is «evidence»?",
      "o": [
       "facts that support a claim",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "دليل."
     },
-    {
+    { "a": 0,
      "q": "What is a «broadcast»?",
      "o": [
       "a radio or television programme",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "بثّ/برنامج."
     },
-    {
+    { "a": 0,
      "q": "What does «gravity» do to nearby objects?",
      "o": [
       "it pulls them towards the black hole",
@@ -335,7 +335,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the broadcast mainly about?",
      "o": [
       "black holes are both mysterious and important",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "غامضة ومهمة."
     },
-    {
+    { "a": 0,
      "q": "The event horizon is described as ...",
      "o": [
       "the edge of a black hole",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "حدّ الثقب الأسود."
     },
-    {
+    { "a": 0,
      "q": "Why are black holes important?",
      "o": [
       "they keep galaxies together",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "تماسك المجرّات."
     },
-    {
+    { "a": 0,
      "q": "What happens to objects that get very close to a black hole?",
      "o": [
       "they are pulled in",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "تُسحب."
     },
-    {
+    { "a": 0,
      "q": "What does «That's a myth!» mean?",
      "o": [
       "that belief is false",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "اعتقاد خاطئ."
     },
-    {
+    { "a": 0,
      "q": "Which is a fact, not a myth?",
      "o": [
       "Light cannot escape a black hole.",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "حقيقة علمية."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 40: «Light cannot escape from black holes; no light ...... from them.»",
      "o": [
       "escapes",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "From the book, page 40."
     },
-    {
+    { "a": 0,
      "q": "What does a scientist need before accepting a theory?",
      "o": [
       "evidence",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "دليل."
     },
-    {
+    { "a": 0,
      "q": "What did the scientist say black holes might hide?",
      "o": [
       "secrets about the universe",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "أسرار الكون."
     },
-    {
+    { "a": 0,
      "q": "Which statement would a scientist accept?",
      "o": [
       "Black holes pull in objects that come very close.",
@@ -440,7 +440,7 @@ registerLesson({
   {
    "name": "Myths and facts",
    "questions": [
-    {
+    { "a": 0,
      "q": "Myth: «Black holes can swallow the whole galaxy.» Fact: ...",
      "o": [
       "they only pull in objects that come very close",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "تسحب ما يقترب فقط."
     },
-    {
+    { "a": 0,
      "q": "Myth: «We can see black holes directly with telescopes.» Fact: ...",
      "o": [
       "they are invisible; we detect their effects",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "غير مرئية ونرصد آثارها."
     },
-    {
+    { "a": 0,
      "q": "Myth: «Black holes are dark, so they give off no energy.» Fact: ...",
      "o": [
       "the material around them can give off energy",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "المادة حولها تُصدر طاقة."
     },
-    {
+    { "a": 0,
      "q": "Myth: «If a star turns into a black hole it pulls harder.» Fact: ...",
      "o": [
       "the gravity at the same distance stays the same",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "الجاذبية على المسافة نفسها لا تتغيّر."
     },
-    {
+    { "a": 0,
      "q": "Why do myths spread easily?",
      "o": [
       "they are simple and dramatic",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "بسيطة ومثيرة."
     },
-    {
+    { "a": 0,
      "q": "How can you check whether something is a myth?",
      "o": [
       "look for evidence from reliable science sources",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "ابحث عن دليل علمي."
     },
-    {
+    { "a": 0,
      "q": "Which word signals a myth in the dialogue?",
      "o": [
       "«I heard...»",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "«سمعت أن…»."
     },
-    {
+    { "a": 0,
      "q": "Which phrase corrects a wrong belief politely?",
      "o": [
       "Actually, that's a myth. They only pull in things that get close.",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "تصحيح مهذّب."
     },
-    {
+    { "a": 0,
      "q": "What does the black hole myth about «vacuum cleaners» miss?",
      "o": [
       "black holes only affect objects very close to them",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "تأثيرها محدود بالمسافة."
     },
-    {
+    { "a": 0,
      "q": "Why is it important to separate myth from fact?",
      "o": [
       "wrong beliefs lead to wrong conclusions",
@@ -545,7 +545,7 @@ registerLesson({
   {
    "name": "Discussion language",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which phrase asks for confirmation?",
      "o": [
       "Is that true?",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "طلب تأكيد."
     },
-    {
+    { "a": 0,
      "q": "Which phrase corrects a misunderstanding?",
      "o": [
       "That's a myth!",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "تصحيح."
     },
-    {
+    { "a": 0,
      "q": "Which phrase shows you understood?",
      "o": [
       "Oh, I see.",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "فهمت."
     },
-    {
+    { "a": 0,
      "q": "Which phrase shows strong agreement?",
      "o": [
       "Exactly!",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "موافقة قوية."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces an example?",
      "o": [
       "For example, if the Sun became a black hole...",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "تقديم مثال."
     },
-    {
+    { "a": 0,
      "q": "Which question invites a partner's opinion?",
      "o": [
       "Do you think black holes are frightening or fascinating?",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "سؤال مفتوح."
     },
-    {
+    { "a": 0,
      "q": "Which phrase disagrees politely?",
      "o": [
       "I'm not sure about that. The evidence suggests otherwise.",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "اعتراض مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Which phrase asks someone to explain more?",
      "o": [
       "What do you mean by that?",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "طلب توضيح."
     },
-    {
+    { "a": 0,
      "q": "Which reply keeps a discussion going?",
      "o": [
       "That's interesting. Why do you think so?",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "استمرار النقاش."
     },
-    {
+    { "a": 0,
      "q": "Why is evidence important in a discussion?",
      "o": [
       "it makes the argument convincing",
@@ -650,7 +650,7 @@ registerLesson({
   {
    "name": "Space vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «the edge of a black hole» refer to?",
      "o": [
       "the event horizon",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "event horizon."
     },
-    {
+    { "a": 0,
      "q": "What does «stay in orbit» mean?",
      "o": [
       "keep moving around a larger object",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "البقاء في المدار."
     },
-    {
+    { "a": 0,
      "q": "What does «detect» mean in science?",
      "o": [
       "discover or notice something indirectly",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "يكتشف/يرصد."
     },
-    {
+    { "a": 0,
      "q": "What does «directly» mean?",
      "o": [
       "without anything in between",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "مباشرة."
     },
-    {
+    { "a": 0,
      "q": "What does «mysterious» mean?",
      "o": [
       "difficult to understand or explain",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "غامض."
     },
-    {
+    { "a": 0,
      "q": "What does «important for galaxies» mean in the lesson?",
      "o": [
       "they help hold galaxies together",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "تماسك المجرّات."
     },
-    {
+    { "a": 0,
      "q": "What is a «scientist» in this lesson?",
      "o": [
       "a person who studies the universe with evidence",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "عالم يعتمد الدليل."
     },
-    {
+    { "a": 0,
      "q": "What does «Black holes are both mysterious and important» mean?",
      "o": [
       "غامضة ومهمة في الوقت نفسه",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 194–195."
     },
-    {
+    { "a": 0,
      "q": "What does «no light escapes» mean?",
      "o": [
       "light cannot get out",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "الضوء لا يخرج."
     },
-    {
+    { "a": 0,
      "q": "According to the broadcast, what might black holes hide?",
      "o": [
       "أسرارًا عن الكون",
@@ -755,7 +755,7 @@ registerLesson({
   {
    "name": "Passive voice in science writing",
    "questions": [
-    {
+    { "a": 0,
      "q": "«We can see black holes directly with telescopes.» This is ...",
      "o": [
       "myth",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 194–195."
     },
-    {
+    { "a": 0,
      "q": "«Scientists detect black holes indirectly.» This is ...",
      "o": [
       "active",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "Why is the passive common in science writing?",
      "o": [
       "it focuses on the fact, not on who did it",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "التركيز على الحقيقة."
     },
-    {
+    { "a": 0,
      "q": "Change to passive: «Black holes are studied by scientists.» — ما الصيغة الصحيحة؟",
      "o": [
       "Black holes are studied by scientists",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 194–195."
     },
-    {
+    { "a": 0,
      "q": "Change to passive: «They discovered a new galaxy.»",
      "o": [
       "A new galaxy was discovered.",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "was discovered."
     },
-    {
+    { "a": 0,
      "q": "Change to active: «The event horizon was described by the scientist.»",
      "o": [
       "The scientist described the event horizon.",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is passive — in «Misconception»?",
      "o": [
       "The theory was tested with new evidence.",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "was tested."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 40: «Passive: Black holes are studied by .......»",
      "o": [
       "scientists",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "From the book, page 40."
     },
-    {
+    { "a": 0,
      "q": "Complete: «Black holes ... as mysterious objects.»",
      "o": [
       "are described",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "are described."
     },
-    {
+    { "a": 0,
      "q": "Which passive sentence keeps the meaning of «People believe black holes are mysterious»?",
      "o": [
       "Black holes are believed to be mysterious.",
@@ -860,7 +860,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «invisible» is ...",
      "o": [
       "invisibility",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "invisibility."
     },
-    {
+    { "a": 0,
      "q": "The noun from «misconceive» is ...",
      "o": [
       "misconception",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "misconception."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «mystery» is ...",
      "o": [
       "mysterious",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "mysterious."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 40: «Black holes are described as ...... objects.»",
      "o": [
       "mysterious",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "From the book, page 40."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 40: «......: Black holes may help galaxies stay together.»",
      "o": [
       "Listening",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "From the book, page 40."
     },
-    {
+    { "a": 0,
      "q": "Objects close ... a black hole are pulled in.",
      "o": [
       "to",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "close to."
     },
-    {
+    { "a": 0,
      "q": "The Earth stays ... orbit around the Sun.",
      "o": [
       "in",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "in orbit."
     },
-    {
+    { "a": 0,
      "q": "They depend ... evidence before accepting a theory.",
      "o": [
       "on",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "depend on."
     },
-    {
+    { "a": 0,
      "q": "The scientist talked ... black holes for an hour.",
      "o": [
       "about",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "talk about."
     },
-    {
+    { "a": 0,
      "q": "Black holes are important ... keeping galaxies together.",
      "o": [
       "for",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is a misconception?",
      "o": [
       "a wrong idea that people believe",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "فهم خاطئ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: do black holes swallow everything in space?",
      "o": [
       "no, only what comes very close",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "لا، ما يقترب فقط."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why are black holes important?",
      "o": [
       "they may keep galaxies together",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "تماسك المجرّات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the event horizon?",
      "o": [
       "the edge of a black hole",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "حدّ الثقب الأسود."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word means «cannot be seen»?",
      "o": [
       "invisible",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "invisible."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what do scientists need before accepting a theory?",
      "o": [
       "evidence",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "دليل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what happens to Earth if the Sun became a black hole?",
      "o": [
       "it would stay in orbit",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "تبقى في مدارها."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which phrase corrects a myth politely?",
      "o": [
       "Actually, that's a myth.",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "تصحيح مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 40: «Main idea: Black holes are both ...... and important.»",
      "o": [
       "mysterious",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "From the book, page 40."
     },
-    {
+    { "a": 0,
      "q": "Revision of «Misconception» — Lesson 2 belongs to the unit ...",
      "o": [
       "The Universe's Mysteries",

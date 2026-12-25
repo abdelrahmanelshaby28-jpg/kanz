@@ -144,7 +144,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (2)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Scientists refuse ... without evidence.",
      "o": [
       "to guess",
@@ -154,7 +154,7 @@ registerLesson({
      ],
      "e": "refuse + to."
     },
-    {
+    { "a": 0,
      "q": "Many people enjoy ... black holes as portals.",
      "o": [
       "imagining",
@@ -164,7 +164,7 @@ registerLesson({
      ],
      "e": "enjoy + V-ing."
     },
-    {
+    { "a": 0,
      "q": "Astronomers hope ... new discoveries soon.",
      "o": [
       "to reveal",
@@ -174,7 +174,7 @@ registerLesson({
      ],
      "e": "hope + to."
     },
-    {
+    { "a": 0,
      "q": "Experts avoid ... unproven theories.",
      "o": [
       "making",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "avoid + V-ing."
     },
-    {
+    { "a": 0,
      "q": "They decided ... the mission.",
      "o": [
       "to postpone",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "decide + to."
     },
-    {
+    { "a": 0,
      "q": "I suggest ... more about astronomy.",
      "o": [
       "reading",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing."
     },
-    {
+    { "a": 0,
      "q": "She promised ... me the photos.",
      "o": [
       "to send",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "promise + to."
     },
-    {
+    { "a": 0,
      "q": "We finished ... the data at midnight.",
      "o": [
       "analysing",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "finish + V-ing."
     },
-    {
+    { "a": 0,
      "q": "He agreed ... the report.",
      "o": [
       "to write",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "agree + to."
     },
-    {
+    { "a": 0,
      "q": "Do you mind ... the question?",
      "o": [
       "repeating",
@@ -249,7 +249,7 @@ registerLesson({
   {
    "name": "Verbs + infinitive",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of these verbs is followed by «to + infinitive»?",
      "o": [
       "hope",
@@ -259,7 +259,7 @@ registerLesson({
      ],
      "e": "hope."
     },
-    {
+    { "a": 0,
      "q": "Which verb from the list takes «to + infinitive»?",
      "o": [
       "refuse",
@@ -269,7 +269,7 @@ registerLesson({
      ],
      "e": "refuse."
     },
-    {
+    { "a": 0,
      "q": "Which verb is followed by «to + infinitive» in science writing?",
      "o": [
       "plan",
@@ -279,7 +279,7 @@ registerLesson({
      ],
      "e": "plan."
     },
-    {
+    { "a": 0,
      "q": "Which verb needs «to + infinitive» after it?",
      "o": [
       "promise",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "promise."
     },
-    {
+    { "a": 0,
      "q": "«Scientists want ... more about black holes.»",
      "o": [
       "to discover",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "want + to."
     },
-    {
+    { "a": 0,
      "q": "«Astronomers hope ... better images.»",
      "o": [
       "to capture",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "hope + to."
     },
-    {
+    { "a": 0,
      "q": "«Scientists want to discover more about black holes.» — ما الصيغة الصحيحة بعد (want)؟",
      "o": [
       "to + المصدر",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«They seem ... the answer.»",
      "o": [
       "to know",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "seem + to."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about offering help is correct?",
      "o": [
       "She offered to help with the project.",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "offer + to."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about needing to finish is correct?",
      "o": [
       "He needs to finish the report.",
@@ -354,7 +354,7 @@ registerLesson({
   {
    "name": "Verbs + gerund",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of these verbs is followed by V-ing?",
      "o": [
       "enjoy",
@@ -364,7 +364,7 @@ registerLesson({
      ],
      "e": "enjoy."
     },
-    {
+    { "a": 0,
      "q": "Which verb from the list takes V-ing?",
      "o": [
       "avoid",
@@ -374,7 +374,7 @@ registerLesson({
      ],
      "e": "avoid."
     },
-    {
+    { "a": 0,
      "q": "Which verb needs V-ing after it?",
      "o": [
       "suggest",
@@ -384,7 +384,7 @@ registerLesson({
      ],
      "e": "suggest."
     },
-    {
+    { "a": 0,
      "q": "Which verb is followed by a gerund?",
      "o": [
       "imagine",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "imagine."
     },
-    {
+    { "a": 0,
      "q": "«I enjoy ... about space exploration.»",
      "o": [
       "reading",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "enjoy + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«They practise ... the telescope every night.»",
      "o": [
       "using",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "practise + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«Astronomers hope to capture better images of distant galaxies.» — ما الصيغة بعد (hope)؟",
      "o": [
       "to + المصدر",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«Scientists finished analyzing the telescope data.» — ما الصيغة بعد (finished)؟",
      "o": [
       "المصدر بـ -ing",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about imagining life elsewhere is correct?",
      "o": [
       "I can't imagine living on another planet.",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "imagine + V-ing."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about finishing the data is correct?",
      "o": [
       "They finished analysing the telescope data.",
@@ -459,7 +459,7 @@ registerLesson({
   {
    "name": "Choose the correct form (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Scientists hope ... evidence of life on Mars.",
      "o": [
       "to find",
@@ -469,7 +469,7 @@ registerLesson({
      ],
      "e": "hope + to."
     },
-    {
+    { "a": 0,
      "q": "I suggest ... more about quantum physics.",
      "o": [
       "reading",
@@ -479,7 +479,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing."
     },
-    {
+    { "a": 0,
      "q": "The astronaut refused ... on the mission.",
      "o": [
       "to comment",
@@ -489,7 +489,7 @@ registerLesson({
      ],
      "e": "refuse + to."
     },
-    {
+    { "a": 0,
      "q": "We practise ... the telescope every night.",
      "o": [
       "using",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "practise + V-ing."
     },
-    {
+    { "a": 0,
      "q": "They decided ... the spacewalk due to weather.",
      "o": [
       "to postpone",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "decide + to."
     },
-    {
+    { "a": 0,
      "q": "Do you mind ... this theory again?",
      "o": [
       "explaining",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "mind + V-ing."
     },
-    {
+    { "a": 0,
      "q": "The researcher tends ... late when studying black holes.",
      "o": [
       "to work",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "tend + to."
     },
-    {
+    { "a": 0,
      "q": "I can't imagine ... on another planet.",
      "o": [
       "living",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "imagine + V-ing."
     },
-    {
+    { "a": 0,
      "q": "The team plans ... a new telescope.",
      "o": [
       "to launch",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "plan + to."
     },
-    {
+    { "a": 0,
      "q": "She avoided ... the question directly.",
      "o": [
       "answering",
@@ -564,7 +564,7 @@ registerLesson({
   {
    "name": "Meaning: stop, remember, try (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«I enjoy reading about space exploration.» — ما الصيغة بعد (enjoy)؟",
      "o": [
       "المصدر بـ -ing",
@@ -574,7 +574,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«Scientists hope to find evidence of life on Mars.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "to find",
@@ -584,7 +584,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«I suggest reading more about quantum physics.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "reading",
@@ -594,7 +594,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«The astronaut refused to comment on the mission.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "to comment",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«She tried ... the problem with a new method.» (experimented)",
      "o": [
       "solving",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "try doing = يجرّب طريقة."
     },
-    {
+    { "a": 0,
      "q": "«We practice using the telescope every night.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "using",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«They decided to postpone the spacewalk due to weather.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "to postpone",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«Scientists refuse to guess without evidence.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "to guess",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«Many people enjoy imagining black holes as portals to other worlds.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "imagining",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "What changes between «stop doing» and «stop to do»?",
      "o": [
       "the meaning, not the subject",
@@ -669,7 +669,7 @@ registerLesson({
   {
    "name": "Space vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «evidence» mean?",
      "o": [
       "facts that support a claim",
@@ -679,7 +679,7 @@ registerLesson({
      ],
      "e": "دليل."
     },
-    {
+    { "a": 0,
      "q": "What is a «theory»?",
      "o": [
       "an explanation supported by evidence",
@@ -689,7 +689,7 @@ registerLesson({
      ],
      "e": "نظرية."
     },
-    {
+    { "a": 0,
      "q": "What does «postpone» mean?",
      "o": [
       "delay to a later time",
@@ -699,7 +699,7 @@ registerLesson({
      ],
      "e": "يؤجّل."
     },
-    {
+    { "a": 0,
      "q": "What does «reveal» mean?",
      "o": [
       "make known",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "يكشف."
     },
-    {
+    { "a": 0,
      "q": "What does «unproven» mean?",
      "o": [
       "not shown to be true",
@@ -719,7 +719,7 @@ registerLesson({
      ],
      "e": "غير مثبت."
     },
-    {
+    { "a": 0,
      "q": "What does «launch» mean for a telescope?",
      "o": [
       "send it into space",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "إطلاقه إلى الفضاء."
     },
-    {
+    { "a": 0,
      "q": "What does «at risk» mean?",
      "o": [
       "in danger",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "في خطر."
     },
-    {
+    { "a": 0,
      "q": "What does «inspire» mean?",
      "o": [
       "give someone the desire to do something",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "يُلهم."
     },
-    {
+    { "a": 0,
      "q": "«Astronomers hope to reveal new discoveries soon.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "to reveal",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "What does «astronomer» mean?",
      "o": [
       "a scientist who studies stars and space",
@@ -774,7 +774,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Complete from the book, page 42: «Verbs + ......: want, need, hope, plan, decide, agree, refuse, offer, promise, seem, appear, tend.»",
      "o": [
       "infinitive",
@@ -784,7 +784,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "The noun from «analyse» is ...",
      "o": [
       "analysis",
@@ -794,7 +794,7 @@ registerLesson({
      ],
      "e": "analysis."
     },
-    {
+    { "a": 0,
      "q": "The noun from «inspire» is ...",
      "o": [
       "inspiration",
@@ -804,7 +804,7 @@ registerLesson({
      ],
      "e": "inspiration."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «science» is ...",
      "o": [
       "scientific",
@@ -814,7 +814,7 @@ registerLesson({
      ],
      "e": "scientific."
     },
-    {
+    { "a": 0,
      "q": "They hope ... new discoveries.",
      "o": [
       "for",
@@ -824,7 +824,7 @@ registerLesson({
      ],
      "e": "hope for."
     },
-    {
+    { "a": 0,
      "q": "Scientists depend ... evidence.",
      "o": [
       "on",
@@ -834,7 +834,7 @@ registerLesson({
      ],
      "e": "depend on."
     },
-    {
+    { "a": 0,
      "q": "He is interested ... astronomy.",
      "o": [
       "in",
@@ -844,7 +844,7 @@ registerLesson({
      ],
      "e": "interested in."
     },
-    {
+    { "a": 0,
      "q": "They decided ... a delay because of the weather.",
      "o": [
       "on",
@@ -854,7 +854,7 @@ registerLesson({
      ],
      "e": "decide on."
     },
-    {
+    { "a": 0,
      "q": "The mission was delayed ... safety reasons.",
      "o": [
       "for",
@@ -864,7 +864,7 @@ registerLesson({
      ],
      "e": "for reasons."
     },
-    {
+    { "a": 0,
      "q": "She succeeded ... capturing the image.",
      "o": [
       "in",
@@ -879,7 +879,7 @@ registerLesson({
   {
    "name": "Mixed practice: choose the form",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Experts avoid making unproven theories.» — أي صيغة تكمل الجملة كما في الكتاب؟",
      "o": [
       "making",
@@ -889,7 +889,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«We enjoy ... about the universe.»",
      "o": [
       "learning",
@@ -899,7 +899,7 @@ registerLesson({
      ],
      "e": "enjoy + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«She refused ... the theory without proof.»",
      "o": [
       "to accept",
@@ -909,7 +909,7 @@ registerLesson({
      ],
      "e": "refuse + to."
     },
-    {
+    { "a": 0,
      "q": "أي الأفعال الآتية يأخذ المصدر بـ -ing كما في قائمة الكتاب؟",
      "o": [
       "enjoy",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "أي الأفعال الآتية يأخذ to + المصدر كما في قائمة الكتاب؟",
      "o": [
       "hope",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«Scientists want to discover more about black holes.» — أي الأفعال في الجملة من أفعال to + المصدر؟",
      "o": [
       "want",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«Scientists finished analyzing the telescope data.» — أي الأفعال في الجملة من أفعال المصدر بـ -ing؟",
      "o": [
       "finished",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«Many people enjoy imagining black holes as portals to other worlds.» — ما معنى (portals to other worlds) في نص الكتاب؟",
      "o": [
       "أبواب إلى عوالم أخرى",
@@ -959,7 +959,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«They decided to postpone the spacewalk due to weather.» — أي كلمة في الجملة تعني (delay to a later time)؟",
      "o": [
       "postpone",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«I enjoy reading about space exploration.» — أي الأفعال يأخذ المصدر بـ -ing؟",
      "o": [
       "enjoy",
@@ -984,7 +984,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which verb takes «to + infinitive»?",
      "o": [
       "hope",
@@ -994,7 +994,7 @@ registerLesson({
      ],
      "e": "hope."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which verb takes V-ing?",
      "o": [
       "enjoy",
@@ -1004,7 +1004,7 @@ registerLesson({
      ],
      "e": "enjoy."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «Scientists refuse ... without evidence.»",
      "o": [
       "to guess",
@@ -1014,7 +1014,7 @@ registerLesson({
      ],
      "e": "refuse + to."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «I suggest ... more about space.»",
      "o": [
       "reading",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«Scientists finished analyzing the telescope data.» — ما نوع (analyzing) بعد (finished)؟",
      "o": [
       "مصدر بـ -ing في محل مفعول به",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«Astronomers hope to capture better images of distant galaxies.» — ما نوع (to capture)؟",
      "o": [
       "مصدر بـ to في محل مفعول به",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "«The astronaut refused to comment on the mission.» — أي الأفعال يأخذ to + المصدر؟",
      "o": [
       "refused",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does science depend on?",
      "o": [
       "evidence",
@@ -1064,7 +1064,7 @@ registerLesson({
      ],
      "e": "الدليل."
     },
-    {
+    { "a": 0,
      "q": "«We practice using the telescope every night.» — أي الأفعال يأخذ المصدر بـ -ing؟",
      "o": [
       "practice",
@@ -1074,7 +1074,7 @@ registerLesson({
      ],
      "e": "From the book, page 42."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Universe's Mysteries (Infinitive and Gerund)»: Lesson 3 belongs to the unit ...",
      "o": [
       "The Universe's Mysteries",

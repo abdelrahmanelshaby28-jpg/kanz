@@ -65,7 +65,7 @@ registerLesson({
   {
    "name": "Chapter events",
    "questions": [
-    {
+    { "a": 0,
      "q": "After escaping, the sea became Edmond's ...",
      "o": [
       "road",
@@ -75,7 +75,7 @@ registerLesson({
      ],
      "e": "طريقه."
     },
-    {
+    { "a": 0,
      "q": "Edmond had left behind the walls of ...",
      "o": [
       "Château d'If",
@@ -85,7 +85,7 @@ registerLesson({
      ],
      "e": "القلعة."
     },
-    {
+    { "a": 0,
      "q": "After escaping, Edmond worked on ships ...",
      "o": [
       "under false names",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "بأسماء مستعارة."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond stay quiet about his past?",
      "o": [
       "his enemies might hear he was alive",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "خوفًا من أعدائه."
     },
-    {
+    { "a": 0,
      "q": "Who were the three enemies Edmond feared?",
      "o": [
       "Villefort, Danglars and Fernand",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "الأعداء الثلاثة."
     },
-    {
+    { "a": 0,
      "q": "Edmond joined a group of ... sailing between Italy and Corsica.",
      "o": [
       "smugglers",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "مهربين."
     },
-    {
+    { "a": 0,
      "q": "The smugglers carried ...",
      "o": [
       "secret goods sold without paying taxes",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "بضائع سرية."
     },
-    {
+    { "a": 0,
      "q": "Edmond returned to the island of Monte Cristo with ...",
      "o": [
       "the smugglers",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "المهربين."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond find on the island?",
      "o": [
       "the treasure of the Spada family",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "الكنز."
     },
-    {
+    { "a": 0,
      "q": "What name did Edmond choose for his new life?",
      "o": [
       "the Count of Monte Cristo",
@@ -170,7 +170,7 @@ registerLesson({
   {
    "name": "Details and reasons",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why did Edmond work on different ships?",
      "o": [
       "to stay hidden and gain experience",
@@ -180,7 +180,7 @@ registerLesson({
      ],
      "e": "الاختفاء والخبرة."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond collect during his time at sea?",
      "o": [
       "information about ports, routes and politics",
@@ -190,7 +190,7 @@ registerLesson({
      ],
      "e": "معلومات."
     },
-    {
+    { "a": 0,
      "q": "What did the smugglers think the island was?",
      "o": [
       "a hiding place for their cargo",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "مخبأ للحمولة."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond pretend to be interested in on the island?",
      "o": [
       "hunting",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "الصيد."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond remember when he found the treasure?",
      "o": [
       "Abbé Faria's words to use it wisely",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "كلمات فاريا."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond return to Marseille?",
      "o": [
       "to see what had happened during his imprisonment",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "لمعرفة ما حدث."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 3: «Edmond Dantès had left behind the ...... walls of Château d’If and stood reborn as a free man.»",
      "o": [
       "terrible",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "From the book, page 3."
     },
-    {
+    { "a": 0,
      "q": "What happened to Mercédès?",
      "o": [
       "she married Fernand",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "تزوّجت فرناند."
     },
-    {
+    { "a": 0,
      "q": "What happened to Morrel's business?",
      "o": [
       "it was close to being lost in debt",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "قارب الإفلاس."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond help Morrel?",
      "o": [
       "secretly with part of his fortune",
@@ -275,7 +275,7 @@ registerLesson({
   {
    "name": "The treasure transforms him",
    "questions": [
-    {
+    { "a": 0,
      "q": "What did Edmond find inside the chest?",
      "o": [
       "gold and jewels",
@@ -285,7 +285,7 @@ registerLesson({
      ],
      "e": "ذهب وجواهر."
     },
-    {
+    { "a": 0,
      "q": "The treasure was ... his wildest dreams.",
      "o": [
       "greater than",
@@ -295,7 +295,7 @@ registerLesson({
      ],
      "e": "أكبر من."
     },
-    {
+    { "a": 0,
      "q": "With wealth, Edmond could buy ships, houses and even ...",
      "o": [
       "titles",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "ألقاب."
     },
-    {
+    { "a": 0,
      "q": "Whose words did Edmond remember about the treasure?",
      "o": [
       "Abbé Faria's",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "فاريا."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond choose a new name?",
      "o": [
       "Edmond Dantès was the name of a victim",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "اسم ضحية."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond swear that day?",
      "o": [
       "to become someone new",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "شخص جديد."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond whisper to himself?",
      "o": [
       "«I will be the Count of Monte Cristo.»",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "العبارة."
     },
-    {
+    { "a": 0,
      "q": "What does the treasure give Edmond besides money?",
      "o": [
       "power and respect",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "قوة واحترام."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Edmond's transformation?",
      "o": [
       "complete",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "تحوّل كامل."
     },
-    {
+    { "a": 0,
      "q": "Why is the island «the key to his destiny»?",
      "o": [
       "because the treasure there makes his plans possible",
@@ -380,7 +380,7 @@ registerLesson({
   {
    "name": "Return to Marseille",
    "questions": [
-    {
+    { "a": 0,
      "q": "How was Edmond dressed when he returned to Marseille?",
      "o": [
       "as a simple sailor",
@@ -390,7 +390,7 @@ registerLesson({
      ],
      "e": "بحّار بسيط."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond find at his father's house?",
      "o": [
       "it was closed, empty and silent",
@@ -400,7 +400,7 @@ registerLesson({
      ],
      "e": "خالٍ وصامت."
     },
-    {
+    { "a": 0,
      "q": "What did the neighbours tell Edmond about his father?",
      "o": [
       "he had died of hunger and sadness",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "مات جوعًا."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond feel after hearing about his father?",
      "o": [
       "grief and rage",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "حزن وغضب."
     },
-    {
+    { "a": 0,
      "q": "Who had Mercédès married?",
      "o": [
       "Fernand",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "فرناند."
     },
-    {
+    { "a": 0,
      "q": "What had Fernand become?",
      "o": [
       "a respected and rich man",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "رجل محترم غني."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond feel about Fernand's life with Mercédès?",
      "o": [
       "it was more painful than his years in prison",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "أشدّ ألمًا."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond learn about Morrel?",
      "o": [
       "he had fallen into debt",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "غرق في الدين."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond save Morrel's company?",
      "o": [
       "to reward loyalty",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "مكافأة الوفاء."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond see his new role?",
      "o": [
       "as an invisible hand of justice",
@@ -485,7 +485,7 @@ registerLesson({
   {
    "name": "Building the new identity",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which cities did Edmond visit to prepare?",
      "o": [
       "Rome, Paris and Mediterranean cities",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "روما وباريس."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond buy with his treasure?",
      "o": [
       "jewels, fine clothes and a yacht",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "جواهر ويخت."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond learn to move among noblemen?",
      "o": [
       "their manners and languages",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "العادات واللغات."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond use different names in different ports?",
      "o": [
       "to protect his identity and study people",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "حماية الهوية."
     },
-    {
+    { "a": 0,
      "q": "What did each mask teach Edmond?",
      "o": [
       "about people's greed, fears and secrets",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "عن الناس."
     },
-    {
+    { "a": 0,
      "q": "What does «the sharp mind of a leader» suggest about Edmond after his escape?",
      "o": [
       "عقله صار حادًا قادرًا على القيادة",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 255–256."
     },
-    {
+    { "a": 0,
      "q": "Who was Danglars?",
      "o": [
       "the greedy clerk who envied Edmond's success",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "الكاتب الحسود."
     },
-    {
+    { "a": 0,
      "q": "Who was Villefort?",
      "o": [
       "the corrupt prosecutor",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "المدّعي الفاسد."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond wait instead of attacking in anger?",
      "o": [
       "so each enemy would fall by his own weakness",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "الصبر والتدبير."
     },
-    {
+    { "a": 0,
      "q": "What did Faria warn Edmond against?",
      "o": [
       "letting hatred destroy him",
@@ -590,7 +590,7 @@ registerLesson({
   {
    "name": "The mask of the Count",
    "questions": [
-    {
+    { "a": 0,
      "q": "At the end of the chapter, Edmond looks like ...",
      "o": [
       "a nobleman of ancient blood",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "نبيل."
     },
-    {
+    { "a": 0,
      "q": "His manners were ...",
      "o": [
       "refined",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "مهذّبة."
     },
-    {
+    { "a": 0,
      "q": "To the world, he was now ...",
      "o": [
       "a man of great wealth and mystery",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "ثري وغامض."
     },
-    {
+    { "a": 0,
      "q": "Why could Edmond move freely in high society?",
      "o": [
       "his new identity could not be questioned",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "هوية محصّنة."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond wonder about his own motives?",
      "o": [
       "whether he sought justice or revenge",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "عدالة أم انتقام."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Edmond's internal conflict?",
      "o": [
       "He told himself he was the instrument of justice, yet felt revenge growing.",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "صراع داخلي."
     },
-    {
+    { "a": 0,
      "q": "«The hunter was ready, and the prey did not even know danger was near.» This means ...",
      "o": [
       "Edmond was prepared and his enemies were unaware",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "المعنى."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond swear to do with the treasure?",
      "o": [
       "أن يصبح شخصًا جديدًا ويستخدم الثروة بحكمة",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 255–256."
     },
-    {
+    { "a": 0,
      "q": "How many years does the chapter suggest passed before Edmond was ready?",
      "o": [
       "years of preparation",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "سنوات."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of Chapter 7?",
      "o": [
       "Edmond escapes, gains the treasure, learns the truth and builds the Count's identity.",
@@ -695,7 +695,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Reborn» means ...",
      "o": [
       "beginning a new life",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "مبعوث من جديد."
     },
-    {
+    { "a": 0,
      "q": "A «false name» is ...",
      "o": [
       "a name that is not your real one",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "اسم مستعار."
     },
-    {
+    { "a": 0,
      "q": "«Cargo» means ...",
      "o": [
       "goods carried by a ship",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "حمولة."
     },
-    {
+    { "a": 0,
      "q": "A «disguise» is ...",
      "o": [
       "clothes or a look that hides who you are",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "تنكّر."
     },
-    {
+    { "a": 0,
      "q": "«Betrayal» means ...",
      "o": [
       "breaking someone's trust",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "خيانة."
     },
-    {
+    { "a": 0,
      "q": "«Loyalty» means ...",
      "o": [
       "staying faithful to someone",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "ولاء."
     },
-    {
+    { "a": 0,
      "q": "«Grief» means ...",
      "o": [
       "deep sadness",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "حزن شديد."
     },
-    {
+    { "a": 0,
      "q": "«Revenge» means ...",
      "o": [
       "hurting someone who hurt you",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "انتقام."
     },
-    {
+    { "a": 0,
      "q": "«Destiny» means ...",
      "o": [
       "what is meant to happen in the future",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "قدر."
     },
-    {
+    { "a": 0,
      "q": "«Unbroken» in «his spirit was unbroken» means ...",
      "o": [
       "not defeated",
@@ -800,7 +800,7 @@ registerLesson({
   {
    "name": "Grammar in the chapter",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Edmond ... on different ships under false names.»",
      "o": [
       "worked",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«He ... quiet and never spoke of his past.»",
      "o": [
       "stayed",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "«By the time he returned to Marseille, his father ... .»",
      "o": [
       "had died",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "past perfect."
     },
-    {
+    { "a": 0,
      "q": "«If people knew his name, they ... to destroy him.»",
      "o": [
       "would try",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "second conditional."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond gain from life with the smugglers, according to the chapter?",
      "o": [
       "experience, courage and freedom of movement",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 255–256."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a relative clause correctly — in «Escape to Freedom»?",
      "o": [
       "Morrel was the shipowner who had always trusted him.",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "«The treasure was greater than ... .»",
      "o": [
       "his wildest dreams",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "greater than."
     },
-    {
+    { "a": 0,
      "q": "«He could hardly believe his eyes.» This means ...",
      "o": [
       "he was extremely surprised",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "دهشة."
     },
-    {
+    { "a": 0,
      "q": "«He wanted to see with his own eyes what ... during his years in prison.»",
      "o": [
       "had happened",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "past perfect."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is in the passive — in «Escape to Freedom»?",
      "o": [
       "Edmond was reborn as a free man.",
@@ -905,7 +905,7 @@ registerLesson({
   {
    "name": "Theme and character",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which word best describes Edmond in this chapter?",
      "o": [
       "patient",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "صبور."
     },
-    {
+    { "a": 0,
      "q": "Which theme appears when Edmond saves Morrel?",
      "o": [
       "rewarding loyalty",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "مكافأة الوفاء."
     },
-    {
+    { "a": 0,
      "q": "Which theme appears in Edmond's doubts?",
      "o": [
       "justice versus revenge",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "عدالة أم انتقام."
     },
-    {
+    { "a": 0,
      "q": "What does the treasure symbolise for Edmond?",
      "o": [
       "power to act on his plans",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "قوة التنفيذ."
     },
-    {
+    { "a": 0,
      "q": "Why is disguise important for Edmond?",
      "o": [
       "it lets him move freely and observe",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "حرية الحركة."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond's view of justice change?",
      "o": [
       "from personal revenge to a mission of justice",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "من الانتقام إلى العدالة."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter suggest about patience?",
      "o": [
       "it helps a person prepare and win",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "الصبر قوة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best describes Edmond's feelings for Mercédès?",
      "o": [
       "He still loves her, and her marriage hurts him deeply.",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "حب وألم."
     },
-    {
+    { "a": 0,
      "q": "What is Edmond's attitude to his enemies at the end of the chapter?",
      "o": [
       "he is ready to face them without being recognised",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "جاهز."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the chapter's ending?",
      "o": [
       "The hunter was ready, and the prey did not know danger was near.",
@@ -1010,7 +1010,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: from where did Edmond escape?",
      "o": [
       "Château d'If",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "القلعة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who did Edmond sail with to Monte Cristo?",
      "o": [
       "smugglers",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "مهربون."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did he find on the island?",
      "o": [
       "the Spada treasure",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "الكنز."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did his father die?",
      "o": [
       "of hunger and sadness",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "جوعًا وحزنًا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: whom did Mercédès marry?",
      "o": [
       "Fernand",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "فرناند."
     },
-    {
+    { "a": 0,
      "q": "In the revision: whom did Edmond secretly help?",
      "o": [
       "Morrel",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "Morrel."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what new name did Edmond choose?",
      "o": [
       "the Count of Monte Cristo",
@@ -1080,7 +1080,7 @@ registerLesson({
      ],
      "e": "الكونت."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «disguise» mean?",
      "o": [
       "something that hides who you are",
@@ -1090,7 +1090,7 @@ registerLesson({
      ],
      "e": "تنكّر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Faria warn Edmond about?",
      "o": [
       "letting hatred destroy him",
@@ -1100,7 +1100,7 @@ registerLesson({
      ],
      "e": "الكراهية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: Chapter 7 is called ...",
      "o": [
       "Escape to Freedom",

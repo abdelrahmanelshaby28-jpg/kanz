@@ -94,7 +94,7 @@ registerLesson({
   {
    "name": "Reading: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which languages does the abbé teach Edmond in this chapter?",
      "o": [
       "Italian, English and Spanish, plus Latin",
@@ -104,7 +104,7 @@ registerLesson({
      ],
      "e": "إيطالية وإنجليزية وإسبانية ولاتينية."
     },
-    {
+    { "a": 0,
      "q": "How does Faria teach geography?",
      "o": [
       "he traces maps of Europe on the dusty floor",
@@ -114,7 +114,7 @@ registerLesson({
      ],
      "e": "يرسم الخرائط على الأرض."
     },
-    {
+    { "a": 0,
      "q": "What does the abbé say knowledge is?",
      "o": [
       "power",
@@ -124,7 +124,7 @@ registerLesson({
      ],
      "e": "قوة."
     },
-    {
+    { "a": 0,
      "q": "What does the abbé offer to become for Edmond?",
      "o": [
       "a father",
@@ -134,7 +134,7 @@ registerLesson({
      ],
      "e": "أبًا."
     },
-    {
+    { "a": 0,
      "q": "Who does Faria say plotted against Edmond?",
      "o": [
       "Danglars, Fernand and Villefort",
@@ -144,7 +144,7 @@ registerLesson({
      ],
      "e": "Danglars وFernand وVillefort."
     },
-    {
+    { "a": 0,
      "q": "Why did Villefort silence Edmond?",
      "o": [
       "he feared the letter would expose his father's politics",
@@ -154,7 +154,7 @@ registerLesson({
      ],
      "e": "خوفًا من كشف سياسة أبيه."
     },
-    {
+    { "a": 0,
      "q": "What does Faria advise instead of rage?",
      "o": [
       "knowledge and patience",
@@ -164,7 +164,7 @@ registerLesson({
      ],
      "e": "المعرفة والصبر."
     },
-    {
+    { "a": 0,
      "q": "What does Faria give Edmond before he dies?",
      "o": [
       "a piece of parchment with the map of Monte Cristo",
@@ -174,7 +174,7 @@ registerLesson({
      ],
      "e": "خريطة الكنز على رقّ."
     },
-    {
+    { "a": 0,
      "q": "What does Faria ask Edmond to use the treasure for?",
      "o": [
       "justice, not vengeance alone",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "العدالة لا الانتقام وحده."
     },
-    {
+    { "a": 0,
      "q": "How does Faria die?",
      "o": [
       "peacefully, his hand in Edmond's",
@@ -199,7 +199,7 @@ registerLesson({
   {
    "name": "Faria as teacher and father",
    "questions": [
-    {
+    { "a": 0,
      "q": "How do the lessons change Edmond's mind?",
      "o": [
       "his imagination soars though his body is trapped",
@@ -209,7 +209,7 @@ registerLesson({
      ],
      "e": "خياله يحلّق رغم سجنه."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond say about his own father?",
      "o": [
       "he died alone while Edmond was imprisoned",
@@ -219,7 +219,7 @@ registerLesson({
      ],
      "e": "مات وحده."
     },
-    {
+    { "a": 0,
      "q": "How does Faria respond to Edmond's sorrow?",
      "o": [
       "he offers to be his father",
@@ -229,7 +229,7 @@ registerLesson({
      ],
      "e": "يعرض أن يكون أباه."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond find in the abbé besides knowledge?",
      "o": [
       "love, patience and guidance",
@@ -239,7 +239,7 @@ registerLesson({
      ],
      "e": "حبّ وصبر وإرشاد."
     },
-    {
+    { "a": 0,
      "q": "What does «God has sent us to each other» suggest?",
      "o": [
       "their meeting gave both a purpose",
@@ -249,7 +249,7 @@ registerLesson({
      ],
      "e": "لقاؤهما منحهما هدفًا."
     },
-    {
+    { "a": 0,
      "q": "Why does Faria say Edmond has a good heart?",
      "o": [
       "he was betrayed yet remained noble",
@@ -259,7 +259,7 @@ registerLesson({
      ],
      "e": "خُدع وبقي نبيلًا."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond care for Faria during his illness?",
      "o": [
       "he promises to look after him",
@@ -269,7 +269,7 @@ registerLesson({
      ],
      "e": "يعد بالعناية به."
     },
-    {
+    { "a": 0,
      "q": "What does Faria mean by «your life is just beginning»?",
      "o": [
       "Edmond's real future lies ahead after prison",
@@ -279,7 +279,7 @@ registerLesson({
      ],
      "e": "مستقبله أمامه."
     },
-    {
+    { "a": 0,
      "q": "Which quality of Faria impresses Edmond most?",
      "o": [
       "his wisdom and calm",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "حكمته وهدوئه."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter show about friendship?",
      "o": [
       "it can be born in the worst circumstances",
@@ -304,7 +304,7 @@ registerLesson({
   {
    "name": "The mystery of the betrayal",
    "questions": [
-    {
+    { "a": 0,
      "q": "What did Edmond think his imprisonment was before Faria's explanation?",
      "o": [
       "a mistake",
@@ -314,7 +314,7 @@ registerLesson({
      ],
      "e": "خطأً."
     },
-    {
+    { "a": 0,
      "q": "What did Faria connect to solve the mystery?",
      "o": [
       "the arrest, the interrogation and the mysterious letter",
@@ -324,7 +324,7 @@ registerLesson({
      ],
      "e": "الاعتقال والتحقيق والرسالة."
     },
-    {
+    { "a": 0,
      "q": "What did Danglars envy?",
      "o": [
       "Edmond's promotion to captain",
@@ -334,7 +334,7 @@ registerLesson({
      ],
      "e": "ترقيته إلى القبطانة."
     },
-    {
+    { "a": 0,
      "q": "What did Fernand desire?",
      "o": [
       "Mercédès",
@@ -344,7 +344,7 @@ registerLesson({
      ],
      "e": "Mercédès."
     },
-    {
+    { "a": 0,
      "q": "What did Villefort fear?",
      "o": [
       "the letter would expose his father's politics",
@@ -354,7 +354,7 @@ registerLesson({
      ],
      "e": "كشف سياسة أبيه."
     },
-    {
+    { "a": 0,
      "q": "What does Faria say each man had?",
      "o": [
       "something to gain from Edmond's ruin",
@@ -364,7 +364,7 @@ registerLesson({
      ],
      "e": "مصلحة في خرابه."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond react to the truth?",
      "o": [
       "his heart burns with anger",
@@ -374,7 +374,7 @@ registerLesson({
      ],
      "e": "غضب شديد."
     },
-    {
+    { "a": 0,
      "q": "What does Faria warn about hatred?",
      "o": [
       "it can consume you",
@@ -384,7 +384,7 @@ registerLesson({
      ],
      "e": "قد يستهلكك."
     },
-    {
+    { "a": 0,
      "q": "What does «justice must be guided by wisdom» mean?",
      "o": [
       "revenge must be thoughtful, not blind",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "عدالة موجّهة بالحكمة."
     },
-    {
+    { "a": 0,
      "q": "Why is this revelation a turning point?",
      "o": [
       "Edmond stops seeing himself as unlucky and sees enemies",
@@ -409,7 +409,7 @@ registerLesson({
   {
    "name": "Vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «fluency» mean?",
      "o": [
       "the ability to speak a language easily",
@@ -419,7 +419,7 @@ registerLesson({
      ],
      "e": "الطلاقة."
     },
-    {
+    { "a": 0,
      "q": "What does «geometry» study?",
      "o": [
       "shapes, lines and space",
@@ -429,7 +429,7 @@ registerLesson({
      ],
      "e": "الهندسة."
     },
-    {
+    { "a": 0,
      "q": "What does «astronomy» study?",
      "o": [
       "stars and planets",
@@ -439,7 +439,7 @@ registerLesson({
      ],
      "e": "علم الفلك."
     },
-    {
+    { "a": 0,
      "q": "What does «bond» mean in «their bond deepened»?",
      "o": [
       "a strong relationship",
@@ -449,7 +449,7 @@ registerLesson({
      ],
      "e": "رابطة قوية."
     },
-    {
+    { "a": 0,
      "q": "What does «betrayed» mean?",
      "o": [
       "treated disloyally by someone you trusted",
@@ -459,7 +459,7 @@ registerLesson({
      ],
      "e": "خانوه."
     },
-    {
+    { "a": 0,
      "q": "What does «consume» mean in «do not let hatred consume you»?",
      "o": [
       "destroy you from inside",
@@ -469,7 +469,7 @@ registerLesson({
      ],
      "e": "يستهلكك/يدمّرك."
     },
-    {
+    { "a": 0,
      "q": "What does «rage» mean?",
      "o": [
       "very strong anger",
@@ -479,7 +479,7 @@ registerLesson({
      ],
      "e": "غضب شديد."
     },
-    {
+    { "a": 0,
      "q": "What is «parchment»?",
      "o": [
       "a material used for writing long ago",
@@ -489,7 +489,7 @@ registerLesson({
      ],
      "e": "رَقّ."
     },
-    {
+    { "a": 0,
      "q": "What does «vengeance» mean?",
      "o": [
       "punishment given in return for a wrong",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "انتقام."
     },
-    {
+    { "a": 0,
      "q": "What does «wisdom» mean?",
      "o": [
       "good judgement based on knowledge and experience",
@@ -514,7 +514,7 @@ registerLesson({
   {
    "name": "Idioms and expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «knowledge is power» mean?",
      "o": [
       "learning gives you the ability to act",
@@ -524,7 +524,7 @@ registerLesson({
      ],
      "e": "المعرفة قوة."
     },
-    {
+    { "a": 0,
      "q": "What does «his mind traveled across continents and centuries» mean?",
      "o": [
       "خياله عبر القارات والقرون رغم حبس جسده",
@@ -534,7 +534,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 138–141."
     },
-    {
+    { "a": 0,
      "q": "What does «armed with wisdom» mean?",
      "o": [
       "prepared and strengthened by knowledge",
@@ -544,7 +544,7 @@ registerLesson({
      ],
      "e": "مسلّح بالحكمة."
     },
-    {
+    { "a": 0,
      "q": "What does «let me be your father now» express?",
      "o": [
       "an offer of love and care",
@@ -554,7 +554,7 @@ registerLesson({
      ],
      "e": "عرض حبّ ورعاية."
     },
-    {
+    { "a": 0,
      "q": "What does «each man had something to gain from your ruin» mean?",
      "o": [
       "each one benefited from destroying you",
@@ -564,7 +564,7 @@ registerLesson({
      ],
      "e": "كلٌّ استفاد من تدميره."
     },
-    {
+    { "a": 0,
      "q": "What does «do not let hatred consume you» advise?",
      "o": [
       "control your anger",
@@ -574,7 +574,7 @@ registerLesson({
      ],
      "e": "اضبط غضبك."
     },
-    {
+    { "a": 0,
      "q": "What does «my time will soon end» mean?",
      "o": [
       "I will die soon",
@@ -584,7 +584,7 @@ registerLesson({
      ],
      "e": "أجلي يقترب."
     },
-    {
+    { "a": 0,
      "q": "What does «he pressed it to his heart» show?",
      "o": [
       "he valued the gift deeply",
@@ -594,7 +594,7 @@ registerLesson({
      ],
      "e": "قدّر الهدية."
     },
-    {
+    { "a": 0,
      "q": "What does «memorizing each word as if it were sacred scripture» mean?",
      "o": [
       "he treated the advice with great respect",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "احترام شديد للنصيحة."
     },
-    {
+    { "a": 0,
      "q": "What does «be among the builders» mean?",
      "o": [
       "help create and improve, not destroy",
@@ -619,7 +619,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«He had been betrayed.» This is ...",
      "o": [
       "past perfect passive",
@@ -629,7 +629,7 @@ registerLesson({
      ],
      "e": "ماضٍ تام مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«Edmond repeated words until he could speak with fluency.» «until» introduces ...",
      "o": [
       "a point in time reached",
@@ -639,7 +639,7 @@ registerLesson({
      ],
      "e": "حتى."
     },
-    {
+    { "a": 0,
      "q": "«If you escape this place, you will not be only a free man.» This is ...",
      "o": [
       "a first conditional",
@@ -649,7 +649,7 @@ registerLesson({
      ],
      "e": "شرط واقعي (type 1)."
     },
-    {
+    { "a": 0,
      "q": "«He promised that he would not give in to despair.» The reported speech uses ...",
      "o": [
       "would + infinitive",
@@ -659,7 +659,7 @@ registerLesson({
      ],
      "e": "would + مصدر."
     },
-    {
+    { "a": 0,
      "q": "«Edmond began to examine the events.» After «begin» we can use ...",
      "o": [
       "to + infinitive",
@@ -669,7 +669,7 @@ registerLesson({
      ],
      "e": "begin to do."
     },
-    {
+    { "a": 0,
      "q": "«Do not let hatred consume you.» This sentence is ...",
      "o": [
       "an imperative with «let»",
@@ -679,7 +679,7 @@ registerLesson({
      ],
      "e": "أمر بـ let."
     },
-    {
+    { "a": 0,
      "q": "«Though he smiled bravely, Edmond saw fear in his eyes.» «Though» introduces ...",
      "o": [
       "a contrast",
@@ -689,7 +689,7 @@ registerLesson({
      ],
      "e": "تضاد."
     },
-    {
+    { "a": 0,
      "q": "«His lessons had transformed Edmond.» The past perfect shows ...",
      "o": [
       "a change completed before the moment described",
@@ -699,7 +699,7 @@ registerLesson({
      ],
      "e": "تغيّر مكتمل."
     },
-    {
+    { "a": 0,
      "q": "«He swore the promise.» Which verb pattern fits «swear»?",
      "o": [
       "swear to do something",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "swear to do."
     },
-    {
+    { "a": 0,
      "q": "«The world is full of men who destroy.» The clause «who destroy» is ...",
      "o": [
       "a relative clause",
@@ -779,7 +779,7 @@ registerLesson({
   {
    "name": "Themes and quotes",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence shows Faria's teaching philosophy?",
      "o": [
       "«knowledge is power»",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "المعرفة قوة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Faria's moral advice?",
      "o": [
       "«Forgive when you can, but punish when you must.»",
@@ -799,7 +799,7 @@ registerLesson({
      ],
      "e": "نصيحة أخلاقية."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter say true greatness lies in?",
      "o": [
       "how wealth is used, not wealth itself",
@@ -809,7 +809,7 @@ registerLesson({
      ],
      "e": "كيفية استخدام الثروة."
     },
-    {
+    { "a": 0,
      "q": "What is the chapter's title «A Ray of Hope» about?",
      "o": [
       "learning, friendship and the promise of freedom",
@@ -819,7 +819,7 @@ registerLesson({
      ],
      "e": "العلم والصداقة والأمل."
     },
-    {
+    { "a": 0,
      "q": "What does Faria's death add to the story?",
      "o": [
       "purpose and a mission for Edmond",
@@ -829,7 +829,7 @@ registerLesson({
      ],
      "e": "هدف ورسالة."
     },
-    {
+    { "a": 0,
      "q": "Which contrast does the chapter build?",
      "o": [
       "hatred against wisdom",
@@ -839,7 +839,7 @@ registerLesson({
      ],
      "e": "الكراهية مقابل الحكمة."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's promise to Faria show?",
      "o": [
       "his loyalty and self-control",
@@ -849,7 +849,7 @@ registerLesson({
      ],
      "e": "وفاء وضبط نفس."
     },
-    {
+    { "a": 0,
      "q": "What does the map represent?",
      "o": [
       "a future chance to act justly",
@@ -859,7 +859,7 @@ registerLesson({
      ],
      "e": "فرصة مستقبلية للعدالة."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Faria's final days?",
      "o": [
       "wise and peaceful",
@@ -869,7 +869,7 @@ registerLesson({
      ],
      "e": "حكيمة وهادئة."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond become by the end of the chapter?",
      "o": [
       "a man of learning, purpose and destiny",
@@ -884,7 +884,7 @@ registerLesson({
   {
    "name": "Edmond's transformation",
    "questions": [
-    {
+    { "a": 0,
      "q": "How does Edmond describe himself before the lessons?",
      "o": [
       "a simple, youthful sailor",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "بحّار بسيط شاب."
     },
-    {
+    { "a": 0,
      "q": "What changes in Edmond's mind during the lessons?",
      "o": [
       "it grows sharp and disciplined",
@@ -904,7 +904,7 @@ registerLesson({
      ],
      "e": "يصبح حادًّا ومنظّمًا."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond gain from geography and history?",
      "o": [
       "a wider view of the world and how nations rise and fall",
@@ -914,7 +914,7 @@ registerLesson({
      ],
      "e": "نظرة أوسع للعالم."
     },
-    {
+    { "a": 0,
      "q": "What does mathematics teach Edmond?",
      "o": [
       "logic and reasoning",
@@ -924,7 +924,7 @@ registerLesson({
      ],
      "e": "المنطق والاستدلال."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond's attitude to his enemies change?",
      "o": [
       "he understands the plot but controls his anger",
@@ -934,7 +934,7 @@ registerLesson({
      ],
      "e": "يفهم المؤامرة ويضبط غضبه."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond promise Faria about the treasure?",
      "o": [
       "to use it for justice",
@@ -944,7 +944,7 @@ registerLesson({
      ],
      "e": "لاستخدامه في العدالة."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond address Faria after his death in the chapter?",
      "o": [
       "Father, teacher, friend",
@@ -954,7 +954,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 138–141."
     },
-    {
+    { "a": 0,
      "q": "Which action in the chapter shows Edmond's love for Faria?",
      "o": [
       "He wept, but swore the promise",
@@ -964,7 +964,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 138–141."
     },
-    {
+    { "a": 0,
      "q": "What will Edmond carry with him after Faria's death?",
      "o": [
       "his lessons, his love and his secret",
@@ -974,7 +974,7 @@ registerLesson({
      ],
      "e": "دروسه وحبّه وسرّه."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the Edmond of the chapter's end?",
      "o": [
       "determined",
@@ -989,7 +989,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: how many languages does Faria add here?",
      "o": [
       "Italian, English, Spanish and Latin",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "أربع لغات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which subject deals with the stars?",
      "o": [
       "astronomy",
@@ -1009,7 +1009,7 @@ registerLesson({
      ],
      "e": "الفلك."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who envied Edmond's promotion?",
      "o": [
       "Danglars",
@@ -1019,7 +1019,7 @@ registerLesson({
      ],
      "e": "Danglars."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who wanted Mercédès?",
      "o": [
       "Fernand",
@@ -1029,7 +1029,7 @@ registerLesson({
      ],
      "e": "Fernand."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does the abbé call Edmond?",
      "o": [
       "«my son»",
@@ -1039,7 +1039,7 @@ registerLesson({
      ],
      "e": "«يا ابني»."
     },
-    {
+    { "a": 0,
      "q": "What does «rage» mean in the chapter?",
      "o": [
       "very strong anger",
@@ -1049,7 +1049,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 138–141."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Faria give Edmond in the lining of his clothes?",
      "o": [
       "a piece of parchment",
@@ -1059,7 +1059,7 @@ registerLesson({
      ],
      "e": "قطعة رقّ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which advice does Faria repeat about revenge?",
      "o": [
       "use the treasure for justice, not vengeance alone",
@@ -1069,7 +1069,7 @@ registerLesson({
      ],
      "e": "العدالة لا الانتقام."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Edmond promise as Faria dies?",
      "o": [
       "not to give in to despair",
@@ -1079,7 +1079,7 @@ registerLesson({
      ],
      "e": "ألّا يستسلم لليأس."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «A Ray of Hope»: Chapter 5 is titled ...",
      "o": [
       "A Ray of Hope",

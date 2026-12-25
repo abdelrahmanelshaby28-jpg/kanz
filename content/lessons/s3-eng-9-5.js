@@ -69,7 +69,7 @@ registerLesson({
   {
    "name": "What a mystery story is",
    "questions": [
-    {
+    { "a": 0,
      "q": "A mystery story is a short tale about ...",
      "o": [
       "a puzzle or crime that needs to be solved",
@@ -79,7 +79,7 @@ registerLesson({
      ],
      "e": "لغز يحتاج حلًّا."
     },
-    {
+    { "a": 0,
      "q": "Who follows the clues in a mystery story?",
      "o": [
       "the detective",
@@ -89,7 +89,7 @@ registerLesson({
      ],
      "e": "المحقّق."
     },
-    {
+    { "a": 0,
      "q": "Which of these could start a mystery story?",
      "o": [
       "Who took the cookies?",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "سؤال لغز."
     },
-    {
+    { "a": 0,
      "q": "The main character of a mystery is usually the ...",
      "o": [
       "detective",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "المحقّق."
     },
-    {
+    { "a": 0,
      "q": "A mystery can be about ...",
      "o": [
       "a missing object, a secret message or a strange event",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "أنواع اللغز."
     },
-    {
+    { "a": 0,
      "q": "What should the answer of a mystery do?",
      "o": [
       "make sense and fit the clues",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "تناسب القرائن."
     },
-    {
+    { "a": 0,
      "q": "The tip in the book says: keep the mystery ...",
      "o": [
       "simple and fun",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "بسيطًا وممتعًا."
     },
-    {
+    { "a": 0,
      "q": "A mystery story usually ends when the detective ...",
      "o": [
       "reveals the truth",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "يكشف الحقيقة."
     },
-    {
+    { "a": 0,
      "q": "Which is NOT a typical mystery topic?",
      "o": [
       "a recipe for bread",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "وصفة خبز."
     },
-    {
+    { "a": 0,
      "q": "Mystery stories are built around a ...",
      "o": [
       "question that needs an answer",
@@ -174,7 +174,7 @@ registerLesson({
   {
    "name": "Step 1: think of a mystery",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the first step in writing a mystery?",
      "o": [
       "thinking of a mystery question",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "الخطوة ١."
     },
-    {
+    { "a": 0,
      "q": "Which question could begin a mystery?",
      "o": [
       "Why did the lights go out?",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "سؤال لغز."
     },
-    {
+    { "a": 0,
      "q": "Which question would make a good mystery opening?",
      "o": [
       "Where did the secret map come from?",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "سؤال لغز."
     },
-    {
+    { "a": 0,
      "q": "A mystery should begin with a ...",
      "o": [
       "problem or puzzle",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "مشكلة."
     },
-    {
+    { "a": 0,
      "q": "«Keep it simple and fun» is advice about ...",
      "o": [
       "the mystery idea",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "فكرة اللغز."
     },
-    {
+    { "a": 0,
      "q": "A good mystery idea is one that ...",
      "o": [
       "readers want to see solved",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "يشتاق القارئ لحلّه."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a strange event that could start a mystery?",
      "o": [
       "The school clock stopped at exactly 3:00.",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "حدث غريب."
     },
-    {
+    { "a": 0,
      "q": "A missing object is a common ... in mystery stories.",
      "o": [
       "starting point",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "بداية."
     },
-    {
+    { "a": 0,
      "q": "Why is a simple mystery better for a short story?",
      "o": [
       "because it can be solved clearly in a few pages",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "يمكن حلّه."
     },
-    {
+    { "a": 0,
      "q": "Before writing, the writer should decide ...",
      "o": [
       "what the mystery is",
@@ -279,7 +279,7 @@ registerLesson({
   {
    "name": "Step 2: create a detective",
    "questions": [
-    {
+    { "a": 0,
      "q": "The detective in a mystery story is the person who ...",
      "o": [
       "solves the mystery",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "يحلّ اللغز."
     },
-    {
+    { "a": 0,
      "q": "According to the book, a detective could be ...",
      "o": [
       "a student, a pet, a robot or a talking cat",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "أي شخصية."
     },
-    {
+    { "a": 0,
      "q": "A detective should have a name and a ...",
      "o": [
       "special skill",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "مهارة خاصة."
     },
-    {
+    { "a": 0,
      "q": "Which is a special skill a detective might have?",
      "o": [
       "noticing small details",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "ملاحظة التفاصيل."
     },
-    {
+    { "a": 0,
      "q": "Which question does Activity 2 ask about the detective?",
      "o": [
       "Are they brave, smart or funny?",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "الشخصية."
     },
-    {
+    { "a": 0,
      "q": "Which question does Activity 2 ask?",
      "o": [
       "What tool do they use?",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "الأداة."
     },
-    {
+    { "a": 0,
      "q": "A detective who is «funny» makes the story ...",
      "o": [
       "more enjoyable to read",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "أمتع."
     },
-    {
+    { "a": 0,
      "q": "Why give the detective a special tool?",
      "o": [
       "to help them find and understand clues",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "لمساعدته."
     },
-    {
+    { "a": 0,
      "q": "In the paintbrush story, who are the possible suspects?",
      "o": [
       "Mai, Maha and Manar",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "الثلاثة."
     },
-    {
+    { "a": 0,
      "q": "A good detective character should be ...",
      "o": [
       "believable and clear",
@@ -384,7 +384,7 @@ registerLesson({
   {
    "name": "Step 3: clues and red herrings",
    "questions": [
-    {
+    { "a": 0,
      "q": "Clues are details that ...",
      "o": [
       "help solve the mystery",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "تساعد على الحل."
     },
-    {
+    { "a": 0,
      "q": "A red herring is ...",
      "o": [
       "a fake clue that confuses the detective",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "قرينة مضلّلة."
     },
-    {
+    { "a": 0,
      "q": "How many real clues does the book suggest?",
      "o": [
       "2–3",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "٢–٣."
     },
-    {
+    { "a": 0,
      "q": "How many red herrings does the book suggest?",
      "o": [
       "1",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "واحدة."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a real clue?",
      "o": [
       "a muddy footprint",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "أثر قدم."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a red herring?",
      "o": [
       "a suspect who looks guilty but didn't do it",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "مشتبه بريء."
     },
-    {
+    { "a": 0,
      "q": "In the school clock example, the misleading clue is that the clock stopped at 3:00, ...",
      "o": [
       "the same time as lunch",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "وقت الغداء."
     },
-    {
+    { "a": 0,
      "q": "Clues should be ...",
      "o": [
       "fair: the reader can see them too",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "عادلة للقارئ."
     },
-    {
+    { "a": 0,
      "q": "Why does a red herring make a mystery better?",
      "o": [
       "it keeps the reader guessing",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "يُبقي التشويق."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a clue?",
      "o": [
       "There was oil on the floor near the door.",
@@ -489,7 +489,7 @@ registerLesson({
   {
    "name": "The mystery box (Activity 1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the mystery box, you write the mystery first, then ...",
      "o": [
       "3 clues and 1 misleading clue",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "القرائن."
     },
-    {
+    { "a": 0,
      "q": "Which mystery is given as an example in the book?",
      "o": [
       "The school clock stopped.",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "توقّف الساعة."
     },
-    {
+    { "a": 0,
      "q": "Which is an example clue from the clock mystery?",
      "o": [
       "oil on the floor",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "زيت على الأرض."
     },
-    {
+    { "a": 0,
      "q": "The book suggests a tool nearby as ...",
      "o": [
       "a clue",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "قرينة."
     },
-    {
+    { "a": 0,
      "q": "Which detail is the misleading clue in the clock example?",
      "o": [
       "The clock stopped at the same time as lunch.",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "الوقت ٣:٠٠."
     },
-    {
+    { "a": 0,
      "q": "Why draw a box before writing?",
      "o": [
       "to plan the mystery and its clues",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "للتخطيط."
     },
-    {
+    { "a": 0,
      "q": "In the lunchbox mystery, the puzzle is ...",
      "o": [
       "who stole the lunchbox",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "من سرقها."
     },
-    {
+    { "a": 0,
      "q": "A «mystery box» in this lesson means ...",
      "o": [
       "a planning chart for the story",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "مخطّط تخطيطي."
     },
-    {
+    { "a": 0,
      "q": "The plan should name ...",
      "o": [
       "the mystery, the clues and one red herring",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "الخطة الكاملة."
     },
-    {
+    { "a": 0,
      "q": "A student seen near the clock is ...",
      "o": [
       "a possible clue about the thief",
@@ -594,7 +594,7 @@ registerLesson({
   {
    "name": "Step 4: solve the mystery",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the last step, the detective ...",
      "o": [
       "puts the clues together and reveals the truth",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "يجمع القرائن."
     },
-    {
+    { "a": 0,
      "q": "The solution must ...",
      "o": [
       "make sense and fit the clues",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "منطقي."
     },
-    {
+    { "a": 0,
      "q": "Which ending is the strongest for a mystery?",
      "o": [
       "The detective explains each clue and names the thief.",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "تفسير القرائن."
     },
-    {
+    { "a": 0,
      "q": "A weak ending is one that ...",
      "o": [
       "ignores the clues already given",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "يتجاهل القرائن."
     },
-    {
+    { "a": 0,
      "q": "In the paintbrush story, the brush was found ...",
      "o": [
       "under a chair, still wet with blue paint",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "تحت كرسي."
     },
-    {
+    { "a": 0,
      "q": "The strange detail in the paintbrush story is that ...",
      "o": [
       "no one was using blue paint",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "لا أحد يستخدم الأزرق."
     },
-    {
+    { "a": 0,
      "q": "Which students stayed late?",
      "o": [
       "Mai, Maha and Manar",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "ثلاث طالبات."
     },
-    {
+    { "a": 0,
      "q": "When does the detective reveal the answer?",
      "o": [
       "at the end",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "في النهاية."
     },
-    {
+    { "a": 0,
      "q": "A good solution usually explains ...",
      "o": [
       "why each clue was there",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "سبب كل قرينة."
     },
-    {
+    { "a": 0,
      "q": "The final line of a mystery often ...",
      "o": [
       "closes the puzzle for the reader",
@@ -699,7 +699,7 @@ registerLesson({
   {
    "name": "Finish the story: the paintbrush case",
    "questions": [
-    {
+    { "a": 0,
      "q": "The teacher's missing object was a ...",
      "o": [
       "favourite paintbrush",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "فرشاة رسم."
     },
-    {
+    { "a": 0,
      "q": "The object went missing during ...",
      "o": [
       "art class",
@@ -719,7 +719,7 @@ registerLesson({
      ],
      "e": "حصة الرسم."
     },
-    {
+    { "a": 0,
      "q": "The brush was still wet with ... paint.",
      "o": [
       "blue",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "أزرق."
     },
-    {
+    { "a": 0,
      "q": "Who is NOT one of the three students?",
      "o": [
       "Mona",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "Mona ليست منهم."
     },
-    {
+    { "a": 0,
      "q": "A believable solution might be that a student ...",
      "o": [
       "used the brush to mix a new colour and forgot to return it",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "حلّ معقول."
     },
-    {
+    { "a": 0,
      "q": "Why does the lesson suggest starting with a question like «Why did the lights go out?»",
      "o": [
       "لأنها تبدأ اللغز بسؤال واضح",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "From the book, page 47."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a good opening for the ending?",
      "o": [
       "Mai looked again at the wet blue brush and smiled.",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "بداية نهاية جيدة."
     },
-    {
+    { "a": 0,
      "q": "A mystery ending should answer the question ...",
      "o": [
       "«Who took it?»",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "من أخذها."
     },
-    {
+    { "a": 0,
      "q": "Which detail could be a red herring in this story?",
      "o": [
       "Maha was seen near the teacher's desk earlier",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "قرينة مضلّلة."
     },
-    {
+    { "a": 0,
      "q": "The best ending keeps the solution ...",
      "o": [
       "connected to the clues given in the opening",
@@ -804,7 +804,7 @@ registerLesson({
   {
    "name": "Language for mystery writing",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which word means «a person who may have committed the crime»?",
      "o": [
       "suspect",
@@ -814,7 +814,7 @@ registerLesson({
      ],
      "e": "suspect."
     },
-    {
+    { "a": 0,
      "q": "Which word from the lesson means «the person who solves the mystery»?",
      "o": [
       "the detective",
@@ -824,7 +824,7 @@ registerLesson({
      ],
      "e": "From the book, page 47."
     },
-    {
+    { "a": 0,
      "q": "What does the lesson call «fake clues that confuse the detective»?",
      "o": [
       "red herrings",
@@ -834,7 +834,7 @@ registerLesson({
      ],
      "e": "From the book, page 47."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces a surprising discovery?",
      "o": [
       "To his surprise, ...",
@@ -844,7 +844,7 @@ registerLesson({
      ],
      "e": "تعبير مفاجأة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past continuous correctly for a mystery?",
      "o": [
       "At three o'clock, someone was standing near the clock.",
@@ -854,7 +854,7 @@ registerLesson({
      ],
      "e": "was standing."
     },
-    {
+    { "a": 0,
      "q": "Which word means «to find the answer to a puzzle»?",
      "o": [
       "solve",
@@ -864,7 +864,7 @@ registerLesson({
      ],
      "e": "solve."
     },
-    {
+    { "a": 0,
      "q": "Which sentence reports a suspicion politely?",
      "o": [
       "It seems that Maha took the brush.",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "أسلوب مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows a result in a mystery?",
      "o": [
       "so",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "so."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows contrast — in «A Mystery Story»?",
      "o": [
       "however",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "however."
     },
-    {
+    { "a": 0,
      "q": "In «A Mystery Story»: which sentence is correct?",
      "o": [
       "The brush had disappeared before the class ended.",
@@ -909,7 +909,7 @@ registerLesson({
   {
    "name": "Mystery vocabulary in sentences",
    "questions": [
-    {
+    { "a": 0,
      "q": "The police found a ... at the window: a shoe mark in the mud.",
      "o": [
       "footprint",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "أثر قدم."
     },
-    {
+    { "a": 0,
      "q": "Nobody could ... the puzzle until the last page.",
      "o": [
       "solve",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "solve."
     },
-    {
+    { "a": 0,
      "q": "The detective asked the ... what she had seen.",
      "o": [
       "witness",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "witness."
     },
-    {
+    { "a": 0,
      "q": "His ... proved he was at home when the theft happened.",
      "o": [
       "alibi",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "alibi."
     },
-    {
+    { "a": 0,
      "q": "The ... denied taking the money.",
      "o": [
       "suspect",
@@ -959,7 +959,7 @@ registerLesson({
      ],
      "e": "suspect."
     },
-    {
+    { "a": 0,
      "q": "At the end, the detective ... the truth to the class.",
      "o": [
       "revealed",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "revealed."
     },
-    {
+    { "a": 0,
      "q": "A ... is a small detail that helps you find the answer.",
      "o": [
       "clue",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "clue."
     },
-    {
+    { "a": 0,
      "q": "The story begins with a strange ... in the science lab.",
      "o": [
       "event",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "event."
     },
-    {
+    { "a": 0,
      "q": "How many real clues and red herrings does the lesson suggest using?",
      "o": [
       "2–3 real clues and 1 red herring",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "From the book, page 47."
     },
-    {
+    { "a": 0,
      "q": "What should the detective do at the end of a mystery story, according to the lesson?",
      "o": [
       "يجمع القرائن ويكشف الحقيقة",
@@ -1014,7 +1014,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is a mystery story about?",
      "o": [
       "a puzzle that needs solving",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "لغز."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who solves the mystery?",
      "o": [
       "the detective",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "المحقّق."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how many real clues are suggested?",
      "o": [
       "2–3",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "٢–٣."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is a red herring?",
      "o": [
       "a fake clue that confuses",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "قرينة مضلّلة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the solution must ...",
      "o": [
       "fit the clues",
@@ -1064,7 +1064,7 @@ registerLesson({
      ],
      "e": "تناسب القرائن."
     },
-    {
+    { "a": 0,
      "q": "In the revision: a detective needs a name and a ...",
      "o": [
       "special skill",
@@ -1074,7 +1074,7 @@ registerLesson({
      ],
      "e": "مهارة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: in the paintbrush story, what colour was on the brush?",
      "o": [
       "blue",
@@ -1084,7 +1084,7 @@ registerLesson({
      ],
      "e": "أزرق."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where was the brush found?",
      "o": [
       "under a chair",
@@ -1094,7 +1094,7 @@ registerLesson({
      ],
      "e": "تحت كرسي."
     },
-    {
+    { "a": 0,
      "q": "Which example does the lesson give for a clue?",
      "o": [
       "a muddy footprint",
@@ -1104,7 +1104,7 @@ registerLesson({
      ],
      "e": "From the book, page 47."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «A Mystery Story»: Lesson 5 is called ...",
      "o": [
       "A Mystery Story",

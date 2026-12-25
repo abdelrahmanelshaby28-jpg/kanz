@@ -77,7 +77,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "An apprenticeship is ...",
      "o": [
       "a period of training in a job",
@@ -87,7 +87,7 @@ registerLesson({
      ],
      "e": "فترة تدريب."
     },
-    {
+    { "a": 0,
      "q": "In the training section: an internship is usually ...",
      "o": [
       "temporary work experience",
@@ -97,7 +97,7 @@ registerLesson({
      ],
      "e": "تدريب مؤقّت."
     },
-    {
+    { "a": 0,
      "q": "Which can you learn from an apprenticeship?",
      "o": [
       "practical skills from experienced workers",
@@ -107,7 +107,7 @@ registerLesson({
      ],
      "e": "مهارات عملية."
     },
-    {
+    { "a": 0,
      "q": "Changing a career path after university is ...",
      "o": [
       "possible but not always easy",
@@ -117,7 +117,7 @@ registerLesson({
      ],
      "e": "ممكن لكن ليس سهلًا."
     },
-    {
+    { "a": 0,
      "q": "A «rehearsal» is ...",
      "o": [
       "practice before the final performance",
@@ -127,7 +127,7 @@ registerLesson({
      ],
      "e": "بروفة."
     },
-    {
+    { "a": 0,
      "q": "«Terrified» means ...",
      "o": [
       "very scared",
@@ -137,7 +137,7 @@ registerLesson({
      ],
      "e": "مرعوب."
     },
-    {
+    { "a": 0,
      "q": "«Inspiring» means ...",
      "o": [
       "motivating and encouraging",
@@ -147,7 +147,7 @@ registerLesson({
      ],
      "e": "مُلهم."
     },
-    {
+    { "a": 0,
      "q": "«Applicants» are people who ...",
      "o": [
       "apply for a job or place",
@@ -157,7 +157,7 @@ registerLesson({
      ],
      "e": "متقدّمون."
     },
-    {
+    { "a": 0,
      "q": "Costumes are clothes worn ...",
      "o": [
       "in a performance",
@@ -167,7 +167,7 @@ registerLesson({
      ],
      "e": "أزياء مسرحية."
     },
-    {
+    { "a": 0,
      "q": "Which is a practical skill?",
      "o": [
       "sewing a waistcoat",
@@ -182,7 +182,7 @@ registerLesson({
   {
    "name": "Listening: vocabulary (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which meaning matches «apprenticeship»?",
      "o": [
       "a period of training in a job",
@@ -192,7 +192,7 @@ registerLesson({
      ],
      "e": "تدريب مهني."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «terrified»?",
      "o": [
       "very scared",
@@ -202,7 +202,7 @@ registerLesson({
      ],
      "e": "مرعوب."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «rehearsal»?",
      "o": [
       "practice before the final performance",
@@ -212,7 +212,7 @@ registerLesson({
      ],
      "e": "بروفة."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «inspiring»?",
      "o": [
       "motivating and encouraging",
@@ -222,7 +222,7 @@ registerLesson({
      ],
      "e": "مُلهم."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a person learning a trade from a skilled worker»?",
      "o": [
       "apprentice",
@@ -232,7 +232,7 @@ registerLesson({
      ],
      "e": "متدرب."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening task asks about «How many applicants did she beat»؟",
      "o": [
       "applicants",
@@ -242,7 +242,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "Which word in the listening text means «practice before the final performance»?",
      "o": [
       "rehearsal",
@@ -252,7 +252,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "What was Mona’s part-time course while working in a shop, according to the listening?",
      "o": [
       "a tailoring course",
@@ -262,7 +262,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "According to the listening, is Mona guaranteed a job after finishing her apprenticeship?",
      "o": [
       "No, she is not guaranteed a job",
@@ -272,7 +272,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "What was Mona’s first task in the apprenticeship, according to the listening?",
      "o": [
       "to iron costumes",
@@ -287,7 +287,7 @@ registerLesson({
   {
    "name": "Listening: Mona's story",
    "questions": [
-    {
+    { "a": 0,
      "q": "What did Mona study at university?",
      "o": [
       "design",
@@ -297,7 +297,7 @@ registerLesson({
      ],
      "e": "التصميم."
     },
-    {
+    { "a": 0,
      "q": "Where did she get her apprenticeship?",
      "o": [
       "in a theatre",
@@ -307,7 +307,7 @@ registerLesson({
      ],
      "e": "في مسرح."
     },
-    {
+    { "a": 0,
      "q": "What was the first piece of clothing she was asked to make?",
      "o": [
       "a waistcoat",
@@ -317,7 +317,7 @@ registerLesson({
      ],
      "e": "سترة."
     },
-    {
+    { "a": 0,
      "q": "Her first task was to ...",
      "o": [
       "iron costumes",
@@ -327,7 +327,7 @@ registerLesson({
      ],
      "e": "كيّ الأزياء."
     },
-    {
+    { "a": 0,
      "q": "She was nervous when her waistcoat appeared ...",
      "o": [
       "in the rehearsal",
@@ -337,7 +337,7 @@ registerLesson({
      ],
      "e": "في البروفة."
     },
-    {
+    { "a": 0,
      "q": "Is she guaranteed a job after finishing her apprenticeship?",
      "o": [
       "no",
@@ -347,7 +347,7 @@ registerLesson({
      ],
      "e": "لا."
     },
-    {
+    { "a": 0,
      "q": "Why does Mona believe her apprenticeship will help her?",
      "o": [
       "it gave her practical skills and experience",
@@ -357,7 +357,7 @@ registerLesson({
      ],
      "e": "مهارات وخبرة."
     },
-    {
+    { "a": 0,
      "q": "Before the apprenticeship, Mona worked in ...",
      "o": [
       "a shop",
@@ -367,7 +367,7 @@ registerLesson({
      ],
      "e": "محلّ."
     },
-    {
+    { "a": 0,
      "q": "She took a part-time course in ...",
      "o": [
       "tailoring",
@@ -377,7 +377,7 @@ registerLesson({
      ],
      "e": "الخياطة."
     },
-    {
+    { "a": 0,
      "q": "Which feeling did Mona have about her work appearing on stage?",
      "o": [
       "nervous but proud",
@@ -447,7 +447,7 @@ registerLesson({
   {
    "name": "Answer the questions (3c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What did Mona study at university, and what did she do after?",
      "o": [
       "she studied design and then trained in a theatre",
@@ -457,7 +457,7 @@ registerLesson({
      ],
      "e": "التصميم ثم التدريب."
     },
-    {
+    { "a": 0,
      "q": "How many applicants did she beat to win the apprenticeship?",
      "o": [
       "a large number of applicants",
@@ -467,7 +467,7 @@ registerLesson({
      ],
      "e": "عدد كبير."
     },
-    {
+    { "a": 0,
      "q": "Why does Mona believe her apprenticeship will help her in the future?",
      "o": [
       "she learned practical skills and how a real workplace works",
@@ -477,7 +477,7 @@ registerLesson({
      ],
      "e": "مهارات عملية."
     },
-    {
+    { "a": 0,
      "q": "What did Mona do while working in a shop?",
      "o": [
       "she took a part-time tailoring course",
@@ -487,7 +487,7 @@ registerLesson({
      ],
      "e": "دورة خياطة."
     },
-    {
+    { "a": 0,
      "q": "What was her first task in the theatre?",
      "o": [
       "ironing costumes",
@@ -497,7 +497,7 @@ registerLesson({
      ],
      "e": "كيّ الأزياء."
     },
-    {
+    { "a": 0,
      "q": "What did she make first?",
      "o": [
       "a waistcoat",
@@ -507,7 +507,7 @@ registerLesson({
      ],
      "e": "سترة."
     },
-    {
+    { "a": 0,
      "q": "How did she feel when her work was used?",
      "o": [
       "nervous and proud",
@@ -517,7 +517,7 @@ registerLesson({
      ],
      "e": "توتّر وفخر."
     },
-    {
+    { "a": 0,
      "q": "Does an apprenticeship guarantee a job?",
      "o": [
       "no, it gives experience but not a guarantee",
@@ -527,7 +527,7 @@ registerLesson({
      ],
      "e": "لا يضمن."
     },
-    {
+    { "a": 0,
      "q": "What is the difference between an apprenticeship and a university course?",
      "o": [
       "an apprenticeship is mostly practical training in a job",
@@ -537,7 +537,7 @@ registerLesson({
      ],
      "e": "عملي مقابل نظري."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises Mona's advice?",
      "o": [
       "Practical training can open doors even without a first job.",
@@ -552,7 +552,7 @@ registerLesson({
   {
    "name": "Choose the correct word (3d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Winter ... should be warm and comfortable, especially in cold countries.",
      "o": [
       "clothing",
@@ -562,7 +562,7 @@ registerLesson({
      ],
      "e": "clothing."
     },
-    {
+    { "a": 0,
      "q": "Mariam was ... when she heard strange noises outside her window at midnight.",
      "o": [
       "terrified",
@@ -572,7 +572,7 @@ registerLesson({
      ],
      "e": "terrified."
     },
-    {
+    { "a": 0,
      "q": "Before becoming a skilled carpenter, Ahmed completed a two-year ... with a master craftsman.",
      "o": [
       "apprenticeship",
@@ -582,7 +582,7 @@ registerLesson({
      ],
      "e": "apprenticeship."
     },
-    {
+    { "a": 0,
      "q": "The company received over 300 ... for the new job position.",
      "o": [
       "applicants",
@@ -592,7 +592,7 @@ registerLesson({
      ],
      "e": "applicants."
     },
-    {
+    { "a": 0,
      "q": "The teacher's speech about hard work and success was truly ... to the students.",
      "o": [
       "inspiring",
@@ -602,7 +602,7 @@ registerLesson({
      ],
      "e": "inspiring."
     },
-    {
+    { "a": 0,
      "q": "The actors met every evening for ... before the big performance.",
      "o": [
       "rehearsal",
@@ -612,7 +612,7 @@ registerLesson({
      ],
      "e": "rehearsal."
     },
-    {
+    { "a": 0,
      "q": "The ... for the scholarship was long and detailed.",
      "o": [
       "application",
@@ -622,7 +622,7 @@ registerLesson({
      ],
      "e": "application."
     },
-    {
+    { "a": 0,
      "q": "She learned to sew by watching a ... in the workshop.",
      "o": [
       "tailor",
@@ -632,7 +632,7 @@ registerLesson({
      ],
      "e": "tailor."
     },
-    {
+    { "a": 0,
      "q": "The theatre's ... were designed in bright colours.",
      "o": [
       "costumes",
@@ -642,7 +642,7 @@ registerLesson({
      ],
      "e": "costumes."
     },
-    {
+    { "a": 0,
      "q": "His success after years of training was ... to younger students.",
      "o": [
       "inspiring",
@@ -657,7 +657,7 @@ registerLesson({
   {
    "name": "Training and careers",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which path is more practical?",
      "o": [
       "an apprenticeship",
@@ -667,7 +667,7 @@ registerLesson({
      ],
      "e": "التدريب."
     },
-    {
+    { "a": 0,
      "q": "Which path usually leads to a degree?",
      "o": [
       "a university course",
@@ -677,7 +677,7 @@ registerLesson({
      ],
      "e": "الجامعة."
     },
-    {
+    { "a": 0,
      "q": "An internship is usually ...",
      "o": [
       "short and often unpaid or low-paid",
@@ -687,7 +687,7 @@ registerLesson({
      ],
      "e": "قصير."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a benefit of an apprenticeship?",
      "o": [
       "You earn while you learn.",
@@ -697,7 +697,7 @@ registerLesson({
      ],
      "e": "تتعلّم وتكسب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a risk of an apprenticeship?",
      "o": [
       "It may not lead to a guaranteed job.",
@@ -707,7 +707,7 @@ registerLesson({
      ],
      "e": "لا ضمان."
     },
-    {
+    { "a": 0,
      "q": "Which question would a career counselor ask first?",
      "o": [
       "What do you enjoy doing and what are you good at?",
@@ -717,7 +717,7 @@ registerLesson({
      ],
      "e": "سؤال الميول."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a reason for choosing an apprenticeship?",
      "o": [
       "I learn better by doing than by reading.",
@@ -727,7 +727,7 @@ registerLesson({
      ],
      "e": "سبب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a reason for choosing university?",
      "o": [
       "I need a degree for the career I want.",
@@ -737,7 +737,7 @@ registerLesson({
      ],
      "e": "سبب."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 83: «What was the first piece of ...... she was asked to make?»",
      "o": [
       "clothing",
@@ -747,7 +747,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «so that» correctly?",
      "o": [
       "She took a course so that she could find work.",
@@ -762,7 +762,7 @@ registerLesson({
   {
    "name": "Word forms and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «apply» is ...",
      "o": [
       "application",
@@ -772,7 +772,7 @@ registerLesson({
      ],
      "e": "application."
     },
-    {
+    { "a": 0,
      "q": "A person who applies is an ...",
      "o": [
       "applicant",
@@ -782,7 +782,7 @@ registerLesson({
      ],
      "e": "applicant."
     },
-    {
+    { "a": 0,
      "q": "The noun from «terrified» is ...",
      "o": [
       "terror",
@@ -792,7 +792,7 @@ registerLesson({
      ],
      "e": "terror."
     },
-    {
+    { "a": 0,
      "q": "The verb from «rehearsal» is ...",
      "o": [
       "rehearse",
@@ -802,7 +802,7 @@ registerLesson({
      ],
      "e": "rehearse."
     },
-    {
+    { "a": 0,
      "q": "The noun from «inspiring» is ...",
      "o": [
       "inspiration",
@@ -812,7 +812,7 @@ registerLesson({
      ],
      "e": "inspiration."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «job» is correct?",
      "o": [
       "apply for a job",
@@ -822,7 +822,7 @@ registerLesson({
      ],
      "e": "apply for a job."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «apprenticeship» is correct?",
      "o": [
       "complete an apprenticeship",
@@ -832,7 +832,7 @@ registerLesson({
      ],
      "e": "complete an apprenticeship."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «experience» is correct?",
      "o": [
       "gain experience",
@@ -842,7 +842,7 @@ registerLesson({
      ],
      "e": "gain experience."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening means «very scared»?",
      "o": [
       "terrified",
@@ -852,7 +852,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "Which word from the listening means «motivating and encouraging»?",
      "o": [
       "inspiring",
@@ -867,7 +867,7 @@ registerLesson({
   {
    "name": "Role-play: advice (Speaking)",
    "questions": [
-    {
+    { "a": 0,
      "q": "As a career counselor, which opening question is best?",
      "o": [
       "What subjects do you enjoy most?",
@@ -877,7 +877,7 @@ registerLesson({
      ],
      "e": "سؤال مفتوح."
     },
-    {
+    { "a": 0,
      "q": "Which sentence explains a student's worry?",
      "o": [
       "I'm worried that university is too expensive for my family.",
@@ -887,7 +887,7 @@ registerLesson({
      ],
      "e": "تعبير عن قلق."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives balanced advice?",
      "o": [
       "You could try an apprenticeship first and study later if you want a degree.",
@@ -897,7 +897,7 @@ registerLesson({
      ],
      "e": "نصيحة متوازنة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase asks for clarification?",
      "o": [
       "Could you explain what you mean by practical training?",
@@ -907,7 +907,7 @@ registerLesson({
      ],
      "e": "طلب توضيح."
     },
-    {
+    { "a": 0,
      "q": "Which sentence summarises a decision?",
      "o": [
       "So we agree that an apprenticeship suits you better for now.",
@@ -917,7 +917,7 @@ registerLesson({
      ],
      "e": "تلخيص القرار."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows active listening?",
      "o": [
       "I see, so you prefer learning by doing.",
@@ -927,7 +927,7 @@ registerLesson({
      ],
      "e": "إنصات فعّال."
     },
-    {
+    { "a": 0,
      "q": "Which sentence offers an alternative politely?",
      "o": [
       "Have you considered a part-time course while you work?",
@@ -937,7 +937,7 @@ registerLesson({
      ],
      "e": "بديل مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence asks about future goals?",
      "o": [
       "Where would you like to be in five years?",
@@ -947,7 +947,7 @@ registerLesson({
      ],
      "e": "سؤال الأهداف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence expresses encouragement?",
      "o": [
       "Your tailoring course is already a strong start.",
@@ -957,7 +957,7 @@ registerLesson({
      ],
      "e": "تشجيع."
     },
-    {
+    { "a": 0,
      "q": "Which sentence closes the role-play politely?",
      "o": [
       "Thank you for your advice; I feel clearer now.",
@@ -972,7 +972,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is an apprenticeship?",
      "o": [
       "a period of training in a job",
@@ -982,7 +982,7 @@ registerLesson({
      ],
      "e": "تدريب مهني."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Mona study?",
      "o": [
       "design",
@@ -992,7 +992,7 @@ registerLesson({
      ],
      "e": "التصميم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where did Mona train?",
      "o": [
       "in a theatre",
@@ -1002,7 +1002,7 @@ registerLesson({
      ],
      "e": "مسرح."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what was her first task?",
      "o": [
       "ironing costumes",
@@ -1012,7 +1012,7 @@ registerLesson({
      ],
      "e": "كيّ الأزياء."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did she make first?",
      "o": [
       "a waistcoat",
@@ -1022,7 +1022,7 @@ registerLesson({
      ],
      "e": "سترة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «terrified» mean?",
      "o": [
       "very scared",
@@ -1032,7 +1032,7 @@ registerLesson({
      ],
      "e": "مرعوب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «rehearsal» mean?",
      "o": [
       "practice before the final performance",
@@ -1042,7 +1042,7 @@ registerLesson({
      ],
      "e": "بروفة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «inspiring» mean?",
      "o": [
       "motivating and encouraging",
@@ -1052,7 +1052,7 @@ registerLesson({
      ],
      "e": "مُلهم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: does an apprenticeship guarantee a job?",
      "o": [
       "no",
@@ -1062,7 +1062,7 @@ registerLesson({
      ],
      "e": "لا."
     },
-    {
+    { "a": 0,
      "q": "Revision of «Apprenticeships» — Lesson 2 is called ...",
      "o": [
       "Apprenticeships",

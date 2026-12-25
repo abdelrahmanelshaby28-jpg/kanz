@@ -118,7 +118,7 @@ registerLesson({
   {
    "name": "Reading: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "Who receives the false letter as deputy prosecutor?",
      "o": [
       "Gérard de Villefort",
@@ -128,7 +128,7 @@ registerLesson({
      ],
      "e": "Villefort."
     },
-    {
+    { "a": 0,
      "q": "How does Edmond explain the letter?",
      "o": [
       "the dying captain on Elba asked him to deliver it",
@@ -138,7 +138,7 @@ registerLesson({
      ],
      "e": "القبطان المحتضر في إلبا."
     },
-    {
+    { "a": 0,
      "q": "Did Edmond read the letter?",
      "o": [
       "no, he never read it",
@@ -148,7 +148,7 @@ registerLesson({
      ],
      "e": "لم يقرأها."
     },
-    {
+    { "a": 0,
      "q": "What terrible truth does Villefort discover?",
      "o": [
       "the letter is addressed to his own father",
@@ -158,7 +158,7 @@ registerLesson({
      ],
      "e": "موجّهة إلى أبيه."
     },
-    {
+    { "a": 0,
      "q": "What does Villefort do with the letter?",
      "o": [
       "he burns it in the fire",
@@ -168,7 +168,7 @@ registerLesson({
      ],
      "e": "يحرقها."
     },
-    {
+    { "a": 0,
      "q": "Where is Edmond taken?",
      "o": [
       "the Château d'If",
@@ -178,7 +178,7 @@ registerLesson({
      ],
      "e": "قلعة d'If."
     },
-    {
+    { "a": 0,
      "q": "What is the Château d'If?",
      "o": [
       "a fortress-prison on a rocky island",
@@ -188,7 +188,7 @@ registerLesson({
      ],
      "e": "قلعة-سجن على جزيرة صخرية."
     },
-    {
+    { "a": 0,
      "q": "How does Mercédès react to the news?",
      "o": [
       "she refuses to believe it and pleads with officials",
@@ -198,7 +198,7 @@ registerLesson({
      ],
      "e": "ترفض التصديق وتتوسّل."
     },
-    {
+    { "a": 0,
      "q": "What happens to Edmond's father?",
      "o": [
       "he grows weaker with grief",
@@ -208,7 +208,7 @@ registerLesson({
      ],
      "e": "يزداد ضعفًا من الحزن."
     },
-    {
+    { "a": 0,
      "q": "What does Mercédès promise about Edmond?",
      "o": [
       "she will wait for him even a hundred years",
@@ -223,7 +223,7 @@ registerLesson({
   {
    "name": "Villefort: ambition and choice",
    "questions": [
-    {
+    { "a": 0,
      "q": "How is Villefort described?",
      "o": [
       "a young man of ambition eager to rise",
@@ -233,7 +233,7 @@ registerLesson({
      ],
      "e": "شاب طَموح."
     },
-    {
+    { "a": 0,
      "q": "What is Villefort's first reaction to the letter?",
      "o": [
       "his face darkens because of the danger",
@@ -243,7 +243,7 @@ registerLesson({
      ],
      "e": "يخاف من الخطر."
     },
-    {
+    { "a": 0,
      "q": "Why does Villefort hesitate?",
      "o": [
       "he sees Edmond's honesty and innocence",
@@ -253,7 +253,7 @@ registerLesson({
      ],
      "e": "يرى صدقه وبراءته."
     },
-    {
+    { "a": 0,
      "q": "What finally decides Villefort's choice?",
      "o": [
       "his ambition and fear of losing his career",
@@ -263,7 +263,7 @@ registerLesson({
      ],
      "e": "طمعه وخوفه على مسيرته."
     },
-    {
+    { "a": 0,
      "q": "What would happen if the letter became public?",
      "o": [
       "his family name would be ruined and his career destroyed",
@@ -273,7 +273,7 @@ registerLesson({
      ],
      "e": "خراب اسمه ومسيرته."
     },
-    {
+    { "a": 0,
      "q": "Whose family is royalist?",
      "o": [
       "his fiancée's family",
@@ -283,7 +283,7 @@ registerLesson({
      ],
      "e": "عائلة خطيبته."
     },
-    {
+    { "a": 0,
      "q": "What does Villefort whisper as he burns the letter?",
      "o": [
       "«You are sacrificed for my future.»",
@@ -293,7 +293,7 @@ registerLesson({
      ],
      "e": "«ضُحّي بك من أجل مستقبلي»."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Villefort's decision?",
      "o": [
       "selfish",
@@ -303,7 +303,7 @@ registerLesson({
      ],
      "e": "أناني."
     },
-    {
+    { "a": 0,
      "q": "How does Villefort misuse his power?",
      "o": [
       "he condemns an innocent man to protect himself",
@@ -313,7 +313,7 @@ registerLesson({
      ],
      "e": "يدين بريئًا ليحمي نفسه."
     },
-    {
+    { "a": 0,
      "q": "What does Villefort's choice reveal about him?",
      "o": [
       "he values position more than justice",
@@ -328,7 +328,7 @@ registerLesson({
   {
    "name": "Vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «treacherous» mean?",
      "o": [
       "betraying someone's trust",
@@ -338,7 +338,7 @@ registerLesson({
      ],
      "e": "خائن/غادر."
     },
-    {
+    { "a": 0,
      "q": "What does «treason» mean?",
      "o": [
       "the crime of betraying your country",
@@ -348,7 +348,7 @@ registerLesson({
      ],
      "e": "الخيانة العظمى."
     },
-    {
+    { "a": 0,
      "q": "What does «interrogation» mean?",
      "o": [
       "questioning someone formally",
@@ -358,7 +358,7 @@ registerLesson({
      ],
      "e": "استجواب."
     },
-    {
+    { "a": 0,
      "q": "What does «seal» mean in «he broke the seal»?",
      "o": [
       "the closed fastening on a letter",
@@ -368,7 +368,7 @@ registerLesson({
      ],
      "e": "خاتم الإغلاق."
     },
-    {
+    { "a": 0,
      "q": "What does «ambition» mean?",
      "o": [
       "a strong wish to succeed",
@@ -378,7 +378,7 @@ registerLesson({
      ],
      "e": "طموح."
     },
-    {
+    { "a": 0,
      "q": "What does «shackled» mean?",
      "o": [
       "chained at the wrists or ankles",
@@ -388,7 +388,7 @@ registerLesson({
      ],
      "e": "مقيّد بالأغلال."
     },
-    {
+    { "a": 0,
      "q": "What does «infamous» mean?",
      "o": [
       "well known for something bad",
@@ -398,7 +398,7 @@ registerLesson({
      ],
      "e": "سيّئ السمعة."
     },
-    {
+    { "a": 0,
      "q": "What does «grief» mean?",
      "o": [
       "deep sadness",
@@ -408,7 +408,7 @@ registerLesson({
      ],
      "e": "حزن عميق."
     },
-    {
+    { "a": 0,
      "q": "What does «despair» mean?",
      "o": [
       "the complete loss of hope",
@@ -418,7 +418,7 @@ registerLesson({
      ],
      "e": "يأس."
     },
-    {
+    { "a": 0,
      "q": "What does «sacrificed» mean?",
      "o": [
       "given up for someone else's benefit",
@@ -433,7 +433,7 @@ registerLesson({
   {
    "name": "Idioms and expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «her cries fell on deaf ears» mean?",
      "o": [
       "nobody listened to her",
@@ -443,7 +443,7 @@ registerLesson({
      ],
      "e": "لم يسمعها أحد."
     },
-    {
+    { "a": 0,
      "q": "What does «his blood turned cold» mean?",
      "o": [
       "he felt sudden terror",
@@ -453,7 +453,7 @@ registerLesson({
      ],
      "e": "تملّكه الرعب."
     },
-    {
+    { "a": 0,
      "q": "What does «every sight pierced his heart like a blade» mean?",
      "o": [
       "each view caused him sharp pain",
@@ -463,7 +463,7 @@ registerLesson({
      ],
      "e": "ألم شديد."
     },
-    {
+    { "a": 0,
      "q": "What does «the sea has swallowed him» mean?",
      "o": [
       "he has disappeared completely",
@@ -473,7 +473,7 @@ registerLesson({
      ],
      "e": "اختفى تمامًا."
     },
-    {
+    { "a": 0,
      "q": "What does «his spirit was unbroken» mean?",
      "o": [
       "he still had courage and hope",
@@ -483,7 +483,7 @@ registerLesson({
      ],
      "e": "روحه لم تُكسر."
     },
-    {
+    { "a": 0,
      "q": "What does «few who entered ever returned» mean?",
      "o": [
       "almost nobody came out alive",
@@ -493,7 +493,7 @@ registerLesson({
      ],
      "e": "قلّ من خرج."
     },
-    {
+    { "a": 0,
      "q": "What does «ambition clouded his sense of justice» mean?",
      "o": [
       "his desire for power made him unfair",
@@ -503,7 +503,7 @@ registerLesson({
      ],
      "e": "الطمع أفسد عدالته."
     },
-    {
+    { "a": 0,
      "q": "What does «she turned away» mean in the story?",
      "o": [
       "she refused his comfort",
@@ -513,7 +513,7 @@ registerLesson({
      ],
      "e": "أعرضت عنه."
     },
-    {
+    { "a": 0,
      "q": "What does «he cared only for Mercédès» mean?",
      "o": [
       "she was the only thing that mattered to him",
@@ -523,7 +523,7 @@ registerLesson({
      ],
      "e": "كان يهتم بها وحدها."
     },
-    {
+    { "a": 0,
      "q": "What does «the iron doors shut» symbolise?",
      "o": [
       "the loss of freedom",
@@ -538,7 +538,7 @@ registerLesson({
   {
    "name": "Plot: order of events",
    "questions": [
-    {
+    { "a": 0,
      "q": "What happens first in Chapter 2?",
      "o": [
       "the betrothal feast ends in silence",
@@ -548,7 +548,7 @@ registerLesson({
      ],
      "e": "نهاية الحفل."
     },
-    {
+    { "a": 0,
      "q": "What happens after Villefort reads the accusation?",
      "o": [
       "he orders Edmond to be brought before him",
@@ -558,7 +558,7 @@ registerLesson({
      ],
      "e": "يأمر بإحضاره."
     },
-    {
+    { "a": 0,
      "q": "What happens during the interrogation?",
      "o": [
       "Edmond explains the letter honestly",
@@ -568,7 +568,7 @@ registerLesson({
      ],
      "e": "يشرح Edmond بصدق."
     },
-    {
+    { "a": 0,
      "q": "What does Villefort do right after reading the addressee's name?",
      "o": [
       "he decides to destroy the letter",
@@ -578,7 +578,7 @@ registerLesson({
      ],
      "e": "يقرّر إتلافها."
     },
-    {
+    { "a": 0,
      "q": "What happens at dawn after the sentence?",
      "o": [
       "Edmond is taken by boat to the prison island",
@@ -588,7 +588,7 @@ registerLesson({
      ],
      "e": "يُنقل بالقارب."
     },
-    {
+    { "a": 0,
      "q": "Which event happens last in Chapter 2?",
      "o": [
       "Fernand and Danglars exchange satisfied glances",
@@ -598,7 +598,7 @@ registerLesson({
      ],
      "e": "رضا الحاقدَين."
     },
-    {
+    { "a": 0,
      "q": "What happens before Villefort breaks the seal?",
      "o": [
       "Edmond confesses that he carried the letter",
@@ -608,7 +608,7 @@ registerLesson({
      ],
      "e": "اعتراف Edmond."
     },
-    {
+    { "a": 0,
      "q": "What does Fernand do while Edmond is in prison?",
      "o": [
       "he visits Mercédès daily pretending to comfort her",
@@ -618,7 +618,7 @@ registerLesson({
      ],
      "e": "يزورها متظاهرًا بالمواساة."
     },
-    {
+    { "a": 0,
      "q": "What does Danglars imagine?",
      "o": [
       "the Pharaon under his influence",
@@ -628,7 +628,7 @@ registerLesson({
      ],
      "e": "السفينة تحت نفوذه."
     },
-    {
+    { "a": 0,
      "q": "Which event ends Edmond's hope of freedom in this chapter?",
      "o": [
       "the iron doors of the Château d'If shut",
@@ -643,7 +643,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The false letter had been placed into the hands of Villefort.» This is ...",
      "o": [
       "past perfect passive",
@@ -653,7 +653,7 @@ registerLesson({
      ],
      "e": "ماضٍ تام مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«He saw the honesty, the innocence, the youth.» The three nouns are in ...",
      "o": [
       "a list for emphasis",
@@ -663,7 +663,7 @@ registerLesson({
      ],
      "e": "تعداد للتأكيد."
     },
-    {
+    { "a": 0,
      "q": "«If the letter became public, his family name would be ruined.» This is ...",
      "o": [
       "a second conditional",
@@ -673,7 +673,7 @@ registerLesson({
      ],
      "e": "شرط غير واقعي (type 2)."
     },
-    {
+    { "a": 0,
      "q": "«You have confessed to carrying a letter.» After «confess» we use ...",
      "o": [
       "V-ing",
@@ -683,7 +683,7 @@ registerLesson({
      ],
      "e": "confess to + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«He begged me to deliver it.» The pattern is ...",
      "o": [
       "beg + person + to + infinitive",
@@ -693,7 +693,7 @@ registerLesson({
      ],
      "e": "beg somebody to do."
     },
-    {
+    { "a": 0,
      "q": "«I would gladly burn it if it causes harm.» «Would» here expresses ...",
      "o": [
       "willingness",
@@ -703,7 +703,7 @@ registerLesson({
      ],
      "e": "الاستعداد لفعل شيء."
     },
-    {
+    { "a": 0,
      "q": "«His words were drowned by the clanging of the prison doors.» This is ...",
      "o": [
       "passive voice",
@@ -713,7 +713,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«Though Edmond was imprisoned, his spirit lived on.» «Though» introduces ...",
      "o": [
       "a contrast",
@@ -723,7 +723,7 @@ registerLesson({
      ],
      "e": "تضاد."
     },
-    {
+    { "a": 0,
      "q": "«Mercédès refused to believe it.» After «refuse» we use ...",
      "o": [
       "to + infinitive",
@@ -733,7 +733,7 @@ registerLesson({
      ],
      "e": "refuse to do."
     },
-    {
+    { "a": 0,
      "q": "«She went from door to door, pleading with officials.» «pleading» is ...",
      "o": [
       "a present participle describing simultaneous action",
@@ -803,7 +803,7 @@ registerLesson({
   {
    "name": "Themes and quotes",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which theme is central to Chapter 2?",
      "o": [
       "abuse of power and injustice",
@@ -813,7 +813,7 @@ registerLesson({
      ],
      "e": "إساءة استخدام السلطة والظلم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Villefort's self-interest?",
      "o": [
       "«You are sacrificed for my future.»",
@@ -823,7 +823,7 @@ registerLesson({
      ],
      "e": "تضحية بغيره لمستقبله."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Edmond's honesty?",
      "o": [
       "«I did not even read it. It was an act of duty.»",
@@ -833,7 +833,7 @@ registerLesson({
      ],
      "e": "صدق Edmond."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Mercédès' loyalty?",
      "o": [
       "«If he is in prison for a hundred years, still I will wait.»",
@@ -843,7 +843,7 @@ registerLesson({
      ],
      "e": "وفاء Mercédès."
     },
-    {
+    { "a": 0,
      "q": "What does the burning of the letter symbolise?",
      "o": [
       "the destruction of truth and justice",
@@ -853,7 +853,7 @@ registerLesson({
      ],
      "e": "إحراق الحقيقة والعدالة."
     },
-    {
+    { "a": 0,
      "q": "Why is Edmond's innocence important to the story?",
      "o": [
       "it makes the injustice against him unbearable",
@@ -863,7 +863,7 @@ registerLesson({
      ],
      "e": "الظلم يصبح أشدّ."
     },
-    {
+    { "a": 0,
      "q": "What does Villefort's dilemma show about power?",
      "o": [
       "it can tempt people to betray justice",
@@ -873,7 +873,7 @@ registerLesson({
      ],
      "e": "السلطة تُغري بخيانة العدالة."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the chapter's mood?",
      "o": [
       "tense and sorrowful",
@@ -883,7 +883,7 @@ registerLesson({
      ],
      "e": "مشحون وحزين."
     },
-    {
+    { "a": 0,
      "q": "What does «her loyalty to Edmond unshaken» suggest about Mercédès?",
      "o": [
       "بقيت وفية له",
@@ -893,7 +893,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 120–124."
     },
-    {
+    { "a": 0,
      "q": "What does the chapter suggest about envy and ambition?",
      "o": [
       "together they can destroy an innocent life",
@@ -908,7 +908,7 @@ registerLesson({
   {
    "name": "Prediction and reflection",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is Edmond most likely to feel towards Villefort in later chapters?",
      "o": [
       "a desire for justice and revenge",
@@ -918,7 +918,7 @@ registerLesson({
      ],
      "e": "الرغبة في العدالة والانتقام."
     },
-    {
+    { "a": 0,
      "q": "What will most likely happen to Mercédès and Fernand?",
      "o": [
       "Fernand will keep trying to win her",
@@ -928,7 +928,7 @@ registerLesson({
      ],
      "e": "سيستمر Fernand في محاولاته."
     },
-    {
+    { "a": 0,
      "q": "Which detail foreshadows Edmond's escape or return?",
      "o": [
       "«his spirit lived on… no chains could break that bond»",
@@ -938,7 +938,7 @@ registerLesson({
      ],
      "e": "روحه باقية."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond need to prove if he ever returns?",
      "o": [
       "that the letter was false and Villefort hid the truth",
@@ -948,7 +948,7 @@ registerLesson({
      ],
      "e": "إثبات كذب الرسالة."
     },
-    {
+    { "a": 0,
      "q": "Why is Villefort more dangerous to Edmond than Danglars?",
      "o": [
       "he holds legal power and a secret to protect",
@@ -958,7 +958,7 @@ registerLesson({
      ],
      "e": "لديه سلطة وسرّ يحميه."
     },
-    {
+    { "a": 0,
      "q": "Which feeling does the chapter create in the reader?",
      "o": [
       "sympathy for Edmond and anger at the injustice",
@@ -968,7 +968,7 @@ registerLesson({
      ],
      "e": "تعاطف وغضب."
     },
-    {
+    { "a": 0,
      "q": "What would a fair judge have done with Edmond?",
      "o": [
       "released him after hearing the truth",
@@ -978,7 +978,7 @@ registerLesson({
      ],
      "e": "أطلقه."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's father's waiting by the window suggest?",
      "o": [
       "his hope and helplessness",
@@ -988,7 +988,7 @@ registerLesson({
      ],
      "e": "أمل وعجز."
     },
-    {
+    { "a": 0,
      "q": "What does the title «A Treacherous Plot» emphasise?",
      "o": [
       "the deception behind Edmond's arrest",
@@ -998,7 +998,7 @@ registerLesson({
      ],
      "e": "الخداع وراء الاعتقال."
     },
-    {
+    { "a": 0,
      "q": "Which lesson about justice does the chapter suggest?",
      "o": [
       "justice can fail when people in power are selfish",
@@ -1013,7 +1013,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: who is the deputy prosecutor?",
      "o": [
       "Villefort",
@@ -1023,7 +1023,7 @@ registerLesson({
      ],
      "e": "Villefort."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where was Edmond given the letter?",
      "o": [
       "on the island of Elba",
@@ -1033,7 +1033,7 @@ registerLesson({
      ],
      "e": "جزيرة إلبا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what crime is Edmond accused of?",
      "o": [
       "treason",
@@ -1043,7 +1043,7 @@ registerLesson({
      ],
      "e": "الخيانة العظمى."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Villefort do with the letter?",
      "o": [
       "he throws it into the fire",
@@ -1053,7 +1053,7 @@ registerLesson({
      ],
      "e": "يرميها في النار."
     },
-    {
+    { "a": 0,
      "q": "Who refused to believe that Edmond was guilty?",
      "o": [
       "Mercédès",
@@ -1063,7 +1063,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 120–124."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Mercédès say to Fernand?",
      "o": [
       "that she will wait for Edmond",
@@ -1073,7 +1073,7 @@ registerLesson({
      ],
      "e": "ستنتظر Edmond."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how is the prison described?",
      "o": [
       "a fortress on a rocky island that few leave alive",
@@ -1083,7 +1083,7 @@ registerLesson({
      ],
      "e": "قلعة على جزيرة صخرية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence uses the past perfect passive?",
      "o": [
       "The letter had been placed in his hands.",
@@ -1093,7 +1093,7 @@ registerLesson({
      ],
      "e": "had been + p.p."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Villefort value most?",
      "o": [
       "his career and family name",
@@ -1103,7 +1103,7 @@ registerLesson({
      ],
      "e": "مسيرته واسم عائلته."
     },
-    {
+    { "a": 0,
      "q": "Revision of «A Treacherous Plot» — Chapter 2 is titled ...",
      "o": [
       "A Treacherous Plot",

@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "The model essay",
    "questions": [
-    {
+    { "a": 0,
      "q": "What time of day does the model essay describe?",
      "o": [
       "sunset",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "الغروب."
     },
-    {
+    { "a": 0,
      "q": "Which colours fill the sky in the model?",
      "o": [
       "orange, pink and purple",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "برتقالي ووردي وبنفسجي."
     },
-    {
+    { "a": 0,
      "q": "How does the sand feel?",
      "o": [
       "soft",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "ناعم."
     },
-    {
+    { "a": 0,
      "q": "What sound do the waves make?",
      "o": [
       "a gentle, calm sound",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "صوت هادئ."
     },
-    {
+    { "a": 0,
      "q": "What does the air smell of?",
      "o": [
       "salt and food from a café",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "ملح وطعام."
     },
-    {
+    { "a": 0,
      "q": "Who brings boats back to the shore?",
      "o": [
       "fishermen",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "الصيادون."
     },
-    {
+    { "a": 0,
      "q": "What happens to the children's footprints?",
      "o": [
       "they disappear under the waves",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "تختفي تحت الأمواج."
     },
-    {
+    { "a": 0,
      "q": "How does the writer feel at the end?",
      "o": [
       "peaceful",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "بسلام."
     },
-    {
+    { "a": 0,
      "q": "What appears in the sky at the end?",
      "o": [
       "the first stars",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "أول النجوم."
     },
-    {
+    { "a": 0,
      "q": "Which sense is used in «the air smells of salt»?",
      "o": [
       "smell",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Similes and metaphors",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is a simile?",
      "o": [
       "a comparison using like or as",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "تشبيه بـlike/as."
     },
-    {
+    { "a": 0,
      "q": "What is a metaphor?",
      "o": [
       "saying something is something else",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "استعارة."
     },
-    {
+    { "a": 0,
      "q": "«The moon was like a glowing pearl.» This is ...",
      "o": [
       "a simile",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "تشبيه."
     },
-    {
+    { "a": 0,
      "q": "«The moon was a glowing pearl.» This is ...",
      "o": [
       "a metaphor",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "استعارة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence contains a simile?",
      "o": [
       "The sea shines like glass reflecting fire.",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "like glass."
     },
-    {
+    { "a": 0,
      "q": "Which sentence contains a metaphor?",
      "o": [
       "The city is a sleeping giant.",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "استعارة."
     },
-    {
+    { "a": 0,
      "q": "Why do writers use similes and metaphors?",
      "o": [
       "to create vivid pictures in the reader's mind",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "لخلق صور حيّة."
     },
-    {
+    { "a": 0,
      "q": "من مقال الكتاب: «The sea shines with light, like glass reflecting fire.» — ما نوع هذه الصورة؟",
      "o": [
       "تشبيه (simile)",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "From the book, page 35."
     },
-    {
+    { "a": 0,
      "q": "أي حاسة يستخدمها الكاتب في «The air smells of salt»؟",
      "o": [
       "حاسة الشم",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "From the book, page 35."
     },
-    {
+    { "a": 0,
      "q": "Which is a weak description?",
      "o": [
       "The cat was big.",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "The five senses",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sense does «bright red» appeal to?",
      "o": [
       "sight",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "البصر."
     },
-    {
+    { "a": 0,
      "q": "Which sense does «a soft whisper» appeal to?",
      "o": [
       "hearing",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "السمع."
     },
-    {
+    { "a": 0,
      "q": "Which sense does «salty ocean air» appeal to?",
      "o": [
       "smell",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "الشمّ."
     },
-    {
+    { "a": 0,
      "q": "Which sense does «sweet and tangy» appeal to?",
      "o": [
       "taste",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "التذوّق."
     },
-    {
+    { "a": 0,
      "q": "Which sense does «smooth and cold» appeal to?",
      "o": [
       "touch",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "اللمس."
     },
-    {
+    { "a": 0,
      "q": "Which detail appeals to touch?",
      "o": [
       "rough and scratchy",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "اللمس."
     },
-    {
+    { "a": 0,
      "q": "Which detail appeals to hearing?",
      "o": [
       "a loud rumble",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "السمع."
     },
-    {
+    { "a": 0,
      "q": "Why should a description use several senses?",
      "o": [
       "it makes the scene feel real",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "تجعل المشهد حقيقيًّا."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses two senses?",
      "o": [
       "The warm bread smelled of yeast and tasted of honey.",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "لمس/شمّ وتذوّق."
     },
-    {
+    { "a": 0,
      "q": "Which sense is most often forgotten in student writing?",
      "o": [
       "smell and taste",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Strong adjectives and adverbs",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is stronger than «big»?",
      "o": [
       "enormous",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "enormous."
     },
-    {
+    { "a": 0,
      "q": "Which is stronger than «walked quickly»?",
      "o": [
       "walked swiftly",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "walked swiftly."
     },
-    {
+    { "a": 0,
      "q": "Which adjective is more precise than «nice»?",
      "o": [
       "fragrant",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "fragrant."
     },
-    {
+    { "a": 0,
      "q": "Which adjective is more precise than «bad»?",
      "o": [
       "bitter",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "bitter."
     },
-    {
+    { "a": 0,
      "q": "Which adverb is more expressive than «loudly»?",
      "o": [
       "thunderously",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "thunderously."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the most vivid?",
      "o": [
       "The enormous, fluffy cat stretched lazily in the golden light.",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "وصف حيّ."
     },
-    {
+    { "a": 0,
      "q": "Why are strong adjectives useful?",
      "o": [
       "they give a clearer picture with fewer words",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "صورة أوضح بكلمات أقل."
     },
-    {
+    { "a": 0,
      "q": "Which pair are both strong adjectives?",
      "o": [
       "magnificent / dazzling",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "صفات قوية."
     },
-    {
+    { "a": 0,
      "q": "Which adverb describes slow, heavy movement?",
      "o": [
       "heavily",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "heavily."
     },
-    {
+    { "a": 0,
      "q": "Which sentence avoids a weak adverb?",
      "o": [
       "She spoke softly.",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Organising a descriptive essay",
    "questions": [
-    {
+    { "a": 0,
      "q": "What should the introduction do?",
      "o": [
       "say what you will describe and catch the reader's interest",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "تحدّد الموضوع وتجذب الانتباه."
     },
-    {
+    { "a": 0,
      "q": "What should each body paragraph focus on?",
      "o": [
       "one main idea, such as colours or sounds",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "فكرة واحدة."
     },
-    {
+    { "a": 0,
      "q": "What do transition words do?",
      "o": [
       "connect ideas smoothly",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "تربط الأفكار."
     },
-    {
+    { "a": 0,
      "q": "Which order is suggested for details?",
      "o": [
       "a logical order, such as general to specific",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "ترتيب منطقي."
     },
-    {
+    { "a": 0,
      "q": "What should the conclusion do?",
      "o": [
       "summarise the description and highlight the overall impression",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "تلخّص وتُبرز الانطباع."
     },
-    {
+    { "a": 0,
      "q": "Why make a short outline first?",
      "o": [
       "to avoid repetition and keep ideas clear",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "لتجنّب التكرار ووضوح الأفكار."
     },
-    {
+    { "a": 0,
      "q": "Which is a transition word for the last point?",
      "o": [
       "finally",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "finally."
     },
-    {
+    { "a": 0,
      "q": "Which opening fits a descriptive essay about a museum?",
      "o": [
       "The heavy doors opened onto a hall of golden light and silent statues.",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "افتتاحية وصفية."
     },
-    {
+    { "a": 0,
      "q": "Which closing fits a descriptive essay about a museum?",
      "o": [
       "I left with the feeling that history was still breathing around me.",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "خاتمة بانطباع."
     },
-    {
+    { "a": 0,
      "q": "Which is the best title for a descriptive essay?",
      "o": [
       "A Beach at Sunset",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Transition words and order",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which transition shows the first point?",
      "o": [
       "first",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "first."
     },
-    {
+    { "a": 0,
      "q": "Which transition shows the next point?",
      "o": [
       "next",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "next."
     },
-    {
+    { "a": 0,
      "q": "Which transition shows the final point?",
      "o": [
       "finally",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "finally."
     },
-    {
+    { "a": 0,
      "q": "Which transition adds a similar idea?",
      "o": [
       "also",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "also."
     },
-    {
+    { "a": 0,
      "q": "Which transition shows contrast?",
      "o": [
       "however",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "however."
     },
-    {
+    { "a": 0,
      "q": "Which transition introduces a result?",
      "o": [
       "as a result",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "as a result."
     },
-    {
+    { "a": 0,
      "q": "Which transition introduces a conclusion?",
      "o": [
       "in conclusion",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "in conclusion."
     },
-    {
+    { "a": 0,
      "q": "Which order moves from the whole scene to a small detail?",
      "o": [
       "general to specific",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "من العام إلى الخاص."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «then» correctly?",
      "o": [
       "The sun set, and then the first stars appeared.",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "ترتيب زمني."
     },
-    {
+    { "a": 0,
      "q": "Why does a logical order help the reader?",
      "o": [
       "they can follow the description easily",
@@ -700,7 +700,7 @@ registerLesson({
   {
    "name": "Complete the images (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Complete from the book, page 35: «From the essay “A Beach at Sunset”: I stand on the soft sand and feel the cool ...... wind on my face.»",
      "o": [
       "evening",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "From the book, page 35."
     },
-    {
+    { "a": 0,
      "q": "What does a descriptive essay use to make the reader feel present?",
      "o": [
       "river of slow metal",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "استعارة."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 35: «The sea shines with light, like glass ...... fire.»",
      "o": [
       "reflecting",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "From the book, page 35."
     },
-    {
+    { "a": 0,
      "q": "Which structure does the book give for a descriptive essay?",
      "o": [
       "gentle river",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "استعارة."
     },
-    {
+    { "a": 0,
      "q": "Which completion makes a simile?",
      "o": [
       "The sand was as warm as fresh bread.",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "simile بـas…as."
     },
-    {
+    { "a": 0,
      "q": "Which completion makes a metaphor?",
      "o": [
       "The market was a sea of voices.",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "metaphor."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 35: «Small children play near the water, laughing as their ...... disappear under the waves.»",
      "o": [
       "footprints",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "From the book, page 35."
     },
-    {
+    { "a": 0,
      "q": "Which image suits a night scene?",
      "o": [
       "The city lights twinkled like scattered diamonds.",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "صورة ليلية."
     },
-    {
+    { "a": 0,
      "q": "Why avoid overused images?",
      "o": [
       "they lose their effect on the reader",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "تفقد أثرها."
     },
-    {
+    { "a": 0,
      "q": "Which sentence mixes a simile and a strong adjective?",
      "o": [
       "The enormous moon hung like a lantern over the silent sea.",
@@ -805,7 +805,7 @@ registerLesson({
   {
    "name": "Vocabulary of description",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «vivid» mean?",
      "o": [
       "producing clear, strong images in the mind",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "حيّ وواضح."
     },
-    {
+    { "a": 0,
      "q": "What does «glowing» mean?",
      "o": [
       "giving out soft light",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "متوهّج."
     },
-    {
+    { "a": 0,
      "q": "What does «peaceful» mean?",
      "o": [
       "calm and quiet",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "هادئ."
     },
-    {
+    { "a": 0,
      "q": "What does «gentle» mean?",
      "o": [
       "soft and not strong",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "لطيف."
     },
-    {
+    { "a": 0,
      "q": "What does «twinkle» mean?",
      "o": [
       "shine with a light that changes quickly",
@@ -855,7 +855,7 @@ registerLesson({
      ],
      "e": "يلمع ويخفق."
     },
-    {
+    { "a": 0,
      "q": "What does «swiftly» mean?",
      "o": [
       "quickly",
@@ -865,7 +865,7 @@ registerLesson({
      ],
      "e": "بسرعة."
     },
-    {
+    { "a": 0,
      "q": "What does «enormous» mean?",
      "o": [
       "extremely large",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "هائل."
     },
-    {
+    { "a": 0,
      "q": "What does «impression» mean?",
      "o": [
       "the feeling or idea something gives you",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "انطباع."
     },
-    {
+    { "a": 0,
      "q": "Which word describes a rough surface?",
      "o": [
       "scratchy",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "scratchy."
     },
-    {
+    { "a": 0,
      "q": "Which word describes a pleasant smell?",
      "o": [
       "fragrant",
@@ -910,7 +910,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Complete from the book, page 35: «Structure: ...... – introduce the topic; then describe using strong adjectives, similes and metaphors.»",
      "o": [
       "Introduction",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "From the book, page 35."
     },
-    {
+    { "a": 0,
      "q": "The adverb from «gentle» is ...",
      "o": [
       "gently",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "gently."
     },
-    {
+    { "a": 0,
      "q": "The noun from «peaceful» is ...",
      "o": [
       "peace",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "peace."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «impress» is ...",
      "o": [
       "impressive",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "impressive."
     },
-    {
+    { "a": 0,
      "q": "The air smells ... salt.",
      "o": [
       "of",
@@ -960,7 +960,7 @@ registerLesson({
      ],
      "e": "smell of."
     },
-    {
+    { "a": 0,
      "q": "The sea shines ... light.",
      "o": [
       "with",
@@ -970,7 +970,7 @@ registerLesson({
      ],
      "e": "shine with."
     },
-    {
+    { "a": 0,
      "q": "She walked ... the beach quietly.",
      "o": [
       "along",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "along the beach."
     },
-    {
+    { "a": 0,
      "q": "The essay is ... a day at the museum.",
      "o": [
       "about",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "about."
     },
-    {
+    { "a": 0,
      "q": "He is fond ... describing nature.",
      "o": [
       "of",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "fond of."
     },
-    {
+    { "a": 0,
      "q": "The colours changed ... orange to purple.",
      "o": [
       "from",
@@ -1015,7 +1015,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is a descriptive essay?",
      "o": [
       "an essay that paints a picture with words",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "مقال يرسم صورة بالكلمات."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is a simile?",
      "o": [
       "a comparison with like or as",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "تشبيه."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is a metaphor?",
      "o": [
       "saying something is something else",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "استعارة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sense does «a soft whisper» use?",
      "o": [
       "hearing",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "السمع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which adjective is stronger than «big»?",
      "o": [
       "enormous",
@@ -1065,7 +1065,7 @@ registerLesson({
      ],
      "e": "enormous."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 35: «A simile ...... using like or as; a metaphor says something is something else.»",
      "o": [
       "compares",
@@ -1075,7 +1075,7 @@ registerLesson({
      ],
      "e": "From the book, page 35."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does the conclusion do?",
      "o": [
       "summarises and highlights the overall impression",
@@ -1085,7 +1085,7 @@ registerLesson({
      ],
      "e": "تلخّص وتُبرز الانطباع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which transition introduces the last point?",
      "o": [
       "finally",
@@ -1095,7 +1095,7 @@ registerLesson({
      ],
      "e": "finally."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 35: «A descriptive essay uses vivid language to ...... a person, place, object, or experience; the goal is to make the reader feel like they are right there, using the five senses: sight, sound, smell, taste, and touch.»",
      "o": [
       "describe",
@@ -1105,7 +1105,7 @@ registerLesson({
      ],
      "e": "From the book, page 35."
     },
-    {
+    { "a": 0,
      "q": "Revision of «A Descriptive Essay» — Lesson 5 belongs to the unit ...",
      "o": [
       "A Journey Through Time",

@@ -69,7 +69,7 @@ registerLesson({
   {
    "name": "The text: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What wakes the writer in 2050?",
      "o": [
       "a soft voice from an AI assistant",
@@ -79,7 +79,7 @@ registerLesson({
      ],
      "e": "صوت هادئ من المساعدة الذكية."
     },
-    {
+    { "a": 0,
      "q": "What is the AI assistant's name?",
      "o": [
       "Noor",
@@ -89,7 +89,7 @@ registerLesson({
      ],
      "e": "Noor."
     },
-    {
+    { "a": 0,
      "q": "What does Noor do in the morning?",
      "o": [
       "tells the weather, plans the day and prepares breakfast",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "تخبر بالطقس وتخطّط اليوم وتُعِدّ الإفطار."
     },
-    {
+    { "a": 0,
      "q": "How does the writer study at school?",
      "o": [
       "with smart glasses showing 3D lessons",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "نظارات ذكية بدروس ثلاثية الأبعاد."
     },
-    {
+    { "a": 0,
      "q": "What do AI teachers do?",
      "o": [
       "help students and correct mistakes instantly",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "يساعدون ويصحّحون فورًا."
     },
-    {
+    { "a": 0,
      "q": "How does Noor help with homework?",
      "o": [
       "she asks questions to guide the writer",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "تسأل أسئلة للإرشاد."
     },
-    {
+    { "a": 0,
      "q": "What worry does the writer have?",
      "o": [
       "that they are thinking less on their own",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "التفكير أقلّ بنفسه."
     },
-    {
+    { "a": 0,
      "q": "What is planned by an app, according to the text?",
      "o": [
       "the writer's free time",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "وقت الفراغ."
     },
-    {
+    { "a": 0,
      "q": "What does the writer miss?",
      "o": [
       "doing things personally, like cooking or getting lost in a real book",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "فعل الأشياء بنفسه."
     },
-    {
+    { "a": 0,
      "q": "How does the text end?",
      "o": [
       "with a hope not to forget how to be human",
@@ -174,7 +174,7 @@ registerLesson({
   {
    "name": "Narrative writing: the basics",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is narrative writing?",
      "o": [
       "writing that tells a story",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "كتابة تحكي قصة."
     },
-    {
+    { "a": 0,
      "q": "Narrative writing can be ...",
      "o": [
       "real (personal experience) or imagined (fiction)",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "حقيقية أو متخيّلة."
     },
-    {
+    { "a": 0,
      "q": "A narrative usually follows ...",
      "o": [
       "a clear sequence of events",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "تسلسلًا واضحًا للأحداث."
     },
-    {
+    { "a": 0,
      "q": "How many key characteristics of narrative writing are listed?",
      "o": [
       "seven",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "سبع خصائص."
     },
-    {
+    { "a": 0,
      "q": "Which of these is a key characteristic of narrative writing?",
      "o": [
       "characters",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "الشخصيات."
     },
-    {
+    { "a": 0,
      "q": "Which of these is NOT a key characteristic of narrative writing?",
      "o": [
       "a reference list",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "قائمة المراجع ليست من خصائص السرد."
     },
-    {
+    { "a": 0,
      "q": "Is the text «Life in the Year 2050» narrative writing?",
      "o": [
       "yes, it tells a story about a day",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "نعم، نصّ سردي."
     },
-    {
+    { "a": 0,
      "q": "What makes the 2050 text fiction rather than a real experience?",
      "o": [
       "it describes a future that has not happened",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "يصف مستقبلًا لم يحدث."
     },
-    {
+    { "a": 0,
      "q": "The writing task asks for about ...",
      "o": [
       "180 to 200 words",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "١٨٠–٢٠٠ كلمة."
     },
-    {
+    { "a": 0,
      "q": "What does the writing task ask you to imagine?",
      "o": [
       "your day in 2050",
@@ -279,7 +279,7 @@ registerLesson({
   {
    "name": "Characters and setting",
    "questions": [
-    {
+    { "a": 0,
      "q": "Who are the characters in the 2050 text?",
      "o": [
       "the writer and the AI assistant Noor",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "الكاتب وNoor."
     },
-    {
+    { "a": 0,
      "q": "Can a robot be a character in a narrative?",
      "o": [
       "yes, characters can be people, animals or robots",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "نعم، يمكن أن تكون الآلة شخصية."
     },
-    {
+    { "a": 0,
      "q": "What is the setting of the 2050 text?",
      "o": [
       "the year 2050, at home and at school",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "عام ٢٠٥٠ في البيت والمدرسة."
     },
-    {
+    { "a": 0,
      "q": "The setting of a narrative answers the questions ...",
      "o": [
       "where and when",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "أين ومتى."
     },
-    {
+    { "a": 0,
      "q": "How is Noor described in the text?",
      "o": [
       "as a helpful assistant who guides but does not give answers",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "مساعدة ترشد دون إعطاء إجابات."
     },
-    {
+    { "a": 0,
      "q": "Which detail helps build the futuristic setting?",
      "o": [
       "smart glasses that show 3D lessons",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "النظارات الذكية."
     },
-    {
+    { "a": 0,
      "q": "Why is the café a strong setting in Lesson 4's story?",
      "o": [
       "it suggests warmth and human contact",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "يوحي بالدفء والتواصل."
     },
-    {
+    { "a": 0,
      "q": "In narrative writing, the main character usually ...",
      "o": [
       "faces the problem and changes",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "يواجه المشكلة ويتغيّر."
     },
-    {
+    { "a": 0,
      "q": "A good setting should be ...",
      "o": [
       "clear and relevant to the story",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "واضحًا ومرتبطًا بالقصة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a setting clearly?",
      "o": [
       "It's the year 2050, and my life is completely different from today.",
@@ -384,7 +384,7 @@ registerLesson({
   {
    "name": "Plot: beginning, middle, end",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the plot of a narrative?",
      "o": [
       "the sequence of events with a problem and a resolution",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "تسلسل الأحداث بمشكلة وحلّ."
     },
-    {
+    { "a": 0,
      "q": "What is the plot of the 2050 text?",
      "o": [
       "a day guided by technology, ending with a hope to stay human",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "يوم بتقنية ينتهي بأمل البقاء إنسانًا."
     },
-    {
+    { "a": 0,
      "q": "Which part of the 2050 text shows the problem or conflict?",
      "o": [
       "«Sometimes I wonder if I'm thinking less on my own.»",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "التساؤل عن التفكير الشخصي."
     },
-    {
+    { "a": 0,
      "q": "Which part shows the resolution or reflection?",
      "o": [
       "«I hope I don't forget how to be human.»",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "التأمل الختامي."
     },
-    {
+    { "a": 0,
      "q": "A plot usually includes ...",
      "o": [
       "a problem and its resolution",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "مشكلة وحلًّا."
     },
-    {
+    { "a": 0,
      "q": "Which event comes first in the 2050 text?",
      "o": [
       "waking up to Noor's voice",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "الاستيقاظ على صوت Noor."
     },
-    {
+    { "a": 0,
      "q": "Which event comes last in the 2050 text?",
      "o": [
       "hoping not to forget how to be human",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "الأمل الأخير."
     },
-    {
+    { "a": 0,
      "q": "Why does a narrative need a clear order of events?",
      "o": [
       "so the reader can follow the story",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "ليتابع القارئ القصة."
     },
-    {
+    { "a": 0,
      "q": "In the 2050 text, the «conflict» is mainly ...",
      "o": [
       "inside the writer's mind",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "صراع داخلي."
     },
-    {
+    { "a": 0,
      "q": "What would make the 2050 plot stronger?",
      "o": [
       "a specific event that tests the writer's independence",
@@ -489,7 +489,7 @@ registerLesson({
   {
    "name": "Point of view",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which point of view is used in the 2050 text?",
      "o": [
       "first person (I)",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "ضمير المتكلّم."
     },
-    {
+    { "a": 0,
      "q": "Which pronoun shows the first-person point of view?",
      "o": [
       "I",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "I."
     },
-    {
+    { "a": 0,
      "q": "Which pronoun shows the third-person point of view?",
      "o": [
       "she",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "she."
     },
-    {
+    { "a": 0,
      "q": "What point of view does Lesson 4's story use?",
      "o": [
       "third person",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "الغائب."
     },
-    {
+    { "a": 0,
      "q": "Why might a writer choose the first person?",
      "o": [
       "to share feelings and thoughts directly",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "لمشاركة المشاعر مباشرة."
     },
-    {
+    { "a": 0,
      "q": "In the 2050 text, the first person helps the reader to ...",
      "o": [
       "feel the writer's worry about losing independence",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "الإحساس بقلق الكاتب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is written in the third person?",
      "o": [
       "She tells stories in a quiet café.",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "third person."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 80: «After class, Noor helps me do my homework, but she doesn’t give me the answers—she asks ...... to guide me.»",
      "o": [
       "questions",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "From the book, page 80."
     },
-    {
+    { "a": 0,
      "q": "A narrative's point of view must ...",
      "o": [
       "stay consistent through the story",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "ثابتًا في القصة."
     },
-    {
+    { "a": 0,
      "q": "Which pair matches correctly?",
      "o": [
       "first person = I / third person = he, she",
@@ -594,7 +594,7 @@ registerLesson({
   {
    "name": "Dialogue and description",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why does a narrative include dialogue?",
      "o": [
       "to bring the story to life and show characters",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "لإحياء القصة."
     },
-    {
+    { "a": 0,
      "q": "How is dialogue written?",
      "o": [
       "in quotation marks",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "بين علامتَي تنصيص."
     },
-    {
+    { "a": 0,
      "q": "Which sentence from the text is written in the first person?",
      "o": [
       "“I miss the feeling of doing things for myself.”",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "From the book, page 80."
     },
-    {
+    { "a": 0,
      "q": "What does description add to a narrative?",
      "o": [
       "details that help the reader see and feel the scene",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "تفاصيل تُرى وتُحسّ."
     },
-    {
+    { "a": 0,
      "q": "Which is a descriptive detail?",
      "o": [
       "a glowing figure with long silver hair",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "وصف تفصيلي."
     },
-    {
+    { "a": 0,
      "q": "Does the 2050 text include dialogue?",
      "o": [
       "no, it is mostly description and reflection",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "لا، وصف وتأمل."
     },
-    {
+    { "a": 0,
      "q": "Which detail from the 2050 text is descriptive?",
      "o": [
       "smart glasses that show lessons in 3D",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "وصف النظارات."
     },
-    {
+    { "a": 0,
      "q": "How much dialogue is appropriate in a short narrative?",
      "o": [
       "a few short exchanges",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "مقتطفات قصيرة."
     },
-    {
+    { "a": 0,
      "q": "What should description avoid?",
      "o": [
       "long lists that slow the story",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "القوائم الطويلة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows the writer’s feelings about technology?",
      "o": [
       "“Technology helps me a lot, but I hope I don’t forget how to be human.”",
@@ -699,7 +699,7 @@ registerLesson({
   {
    "name": "Theme and message",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the theme of a narrative?",
      "o": [
       "its deeper meaning or lesson",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "المعنى العميق أو الدرس."
     },
-    {
+    { "a": 0,
      "q": "What is the theme of the 2050 text?",
      "o": [
       "technology should not make us forget how to be human",
@@ -719,7 +719,7 @@ registerLesson({
      ],
      "e": "ألّا ننسى إنسانيتنا."
     },
-    {
+    { "a": 0,
      "q": "Which sentence states the text's message?",
      "o": [
       "«Technology helps me a lot, but I hope I don't forget how to be human.»",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "جملة الرسالة."
     },
-    {
+    { "a": 0,
      "q": "What is the theme of Lesson 4's story?",
      "o": [
       "human warmth cannot be copied by machines",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "الدفء الإنساني لا يُنسخ."
     },
-    {
+    { "a": 0,
      "q": "A theme is usually ...",
      "o": [
       "shown through events, not stated directly",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "يظهر من الأحداث."
     },
-    {
+    { "a": 0,
      "q": "Which theme fits a story about a robot that learns to paint?",
      "o": [
       "creativity and what makes us human",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "الإبداع والإنسانية."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer of the 2050 text mention cooking and real books?",
      "o": [
       "to show what personal, human actions mean",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "لبيان قيمة الأفعال الشخصية."
     },
-    {
+    { "a": 0,
      "q": "In the text, Noor is the writer’s ......",
      "o": [
       "AI assistant",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "المهارات أهم من القوة."
     },
-    {
+    { "a": 0,
      "q": "What does «more controlled» suggest in the 2050 text?",
      "o": [
       "the writer has less freedom",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "حرية أقلّ."
     },
-    {
+    { "a": 0,
      "q": "Which ending would best match the 2050 text's theme?",
      "o": [
       "a reflective final line about staying human",
@@ -804,7 +804,7 @@ registerLesson({
   {
    "name": "Emotion and voice",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «I hope I don’t forget how to be human» express?",
      "o": [
       "أمل في الحفاظ على الإنسانية",
@@ -814,7 +814,7 @@ registerLesson({
      ],
      "e": "From the book, page 80."
     },
-    {
+    { "a": 0,
      "q": "Which words in the 2050 text show the writer's feelings?",
      "o": [
       "«I miss», «I wonder», «I hope»",
@@ -824,7 +824,7 @@ registerLesson({
      ],
      "e": "أفعال المشاعر."
     },
-    {
+    { "a": 0,
      "q": "What emotion does the writer express about technology?",
      "o": [
       "mixed: grateful but worried",
@@ -834,7 +834,7 @@ registerLesson({
      ],
      "e": "مشاعر مختلطة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence has the strongest emotional voice?",
      "o": [
       "I miss the feeling of doing things for myself.",
@@ -844,7 +844,7 @@ registerLesson({
      ],
      "e": "جملة عاطفية."
     },
-    {
+    { "a": 0,
      "q": "In Lesson 4, how is emotion shown in the children's reaction?",
      "o": [
       "through gasps, smiles and wide eyes",
@@ -854,7 +854,7 @@ registerLesson({
      ],
      "e": "اللهفات والابتسامات."
     },
-    {
+    { "a": 0,
      "q": "Why is a first-person narrative often emotional?",
      "o": [
       "the reader sees the writer's inner thoughts",
@@ -864,7 +864,7 @@ registerLesson({
      ],
      "e": "لأنه يكشف الأفكار الداخلية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows uncertainty?",
      "o": [
       "Sometimes I wonder if I'm thinking less on my own.",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "التساؤل يعبّر عن الشك."
     },
-    {
+    { "a": 0,
      "q": "Which adjective best describes the voice of the 2050 text?",
      "o": [
       "reflective",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "تأمّلي."
     },
-    {
+    { "a": 0,
      "q": "What does «I hope I don't forget how to be human» express?",
      "o": [
       "a wish about the future",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "تمنٍّ للمستقبل."
     },
-    {
+    { "a": 0,
      "q": "How can a writer make a narrative voice feel honest?",
      "o": [
       "by including real doubts and feelings",
@@ -909,7 +909,7 @@ registerLesson({
   {
    "name": "Language: vocabulary and tense",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «controlled» mean in «everything is more controlled»?",
      "o": [
       "managed and limited by someone else",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "مُتحكَّم فيه."
     },
-    {
+    { "a": 0,
      "q": "What does «instantly» mean?",
      "o": [
       "immediately",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "فورًا."
     },
-    {
+    { "a": 0,
      "q": "What does «guide» mean in «she asks questions to guide me»?",
      "o": [
       "show the way or help someone think",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "يرشد."
     },
-    {
+    { "a": 0,
      "q": "What does «get lost in a real book» mean?",
      "o": [
       "become deeply absorbed in reading",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "الاستغراق في القراءة."
     },
-    {
+    { "a": 0,
      "q": "Which tense does the 2050 text mostly use?",
      "o": [
       "the present simple",
@@ -959,7 +959,7 @@ registerLesson({
      ],
      "e": "المضارع البسيط لوصف المستقبل."
     },
-    {
+    { "a": 0,
      "q": "Why does the text use the present simple for 2050?",
      "o": [
       "to make the future feel immediate and real",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "لجعل المستقبل ملموسًا."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «emotion» is ...",
      "o": [
       "emotional",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "emotional."
     },
-    {
+    { "a": 0,
      "q": "The noun from «describe» is ...",
      "o": [
       "description",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "description."
     },
-    {
+    { "a": 0,
      "q": "The adverb from «instant» is ...",
      "o": [
       "instantly",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "instantly."
     },
-    {
+    { "a": 0,
      "q": "In «Life in the Year 2050: My AI Assistant»: which collocation is correct?",
      "o": [
       "plan my day",
@@ -1014,7 +1014,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: how many characteristics of narrative writing are listed?",
      "o": [
       "seven",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "سبع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the setting of the 2050 text?",
      "o": [
       "the year 2050, at home and at school",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "٢٠٥٠."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which point of view does the 2050 text use?",
      "o": [
       "first person",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "المتكلّم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the assistant's role with homework?",
      "o": [
       "she guides with questions",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "ترشد بأسئلة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which is a theme, not a plot detail?",
      "o": [
       "technology should not replace being human",
@@ -1064,7 +1064,7 @@ registerLesson({
      ],
      "e": "الرسالة لا التفصيل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what makes narrative writing different from a report?",
      "o": [
       "it tells a story with characters and events",
@@ -1074,7 +1074,7 @@ registerLesson({
      ],
      "e": "السرد يحكي قصة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence uses the third person?",
      "o": [
       "Amina tells stories in a café.",
@@ -1084,7 +1084,7 @@ registerLesson({
      ],
      "e": "third person."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does the writer miss most?",
      "o": [
       "doing things personally",
@@ -1094,7 +1094,7 @@ registerLesson({
      ],
      "e": "فعل الأشياء بنفسه."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the writing task asks for ...",
      "o": [
       "a narrative about a day in 2050, 180–200 words",
@@ -1104,7 +1104,7 @@ registerLesson({
      ],
      "e": "قصة عن يوم في ٢٠٥٠."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Life in the Year 2050: My AI Assistant»: Lesson 5 belongs to the unit ...",
      "o": [
       "From Muscles to Mindset",

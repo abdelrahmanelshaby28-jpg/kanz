@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Vocabulary: synonyms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The synonym of «rewarding» is ...",
      "o": [
       "fulfilling",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "fulfilling / satisfying."
     },
-    {
+    { "a": 0,
      "q": "Another synonym of «rewarding» in the review is ...",
      "o": [
       "satisfying",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "satisfying."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «efficiency» is ...",
      "o": [
       "productivity",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "productivity."
     },
-    {
+    { "a": 0,
      "q": "Another synonym of «efficiency» is ...",
      "o": [
       "effectiveness",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "effectiveness."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «sophisticated» (a security system) is ...",
      "o": [
       "advanced",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "advanced."
     },
-    {
+    { "a": 0,
      "q": "Another synonym of «sophisticated» is ...",
      "o": [
       "complex",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "complex."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «mitigate» is ...",
      "o": [
       "lessen",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "lessen."
     },
-    {
+    { "a": 0,
      "q": "Another synonym of «mitigate» is ...",
      "o": [
       "reduce",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "reduce."
     },
-    {
+    { "a": 0,
      "q": "«Automated» is the antonym of ...",
      "o": [
       "manual",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "manual."
     },
-    {
+    { "a": 0,
      "q": "Another antonym of «automated» is ...",
      "o": [
       "hand-operated",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Vocabulary: choose the correct answer",
    "questions": [
-    {
+    { "a": 0,
      "q": "The school year always ...... with an opening ceremony.",
      "o": [
       "kicks off",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "kicks off."
     },
-    {
+    { "a": 0,
      "q": "Nurses usually work in an 8-hour ...... .",
      "o": [
       "shift",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "shift."
     },
-    {
+    { "a": 0,
      "q": "The atmosphere in the office had a positive ...... after the big announcement.",
      "o": [
       "buzz",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "buzz."
     },
-    {
+    { "a": 0,
      "q": "Paramedics are trained to ...... first aid quickly.",
      "o": [
       "administer",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "administer."
     },
-    {
+    { "a": 0,
      "q": "Pay close ...... to the teacher's instructions.",
      "o": [
       "attention",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "attention."
     },
-    {
+    { "a": 0,
      "q": "The hospital received many patients after the ...... .",
      "o": [
       "emergency",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "emergency."
     },
-    {
+    { "a": 0,
      "q": "The ...... of the accident was taken to the ER.",
      "o": [
       "victim",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "victim."
     },
-    {
+    { "a": 0,
      "q": "The fire caused complete ...... in the market.",
      "o": [
       "chaos",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "chaos."
     },
-    {
+    { "a": 0,
      "q": "Seeing children suffer is truly ...... .",
      "o": [
       "heartbreaking",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "heartbreaking."
     },
-    {
+    { "a": 0,
      "q": "The old bridge might ...... if we don't repair it.",
      "o": [
       "collapse",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Vocabulary: more items",
    "questions": [
-    {
+    { "a": 0,
      "q": "If someone stops breathing, you might need to perform ...... .",
      "o": [
       "CPR",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "CPR."
     },
-    {
+    { "a": 0,
      "q": "She lost ...... during the surgery but regained it later.",
      "o": [
       "consciousness",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "consciousness."
     },
-    {
+    { "a": 0,
      "q": "She broke her ...... while skiing.",
      "o": [
       "collarbone",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "collarbone."
     },
-    {
+    { "a": 0,
      "q": "The child ...... her mother's hand tightly while crossing the road.",
      "o": [
       "grabbed",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "grabbed."
     },
-    {
+    { "a": 0,
      "q": "The new project's ...... is to help rural farmers.",
      "o": [
       "scope",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "scope."
     },
-    {
+    { "a": 0,
      "q": "The Ming ...... ruled China for centuries.",
      "o": [
       "dynasty",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "dynasty."
     },
-    {
+    { "a": 0,
      "q": "Workers used a ...... to lift the heavy stone.",
      "o": [
       "lever",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "lever."
     },
-    {
+    { "a": 0,
      "q": "Roads and bridges are part of a country's ...... .",
      "o": [
       "infrastructure",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "infrastructure."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a piece of equipment that helps you lift heavy things»?",
      "o": [
       "lever",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "lever."
     },
-    {
+    { "a": 0,
      "q": "Which word means «the range or extent of a subject or project»?",
      "o": [
       "scope",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Reported statements",
    "questions": [
-    {
+    { "a": 0,
      "q": "«I am studying English now,» she said. → She said ...",
      "o": [
       "she was studying English then",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "was studying … then."
     },
-    {
+    { "a": 0,
      "q": "«We live in Cairo,» they told me. → They told me ...",
      "o": [
       "they lived in Cairo",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "lived."
     },
-    {
+    { "a": 0,
      "q": "«I will call you tomorrow,» he promised. → He promised ...",
      "o": [
       "he would call me the next day",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "would … the next day."
     },
-    {
+    { "a": 0,
      "q": "في جملة الكتاب: «We can protect our future by embracing sustainable practices…» — ما نوع (can protect) بعد النقل؟",
      "o": [
       "could protect",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 47–50."
     },
-    {
+    { "a": 0,
      "q": "In reported speech, «tomorrow» usually becomes ...",
      "o": [
       "the next day / the following day",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "the next day."
     },
-    {
+    { "a": 0,
      "q": "In reported speech, «now» usually becomes ...",
      "o": [
       "then",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "then."
     },
-    {
+    { "a": 0,
      "q": "In reported speech, «today» usually becomes ...",
      "o": [
       "that day",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "that day."
     },
-    {
+    { "a": 0,
      "q": "«He said he ...... me the next day.» (will → ?)",
      "o": [
       "would call",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "would call."
     },
-    {
+    { "a": 0,
      "q": "Which verb needs an object before «that»?",
      "o": [
       "tell",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "tell sb that."
     },
-    {
+    { "a": 0,
      "q": "«He ...... that he was tired.»",
      "o": [
       "said",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Reported orders and requests",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Don't be late,» my mother told me. → My mother told me ...",
      "o": [
       "not to be late",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "not to be late."
     },
-    {
+    { "a": 0,
      "q": "The teacher asked us ...... quiet.",
      "o": [
       "to be",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "to be."
     },
-    {
+    { "a": 0,
      "q": "He told me ...... that button.",
      "o": [
       "not to touch",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "not to touch."
     },
-    {
+    { "a": 0,
      "q": "They asked us ...... the project.",
      "o": [
       "to do",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "to do."
     },
-    {
+    { "a": 0,
      "q": "Which reported order is correct (not to be late)?",
      "o": [
       "He told me not to be late.",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "tell sb not to."
     },
-    {
+    { "a": 0,
      "q": "Which reported order is correct (ask sb to do)?",
      "o": [
       "They asked us to do the project.",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "ask sb to do."
     },
-    {
+    { "a": 0,
      "q": "Which reported order is correct (ask sb to help)?",
      "o": [
       "He asked me to help him.",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "ask sb to help."
     },
-    {
+    { "a": 0,
      "q": "Which reported statement is correct?",
      "o": [
       "He told me that he would come the next day.",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "would come."
     },
-    {
+    { "a": 0,
      "q": "To report a request, we use ...",
      "o": [
       "ask / tell + object + to + infinitive",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "to + inf."
     },
-    {
+    { "a": 0,
      "q": "To report a negative order, we use ...",
      "o": [
       "not to + infinitive",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Modals",
    "questions": [
-    {
+    { "a": 0,
      "q": "«He must be the new teacher.» The modal «must» shows ...",
      "o": [
       "strong deduction",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "استنتاج قوي."
     },
-    {
+    { "a": 0,
      "q": "«That ...... be his bag — it's too small.»",
      "o": [
       "can't",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "can't = استحالة."
     },
-    {
+    { "a": 0,
      "q": "«She might be at the library.» Here «might» expresses ...",
      "o": [
       "possibility",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "احتمال."
     },
-    {
+    { "a": 0,
      "q": "Which modal expresses obligation?",
      "o": [
       "must",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "must."
     },
-    {
+    { "a": 0,
      "q": "Which modal expresses permission?",
      "o": [
       "may",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "may."
     },
-    {
+    { "a": 0,
      "q": "Which modal expresses advice?",
      "o": [
       "should",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "should."
     },
-    {
+    { "a": 0,
      "q": "«She might ...... the answer.»",
      "o": [
       "know",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "might + inf."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with «might» is correct?",
      "o": [
       "She might know the answer.",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "might + base."
     },
-    {
+    { "a": 0,
      "q": "«He ...... be at home; the lights are off.»",
      "o": [
       "can't",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "استحالة."
     },
-    {
+    { "a": 0,
      "q": "«You ...... see a doctor if the pain continues.» (advice)",
      "o": [
       "should",
@@ -700,7 +700,7 @@ registerLesson({
   {
    "name": "Passive and tenses",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The project ...... by engineers at the moment.»",
      "o": [
       "is being designed",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "is being designed."
     },
-    {
+    { "a": 0,
      "q": "«This machine ...... the clothes automatically.»",
      "o": [
       "washes",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "washes."
     },
-    {
+    { "a": 0,
      "q": "The passive form «is being designed» is ...",
      "o": [
       "present continuous passive",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "مضارع مستمر مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«The ward ...... every morning.» (passive, present simple)",
      "o": [
       "is cleaned",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "is cleaned."
     },
-    {
+    { "a": 0,
      "q": "«Machines increase efficiency and accuracy in tasks.» This sentence is ...",
      "o": [
       "active",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "Which is the correct passive of «They have built a new hospital»?",
      "o": [
       "A new hospital has been built.",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "has been built."
     },
-    {
+    { "a": 0,
      "q": "«Modern devices ...... communication.»",
      "o": [
       "streamline",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "جمع → streamline."
     },
-    {
+    { "a": 0,
      "q": "Which tense is used for a fact or general truth?",
      "o": [
       "present simple",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "المضارع البسيط."
     },
-    {
+    { "a": 0,
      "q": "«Automate complex tasks» means ...",
      "o": [
       "make them work automatically",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "أتمتة."
     },
-    {
+    { "a": 0,
      "q": "«Significantly ...... productivity» : which form fits?",
      "o": [
       "enhancing",
@@ -805,7 +805,7 @@ registerLesson({
   {
    "name": "Translation practice",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Machines increase efficiency and accuracy in tasks, reducing human effort and error.» The best Arabic meaning is ...",
      "o": [
       "تعمل الآلات على زيادة الكفاءة والدقة في المهام، مما يقلل من الجهد البشري والخطأ",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "زيادة الكفاءة وتقليل الجهد."
     },
-    {
+    { "a": 0,
      "q": "«Modern devices are essential because they streamline communication.» «essential» means ...",
      "o": [
       "very important / necessary",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "ضروري."
     },
-    {
+    { "a": 0,
      "q": "«instant access to information» means ...",
      "o": [
       "immediate access",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "وصول فوري."
     },
-    {
+    { "a": 0,
      "q": "«automate complex tasks» in Arabic is ...",
      "o": [
       "أتمتة المهام المعقدة",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "أتمتة."
     },
-    {
+    { "a": 0,
      "q": "«quality of life» means ...",
      "o": [
       "جودة الحياة",
@@ -855,7 +855,7 @@ registerLesson({
      ],
      "e": "جودة الحياة."
     },
-    {
+    { "a": 0,
      "q": "«We can protect our future by adopting sustainable practices.» «sustainable» means ...",
      "o": [
       "مستدامة",
@@ -865,7 +865,7 @@ registerLesson({
      ],
      "e": "مستدامة."
     },
-    {
+    { "a": 0,
      "q": "«reducing pollution» in Arabic is ...",
      "o": [
       "الحد من التلوث",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "الحد من التلوث."
     },
-    {
+    { "a": 0,
      "q": "«conserving natural resources» في نص الكتاب تعني ...",
      "o": [
       "الحفاظ على الموارد الطبيعية",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 47–50."
     },
-    {
+    { "a": 0,
      "q": "«taking action against climate change» في نص الكتاب تعني ...",
      "o": [
       "اتخاذ إجراءات ضد تغير المناخ",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 47–50."
     },
-    {
+    { "a": 0,
      "q": "A good translation must be ...",
      "o": [
       "accurate in meaning and natural in the target language",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which unit does «Inside the World of Care» belong to?",
      "o": [
       "Unit 1",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "الوحدة ١."
     },
-    {
+    { "a": 0,
      "q": "Which unit is about machines and technology?",
      "o": [
       "Unit 2",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "الوحدة ٢."
     },
-    {
+    { "a": 0,
      "q": "Which unit is about protecting nature?",
      "o": [
       "Unit 3",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "الوحدة ٣."
     },
-    {
+    { "a": 0,
      "q": "The grammar focus of Unit 1 is ...",
      "o": [
       "Present Perfect Simple and Continuous",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "المضارع التام."
     },
-    {
+    { "a": 0,
      "q": "Reported speech of «I am tired» (he said) is ...",
      "o": [
       "he said he was tired",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "was tired."
     },
-    {
+    { "a": 0,
      "q": "«She asked me ...... the window.»",
      "o": [
       "to close",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "to close."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 47: «Review 1 covers Units 1–3, ...... “Inside the World of Care”.»",
      "o": [
       "including",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "From the book, page 47."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 47: «We can protect our future by embracing ...... practices, reducing pollution, conserving natural resources, and taking action against climate change.»",
      "o": [
       "sustainable",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "From the book, page 47."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 47: «Machines increase ...... and accuracy in tasks, reducing human effort and error during industrial processes and daily life activities.»",
      "o": [
       "efficiency",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "From the book, page 47."
     },
-    {
+    { "a": 0,
      "q": "Review 1 covers ...",
      "o": [
       "Units 1–3",

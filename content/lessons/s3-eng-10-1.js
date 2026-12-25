@@ -81,7 +81,7 @@ registerLesson({
   {
    "name": "Before you start (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The passage says kindness is a ... language.",
      "o": [
       "universal",
@@ -91,7 +91,7 @@ registerLesson({
      ],
      "e": "universal."
     },
-    {
+    { "a": 0,
      "q": "How kindness is expressed depends on ...",
      "o": [
       "culture",
@@ -101,7 +101,7 @@ registerLesson({
      ],
      "e": "الثقافة."
     },
-    {
+    { "a": 0,
      "q": "What stays the same behind every kind act?",
      "o": [
       "care, respect and connection",
@@ -111,7 +111,7 @@ registerLesson({
      ],
      "e": "المعنى."
     },
-    {
+    { "a": 0,
      "q": "In Japan, people often ... when greeting each other.",
      "o": [
       "bow",
@@ -121,7 +121,7 @@ registerLesson({
      ],
      "e": "الانحناء."
     },
-    {
+    { "a": 0,
      "q": "In India, guests are often treated like ...",
      "o": [
       "family",
@@ -131,7 +131,7 @@ registerLesson({
      ],
      "e": "كأفراد الأسرة."
     },
-    {
+    { "a": 0,
      "q": "In many Middle Eastern cultures, offering tea or coffee shows ...",
      "o": [
       "welcome and respect",
@@ -141,7 +141,7 @@ registerLesson({
      ],
      "e": "الترحيب والاحترام."
     },
-    {
+    { "a": 0,
      "q": "In Western countries, kindness is often expressed ...",
      "o": [
       "verbally",
@@ -151,7 +151,7 @@ registerLesson({
      ],
      "e": "بالكلام."
     },
-    {
+    { "a": 0,
      "q": "Which is an act of charity mentioned in the text?",
      "o": [
       "volunteering",
@@ -161,7 +161,7 @@ registerLesson({
      ],
      "e": "التطوّع."
     },
-    {
+    { "a": 0,
      "q": "A guest in a Middle Eastern home should never leave without ...",
      "o": [
       "being offered something",
@@ -171,7 +171,7 @@ registerLesson({
      ],
      "e": "أن يُقدَّم له شيء."
     },
-    {
+    { "a": 0,
      "q": "What is the heart of kindness, according to the text?",
      "o": [
       "the same everywhere",
@@ -186,7 +186,7 @@ registerLesson({
   {
    "name": "Reading: main idea and detail",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the main idea of the passage — in «Expressions of Kindness Around the World»?",
      "o": [
       "Kindness has different forms across countries but shares the same meaning.",
@@ -196,7 +196,7 @@ registerLesson({
      ],
      "e": "الفكرة الرئيسة."
     },
-    {
+    { "a": 0,
      "q": "In Japan, one common way of showing kindness is ...",
      "o": [
       "giving small gifts when visiting",
@@ -206,7 +206,7 @@ registerLesson({
      ],
      "e": "هدايا صغيرة."
     },
-    {
+    { "a": 0,
      "q": "What is strongly valued as a form of kindness in Western countries?",
      "o": [
       "compliments and volunteering",
@@ -216,7 +216,7 @@ registerLesson({
      ],
      "e": "المجاملة والتطوّع."
     },
-    {
+    { "a": 0,
      "q": "Which country's kindness is described as «politeness and small acts of service»?",
      "o": [
       "Japan",
@@ -226,7 +226,7 @@ registerLesson({
      ],
      "e": "اليابان."
     },
-    {
+    { "a": 0,
      "q": "Which country's kindness is described as hospitality where guests are served before the host eats?",
      "o": [
       "India",
@@ -236,7 +236,7 @@ registerLesson({
      ],
      "e": "الهند."
     },
-    {
+    { "a": 0,
      "q": "In the Middle East, what is offered to a guest as a sign of welcome?",
      "o": [
       "tea or coffee",
@@ -246,7 +246,7 @@ registerLesson({
      ],
      "e": "شاي أو قهوة."
     },
-    {
+    { "a": 0,
      "q": "What kind of acts are «highly valued» in the West besides words?",
      "o": [
       "acts of charity",
@@ -256,7 +256,7 @@ registerLesson({
      ],
      "e": "الأعمال الخيرية."
     },
-    {
+    { "a": 0,
      "q": "The writer says human connection grows stronger when we ...",
      "o": [
       "choose to be kind",
@@ -266,7 +266,7 @@ registerLesson({
      ],
      "e": "نختار اللطف."
     },
-    {
+    { "a": 0,
      "q": "What is the writer's attitude to different customs?",
      "o": [
       "respectful: customs differ but the meaning is the same",
@@ -276,7 +276,7 @@ registerLesson({
      ],
      "e": "احترام الاختلاف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the passage?",
      "o": [
       "Kindness is universal, though its forms vary from culture to culture.",
@@ -291,7 +291,7 @@ registerLesson({
   {
    "name": "Vocabulary: match the words (3a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which meaning matches «politeness»?",
      "o": [
       "respectful and well-mannered behaviour",
@@ -301,7 +301,7 @@ registerLesson({
      ],
      "e": "التأدّب."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «hospitality»?",
      "o": [
       "friendly and welcoming treatment of guests",
@@ -311,7 +311,7 @@ registerLesson({
      ],
      "e": "الضيافة."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «gesture»?",
      "o": [
       "a movement or action that expresses a feeling",
@@ -321,7 +321,7 @@ registerLesson({
      ],
      "e": "الإيماءة."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «compliment»?",
      "o": [
       "a positive remark about someone",
@@ -331,7 +331,7 @@ registerLesson({
      ],
      "e": "المجاملة."
     },
-    {
+    { "a": 0,
      "q": "Which meaning matches «generosity»?",
      "o": [
       "the quality of giving more than expected",
@@ -341,7 +341,7 @@ registerLesson({
      ],
      "e": "الكرم."
     },
-    {
+    { "a": 0,
      "q": "Which word means «a kind and caring person, thinking about what someone needs»?",
      "o": [
       "thoughtful",
@@ -351,7 +351,7 @@ registerLesson({
      ],
      "e": "thoughtful."
     },
-    {
+    { "a": 0,
      "q": "What does «complimenting someone» mean in the text?",
      "o": [
       "إطراء شخص بكلام إيجابي",
@@ -361,7 +361,7 @@ registerLesson({
      ],
      "e": "From the book, page 58."
     },
-    {
+    { "a": 0,
      "q": "Which word is the opposite of «rudeness»?",
      "o": [
       "politeness",
@@ -371,7 +371,7 @@ registerLesson({
      ],
      "e": "politeness."
     },
-    {
+    { "a": 0,
      "q": "Which word describes giving money or help to people in need?",
      "o": [
       "charity",
@@ -381,7 +381,7 @@ registerLesson({
      ],
      "e": "charity."
     },
-    {
+    { "a": 0,
      "q": "Which word describes the link between people?",
      "o": [
       "connection",
@@ -396,7 +396,7 @@ registerLesson({
   {
    "name": "Culture facts",
    "questions": [
-    {
+    { "a": 0,
      "q": "Bowing when greeting someone is common in ...",
      "o": [
       "Japan",
@@ -406,7 +406,7 @@ registerLesson({
      ],
      "e": "اليابان."
     },
-    {
+    { "a": 0,
      "q": "Bringing sweets when visiting someone's home is common in ...",
      "o": [
       "Japan",
@@ -416,7 +416,7 @@ registerLesson({
      ],
      "e": "اليابان."
     },
-    {
+    { "a": 0,
      "q": "Treating guests like family and serving them generously is central in ...",
      "o": [
       "India",
@@ -426,7 +426,7 @@ registerLesson({
      ],
      "e": "الهند."
     },
-    {
+    { "a": 0,
      "q": "Offering tea or coffee to a guest is a sign of welcome in ...",
      "o": [
       "many Middle Eastern cultures",
@@ -436,7 +436,7 @@ registerLesson({
      ],
      "e": "الشرق الأوسط."
     },
-    {
+    { "a": 0,
      "q": "Saying «thank you» and giving compliments are common ways of showing care in ...",
      "o": [
       "Western countries",
@@ -446,7 +446,7 @@ registerLesson({
      ],
      "e": "الغرب."
     },
-    {
+    { "a": 0,
      "q": "In Japan, small gestures like bowing carry deep meaning about ...",
      "o": [
       "respect and thoughtfulness",
@@ -456,7 +456,7 @@ registerLesson({
      ],
      "e": "الاحترام."
     },
-    {
+    { "a": 0,
      "q": "In India, guests are sometimes served ... the host eats.",
      "o": [
       "before",
@@ -466,7 +466,7 @@ registerLesson({
      ],
      "e": "قبل المضيف."
     },
-    {
+    { "a": 0,
      "q": "Which culture is described as expressing kindness «verbally»?",
      "o": [
       "Western",
@@ -476,7 +476,7 @@ registerLesson({
      ],
      "e": "الغربية."
     },
-    {
+    { "a": 0,
      "q": "Which of these is NOT mentioned as a Japanese kindness?",
      "o": [
       "serving guests before the host eats",
@@ -486,7 +486,7 @@ registerLesson({
      ],
      "e": "الأكل قبل المضيف هندي."
     },
-    {
+    { "a": 0,
      "q": "What does the writer say about customs in different countries?",
      "o": [
       "They are different, but the heart of kindness is the same.",
@@ -556,7 +556,7 @@ registerLesson({
   {
    "name": "Answer the questions (3d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "How is kindness expressed in Japan, according to the passage?",
      "o": [
       "through politeness, bowing and small gifts",
@@ -566,7 +566,7 @@ registerLesson({
      ],
      "e": "اللباقة والانحناء والهدايا."
     },
-    {
+    { "a": 0,
      "q": "Why is food often used to show kindness?",
      "o": [
       "because sharing food expresses warmth and honour",
@@ -576,7 +576,7 @@ registerLesson({
      ],
      "e": "لأن المشاركة تعبير عن الدفء."
     },
-    {
+    { "a": 0,
      "q": "Which example of kindness does the passage give for India?",
      "o": [
       "guests treated like family and served generously",
@@ -586,7 +586,7 @@ registerLesson({
      ],
      "e": "الضيوف كالأسرة."
     },
-    {
+    { "a": 0,
      "q": "Which example of kindness does the passage give for the West?",
      "o": [
       "saying thank you and volunteering",
@@ -596,7 +596,7 @@ registerLesson({
      ],
      "e": "الشكر والتطوّع."
     },
-    {
+    { "a": 0,
      "q": "What is the writer's main purpose in this passage?",
      "o": [
       "to show that kindness takes different forms across cultures",
@@ -606,7 +606,7 @@ registerLesson({
      ],
      "e": "بيان تنوّع الصور."
     },
-    {
+    { "a": 0,
      "q": "What does «it is common to bring a small gift» mean?",
      "o": [
       "many people do it",
@@ -616,7 +616,7 @@ registerLesson({
      ],
      "e": "شائع."
     },
-    {
+    { "a": 0,
      "q": "What does «guests are treated like family» suggest?",
      "o": [
       "they receive warmth and care",
@@ -626,7 +626,7 @@ registerLesson({
      ],
      "e": "دفء ورعاية."
     },
-    {
+    { "a": 0,
      "q": "Which detail shows that kindness can be silent?",
      "o": [
       "bowing and small acts of service",
@@ -636,7 +636,7 @@ registerLesson({
      ],
      "e": "أفعال صامتة."
     },
-    {
+    { "a": 0,
      "q": "What connects all the examples in the passage?",
      "o": [
       "care, respect and connection",
@@ -646,7 +646,7 @@ registerLesson({
      ],
      "e": "المعنى المشترك."
     },
-    {
+    { "a": 0,
      "q": "What would be a good title for the passage?",
      "o": [
       "One Kindness, Many Customs",
@@ -661,7 +661,7 @@ registerLesson({
   {
    "name": "Word forms and collocations",
    "questions": [
-    {
+    { "a": 0,
      "q": "The adjective from «politeness» is ...",
      "o": [
       "polite",
@@ -671,7 +671,7 @@ registerLesson({
      ],
      "e": "polite."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «hospitality» is ...",
      "o": [
       "hospitable",
@@ -681,7 +681,7 @@ registerLesson({
      ],
      "e": "hospitable."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «generosity» is ...",
      "o": [
       "generous",
@@ -691,7 +691,7 @@ registerLesson({
      ],
      "e": "generous."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «thoughtfulness» is ...",
      "o": [
       "thoughtful",
@@ -701,7 +701,7 @@ registerLesson({
      ],
      "e": "thoughtful."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «kindness» is correct?",
      "o": [
       "show kindness",
@@ -711,7 +711,7 @@ registerLesson({
      ],
      "e": "show kindness."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «compliment» is correct?",
      "o": [
       "offer a compliment",
@@ -721,7 +721,7 @@ registerLesson({
      ],
      "e": "offer/pay a compliment."
     },
-    {
+    { "a": 0,
      "q": "Which collocation about guests is correct?",
      "o": [
       "treat guests like family",
@@ -731,7 +731,7 @@ registerLesson({
      ],
      "e": "treat … like family."
     },
-    {
+    { "a": 0,
      "q": "Which collocation with «kindness» as a verb object is correct?",
      "o": [
       "express kindness",
@@ -741,7 +741,7 @@ registerLesson({
      ],
      "e": "express kindness."
     },
-    {
+    { "a": 0,
      "q": "The adverb from «generous» is ...",
      "o": [
       "generously",
@@ -751,7 +751,7 @@ registerLesson({
      ],
      "e": "generously."
     },
-    {
+    { "a": 0,
      "q": "The noun from «connect» is ...",
      "o": [
       "connection",
@@ -766,7 +766,7 @@ registerLesson({
   {
    "name": "Prepositions and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "Kindness is often shown ... small acts of service.",
      "o": [
       "through",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "through."
     },
-    {
+    { "a": 0,
      "q": "It is common to bring a gift when visiting someone's home ... Japan.",
      "o": [
       "in",
@@ -786,7 +786,7 @@ registerLesson({
      ],
      "e": "in Japan."
     },
-    {
+    { "a": 0,
      "q": "Guests are often served ... the host eats.",
      "o": [
       "before",
@@ -796,7 +796,7 @@ registerLesson({
      ],
      "e": "before."
     },
-    {
+    { "a": 0,
      "q": "Kindness is strongly connected ... hospitality in the Middle East.",
      "o": [
       "to",
@@ -806,7 +806,7 @@ registerLesson({
      ],
      "e": "connected to/with."
     },
-    {
+    { "a": 0,
      "q": "Offering tea is a way ... showing welcome.",
      "o": [
       "of",
@@ -816,7 +816,7 @@ registerLesson({
      ],
      "e": "a way of + V-ing."
     },
-    {
+    { "a": 0,
      "q": "A guest should never leave ... being offered something.",
      "o": [
       "without",
@@ -826,7 +826,7 @@ registerLesson({
      ],
      "e": "without + V-ing."
     },
-    {
+    { "a": 0,
      "q": "No matter where we come ... , kindness matters.",
      "o": [
       "from",
@@ -836,7 +836,7 @@ registerLesson({
      ],
      "e": "come from."
     },
-    {
+    { "a": 0,
      "q": "The meaning ... it remains the same.",
      "o": [
       "behind",
@@ -846,7 +846,7 @@ registerLesson({
      ],
      "e": "behind."
     },
-    {
+    { "a": 0,
      "q": "Kindness is expressed ... different ways.",
      "o": [
       "in",
@@ -856,7 +856,7 @@ registerLesson({
      ],
      "e": "in different ways."
     },
-    {
+    { "a": 0,
      "q": "Acts of charity are highly valued ... Western countries.",
      "o": [
       "in",
@@ -871,7 +871,7 @@ registerLesson({
   {
    "name": "Kindness in everyday situations",
    "questions": [
-    {
+    { "a": 0,
      "q": "A visitor brings a box of sweets to your home. In Japan this would be seen as ...",
      "o": [
       "a thoughtful gesture",
@@ -881,7 +881,7 @@ registerLesson({
      ],
      "e": "لفتة مراعية."
     },
-    {
+    { "a": 0,
      "q": "Your guest arrives and you immediately put the kettle on. This shows ...",
      "o": [
       "hospitality",
@@ -891,7 +891,7 @@ registerLesson({
      ],
      "e": "الضيافة."
     },
-    {
+    { "a": 0,
      "q": "You tell a classmate their drawing is beautiful. You are giving a ...",
      "o": [
       "compliment",
@@ -901,7 +901,7 @@ registerLesson({
      ],
      "e": "مجاملة."
     },
-    {
+    { "a": 0,
      "q": "You spend your Saturday helping at a food bank without pay. This is ...",
      "o": [
       "volunteering",
@@ -911,7 +911,7 @@ registerLesson({
      ],
      "e": "تطوّع."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a small act of service?",
      "o": [
       "He carried the old man's bags upstairs.",
@@ -921,7 +921,7 @@ registerLesson({
      ],
      "e": "خدمة صغيرة."
     },
-    {
+    { "a": 0,
      "q": "What does the text say a guest should never do in a Middle Eastern home?",
      "o": [
       "يغادر دون أن يُعرض عليه شيء",
@@ -931,7 +931,7 @@ registerLesson({
      ],
      "e": "From the book, page 58."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «thoughtful» correctly?",
      "o": [
       "It was thoughtful of you to call and check on me.",
@@ -941,7 +941,7 @@ registerLesson({
      ],
      "e": "مراعاة."
     },
-    {
+    { "a": 0,
      "q": "In Japan, what do people often bring when visiting someone’s home?",
      "o": [
       "a small gift like sweets",
@@ -951,7 +951,7 @@ registerLesson({
      ],
      "e": "From the book, page 58."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best shows «connection» between people?",
      "o": [
       "They talked for hours and felt like old friends.",
@@ -961,7 +961,7 @@ registerLesson({
      ],
      "e": "تواصل."
     },
-    {
+    { "a": 0,
      "q": "Which action would be unusual in most cultures?",
      "o": [
       "refusing to greet a guest at all",
@@ -976,7 +976,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: in which country is bowing a common greeting?",
      "o": [
       "Japan",
@@ -986,7 +986,7 @@ registerLesson({
      ],
      "e": "اليابان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what do Middle Eastern hosts offer guests?",
      "o": [
       "tea or coffee",
@@ -996,7 +996,7 @@ registerLesson({
      ],
      "e": "شاي أو قهوة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is «hospitality»?",
      "o": [
       "friendly and welcoming treatment of guests",
@@ -1006,7 +1006,7 @@ registerLesson({
      ],
      "e": "الضيافة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is a «compliment»?",
      "o": [
       "a positive remark about someone",
@@ -1016,7 +1016,7 @@ registerLesson({
      ],
      "e": "المجاملة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: kindness in the West is often expressed ...",
      "o": [
       "verbally",
@@ -1026,7 +1026,7 @@ registerLesson({
      ],
      "e": "بالكلام."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the main idea of the passage is that kindness ...",
      "o": [
       "takes different forms but has one meaning",
@@ -1036,7 +1036,7 @@ registerLesson({
      ],
      "e": "الفكرة الرئيسة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is «generosity»?",
      "o": [
       "the quality of giving more than expected",
@@ -1046,7 +1046,7 @@ registerLesson({
      ],
      "e": "الكرم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which act of kindness does the text value in the West?",
      "o": [
       "volunteering",
@@ -1056,7 +1056,7 @@ registerLesson({
      ],
      "e": "التطوّع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «universal language» mean?",
      "o": [
       "something understood by all people",
@@ -1066,7 +1066,7 @@ registerLesson({
      ],
      "e": "لغة عالمية."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Expressions of Kindness Around the World»: Lesson 1 belongs to the unit ...",
      "o": [
       "Peoples' Hospitality and Kindness",

@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Listening: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What food did Hend and her friends bring?",
      "o": [
       "sandwiches, chips and juice",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "ساندويتشات وبطاطس وعصير."
     },
-    {
+    { "a": 0,
      "q": "What games did they play?",
      "o": [
       "football",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "كرة القدم."
     },
-    {
+    { "a": 0,
      "q": "Where did they go in the evening?",
      "o": [
       "a restaurant",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "مطعم."
     },
-    {
+    { "a": 0,
      "q": "Why was this day unforgettable for Hend?",
      "o": [
       "she felt happy spending it with her friends",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "سعادتها مع أصدقائها."
     },
-    {
+    { "a": 0,
      "q": "Where did Hend meet her friends in the morning?",
      "o": [
       "in the park",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "في الحديقة."
     },
-    {
+    { "a": 0,
      "q": "What was the weather like?",
      "o": [
       "sunny and beautiful",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "مشمس وجميل."
     },
-    {
+    { "a": 0,
      "q": "What did they see in the lake?",
      "o": [
       "ducks swimming",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "بط يسبح."
     },
-    {
+    { "a": 0,
      "q": "How many photos did they take?",
      "o": [
       "a lot of photos",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "صورًا كثيرة."
     },
-    {
+    { "a": 0,
      "q": "How did Hend feel at the end of the day?",
      "o": [
       "happy",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "سعيدة."
     },
-    {
+    { "a": 0,
      "q": "What did they do after playing football?",
      "o": [
       "they took photos and walked by the lake",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Fill in the blanks",
    "questions": [
-    {
+    { "a": 0,
      "q": "Hend met her friends at the ... in the morning.",
      "o": [
       "park",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "الحديقة."
     },
-    {
+    { "a": 0,
      "q": "They had sandwiches, ... , and juice.",
      "o": [
       "chips",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "بطاطس."
     },
-    {
+    { "a": 0,
      "q": "The friends played football and took ... photos.",
      "o": [
       "a lot of",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "صورًا كثيرة."
     },
-    {
+    { "a": 0,
      "q": "Ducks were swimming in the ...",
      "o": [
       "lake",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "البحيرة."
     },
-    {
+    { "a": 0,
      "q": "In the evening they went to a ...",
      "o": [
       "restaurant",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "مطعم."
     },
-    {
+    { "a": 0,
      "q": "The weather was ...",
      "o": [
       "sunny",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "مشمس."
     },
-    {
+    { "a": 0,
      "q": "Hend felt ... at the end of the day.",
      "o": [
       "happy",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "سعيدة."
     },
-    {
+    { "a": 0,
      "q": "The friends played games in the ...",
      "o": [
       "park",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "الحديقة."
     },
-    {
+    { "a": 0,
      "q": "They drank ... with their food.",
      "o": [
       "juice",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "عصير."
     },
-    {
+    { "a": 0,
      "q": "The day was ... for Hend.",
      "o": [
       "unforgettable",
@@ -335,7 +335,7 @@ registerLesson({
   {
    "name": "Reported questions: rules",
    "questions": [
-    {
+    { "a": 0,
      "q": "What word order do reported questions use?",
      "o": [
       "statement order (subject before verb)",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "ترتيب الجملة الخبرية."
     },
-    {
+    { "a": 0,
      "q": "Which tense change happens in reported questions?",
      "o": [
       "usually one step back in time",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "رجوع زمني خطوة."
     },
-    {
+    { "a": 0,
      "q": "Which connecting words are used for Yes/No questions?",
      "o": [
       "if / whether",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "if / whether."
     },
-    {
+    { "a": 0,
      "q": "Which connecting words are used for Wh-questions?",
      "o": [
       "the question word itself",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "أداة السؤال نفسها."
     },
-    {
+    { "a": 0,
      "q": "What punctuation do reported questions take?",
      "o": [
       "no question mark",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "بلا علامة استفهام."
     },
-    {
+    { "a": 0,
      "q": "Which verbs introduce reported questions?",
      "o": [
       "asked, wondered, inquired",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "asked / wondered / inquired."
     },
-    {
+    { "a": 0,
      "q": "Direct: «Do you want to hang out?» Reported: ...",
      "o": [
       "She asked if I wanted to hang out.",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "if + رجوع زمني."
     },
-    {
+    { "a": 0,
      "q": "Direct: «Where did you stay?» Reported: ...",
      "o": [
       "He asked where I had stayed.",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "أداة السؤال + ماضٍ تام."
     },
-    {
+    { "a": 0,
      "q": "Why do we drop the question mark?",
      "o": [
       "because the reported sentence is a statement",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "لأنها جملة خبرية."
     },
-    {
+    { "a": 0,
      "q": "Which is correct?",
      "o": [
       "She wondered whether he was coming.",
@@ -440,7 +440,7 @@ registerLesson({
   {
    "name": "Yes/No questions → reported",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Will you come to the party?», she asked. →",
      "o": [
       "She asked if I would come to the party.",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "will → would."
     },
-    {
+    { "a": 0,
      "q": "«Have you been to that new restaurant?», he asked. →",
      "o": [
       "He asked if I had been to that new restaurant.",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "have been → had been."
     },
-    {
+    { "a": 0,
      "q": "«Did you enjoy the movie last night?», dad asked. →",
      "o": [
       "Dad asked if I had enjoyed the movie the night before.",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "did → had + p.p. وlast night → the night before."
     },
-    {
+    { "a": 0,
      "q": "«Are you free tomorrow?», she asked. →",
      "o": [
       "She asked whether I was free the next day.",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "are → was، tomorrow → the next day."
     },
-    {
+    { "a": 0,
      "q": "«Can you help me?», he asked. →",
      "o": [
       "He asked if I could help him.",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "can → could."
     },
-    {
+    { "a": 0,
      "q": "«Did you enjoy the movie last night?», dad asked. — ما الذي تصير إليه last night في الكلام المنقول؟",
      "o": [
       "the night before",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "من صفحة الكتاب ٨٨–٨٩."
     },
-    {
+    { "a": 0,
      "q": "«Will you come to the party?», she asked. — أي أداة ربط تُستخدم لنقل هذا السؤال المغلق؟",
      "o": [
       "if",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "من صفحة الكتاب ٨٨–٨٩."
     },
-    {
+    { "a": 0,
      "q": "«Have you been to that new restaurant?», he asked. — ما صيغة الفعل have been في الكلام المنقول؟",
      "o": [
       "had been",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "من صفحة الكتاب ٨٨–٨٩."
     },
-    {
+    { "a": 0,
      "q": "«Has he arrived?», she inquired. →",
      "o": [
       "She inquired whether he had arrived.",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "has arrived → had arrived."
     },
-    {
+    { "a": 0,
      "q": "Which reported form keeps the meaning of «Do you want to come?»?",
      "o": [
       "He asked whether I wanted to come.",
@@ -545,7 +545,7 @@ registerLesson({
   {
    "name": "Wh-questions → reported",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Why can't you come to the party?», she asked. →",
      "o": [
       "She asked why I couldn't come to the party.",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "can't → couldn't وترتيب خبري."
     },
-    {
+    { "a": 0,
      "q": "«How long will you be in town?», he asked. →",
      "o": [
       "He asked how long I would be in town.",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "will → would."
     },
-    {
+    { "a": 0,
      "q": "«When are you free next week?», my friend asked. →",
      "o": [
       "My friend asked when I was free the following week.",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "are → was، next week → the following week."
     },
-    {
+    { "a": 0,
      "q": "«What did Sarah ask you about the weekend plans?» In the dialog, B answers: She asked ...",
      "o": [
       "if I wanted to go hiking",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "if + رجوع زمني."
     },
-    {
+    { "a": 0,
      "q": "«What are you doing tonight?» → He asked ...",
      "o": [
       "what I was doing that night",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "are → was، tonight → that night."
     },
-    {
+    { "a": 0,
      "q": "«Where is the party?» → She asked ...",
      "o": [
       "where the party was",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "ترتيب خبري."
     },
-    {
+    { "a": 0,
      "q": "«What should I wear?» → She asked ...",
      "o": [
       "what she should wear",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "should لا تتغيّر."
     },
-    {
+    { "a": 0,
      "q": "«Have you finished it?» → He asked me ...",
      "o": [
       "if I had finished it",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "have → had."
     },
-    {
+    { "a": 0,
      "q": "Which time word changes from «now» in reported speech?",
      "o": [
       "then",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "now → then."
     },
-    {
+    { "a": 0,
      "q": "Which time word changes from «yesterday»?",
      "o": [
       "the day before",
@@ -650,7 +650,7 @@ registerLesson({
   {
    "name": "Find and correct the mistakes",
    "questions": [
-    {
+    { "a": 0,
      "q": "Correct: «She asked do I want to go shopping.»",
      "o": [
       "She asked if I wanted to go shopping.",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "if + رجوع زمني."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He asked me where did I want to eat.»",
      "o": [
       "He asked me where I wanted to eat.",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "لا قلب: where I wanted."
     },
-    {
+    { "a": 0,
      "q": "Correct: «They asked can we meet earlier.»",
      "o": [
       "They asked if we could meet earlier.",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "if + can → could."
     },
-    {
+    { "a": 0,
      "q": "Correct: «She asked me why I didn't came to the party.»",
      "o": [
       "She asked me why I hadn't come to the party.",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "hadn't + p.p. (come)."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He asked me what time is it.»",
      "o": [
       "He asked me what time it was.",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "ترتيب خبري ورجوع زمني."
     },
-    {
+    { "a": 0,
      "q": "Correct: «She asked where was I going.»",
      "o": [
       "She asked where I was going.",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "لا قلب."
     },
-    {
+    { "a": 0,
      "q": "Correct: «They asked if we will join them?»",
      "o": [
       "They asked if we would join them.",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "will → would وبلا علامة استفهام."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He asked me did I like the film.»",
      "o": [
       "He asked me if I liked the film.",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "if + ماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "Correct: «She asked why didn't I call her.»",
      "o": [
       "She asked why I hadn't called her.",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "ترتيب خبري."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He asked me where do you live.»",
      "o": [
       "He asked me where I lived.",
@@ -755,7 +755,7 @@ registerLesson({
   {
    "name": "Tense and time changes",
    "questions": [
-    {
+    { "a": 0,
      "q": "«When are you free next week?», my friend asked. — ما الذي تصير إليه next week في الكلام المنقول؟",
      "o": [
       "the following week",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "من صفحة الكتاب ٨٨–٨٩."
     },
-    {
+    { "a": 0,
      "q": "«How long will you be in town?», he asked. — ما الذي يصير إليه will في الكلام المنقول؟",
      "o": [
       "would",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "من صفحة الكتاب ٨٨–٨٩."
     },
-    {
+    { "a": 0,
      "q": "«Why can't you come to the party?», she asked. — ما الذي يصير إليه can't في الكلام المنقول؟",
      "o": [
       "couldn't",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "من صفحة الكتاب ٨٨–٨٩."
     },
-    {
+    { "a": 0,
      "q": "A: Did Hany ask you about the homework? B: Yes, he asked me ...",
      "o": [
       "if I had finished it",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "من صفحة الكتاب ٨٨–٨٩."
     },
-    {
+    { "a": 0,
      "q": "«today» in reported speech becomes ...",
      "o": [
       "that day",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "that day."
     },
-    {
+    { "a": 0,
      "q": "«tomorrow» in reported speech becomes ...",
      "o": [
       "the next day",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "the next day."
     },
-    {
+    { "a": 0,
      "q": "«here» in reported speech becomes ...",
      "o": [
       "there",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "here → there."
     },
-    {
+    { "a": 0,
      "q": "«this» in reported speech becomes ...",
      "o": [
       "that",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "this → that."
     },
-    {
+    { "a": 0,
      "q": "«must» often becomes ... in reported speech.",
      "o": [
       "had to",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "must → had to."
     },
-    {
+    { "a": 0,
      "q": "Which verb does NOT change in reported speech?",
      "o": [
       "should",
@@ -860,7 +860,7 @@ registerLesson({
   {
    "name": "Writing: reported questions in dialogs",
    "questions": [
-    {
+    { "a": 0,
      "q": "Dialog: «What did Sarah ask you about the weekend plans?» — «She asked ... (Do you want to go hiking?)»",
      "o": [
       "if I wanted to go hiking",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "if + wanted."
     },
-    {
+    { "a": 0,
      "q": "Dialog: «I heard Magdy calling you. What did he want to know?» — «He asked ... (What are you doing tonight?)»",
      "o": [
       "what I was doing that night",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "what + was doing + that night."
     },
-    {
+    { "a": 0,
      "q": "Dialog: «Did Lamia ask about the party details?» — «Yes, she asked ... (Where is the party?)»",
      "o": [
       "where the party was",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "ترتيب خبري."
     },
-    {
+    { "a": 0,
      "q": "Dialog: «Did Lamia ask anything else?» — «She also asked ... (What should I wear?)»",
      "o": [
       "what she should wear",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "should لا تتغيّر."
     },
-    {
+    { "a": 0,
      "q": "Dialog: «Did Hany ask you about the homework?» — «Yes, he asked me ... (Have you finished it?)»",
      "o": [
       "if I had finished it",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "have → had."
     },
-    {
+    { "a": 0,
      "q": "Which reporting verb best fits a polite question in a dialog?",
      "o": [
       "asked",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "asked."
     },
-    {
+    { "a": 0,
      "q": "In a dialog answer, reported questions begin with ...",
      "o": [
       "She asked ...",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "She asked ..."
     },
-    {
+    { "a": 0,
      "q": "«Do you want to go hiking?» in a dialog answer keeps the meaning as ...",
      "o": [
       "she asked if I wanted to go hiking",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "if + رجوع زمني."
     },
-    {
+    { "a": 0,
      "q": "Which reported question is correctly punctuated in a dialog?",
      "o": [
       "He asked me where I lived.",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "بلا علامة استفهام."
     },
-    {
+    { "a": 0,
      "q": "ما الذي نستخدمه لنقل السؤال المغلق (Yes/No) في الكلام المنقول؟",
      "o": [
       "if / whether",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what did Hend's friends bring to eat?",
      "o": [
       "sandwiches, chips and juice",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "ساندويتشات وبطاطس وعصير."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word introduces a reported Yes/No question?",
      "o": [
       "if",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "if."
     },
-    {
+    { "a": 0,
      "q": "In the revision: reported questions have ...",
      "o": [
       "no question mark",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "بلا علامة استفهام."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «Where are you going?» → He asked ...",
      "o": [
       "where I was going",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "ترتيب خبري ورجوع زمني."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which tense does «will» become?",
      "o": [
       "would",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "would."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where did the friends go in the evening?",
      "o": [
       "a restaurant",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "مطعم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which is correct?",
      "o": [
       "She asked whether I had finished my homework.",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why was the day unforgettable?",
      "o": [
       "Hend was happy with her friends",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "سعادتها مع أصدقائها."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which verbs report a question?",
      "o": [
       "asked, wondered, inquired",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "أفعال نقل السؤال."
     },
-    {
+    { "a": 0,
      "q": "Revision of «A Beautiful Day with Friends (Reported Questions)» — Lesson 3 belongs to the unit ...",
      "o": [
       "Let's Hang Out!",

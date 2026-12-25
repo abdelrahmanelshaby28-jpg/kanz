@@ -65,7 +65,7 @@ registerLesson({
   {
    "name": "Compound adjectives: rules",
    "questions": [
-    {
+    { "a": 0,
      "q": "A compound adjective is made of ...",
      "o": [
       "two or more words joined to describe a noun",
@@ -75,7 +75,7 @@ registerLesson({
      ],
      "e": "كلمتان أو أكثر."
     },
-    {
+    { "a": 0,
      "q": "When do we use a hyphen in a compound adjective?",
      "o": [
       "when it comes before the noun",
@@ -85,7 +85,7 @@ registerLesson({
      ],
      "e": "قبل الاسم."
     },
-    {
+    { "a": 0,
      "q": "«Mohamed Salah is a well-known footballer.» Why is there a hyphen?",
      "o": [
       "the compound adjective comes before the noun",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "قبل الاسم."
     },
-    {
+    { "a": 0,
      "q": "«As a footballer, he is well known.» Why is there no hyphen?",
      "o": [
       "the adjective comes after the linking verb",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "بعد الفعل الرابط."
     },
-    {
+    { "a": 0,
      "q": "«a three-hour meeting» — why is «hour» singular?",
      "o": [
       "in number + noun compounds the noun is singular",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "اسم مفرد."
     },
-    {
+    { "a": 0,
      "q": "Which form is correct 1",
      "o": [
       "a three-hour meeting",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "three-hour."
     },
-    {
+    { "a": 0,
      "q": "«a well-dressed woman» follows which pattern?",
      "o": [
       "adverb/adjective + past participle",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "adverb + p.p."
     },
-    {
+    { "a": 0,
      "q": "«a time-saving device» follows which pattern?",
      "o": [
       "noun + present participle (-ing)",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "noun + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«a world-famous landmark» follows which pattern?",
      "o": [
       "noun + adjective",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "noun + adjective."
     },
-    {
+    { "a": 0,
      "q": "«home-made cake» follows which pattern?",
      "o": [
       "noun + past participle",
@@ -170,7 +170,7 @@ registerLesson({
   {
    "name": "Form compound adjectives (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The journey took ten hours. It was a ...... journey.",
      "o": [
       "ten-hour",
@@ -180,7 +180,7 @@ registerLesson({
      ],
      "e": "ten-hour."
     },
-    {
+    { "a": 0,
      "q": "She has a very open mind. She is a very ...... person.",
      "o": [
       "open-minded",
@@ -190,7 +190,7 @@ registerLesson({
      ],
      "e": "open-minded."
     },
-    {
+    { "a": 0,
      "q": "They offered me a job that was full time. They offered me a ...... job.",
      "o": [
       "full-time",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "full-time."
     },
-    {
+    { "a": 0,
      "q": "He is known all over the world. He is a ...... scientist.",
      "o": [
       "world-famous",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "world-famous."
     },
-    {
+    { "a": 0,
      "q": "My grandmother is nearly seventy years old. My ...... grandmother still loves hiking.",
      "o": [
       "seventy-year-old",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "seventy-year-old."
     },
-    {
+    { "a": 0,
      "q": "The film lasted two hours. It was a ...... film.",
      "o": [
       "two-hour",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "two-hour."
     },
-    {
+    { "a": 0,
      "q": "The car was made at home. It is a ...... car.",
      "o": [
       "home-made",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "home-made."
     },
-    {
+    { "a": 0,
      "q": "She always dresses well. She is a ...... woman.",
      "o": [
       "well-dressed",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "well-dressed."
     },
-    {
+    { "a": 0,
      "q": "He works hard for a long time without stopping. He is a ...... worker.",
      "o": [
       "hard-working",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "hard-working."
     },
-    {
+    { "a": 0,
      "q": "The device saves time. It is a ...... device.",
      "o": [
       "time-saving",
@@ -275,7 +275,7 @@ registerLesson({
   {
    "name": "Choose the best adjective (b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The water was so ...... that we could see the bottom.",
      "o": [
       "crystal clear",
@@ -285,7 +285,7 @@ registerLesson({
      ],
      "e": "crystal clear."
     },
-    {
+    { "a": 0,
      "q": "The Red Sea is home to many ...... fish.",
      "o": [
       "colourful",
@@ -295,7 +295,7 @@ registerLesson({
      ],
      "e": "colourful."
     },
-    {
+    { "a": 0,
      "q": "I took a photo of a ...... turtle.",
      "o": [
       "slow-moving",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "slow-moving."
     },
-    {
+    { "a": 0,
      "q": "We enjoyed a ...... sunset on the beach.",
      "o": [
       "breathtaking",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "breathtaking."
     },
-    {
+    { "a": 0,
      "q": "Which adjective best describes a beautiful view?",
      "o": [
       "breathtaking",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "breathtaking."
     },
-    {
+    { "a": 0,
      "q": "Which adjective describes something that takes a lot of time?",
      "o": [
       "time-consuming",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "time-consuming."
     },
-    {
+    { "a": 0,
      "q": "Which adjective describes children who listen and behave well?",
      "o": [
       "well-behaved",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "well-behaved."
     },
-    {
+    { "a": 0,
      "q": "Which adjective describes something completely new?",
      "o": [
       "brand-new",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "brand-new."
     },
-    {
+    { "a": 0,
      "q": "Which adjective describes something that lasts a long time?",
      "o": [
       "long-lasting",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "long-lasting."
     },
-    {
+    { "a": 0,
      "q": "Which adjective describes a very crowded city?",
      "o": [
       "densely-populated",
@@ -380,7 +380,7 @@ registerLesson({
   {
    "name": "Complete with compound adjectives (d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The children at the party were very ...... and listened to the rules.",
      "o": [
       "well-behaved",
@@ -390,7 +390,7 @@ registerLesson({
      ],
      "e": "well-behaved."
     },
-    {
+    { "a": 0,
      "q": "My grandma loves to wear ...... dresses from 1970.",
      "o": [
       "old-fashioned",
@@ -400,7 +400,7 @@ registerLesson({
      ],
      "e": "old-fashioned."
     },
-    {
+    { "a": 0,
      "q": "The city is so ...... that there's always traffic.",
      "o": [
       "densely-populated",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "densely-populated."
     },
-    {
+    { "a": 0,
      "q": "Writing a research paper is a ...... task that takes a lot of time.",
      "o": [
       "time-consuming",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "time-consuming."
     },
-    {
+    { "a": 0,
      "q": "We bought a ...... car that had a unique colour.",
      "o": [
       "brand-new",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "brand-new."
     },
-    {
+    { "a": 0,
      "q": "The battery in my phone is ...... , so it rarely needs to be charged.",
      "o": [
       "long-lasting",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "long-lasting."
     },
-    {
+    { "a": 0,
      "q": "Which compound adjective means «مشهور عالميًا»?",
      "o": [
       "world-famous",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "world-famous."
     },
-    {
+    { "a": 0,
      "q": "Which compound adjective means «مستهلك للوقت»?",
      "o": [
       "time-consuming",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "time-consuming."
     },
-    {
+    { "a": 0,
      "q": "Which compound adjective means «طويل الأمد»?",
      "o": [
       "long-lasting",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "long-lasting."
     },
-    {
+    { "a": 0,
      "q": "Which compound adjective means «صافٍ تمامًا»?",
      "o": [
       "crystal clear",
@@ -485,7 +485,7 @@ registerLesson({
   {
    "name": "Rewrite with compound adjectives (c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The movie lasted for two hours.» →",
      "o": [
       "It was a two-hour movie.",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "two-hour."
     },
-    {
+    { "a": 0,
      "q": "«The shirt is easy to wear.» →",
      "o": [
       "It is an easy-to-wear shirt.",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "easy-to-wear."
     },
-    {
+    { "a": 0,
      "q": "«The man is known all over the world.» →",
      "o": [
       "He is a world-famous man.",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "world-famous."
     },
-    {
+    { "a": 0,
      "q": "أي صيغة صحيحة للصفة المركبة من الكتاب؟",
      "o": [
       "a blue-eyed girl",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 60–61."
     },
-    {
+    { "a": 0,
      "q": "«The man has full confidence in himself.» →",
      "o": [
       "He is a self-confident man.",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "self-confident."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: The journey took ten hours. It was a ...... journey.",
      "o": [
       "ten-hour",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 60–61."
     },
-    {
+    { "a": 0,
      "q": "«The building has ten floors.» →",
      "o": [
       "It is a ten-storey building.",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "ten-storey."
     },
-    {
+    { "a": 0,
      "q": "«The task saves time.» →",
      "o": [
       "It is a time-saving task.",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "time-saving."
     },
-    {
+    { "a": 0,
      "q": "«The cake was made at home.» →",
      "o": [
       "It is a home-made cake.",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "home-made."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: My grandmother is nearly seventy years old. My ...... grandmother still loves hiking.",
      "o": [
       "seventy-year-old",
@@ -590,7 +590,7 @@ registerLesson({
   {
    "name": "Hyphen or no hyphen?",
    "questions": [
-    {
+    { "a": 0,
      "q": "In «The Underwater World (Compound Adjectives)»: in «The Underwater World (Compound Adjectives)»: which sentence is correctly written 1",
      "o": [
       "He is a well-known writer.",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "شرطة قبل الاسم."
     },
-    {
+    { "a": 0,
      "q": "In «The Underwater World (Compound Adjectives)»: in «The Underwater World (Compound Adjectives)»: which sentence is correctly written 2 — in «The Underwater World (Compound Adjectives)»?",
      "o": [
       "The writer is well known.",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "بلا شرطة بعد الفعل."
     },
-    {
+    { "a": 0,
      "q": "In «The Underwater World (Compound Adjectives)»: which sentence is correctly written 3 — in «The Underwater World (Compound Adjectives)» — in «The Underwater World (Compound Adjectives)»?",
      "o": [
       "She gave a five-minute talk.",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "five-minute."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correctly written 4 — in «The Underwater World (Compound Adjectives)» — in «The Underwater World (Compound Adjectives)»?",
      "o": [
       "It was a last-minute decision.",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "last-minute."
     },
-    {
+    { "a": 0,
      "q": "In «The Underwater World (Compound Adjectives)»: in «The Underwater World (Compound Adjectives)»: which sentence is correctly written 5",
      "o": [
       "This is a highly-respected school.",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "highly-respected."
     },
-    {
+    { "a": 0,
      "q": "In «The Underwater World (Compound Adjectives)»: in «The Underwater World (Compound Adjectives)»: which sentence is correctly written 6 — in «The Underwater World (Compound Adjectives)»?",
      "o": [
       "We need a long-term plan.",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "long-term."
     },
-    {
+    { "a": 0,
      "q": "In «The Underwater World (Compound Adjectives)»: which sentence is correctly written 7 — in «The Underwater World (Compound Adjectives)» — in «The Underwater World (Compound Adjectives)»?",
      "o": [
       "The school is highly respected.",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "بعد الفعل بلا شرطة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correctly written 8 — in «The Underwater World (Compound Adjectives)» — in «The Underwater World (Compound Adjectives)»?",
      "o": [
       "They live in a densely-populated area.",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "densely-populated."
     },
-    {
+    { "a": 0,
      "q": "In «The Underwater World (Compound Adjectives)»: in «The Underwater World (Compound Adjectives)»: which sentence is correctly written 9",
      "o": [
       "It was a two-hour flight.",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "two-hour."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is correctly written 10",
      "o": [
       "This is a family-run business.",
@@ -695,7 +695,7 @@ registerLesson({
   {
    "name": "Underwater world: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What makes the underwater world mysterious?",
      "o": [
       "its beauty and secrets",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "الجمال والأسرار."
     },
-    {
+    { "a": 0,
      "q": "How do dolphins and whales communicate?",
      "o": [
       "through sound",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "بالصوت."
     },
-    {
+    { "a": 0,
      "q": "What do some deep-sea creatures produce?",
      "o": [
       "their own light",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "ضوءها الخاص."
     },
-    {
+    { "a": 0,
      "q": "Why are coral reefs in danger?",
      "o": [
       "because of pollution and climate change",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "التلوث وتغير المناخ."
     },
-    {
+    { "a": 0,
      "q": "How can people help?",
      "o": [
       "by reducing plastic",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "تقليل البلاستيك."
     },
-    {
+    { "a": 0,
      "q": "Why is cooperation important to save the seas?",
      "o": [
       "oceans are shared by all countries",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "البحار مشتركة."
     },
-    {
+    { "a": 0,
      "q": "Which statement about species is correct?",
      "o": [
       "the sea has more species than the land",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "البحر أغنى بالأنواع."
     },
-    {
+    { "a": 0,
      "q": "Whale songs can travel ...",
      "o": [
       "long distances",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "مسافات طويلة."
     },
-    {
+    { "a": 0,
      "q": "Which human activity harms marine life?",
      "o": [
       "dumping plastic into the sea",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "إلقاء البلاستيك."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of the lesson?",
      "o": [
       "the oceans are rich but threatened, and protection requires action and cooperation",
@@ -845,7 +845,7 @@ registerLesson({
      "t": true,
      "e": "نعم."
     },
-    {
+    { "a": 0,
      "q": "Rewrite with a compound adjective: «The journey took ten hours.» → It was a ...... journey.",
      "e": "slow-moving.",
      "o": [
@@ -860,7 +860,7 @@ registerLesson({
   {
    "name": "Speaking: role-play adjectives",
    "questions": [
-    {
+    { "a": 0,
      "q": "The customer says «The soup is cool and tasteless!» What is he doing?",
      "o": [
       "complaining with negative adjectives",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "شكوى بصفات سلبية."
     },
-    {
+    { "a": 0,
      "q": "The waiter answers «Our soup is creamy and tasty!» What is he doing?",
      "o": [
       "reassuring with positive adjectives",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "طمأنة بصفات إيجابية."
     },
-    {
+    { "a": 0,
      "q": "Which is a positive adjective?",
      "o": [
       "delicious",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "إيجابية."
     },
-    {
+    { "a": 0,
      "q": "Which is a negative adjective?",
      "o": [
       "stale",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "سلبية."
     },
-    {
+    { "a": 0,
      "q": "Which phrase is polite for a customer complaint?",
      "o": [
       "Excuse me, my soup seems to be cold.",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "شكوى مؤدبة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase is a polite reply from the waiter?",
      "o": [
       "I'm very sorry. Let me bring you a fresh bowl.",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "رد مؤدب."
     },
-    {
+    { "a": 0,
      "q": "Which compound adjective could describe a room-temperature drink?",
      "o": [
       "room-temperature",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "room-temperature."
     },
-    {
+    { "a": 0,
      "q": "Which adjective describes a very tasty dish?",
      "o": [
       "mouth-watering",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "mouth-watering."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a compound adjective correctly?",
      "o": [
       "We had a five-star dinner.",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "five-star."
     },
-    {
+    { "a": 0,
      "q": "Why are adjectives useful in a restaurant role-play?",
      "o": [
       "they make descriptions precise and expressive",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the title of Lesson 3 — in «The Underwater World (Compound Adjectives)»?",
      "o": [
       "The Underwater World",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which grammar point does Lesson 3 teach?",
      "o": [
       "compound adjectives",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "صفات مركّبة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: when do we use a hyphen in a compound adjective?",
      "o": [
       "before a noun",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "قبل الاسم."
     },
-    {
+    { "a": 0,
      "q": "Which form is correct 2",
      "o": [
       "a ten-hour journey",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "ten-hour."
     },
-    {
+    { "a": 0,
      "q": "Which form is correct 3",
      "o": [
       "She is an open-minded person.",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "open-minded."
     },
-    {
+    { "a": 0,
      "q": "Which compound adjective means «خلاب»?",
      "o": [
       "breathtaking",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "breathtaking."
     },
-    {
+    { "a": 0,
      "q": "Which compound adjective means «متفتح الذهن»?",
      "o": [
       "open-minded",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "open-minded."
     },
-    {
+    { "a": 0,
      "q": "How do dolphins communicate?",
      "o": [
       "through sound",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "بالصوت."
     },
-    {
+    { "a": 0,
      "q": "Why are reefs in danger?",
      "o": [
       "pollution and climate change",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "التلوث والمناخ."
     },
-    {
+    { "a": 0,
      "q": "Lesson 3 belongs to the unit ... — in «The Underwater World (Compound Adjectives)»?",
      "o": [
       "Marine Life",

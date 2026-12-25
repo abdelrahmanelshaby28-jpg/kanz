@@ -71,7 +71,7 @@ registerLesson({
   {
    "name": "Essay structure",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does the introduction include?",
      "o": [
       "background and the claim (thesis)",
@@ -81,7 +81,7 @@ registerLesson({
      ],
      "e": "خلفية + الأطروحة."
     },
-    {
+    { "a": 0,
      "q": "What does body paragraph 1 contain?",
      "o": [
       "the first reason with examples or evidence",
@@ -91,7 +91,7 @@ registerLesson({
      ],
      "e": "السبب الأول."
     },
-    {
+    { "a": 0,
      "q": "What does body paragraph 2 contain?",
      "o": [
       "the second reason with more examples or facts",
@@ -101,7 +101,7 @@ registerLesson({
      ],
      "e": "السبب الثاني."
     },
-    {
+    { "a": 0,
      "q": "What happens in the «opposing view» part?",
      "o": [
       "the writer mentions the opposite side and says why they disagree",
@@ -111,7 +111,7 @@ registerLesson({
      ],
      "e": "الرأي المخالف والرد."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 34: «Body ...... 1 (first reason with examples).»",
      "o": [
       "paragraph",
@@ -121,7 +121,7 @@ registerLesson({
      ],
      "e": "From the book, page 34."
     },
-    {
+    { "a": 0,
      "q": "How many parts does the argumentative essay structure have?",
      "o": [
       "five",
@@ -131,7 +131,7 @@ registerLesson({
      ],
      "e": "خمسة."
     },
-    {
+    { "a": 0,
      "q": "An argumentative essay must contain ...",
      "o": [
       "a claim supported by reasons and evidence",
@@ -141,7 +141,7 @@ registerLesson({
      ],
      "e": "أطروحة وحجج."
     },
-    {
+    { "a": 0,
      "q": "Which part is placed before the conclusion?",
      "o": [
       "the opposing view",
@@ -151,7 +151,7 @@ registerLesson({
      ],
      "e": "الرأي المخالف."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 34: «Body ...... 2 (second reason with facts).»",
      "o": [
       "paragraph",
@@ -161,7 +161,7 @@ registerLesson({
      ],
      "e": "From the book, page 34."
     },
-    {
+    { "a": 0,
      "q": "The writing task topic is ...",
      "o": [
       "Should Mobile Phones be Allowed in Class?",
@@ -176,7 +176,7 @@ registerLesson({
   {
    "name": "Match starters to functions",
    "questions": [
-    {
+    { "a": 0,
      "q": "«I believe that students should not use phones in class.» This sentence is ...",
      "o": [
       "stating a claim",
@@ -186,7 +186,7 @@ registerLesson({
      ],
      "e": "الأطروحة."
     },
-    {
+    { "a": 0,
      "q": "«Firstly, phones can distract students from the teacher.» This sentence is ...",
      "o": [
       "giving a reason",
@@ -196,7 +196,7 @@ registerLesson({
      ],
      "e": "سبب."
     },
-    {
+    { "a": 0,
      "q": "«On the other hand, some people think phones are useful for learning.» This sentence is ...",
      "o": [
       "opposing an idea",
@@ -206,7 +206,7 @@ registerLesson({
      ],
      "e": "الرأي المخالف."
     },
-    {
+    { "a": 0,
      "q": "«In conclusion, phones can be helpful but are often a distraction.» This sentence is ...",
      "o": [
       "concluding",
@@ -216,7 +216,7 @@ registerLesson({
      ],
      "e": "الخاتمة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase states a claim?",
      "o": [
       "In my opinion, school uniforms are useful.",
@@ -226,7 +226,7 @@ registerLesson({
      ],
      "e": "الأطروحة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces a reason?",
      "o": [
       "Another reason is that…",
@@ -236,7 +236,7 @@ registerLesson({
      ],
      "e": "سبب."
     },
-    {
+    { "a": 0,
      "q": "Which phrase introduces the other side?",
      "o": [
       "It is argued that…",
@@ -246,7 +246,7 @@ registerLesson({
      ],
      "e": "الرأي الآخر."
     },
-    {
+    { "a": 0,
      "q": "Which phrase refutes the other side?",
      "o": [
       "This may be true, but…",
@@ -256,7 +256,7 @@ registerLesson({
      ],
      "e": "الدحض."
     },
-    {
+    { "a": 0,
      "q": "Which phrase concludes?",
      "o": [
       "To sum up,…",
@@ -266,7 +266,7 @@ registerLesson({
      ],
      "e": "الخاتمة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase gives an example?",
      "o": [
       "For example,…",
@@ -281,7 +281,7 @@ registerLesson({
   {
    "name": "The model essay",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the model essay about?",
      "o": [
       "school uniforms",
@@ -291,7 +291,7 @@ registerLesson({
      ],
      "e": "الزي المدرسي."
     },
-    {
+    { "a": 0,
      "q": "What is the writer's claim?",
      "o": [
       "students should wear uniforms",
@@ -301,7 +301,7 @@ registerLesson({
      ],
      "e": "يجب ارتداء الزي."
     },
-    {
+    { "a": 0,
      "q": "What is the first reason?",
      "o": [
       "uniforms help students focus on learning, not fashion",
@@ -311,7 +311,7 @@ registerLesson({
      ],
      "e": "التركيز على التعلم."
     },
-    {
+    { "a": 0,
      "q": "What is the second reason?",
      "o": [
       "they make everyone feel equal",
@@ -321,7 +321,7 @@ registerLesson({
      ],
      "e": "المساواة."
     },
-    {
+    { "a": 0,
      "q": "What is the opposing view in the model?",
      "o": [
       "uniforms limit personal expression",
@@ -331,7 +331,7 @@ registerLesson({
      ],
      "e": "تحدّ التعبير الشخصي."
     },
-    {
+    { "a": 0,
      "q": "How does the writer refute it?",
      "o": [
       "students can show personality in other ways, such as hobbies",
@@ -341,7 +341,7 @@ registerLesson({
      ],
      "e": "الرد بالهوايات."
     },
-    {
+    { "a": 0,
      "q": "Which paragraph comes first in the model?",
      "o": [
       "the introduction with the claim",
@@ -351,7 +351,7 @@ registerLesson({
      ],
      "e": "المقدمة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence belongs to the conclusion?",
      "o": [
       "That's why I think all schools should use them.",
@@ -361,7 +361,7 @@ registerLesson({
      ],
      "e": "الخاتمة."
     },
-    {
+    { "a": 0,
      "q": "Which linking word appears in the opposing view?",
      "o": [
       "However",
@@ -371,7 +371,7 @@ registerLesson({
      ],
      "e": "However."
     },
-    {
+    { "a": 0,
      "q": "How many reasons does the model give?",
      "o": [
       "two",
@@ -386,7 +386,7 @@ registerLesson({
   {
    "name": "Linking words practice",
    "questions": [
-    {
+    { "a": 0,
      "q": "Smartphones can be valuable learning tools; ...... , their use also presents challenges.",
      "o": [
       "however",
@@ -396,7 +396,7 @@ registerLesson({
      ],
      "e": "however."
     },
-    {
+    { "a": 0,
      "q": "«...... , students can quickly access information.»",
      "o": [
       "Firstly",
@@ -406,7 +406,7 @@ registerLesson({
      ],
      "e": "Firstly."
     },
-    {
+    { "a": 0,
      "q": "«...... , they can look up a word they don't know.»",
      "o": [
       "For example",
@@ -416,7 +416,7 @@ registerLesson({
      ],
      "e": "For example."
     },
-    {
+    { "a": 0,
      "q": "«...... , smartphones can be a major distraction.»",
      "o": [
       "On the other hand",
@@ -426,7 +426,7 @@ registerLesson({
      ],
      "e": "On the other hand."
     },
-    {
+    { "a": 0,
      "q": "«...... students may be tempted to use them for games.»",
      "o": [
       "because",
@@ -436,7 +436,7 @@ registerLesson({
      ],
      "e": "because."
     },
-    {
+    { "a": 0,
      "q": "«...... , while phones offer great potential, a balance must be found.»",
      "o": [
       "In conclusion",
@@ -446,7 +446,7 @@ registerLesson({
      ],
      "e": "In conclusion."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows contrast — in «For or Against? (Argumentative Essay)»?",
      "o": [
       "however",
@@ -456,7 +456,7 @@ registerLesson({
      ],
      "e": "however."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows cause?",
      "o": [
       "because",
@@ -466,7 +466,7 @@ registerLesson({
      ],
      "e": "because."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces the first point?",
      "o": [
       "firstly",
@@ -476,7 +476,7 @@ registerLesson({
      ],
      "e": "firstly."
     },
-    {
+    { "a": 0,
      "q": "Which linking word signals the final paragraph?",
      "o": [
       "in conclusion",
@@ -491,7 +491,7 @@ registerLesson({
   {
    "name": "Writing: planning and paragraphing",
    "questions": [
-    {
+    { "a": 0,
      "q": "Before writing, you should ...",
      "o": [
       "plan your claim, reasons and evidence",
@@ -501,7 +501,7 @@ registerLesson({
      ],
      "e": "التخطيط."
     },
-    {
+    { "a": 0,
      "q": "How many paragraphs does the structure suggest?",
      "o": [
       "about five",
@@ -511,7 +511,7 @@ registerLesson({
      ],
      "e": "خمس فقرات."
     },
-    {
+    { "a": 0,
      "q": "Each body paragraph should focus on ...",
      "o": [
       "one reason with examples",
@@ -521,7 +521,7 @@ registerLesson({
      ],
      "e": "سبب واحد."
     },
-    {
+    { "a": 0,
      "q": "A good claim is ...",
      "o": [
       "clear and arguable",
@@ -531,7 +531,7 @@ registerLesson({
      ],
      "e": "واضحة وقابلة للجدل."
     },
-    {
+    { "a": 0,
      "q": "Evidence in an essay can be ...",
      "o": [
       "examples, facts or statistics",
@@ -541,7 +541,7 @@ registerLesson({
      ],
      "e": "أمثلة وحقائق."
     },
-    {
+    { "a": 0,
      "q": "Why should you mention the opposing view?",
      "o": [
       "to show you have considered both sides and your claim is stronger",
@@ -551,7 +551,7 @@ registerLesson({
      ],
      "e": "لتقوية موقفك."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a good topic sentence for body 1?",
      "o": [
       "Firstly, mobile phones can distract students during lessons.",
@@ -561,7 +561,7 @@ registerLesson({
      ],
      "e": "جملة موضوعية."
     },
-    {
+    { "a": 0,
      "q": "Which is a good concluding sentence?",
      "o": [
       "That's why I believe phones should be used only for learning in class.",
@@ -571,7 +571,7 @@ registerLesson({
      ],
      "e": "خاتمة."
     },
-    {
+    { "a": 0,
      "q": "Which register suits an argumentative essay?",
      "o": [
       "formal or semi-formal",
@@ -581,7 +581,7 @@ registerLesson({
      ],
      "e": "رسمي أو شبه رسمي."
     },
-    {
+    { "a": 0,
      "q": "After writing, you should ...",
      "o": [
       "revise for grammar, spelling and linking words",
@@ -596,7 +596,7 @@ registerLesson({
   {
    "name": "Vocabulary for arguments",
    "questions": [
-    {
+    { "a": 0,
      "q": "«a distraction» means ...",
      "o": [
       "something that takes your attention away",
@@ -606,7 +606,7 @@ registerLesson({
      ],
      "e": "تشتيت."
     },
-    {
+    { "a": 0,
      "q": "«to limit» means ...",
      "o": [
       "to restrict",
@@ -616,7 +616,7 @@ registerLesson({
      ],
      "e": "يقيّد."
     },
-    {
+    { "a": 0,
      "q": "«personal expression» means ...",
      "o": [
       "showing who you are through your choices",
@@ -626,7 +626,7 @@ registerLesson({
      ],
      "e": "التعبير الشخصي."
     },
-    {
+    { "a": 0,
      "q": "Which phrase does the book give for stating your claim?",
      "o": [
       "I believe that…",
@@ -636,7 +636,7 @@ registerLesson({
      ],
      "e": "From the book, page 34."
     },
-    {
+    { "a": 0,
      "q": "«fairness» means ...",
      "o": [
       "treating everyone equally",
@@ -646,7 +646,7 @@ registerLesson({
      ],
      "e": "العدالة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase does the book give for supporting your claim with a first reason?",
      "o": [
       "Firstly,…",
@@ -656,7 +656,7 @@ registerLesson({
      ],
      "e": "From the book, page 34."
     },
-    {
+    { "a": 0,
      "q": "Which phrase does the book give for introducing the other side?",
      "o": [
       "On the other hand,…",
@@ -666,7 +666,7 @@ registerLesson({
      ],
      "e": "From the book, page 34."
     },
-    {
+    { "a": 0,
      "q": "Which phrase does the book give for refuting the other side?",
      "o": [
       "However, I disagree because…",
@@ -676,7 +676,7 @@ registerLesson({
      ],
      "e": "From the book, page 34."
     },
-    {
+    { "a": 0,
      "q": "Which phrase does the book give for concluding?",
      "o": [
       "In conclusion,…",
@@ -686,7 +686,7 @@ registerLesson({
      ],
      "e": "From the book, page 34."
     },
-    {
+    { "a": 0,
      "q": "According to the example, what is the claim about phones in class?",
      "o": [
       "I believe that students should not use phones in class.",
@@ -701,7 +701,7 @@ registerLesson({
   {
    "name": "Grammar for essays",
    "questions": [
-    {
+    { "a": 0,
      "q": "«I believe that phones ...... students.» (distract, present simple)",
      "o": [
       "distract",
@@ -711,7 +711,7 @@ registerLesson({
      ],
      "e": "distract."
     },
-    {
+    { "a": 0,
      "q": "«Firstly, phones ...... a distraction in class.»",
      "o": [
       "are",
@@ -721,7 +721,7 @@ registerLesson({
      ],
      "e": "are."
     },
-    {
+    { "a": 0,
      "q": "«However, students ...... still learn with phones if they are used wisely.»",
      "o": [
       "can",
@@ -731,7 +731,7 @@ registerLesson({
      ],
      "e": "can + inf."
     },
-    {
+    { "a": 0,
      "q": "«Some people say that uniforms ...... personal expression.»",
      "o": [
       "limit",
@@ -741,7 +741,7 @@ registerLesson({
      ],
      "e": "limit."
     },
-    {
+    { "a": 0,
      "q": "«In conclusion, a balance ...... be found.»",
      "o": [
       "must",
@@ -751,7 +751,7 @@ registerLesson({
      ],
      "e": "must + inf."
     },
-    {
+    { "a": 0,
      "q": "«This may be true, but the benefits ...... greater.»",
      "o": [
       "are",
@@ -761,7 +761,7 @@ registerLesson({
      ],
      "e": "are."
     },
-    {
+    { "a": 0,
      "q": "«If phones are used wisely, they ...... learning.»",
      "o": [
       "can support",
@@ -771,7 +771,7 @@ registerLesson({
      ],
      "e": "can support."
     },
-    {
+    { "a": 0,
      "q": "«Students ...... show personality in other ways.»",
      "o": [
       "can",
@@ -781,7 +781,7 @@ registerLesson({
      ],
      "e": "can."
     },
-    {
+    { "a": 0,
      "q": "In «For or Against? (Argumentative Essay)»: which sentence is correct?",
      "o": [
       "Another reason is that uniforms save money.",
@@ -791,7 +791,7 @@ registerLesson({
      ],
      "e": "is that + جملة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with «because» is correct?",
      "o": [
       "I believe this is not strong enough because students need freedom.",
@@ -861,7 +861,7 @@ registerLesson({
   {
    "name": "Essay writing: practice",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is the best claim for the topic «Should Mobile Phones be Allowed in Class?»",
      "o": [
       "I believe phones should be allowed in class only for learning purposes.",
@@ -871,7 +871,7 @@ registerLesson({
      ],
      "e": "أطروحة واضحة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a supporting reason?",
      "o": [
       "Firstly, phones give students instant access to dictionaries.",
@@ -881,7 +881,7 @@ registerLesson({
      ],
      "e": "سبب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence introduces the opposing view?",
      "o": [
       "Some people say that phones distract students from lessons.",
@@ -891,7 +891,7 @@ registerLesson({
      ],
      "e": "الرأي المخالف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence refutes the opposing view?",
      "o": [
       "This may be true, but teachers can control phone use in class.",
@@ -901,7 +901,7 @@ registerLesson({
      ],
      "e": "الدحض."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the best conclusion?",
      "o": [
       "In conclusion, phones should be used for learning only, under the teacher's control.",
@@ -911,7 +911,7 @@ registerLesson({
      ],
      "e": "خاتمة."
     },
-    {
+    { "a": 0,
      "q": "Which paragraph order is correct?",
      "o": [
       "introduction, reason 1, reason 2, opposing view, conclusion",
@@ -921,7 +921,7 @@ registerLesson({
      ],
      "e": "الترتيب."
     },
-    {
+    { "a": 0,
      "q": "Which word is the most formal choice for an essay?",
      "o": [
       "therefore",
@@ -931,7 +931,7 @@ registerLesson({
      ],
      "e": "therefore."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 34: «...... view (mention the opposite side and say why you disagree).»",
      "o": [
       "Opposing",
@@ -941,7 +941,7 @@ registerLesson({
      ],
      "e": "From the book, page 34."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «for example» correctly?",
      "o": [
       "Students can use apps, for example a dictionary app, in class.",
@@ -951,7 +951,7 @@ registerLesson({
      ],
      "e": "مثال."
     },
-    {
+    { "a": 0,
      "q": "Which is a suitable title for the essay?",
      "o": [
       "Should Mobile Phones be Allowed in Class?",
@@ -966,7 +966,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In «For or Against? (Argumentative Essay)»: what is the title of Lesson 5?",
      "o": [
       "For or Against?",
@@ -976,7 +976,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "What type of writing is taught in Lesson 5?",
      "o": [
       "an argumentative essay",
@@ -986,7 +986,7 @@ registerLesson({
      ],
      "e": "مقالة حجاجية."
     },
-    {
+    { "a": 0,
      "q": "Which part states your opinion?",
      "o": [
       "the claim in the introduction",
@@ -996,7 +996,7 @@ registerLesson({
      ],
      "e": "الأطروحة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which phrase states a claim?",
      "o": [
       "I believe that…",
@@ -1006,7 +1006,7 @@ registerLesson({
      ],
      "e": "I believe that…"
     },
-    {
+    { "a": 0,
      "q": "Which phrase refutes?",
      "o": [
       "However, I disagree because…",
@@ -1016,7 +1016,7 @@ registerLesson({
      ],
      "e": "الدحض."
     },
-    {
+    { "a": 0,
      "q": "What is the model essay's claim?",
      "o": [
       "students should wear uniforms",
@@ -1026,7 +1026,7 @@ registerLesson({
      ],
      "e": "الزي المدرسي."
     },
-    {
+    { "a": 0,
      "q": "What is the model's opposing view?",
      "o": [
       "uniforms limit personal expression",
@@ -1036,7 +1036,7 @@ registerLesson({
      ],
      "e": "تحدّ التعبير."
     },
-    {
+    { "a": 0,
      "q": "Which linking word means «لأن»?",
      "o": [
       "because",
@@ -1046,7 +1046,7 @@ registerLesson({
      ],
      "e": "because."
     },
-    {
+    { "a": 0,
      "q": "Which word means «تشتيت»?",
      "o": [
       "distraction",
@@ -1056,7 +1056,7 @@ registerLesson({
      ],
      "e": "distraction."
     },
-    {
+    { "a": 0,
      "q": "The grammar and skills focus of Lesson 5 is ...",
      "o": [
       "writing an argumentative essay with linking words",

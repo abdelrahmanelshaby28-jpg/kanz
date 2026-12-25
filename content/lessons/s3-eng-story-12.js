@@ -69,7 +69,7 @@ registerLesson({
   {
    "name": "The empty victory",
    "questions": [
-    {
+    { "a": 0,
      "q": "The storm had ...",
      "o": [
       "passed",
@@ -79,7 +79,7 @@ registerLesson({
      ],
      "e": "انتهت."
     },
-    {
+    { "a": 0,
      "q": "Paris no longer whispered about ...",
      "o": [
       "the mysterious Count",
@@ -89,7 +89,7 @@ registerLesson({
      ],
      "e": "الكونت."
     },
-    {
+    { "a": 0,
      "q": "Edmond's enemies were destroyed, their power reduced to ...",
      "o": [
       "dust",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "تراب."
     },
-    {
+    { "a": 0,
      "q": "Yet Edmond felt no ... in his heart.",
      "o": [
       "triumph",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "انتصار."
     },
-    {
+    { "a": 0,
      "q": "Where did Edmond sit alone?",
      "o": [
       "in his luxurious house",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "بيته الفخم."
     },
-    {
+    { "a": 0,
      "q": "What surrounded him?",
      "o": [
       "gems, gold and works of art",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "كنوز."
     },
-    {
+    { "a": 0,
      "q": "How did the treasures seem to him?",
      "o": [
       "lifeless",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "بلا حياة."
     },
-    {
+    { "a": 0,
      "q": "Whom did Edmond think of?",
      "o": [
       "his father, Mercédès and the sailor he once was",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "أبوه وميرسيديس."
     },
-    {
+    { "a": 0,
      "q": "What was Edmond’s final advice on the island?",
      "o": [
       "“Wait and hope.”",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 273–274."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Edmond's mood at the start of the chapter?",
      "o": [
       "empty",
@@ -174,7 +174,7 @@ registerLesson({
   {
    "name": "A farewell to Mercédès",
    "questions": [
-    {
+    { "a": 0,
      "q": "Where did Mercédès now live?",
      "o": [
       "in a small house by the sea",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "بيت صغير على البحر."
     },
-    {
+    { "a": 0,
      "q": "Who lived with her?",
      "o": [
       "her son Albert",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "ابنها ألبرت."
     },
-    {
+    { "a": 0,
      "q": "What did Mercédès say Edmond still carried?",
      "o": [
       "the man she once loved",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "الرجل الذي أحبّته."
     },
-    {
+    { "a": 0,
      "q": "Where was that man, according to her?",
      "o": [
       "buried beneath anger",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "مدفون تحت الغضب."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond admit about his feelings?",
      "o": [
       "he did not feel free, but more chained than ever",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "أكثر تقييدًا."
     },
-    {
+    { "a": 0,
      "q": "What did Mercédès urge him to do?",
      "o": [
       "let go of hatred",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "ترك الكراهية."
     },
-    {
+    { "a": 0,
      "q": "What did she say about the past?",
      "o": [
       "you cannot bring it back",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "الماضي لا يعود."
     },
-    {
+    { "a": 0,
      "q": "What did she say he could still choose?",
      "o": [
       "the future",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "المستقبل."
     },
-    {
+    { "a": 0,
      "q": "How did Edmond react physically?",
      "o": [
       "he bowed his head",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "أطرق برأسه."
     },
-    {
+    { "a": 0,
      "q": "What does this scene mark?",
      "o": [
       "the beginning of Edmond's change",
@@ -279,7 +279,7 @@ registerLesson({
   {
    "name": "A gift of love",
    "questions": [
-    {
+    { "a": 0,
      "q": "Whom did Edmond give Fernand's fortune to?",
      "o": [
       "Albert",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "ألبرت."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond tell Albert to use it for?",
      "o": [
       "to build a new life of honour",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "حياة شرف."
     },
-    {
+    { "a": 0,
      "q": "What did Albert swear?",
      "o": [
       "to live with courage and honesty",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "الشجاعة والصدق."
     },
-    {
+    { "a": 0,
      "q": "How did Mercédès thank Edmond?",
      "o": [
       "with silent tears",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "دموع صامتة."
     },
-    {
+    { "a": 0,
      "q": "Whom did Edmond save from poison?",
      "o": [
       "Valentine",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "Valentine."
     },
-    {
+    { "a": 0,
      "q": "Whom did he save from despair?",
      "o": [
       "Maximilien",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "Maximilien."
     },
-    {
+    { "a": 0,
      "q": "Where did he bring the lovers?",
      "o": [
       "to his island home, Monte Cristo",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "الجزيرة."
     },
-    {
+    { "a": 0,
      "q": "What did he reveal to them there?",
      "o": [
       "the truth",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "الحقيقة."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond say they taught him?",
      "o": [
       "that mercy is greater than revenge",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "الرحمة أعظم."
     },
-    {
+    { "a": 0,
      "q": "What did he give them?",
      "o": [
       "the fortune of Monte Cristo",
@@ -384,7 +384,7 @@ registerLesson({
   {
    "name": "The final decision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What did Edmond say about gold?",
      "o": [
       "it has no meaning without love",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "بلا حب لا معنى له."
     },
-    {
+    { "a": 0,
      "q": "What did he say revenge brings?",
      "o": [
       "no peace",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "لا سلام."
     },
-    {
+    { "a": 0,
      "q": "What remains, according to Edmond?",
      "o": [
       "freedom",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "الحرية."
     },
-    {
+    { "a": 0,
      "q": "What was Edmond's final advice?",
      "o": [
       "«Wait and hope.»",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "انتظر وامل."
     },
-    {
+    { "a": 0,
      "q": "Which word sums up Edmond's new philosophy?",
      "o": [
       "hope",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "الأمل."
     },
-    {
+    { "a": 0,
      "q": "What does «Gold has no meaning without love» suggest?",
      "o": [
       "wealth alone cannot make a life",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "المعنى في الحب."
     },
-    {
+    { "a": 0,
      "q": "What does «Only freedom remains» mean?",
      "o": [
       "after everything, freedom is what matters",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "الحرية تبقى."
     },
-    {
+    { "a": 0,
      "q": "Whom did Edmond take with him on his ship?",
      "o": [
       "Haydée",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "Haydée."
     },
-    {
+    { "a": 0,
      "q": "Who was Haydée?",
      "o": [
       "the daughter of Ali Pasha, once saved from slavery",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "ابنة علي باشا."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond ask Haydée?",
      "o": [
       "whether she would walk with him into a new life",
@@ -489,7 +489,7 @@ registerLesson({
   {
    "name": "Sailing into the unknown",
    "questions": [
-    {
+    { "a": 0,
      "q": "What was the name of Edmond's ship?",
      "o": [
       "the Yacht of Monte Cristo",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "يخت مونت كريستو."
     },
-    {
+    { "a": 0,
      "q": "How did Haydée answer?",
      "o": [
       "«Forever.»",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "«إلى الأبد»."
     },
-    {
+    { "a": 0,
      "q": "What did they leave behind?",
      "o": [
       "the prisons of the past, the ruins of Paris and the ashes of revenge",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "الماضي والانتقام."
     },
-    {
+    { "a": 0,
      "q": "What rose on the horizon?",
      "o": [
       "the sun",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "الشمس."
     },
-    {
+    { "a": 0,
      "q": "How is the sun described?",
      "o": [
       "bright and full of promise",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "مشرقة بالوعد."
     },
-    {
+    { "a": 0,
      "q": "For the first time in decades, Edmond felt ...",
      "o": [
       "truly free",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "حرًّا حقًّا."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the ending?",
      "o": [
       "hopeful",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "مفعم بالأمل."
     },
-    {
+    { "a": 0,
      "q": "What does the ship symbolise?",
      "o": [
       "a new beginning",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "بداية جديدة."
     },
-    {
+    { "a": 0,
      "q": "What is the title of the chapter?",
      "o": [
       "A New Dawn",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "العنوان."
     },
-    {
+    { "a": 0,
      "q": "What is the main idea of the chapter?",
      "o": [
       "Edmond leaves revenge behind and chooses love, freedom and hope.",
@@ -594,7 +594,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "A «dawn» is ...",
      "o": [
       "the beginning of a new day or period",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "فجر."
     },
-    {
+    { "a": 0,
      "q": "«Triumph» means ...",
      "o": [
       "a great victory",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "انتصار."
     },
-    {
+    { "a": 0,
      "q": "«Lifeless» means ...",
      "o": [
       "without life or energy",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "بلا حياة."
     },
-    {
+    { "a": 0,
      "q": "«Hatred» means ...",
      "o": [
       "very strong dislike",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "كراهية."
     },
-    {
+    { "a": 0,
      "q": "«Honour» means ...",
      "o": [
       "respect and moral goodness",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "شرف."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 21: «Around him were ...... collected from across the world—gems, gold, works of art.»",
      "o": [
       "treasures",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "From the book, page 21."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 21: «He ...... them to his island home, Monte Cristo itself.»",
      "o": [
       "brought",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "From the book, page 21."
     },
-    {
+    { "a": 0,
      "q": "«Slavery» means ...",
      "o": [
       "being owned and controlled by another person",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "عبودية."
     },
-    {
+    { "a": 0,
      "q": "«Certainty» means ...",
      "o": [
       "being completely sure",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "يقين."
     },
-    {
+    { "a": 0,
      "q": "«Promise» in «full of promise» means ...",
      "o": [
       "hope for a good future",
@@ -699,7 +699,7 @@ registerLesson({
   {
    "name": "Grammar in the chapter",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The storm ... .»",
      "o": [
       "had passed",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "past perfect."
     },
-    {
+    { "a": 0,
      "q": "«His enemies ... destroyed.»",
      "o": [
       "were",
@@ -719,7 +719,7 @@ registerLesson({
      ],
      "e": "were."
     },
-    {
+    { "a": 0,
      "q": "«He thought of his father and of the sailor he once ... .»",
      "o": [
       "was",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "was."
     },
-    {
+    { "a": 0,
      "q": "«You cannot bring back the past, but you can still ... the future.»",
      "o": [
       "choose",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "choose."
     },
-    {
+    { "a": 0,
      "q": "«He brought them to his island home ... .»",
      "o": [
       "to reveal the truth",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "to + مصدر."
     },
-    {
+    { "a": 0,
      "q": "In «A New Dawn»: which sentence uses a relative clause correctly?",
      "o": [
       "Haydée, whom he had saved from slavery, sailed with him.",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "whom."
     },
-    {
+    { "a": 0,
      "q": "«Through your love, I ... that mercy is greater than revenge.»",
      "o": [
       "have learned",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "present perfect."
     },
-    {
+    { "a": 0,
      "q": "«As the sails caught the wind, Edmond ... to her.»",
      "o": [
       "turned",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "In «A New Dawn»: which sentence is in the passive?",
      "o": [
       "Their power was reduced to dust.",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "passive."
     },
-    {
+    { "a": 0,
      "q": "«Only freedom ... .»",
      "o": [
       "remains",
@@ -804,7 +804,7 @@ registerLesson({
   {
    "name": "Theme and ending",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the main theme of Chapter 12?",
      "o": [
       "mercy, love and freedom replace revenge",
@@ -814,7 +814,7 @@ registerLesson({
      ],
      "e": "الرحمة والحرية."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond finally understand about revenge?",
      "o": [
       "it brings no peace",
@@ -824,7 +824,7 @@ registerLesson({
      ],
      "e": "لا سلام فيه."
     },
-    {
+    { "a": 0,
      "q": "What does he give Albert instead of revenge?",
      "o": [
       "a chance for an honourable life",
@@ -834,7 +834,7 @@ registerLesson({
      ],
      "e": "فرصة حياة شريفة."
     },
-    {
+    { "a": 0,
      "q": "What does the island become at the end?",
      "o": [
       "a place of love and a new beginning",
@@ -844,7 +844,7 @@ registerLesson({
      ],
      "e": "مكان حب وبداية."
     },
-    {
+    { "a": 0,
      "q": "What does Haydée represent?",
      "o": [
       "a future built on rescue and love",
@@ -854,7 +854,7 @@ registerLesson({
      ],
      "e": "مستقبل الحب."
     },
-    {
+    { "a": 0,
      "q": "What does the sunrise symbolise?",
      "o": [
       "a new beginning",
@@ -864,7 +864,7 @@ registerLesson({
      ],
      "e": "بداية جديدة."
     },
-    {
+    { "a": 0,
      "q": "How does the novel's ending treat Edmond?",
      "o": [
       "with hope, not punishment",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "بالأمل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best states the moral of the ending?",
      "o": [
       "«Wait and hope.»",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "انتظر وامل."
     },
-    {
+    { "a": 0,
      "q": "What happens to Mercédès at the end?",
      "o": [
       "she lives quietly with Albert and thanks Edmond",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "حياة هادئة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the whole chapter?",
      "o": [
       "Edmond gives up revenge for mercy, love and freedom.",
@@ -909,7 +909,7 @@ registerLesson({
   {
    "name": "The novel's message",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does the novel finally say about revenge?",
      "o": [
       "it destroys the avenger as well as the guilty",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "يدمّر صاحبه."
     },
-    {
+    { "a": 0,
      "q": "What saves Edmond from darkness?",
      "o": [
       "the love and loyalty of others",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "الحب والوفاء."
     },
-    {
+    { "a": 0,
      "q": "Which character best represents loyalty?",
      "o": [
       "Maximilien",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "Maximilien."
     },
-    {
+    { "a": 0,
      "q": "Which character best represents greed?",
      "o": [
       "Danglars",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "دانجلار."
     },
-    {
+    { "a": 0,
      "q": "Which character best represents ambition without honour?",
      "o": [
       "Villefort",
@@ -959,7 +959,7 @@ registerLesson({
      ],
      "e": "فيلفور."
     },
-    {
+    { "a": 0,
      "q": "Which character best represents betrayal?",
      "o": [
       "Fernand",
@@ -969,7 +969,7 @@ registerLesson({
      ],
      "e": "فرناند."
     },
-    {
+    { "a": 0,
      "q": "What is the novel's view of mercy?",
      "o": [
       "it is stronger than revenge",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "أقوى من الانتقام."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best expresses the ending's spirit?",
      "o": [
       "Hope and freedom are worth more than gold or revenge.",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "روح النهاية."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's final journey suggest?",
      "o": [
       "a life can begin again after suffering",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "حياة جديدة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the whole story?",
      "o": [
       "A betrayed sailor wins justice, then learns that mercy and love matter more than revenge.",
@@ -1014,7 +1014,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: how did Edmond feel after his victory?",
      "o": [
       "empty, with no triumph",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "فارغ."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where did Mercédès live?",
      "o": [
       "in a small house by the sea",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "بيت على البحر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Mercédès tell Edmond to let go of?",
      "o": [
       "hatred",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "الكراهية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: whom did Edmond give Fernand's fortune to?",
      "o": [
       "Albert",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "ألبرت."
     },
-    {
+    { "a": 0,
      "q": "In the revision: where did Edmond bring Maximilien and Valentine?",
      "o": [
       "to Monte Cristo",
@@ -1064,7 +1064,7 @@ registerLesson({
      ],
      "e": "الجزيرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did Edmond say about gold?",
      "o": [
       "it has no meaning without love",
@@ -1074,7 +1074,7 @@ registerLesson({
      ],
      "e": "بلا حب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what was his final advice?",
      "o": [
       "«Wait and hope.»",
@@ -1084,7 +1084,7 @@ registerLesson({
      ],
      "e": "انتظر وامل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who sailed away with Edmond?",
      "o": [
       "Haydée",
@@ -1094,7 +1094,7 @@ registerLesson({
      ],
      "e": "Haydée."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did Edmond feel at the end?",
      "o": [
       "truly free",
@@ -1104,7 +1104,7 @@ registerLesson({
      ],
      "e": "حرًّا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: Chapter 12 is called ...",
      "o": [
       "A New Dawn",

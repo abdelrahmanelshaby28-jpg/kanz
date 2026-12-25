@@ -56,7 +56,7 @@ registerLesson({
   {
    "name": "Reading for details",
    "questions": [
-    {
+    { "a": 0,
      "q": "What happens from the moment we wake up?",
      "o": [
       "machines influence what we do",
@@ -66,7 +66,7 @@ registerLesson({
      ],
      "e": "الآلات تؤثر في يومنا."
     },
-    {
+    { "a": 0,
      "q": "Which household appliances are mentioned?",
      "o": [
       "washing machines, microwaves and vacuum cleaners",
@@ -76,7 +76,7 @@ registerLesson({
      ],
      "e": "أجهزة منزلية."
     },
-    {
+    { "a": 0,
      "q": "What do household appliances do?",
      "o": [
       "save time and make chores easier",
@@ -86,7 +86,7 @@ registerLesson({
      ],
      "e": "توفّر الوقت."
     },
-    {
+    { "a": 0,
      "q": "How many machines do most people use every day, according to a recent study?",
      "o": [
       "over five",
@@ -96,7 +96,7 @@ registerLesson({
      ],
      "e": "أكثر من خمس."
     },
-    {
+    { "a": 0,
      "q": "What do office workers use computers for?",
      "o": [
       "writing emails, preparing documents and joining online meetings",
@@ -106,7 +106,7 @@ registerLesson({
      ],
      "e": "البريد والوثائق والاجتماعات."
     },
-    {
+    { "a": 0,
      "q": "What do robots do in factories?",
      "o": [
       "build cars, pack products and carry heavy items",
@@ -116,7 +116,7 @@ registerLesson({
      ],
      "e": "بناء وتعبئة ونقل."
     },
-    {
+    { "a": 0,
      "q": "What has happened to production since automated systems were introduced?",
      "o": [
       "it has doubled",
@@ -126,7 +126,7 @@ registerLesson({
      ],
      "e": "تضاعف."
     },
-    {
+    { "a": 0,
      "q": "How do smartwatches help our health?",
      "o": [
       "they track heart rate, steps and sleep quality",
@@ -136,7 +136,7 @@ registerLesson({
      ],
      "e": "رصد المؤشرات."
     },
-    {
+    { "a": 0,
      "q": "What do doctors use advanced scanners for?",
      "o": [
       "to detect illnesses early and plan treatments",
@@ -146,7 +146,7 @@ registerLesson({
      ],
      "e": "الكشف المبكر."
     },
-    {
+    { "a": 0,
      "q": "What do some people fear?",
      "o": [
       "that our lives could come to a standstill if technology fails",
@@ -161,7 +161,7 @@ registerLesson({
   {
    "name": "Comprehension questions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the main idea of the text?",
      "o": [
       "machines are essential in daily life but we must stay in control of them",
@@ -171,7 +171,7 @@ registerLesson({
      ],
      "e": "الفكرة الرئيسية."
     },
-    {
+    { "a": 0,
      "q": "What is the author's viewpoint towards machines?",
      "o": [
       "balanced: machines bring benefits, but we must control them",
@@ -181,7 +181,7 @@ registerLesson({
      ],
      "e": "رأي متوازن."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises the third paragraph?",
      "o": [
       "Machines make work faster and more accurate in offices and factories.",
@@ -191,7 +191,7 @@ registerLesson({
      ],
      "e": "ملخص الفقرة الثالثة."
     },
-    {
+    { "a": 0,
      "q": "What does the teacher's quotation show?",
      "o": [
       "students depend on spellcheck and grammar tools",
@@ -201,7 +201,7 @@ registerLesson({
      ],
      "e": "اعتماد الطلاب على الأدوات."
     },
-    {
+    { "a": 0,
      "q": "What are the possible risks of depending too much on machines?",
      "o": [
       "losing basic skills and stopping when technology fails",
@@ -211,7 +211,7 @@ registerLesson({
      ],
      "e": "فقدان المهارات والتوقف."
     },
-    {
+    { "a": 0,
      "q": "How can we make sure machines serve us?",
      "o": [
       "by keeping our own thinking and decision-making strong",
@@ -221,7 +221,7 @@ registerLesson({
      ],
      "e": "الحفاظ على التفكير والقرار."
     },
-    {
+    { "a": 0,
      "q": "What does «technology should serve us, not rule us» mean?",
      "o": [
       "we must control technology, not be controlled by it",
@@ -231,7 +231,7 @@ registerLesson({
      ],
      "e": "نحن نتحكم فيها."
     },
-    {
+    { "a": 0,
      "q": "Which section of the text discusses health?",
      "o": [
       "the paragraph about smartwatches and scanners",
@@ -241,7 +241,7 @@ registerLesson({
      ],
      "e": "فقرة الصحة."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer mention the alarm clock and the kettle?",
      "o": [
       "to show that machines are part of everyday routines",
@@ -251,7 +251,7 @@ registerLesson({
      ],
      "e": "أمثلة يومية."
     },
-    {
+    { "a": 0,
      "q": "Which question is NOT answered in the text?",
      "o": [
       "How much do household appliances cost?",
@@ -266,7 +266,7 @@ registerLesson({
   {
    "name": "Choose the correct answer",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which machine is NOT mentioned in the home section?",
      "o": [
       "smartwatch",
@@ -276,7 +276,7 @@ registerLesson({
      ],
      "e": "الساعة الذكية في قسم الصحة."
     },
-    {
+    { "a": 0,
      "q": "The word «automated» means «done ......».",
      "o": [
       "by machines with little human help",
@@ -286,7 +286,7 @@ registerLesson({
      ],
      "e": "آلي."
     },
-    {
+    { "a": 0,
      "q": "Like office workers, factory labourers ...",
      "o": [
       "rely on machines",
@@ -296,7 +296,7 @@ registerLesson({
      ],
      "e": "يعتمدون على الآلات."
     },
-    {
+    { "a": 0,
      "q": "The phrase «come to a standstill» suggests that life would ...",
      "o": [
       "stop completely",
@@ -306,7 +306,7 @@ registerLesson({
      ],
      "e": "توقف تام."
     },
-    {
+    { "a": 0,
      "q": "«Our production has doubled» means production has ...",
      "o": [
       "become twice as much",
@@ -316,7 +316,7 @@ registerLesson({
      ],
      "e": "تضاعف."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the writer's tone at the end?",
      "o": [
       "cautious but positive",
@@ -326,7 +326,7 @@ registerLesson({
      ],
      "e": "حذر وإيجابي."
     },
-    {
+    { "a": 0,
      "q": "«We rely too much on machines» means we ...",
      "o": [
       "depend on them excessively",
@@ -336,7 +336,7 @@ registerLesson({
      ],
      "e": "نعتمد عليها بإفراط."
     },
-    {
+    { "a": 0,
      "q": "Which sentence states an opinion rather than a fact?",
      "o": [
       "Technology should serve us, not rule us.",
@@ -346,7 +346,7 @@ registerLesson({
      ],
      "e": "رأي."
     },
-    {
+    { "a": 0,
      "q": "What does «monitored» mean in «our health is monitored by machines»?",
      "o": [
       "watched and measured",
@@ -356,7 +356,7 @@ registerLesson({
      ],
      "e": "مراقبة وقياس."
     },
-    {
+    { "a": 0,
      "q": "The best title for the passage is ...",
      "o": [
       "Our Machine-Driven World",
@@ -371,7 +371,7 @@ registerLesson({
   {
    "name": "Vocabulary: meaning",
    "questions": [
-    {
+    { "a": 0,
      "q": "household (adj.) =",
      "o": [
       "relating to a home",
@@ -381,7 +381,7 @@ registerLesson({
      ],
      "e": "منزلي."
     },
-    {
+    { "a": 0,
      "q": "appliances (n.) =",
      "o": [
       "machines used in the home",
@@ -391,7 +391,7 @@ registerLesson({
      ],
      "e": "أجهزة منزلية."
     },
-    {
+    { "a": 0,
      "q": "chores (n.) =",
      "o": [
       "routine jobs around the house",
@@ -401,7 +401,7 @@ registerLesson({
      ],
      "e": "أعمال المنزل."
     },
-    {
+    { "a": 0,
      "q": "automated (adj.) =",
      "o": [
       "working by machines with little human help",
@@ -411,7 +411,7 @@ registerLesson({
      ],
      "e": "آلي."
     },
-    {
+    { "a": 0,
      "q": "track (v.) =",
      "o": [
       "to follow and record something",
@@ -421,7 +421,7 @@ registerLesson({
      ],
      "e": "يتتبع."
     },
-    {
+    { "a": 0,
      "q": "standstill (n.) =",
      "o": [
       "a complete stop",
@@ -431,7 +431,7 @@ registerLesson({
      ],
      "e": "توقف تام."
     },
-    {
+    { "a": 0,
      "q": "efficiency (n.) =",
      "o": [
       "working well without wasting time or energy",
@@ -441,7 +441,7 @@ registerLesson({
      ],
      "e": "كفاءة."
     },
-    {
+    { "a": 0,
      "q": "Which word means «أعمال روتينية»?",
      "o": [
       "chores",
@@ -451,7 +451,7 @@ registerLesson({
      ],
      "e": "chores."
     },
-    {
+    { "a": 0,
      "q": "Which word means «رصد/تتبع»?",
      "o": [
       "track",
@@ -461,7 +461,7 @@ registerLesson({
      ],
      "e": "track."
     },
-    {
+    { "a": 0,
      "q": "Vocabulary check: which word means «كفاءة»?",
      "o": [
       "efficiency",
@@ -476,7 +476,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "The GPS app helps drivers to stay on the right ...... to their destination.",
      "o": [
       "track",
@@ -486,7 +486,7 @@ registerLesson({
      ],
      "e": "track."
     },
-    {
+    { "a": 0,
      "q": "Modern washing machines and fridges are common ...... in most homes.",
      "o": [
       "appliances",
@@ -496,7 +496,7 @@ registerLesson({
      ],
      "e": "appliances."
     },
-    {
+    { "a": 0,
      "q": "The company installed an ...... system to pack the products without human labour.",
      "o": [
       "automated",
@@ -506,7 +506,7 @@ registerLesson({
      ],
      "e": "automated."
     },
-    {
+    { "a": 0,
      "q": "Soap and vinegar are common ...... products.",
      "o": [
       "household",
@@ -516,7 +516,7 @@ registerLesson({
      ],
      "e": "household."
     },
-    {
+    { "a": 0,
      "q": "After the power cut, all the machines in the factory came to a complete ...... .",
      "o": [
       "standstill",
@@ -526,7 +526,7 @@ registerLesson({
      ],
      "e": "standstill."
     },
-    {
+    { "a": 0,
      "q": "Smartwatches can ...... your heart rate during exercise.",
      "o": [
       "track",
@@ -536,7 +536,7 @@ registerLesson({
      ],
      "e": "track."
     },
-    {
+    { "a": 0,
      "q": "Doing the ...... every day can be tiring without machines.",
      "o": [
       "chores",
@@ -546,7 +546,7 @@ registerLesson({
      ],
      "e": "chores."
     },
-    {
+    { "a": 0,
      "q": "Advanced scanners help doctors ...... illnesses early.",
      "o": [
       "detect",
@@ -556,7 +556,7 @@ registerLesson({
      ],
      "e": "detect."
     },
-    {
+    { "a": 0,
      "q": "Automated systems increase ...... in factories.",
      "o": [
       "efficiency",
@@ -566,7 +566,7 @@ registerLesson({
      ],
      "e": "efficiency."
     },
-    {
+    { "a": 0,
      "q": "The kettle ...... water in a few minutes.",
      "o": [
       "boils",
@@ -581,7 +581,7 @@ registerLesson({
   {
    "name": "Context clues skill",
    "questions": [
-    {
+    { "a": 0,
      "q": "Context clues help you ...",
      "o": [
       "guess a word's meaning from the surrounding words",
@@ -591,7 +591,7 @@ registerLesson({
      ],
      "e": "استنتاج المعنى من السياق."
     },
-    {
+    { "a": 0,
      "q": "In «household appliances like washing machines», the examples show that «appliances» are ...",
      "o": [
       "machines used at home",
@@ -601,7 +601,7 @@ registerLesson({
      ],
      "e": "أجهزة."
     },
-    {
+    { "a": 0,
      "q": "In «make chores easier», the meaning of «chores» is clarified by ...",
      "o": [
       "the idea of housework being easier",
@@ -611,7 +611,7 @@ registerLesson({
      ],
      "e": "من السياق."
     },
-    {
+    { "a": 0,
      "q": "In «production has doubled since we started using automated systems», «automated» is explained by ...",
      "o": [
       "the factory context and machines doing the work",
@@ -621,7 +621,7 @@ registerLesson({
      ],
      "e": "من السياق."
     },
-    {
+    { "a": 0,
      "q": "In «our lives could come to a standstill», «standstill» is explained by ...",
      "o": [
       "the idea of technology failing and everything stopping",
@@ -631,7 +631,7 @@ registerLesson({
      ],
      "e": "توقف."
     },
-    {
+    { "a": 0,
      "q": "Which is a context clue type?",
      "o": [
       "an example that follows the word",
@@ -641,7 +641,7 @@ registerLesson({
      ],
      "e": "مثال توضيحي."
     },
-    {
+    { "a": 0,
      "q": "If a word is followed by «such as …», the writer is giving ...",
      "o": [
       "examples",
@@ -651,7 +651,7 @@ registerLesson({
      ],
      "e": "أمثلة."
     },
-    {
+    { "a": 0,
      "q": "If a word is followed by «which means …», the writer is giving ...",
      "o": [
       "a definition",
@@ -661,7 +661,7 @@ registerLesson({
      ],
      "e": "تعريف."
     },
-    {
+    { "a": 0,
      "q": "If a sentence contrasts two ideas with «but», the unfamiliar word may be understood by ...",
      "o": [
       "its opposite in the other half",
@@ -671,7 +671,7 @@ registerLesson({
      ],
      "e": "التضاد."
     },
-    {
+    { "a": 0,
      "q": "Why is guessing from context useful in exams?",
      "o": [
       "it saves time and keeps you reading fluently",
@@ -686,7 +686,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Machines ...... a big part of our daily routines.»",
      "o": [
       "are",
@@ -696,7 +696,7 @@ registerLesson({
      ],
      "e": "are."
     },
-    {
+    { "a": 0,
      "q": "«The alarm clock ...... and the kettle ...... .»",
      "o": [
       "rings / boils",
@@ -706,7 +706,7 @@ registerLesson({
      ],
      "e": "مضارع بسيط."
     },
-    {
+    { "a": 0,
      "q": "«These devices ...... time and make chores easier.»",
      "o": [
       "save",
@@ -716,7 +716,7 @@ registerLesson({
      ],
      "e": "save."
     },
-    {
+    { "a": 0,
      "q": "«One factory manager said that their production ...... since they started using automated systems.»",
      "o": [
       "had doubled",
@@ -726,7 +726,7 @@ registerLesson({
      ],
      "e": "had doubled."
     },
-    {
+    { "a": 0,
      "q": "«Our health is also ...... by machines.»",
      "o": [
       "monitored",
@@ -736,7 +736,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«Doctors use scanners ...... illnesses early.»",
      "o": [
       "to detect",
@@ -746,7 +746,7 @@ registerLesson({
      ],
      "e": "to + inf (purpose)."
     },
-    {
+    { "a": 0,
      "q": "«Some people worry that we ...... too much on machines.»",
      "o": [
       "rely",
@@ -756,7 +756,7 @@ registerLesson({
      ],
      "e": "rely."
     },
-    {
+    { "a": 0,
      "q": "«If technology fails, our lives ...... to a standstill.»",
      "o": [
       "could come",
@@ -766,7 +766,7 @@ registerLesson({
      ],
      "e": "could + inf."
     },
-    {
+    { "a": 0,
      "q": "«Students struggle ...... without spellcheck.»",
      "o": [
       "to write",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "struggle to + inf."
     },
-    {
+    { "a": 0,
      "q": "«Technology should serve us» — «should» expresses ...",
      "o": [
       "advice / obligation",
@@ -846,7 +846,7 @@ registerLesson({
   {
    "name": "Machines at home, work and health",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which machine is used in the kitchen?",
      "o": [
       "a microwave",
@@ -856,7 +856,7 @@ registerLesson({
      ],
      "e": "الميكروويف."
     },
-    {
+    { "a": 0,
      "q": "Which machine is used in a hospital?",
      "o": [
       "a scanner",
@@ -866,7 +866,7 @@ registerLesson({
      ],
      "e": "الماسح."
     },
-    {
+    { "a": 0,
      "q": "Which machine is used in a factory?",
      "o": [
       "a robot arm",
@@ -876,7 +876,7 @@ registerLesson({
      ],
      "e": "الذراع الآلي."
     },
-    {
+    { "a": 0,
      "q": "Which device is used for communication and entertainment?",
      "o": [
       "a smartphone",
@@ -886,7 +886,7 @@ registerLesson({
      ],
      "e": "الهاتف الذكي."
     },
-    {
+    { "a": 0,
      "q": "What does a vacuum cleaner do?",
      "o": [
       "it cleans floors by sucking up dust",
@@ -896,7 +896,7 @@ registerLesson({
      ],
      "e": "ينظف الأرضيات."
     },
-    {
+    { "a": 0,
      "q": "What does a smartwatch measure besides heart rate?",
      "o": [
       "steps and sleep quality",
@@ -906,7 +906,7 @@ registerLesson({
      ],
      "e": "الخطوات والنوم."
     },
-    {
+    { "a": 0,
      "q": "Which job is most affected by automation in the passage?",
      "o": [
       "factory work",
@@ -916,7 +916,7 @@ registerLesson({
      ],
      "e": "العمل في المصانع."
     },
-    {
+    { "a": 0,
      "q": "Why do offices depend on computers?",
      "o": [
       "to write emails, prepare documents and hold online meetings",
@@ -926,7 +926,7 @@ registerLesson({
      ],
      "e": "أعمال مكتبية."
     },
-    {
+    { "a": 0,
      "q": "What is one benefit of machines at home?",
      "o": [
       "they save time",
@@ -936,7 +936,7 @@ registerLesson({
      ],
      "e": "توفير الوقت."
     },
-    {
+    { "a": 0,
      "q": "What is one risk of relying on machines?",
      "o": [
       "losing skills when technology fails",
@@ -951,7 +951,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the title of Lesson 4 — in «Our Machine-Driven World»?",
      "o": [
       "Our Machine-Driven World",
@@ -961,7 +961,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which word means «أجهزة منزلية»?",
      "o": [
       "appliances",
@@ -971,7 +971,7 @@ registerLesson({
      ],
      "e": "appliances."
     },
-    {
+    { "a": 0,
      "q": "Which word means «توقف تام»?",
      "o": [
       "standstill",
@@ -981,7 +981,7 @@ registerLesson({
      ],
      "e": "standstill."
     },
-    {
+    { "a": 0,
      "q": "Which word means «كفاءة»?",
      "o": [
       "efficiency",
@@ -991,7 +991,7 @@ registerLesson({
      ],
      "e": "efficiency."
     },
-    {
+    { "a": 0,
      "q": "What did the factory manager say about production?",
      "o": [
       "it had doubled",
@@ -1001,7 +1001,7 @@ registerLesson({
      ],
      "e": "تضاعف."
     },
-    {
+    { "a": 0,
      "q": "What does the writer advise at the end?",
      "o": [
       "we should control machines",
@@ -1011,7 +1011,7 @@ registerLesson({
      ],
      "e": "نتحكم فيها."
     },
-    {
+    { "a": 0,
      "q": "Which skill is taught in this lesson?",
      "o": [
       "using context clues to guess meanings",
@@ -1021,7 +1021,7 @@ registerLesson({
      ],
      "e": "context clues."
     },
-    {
+    { "a": 0,
      "q": "«Our health is monitored by machines» is in the ...",
      "o": [
       "passive voice",
@@ -1031,7 +1031,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "Which is a household appliance?",
      "o": [
       "a vacuum cleaner",
@@ -1041,7 +1041,7 @@ registerLesson({
      ],
      "e": "vacuum cleaner."
     },
-    {
+    { "a": 0,
      "q": "In «Our Machine-Driven World»: lesson 4 belongs to the unit ...",
      "o": [
       "The Power of Machines",

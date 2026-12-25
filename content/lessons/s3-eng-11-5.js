@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "What a poem is (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "A poem is a type of writing that expresses feelings and ideas through ...",
      "o": [
       "images and rhythm",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "الصور والإيقاع."
     },
-    {
+    { "a": 0,
      "q": "What is the first step in writing a simple poem?",
      "o": [
       "choose a topic",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "اختيار الموضوع."
     },
-    {
+    { "a": 0,
      "q": "Which is a suggested topic for a poem?",
      "o": [
       "nature",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "الطبيعة."
     },
-    {
+    { "a": 0,
      "q": "After choosing a topic, you think of ...",
      "o": [
       "feelings and images",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "مشاعر وصور."
     },
-    {
+    { "a": 0,
      "q": "Which questions help you find images?",
      "o": [
       "What do you see, hear and feel?",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "أسئلة الحواس."
     },
-    {
+    { "a": 0,
      "q": "In a poem, lines should be ...",
      "o": [
       "short",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "قصيرة."
     },
-    {
+    { "a": 0,
      "q": "Rhyme in a poem is ...",
      "o": [
       "optional",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "اختيارية."
     },
-    {
+    { "a": 0,
      "q": "Which pair of words rhymes in step 5?",
      "o": [
       "cat / hat",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "cat/hat."
     },
-    {
+    { "a": 0,
      "q": "Which pair rhymes in the rhyme practice?",
      "o": [
       "sing / wing",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "sing/wing."
     },
-    {
+    { "a": 0,
      "q": "A poem does not need ...",
      "o": [
       "full sentences",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Steps 1 and 2: topic, feelings, images",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the book's example, the topic is ...",
      "o": [
       "flowers in spring",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "زهور الربيع."
     },
-    {
+    { "a": 0,
      "q": "In the example, the feelings are ...",
      "o": [
       "lonely, then suddenly happy and amazed",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "وحدة ثم فرح."
     },
-    {
+    { "a": 0,
      "q": "Which image of a flower is listed in the example?",
      "o": [
       "a cloud drifting",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "سحابة تعبر."
     },
-    {
+    { "a": 0,
      "q": "Which image of a place is listed in the example?",
      "o": [
       "yellow daffodils",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "نرجس أصفر."
     },
-    {
+    { "a": 0,
      "q": "Which image of nature is listed in the example?",
      "o": [
       "a breeze, trees and a lake",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "نسيم وأشجار وبحيرة."
     },
-    {
+    { "a": 0,
      "q": "Why do poets choose images?",
      "o": [
       "to help readers see and feel the scene",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "ليرى القارئ ويشعر."
     },
-    {
+    { "a": 0,
      "q": "Which feeling word fits «a first day at a new school»?",
      "o": [
       "nervous",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "nervous."
     },
-    {
+    { "a": 0,
      "q": "Which is a sound image?",
      "o": [
       "the whispering trees",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "صورة سمعية."
     },
-    {
+    { "a": 0,
      "q": "Which is a feeling rather than an image?",
      "o": [
       "happiness",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "شعور."
     },
-    {
+    { "a": 0,
      "q": "A good poem topic for a beginner is ...",
      "o": [
       "something you know well",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Step 3: adjectives and comparisons",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which adjective describes the flowers in the example?",
      "o": [
       "golden",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "golden."
     },
-    {
+    { "a": 0,
      "q": "Which adjective describes the poet in the example?",
      "o": [
       "lonely",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "lonely."
     },
-    {
+    { "a": 0,
      "q": "Which comparison with a tree is written correctly?",
      "o": [
       "as tall as a tree",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "as … as."
     },
-    {
+    { "a": 0,
      "q": "Which comparison with a cloud is written correctly?",
      "o": [
       "lonely as a cloud",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "as … as (محذوفة as الأولى)."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «like» for comparison?",
      "o": [
       "The flowers are dancing like people.",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "like."
     },
-    {
+    { "a": 0,
      "q": "Which adjective best describes a quiet night?",
      "o": [
       "silent",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "silent."
     },
-    {
+    { "a": 0,
      "q": "Which adjective best describes a sunny sky?",
      "o": [
       "bright",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "bright."
     },
-    {
+    { "a": 0,
      "q": "Which adjective best describes a stormy night?",
      "o": [
       "dark",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "dark."
     },
-    {
+    { "a": 0,
      "q": "Why do poets use comparisons?",
      "o": [
       "to make images clearer and stronger",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "لتقوية الصورة."
     },
-    {
+    { "a": 0,
      "q": "Which line uses an adjective and a comparison?",
      "o": [
       "The bright moon hangs like a silver lamp.",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Steps 4 and 5: short lines and rhyme",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why should poem lines be short?",
      "o": [
       "they are easier to read and create rhythm",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "سهولة وإيقاع."
     },
-    {
+    { "a": 0,
      "q": "In the book's example, which word rhymes with «cloud»?",
      "o": [
       "crowd",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "crowd."
     },
-    {
+    { "a": 0,
      "q": "Which word rhymes with «hills»?",
      "o": [
       "daffodils",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "daffodils."
     },
-    {
+    { "a": 0,
      "q": "Which word rhymes with «trees» in the poem task?",
      "o": [
       "breeze",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "breeze."
     },
-    {
+    { "a": 0,
      "q": "Which pair does NOT rhyme?",
      "o": [
       "lake / tree",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "lake/tree."
     },
-    {
+    { "a": 0,
      "q": "Is rhyme always necessary in a poem?",
      "o": [
       "no, it is optional",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "اختيارية."
     },
-    {
+    { "a": 0,
      "q": "Which line is short and poetic?",
      "o": [
       "Golden flowers,",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "سطر قصير."
     },
-    {
+    { "a": 0,
      "q": "Which line keeps the rhythm of «Golden flowers / Dancing by the lake»?",
      "o": [
       "Whispering trees",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "إيقاع متوازن."
     },
-    {
+    { "a": 0,
      "q": "What does «rhyme is not always necessary» mean?",
      "o": [
       "a poem can be good without rhyme",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "القافية ليست شرطًا."
     },
-    {
+    { "a": 0,
      "q": "Which is a rhyming couplet?",
      "o": [
       "I walked alone beneath the sky, / The golden flowers caught my eye.",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Vocabulary brainstorm (2a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which three adjectives suit the topic «the sun»?",
      "o": [
       "bright, warm, golden",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "صفات."
     },
-    {
+    { "a": 0,
      "q": "Which three verbs suit the topic «the sun»?",
      "o": [
       "shine, rise, warm",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "أفعال."
     },
-    {
+    { "a": 0,
      "q": "Which three nouns suit the topic «the sun»?",
      "o": [
       "sun, sky, ray",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "أسماء."
     },
-    {
+    { "a": 0,
      "q": "Which word is an adjective?",
      "o": [
       "soft",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "soft."
     },
-    {
+    { "a": 0,
      "q": "Which word is a verb?",
      "o": [
       "whisper",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "whisper."
     },
-    {
+    { "a": 0,
      "q": "Which word is a noun?",
      "o": [
       "breeze",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "breeze."
     },
-    {
+    { "a": 0,
      "q": "Which adjective pair contrasts well?",
      "o": [
       "bright / dark",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "تضاد."
     },
-    {
+    { "a": 0,
      "q": "Which image does the book use for trees in its example poem?",
      "o": [
       "Whispering trees",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "From the book, page 78."
     },
-    {
+    { "a": 0,
      "q": "Which noun suits «the sea»?",
      "o": [
       "wave",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "wave."
     },
-    {
+    { "a": 0,
      "q": "A brainstorm should produce ...",
      "o": [
       "a list of useful words before writing",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Fill in the poem (2b)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which of the book’s suggested poem topics fits «a first day at a new school»?",
      "o": [
       "school",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "From the book, page 78."
     },
-    {
+    { "a": 0,
      "q": "«Like ... in the sky.» Which phrase fits best?",
      "o": [
       "a bright star",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "مقارنة."
     },
-    {
+    { "a": 0,
      "q": "Which comparison does the book give as an example?",
      "o": [
       "lonely as a cloud",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "From the book, page 78."
     },
-    {
+    { "a": 0,
      "q": "«You always ... .» Which phrase completes the poem best?",
      "o": [
       "make me smile",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "فعل."
     },
-    {
+    { "a": 0,
      "q": "Which word rhymes with «sky» in the fill-in poem?",
      "o": [
       "eye",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "eye."
     },
-    {
+    { "a": 0,
      "q": "Which word rhymes with «trees» in the brainstorm task?",
      "o": [
       "breeze",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "breeze."
     },
-    {
+    { "a": 0,
      "q": "Which line is the best comparison for a friend?",
      "o": [
       "Like a warm light in the dark",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "مقارنة شعرية."
     },
-    {
+    { "a": 0,
      "q": "Which poem line shows feeling?",
      "o": [
       "When I feel lost, you find me.",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "شعور."
     },
-    {
+    { "a": 0,
      "q": "A four-line poem usually has ...",
      "o": [
       "two rhyming pairs if it rhymes",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "قافيتان."
     },
-    {
+    { "a": 0,
      "q": "Which title fits a poem about a friend?",
      "o": [
       "A Light Beside Me",
@@ -700,7 +700,7 @@ registerLesson({
   {
    "name": "Matching adjectives to nouns (2c)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which pairing of «golden» makes the best image?",
      "o": [
       "golden star",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "صورة مناسبة."
     },
-    {
+    { "a": 0,
      "q": "Which pairing of «silent» makes the best image?",
      "o": [
       "silent night",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "ليلة صامتة."
     },
-    {
+    { "a": 0,
      "q": "Which pairing of «bright» makes the best image?",
      "o": [
       "bright star",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "نجم لامع."
     },
-    {
+    { "a": 0,
      "q": "Which pairing of «dark» makes the best image?",
      "o": [
       "dark night",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "ليل مظلم."
     },
-    {
+    { "a": 0,
      "q": "Which adjective would suit «river» best?",
      "o": [
       "slow",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "slow."
     },
-    {
+    { "a": 0,
      "q": "Which adjective would suit «sky» best?",
      "o": [
       "endless",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "endless."
     },
-    {
+    { "a": 0,
      "q": "Which adjective would suit «star» best?",
      "o": [
       "twinkling",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "twinkling."
     },
-    {
+    { "a": 0,
      "q": "Which adjective would suit «night» best?",
      "o": [
       "quiet",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "quiet."
     },
-    {
+    { "a": 0,
      "q": "Which image is the most original?",
      "o": [
       "the moon like a silver coin",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "صورة أصيلة."
     },
-    {
+    { "a": 0,
      "q": "Why do adjectives matter in poetry?",
      "o": [
       "they make images more precise and vivid",
@@ -805,7 +805,7 @@ registerLesson({
   {
    "name": "Rhyme and sound",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which pair rhymes in the sound practice?",
      "o": [
       "night / light",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "night/light."
     },
-    {
+    { "a": 0,
      "q": "Which pair rhymes in the final check?",
      "o": [
       "sea / free",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "sea/free."
     },
-    {
+    { "a": 0,
      "q": "Which pair rhymes in the extra rhyme check?",
      "o": [
       "rain / pain",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "rain/pain."
     },
-    {
+    { "a": 0,
      "q": "Which pair rhymes?",
      "o": [
       "gold / bold",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "gold/bold."
     },
-    {
+    { "a": 0,
      "q": "Which word rhymes with «breeze»?",
      "o": [
       "trees",
@@ -855,7 +855,7 @@ registerLesson({
      ],
      "e": "trees."
     },
-    {
+    { "a": 0,
      "q": "Which word rhymes with «hill»?",
      "o": [
       "still",
@@ -865,7 +865,7 @@ registerLesson({
      ],
      "e": "still."
     },
-    {
+    { "a": 0,
      "q": "Which word rhymes with «sky» in the sound task?",
      "o": [
       "high",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "high."
     },
-    {
+    { "a": 0,
      "q": "Which line has internal rhyme?",
      "o": [
       "The light of night is bright.",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "قافية داخلية."
     },
-    {
+    { "a": 0,
      "q": "Which sound device repeats a consonant at the start of words?",
      "o": [
       "alliteration",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "alliteration."
     },
-    {
+    { "a": 0,
      "q": "Which line uses alliteration?",
      "o": [
       "Soft silver stars shine.",
@@ -910,7 +910,7 @@ registerLesson({
   {
    "name": "Writing your four-line poem (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The writing task asks for a poem about ...",
      "o": [
       "your favourite place",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "مكانك المفضّل."
     },
-    {
+    { "a": 0,
      "q": "The task requires ...",
      "o": [
       "one adjective, one comparison and one feeling word",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "عناصر محدّدة."
     },
-    {
+    { "a": 0,
      "q": "Which line includes a comparison?",
      "o": [
       "The sea is as wide as the sky.",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "مقارنة."
     },
-    {
+    { "a": 0,
      "q": "Which line includes a feeling word?",
      "o": [
       "I feel calm beside the water.",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "شعور."
     },
-    {
+    { "a": 0,
      "q": "Which line includes an adjective?",
      "o": [
       "The quiet shore is mine.",
@@ -960,7 +960,7 @@ registerLesson({
      ],
      "e": "صفة."
     },
-    {
+    { "a": 0,
      "q": "Which poem has four lines?",
      "o": [
       "Four short lines make a complete poem.",
@@ -970,7 +970,7 @@ registerLesson({
      ],
      "e": "أربعة أسطر."
     },
-    {
+    { "a": 0,
      "q": "Which four-line poem is the most coherent?",
      "o": [
       "The quiet shore, / A silver line, / Like sleeping glass, / It calms my mind.",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "تماسك."
     },
-    {
+    { "a": 0,
      "q": "Which pair of lines rhymes?",
      "o": [
       "A silver line / It calms my mind",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "line/mind."
     },
-    {
+    { "a": 0,
      "q": "Why should you read your poem aloud?",
      "o": [
       "to check its rhythm and sound",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "فحص الإيقاع."
     },
-    {
+    { "a": 0,
      "q": "What is the best final step after writing?",
      "o": [
       "revise words to make images clearer",
@@ -1015,7 +1015,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is the first step in writing a poem?",
      "o": [
       "choosing a topic",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "الموضوع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which senses help you find images?",
      "o": [
       "sight, hearing and feeling",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "الحواس."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which of these is a comparison?",
      "o": [
       "as tall as a tree",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "مقارنة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how long should poem lines be?",
      "o": [
       "short",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "قصيرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: is rhyme required?",
      "o": [
       "no, it is optional",
@@ -1065,7 +1065,7 @@ registerLesson({
      ],
      "e": "اختيارية."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which pair rhymes?",
      "o": [
       "cat / hat",
@@ -1075,7 +1075,7 @@ registerLesson({
      ],
      "e": "cat/hat."
     },
-    {
+    { "a": 0,
      "q": "In the revision: a poem expresses feelings through ...",
      "o": [
       "images and rhythm",
@@ -1085,7 +1085,7 @@ registerLesson({
      ],
      "e": "الصور والإيقاع."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the Wordsworth poem's rhyme pairs include ...",
      "o": [
       "cloud / crowd",
@@ -1095,7 +1095,7 @@ registerLesson({
      ],
      "e": "cloud/crowd."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what should a brainstorm produce?",
      "o": [
       "a list of adjectives, verbs and nouns",
@@ -1105,7 +1105,7 @@ registerLesson({
      ],
      "e": "قائمة كلمات."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «My First Poem»: Lesson 5 is called ...",
      "o": [
       "My First Poem",

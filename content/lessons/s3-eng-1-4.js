@@ -69,7 +69,7 @@ registerLesson({
   {
    "name": "Reading for details",
    "questions": [
-    {
+    { "a": 0,
      "q": "Who was brought in first?",
      "o": [
       "a man injured in a car crash",
@@ -79,7 +79,7 @@ registerLesson({
      ],
      "e": "مصاب حادث سيارة."
     },
-    {
+    { "a": 0,
      "q": "What had happened to the man's leg?",
      "o": [
       "it was broken",
@@ -89,7 +89,7 @@ registerLesson({
      ],
      "e": "مكسورة."
     },
-    {
+    { "a": 0,
      "q": "What did Dr. Maha prepare to do?",
      "o": [
       "stitch a deep cut on the forehead",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "خياطة جرح الجبهة."
     },
-    {
+    { "a": 0,
      "q": "Who said «Teamwork saved him»?",
      "o": [
       "the ER director",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "مدير الطوارئ."
     },
-    {
+    { "a": 0,
      "q": "How did Dr. Basem arrive?",
      "o": [
       "soaked to the skin",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "مبتلًّا."
     },
-    {
+    { "a": 0,
      "q": "What was the teenager suffering from?",
      "o": [
       "a broken arm",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "ذراع مكسورة."
     },
-    {
+    { "a": 0,
      "q": "What was the construction worker doing?",
      "o": [
       "clutching his bleeding hand",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "يمسك يده النازفة."
     },
-    {
+    { "a": 0,
      "q": "What had the toddler swallowed?",
      "o": [
       "a coin",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "عملة معدنية."
     },
-    {
+    { "a": 0,
      "q": "How did the team remove the coin?",
      "o": [
       "using a flexible scope",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "منظار مرن."
     },
-    {
+    { "a": 0,
      "q": "What did Dr. Basem do at sunrise?",
      "o": [
       "he sat down, exhausted",
@@ -174,7 +174,7 @@ registerLesson({
   {
    "name": "Comprehension questions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Why was the construction worker «pale as a ghost»?",
      "o": [
       "he had lost a lot of blood",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "فقد دمًا كثيرًا."
     },
-    {
+    { "a": 0,
      "q": "When the mother arrived with her unresponsive child, the team ...",
      "o": [
       "removed the coin using a scope",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "أزالوا العملة."
     },
-    {
+    { "a": 0,
      "q": "Nurse Noura's behaviour during the emergencies was ...",
      "o": [
       "calm and confident",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "هادئة وواثقة."
     },
-    {
+    { "a": 0,
      "q": "At the end of the night, Dr. Basem ...",
      "o": [
       "was exhausted but felt fulfilled",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "مرهق لكنه راضٍ."
     },
-    {
+    { "a": 0,
      "q": "What does the story show about teamwork in the ER?",
      "o": [
       "it saves lives when everyone does their part",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "التعاون ينقذ الأرواح."
     },
-    {
+    { "a": 0,
      "q": "How did the atmosphere change by morning?",
      "o": [
       "from chaos to calm",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "من الفوضى إلى الهدوء."
     },
-    {
+    { "a": 0,
      "q": "Which emotions did the staff experience?",
      "o": [
       "pressure and exhaustion, then relief and pride",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "ضغط وإرهاق ثم ارتياح."
     },
-    {
+    { "a": 0,
      "q": "In «Beyond the White Coat»: what is the main idea of the passage?",
      "o": [
       "a night in an emergency room and the value of teamwork",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "الفكرة الرئيسية."
     },
-    {
+    { "a": 0,
      "q": "Which title best fits the passage?",
      "o": [
       "A Night in the Emergency Room",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "عنوان مناسب."
     },
-    {
+    { "a": 0,
      "q": "«state its condition before use» means the staff must ...",
      "o": [
       "check and report the equipment's condition",
@@ -279,7 +279,7 @@ registerLesson({
   {
    "name": "Idioms",
    "questions": [
-    {
+    { "a": 0,
      "q": "«It rained cats and dogs» means ...",
      "o": [
       "it rained very heavily",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "مطر غزير."
     },
-    {
+    { "a": 0,
      "q": "«Soaked to the skin» means ...",
      "o": [
       "completely wet from head to toe",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "مبتلّ تمامًا."
     },
-    {
+    { "a": 0,
      "q": "«Jump into action» means ...",
      "o": [
       "start doing something quickly and with energy",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "يبدأ بسرعة."
     },
-    {
+    { "a": 0,
      "q": "«Pale as a ghost» means ...",
      "o": [
       "extremely pale",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "شاحب جدًا."
     },
-    {
+    { "a": 0,
      "q": "Which idiom describes heavy rain?",
      "o": [
       "it rained cats and dogs",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "المطر الغزير."
     },
-    {
+    { "a": 0,
      "q": "«The team jumped into action» — «jumped into action» here is ...",
      "o": [
       "an idiom",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "تعبير اصطلاحي."
     },
-    {
+    { "a": 0,
      "q": "Which expression describes a person who is completely wet?",
      "o": [
       "soaked to the skin",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "soaked to the skin."
     },
-    {
+    { "a": 0,
      "q": "«Calm under pressure» means ...",
      "o": [
       "relaxed and controlled in a difficult situation",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "هادئ تحت الضغط."
     },
-    {
+    { "a": 0,
      "q": "«without hesitation» means ...",
      "o": [
       "immediately, without doubt",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "بلا تردد."
     },
-    {
+    { "a": 0,
      "q": "Which idiom is NOT used in the passage?",
      "o": [
       "break the ice",
@@ -384,7 +384,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "The nurse asked the patient to ...... the medicine slowly to avoid choking.",
      "o": [
       "swallow",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "swallow = يبلع."
     },
-    {
+    { "a": 0,
      "q": "In severe pain, the man began to ...... as the doctor treated his wound.",
      "o": [
       "groan",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "groan = يئنّ."
     },
-    {
+    { "a": 0,
      "q": "She tried not to ...... , but the injury hurt badly.",
      "o": [
       "moan",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "moan = تتأوّه."
     },
-    {
+    { "a": 0,
      "q": "The frightened child began to ...... his mother's hand in the emergency room.",
      "o": [
       "clutch",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "clutch = يمسك بقوة."
     },
-    {
+    { "a": 0,
      "q": "The doctor used a needle to ...... the deep cut.",
      "o": [
       "stitch",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "stitch = يخيط."
     },
-    {
+    { "a": 0,
      "q": "He hit his head and had a small cut on his ...... .",
      "o": [
       "forehead",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "الجبهة."
     },
-    {
+    { "a": 0,
      "q": "The surgeon used a ...... to look inside the child's throat.",
      "o": [
       "scope",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "المنظار."
     },
-    {
+    { "a": 0,
      "q": "The ...... of the situation was clear: the child could not breathe.",
      "o": [
       "urgency",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "الإلحاح."
     },
-    {
+    { "a": 0,
      "q": "His face was covered in ...... after the crash.",
      "o": [
       "blood",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "دم."
     },
-    {
+    { "a": 0,
      "q": "The mother wept with ...... when her child opened his eyes.",
      "o": [
       "relief",
@@ -489,7 +489,7 @@ registerLesson({
   {
    "name": "Vocabulary: synonyms and opposites",
    "questions": [
-    {
+    { "a": 0,
      "q": "«injured» is closest in meaning to ...",
      "o": [
       "hurt",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "hurt."
     },
-    {
+    { "a": 0,
      "q": "«rushed in» means ...",
      "o": [
       "entered quickly",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "دخل مسرعًا."
     },
-    {
+    { "a": 0,
      "q": "«chaos» is the opposite of ...",
      "o": [
       "order",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "order."
     },
-    {
+    { "a": 0,
      "q": "«exhausted» is closest in meaning to ...",
      "o": [
       "extremely tired",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "مرهق جدًا."
     },
-    {
+    { "a": 0,
      "q": "«proudly» suggests a feeling of ...",
      "o": [
       "satisfaction and honour",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "فخر."
     },
-    {
+    { "a": 0,
      "q": "«gratitude» means ...",
      "o": [
       "thankfulness",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "امتنان."
     },
-    {
+    { "a": 0,
      "q": "«bleeding» comes from the verb ...",
      "o": [
       "bleed",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "bleed."
     },
-    {
+    { "a": 0,
      "q": "«hurrying» is closest in meaning to ...",
      "o": [
       "moving quickly",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "الإسراع."
     },
-    {
+    { "a": 0,
      "q": "«carefully» is the opposite of ...",
      "o": [
       "carelessly",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "carelessly."
     },
-    {
+    { "a": 0,
      "q": "«sterile equipment» means equipment that is ...",
      "o": [
       "completely clean and free of germs",
@@ -594,7 +594,7 @@ registerLesson({
   {
    "name": "Comprehension skill: main idea and details",
    "questions": [
-    {
+    { "a": 0,
      "q": "Where is the main idea of a passage often found?",
      "o": [
       "in the introduction or the conclusion",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "المقدمة أو الخاتمة."
     },
-    {
+    { "a": 0,
      "q": "Supporting details are ...",
      "o": [
       "facts and examples that back up the main idea",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "تفاصيل داعمة."
     },
-    {
+    { "a": 0,
      "q": "The passage is organised mainly as ...",
      "o": [
       "a chronological narrative",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "سرد زمني."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a supporting detail, not the main idea?",
      "o": [
       "A teenager with a broken arm moaned quietly.",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "تفصيل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence states the main idea?",
      "o": [
       "An emergency team works together to save lives during a hard night.",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "الفكرة الرئيسية."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer describe the rain and the soaked doctor?",
      "o": [
       "to create atmosphere and show the difficulty of the night",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "لخلق الجو."
     },
-    {
+    { "a": 0,
      "q": "«Some hiding their own tears» shows that the staff ...",
      "o": [
       "were emotionally moved but stayed professional",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "تأثروا عاطفيًا."
     },
-    {
+    { "a": 0,
      "q": "The phrase «Another night filled with...» suggests ...",
      "o": [
       "such nights happen regularly",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "تتكرر."
     },
-    {
+    { "a": 0,
      "q": "A good title for the passage should ...",
      "o": [
       "capture the main idea in a few words",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "عنوان يعبّر عن الفكرة."
     },
-    {
+    { "a": 0,
      "q": "To answer a question asking for a suitable title for the passage, you should ...",
      "o": [
       "اقترح عنوانًا يعبر عن الفكرة العامة",
@@ -754,7 +754,7 @@ registerLesson({
   {
    "name": "Word forms and phrases",
    "questions": [
-    {
+    { "a": 0,
      "q": "The noun from «injured» is ...",
      "o": [
       "injury",
@@ -764,7 +764,7 @@ registerLesson({
      ],
      "e": "injury."
     },
-    {
+    { "a": 0,
      "q": "The noun from «exhausted» is ...",
      "o": [
       "exhaustion",
@@ -774,7 +774,7 @@ registerLesson({
      ],
      "e": "exhaustion."
     },
-    {
+    { "a": 0,
      "q": "The adjective from «chaos» is ...",
      "o": [
       "chaotic",
@@ -784,7 +784,7 @@ registerLesson({
      ],
      "e": "chaotic."
     },
-    {
+    { "a": 0,
      "q": "The noun from «grateful» is ...",
      "o": [
       "gratitude",
@@ -794,7 +794,7 @@ registerLesson({
      ],
      "e": "gratitude."
     },
-    {
+    { "a": 0,
      "q": "What does «paramedics rushed in» mean in the passage?",
      "o": [
       "دخلوا بسرعة",
@@ -804,7 +804,7 @@ registerLesson({
      ],
      "e": "From the book, page 20."
     },
-    {
+    { "a": 0,
      "q": "«prepared to stitch» — after «prepare to» we use ...",
      "o": [
       "the infinitive",
@@ -814,7 +814,7 @@ registerLesson({
      ],
      "e": "المصدر بـ to."
     },
-    {
+    { "a": 0,
      "q": "«without hesitation» — after «without» we use ...",
      "o": [
       "a noun or V-ing",
@@ -824,7 +824,7 @@ registerLesson({
      ],
      "e": "اسم أو V-ing."
     },
-    {
+    { "a": 0,
      "q": "«trying not to cry out» — after «try» we use ...",
      "o": [
       "the infinitive",
@@ -834,7 +834,7 @@ registerLesson({
      ],
      "e": "to + inf."
     },
-    {
+    { "a": 0,
      "q": "«calm under pressure» : «pressure» here means ...",
      "o": [
       "a stressful situation",
@@ -844,7 +844,7 @@ registerLesson({
      ],
      "e": "ضغط نفسي."
     },
-    {
+    { "a": 0,
      "q": "«state its condition» : «state» here is a verb meaning ...",
      "o": [
       "say clearly",
@@ -859,7 +859,7 @@ registerLesson({
   {
    "name": "Narrative tenses in the passage",
    "questions": [
-    {
+    { "a": 0,
      "q": "«He had broken his leg before arrival.» Why the past perfect?",
      "o": [
       "it happened before another past action",
@@ -869,7 +869,7 @@ registerLesson({
      ],
      "e": "أسبق من ماضٍ."
     },
-    {
+    { "a": 0,
      "q": "«The child had swallowed a coin.» The past perfect shows ...",
      "o": [
       "the action happened before the team acted",
@@ -879,7 +879,7 @@ registerLesson({
      ],
      "e": "قبل تصرف الفريق."
     },
-    {
+    { "a": 0,
      "q": "Which tense describes the main events of the story?",
      "o": [
       "the past simple",
@@ -889,7 +889,7 @@ registerLesson({
      ],
      "e": "الماضي البسيط."
     },
-    {
+    { "a": 0,
      "q": "«As the sun began to rise, calm slowly returned.» «As» here means ...",
      "o": [
       "while / when",
@@ -899,7 +899,7 @@ registerLesson({
      ],
      "e": "بينما."
     },
-    {
+    { "a": 0,
      "q": "«Nurses quickly took him for X-rays while Dr. Maha prepared to stitch.» «while» shows ...",
      "o": [
       "two actions happening at the same time",
@@ -909,7 +909,7 @@ registerLesson({
      ],
      "e": "تزامن."
     },
-    {
+    { "a": 0,
      "q": "«Moments later the child opened his eyes.» «Moments later» is ...",
      "o": [
       "a time linker",
@@ -919,7 +919,7 @@ registerLesson({
      ],
      "e": "رابط زمني."
     },
-    {
+    { "a": 0,
      "q": "In «Beyond the White Coat»: which sentence uses the past perfect correctly?",
      "o": [
       "She had finished the report before the shift ended.",
@@ -929,7 +929,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "«Without hesitation, the team jumped into action.» «Without hesitation» is a phrase of ...",
      "o": [
       "manner",
@@ -939,7 +939,7 @@ registerLesson({
      ],
      "e": "الحال/الكيفية."
     },
-    {
+    { "a": 0,
      "q": "«Dr. Basem sat down, exhausted.» «exhausted» describes ...",
      "o": [
       "Dr. Basem's state",
@@ -949,7 +949,7 @@ registerLesson({
      ],
      "e": "حال الفاعل."
     },
-    {
+    { "a": 0,
      "q": "Which linker best joins «the child had swallowed a coin» and «the team jumped into action»?",
      "o": [
       "so",
@@ -964,7 +964,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "Where does the passage take place?",
      "o": [
       "in a hospital emergency room",
@@ -974,7 +974,7 @@ registerLesson({
      ],
      "e": "قسم الطوارئ."
     },
-    {
+    { "a": 0,
      "q": "Who is described as «calm under pressure»?",
      "o": [
       "Nurse Noura",
@@ -984,7 +984,7 @@ registerLesson({
      ],
      "e": "الممرضة نورا."
     },
-    {
+    { "a": 0,
      "q": "What does «ER» stand for?",
      "o": [
       "Emergency Room",
@@ -994,7 +994,7 @@ registerLesson({
      ],
      "e": "غرفة الطوارئ."
     },
-    {
+    { "a": 0,
      "q": "What does «clutched» mean in «clutched his bleeding hand»?",
      "o": [
       "أمسك بقوة",
@@ -1004,7 +1004,7 @@ registerLesson({
      ],
      "e": "From the book, page 20."
     },
-    {
+    { "a": 0,
      "q": "What does «moaned» mean in «a teenager with a broken arm moaned quietly»?",
      "o": [
       "أصدر أنينًا من الألم",
@@ -1014,7 +1014,7 @@ registerLesson({
      ],
      "e": "From the book, page 20."
     },
-    {
+    { "a": 0,
      "q": "«It rained cats and dogs» is an example of ...",
      "o": [
       "an idiom",
@@ -1024,7 +1024,7 @@ registerLesson({
      ],
      "e": "تعبير اصطلاحي."
     },
-    {
+    { "a": 0,
      "q": "What did the toddler's mother do after the coin was removed?",
      "o": [
       "she wept with relief and gratitude",
@@ -1034,7 +1034,7 @@ registerLesson({
      ],
      "e": "بكت من الارتياح."
     },
-    {
+    { "a": 0,
      "q": "Which is the best summary of the passage?",
      "o": [
       "A busy night in the ER where teamwork saved an injured man and a choking child.",
@@ -1044,7 +1044,7 @@ registerLesson({
      ],
      "e": "ملخص."
     },
-    {
+    { "a": 0,
      "q": "The passage shows that medical staff often work ...",
      "o": [
       "under great pressure but with dedication",
@@ -1054,7 +1054,7 @@ registerLesson({
      ],
      "e": "تحت ضغط مع تفانٍ."
     },
-    {
+    { "a": 0,
      "q": "Lesson 4 belongs to the unit ... — in «Beyond the White Coat»?",
      "o": [
       "Inside the World of Care",

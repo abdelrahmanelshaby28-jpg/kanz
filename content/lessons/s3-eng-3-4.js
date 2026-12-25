@@ -81,7 +81,7 @@ registerLesson({
   {
    "name": "Reading for details",
    "questions": [
-    {
+    { "a": 0,
      "q": "How much higher was global sea level in 2016 than the 1983 average?",
      "o": [
       "about 82 mm",
@@ -91,7 +91,7 @@ registerLesson({
      ],
      "e": "٨٢ مم."
     },
-    {
+    { "a": 0,
      "q": "What rise is projected by 2100?",
      "o": [
       "0.2 to 2 metres",
@@ -101,7 +101,7 @@ registerLesson({
      ],
      "e": "٠.٢–٢ م."
     },
-    {
+    { "a": 0,
      "q": "What has increased in many regions?",
      "o": [
       "the frequency of coastal flooding",
@@ -111,7 +111,7 @@ registerLesson({
      ],
      "e": "تكرار الفيضانات."
     },
-    {
+    { "a": 0,
      "q": "What is the first mechanism of sea level rise?",
      "o": [
       "the accelerated melting of glaciers and ice sheets",
@@ -121,7 +121,7 @@ registerLesson({
      ],
      "e": "ذوبان الجليد."
     },
-    {
+    { "a": 0,
      "q": "What is the second mechanism?",
      "o": [
       "thermal expansion of seawater",
@@ -131,7 +131,7 @@ registerLesson({
      ],
      "e": "التمدد الحراري."
     },
-    {
+    { "a": 0,
      "q": "How many people live in low-lying coastal zones exposed to floods?",
      "o": [
       "about 275 million",
@@ -141,7 +141,7 @@ registerLesson({
      ],
      "e": "٢٧٥ مليونًا."
     },
-    {
+    { "a": 0,
      "q": "Where are most of the world's megacities situated?",
      "o": [
       "in coastal areas",
@@ -151,7 +151,7 @@ registerLesson({
      ],
      "e": "مناطق ساحلية."
     },
-    {
+    { "a": 0,
      "q": "What do climate migration models predict?",
      "o": [
       "a large population shift in coming decades",
@@ -161,7 +161,7 @@ registerLesson({
      ],
      "e": "انتقال سكاني كبير."
     },
-    {
+    { "a": 0,
      "q": "Which adaptation solutions are mentioned?",
      "o": [
       "amphibious architecture and large-scale coastal defence systems",
@@ -171,7 +171,7 @@ registerLesson({
      ],
      "e": "عمارة مائية ودفاعات ساحلية."
     },
-    {
+    { "a": 0,
      "q": "What does the text say about international climate agreements?",
      "o": [
       "their potential to slow sea level rise remains uncertain",
@@ -186,7 +186,7 @@ registerLesson({
   {
    "name": "Comprehension questions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What are the two primary factors contributing to sea level rise?",
      "o": [
       "melting glaciers and ice sheets, and thermal expansion of seawater",
@@ -196,7 +196,7 @@ registerLesson({
      ],
      "e": "السببان."
     },
-    {
+    { "a": 0,
      "q": "Why is thermal expansion significant?",
      "o": [
       "water takes more space as it gets warmer",
@@ -206,7 +206,7 @@ registerLesson({
      ],
      "e": "الماء يتمدد بالحرارة."
     },
-    {
+    { "a": 0,
      "q": "Which contributor has become dominant over the past decade?",
      "o": [
       "the accelerated melting of glaciers and ice sheets",
@@ -216,7 +216,7 @@ registerLesson({
      ],
      "e": "ذوبان الجليد."
     },
-    {
+    { "a": 0,
      "q": "Why are coastal cities especially at risk?",
      "o": [
       "they are low-lying and exposed to floods",
@@ -226,7 +226,7 @@ registerLesson({
      ],
      "e": "منخفضة ومعرضة."
     },
-    {
+    { "a": 0,
      "q": "Why are adaptation strategies becoming critical?",
      "o": [
       "agreements may not slow the rise enough",
@@ -236,7 +236,7 @@ registerLesson({
      ],
      "e": "لأن التخفيف غير كافٍ."
     },
-    {
+    { "a": 0,
      "q": "What does «amphibious architecture» suggest?",
      "o": [
       "buildings designed to live with water",
@@ -246,7 +246,7 @@ registerLesson({
      ],
      "e": "عمارة تتعايش مع الماء."
     },
-    {
+    { "a": 0,
      "q": "What is the writer's tone?",
      "o": [
       "scientific and concerned",
@@ -256,7 +256,7 @@ registerLesson({
      ],
      "e": "علمي وقلق."
     },
-    {
+    { "a": 0,
      "q": "What does the text say about the future of these processes?",
      "o": [
       "they are expected to intensify",
@@ -266,7 +266,7 @@ registerLesson({
      ],
      "e": "ستزداد."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best states the main idea?",
      "o": [
       "Sea level is rising because of melting ice and warmer water, and adaptation is essential.",
@@ -276,7 +276,7 @@ registerLesson({
      ],
      "e": "الفكرة الرئيسية."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer mention European urban centres?",
      "o": [
       "to show that flood risk affects major cities too",
@@ -346,7 +346,7 @@ registerLesson({
   {
    "name": "Vocabulary: meaning",
    "questions": [
-    {
+    { "a": 0,
      "q": "«indicates» means ...",
      "o": [
       "shows",
@@ -356,7 +356,7 @@ registerLesson({
      ],
      "e": "يشير."
     },
-    {
+    { "a": 0,
      "q": "«potential» means ...",
      "o": [
       "possible in the future",
@@ -366,7 +366,7 @@ registerLesson({
      ],
      "e": "محتمل."
     },
-    {
+    { "a": 0,
      "q": "«accompanied by» means ...",
      "o": [
       "happening together with",
@@ -376,7 +376,7 @@ registerLesson({
      ],
      "e": "مصحوب بـ."
     },
-    {
+    { "a": 0,
      "q": "«phenomenon» means ...",
      "o": [
       "a natural fact or event that is observed",
@@ -386,7 +386,7 @@ registerLesson({
      ],
      "e": "ظاهرة."
     },
-    {
+    { "a": 0,
      "q": "«migration» means ...",
      "o": [
       "movement of people to another place",
@@ -396,7 +396,7 @@ registerLesson({
      ],
      "e": "هجرة."
     },
-    {
+    { "a": 0,
      "q": "«large-scale» means ...",
      "o": [
       "big and covering a large area",
@@ -406,7 +406,7 @@ registerLesson({
      ],
      "e": "واسع النطاق."
     },
-    {
+    { "a": 0,
      "q": "«expansion» means ...",
      "o": [
       "growth in size",
@@ -416,7 +416,7 @@ registerLesson({
      ],
      "e": "توسّع."
     },
-    {
+    { "a": 0,
      "q": "«thermal» relates to ...",
      "o": [
       "heat",
@@ -426,7 +426,7 @@ registerLesson({
      ],
      "e": "حرارة."
     },
-    {
+    { "a": 0,
      "q": "«megacities» are ...",
      "o": [
       "very large cities",
@@ -436,7 +436,7 @@ registerLesson({
      ],
      "e": "مدن كبرى."
     },
-    {
+    { "a": 0,
      "q": "«adaptation» means ...",
      "o": [
       "changing to deal with new conditions",
@@ -451,7 +451,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "Building the bridge was a ...... project that took five years to finish.",
      "o": [
       "large-scale",
@@ -461,7 +461,7 @@ registerLesson({
      ],
      "e": "large-scale."
     },
-    {
+    { "a": 0,
      "q": "The scientist explained the strange natural ...... to the students.",
      "o": [
       "phenomenon",
@@ -471,7 +471,7 @@ registerLesson({
      ],
      "e": "phenomenon."
     },
-    {
+    { "a": 0,
      "q": "Climate change may cause the ...... of millions of people to safer areas.",
      "o": [
       "migration",
@@ -481,7 +481,7 @@ registerLesson({
      ],
      "e": "migration."
     },
-    {
+    { "a": 0,
      "q": "The young athlete has the ...... to become a world champion.",
      "o": [
       "potential",
@@ -491,7 +491,7 @@ registerLesson({
      ],
      "e": "potential."
     },
-    {
+    { "a": 0,
      "q": "The red light on the machine ...... that it is not working properly.",
      "o": [
       "indicates",
@@ -501,7 +501,7 @@ registerLesson({
      ],
      "e": "indicates."
     },
-    {
+    { "a": 0,
      "q": "The teacher ...... the students on their trip.",
      "o": [
       "accompanied",
@@ -511,7 +511,7 @@ registerLesson({
      ],
      "e": "accompanied."
     },
-    {
+    { "a": 0,
      "q": "The company plans an ...... of its offices to hire more employees.",
      "o": [
       "expansion",
@@ -521,7 +521,7 @@ registerLesson({
      ],
      "e": "expansion."
     },
-    {
+    { "a": 0,
      "q": "Rising temperatures cause the ...... of glaciers.",
      "o": [
       "melting",
@@ -531,7 +531,7 @@ registerLesson({
      ],
      "e": "melting."
     },
-    {
+    { "a": 0,
      "q": "Seawater takes more space as it warms: this is ...... expansion.",
      "o": [
       "thermal",
@@ -541,7 +541,7 @@ registerLesson({
      ],
      "e": "thermal."
     },
-    {
+    { "a": 0,
      "q": "Coastal defence systems are being ...... in flood-prone regions.",
      "o": [
       "implemented",
@@ -556,7 +556,7 @@ registerLesson({
   {
    "name": "Data and numbers",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which figure refers to the sea level difference in 2016?",
      "o": [
       "82 mm",
@@ -566,7 +566,7 @@ registerLesson({
      ],
      "e": "٨٢ مم."
     },
-    {
+    { "a": 0,
      "q": "Which figure refers to people at risk?",
      "o": [
       "275 million",
@@ -576,7 +576,7 @@ registerLesson({
      ],
      "e": "٢٧٥ مليون."
     },
-    {
+    { "a": 0,
      "q": "Which figures refer to the projected rise?",
      "o": [
       "0.2 to 2 metres",
@@ -586,7 +586,7 @@ registerLesson({
      ],
      "e": "٠.٢–٢ م."
     },
-    {
+    { "a": 0,
      "q": "Which year is the reference average for sea level?",
      "o": [
       "1983",
@@ -596,7 +596,7 @@ registerLesson({
      ],
      "e": "١٩٨٣."
     },
-    {
+    { "a": 0,
      "q": "Which year is the projection target?",
      "o": [
       "2100",
@@ -606,7 +606,7 @@ registerLesson({
      ],
      "e": "٢١٠٠."
     },
-    {
+    { "a": 0,
      "q": "«approximately» means ...",
      "o": [
       "about",
@@ -616,7 +616,7 @@ registerLesson({
      ],
      "e": "تقريبًا."
     },
-    {
+    { "a": 0,
      "q": "«0.2 to 2 metres» is a ...",
      "o": [
       "range",
@@ -626,7 +626,7 @@ registerLesson({
      ],
      "e": "نطاق."
     },
-    {
+    { "a": 0,
      "q": "«275 million» is written in digits as ...",
      "o": [
       "275,000,000",
@@ -636,7 +636,7 @@ registerLesson({
      ],
      "e": "٢٧٥ مليونًا."
     },
-    {
+    { "a": 0,
      "q": "«the dominant contributor» means ...",
      "o": [
       "the main cause",
@@ -646,7 +646,7 @@ registerLesson({
      ],
      "e": "السبب الرئيسي."
     },
-    {
+    { "a": 0,
      "q": "Which phrase describes an increase over time?",
      "o": [
       "a documented increase",
@@ -661,7 +661,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Scientific data ...... that sea level was higher in 2016.»",
      "o": [
       "indicate",
@@ -671,7 +671,7 @@ registerLesson({
      ],
      "e": "indicate."
     },
-    {
+    { "a": 0,
      "q": "«Global sea level in 2016 ...... approximately 82 mm higher than in 1983.»",
      "o": [
       "was",
@@ -681,7 +681,7 @@ registerLesson({
      ],
      "e": "was."
     },
-    {
+    { "a": 0,
      "q": "«Projections suggest a potential rise of 0.2 to 2 metres by 2100.» «by 2100» means ...",
      "o": [
       "before or at that time",
@@ -691,7 +691,7 @@ registerLesson({
      ],
      "e": "بحلول."
     },
-    {
+    { "a": 0,
      "q": "«These processes are expected ...... under current scenarios.»",
      "o": [
       "to intensify",
@@ -701,7 +701,7 @@ registerLesson({
      ],
      "e": "are expected to + inf."
     },
-    {
+    { "a": 0,
      "q": "«Large-scale coastal defence systems ...... being implemented.»",
      "o": [
       "are",
@@ -711,7 +711,7 @@ registerLesson({
      ],
      "e": "are."
     },
-    {
+    { "a": 0,
      "q": "«The melting of glaciers ...... the dominant contributor over the past decade.»",
      "o": [
       "has become",
@@ -721,7 +721,7 @@ registerLesson({
      ],
      "e": "has become."
     },
-    {
+    { "a": 0,
      "q": "«While agreements aim to mitigate emissions, their potential ...... uncertain.»",
      "o": [
       "remains",
@@ -731,7 +731,7 @@ registerLesson({
      ],
      "e": "remains."
     },
-    {
+    { "a": 0,
      "q": "In «Global Climate (Sea Level Rise)»: which sentence is passive?",
      "o": [
       "Coastal defence systems are being implemented.",
@@ -741,7 +741,7 @@ registerLesson({
      ],
      "e": "مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«...... this trend, there is more coastal flooding.»",
      "o": [
       "Accompanying",
@@ -751,7 +751,7 @@ registerLesson({
      ],
      "e": "Accompanying."
     },
-    {
+    { "a": 0,
      "q": "«The phenomenon is primarily ...... by two mechanisms.»",
      "o": [
       "driven",
@@ -766,7 +766,7 @@ registerLesson({
   {
    "name": "Cause, effect and solutions",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is a cause of sea level rise?",
      "o": [
       "rising global temperatures",
@@ -776,7 +776,7 @@ registerLesson({
      ],
      "e": "ارتفاع الحرارة."
     },
-    {
+    { "a": 0,
      "q": "Which is an effect of sea level rise?",
      "o": [
       "more frequent coastal flooding",
@@ -786,7 +786,7 @@ registerLesson({
      ],
      "e": "فيضانات أكثر."
     },
-    {
+    { "a": 0,
      "q": "Which is an adaptation measure?",
      "o": [
       "building coastal defences",
@@ -796,7 +796,7 @@ registerLesson({
      ],
      "e": "دفاعات ساحلية."
     },
-    {
+    { "a": 0,
      "q": "Which is a mitigation measure?",
      "o": [
       "reducing greenhouse gas emissions",
@@ -806,7 +806,7 @@ registerLesson({
      ],
      "e": "تقليل الانبعاثات."
     },
-    {
+    { "a": 0,
      "q": "What is the difference between mitigation and adaptation?",
      "o": [
       "mitigation reduces causes; adaptation reduces damage",
@@ -816,7 +816,7 @@ registerLesson({
      ],
      "e": "الفرق."
     },
-    {
+    { "a": 0,
      "q": "Why might climate migration increase?",
      "o": [
       "people move away from flooded areas",
@@ -826,7 +826,7 @@ registerLesson({
      ],
      "e": "هروبًا من الفيضان."
     },
-    {
+    { "a": 0,
      "q": "Which group is most exposed to floods?",
      "o": [
       "people in low-lying coastal zones",
@@ -836,7 +836,7 @@ registerLesson({
      ],
      "e": "المناطق المنخفضة."
     },
-    {
+    { "a": 0,
      "q": "What does «flood-prone regions» mean?",
      "o": [
       "areas likely to flood",
@@ -846,7 +846,7 @@ registerLesson({
      ],
      "e": "معرضة للفيضان."
     },
-    {
+    { "a": 0,
      "q": "Why are megacities a concern?",
      "o": [
       "many people and infrastructure are concentrated on the coast",
@@ -856,7 +856,7 @@ registerLesson({
      ],
      "e": "تركّز السكان."
     },
-    {
+    { "a": 0,
      "q": "Which solution does the text mention for flood-prone areas?",
      "o": [
       "amphibious architecture",
@@ -871,7 +871,7 @@ registerLesson({
   {
    "name": "Summary skills",
    "questions": [
-    {
+    { "a": 0,
      "q": "In «Global Climate (Sea Level Rise)»: which sentence best summarises paragraph 1?",
      "o": [
       "Sea level has risen since 1983 and is projected to rise much more by 2100.",
@@ -881,7 +881,7 @@ registerLesson({
      ],
      "e": "ملخص ١."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises paragraph 2 — in «Global Climate (Sea Level Rise)»?",
      "o": [
       "Melting ice and thermal expansion are the two main causes.",
@@ -891,7 +891,7 @@ registerLesson({
      ],
      "e": "ملخص ٢."
     },
-    {
+    { "a": 0,
      "q": "In «Global Climate (Sea Level Rise)»: which sentence best summarises paragraph 3?",
      "o": [
       "Hundreds of millions of people and many megacities are at risk.",
@@ -901,7 +901,7 @@ registerLesson({
      ],
      "e": "ملخص ٣."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best summarises paragraph 4 — in «Global Climate (Sea Level Rise)»?",
      "o": [
       "Agreements may not be enough, so adaptation is essential.",
@@ -911,7 +911,7 @@ registerLesson({
      ],
      "e": "ملخص ٤."
     },
-    {
+    { "a": 0,
      "q": "A good summary of the whole text is ...",
      "o": [
       "sea level rise is driven by warming and requires both mitigation and adaptation",
@@ -921,7 +921,7 @@ registerLesson({
      ],
      "e": "ملخص كامل."
     },
-    {
+    { "a": 0,
      "q": "Which detail is NOT needed in a summary?",
      "o": [
       "the exact number of years a bridge took to build",
@@ -931,7 +931,7 @@ registerLesson({
      ],
      "e": "تفصيل غير ضروري."
     },
-    {
+    { "a": 0,
      "q": "Which word signals a conclusion in a summary?",
      "o": [
       "therefore",
@@ -941,7 +941,7 @@ registerLesson({
      ],
      "e": "therefore."
     },
-    {
+    { "a": 0,
      "q": "Which is a fact from the text, not an opinion?",
      "o": [
       "Sea level in 2016 was about 82 mm higher than in 1983.",
@@ -951,7 +951,7 @@ registerLesson({
      ],
      "e": "حقيقة."
     },
-    {
+    { "a": 0,
      "q": "Deduction: «You haven’t eaten anything since morning, you ...... be hungry.»",
      "o": [
       "must",
@@ -961,7 +961,7 @@ registerLesson({
      ],
      "e": "رأي."
     },
-    {
+    { "a": 0,
      "q": "Why does the writer use numbers?",
      "o": [
       "to give evidence and make the argument stronger",
@@ -976,7 +976,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the title of Lesson 4 — in «Global Climate (Sea Level Rise)»?",
      "o": [
       "Global Climate",
@@ -986,7 +986,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "How much did sea level rise between 1983 and 2016?",
      "o": [
       "about 82 mm",
@@ -996,7 +996,7 @@ registerLesson({
      ],
      "e": "٨٢ مم."
     },
-    {
+    { "a": 0,
      "q": "What is the projected rise by 2100?",
      "o": [
       "0.2 to 2 metres",
@@ -1006,7 +1006,7 @@ registerLesson({
      ],
      "e": "٠.٢–٢ م."
     },
-    {
+    { "a": 0,
      "q": "Which two mechanisms drive the rise?",
      "o": [
       "melting ice and thermal expansion",
@@ -1016,7 +1016,7 @@ registerLesson({
      ],
      "e": "السببان."
     },
-    {
+    { "a": 0,
      "q": "How many people live in low-lying coastal zones?",
      "o": [
       "about 275 million",
@@ -1026,7 +1026,7 @@ registerLesson({
      ],
      "e": "٢٧٥ مليون."
     },
-    {
+    { "a": 0,
      "q": "Which word means «ظاهرة»?",
      "o": [
       "phenomenon",
@@ -1036,7 +1036,7 @@ registerLesson({
      ],
      "e": "phenomenon."
     },
-    {
+    { "a": 0,
      "q": "Which word means «واسع النطاق»?",
      "o": [
       "large-scale",
@@ -1046,7 +1046,7 @@ registerLesson({
      ],
      "e": "large-scale."
     },
-    {
+    { "a": 0,
      "q": "Which word means «يشير/يدل»?",
      "o": [
       "indicates",
@@ -1056,7 +1056,7 @@ registerLesson({
      ],
      "e": "indicates."
     },
-    {
+    { "a": 0,
      "q": "Which is an adaptation strategy?",
      "o": [
       "amphibious architecture",
@@ -1066,7 +1066,7 @@ registerLesson({
      ],
      "e": "عمارة مائية."
     },
-    {
+    { "a": 0,
      "q": "Lesson 4 belongs to the unit ... — in «Global Climate (Sea Level Rise)»?",
      "o": [
       "Protect Nature, Protect Future",

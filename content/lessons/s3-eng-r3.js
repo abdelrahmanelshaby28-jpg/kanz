@@ -85,7 +85,7 @@ registerLesson({
   {
    "name": "Vocabulary: synonyms and antonyms",
    "questions": [
-    {
+    { "a": 0,
      "q": "The synonym of «escape» in «slaves tried to escape from captivity» is ...",
      "o": [
       "flee",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "flee = يفرّ."
     },
-    {
+    { "a": 0,
      "q": "Which word is another synonym of «escape»?",
      "o": [
       "run away",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "run away."
     },
-    {
+    { "a": 0,
      "q": "The synonym of «confluence» in «the confluence of two major rivers» is ...",
      "o": [
       "junction",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "junction = ملتقى."
     },
-    {
+    { "a": 0,
      "q": "Which word is closest in meaning to «confluence»?",
      "o": [
       "meeting point",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "نقطة التقاء."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «invisible» is ...",
      "o": [
       "visible",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "visible."
     },
-    {
+    { "a": 0,
      "q": "Which word is the opposite of «invisible»?",
      "o": [
       "seen",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "seen."
     },
-    {
+    { "a": 0,
      "q": "The antonym of «fertile» in «rich and fertile soil» is ...",
      "o": [
       "barren",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "barren = قاحل."
     },
-    {
+    { "a": 0,
      "q": "Which word is the opposite of «fertile»?",
      "o": [
       "poor",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "poor soil."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 49: «(Review 3): Many slaves tried to escape from ...... using secret tunnels.»",
      "o": [
       "captivity",
@@ -175,7 +175,7 @@ registerLesson({
      ],
      "e": "From the book, page 49."
     },
-    {
+    { "a": 0,
      "q": "Which pair are antonyms?",
      "o": [
       "fertile – barren",
@@ -190,7 +190,7 @@ registerLesson({
   {
    "name": "Vocabulary in context (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The Amazon rainforest is called the «lungs of the Earth» because of its ... location.",
      "o": [
       "strategic",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "strategic."
     },
-    {
+    { "a": 0,
      "q": "A passport is a ... to enter new countries.",
      "o": [
       "gateway",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "gateway."
     },
-    {
+    { "a": 0,
      "q": "To board an international flight, you must show your ... at the airport.",
      "o": [
       "boarding pass",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "boarding pass."
     },
-    {
+    { "a": 0,
      "q": "Travellers with money often choose to fly in ..., enjoying better seats and food.",
      "o": [
       "luxury",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "luxury."
     },
-    {
+    { "a": 0,
      "q": "Egypt is located ... between Africa and Asia.",
      "o": [
       "strategically",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "strategically."
     },
-    {
+    { "a": 0,
      "q": "Too many ... on innovation can harm good work.",
      "o": [
       "restrictions",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "restrictions."
     },
-    {
+    { "a": 0,
      "q": "Some people feel ... in big crowds, while others enjoy the activity.",
      "o": [
       "compressed",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "compressed."
     },
-    {
+    { "a": 0,
      "q": "The city square is always full of noise and ...",
      "o": [
       "bustle",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "bustle."
     },
-    {
+    { "a": 0,
      "q": "The Pyramids of Giza stand as a ... of human engineering skill.",
      "o": [
       "monument",
@@ -280,7 +280,7 @@ registerLesson({
      ],
      "e": "monument."
     },
-    {
+    { "a": 0,
      "q": "Water and rich ... are essential for successful farming.",
      "o": [
       "soil",
@@ -295,7 +295,7 @@ registerLesson({
   {
    "name": "Vocabulary in context (2)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The professor's ... attracted students from around the world.",
      "o": [
       "reputation",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "reputation."
     },
-    {
+    { "a": 0,
      "q": "Ancient ... built stone monuments to watch the stars and planets.",
      "o": [
       "astronomers",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "astronomers."
     },
-    {
+    { "a": 0,
      "q": "Discovering new worlds has always been part of human ...",
      "o": [
       "curiosity",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "curiosity."
     },
-    {
+    { "a": 0,
      "q": "Ancient civilizations built canals for ..., bringing water to their crops.",
      "o": [
       "irrigation",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "irrigation."
     },
-    {
+    { "a": 0,
      "q": "Italy is a ..., surrounded by the sea on three sides.",
      "o": [
       "peninsula",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "peninsula."
     },
-    {
+    { "a": 0,
      "q": "In Mesopotamia, ... recorded information on clay tablets.",
      "o": [
       "scribes",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "scribes."
     },
-    {
+    { "a": 0,
      "q": "The tall, temple-like structures called ... were built in ancient Mesopotamia.",
      "o": [
       "ziggurats",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "ziggurats."
     },
-    {
+    { "a": 0,
      "q": "The gas in the bottle was ... under high pressure.",
      "o": [
       "compressed",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "compressed."
     },
-    {
+    { "a": 0,
      "q": "A ... separates two countries and marks where each one ends.",
      "o": [
       "boundary",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "boundary."
     },
-    {
+    { "a": 0,
      "q": "The desert was dry and ..., with almost no plants.",
      "o": [
       "barren",
@@ -400,7 +400,7 @@ registerLesson({
   {
    "name": "Grammar: past perfect and past perfect continuous",
    "questions": [
-    {
+    { "a": 0,
      "q": "By the time we arrived, the train ...",
      "o": [
       "had left",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "had left."
     },
-    {
+    { "a": 0,
      "q": "She was tired because she ... all night.",
      "o": [
       "had been working",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "had been working."
     },
-    {
+    { "a": 0,
      "q": "They ... the film before we joined them at the cinema.",
      "o": [
       "had seen",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "had seen."
     },
-    {
+    { "a": 0,
      "q": "When I called, he ... for two hours.",
      "o": [
       "had been studying",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "had been studying."
     },
-    {
+    { "a": 0,
      "q": "After he ... his homework, he went out with friends.",
      "o": [
       "had finished",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "had finished."
     },
-    {
+    { "a": 0,
      "q": "She looked exhausted because she ... for hours.",
      "o": [
       "had been running",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "had been running."
     },
-    {
+    { "a": 0,
      "q": "The meeting ... when we entered the hall.",
      "o": [
       "had started",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "had started."
     },
-    {
+    { "a": 0,
      "q": "He ... English for three years before he moved to London.",
      "o": [
       "had been studying",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "had been studying."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the packed bags is correct?",
      "o": [
       "She had packed her bags before she went to the airport.",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "had packed."
     },
-    {
+    { "a": 0,
      "q": "By the time I got to the station, the train ...",
      "o": [
       "had left",
@@ -505,7 +505,7 @@ registerLesson({
   {
    "name": "Grammar: passive voice",
    "questions": [
-    {
+    { "a": 0,
      "q": "A new product ... by the company every year.",
      "o": [
       "is launched",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "is launched."
     },
-    {
+    { "a": 0,
      "q": "The police ... the thief last night.",
      "o": [
       "caught",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "caught (active)."
     },
-    {
+    { "a": 0,
      "q": "The bridge ... in 2010.",
      "o": [
       "was built",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "was built."
     },
-    {
+    { "a": 0,
      "q": "The results ... tomorrow.",
      "o": [
       "will be announced",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "will be announced."
     },
-    {
+    { "a": 0,
      "q": "A new bridge ... at the moment.",
      "o": [
       "is being built",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "is being built."
     },
-    {
+    { "a": 0,
      "q": "My car ... right now.",
      "o": [
       "is being repaired",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "is being repaired."
     },
-    {
+    { "a": 0,
      "q": "English ... all over the world.",
      "o": [
       "is spoken",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "is spoken."
     },
-    {
+    { "a": 0,
      "q": "My wallet ...",
      "o": [
       "has been stolen",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "has been stolen."
     },
-    {
+    { "a": 0,
      "q": "Our tests ... by the teacher yesterday.",
      "o": [
       "were corrected",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "were corrected."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about the results is correct?",
      "o": [
       "The results will be announced tomorrow.",
@@ -610,7 +610,7 @@ registerLesson({
   {
    "name": "Grammar: gerunds and infinitives",
    "questions": [
-    {
+    { "a": 0,
      "q": "She enjoys ... to music in her free time.",
      "o": [
       "listening",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "enjoy + V-ing."
     },
-    {
+    { "a": 0,
      "q": "He decided ... abroad for further studies.",
      "o": [
       "to go",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "decide + to."
     },
-    {
+    { "a": 0,
      "q": "They suggested ... a new restaurant downtown.",
      "o": [
       "trying",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "suggest + V-ing."
     },
-    {
+    { "a": 0,
      "q": "He can't stand ... in long queues.",
      "o": [
       "waiting",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "can't stand + V-ing."
     },
-    {
+    { "a": 0,
      "q": "She avoided ... late by leaving early.",
      "o": [
       "being",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "avoid + V-ing."
     },
-    {
+    { "a": 0,
      "q": "They agreed ... the project by Friday.",
      "o": [
       "to finish",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "agree + to."
     },
-    {
+    { "a": 0,
      "q": "I look forward to ... from you.",
      "o": [
       "hearing",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "look forward to + V-ing."
     },
-    {
+    { "a": 0,
      "q": "He refused ... the question.",
      "o": [
       "to answer",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "refuse + to."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 49: «Trade routes often formed at the ...... of two major rivers.»",
      "o": [
       "confluence",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "From the book, page 49."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about avoiding lateness is correct?",
      "o": [
       "She avoided being late by leaving early.",
@@ -715,7 +715,7 @@ registerLesson({
   {
    "name": "Rewriting with the word in brackets",
    "questions": [
-    {
+    { "a": 0,
      "q": "«She finished her homework and then went to bed.» (after) →",
      "o": [
       "After she had finished her homework, she went to bed.",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "After + past perfect."
     },
-    {
+    { "a": 0,
      "q": "«She went to the airport after she had packed her bags.» (before) →",
      "o": [
       "She had packed her bags before she went to the airport.",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "before + past perfect."
     },
-    {
+    { "a": 0,
      "q": "«By the time I got to the station, the train had left.» (No sooner) →",
      "o": [
       "No sooner had I got to the station than the train left.",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "No sooner had … than."
     },
-    {
+    { "a": 0,
      "q": "«He left the office after meeting the boss.» (until) →",
      "o": [
       "He didn't leave the office until he had met the boss.",
@@ -755,7 +755,7 @@ registerLesson({
      ],
      "e": "not … until."
     },
-    {
+    { "a": 0,
      "q": "«They are repairing my car right now.» (being) →",
      "o": [
       "My car is being repaired right now.",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "is being repaired."
     },
-    {
+    { "a": 0,
      "q": "«I didn't steal the money», he said. (He denied) →",
      "o": [
       "He denied stealing the money.",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "deny + V-ing."
     },
-    {
+    { "a": 0,
      "q": "«The teacher corrected our tests yesterday.» (by) →",
      "o": [
       "Our tests were corrected by the teacher yesterday.",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "passive + by."
     },
-    {
+    { "a": 0,
      "q": "«They will announce the results tomorrow.» (be) →",
      "o": [
       "The results will be announced tomorrow.",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "will be + p.p."
     },
-    {
+    { "a": 0,
      "q": "«Someone has stolen my wallet.» (been) →",
      "o": [
       "My wallet has been stolen.",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "has been stolen."
     },
-    {
+    { "a": 0,
      "q": "«People speak English all over the world.» (spoken) →",
      "o": [
       "English is spoken all over the world.",
@@ -820,7 +820,7 @@ registerLesson({
   {
    "name": "Translation",
    "questions": [
-    {
+    { "a": 0,
      "q": "Choose the correct Arabic translation: «Vitamins found in protective foods are very essential for good health. Their absence causes serious diseases.»",
      "o": [
       "إن الفيتامينات الموجودة في الأطعمة الوقائية ضرورية جدًا لصحة جيدة، وغيابها يسبب أمراضًا خطيرة.",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "الأقرب للمعنى الكامل."
     },
-    {
+    { "a": 0,
      "q": "Which English sentence best translates «يجب علينا جميعًا احترام الكبار واتباع نصائحهم، فخبراتهم بالحياة كنز ثمين لا يُقدَّر بثمن»?",
      "o": [
       "We all must respect the elderly and follow their advice. Their experiences in life are a priceless treasure.",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "priceless = لا يُقدَّر بثمن."
     },
-    {
+    { "a": 0,
      "q": "Which English sentence best translates «إن قوة الجاذبية التي يتمتع بها الثقب الأسود هائلة لدرجة أنه لا يمكن لأي شيء، حتى الضوء، أن يهرب بمجرد عبوره أفق الحدث»?",
      "o": [
       "A black hole's gravitational pull is so immense that nothing, not even light, can escape once it crosses the event horizon.",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "light لا night."
     },
-    {
+    { "a": 0,
      "q": "«Many slaves tried to escape from captivity using secret tunnels.» Which translation is correct?",
      "o": [
       "حاول كثير من العبيد الهرب من الأسر باستخدام أنفاق سرية.",
@@ -860,7 +860,7 @@ registerLesson({
      ],
      "e": "escape = يهرب من."
     },
-    {
+    { "a": 0,
      "q": "«Farmers preferred land with rich and fertile soil.» Which translation is correct?",
      "o": [
       "فضّل المزارعون الأرض ذات التربة الغنية الخصبة.",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "fertile = خصبة."
     },
-    {
+    { "a": 0,
      "q": "«People often celebrate various festivals for national, historical, religious, cultural, social and personal occasions.» Which translation is closest?",
      "o": [
       "يحتفل الناس غالبًا باحتفالات متنوعة، لمناسبات وطنية وتاريخية ودينية وثقافية واجتماعية وشخصية.",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "cultural = ثقافية."
     },
-    {
+    { "a": 0,
      "q": "«يجب على كل شاب أو فتاة أن يضع في اعتباره أن المهارات الرقمية واللغات الأجنبية لهما أهمية قصوى في سوق العمل ليكونوا مؤهلين للعمل.» Which English is closest?",
      "o": [
       "To be employable, each young man or young woman must put in mind that digital skills and foreign languages are of top importance in the labour market.",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "must put in mind."
     },
-    {
+    { "a": 0,
      "q": "Which sentence translates «الغرفة كانت مغلقة من الداخل»?",
      "o": [
       "The room was locked from within.",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "passive past."
     },
-    {
+    { "a": 0,
      "q": "Which sentence translates «لم تكن جريمة قتل، بل كان انتحارًا»?",
      "o": [
       "It wasn't murder. It was suicide.",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "suicide."
     },
-    {
+    { "a": 0,
      "q": "Which sentence translates «المفتاح كان مخفيًّا داخل الساعة»?",
      "o": [
       "The key had been hidden inside the clock.",
@@ -925,7 +925,7 @@ registerLesson({
   {
    "name": "Reading: The Key of Shadows",
    "questions": [
-    {
+    { "a": 0,
      "q": "The story takes place mainly in Alistair Finch's ...",
      "o": [
       "study",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "study."
     },
-    {
+    { "a": 0,
      "q": "The ornate key in Alistair's hand did not match any ...",
      "o": [
       "lock",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "lock."
     },
-    {
+    { "a": 0,
      "q": "Alistair Finch was found ...",
      "o": [
       "dead from a gunshot",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "مقتولًا برصاصة."
     },
-    {
+    { "a": 0,
      "q": "The diary entry mentioned «The Key of Shadows» and warned that ...",
      "o": [
       "time was running out",
@@ -965,7 +965,7 @@ registerLesson({
      ],
      "e": "الوقت ينفد."
     },
-    {
+    { "a": 0,
      "q": "The key revealed its secret when Thorne held it up to the ...",
      "o": [
       "setting sun",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "الشمس الغاربة."
     },
-    {
+    { "a": 0,
      "q": "According to the final note, Alistair wanted the secret to ...",
      "o": [
       "disappear",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "يختفي."
     },
-    {
+    { "a": 0,
      "q": "The locked door and gunshot were part of Alistair's ...",
      "o": [
       "plan to confuse enemies",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "خطة لإرباك الأعداء."
     },
-    {
+    { "a": 0,
      "q": "The story suggests that the real mystery was not how Alistair died but ...",
      "o": [
       "why he staged the crime",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "لماذا دبّر المسرح."
     },
-    {
+    { "a": 0,
      "q": "What did Thorne find when he moved the bookshelf?",
      "o": [
       "a hidden safe",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "خزنة مخفية."
     },
-    {
+    { "a": 0,
      "q": "What was inside the silver disc?",
      "o": [
       "a pinhole that let light through",
@@ -1030,7 +1030,7 @@ registerLesson({
   {
    "name": "Writing and punctuation",
    "questions": [
-    {
+    { "a": 0,
      "q": "An expository essay usually begins with an ... that presents the topic clearly.",
      "o": [
       "introduction",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "introduction."
     },
-    {
+    { "a": 0,
      "q": "The ... of an expository essay provide facts, examples and explanations.",
      "o": [
       "body paragraphs",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "body paragraphs."
     },
-    {
+    { "a": 0,
      "q": "The ... of an expository essay restates the thesis and summarises the main points.",
      "o": [
       "conclusion",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "conclusion."
     },
-    {
+    { "a": 0,
      "q": "A mystery story often begins with an introduction that sets the ...",
      "o": [
       "scene",
@@ -1070,7 +1070,7 @@ registerLesson({
      ],
      "e": "scene."
     },
-    {
+    { "a": 0,
      "q": "The middle of a mystery story usually introduces ... that the reader must piece together.",
      "o": [
       "clues",
@@ -1080,7 +1080,7 @@ registerLesson({
      ],
      "e": "clues."
     },
-    {
+    { "a": 0,
      "q": "A good mystery story builds ... by keeping readers guessing.",
      "o": [
       "suspense",
@@ -1090,7 +1090,7 @@ registerLesson({
      ],
      "e": "suspense."
     },
-    {
+    { "a": 0,
      "q": "At the end of a mystery story, there is often a surprising ... that explains the case.",
      "o": [
       "twist",
@@ -1100,7 +1100,7 @@ registerLesson({
      ],
      "e": "twist."
     },
-    {
+    { "a": 0,
      "q": "Which sentence joins two clauses with correct punctuation?",
      "o": [
       "It's raining; we should stay inside.",
@@ -1110,7 +1110,7 @@ registerLesson({
      ],
      "e": "semicolon بين جملتين."
     },
-    {
+    { "a": 0,
      "q": "Which sentence punctuates direct speech correctly with direct speech?",
      "o": [
       "“I can't wait to go,” she said.",
@@ -1120,7 +1120,7 @@ registerLesson({
      ],
      "e": "الفاصلة داخل علامات التنصيص."
     },
-    {
+    { "a": 0,
      "q": "Which sentence punctuates a fronted clause correctly?",
      "o": [
       "Although he was tired, he finished the report.",

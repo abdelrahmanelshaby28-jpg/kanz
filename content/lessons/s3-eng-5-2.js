@@ -74,7 +74,7 @@ registerLesson({
   {
    "name": "Listening: main ideas",
    "questions": [
-    {
+    { "a": 0,
      "q": "What types of skills will be important in the future workforce?",
      "o": [
       "digital, social and thinking skills",
@@ -84,7 +84,7 @@ registerLesson({
      ],
      "e": "مهارات رقمية واجتماعية وتفكير."
     },
-    {
+    { "a": 0,
      "q": "Why will people need to keep learning new things?",
      "o": [
       "because technology and jobs change quickly",
@@ -94,7 +94,7 @@ registerLesson({
      ],
      "e": "لأن التقنية والوظائف تتغيّر بسرعة."
     },
-    {
+    { "a": 0,
      "q": "Which job areas are expected to grow in the future?",
      "o": [
       "green energy, technology and healthcare",
@@ -104,7 +104,7 @@ registerLesson({
      ],
      "e": "الطاقة النظيفة والتقنية والرعاية الصحية."
     },
-    {
+    { "a": 0,
      "q": "How will technology change the way we work?",
      "o": [
       "it will do routine tasks and people will do creative ones",
@@ -114,7 +114,7 @@ registerLesson({
      ],
      "e": "الآلات للروتين والإنسان للإبداع."
     },
-    {
+    { "a": 0,
      "q": "What does the text suggest about machines and jobs?",
      "o": [
       "not all jobs will be done by machines",
@@ -124,7 +124,7 @@ registerLesson({
      ],
      "e": "لن تُنجز الآلات كل الأعمال."
     },
-    {
+    { "a": 0,
      "q": "Which skill helps you work well with colleagues?",
      "o": [
       "communication",
@@ -134,7 +134,7 @@ registerLesson({
      ],
      "e": "التواصل."
     },
-    {
+    { "a": 0,
      "q": "Why is flexibility important in the future job market?",
      "o": [
       "jobs and tools keep changing",
@@ -144,7 +144,7 @@ registerLesson({
      ],
      "e": "لأن الوظائف والأدوات تتغيّر."
     },
-    {
+    { "a": 0,
      "q": "What should a student do today to prepare for future jobs?",
      "o": [
       "build digital and soft skills and keep learning",
@@ -154,7 +154,7 @@ registerLesson({
      ],
      "e": "بناء مهارات رقمية وناعمة والتعلّم المستمر."
     },
-    {
+    { "a": 0,
      "q": "According to the book, workers who want to stay ahead of the curve should ......",
      "o": [
       "learn continuously and follow new trends",
@@ -164,7 +164,7 @@ registerLesson({
      ],
      "e": "التفكير النقدي."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 71: «Workers who want to stay ahead of the curve should learn ...... and follow new trends.»",
      "o": [
       "continuously",
@@ -179,7 +179,7 @@ registerLesson({
   {
    "name": "Why continuous learning",
    "questions": [
-    {
+    { "a": 0,
      "q": "A person with a growth mindset is someone who ......",
      "o": [
       "welcomes learning and improvement",
@@ -189,7 +189,7 @@ registerLesson({
      ],
      "e": "التعلّم المستمر."
     },
-    {
+    { "a": 0,
      "q": "Why does an experienced worker still need training?",
      "o": [
       "tools and methods change over time",
@@ -199,7 +199,7 @@ registerLesson({
      ],
      "e": "الأدوات والأساليب تتغيّر."
     },
-    {
+    { "a": 0,
      "q": "How can AI help businesses, according to the book debate?",
      "o": [
       "grow and hire more workers",
@@ -209,7 +209,7 @@ registerLesson({
      ],
      "e": "دورة تدريبية جديدة."
     },
-    {
+    { "a": 0,
      "q": "What happens to workers who refuse to learn new skills?",
      "o": [
       "they may fall behind others",
@@ -219,7 +219,7 @@ registerLesson({
      ],
      "e": "قد يتأخّرون عن الآخرين."
     },
-    {
+    { "a": 0,
      "q": "Which question is part of the class debate in the book?",
      "o": [
       "Will AI create more jobs than it displaces?",
@@ -229,7 +229,7 @@ registerLesson({
      ],
      "e": "مواكبة التقنية."
     },
-    {
+    { "a": 0,
      "q": "Which is the best way to learn a new skill while working?",
      "o": [
       "short online courses and practice",
@@ -239,7 +239,7 @@ registerLesson({
      ],
      "e": "دورات قصيرة وتدريب."
     },
-    {
+    { "a": 0,
      "q": "Lifelong learning benefits a person by ...",
      "o": [
       "keeping them employable",
@@ -249,7 +249,7 @@ registerLesson({
      ],
      "e": "الحفاظ على قابلية التوظيف."
     },
-    {
+    { "a": 0,
      "q": "Which sentence about learning is correct?",
      "o": [
       "Learning new skills can open new career paths.",
@@ -259,7 +259,7 @@ registerLesson({
      ],
      "e": "التعلّم يفتح مسارات جديدة."
     },
-    {
+    { "a": 0,
      "q": "Why do companies pay for staff training?",
      "o": [
       "to keep their workforce competitive",
@@ -269,7 +269,7 @@ registerLesson({
      ],
      "e": "لتبقى قواهم العاملة قادرة على المنافسة."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 71: «A person with a growth mindset is someone who welcomes learning and .......»",
      "o": [
       "improvement",
@@ -284,7 +284,7 @@ registerLesson({
   {
    "name": "Growing job areas",
    "questions": [
-    {
+    { "a": 0,
      "q": "Jobs in which field will likely increase because of climate concerns?",
      "o": [
       "green energy",
@@ -294,7 +294,7 @@ registerLesson({
      ],
      "e": "الطاقة النظيفة."
     },
-    {
+    { "a": 0,
      "q": "Which area grows because people live longer and need care?",
      "o": [
       "healthcare",
@@ -304,7 +304,7 @@ registerLesson({
      ],
      "e": "الرعاية الصحية."
     },
-    {
+    { "a": 0,
      "q": "Which area grows because data is everywhere?",
      "o": [
       "data analysis",
@@ -314,7 +314,7 @@ registerLesson({
      ],
      "e": "تحليل البيانات."
     },
-    {
+    { "a": 0,
      "q": "Which area grows because machines need people to build them?",
      "o": [
       "robotics and engineering",
@@ -324,7 +324,7 @@ registerLesson({
      ],
      "e": "الروبوتات والهندسة."
     },
-    {
+    { "a": 0,
      "q": "Which job is most at risk from automation?",
      "o": [
       "repeating the same task on a production line",
@@ -334,7 +334,7 @@ registerLesson({
      ],
      "e": "المهام المتكرّرة."
     },
-    {
+    { "a": 0,
      "q": "Which job is safest from automation?",
      "o": [
       "counselling a grieving family",
@@ -344,7 +344,7 @@ registerLesson({
      ],
      "e": "المهام الإنسانية العاطفية."
     },
-    {
+    { "a": 0,
      "q": "Why is teaching likely to remain a human job?",
      "o": [
       "it needs empathy and judgement",
@@ -354,7 +354,7 @@ registerLesson({
      ],
      "e": "لأنه يحتاج تعاطفًا وحكمًا."
     },
-    {
+    { "a": 0,
      "q": "Solar and wind power belong to ...",
      "o": [
       "renewable energy",
@@ -364,7 +364,7 @@ registerLesson({
      ],
      "e": "الطاقة المتجدّدة."
     },
-    {
+    { "a": 0,
      "q": "Which skill pair suits the green energy sector best?",
      "o": [
       "engineering knowledge and environmental awareness",
@@ -374,7 +374,7 @@ registerLesson({
      ],
      "e": "هندسة ووعي بيئي."
     },
-    {
+    { "a": 0,
      "q": "Why are «soft» skills growing in importance as machines take routine work?",
      "o": [
       "the remaining work is human-centred",
@@ -389,7 +389,7 @@ registerLesson({
   {
    "name": "How technology changes work",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does technology usually take over first in a workplace?",
      "o": [
       "routine and repetitive tasks",
@@ -399,7 +399,7 @@ registerLesson({
      ],
      "e": "المهام الروتينية."
     },
-    {
+    { "a": 0,
      "q": "Remote work tools allow employees to ...",
      "o": [
       "work from different places",
@@ -409,7 +409,7 @@ registerLesson({
      ],
      "e": "العمل من أماكن مختلفة."
     },
-    {
+    { "a": 0,
      "q": "AI in the workplace is best described as ...",
      "o": [
       "a tool that supports human decisions",
@@ -419,7 +419,7 @@ registerLesson({
      ],
      "e": "أداة تدعم قرارات الإنسان."
     },
-    {
+    { "a": 0,
      "q": "What new problem can technology create for workers?",
      "o": [
       "they may need to retrain quickly",
@@ -429,7 +429,7 @@ registerLesson({
      ],
      "e": "الحاجة إلى إعادة التدريب."
     },
-    {
+    { "a": 0,
      "q": "Why do some workers feel worried about AI?",
      "o": [
       "their tasks may be automated",
@@ -439,7 +439,7 @@ registerLesson({
      ],
      "e": "قد تُؤتمت مهامهم."
     },
-    {
+    { "a": 0,
      "q": "Which change has technology already brought to offices?",
      "o": [
       "online meetings and cloud documents",
@@ -449,7 +449,7 @@ registerLesson({
      ],
      "e": "الاجتماعات والملفات السحابية."
     },
-    {
+    { "a": 0,
      "q": "Automation is most useful for tasks that are ...",
      "o": [
       "predictable and repeated",
@@ -459,7 +459,7 @@ registerLesson({
      ],
      "e": "متوقّعة ومتكرّرة."
     },
-    {
+    { "a": 0,
      "q": "A worker whose job is automated should ...",
      "o": [
       "learn related skills and adapt",
@@ -469,7 +469,7 @@ registerLesson({
      ],
      "e": "يتعلّم مهارات مرتبطة ويتكيّف."
     },
-    {
+    { "a": 0,
      "q": "Which statement about technology and jobs is most accurate?",
      "o": [
       "it removes some jobs and creates others",
@@ -479,7 +479,7 @@ registerLesson({
      ],
      "e": "تُلغي وظائف وتخلق أخرى."
     },
-    {
+    { "a": 0,
      "q": "Digital skills are needed today by ...",
      "o": [
       "almost every worker",
@@ -549,7 +549,7 @@ registerLesson({
   {
    "name": "Vocabulary: flexibility and EQ",
    "questions": [
-    {
+    { "a": 0,
      "q": "Match: «flexibility» means ...",
      "o": [
       "being able to change and adapt easily",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "المرونة: التكيّف بسهولة."
     },
-    {
+    { "a": 0,
      "q": "Match: «emotional intelligence» means ...",
      "o": [
       "the ability to manage your own and others' feelings",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "الذكاء العاطفي."
     },
-    {
+    { "a": 0,
      "q": "A flexible worker reacts to change by ...",
      "o": [
       "adjusting their plans quickly",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "يعدّل خططه بسرعة."
     },
-    {
+    { "a": 0,
      "q": "Someone with high emotional intelligence is good at ...",
      "o": [
       "understanding how others feel",
@@ -589,7 +589,7 @@ registerLesson({
      ],
      "e": "فهم مشاعر الآخرين."
     },
-    {
+    { "a": 0,
      "q": "Which behaviour shows emotional intelligence at work?",
      "o": [
       "calming an angry customer",
@@ -599,7 +599,7 @@ registerLesson({
      ],
      "e": "تهدئة عميل غاضب."
     },
-    {
+    { "a": 0,
      "q": "«Adapt» is closest in meaning to ...",
      "o": [
       "adjust",
@@ -609,7 +609,7 @@ registerLesson({
      ],
      "e": "adjust: يتكيّف."
     },
-    {
+    { "a": 0,
      "q": "The opposite of «flexible» is ...",
      "o": [
       "rigid",
@@ -619,7 +619,7 @@ registerLesson({
      ],
      "e": "rigid: متصلّب."
     },
-    {
+    { "a": 0,
      "q": "Self-awareness is part of ...",
      "o": [
       "emotional intelligence",
@@ -629,7 +629,7 @@ registerLesson({
      ],
      "e": "الذكاء العاطفي."
     },
-    {
+    { "a": 0,
      "q": "A «competitive» worker is one who ...",
      "o": [
       "can compete successfully with others",
@@ -639,7 +639,7 @@ registerLesson({
      ],
      "e": "قادر على المنافسة."
     },
-    {
+    { "a": 0,
      "q": "Which pair are both personal qualities, not technical skills?",
      "o": [
       "patience and empathy",
@@ -654,7 +654,7 @@ registerLesson({
   {
    "name": "Role-play: skills for 2030",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the role-play, the year is ...",
      "o": [
       "2030",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "٢٠٣٠."
     },
-    {
+    { "a": 0,
      "q": "How many skills must the group choose?",
      "o": [
       "three",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "ثلاث مهارات."
     },
-    {
+    { "a": 0,
      "q": "Why must the group explain its choices?",
      "o": [
       "to justify the skills with reasons and examples",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "لتبرير الاختيار بالأسباب."
     },
-    {
+    { "a": 0,
      "q": "Which set of three skills is the strongest choice for 2030?",
      "o": [
       "digital literacy, communication and flexibility",
@@ -694,7 +694,7 @@ registerLesson({
      ],
      "e": "مهارات رقمية وتواصل ومرونة."
     },
-    {
+    { "a": 0,
      "q": "What does the role-play ask you to imagine about jobs?",
      "o": [
       "half of them have changed because of technology",
@@ -704,7 +704,7 @@ registerLesson({
      ],
      "e": "نصف الوظائف تغيّرت."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best explains why you chose «communication»?",
      "o": [
       "Because machines can do routine tasks but people must still work together.",
@@ -714,7 +714,7 @@ registerLesson({
      ],
      "e": "تفسير بمنطق."
     },
-    {
+    { "a": 0,
      "q": "In the role-play, ideas from the lesson should be ...",
      "o": [
       "used together with your own thoughts",
@@ -724,7 +724,7 @@ registerLesson({
      ],
      "e": "الدرس + رأيك."
     },
-    {
+    { "a": 0,
      "q": "A good presentation of the group's choices includes ...",
      "o": [
       "reasons, examples and a clear order",
@@ -734,7 +734,7 @@ registerLesson({
      ],
      "e": "أسباب وأمثلة وترتيب."
     },
-    {
+    { "a": 0,
      "q": "Which question would help your group decide on a skill?",
      "o": [
       "Which tasks will machines still not do in 2030?",
@@ -744,7 +744,7 @@ registerLesson({
      ],
      "e": "سؤال يوجّه الاختيار."
     },
-    {
+    { "a": 0,
      "q": "Which skill would you choose for a job in healthcare in 2030?",
      "o": [
       "empathy with patients",
@@ -759,7 +759,7 @@ registerLesson({
   {
    "name": "Word forms and prepositions",
    "questions": [
-    {
+    { "a": 0,
      "q": "The adjective from «flexibility» is ...",
      "o": [
       "flexible",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "flexible."
     },
-    {
+    { "a": 0,
      "q": "The noun from «adapt» is ...",
      "o": [
       "adaptation",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "adaptation."
     },
-    {
+    { "a": 0,
      "q": "The adverb from «emotion» is ...",
      "o": [
       "emotionally",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "emotionally."
     },
-    {
+    { "a": 0,
      "q": "The noun from «competitive» is ...",
      "o": [
       "competition",
@@ -799,7 +799,7 @@ registerLesson({
      ],
      "e": "competition."
     },
-    {
+    { "a": 0,
      "q": "Workers must keep up ... new technology.",
      "o": [
       "with",
@@ -809,7 +809,7 @@ registerLesson({
      ],
      "e": "keep up with."
     },
-    {
+    { "a": 0,
      "q": "She is good ... solving problems under pressure.",
      "o": [
       "at",
@@ -819,7 +819,7 @@ registerLesson({
      ],
      "e": "good at."
     },
-    {
+    { "a": 0,
      "q": "The company invests ... staff training.",
      "o": [
       "in",
@@ -829,7 +829,7 @@ registerLesson({
      ],
      "e": "invest in."
     },
-    {
+    { "a": 0,
      "q": "He applied ... a job in green energy.",
      "o": [
       "for",
@@ -839,7 +839,7 @@ registerLesson({
      ],
      "e": "apply for a job."
     },
-    {
+    { "a": 0,
      "q": "She is responsible ... training new staff.",
      "o": [
       "for",
@@ -849,7 +849,7 @@ registerLesson({
      ],
      "e": "responsible for."
     },
-    {
+    { "a": 0,
      "q": "The team depends ... good communication.",
      "o": [
       "on",
@@ -864,7 +864,7 @@ registerLesson({
   {
    "name": "Speaking: my dream job",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does the lesson ask you to imagine first?",
      "o": [
       "your dream job in 10 years",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "وظيفة أحلامك بعد عشر سنوات."
     },
-    {
+    { "a": 0,
      "q": "Which skill would help most in a creative job?",
      "o": [
       "creativity",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "الإبداع."
     },
-    {
+    { "a": 0,
      "q": "Which skill would help most in a coding job?",
      "o": [
       "problem-solving and digital skills",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "حلّ المشكلات والمهارات الرقمية."
     },
-    {
+    { "a": 0,
      "q": "Which answer best explains why a skill matters?",
      "o": [
       "It helps me do the job faster and better than a machine.",
@@ -904,7 +904,7 @@ registerLesson({
      ],
      "e": "سبب واضح."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «competitive» correctly?",
      "o": [
       "I want to stay competitive in the job market.",
@@ -914,7 +914,7 @@ registerLesson({
      ],
      "e": "stay competitive."
     },
-    {
+    { "a": 0,
      "q": "In a discussion, agreeing politely sounds like ...",
      "o": [
       "That's a good point, and I would add...",
@@ -924,7 +924,7 @@ registerLesson({
      ],
      "e": "موافقة مهذّبة."
     },
-    {
+    { "a": 0,
      "q": "Which question keeps a discussion going?",
      "o": [
       "What makes you say that?",
@@ -934,7 +934,7 @@ registerLesson({
      ],
      "e": "سؤال يوسّع النقاش."
     },
-    {
+    { "a": 0,
      "q": "Which job would combine technology and human care?",
      "o": [
       "a health data specialist who supports patients",
@@ -944,7 +944,7 @@ registerLesson({
      ],
      "e": "تقنية + رعاية إنسان."
     },
-    {
+    { "a": 0,
      "q": "Which statement about dream jobs is most realistic?",
      "o": [
       "Most dream jobs need both technical and soft skills.",
@@ -954,7 +954,7 @@ registerLesson({
      ],
      "e": "مهارات تقنية وناعمة معًا."
     },
-    {
+    { "a": 0,
      "q": "What is the best way to end a speaking task about your dream job?",
      "o": [
       "Summarise the skills you need and your first step.",
@@ -969,7 +969,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: which two skills does the vocabulary list define?",
      "o": [
       "flexibility and emotional intelligence",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "المرونة والذكاء العاطفي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which job area will likely grow?",
      "o": [
       "green energy",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "الطاقة النظيفة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «lifelong learning» mean?",
      "o": [
       "learning throughout your whole life",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "التعلّم مدى الحياة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which skill cannot be done by a machine easily?",
      "o": [
       "comforting a sad friend",
@@ -1009,7 +1009,7 @@ registerLesson({
      ],
      "e": "التعاطف."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why do digital skills matter to everyone?",
      "o": [
       "technology is used in almost every job",
@@ -1019,7 +1019,7 @@ registerLesson({
      ],
      "e": "التقنية في كل الوظائف."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which sentence about the future of work is correct?",
      "o": [
       "Some jobs will disappear and new ones will appear.",
@@ -1029,7 +1029,7 @@ registerLesson({
      ],
      "e": "وظائف تختفي وأخرى تظهر."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «adapt» mean?",
      "o": [
       "change to fit a new situation",
@@ -1039,7 +1039,7 @@ registerLesson({
      ],
      "e": "يتكيّف."
     },
-    {
+    { "a": 0,
      "q": "In the revision: the role-play asks for skills that help people ...",
      "o": [
       "keep their jobs",
@@ -1049,7 +1049,7 @@ registerLesson({
      ],
      "e": "الحفاظ على وظائفهم."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which is a soft skill?",
      "o": [
       "teamwork",
@@ -1059,7 +1059,7 @@ registerLesson({
      ],
      "e": "العمل الجماعي."
     },
-    {
+    { "a": 0,
      "q": "Revision of «Skills for the Future» — Lesson 2 belongs to the unit ...",
      "o": [
       "From Muscles to Mindset",

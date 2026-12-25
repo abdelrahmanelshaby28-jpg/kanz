@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Listening (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "One difference in studying between school and university is that at university ...",
      "o": [
       "students manage their own study time",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "إدارة الوقت."
     },
-    {
+    { "a": 0,
      "q": "Professors don't always know students' names because ...",
      "o": [
       "lectures can have hundreds of students",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "المحاضرات كبيرة."
     },
-    {
+    { "a": 0,
      "q": "Which opportunity outside the classroom does university life offer?",
      "o": [
       "clubs and societies",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "أندية وجمعيات."
     },
-    {
+    { "a": 0,
      "q": "School mainly prepares students for ...",
      "o": [
       "exams and further study",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "الامتحانات والدراسة."
     },
-    {
+    { "a": 0,
      "q": "University mainly prepares students for ...",
      "o": [
       "a career and independent life",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "المهنة والحياة."
     },
-    {
+    { "a": 0,
      "q": "At school, students are usually ...",
      "o": [
       "guided by teachers",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "بإرشاد المعلّم."
     },
-    {
+    { "a": 0,
      "q": "University social life is usually ...",
      "o": [
       "more diverse",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "أنوَع."
     },
-    {
+    { "a": 0,
      "q": "Which word describes the change from school to university?",
      "o": [
       "rewarding",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "مُجزٍ."
     },
-    {
+    { "a": 0,
      "q": "A university lecture may include ...",
      "o": [
       "hundreds of students",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "مئات الطلاب."
     },
-    {
+    { "a": 0,
      "q": "Which skill matters most at university?",
      "o": [
       "managing your own time",
@@ -230,7 +230,7 @@ registerLesson({
   {
    "name": "Tag questions: rules",
    "questions": [
-    {
+    { "a": 0,
      "q": "A positive sentence takes ...",
      "o": [
       "a negative tag",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "tag منفي."
     },
-    {
+    { "a": 0,
      "q": "A negative sentence takes ...",
      "o": [
       "a positive tag",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "tag مثبت."
     },
-    {
+    { "a": 0,
      "q": "The tag uses ...",
      "o": [
       "the same auxiliary verb as the sentence",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "نفس الفعل المساعد."
     },
-    {
+    { "a": 0,
      "q": "If the sentence has no auxiliary, the tag uses ...",
      "o": [
       "do / does / did",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "do/does/did."
     },
-    {
+    { "a": 0,
      "q": "With «I am», the tag is ...",
      "o": [
       "aren't I?",
@@ -280,7 +280,7 @@ registerLesson({
      ],
      "e": "aren't I."
     },
-    {
+    { "a": 0,
      "q": "With «Let's», the tag is ...",
      "o": [
       "shall we?",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "shall we."
     },
-    {
+    { "a": 0,
      "q": "With «everyone», the tag pronoun is ...",
      "o": [
       "they",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "they."
     },
-    {
+    { "a": 0,
      "q": "With an imperative, the tag is ...",
      "o": [
       "will you / won't you",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "will you."
     },
-    {
+    { "a": 0,
      "q": "Question tags are used to ...",
      "o": [
       "check information or ask for agreement",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "التحقّق والموافقة."
     },
-    {
+    { "a": 0,
      "q": "Question tags make a sentence sound ...",
      "o": [
       "more interactive and friendly",
@@ -335,7 +335,7 @@ registerLesson({
   {
    "name": "Complete the tag (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Students at university need to be independent, ... ?",
      "o": [
       "don't they",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "don't they."
     },
-    {
+    { "a": 0,
      "q": "Professors don't always know students' names, ... ?",
      "o": [
       "do they",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "do they."
     },
-    {
+    { "a": 0,
      "q": "University life can be exciting, ... ?",
      "o": [
       "can't it",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "can't it."
     },
-    {
+    { "a": 0,
      "q": "At school, classes are smaller, ... ?",
      "o": [
       "aren't they",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "aren't they."
     },
-    {
+    { "a": 0,
      "q": "The change from school to university is rewarding, ... ?",
      "o": [
       "isn't it",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "isn't it."
     },
-    {
+    { "a": 0,
      "q": "You'll join a club this term, ... ?",
      "o": [
       "won't you",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "won't you."
     },
-    {
+    { "a": 0,
      "q": "She hasn't decided her major yet, ... ?",
      "o": [
       "has she",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "has she."
     },
-    {
+    { "a": 0,
      "q": "They were nervous on the first day, ... ?",
      "o": [
       "weren't they",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "weren't they."
     },
-    {
+    { "a": 0,
      "q": "Let's meet in the library, ... ?",
      "o": [
       "shall we",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "shall we."
     },
-    {
+    { "a": 0,
      "q": "Everyone enjoyed the orientation week, ... ?",
      "o": [
       "didn't they",
@@ -440,7 +440,7 @@ registerLesson({
   {
    "name": "Choose the correct tag (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "She's a doctor, ... ?",
      "o": [
       "isn't she",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "isn't she."
     },
-    {
+    { "a": 0,
      "q": "You don't like coffee, ... ?",
      "o": [
       "do you",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "do you."
     },
-    {
+    { "a": 0,
      "q": "They will come to the party, ... ?",
      "o": [
       "won't they",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "won't they."
     },
-    {
+    { "a": 0,
      "q": "He went to Luxor last summer, ... ?",
      "o": [
       "didn't he",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "didn't he."
     },
-    {
+    { "a": 0,
      "q": "I'm your best friend, ... ?",
      "o": [
       "aren't I",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "aren't I."
     },
-    {
+    { "a": 0,
      "q": "You can speak French, ... ?",
      "o": [
       "can't you",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "can't you."
     },
-    {
+    { "a": 0,
      "q": "They aren't coming today, ... ?",
      "o": [
       "are they",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "are they."
     },
-    {
+    { "a": 0,
      "q": "She has finished her essay, ... ?",
      "o": [
       "hasn't she",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "hasn't she."
     },
-    {
+    { "a": 0,
      "q": "We should study harder, ... ?",
      "o": [
       "shouldn't we",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "shouldn't we."
     },
-    {
+    { "a": 0,
      "q": "Open the window, ... ?",
      "o": [
       "will you",
@@ -545,7 +545,7 @@ registerLesson({
   {
    "name": "Find and correct the mistake (5)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Correct: «Let's play together, don't we?»",
      "o": [
       "Let's play together, shall we?",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "shall we."
     },
-    {
+    { "a": 0,
      "q": "Correct: «They don't play football, do we?»",
      "o": [
       "They don't play football, do they?",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "do they."
     },
-    {
+    { "a": 0,
      "q": "Correct: «You are coming to the party, don't you?»",
      "o": [
       "You are coming to the party, aren't you?",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "aren't you."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He can swim well, can he?»",
      "o": [
       "He can swim well, can't he?",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "can't he."
     },
-    {
+    { "a": 0,
      "q": "Correct: «She is a student, doesn't she?»",
      "o": [
       "She is a student, isn't she?",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "isn't she."
     },
-    {
+    { "a": 0,
      "q": "Correct: «They went home, don't they?»",
      "o": [
       "They went home, didn't they?",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "didn't they."
     },
-    {
+    { "a": 0,
      "q": "Correct: «I am late, isn't I?»",
      "o": [
       "I am late, aren't I?",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "aren't I."
     },
-    {
+    { "a": 0,
      "q": "Correct: «You don't know him, don't you?»",
      "o": [
       "You don't know him, do you?",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "do you."
     },
-    {
+    { "a": 0,
      "q": "Correct: «He has a car, hasn't he got?»",
      "o": [
       "He has a car, hasn't he?",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "hasn't he."
     },
-    {
+    { "a": 0,
      "q": "Correct: «Nobody came, did they not?»",
      "o": [
       "Nobody came, did they?",
@@ -650,7 +650,7 @@ registerLesson({
   {
    "name": "School and university compared",
    "questions": [
-    {
+    { "a": 0,
      "q": "At school, teachers usually ...",
      "o": [
       "check your work regularly",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "متابعة منتظمة."
     },
-    {
+    { "a": 0,
      "q": "At university, students must ...",
      "o": [
       "plan their own study schedule",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "التخطيط الذاتي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence compares school and university correctly?",
      "o": [
       "University classes are larger than school classes.",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "larger than."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «whereas» correctly?",
      "o": [
       "At school teachers guide you, whereas at university you guide yourself.",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "whereas."
     },
-    {
+    { "a": 0,
      "q": "Which is a social opportunity at university?",
      "o": [
       "joining a debating society",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "جمعية طلابية."
     },
-    {
+    { "a": 0,
      "q": "Which is an academic difference?",
      "o": [
       "lectures with hundreds of students",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "فرق أكاديمي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a tag correctly about school life?",
      "o": [
       "School classes are smaller, aren't they?",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "aren't they."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a tag correctly about university life?",
      "o": [
       "You'll have to manage your time, won't you?",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "won't you."
     },
-    {
+    { "a": 0,
      "q": "What is the biggest change for new university students?",
      "o": [
       "they must be responsible for their own learning",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "المسؤولية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives advice for the first term?",
      "o": [
       "Join a club and plan your week carefully.",
@@ -755,7 +755,7 @@ registerLesson({
   {
    "name": "Campus vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "A «lecture» is ...",
      "o": [
       "a formal talk given to students",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "محاضرة."
     },
-    {
+    { "a": 0,
      "q": "A «campus» is ...",
      "o": [
       "the grounds of a university",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "حرم جامعي."
     },
-    {
+    { "a": 0,
      "q": "A «society» at university is ...",
      "o": [
       "a club with a shared interest",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "جمعية."
     },
-    {
+    { "a": 0,
      "q": "A «dormitory» is ...",
      "o": [
       "a student residence",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "سكن طلابي."
     },
-    {
+    { "a": 0,
      "q": "A «tutor» is ...",
      "o": [
       "a teacher who guides small groups",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "معلّم مجموعات صغيرة."
     },
-    {
+    { "a": 0,
      "q": "A «semester» is ...",
      "o": [
       "half of an academic year",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "فصل دراسي."
     },
-    {
+    { "a": 0,
      "q": "A «scholarship» is ...",
      "o": [
       "money given to support study",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "منحة."
     },
-    {
+    { "a": 0,
      "q": "A «degree» is ...",
      "o": [
       "a qualification from a university",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "شهادة جامعية."
     },
-    {
+    { "a": 0,
      "q": "A «cafeteria» is ...",
      "o": [
       "a place to eat on campus",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "كافتيريا."
     },
-    {
+    { "a": 0,
      "q": "A «timetable» is ...",
      "o": [
       "a schedule of classes",
@@ -860,7 +860,7 @@ registerLesson({
   {
    "name": "More tag practice",
    "questions": [
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: You are a student, ...... ?",
      "o": [
       "aren't you",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "From the book, page 85."
     },
-    {
+    { "a": 0,
      "q": "«They didn't arrive, ... ?»",
      "o": [
       "did they",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "did they."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: He can swim, ...... ?",
      "o": [
       "can't he",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "From the book, page 85."
     },
-    {
+    { "a": 0,
      "q": "«She won't be late, ... ?»",
      "o": [
       "will she",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "will she."
     },
-    {
+    { "a": 0,
      "q": "«We must hurry, ... ?»",
      "o": [
       "mustn't we",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "mustn't we."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: She isn't here, ...... ?",
      "o": [
       "is she",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "From the book, page 85."
     },
-    {
+    { "a": 0,
      "q": "«Let's not argue, ... ?»",
      "o": [
       "shall we",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "shall we."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: Everyone knows the answer, ...... ?",
      "o": [
       "don't they",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "From the book, page 85."
     },
-    {
+    { "a": 0,
      "q": "«You'd like some tea, ... ?»",
      "o": [
       "wouldn't you",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "wouldn't you."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: He went to Cairo, ...... ?",
      "o": [
       "didn't he",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: who manages study time at university?",
      "o": [
       "the students themselves",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "الطلاب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why don't professors know all names?",
      "o": [
       "lectures can have hundreds of students",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "الأعداد الكبيرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: a positive sentence takes ...",
      "o": [
       "a negative tag",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "tag منفي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «I'm late, ... ?»",
      "o": [
       "aren't I",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "aren't I."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «Let's start, ... ?»",
      "o": [
       "shall we",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "shall we."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «Everyone knows, ... ?»",
      "o": [
       "don't they",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "don't they."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: Clean your room, ...... ?",
      "o": [
       "will you",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "From the book, page 85."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does university prepare students for?",
      "o": [
       "a career and independent life",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "المهنة والحياة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what can clubs and societies do?",
      "o": [
       "help students make friends",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "تكوين صداقات."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «University Life vs. School Life (Question Tags)»: Lesson 3 is called ...",
      "o": [
       "University Life vs. School Life",

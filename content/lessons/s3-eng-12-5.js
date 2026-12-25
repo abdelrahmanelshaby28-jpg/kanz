@@ -77,7 +77,7 @@ registerLesson({
   {
    "name": "What a biography is (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "A biography is a piece of writing about ...",
      "o": [
       "someone's life, written by another person",
@@ -87,7 +87,7 @@ registerLesson({
      ],
      "e": "حياة شخص بقلم آخر."
     },
-    {
+    { "a": 0,
      "q": "A biography usually answers the question ...",
      "o": [
       "Who is the person and why are they important?",
@@ -97,7 +97,7 @@ registerLesson({
      ],
      "e": "من ولماذا مهم."
     },
-    {
+    { "a": 0,
      "q": "Which information belongs to «when and where»?",
      "o": [
       "date and place of birth",
@@ -107,7 +107,7 @@ registerLesson({
      ],
      "e": "تاريخ ومكان الميلاد."
     },
-    {
+    { "a": 0,
      "q": "Which information belongs to «what»?",
      "o": [
       "important events and achievements",
@@ -117,7 +117,7 @@ registerLesson({
      ],
      "e": "أحداث وإنجازات."
     },
-    {
+    { "a": 0,
      "q": "Which information belongs to «why are they important»?",
      "o": [
       "their influence and legacy",
@@ -127,7 +127,7 @@ registerLesson({
      ],
      "e": "التأثير والإرث."
     },
-    {
+    { "a": 0,
      "q": "A biography is written by ...",
      "o": [
       "another person",
@@ -137,7 +137,7 @@ registerLesson({
      ],
      "e": "شخص آخر."
     },
-    {
+    { "a": 0,
      "q": "A book about your own life is called ...",
      "o": [
       "an autobiography",
@@ -147,7 +147,7 @@ registerLesson({
      ],
      "e": "سيرة ذاتية."
     },
-    {
+    { "a": 0,
      "q": "Which tense is mainly used in a biography?",
      "o": [
       "past simple",
@@ -157,7 +157,7 @@ registerLesson({
      ],
      "e": "الماضي."
     },
-    {
+    { "a": 0,
      "q": "Which pronoun is mainly used in a biography?",
      "o": [
       "he / she / they",
@@ -167,7 +167,7 @@ registerLesson({
      ],
      "e": "الغائب."
     },
-    {
+    { "a": 0,
      "q": "Which is a good opening sentence for a biography?",
      "o": [
       "Naguib Mahfouz was an Egyptian writer born in Cairo.",
@@ -182,7 +182,7 @@ registerLesson({
   {
    "name": "Structure of a biography (2)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the first part of a biography?",
      "o": [
       "introduction",
@@ -192,7 +192,7 @@ registerLesson({
      ],
      "e": "مقدمة."
     },
-    {
+    { "a": 0,
      "q": "What does the introduction do?",
      "o": [
       "says who the person is and why they are important",
@@ -202,7 +202,7 @@ registerLesson({
      ],
      "e": "من ولماذا مهم."
     },
-    {
+    { "a": 0,
      "q": "What does the «early life» part cover?",
      "o": [
       "birth, family, childhood and education",
@@ -212,7 +212,7 @@ registerLesson({
      ],
      "e": "الطفولة والتعليم."
     },
-    {
+    { "a": 0,
      "q": "What does the «major achievements» part cover?",
      "o": [
       "career, discoveries, awards and contributions",
@@ -222,7 +222,7 @@ registerLesson({
      ],
      "e": "الإنجازات."
     },
-    {
+    { "a": 0,
      "q": "What does the «later life» part cover?",
      "o": [
       "old age, retirement and death if applicable",
@@ -232,7 +232,7 @@ registerLesson({
      ],
      "e": "الحياة المتأخّرة."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 89: «Early life – birth, family, ......, education.»",
      "o": [
       "childhood",
@@ -242,7 +242,7 @@ registerLesson({
      ],
      "e": "From the book, page 89."
     },
-    {
+    { "a": 0,
      "q": "Which order is correct?",
      "o": [
       "introduction, early life, achievements, later life, conclusion",
@@ -252,7 +252,7 @@ registerLesson({
      ],
      "e": "الترتيب."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows the first stage?",
      "o": [
       "first",
@@ -262,7 +262,7 @@ registerLesson({
      ],
      "e": "first."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows the last stage?",
      "o": [
       "finally",
@@ -272,7 +272,7 @@ registerLesson({
      ],
      "e": "finally."
     },
-    {
+    { "a": 0,
      "q": "In «Writing a Biography»: which linking word shows contrast?",
      "o": [
       "however",
@@ -287,7 +287,7 @@ registerLesson({
   {
    "name": "Language focus",
    "questions": [
-    {
+    { "a": 0,
      "q": "A biography is a piece of writing about someone’s life, written by ......",
      "o": [
       "another person",
@@ -297,7 +297,7 @@ registerLesson({
      ],
      "e": "studied."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a date correctly?",
      "o": [
       "He was born in 1911.",
@@ -307,7 +307,7 @@ registerLesson({
      ],
      "e": "in + سنة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «at the age of» correctly?",
      "o": [
       "He started writing at the age of 20.",
@@ -317,7 +317,7 @@ registerLesson({
      ],
      "e": "at the age of."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «during» correctly?",
      "o": [
       "During his career, he wrote many novels.",
@@ -327,7 +327,7 @@ registerLesson({
      ],
      "e": "during + اسم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «because» correctly?",
      "o": [
       "He is remembered because his books are still read.",
@@ -337,7 +337,7 @@ registerLesson({
      ],
      "e": "because + جملة."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 89: «A ...... is a piece of writing about someone’s life, written by another person.»",
      "o": [
       "biography",
@@ -347,7 +347,7 @@ registerLesson({
      ],
      "e": "From the book, page 89."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the third person correctly?",
      "o": [
       "She studied medicine in Cairo.",
@@ -357,7 +357,7 @@ registerLesson({
      ],
      "e": "الغائب."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is in the past simple?",
      "o": [
       "He won the Nobel Prize in 1988.",
@@ -367,7 +367,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence reports an achievement?",
      "o": [
       "She published her first novel in 1995.",
@@ -377,7 +377,7 @@ registerLesson({
      ],
      "e": "إنجاز."
     },
-    {
+    { "a": 0,
      "q": "Which sentence reports a legacy?",
      "o": [
       "His work still influences young writers today.",
@@ -392,7 +392,7 @@ registerLesson({
   {
    "name": "Model biography: Naguib Mahfouz (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "When was Naguib Mahfouz born?",
      "o": [
       "in 1911",
@@ -402,7 +402,7 @@ registerLesson({
      ],
      "e": "١٩١١."
     },
-    {
+    { "a": 0,
      "q": "Where was he born?",
      "o": [
       "in Cairo",
@@ -412,7 +412,7 @@ registerLesson({
      ],
      "e": "القاهرة."
     },
-    {
+    { "a": 0,
      "q": "What did he study?",
      "o": [
       "philosophy",
@@ -422,7 +422,7 @@ registerLesson({
      ],
      "e": "الفلسفة."
     },
-    {
+    { "a": 0,
      "q": "What was his biggest achievement?",
      "o": [
       "winning the Nobel Prize for Literature",
@@ -432,7 +432,7 @@ registerLesson({
      ],
      "e": "نوبل."
     },
-    {
+    { "a": 0,
      "q": "In which year did he start writing novels about Egyptian society?",
      "o": [
       "1952",
@@ -442,7 +442,7 @@ registerLesson({
      ],
      "e": "١٩٥٢."
     },
-    {
+    { "a": 0,
      "q": "What is his most famous work?",
      "o": [
       "the Cairo Trilogy",
@@ -452,7 +452,7 @@ registerLesson({
      ],
      "e": "الثلاثية."
     },
-    {
+    { "a": 0,
      "q": "In which year did he win the Nobel Prize?",
      "o": [
       "1988",
@@ -462,7 +462,7 @@ registerLesson({
      ],
      "e": "١٩٨٨."
     },
-    {
+    { "a": 0,
      "q": "Why was his Nobel Prize special?",
      "o": [
       "he was the first Arab writer to receive it",
@@ -472,7 +472,7 @@ registerLesson({
      ],
      "e": "أول أديب عربي."
     },
-    {
+    { "a": 0,
      "q": "When did he die?",
      "o": [
       "in 2006",
@@ -482,7 +482,7 @@ registerLesson({
      ],
      "e": "٢٠٠٦."
     },
-    {
+    { "a": 0,
      "q": "What does the biography say about his books today?",
      "o": [
       "they are still read around the world",
@@ -497,7 +497,7 @@ registerLesson({
   {
    "name": "Biography vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "A «legacy» is ...",
      "o": [
       "what a person leaves behind and is remembered for",
@@ -507,7 +507,7 @@ registerLesson({
      ],
      "e": "إرث."
     },
-    {
+    { "a": 0,
      "q": "An «achievement» is ...",
      "o": [
       "something important you succeed in doing",
@@ -517,7 +517,7 @@ registerLesson({
      ],
      "e": "إنجاز."
     },
-    {
+    { "a": 0,
      "q": "«Childhood» is ...",
      "o": [
       "the time when you are a child",
@@ -527,7 +527,7 @@ registerLesson({
      ],
      "e": "طفولة."
     },
-    {
+    { "a": 0,
      "q": "An «award» is ...",
      "o": [
       "a prize given for an achievement",
@@ -537,7 +537,7 @@ registerLesson({
      ],
      "e": "جائزة."
     },
-    {
+    { "a": 0,
      "q": "«Retirement» is ...",
      "o": [
       "the time after you stop working",
@@ -547,7 +547,7 @@ registerLesson({
      ],
      "e": "تقاعد."
     },
-    {
+    { "a": 0,
      "q": "A «contribution» is ...",
      "o": [
       "something you give or add to a field",
@@ -557,7 +557,7 @@ registerLesson({
      ],
      "e": "إسهام."
     },
-    {
+    { "a": 0,
      "q": "A «biographer» is ...",
      "o": [
       "a person who writes a biography",
@@ -567,7 +567,7 @@ registerLesson({
      ],
      "e": "كاتب السيرة."
     },
-    {
+    { "a": 0,
      "q": "«Influence» means ...",
      "o": [
       "the power to affect others",
@@ -577,7 +577,7 @@ registerLesson({
      ],
      "e": "تأثير."
     },
-    {
+    { "a": 0,
      "q": "«Career» means ...",
      "o": [
       "a person's working life or profession",
@@ -587,7 +587,7 @@ registerLesson({
      ],
      "e": "مسيرة مهنية."
     },
-    {
+    { "a": 0,
      "q": "«Notable» means ...",
      "o": [
       "important and worth noticing",
@@ -602,7 +602,7 @@ registerLesson({
   {
    "name": "Ordering a biography",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence belongs in the introduction?",
      "o": [
       "Naguib Mahfouz was one of Egypt's greatest novelists.",
@@ -612,7 +612,7 @@ registerLesson({
      ],
      "e": "مقدمة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence belongs in «early life»?",
      "o": [
       "He was born in Cairo in 1911 and grew up in a large family.",
@@ -622,7 +622,7 @@ registerLesson({
      ],
      "e": "حياة مبكّرة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence belongs in «achievements»?",
      "o": [
       "In 1988, he won the Nobel Prize for Literature.",
@@ -632,7 +632,7 @@ registerLesson({
      ],
      "e": "إنجازات."
     },
-    {
+    { "a": 0,
      "q": "Which sentence belongs in «later life»?",
      "o": [
       "He died in 2006 at the age of 94.",
@@ -642,7 +642,7 @@ registerLesson({
      ],
      "e": "حياة متأخّرة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence belongs in the conclusion?",
      "o": [
       "His novels are still read around the world today.",
@@ -652,7 +652,7 @@ registerLesson({
      ],
      "e": "خاتمة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence comes first in a biography of a scientist?",
      "o": [
       "She was born in Alexandria in 1970.",
@@ -662,7 +662,7 @@ registerLesson({
      ],
      "e": "البداية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence comes last?",
      "o": [
       "Her work continues to inspire young scientists.",
@@ -672,7 +672,7 @@ registerLesson({
      ],
      "e": "النهاية."
     },
-    {
+    { "a": 0,
      "q": "Which linking word does the book list for the sequence of a biography?",
      "o": [
       "then",
@@ -682,7 +682,7 @@ registerLesson({
      ],
      "e": "From the book, page 89."
     },
-    {
+    { "a": 0,
      "q": "Which part of the biography structure covers retirement and death?",
      "o": [
       "Later life",
@@ -692,7 +692,7 @@ registerLesson({
      ],
      "e": "From the book, page 89."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is out of place in a biography?",
      "o": [
       "I think she is nice and I like her shoes.",
@@ -707,7 +707,7 @@ registerLesson({
   {
    "name": "Writing your biography (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "How many words should the biography be?",
      "o": [
       "180–200",
@@ -717,7 +717,7 @@ registerLesson({
      ],
      "e": "١٨٠–٢٠٠."
     },
-    {
+    { "a": 0,
      "q": "Who can you write about?",
      "o": [
       "a family member or a famous person",
@@ -727,7 +727,7 @@ registerLesson({
      ],
      "e": "قريب أو مشهور."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a good first line?",
      "o": [
       "My grandfather, Hassan, was born in a small village in 1940.",
@@ -737,7 +737,7 @@ registerLesson({
      ],
      "e": "افتتاحية جيدة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives basic information?",
      "o": [
       "He was born in 1940 and grew up with five brothers.",
@@ -747,7 +747,7 @@ registerLesson({
      ],
      "e": "معلومات أساسية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes an achievement?",
      "o": [
       "He opened the first workshop in his village.",
@@ -757,7 +757,7 @@ registerLesson({
      ],
      "e": "إنجاز."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a difficulty?",
      "o": [
       "He left school early to help his family.",
@@ -767,7 +767,7 @@ registerLesson({
      ],
      "e": "صعوبة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a legacy?",
      "o": [
       "Today, his workshop is run by his sons.",
@@ -777,7 +777,7 @@ registerLesson({
      ],
      "e": "إرث."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the past tense correctly?",
      "o": [
       "He worked in the workshop for forty years.",
@@ -787,7 +787,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «finally» correctly?",
      "o": [
       "Finally, he retired and moved to the city.",
@@ -797,7 +797,7 @@ registerLesson({
      ],
      "e": "finally."
     },
-    {
+    { "a": 0,
      "q": "Why should a biography use dates?",
      "o": [
       "to make the life story clear and ordered",
@@ -812,7 +812,7 @@ registerLesson({
   {
    "name": "Biography vs other texts",
    "questions": [
-    {
+    { "a": 0,
      "q": "How is a biography different from an autobiography?",
      "o": [
       "a biography is written by someone else",
@@ -822,7 +822,7 @@ registerLesson({
      ],
      "e": "الكاتب."
     },
-    {
+    { "a": 0,
      "q": "How is a biography different from a novel?",
      "o": [
       "a biography is about a real person's life",
@@ -832,7 +832,7 @@ registerLesson({
      ],
      "e": "حقيقي مقابل خيالي."
     },
-    {
+    { "a": 0,
      "q": "How is a biography different from a diary?",
      "o": [
       "a diary is personal and written by the person",
@@ -842,7 +842,7 @@ registerLesson({
      ],
      "e": "شخصي مقابل موضوعي."
     },
-    {
+    { "a": 0,
      "q": "Which text type is factual and about a real person?",
      "o": [
       "a biography",
@@ -852,7 +852,7 @@ registerLesson({
      ],
      "e": "biography."
     },
-    {
+    { "a": 0,
      "q": "Which text type is written to be performed?",
      "o": [
       "a play",
@@ -862,7 +862,7 @@ registerLesson({
      ],
      "e": "play."
     },
-    {
+    { "a": 0,
      "q": "Which text type argues a point?",
      "o": [
       "an essay",
@@ -872,7 +872,7 @@ registerLesson({
      ],
      "e": "essay."
     },
-    {
+    { "a": 0,
      "q": "Which text type uses rhythm and imagery?",
      "o": [
       "a poem",
@@ -882,7 +882,7 @@ registerLesson({
      ],
      "e": "poem."
     },
-    {
+    { "a": 0,
      "q": "Which text type records daily feelings privately?",
      "o": [
       "a diary",
@@ -892,7 +892,7 @@ registerLesson({
      ],
      "e": "diary."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is typical of a biography?",
      "o": [
       "He was born in Cairo in 1911 and studied philosophy.",
@@ -902,7 +902,7 @@ registerLesson({
      ],
      "e": "أسلوب السيرة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is typical of an autobiography?",
      "o": [
       "I was born in Cairo in 1911 and studied philosophy.",
@@ -917,7 +917,7 @@ registerLesson({
   {
    "name": "Describing a life in sentences",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence correctly describes a childhood?",
      "o": [
       "He grew up in a small village near the Nile.",
@@ -927,7 +927,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence correctly describes education?",
      "o": [
       "She studied engineering at Alexandria University.",
@@ -937,7 +937,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence correctly describes a job?",
      "o": [
       "He worked as a teacher for twenty years.",
@@ -947,7 +947,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence correctly describes an award?",
      "o": [
       "She received the prize in 2015.",
@@ -957,7 +957,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence correctly describes a death?",
      "o": [
       "He died in 2006 at the age of 94.",
@@ -967,7 +967,7 @@ registerLesson({
      ],
      "e": "past simple."
     },
-    {
+    { "a": 0,
      "q": "Which sentence correctly describes a legacy?",
      "o": [
       "His ideas still influence students today.",
@@ -977,7 +977,7 @@ registerLesson({
      ],
      "e": "present + still."
     },
-    {
+    { "a": 0,
      "q": "Which part of the biography structure covers birth, family and education?",
      "o": [
       "Early life",
@@ -987,7 +987,7 @@ registerLesson({
      ],
      "e": "From the book, page 89."
     },
-    {
+    { "a": 0,
      "q": "Which part of the biography answers «Why are they important?»",
      "o": [
       "المقدمة والخاتمة",
@@ -997,7 +997,7 @@ registerLesson({
      ],
      "e": "From the book, page 89."
     },
-    {
+    { "a": 0,
      "q": "Which sentence combines two events in order?",
      "o": [
       "After he finished school, he joined the army.",
@@ -1007,7 +1007,7 @@ registerLesson({
      ],
      "e": "after + past."
     },
-    {
+    { "a": 0,
      "q": "Which sentence gives a reason for fame?",
      "o": [
       "He became famous because of his novels about Cairo.",
@@ -1022,7 +1022,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what is a biography?",
      "o": [
       "writing about someone's life by another person",
@@ -1032,7 +1032,7 @@ registerLesson({
      ],
      "e": "سيرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which part comes second?",
      "o": [
       "early life",
@@ -1042,7 +1042,7 @@ registerLesson({
      ],
      "e": "الحياة المبكّرة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which tense is mainly used?",
      "o": [
       "past simple",
@@ -1052,7 +1052,7 @@ registerLesson({
      ],
      "e": "الماضي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which pronoun is used?",
      "o": [
       "he / she",
@@ -1062,7 +1062,7 @@ registerLesson({
      ],
      "e": "الغائب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: when was Naguib Mahfouz born?",
      "o": [
       "1911",
@@ -1072,7 +1072,7 @@ registerLesson({
      ],
      "e": "١٩١١."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did he study?",
      "o": [
       "philosophy",
@@ -1082,7 +1082,7 @@ registerLesson({
      ],
      "e": "الفلسفة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did he win in 1988?",
      "o": [
       "the Nobel Prize for Literature",
@@ -1092,7 +1092,7 @@ registerLesson({
      ],
      "e": "نوبل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «legacy» mean?",
      "o": [
       "what a person is remembered for",
@@ -1102,7 +1102,7 @@ registerLesson({
      ],
      "e": "إرث."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how long should the writing task be?",
      "o": [
       "180–200 words",
@@ -1112,7 +1112,7 @@ registerLesson({
      ],
      "e": "١٨٠–٢٠٠."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «Writing a Biography»: Lesson 5 is called ...",
      "o": [
       "Writing a Biography",

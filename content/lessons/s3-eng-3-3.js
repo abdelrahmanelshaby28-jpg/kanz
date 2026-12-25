@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Present deduction: rules",
    "questions": [
-    {
+    { "a": 0,
      "q": "«must + base verb» expresses ...",
      "o": [
       "95–100% certainty that something is true",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "شبه مؤكد."
     },
-    {
+    { "a": 0,
      "q": "«might + base verb» expresses ...",
      "o": [
       "a possibility (about 30–50%)",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "احتمال."
     },
-    {
+    { "a": 0,
      "q": "«can't + base verb» expresses ...",
      "o": [
       "95–100% certainty that something is NOT true",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "استحالة."
     },
-    {
+    { "a": 0,
      "q": "Which modal shows the strongest certainty that something is true?",
      "o": [
       "must",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "must."
     },
-    {
+    { "a": 0,
      "q": "Which modals show possibility?",
      "o": [
       "may / might / could",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "possibility."
     },
-    {
+    { "a": 0,
      "q": "Which modal shows certainty that something is impossible?",
      "o": [
       "can't",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "can't."
     },
-    {
+    { "a": 0,
      "q": "«She ...... be at home; her lights are off.»",
      "o": [
       "can't",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "can't."
     },
-    {
+    { "a": 0,
      "q": "«They ...... be tired after walking all day in the heat.»",
      "o": [
       "must",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "must."
     },
-    {
+    { "a": 0,
      "q": "«This ...... be the right place; the map shows we're still far away.»",
      "o": [
       "can't",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "can't."
     },
-    {
+    { "a": 0,
      "q": "Deduction modals are followed by ...",
      "o": [
       "the base verb",
@@ -175,7 +175,7 @@ registerLesson({
   {
    "name": "Past deduction: rules",
    "questions": [
-    {
+    { "a": 0,
      "q": "«must have + past participle» means ...",
      "o": [
       "we are near certain it happened",
@@ -185,7 +185,7 @@ registerLesson({
      ],
      "e": "شبه مؤكد الحدوث."
     },
-    {
+    { "a": 0,
      "q": "«might have + past participle» means ...",
      "o": [
       "we are very uncertain it happened",
@@ -195,7 +195,7 @@ registerLesson({
      ],
      "e": "غير مؤكد."
     },
-    {
+    { "a": 0,
      "q": "«can't have + past participle» means ...",
      "o": [
       "we are certain it did not happen",
@@ -205,7 +205,7 @@ registerLesson({
      ],
      "e": "مؤكد عدم الحدوث."
     },
-    {
+    { "a": 0,
      "q": "Which form shows the strongest certainty about the past?",
      "o": [
       "must have + p.p.",
@@ -215,7 +215,7 @@ registerLesson({
      ],
      "e": "must have."
     },
-    {
+    { "a": 0,
      "q": "«The streets are flooded. There ...... been a heavy storm last night.»",
      "o": [
       "must have",
@@ -225,7 +225,7 @@ registerLesson({
      ],
      "e": "must have."
     },
-    {
+    { "a": 0,
      "q": "«They ...... heard the announcement — they didn't show up.»",
      "o": [
       "can't have",
@@ -235,7 +235,7 @@ registerLesson({
      ],
      "e": "can't have."
     },
-    {
+    { "a": 0,
      "q": "«She ...... forgotten about the meeting. It's likely.»",
      "o": [
       "might have",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "might have."
     },
-    {
+    { "a": 0,
      "q": "Past deduction uses ...",
      "o": [
       "modal + have + past participle",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "modal + have + p.p."
     },
-    {
+    { "a": 0,
      "q": "«The garden looks wet. It ...... have rained last night.»",
      "o": [
       "must",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "must have rained."
     },
-    {
+    { "a": 0,
      "q": "«The lights are still on though everyone left. Someone ...... forgotten to switch them off.»",
      "o": [
       "must have",
@@ -280,7 +280,7 @@ registerLesson({
   {
    "name": "Should have: blame and regret",
    "questions": [
-    {
+    { "a": 0,
      "q": "«should have + past participle» expresses ...",
      "o": [
       "blame or regret about the past",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "لوم/ندم."
     },
-    {
+    { "a": 0,
      "q": "«You look tired. You ...... to bed earlier.»",
      "o": [
       "should have gone",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "should have gone."
     },
-    {
+    { "a": 0,
      "q": "Deduction: in «The waves must be stronger than before because they sometimes reach the streets.» which modal expresses a strong deduction?",
      "o": [
       "must",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "should have helped."
     },
-    {
+    { "a": 0,
      "q": "Blame and regret: in «Citizens should have listened carefully to awareness campaigns in the past.» the form used is ......",
      "o": [
       "should have + past participle",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "should have taken."
     },
-    {
+    { "a": 0,
      "q": "«She ...... to her teacher more carefully.» (advice, present)",
      "o": [
       "should listen",
@@ -330,7 +330,7 @@ registerLesson({
      ],
      "e": "should listen."
     },
-    {
+    { "a": 0,
      "q": "«You ...... more vegetables. They're good for you.» (advice, present)",
      "o": [
       "should eat",
@@ -340,7 +340,7 @@ registerLesson({
      ],
      "e": "should eat."
     },
-    {
+    { "a": 0,
      "q": "«Fishermen ...... earlier for the changes in the sea.»",
      "o": [
       "should have prepared",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "should have prepared."
     },
-    {
+    { "a": 0,
      "q": "«The state ...... in sea walls many years ago.»",
      "o": [
       "should have invested",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "should have invested."
     },
-    {
+    { "a": 0,
      "q": "«Citizens ...... carefully to awareness campaigns in the past.»",
      "o": [
       "should have listened",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "should have listened."
     },
-    {
+    { "a": 0,
      "q": "«shouldn't have + p.p.» expresses ...",
      "o": [
       "regret about something that was done",
@@ -385,7 +385,7 @@ registerLesson({
   {
    "name": "Choose the correct answer",
    "questions": [
-    {
+    { "a": 0,
      "q": "You haven't eaten anything since morning, you ...... be hungry.",
      "o": [
       "must",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "must."
     },
-    {
+    { "a": 0,
      "q": "It's very cold outside, but the windows are open. He ...... have forgotten to close them.",
      "o": [
       "must",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "must have."
     },
-    {
+    { "a": 0,
      "q": "The alarm didn't go off last night, so it ...... have been turned off by mistake. I'm sure.",
      "o": [
       "must",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "must."
     },
-    {
+    { "a": 0,
      "q": "There is no food in the fridge. She ...... have gone shopping this morning.",
      "o": [
       "can't",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "can't have."
     },
-    {
+    { "a": 0,
      "q": "He ...... be at home now because his car is not in the driveway.",
      "o": [
       "can't",
@@ -435,7 +435,7 @@ registerLesson({
      ],
      "e": "can't."
     },
-    {
+    { "a": 0,
      "q": "They ...... left early because their bags are gone.",
      "o": [
       "must have",
@@ -445,7 +445,7 @@ registerLesson({
      ],
      "e": "must have."
     },
-    {
+    { "a": 0,
      "q": "The waves ...... be stronger than before because they reach the streets.",
      "o": [
       "must",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "must."
     },
-    {
+    { "a": 0,
      "q": "The risks ...... be completely avoided, but they can be reduced.",
      "o": [
       "can't",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "can't."
     },
-    {
+    { "a": 0,
      "q": "Families ...... take precautions to stay safe during storms.",
      "o": [
       "should",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "should."
     },
-    {
+    { "a": 0,
      "q": "Authorities ...... continue running awareness campaigns for citizens.",
      "o": [
       "should",
@@ -490,7 +490,7 @@ registerLesson({
   {
    "name": "Coastal cities: vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "«coastal» means ...",
      "o": [
       "near the sea or on the coast",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "ساحلي."
     },
-    {
+    { "a": 0,
      "q": "«flooding» means ...",
      "o": [
       "water covering land that is usually dry",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "فيضان."
     },
-    {
+    { "a": 0,
      "q": "«sea walls» are ...",
      "o": [
       "strong walls built to stop the sea from flooding land",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "حواجز بحرية."
     },
-    {
+    { "a": 0,
      "q": "An «awareness campaign» aims to ...",
      "o": [
       "inform people about a problem",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "توعية."
     },
-    {
+    { "a": 0,
      "q": "«precautions» are ...",
      "o": [
       "actions taken to prevent danger",
@@ -540,7 +540,7 @@ registerLesson({
      ],
      "e": "احتياطات."
     },
-    {
+    { "a": 0,
      "q": "«renewable energy» comes from ...",
      "o": [
       "the sun, wind and water",
@@ -550,7 +550,7 @@ registerLesson({
      ],
      "e": "طاقة متجددة."
     },
-    {
+    { "a": 0,
      "q": "Which problem do families in coastal cities face?",
      "o": [
       "flooding of their homes",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "فيضان المنازل."
     },
-    {
+    { "a": 0,
      "q": "Why are fishermen affected?",
      "o": [
       "the sea is changing and their work methods may need to change",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "تغير البحر."
     },
-    {
+    { "a": 0,
      "q": "Which city is mentioned as a coastal city at risk?",
      "o": [
       "Alexandria",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "الإسكندرية."
     },
-    {
+    { "a": 0,
      "q": "What can governments build to protect coastal areas?",
      "o": [
       "stronger sea walls",
@@ -595,7 +595,7 @@ registerLesson({
   {
    "name": "Fill in the blanks: deduction",
    "questions": [
-    {
+    { "a": 0,
      "q": "Rising sea levels can cause serious ...... in coastal cities.",
      "o": [
       "flooding",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "flooding."
     },
-    {
+    { "a": 0,
      "q": "Families in Alexandria worry about ...... .",
      "o": [
       "flooding",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "فيضان."
     },
-    {
+    { "a": 0,
      "q": "Fishermen explain that the sea is ...... .",
      "o": [
       "changing",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "changing."
     },
-    {
+    { "a": 0,
      "q": "Governments can build stronger ...... walls.",
      "o": [
       "sea",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "sea walls."
     },
-    {
+    { "a": 0,
      "q": "Many people in poor regions ...... have caused climate change, but they suffer the most.",
      "o": [
       "can't",
@@ -645,7 +645,7 @@ registerLesson({
      ],
      "e": "can't have caused."
     },
-    {
+    { "a": 0,
      "q": "That community ...... have experienced serious flooding after last week's hurricane.",
      "o": [
       "must",
@@ -655,7 +655,7 @@ registerLesson({
      ],
      "e": "must have."
     },
-    {
+    { "a": 0,
      "q": "Activists ...... have felt frustrated when leaders ignore their demands.",
      "o": [
       "might",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "might have."
     },
-    {
+    { "a": 0,
      "q": "The sea level ...... be rising; the streets flood every winter now.",
      "o": [
       "must",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "must."
     },
-    {
+    { "a": 0,
      "q": "The damage ...... be completely prevented, but it can be reduced.",
      "o": [
       "can't",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "can't."
     },
-    {
+    { "a": 0,
      "q": "Citizens ...... support renewable energy to reduce pollution.",
      "o": [
       "should",
@@ -700,7 +700,7 @@ registerLesson({
   {
    "name": "Deduction in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "The streets are wet and the sky is grey. It ...... have rained.",
      "o": [
       "must",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "must have."
     },
-    {
+    { "a": 0,
      "q": "He is in Cairo today, so he ...... be at the Alexandria meeting.",
      "o": [
       "can't",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "can't."
     },
-    {
+    { "a": 0,
      "q": "She left her umbrella at home, so she ...... have known about the rain.",
      "o": [
       "can't",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "can't have."
     },
-    {
+    { "a": 0,
      "q": "The fishermen's boats are still in the harbour, so they ...... have gone out to sea.",
      "o": [
       "can't",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "can't have."
     },
-    {
+    { "a": 0,
      "q": "The sea wall is damaged. The storm ...... have been very strong.",
      "o": [
       "must",
@@ -750,7 +750,7 @@ registerLesson({
      ],
      "e": "must have."
     },
-    {
+    { "a": 0,
      "q": "The government ...... have acted earlier; the flooding is now worse.",
      "o": [
       "should",
@@ -760,7 +760,7 @@ registerLesson({
      ],
      "e": "should have."
     },
-    {
+    { "a": 0,
      "q": "People ...... have ignored the warnings; the results were serious.",
      "o": [
       "shouldn't",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "shouldn't have."
     },
-    {
+    { "a": 0,
      "q": "The campaign was successful, so people ...... have listened to it.",
      "o": [
       "must",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "must have."
     },
-    {
+    { "a": 0,
      "q": "It is possible that the storm will reach the coast tonight. It ...... reach the coast.",
      "o": [
       "might",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "might."
     },
-    {
+    { "a": 0,
      "q": "There is no doubt: the climate is changing. It ...... be changing.",
      "o": [
       "must",
@@ -860,7 +860,7 @@ registerLesson({
   {
    "name": "Writing: a descriptive essay",
    "questions": [
-    {
+    { "a": 0,
      "q": "Complete from the book, page 41: «The waves must be stronger than before because they ...... reach the streets.»",
      "o": [
       "sometimes",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "From the book, page 41."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 41: «The ...... might need to change their work methods because the sea is changing.»",
      "o": [
       "fishermen",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "From the book, page 41."
     },
-    {
+    { "a": 0,
      "q": "Which tense suits the task best?",
      "o": [
       "the conditional (would / could) and future",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "الشرطية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence fits the task?",
      "o": [
       "If countries didn't act, coastal cities would face constant flooding.",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "جملة مناسبة."
     },
-    {
+    { "a": 0,
      "q": "Which detail is relevant to the topic?",
      "o": [
       "rising sea levels and damaged homes",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "تفصيل مناسب."
     },
-    {
+    { "a": 0,
      "q": "Which is a good opening sentence?",
      "o": [
       "Climate change is already affecting coastal cities around the world.",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "افتتاحية."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 41: «The risks can’t be ...... avoided, but they can be reduced.»",
      "o": [
       "completely",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "From the book, page 41."
     },
-    {
+    { "a": 0,
      "q": "A descriptive essay should be organised in ...",
      "o": [
       "clear paragraphs",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "فقرات."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces a result?",
      "o": [
       "as a result",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "as a result."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces a condition?",
      "o": [
       "if",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In «Climate Change and Coastal Cities (Modals of Deduction)»: what is the title of Lesson 3?",
      "o": [
       "Climate Change and Coastal Cities",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which modal shows a 30–50% possibility?",
      "o": [
       "might",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "might."
     },
-    {
+    { "a": 0,
      "q": "Which modal shows certainty that something is NOT true?",
      "o": [
       "can't",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "can't."
     },
-    {
+    { "a": 0,
      "q": "«must have + p.p.» expresses ...",
      "o": [
       "near certainty about the past",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "شبه مؤكد ماضي."
     },
-    {
+    { "a": 0,
      "q": "«should have + p.p.» expresses ...",
      "o": [
       "blame or regret",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "لوم/ندم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a possibility, not a certainty?",
      "o": [
       "The fishermen might need to change their work methods.",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "might have."
     },
-    {
+    { "a": 0,
      "q": "Which city is used as an example of a coastal city?",
      "o": [
       "Alexandria",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "الإسكندرية."
     },
-    {
+    { "a": 0,
      "q": "What can governments build to protect the coast?",
      "o": [
       "sea walls",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "sea walls."
     },
-    {
+    { "a": 0,
      "q": "Which word means «احتياطات»?",
      "o": [
       "precautions",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "precautions."
     },
-    {
+    { "a": 0,
      "q": "In «Climate Change and Coastal Cities (Modals of Deduction)»: lesson 3 belongs to the unit ...",
      "o": [
       "Protect Nature, Protect Future",

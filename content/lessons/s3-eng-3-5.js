@@ -69,7 +69,7 @@ registerLesson({
   {
    "name": "Reading comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "What might seem impossible at first?",
      "o": [
       "that one person can make a difference",
@@ -79,7 +79,7 @@ registerLesson({
      ],
      "e": "أن يُحدث فرد فرقًا."
     },
-    {
+    { "a": 0,
      "q": "Why can't these problems be ignored?",
      "o": [
       "they require collective action",
@@ -89,7 +89,7 @@ registerLesson({
      ],
      "e": "لأنها تحتاج عملًا جماعيًا."
     },
-    {
+    { "a": 0,
      "q": "What happens if everyone takes small but meaningful steps?",
      "o": [
       "the combined impact could be huge",
@@ -99,7 +99,7 @@ registerLesson({
      ],
      "e": "الأثر المشترك كبير."
     },
-    {
+    { "a": 0,
      "q": "Which actions does the writer mention?",
      "o": [
       "reducing waste, supporting ethical businesses, advocating for fair policies",
@@ -109,7 +109,7 @@ registerLesson({
      ],
      "e": "أمثلة الأفعال."
     },
-    {
+    { "a": 0,
      "q": "What does history show?",
      "o": [
       "social shifts often begin with small, insistent efforts",
@@ -119,7 +119,7 @@ registerLesson({
      ],
      "e": "الجهود الصغيرة تبدأ التغيير."
     },
-    {
+    { "a": 0,
      "q": "Can environmental ruin be reversed overnight?",
      "o": [
       "no, but sustainable choices might slow it",
@@ -129,7 +129,7 @@ registerLesson({
      ],
      "e": "لا، لكن التغيير يبطئه."
     },
-    {
+    { "a": 0,
      "q": "What should we do instead of feeling powerless?",
      "o": [
       "recognize that every positive action contributes",
@@ -139,7 +139,7 @@ registerLesson({
      ],
      "e": "الاعتراف بأثر كل فعل."
     },
-    {
+    { "a": 0,
      "q": "Where does collective action start?",
      "o": [
       "with individual commitment",
@@ -149,7 +149,7 @@ registerLesson({
      ],
      "e": "بالالتزام الفردي."
     },
-    {
+    { "a": 0,
      "q": "What could persistence lead to?",
      "o": [
       "a fairer, healthier planet",
@@ -159,7 +159,7 @@ registerLesson({
      ],
      "e": "كوكب أعدل وأصح."
     },
-    {
+    { "a": 0,
      "q": "What is the writer's purpose?",
      "o": [
       "to persuade readers to act",
@@ -174,7 +174,7 @@ registerLesson({
   {
    "name": "Persuasive writing: characteristics",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the first characteristic of persuasive writing?",
      "o": [
       "a clear opinion or point of view",
@@ -184,7 +184,7 @@ registerLesson({
      ],
      "e": "رأي واضح."
     },
-    {
+    { "a": 0,
      "q": "What supports the writer's opinion?",
      "o": [
       "reasons, facts, examples and statistics",
@@ -194,7 +194,7 @@ registerLesson({
      ],
      "e": "أسباب وأدلة."
     },
-    {
+    { "a": 0,
      "q": "What is an emotional appeal?",
      "o": [
       "using words that make the reader feel something",
@@ -204,7 +204,7 @@ registerLesson({
      ],
      "e": "استمالة عاطفية."
     },
-    {
+    { "a": 0,
      "q": "Which words are persuasive language?",
      "o": [
       "must, should, need to, urgent",
@@ -214,7 +214,7 @@ registerLesson({
      ],
      "e": "لغة إقناعية."
     },
-    {
+    { "a": 0,
      "q": "What is a rhetorical question?",
      "o": [
       "a question asked for effect, not for an answer",
@@ -224,7 +224,7 @@ registerLesson({
      ],
      "e": "سؤال بلاغي."
     },
-    {
+    { "a": 0,
      "q": "Which is a rhetorical question?",
      "o": [
       "What will happen if we do nothing?",
@@ -234,7 +234,7 @@ registerLesson({
      ],
      "e": "سؤال بلاغي."
     },
-    {
+    { "a": 0,
      "q": "What is a call to action?",
      "o": [
       "telling the reader what to do after reading",
@@ -244,7 +244,7 @@ registerLesson({
      ],
      "e": "دعوة للعمل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a call to action?",
      "o": [
       "Start recycling today.",
@@ -254,7 +254,7 @@ registerLesson({
      ],
      "e": "دعوة للعمل."
     },
-    {
+    { "a": 0,
      "q": "Persuasive writing aims to ...",
      "o": [
       "convince the reader to take action",
@@ -264,7 +264,7 @@ registerLesson({
      ],
      "e": "الإقناع."
     },
-    {
+    { "a": 0,
      "q": "Which emotion can persuasive writing appeal to?",
      "o": [
       "hope",
@@ -279,7 +279,7 @@ registerLesson({
   {
    "name": "Persuasive language",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence uses persuasive language?",
      "o": [
       "We must act now before it is too late.",
@@ -289,7 +289,7 @@ registerLesson({
      ],
      "e": "must + urgency."
     },
-    {
+    { "a": 0,
      "q": "Which word adds urgency?",
      "o": [
       "urgent",
@@ -299,7 +299,7 @@ registerLesson({
      ],
      "e": "urgent."
     },
-    {
+    { "a": 0,
      "q": "Which phrase appeals to shared knowledge?",
      "o": [
       "We all know that…",
@@ -309,7 +309,7 @@ registerLesson({
      ],
      "e": "We all know."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is the most persuasive?",
      "o": [
       "Clearly, small actions can change our future.",
@@ -319,7 +319,7 @@ registerLesson({
      ],
      "e": "clearly."
     },
-    {
+    { "a": 0,
      "q": "Which sentence appeals to guilt?",
      "o": [
       "If we ignore this, we fail the next generation.",
@@ -329,7 +329,7 @@ registerLesson({
      ],
      "e": "استمالة عاطفية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence appeals to pride?",
      "o": [
       "Together we can build a cleaner country.",
@@ -339,7 +339,7 @@ registerLesson({
      ],
      "e": "الفخر."
     },
-    {
+    { "a": 0,
      "q": "Which is the strongest modal for a call to action?",
      "o": [
       "must",
@@ -349,7 +349,7 @@ registerLesson({
      ],
      "e": "must."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «need to» correctly?",
      "o": [
       "We need to reduce waste.",
@@ -359,7 +359,7 @@ registerLesson({
      ],
      "e": "need to + inf."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is NOT persuasive?",
      "o": [
       "Some people do things sometimes.",
@@ -369,7 +369,7 @@ registerLesson({
      ],
      "e": "جملة محايدة."
     },
-    {
+    { "a": 0,
      "q": "Why do writers use repetition in persuasive texts?",
      "o": [
       "to make the message memorable",
@@ -384,7 +384,7 @@ registerLesson({
   {
    "name": "Vocabulary: meaning",
    "questions": [
-    {
+    { "a": 0,
      "q": "«collective action» means ...",
      "o": [
       "action done by many people together",
@@ -394,7 +394,7 @@ registerLesson({
      ],
      "e": "عمل جماعي."
     },
-    {
+    { "a": 0,
      "q": "«ethical businesses» are businesses that ...",
      "o": [
       "act in a morally right way",
@@ -404,7 +404,7 @@ registerLesson({
      ],
      "e": "أخلاقية."
     },
-    {
+    { "a": 0,
      "q": "«advocating for fair policies» means ...",
      "o": [
       "publicly supporting fair policies",
@@ -414,7 +414,7 @@ registerLesson({
      ],
      "e": "المناصرة."
     },
-    {
+    { "a": 0,
      "q": "«minor» means ...",
      "o": [
       "small or not very important",
@@ -424,7 +424,7 @@ registerLesson({
      ],
      "e": "بسيط."
     },
-    {
+    { "a": 0,
      "q": "«persistence» means ...",
      "o": [
       "continuing to try even when it is difficult",
@@ -434,7 +434,7 @@ registerLesson({
      ],
      "e": "مثابرة."
     },
-    {
+    { "a": 0,
      "q": "«to reverse» means ...",
      "o": [
       "to change something back to its previous state",
@@ -444,7 +444,7 @@ registerLesson({
      ],
      "e": "يعكس."
     },
-    {
+    { "a": 0,
      "q": "«insistent efforts» means efforts that are ...",
      "o": [
       "repeated and determined",
@@ -454,7 +454,7 @@ registerLesson({
      ],
      "e": "مصرة."
     },
-    {
+    { "a": 0,
      "q": "«significant change» means ...",
      "o": [
       "an important change",
@@ -464,7 +464,7 @@ registerLesson({
      ],
      "e": "تغيير مهم."
     },
-    {
+    { "a": 0,
      "q": "«powerless» means ...",
      "o": [
       "without power or ability to act",
@@ -474,7 +474,7 @@ registerLesson({
      ],
      "e": "عاجز."
     },
-    {
+    { "a": 0,
      "q": "«commitment» means ...",
      "o": [
       "a promise and dedication to do something",
@@ -489,7 +489,7 @@ registerLesson({
   {
    "name": "Vocabulary in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "Climate change is a global problem that needs ...... action.",
      "o": [
       "collective",
@@ -499,7 +499,7 @@ registerLesson({
      ],
      "e": "collective."
     },
-    {
+    { "a": 0,
      "q": "We should support companies that behave in an ...... way.",
      "o": [
       "ethical",
@@ -509,7 +509,7 @@ registerLesson({
      ],
      "e": "ethical."
     },
-    {
+    { "a": 0,
      "q": "She ...... for better recycling laws in her city.",
      "o": [
       "advocated",
@@ -519,7 +519,7 @@ registerLesson({
      ],
      "e": "advocated."
     },
-    {
+    { "a": 0,
      "q": "At first the change seemed ...... , but it grew quickly.",
      "o": [
       "minor",
@@ -529,7 +529,7 @@ registerLesson({
      ],
      "e": "minor."
     },
-    {
+    { "a": 0,
      "q": "Thanks to her ...... , the campaign finally succeeded.",
      "o": [
       "persistence",
@@ -539,7 +539,7 @@ registerLesson({
      ],
      "e": "persistence."
     },
-    {
+    { "a": 0,
      "q": "It is impossible to ...... the damage overnight.",
      "o": [
       "reverse",
@@ -549,7 +549,7 @@ registerLesson({
      ],
      "e": "reverse."
     },
-    {
+    { "a": 0,
      "q": "Every small action is a ...... to a larger solution.",
      "o": [
       "contribution",
@@ -559,7 +559,7 @@ registerLesson({
      ],
      "e": "contribution."
     },
-    {
+    { "a": 0,
      "q": "The world's problems must be ...... collectively.",
      "o": [
       "addressed",
@@ -569,7 +569,7 @@ registerLesson({
      ],
      "e": "addressed."
     },
-    {
+    { "a": 0,
      "q": "We must not feel ...... ; we can all act.",
      "o": [
       "powerless",
@@ -579,7 +579,7 @@ registerLesson({
      ],
      "e": "powerless."
     },
-    {
+    { "a": 0,
      "q": "Reducing waste is a small but ...... step.",
      "o": [
       "meaningful",
@@ -594,7 +594,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«These problems ...... be ignored.» (negative obligation)",
      "o": [
       "can't",
@@ -604,7 +604,7 @@ registerLesson({
      ],
      "e": "can't be ignored."
     },
-    {
+    { "a": 0,
      "q": "«If everyone ...... small steps, the impact could be huge.»",
      "o": [
       "takes",
@@ -614,7 +614,7 @@ registerLesson({
      ],
      "e": "takes (si + présent)."
     },
-    {
+    { "a": 0,
      "q": "«Environmental ruin can't be reversed overnight, but sustainable choices ...... slow it.»",
      "o": [
       "might",
@@ -624,7 +624,7 @@ registerLesson({
      ],
      "e": "might."
     },
-    {
+    { "a": 0,
      "q": "«We should ...... the knowledge we gain.»",
      "o": [
       "use",
@@ -634,7 +634,7 @@ registerLesson({
      ],
      "e": "should + base."
     },
-    {
+    { "a": 0,
      "q": "«Change may not happen immediately, but persistence ...... lead to a fairer planet.»",
      "o": [
       "could",
@@ -644,7 +644,7 @@ registerLesson({
      ],
      "e": "could."
     },
-    {
+    { "a": 0,
      "q": "«The belief that individual actions don't matter couldn't be further from the truth.» This is ...",
      "o": [
       "a strong emphatic statement",
@@ -654,7 +654,7 @@ registerLesson({
      ],
      "e": "تأكيد قوي."
     },
-    {
+    { "a": 0,
      "q": "«Rather than feeling powerless, we should recognize...» «rather than» is followed by ...",
      "o": [
       "a gerund (V-ing)",
@@ -664,7 +664,7 @@ registerLesson({
      ],
      "e": "V-ing."
     },
-    {
+    { "a": 0,
      "q": "«Every positive action contributes ...... a larger solution.»",
      "o": [
       "to",
@@ -674,7 +674,7 @@ registerLesson({
      ],
      "e": "contribute to."
     },
-    {
+    { "a": 0,
      "q": "«...... we do nothing, the problem will grow.»",
      "o": [
       "If",
@@ -684,7 +684,7 @@ registerLesson({
      ],
      "e": "If."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is grammatically correct?",
      "o": [
       "We need to act now.",
@@ -699,7 +699,7 @@ registerLesson({
   {
    "name": "Making writing persuasive",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which is the strongest opening for a persuasive essay?",
      "o": [
       "Every day we throw away enough plastic to fill a stadium — and we can change that.",
@@ -709,7 +709,7 @@ registerLesson({
      ],
      "e": "افتتاحية قوية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence adds evidence?",
      "o": [
       "For example, recycling one bottle saves enough energy to light a lamp for hours.",
@@ -719,7 +719,7 @@ registerLesson({
      ],
      "e": "دليل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is a rhetorical question?",
      "o": [
       "Can we really afford to wait any longer?",
@@ -729,7 +729,7 @@ registerLesson({
      ],
      "e": "سؤال بلاغي."
     },
-    {
+    { "a": 0,
      "q": "In the writing section: which sentence is a call to action?",
      "o": [
       "Join a clean-up campaign this weekend.",
@@ -739,7 +739,7 @@ registerLesson({
      ],
      "e": "دعوة للعمل."
     },
-    {
+    { "a": 0,
      "q": "Which word makes the message stronger?",
      "o": [
       "urgent",
@@ -749,7 +749,7 @@ registerLesson({
      ],
      "e": "urgent."
     },
-    {
+    { "a": 0,
      "q": "Which sentence appeals to hope?",
      "o": [
       "Together, our small choices can build a cleaner future.",
@@ -759,7 +759,7 @@ registerLesson({
      ],
      "e": "الأمل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses a statistic?",
      "o": [
       "Millions of tonnes of plastic reach the sea every year.",
@@ -769,7 +769,7 @@ registerLesson({
      ],
      "e": "إحصاء."
     },
-    {
+    { "a": 0,
      "q": "Which is the best conclusion for a persuasive essay?",
      "o": [
       "Start today: the planet cannot wait for tomorrow.",
@@ -779,7 +779,7 @@ registerLesson({
      ],
      "e": "خاتمة حاسمة."
     },
-    {
+    { "a": 0,
      "q": "Which linking word introduces a contrast?",
      "o": [
       "however",
@@ -789,7 +789,7 @@ registerLesson({
      ],
      "e": "however."
     },
-    {
+    { "a": 0,
      "q": "Complete with a word from the box: «The scientist explained the strange natural ...... to the students.»",
      "o": [
       "phenomenon",
@@ -849,7 +849,7 @@ registerLesson({
      "t": false,
      "e": "مثابرة."
     },
-    {
+    { "a": 0,
      "q": "Amphibious architecture is one example of ......",
      "e": "نعم.",
      "o": [
@@ -864,7 +864,7 @@ registerLesson({
   {
    "name": "Writing task planning",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the writing task title?",
      "o": [
       "Small Actions, Big Impact",
@@ -874,7 +874,7 @@ registerLesson({
      ],
      "e": "عنوان المهمة."
     },
-    {
+    { "a": 0,
      "q": "Which structure fits the task?",
      "o": [
       "opinion, two reasons with evidence, call to action",
@@ -884,7 +884,7 @@ registerLesson({
      ],
      "e": "بنية إقناعية."
     },
-    {
+    { "a": 0,
      "q": "Which is a good reason for the essay?",
      "o": [
       "Small actions repeated by millions have a large effect.",
@@ -894,7 +894,7 @@ registerLesson({
      ],
      "e": "سبب منطقي."
     },
-    {
+    { "a": 0,
      "q": "Which is a good piece of evidence?",
      "o": [
       "One recycled bottle saves enough energy to light a lamp for hours.",
@@ -904,7 +904,7 @@ registerLesson({
      ],
      "e": "دليل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence addresses the other side?",
      "o": [
       "Some people say one person cannot help, but millions of small actions prove otherwise.",
@@ -914,7 +914,7 @@ registerLesson({
      ],
      "e": "الرأي الآخر."
     },
-    {
+    { "a": 0,
      "q": "Which is the best call to action?",
      "o": [
       "Choose one habit to change this week and start today.",
@@ -924,7 +924,7 @@ registerLesson({
      ],
      "e": "دعوة للعمل."
     },
-    {
+    { "a": 0,
      "q": "Which register suits the essay?",
      "o": [
       "semi-formal and persuasive",
@@ -934,7 +934,7 @@ registerLesson({
      ],
      "e": "شبه رسمي."
     },
-    {
+    { "a": 0,
      "q": "How many main reasons should a 180-word essay develop?",
      "o": [
       "one or two",
@@ -944,7 +944,7 @@ registerLesson({
      ],
      "e": "سبب أو اثنان."
     },
-    {
+    { "a": 0,
      "q": "Which opening is the most engaging?",
      "o": [
       "What if one small habit could help save a river?",
@@ -954,7 +954,7 @@ registerLesson({
      ],
      "e": "افتتاحية جاذبة."
     },
-    {
+    { "a": 0,
      "q": "According to the text, climate migration could lead to ......",
      "o": [
       "population displacement",
@@ -969,7 +969,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In «How to Help Our Environment (Persuasive Writing)»: what is the title of Lesson 5?",
      "o": [
       "How to Help Our Environment",
@@ -979,7 +979,7 @@ registerLesson({
      ],
      "e": "عنوان الدرس."
     },
-    {
+    { "a": 0,
      "q": "Which type of writing is taught in Lesson 5?",
      "o": [
       "persuasive writing",
@@ -989,7 +989,7 @@ registerLesson({
      ],
      "e": "كتابة إقناعية."
     },
-    {
+    { "a": 0,
      "q": "Which is a characteristic of persuasive writing?",
      "o": [
       "a call to action",
@@ -999,7 +999,7 @@ registerLesson({
      ],
      "e": "دعوة للعمل."
     },
-    {
+    { "a": 0,
      "q": "Which phrase is persuasive language?",
      "o": [
       "we must act now",
@@ -1009,7 +1009,7 @@ registerLesson({
      ],
      "e": "we must act now."
     },
-    {
+    { "a": 0,
      "q": "Which word means «مثابرة»?",
      "o": [
       "persistence",
@@ -1019,7 +1019,7 @@ registerLesson({
      ],
      "e": "persistence."
     },
-    {
+    { "a": 0,
      "q": "Which word means «عمل جماعي»?",
      "o": [
       "collective action",
@@ -1029,7 +1029,7 @@ registerLesson({
      ],
      "e": "collective action."
     },
-    {
+    { "a": 0,
      "q": "What does the article say about individual actions?",
      "o": [
       "they matter and can start big change",
@@ -1039,7 +1039,7 @@ registerLesson({
      ],
      "e": "لها أثر."
     },
-    {
+    { "a": 0,
      "q": "What is the writing task about?",
      "o": [
       "Small Actions, Big Impact",
@@ -1049,7 +1049,7 @@ registerLesson({
      ],
      "e": "عنوان المهمة."
     },
-    {
+    { "a": 0,
      "q": "In the writing section: which sentence is a rhetorical question?",
      "o": [
       "What will happen if we do nothing?",
@@ -1059,7 +1059,7 @@ registerLesson({
      ],
      "e": "سؤال بلاغي."
     },
-    {
+    { "a": 0,
      "q": "In «How to Help Our Environment (Persuasive Writing)»: lesson 5 belongs to the unit ...",
      "o": [
       "Protect Nature, Protect Future",

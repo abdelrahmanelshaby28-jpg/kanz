@@ -75,7 +75,7 @@ registerLesson({
   {
    "name": "Reading: comprehension (a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "What was the embarrassing situation?",
      "o": [
       "the narrator knocked over drinks onto Sarah's white dress",
@@ -85,7 +85,7 @@ registerLesson({
      ],
      "e": "قلب الشراب على فستان Sarah."
     },
-    {
+    { "a": 0,
      "q": "How did the author feel after the accident?",
      "o": [
       "embarrassed and helpless",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "محرج وعاجز."
     },
-    {
+    { "a": 0,
      "q": "What did the friends do that showed their true character?",
      "o": [
       "Sarah forgave him and said such incidents happen",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "سامحته وطمأنته."
     },
-    {
+    { "a": 0,
      "q": "What lesson did the author learn from this experience?",
      "o": [
       "true friends stand by you, and he must be more careful",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "الصداقة الحقيقية والحذر."
     },
-    {
+    { "a": 0,
      "q": "Why did the group go out?",
      "o": [
       "to celebrate Rawan's promotion",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "للاحتفال بترقية Rawan."
     },
-    {
+    { "a": 0,
      "q": "Where did they go?",
      "o": [
       "a cool downtown restaurant",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "مطعم أنيق وسط البلد."
     },
-    {
+    { "a": 0,
      "q": "How was the atmosphere before the accident?",
      "o": [
       "lively and cheerful",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "حيوي ومبهج."
     },
-    {
+    { "a": 0,
      "q": "What did the narrator reach for?",
      "o": [
       "the salt shaker",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "المِلّاحة."
     },
-    {
+    { "a": 0,
      "q": "Whose juice was splashed?",
      "o": [
       "Sarah's",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "شراب Sarah."
     },
-    {
+    { "a": 0,
      "q": "How did Sarah find the narrator when she came back?",
      "o": [
       "pale as a ghost",
@@ -235,7 +235,7 @@ registerLesson({
   {
    "name": "Idioms",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «hit the town» mean?",
      "o": [
       "go out and enjoy yourself in the city",
@@ -245,7 +245,7 @@ registerLesson({
      ],
      "e": "الخروج للتنزّه في المدينة."
     },
-    {
+    { "a": 0,
      "q": "What does «pale as a ghost» mean?",
      "o": [
       "extremely pale because of shock",
@@ -255,7 +255,7 @@ registerLesson({
      ],
      "e": "شاحب من الصدمة."
     },
-    {
+    { "a": 0,
      "q": "What does «stand by your side» mean?",
      "o": [
       "support someone in difficult times",
@@ -265,7 +265,7 @@ registerLesson({
      ],
      "e": "الدعم في الشدائد."
     },
-    {
+    { "a": 0,
      "q": "Which idiom fits: «We finished our exams, so let's ... tonight!»?",
      "o": [
       "hit the town",
@@ -275,7 +275,7 @@ registerLesson({
      ],
      "e": "hit the town."
     },
-    {
+    { "a": 0,
      "q": "Which idiom from the text describes someone who is «extremely pale due to shock»?",
      "o": [
       "pale as a ghost",
@@ -285,7 +285,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "Which idiom fits: «A real friend will ... when you are in trouble.»?",
      "o": [
       "stand by your side",
@@ -295,7 +295,7 @@ registerLesson({
      ],
      "e": "stand by your side."
     },
-    {
+    { "a": 0,
      "q": "«In thin and thick» in the text means ...",
      "o": [
       "in good times and bad times",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "في السرّاء والضرّاء."
     },
-    {
+    { "a": 0,
      "q": "«Catching up on old times» means ...",
      "o": [
       "talking about what happened in the past",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "استرجاع الذكريات."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «hit the town» correctly?",
      "o": [
       "We hit the town after the match to celebrate.",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "الخروج للاحتفال."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses «stand by your side» correctly?",
      "o": [
       "My brother stood by my side during the exam period.",
@@ -340,7 +340,7 @@ registerLesson({
   {
    "name": "Vocabulary: meanings",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «mortifying» mean?",
      "o": [
       "extremely embarrassing",
@@ -350,7 +350,7 @@ registerLesson({
      ],
      "e": "محرج جدًا."
     },
-    {
+    { "a": 0,
      "q": "What does «clumsiness» mean?",
      "o": [
       "moving in a careless, awkward way",
@@ -360,7 +360,7 @@ registerLesson({
      ],
      "e": "الخرق في الحركة."
     },
-    {
+    { "a": 0,
      "q": "What does «unbearable» mean?",
      "o": [
       "too bad to accept or deal with",
@@ -370,7 +370,7 @@ registerLesson({
      ],
      "e": "لا يُحتمل."
     },
-    {
+    { "a": 0,
      "q": "What does «helpless» mean?",
      "o": [
       "unable to act or change the situation",
@@ -380,7 +380,7 @@ registerLesson({
      ],
      "e": "عاجز."
     },
-    {
+    { "a": 0,
      "q": "What does «lively» mean?",
      "o": [
       "full of energy and activity",
@@ -390,7 +390,7 @@ registerLesson({
      ],
      "e": "حيوي."
     },
-    {
+    { "a": 0,
      "q": "What does «sociable» mean?",
      "o": [
       "enjoying the company of other people",
@@ -400,7 +400,7 @@ registerLesson({
      ],
      "e": "اجتماعي."
     },
-    {
+    { "a": 0,
      "q": "What does «splashed» mean?",
      "o": [
       "hit a surface and spread in drops",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "تناثر."
     },
-    {
+    { "a": 0,
      "q": "What does «annoyed» mean?",
      "o": [
       "slightly angry",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "منزعج."
     },
-    {
+    { "a": 0,
      "q": "What does «promotion» mean in the story?",
      "o": [
       "a move to a higher position at work",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "ترقية."
     },
-    {
+    { "a": 0,
      "q": "What does «disaster» mean?",
      "o": [
       "a very bad event",
@@ -445,7 +445,7 @@ registerLesson({
   {
    "name": "Synonyms and antonyms (d)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which word is a synonym of «promotion»?",
      "o": [
       "advancement",
@@ -455,7 +455,7 @@ registerLesson({
      ],
      "e": "advancement: تقدّم/ترقية."
     },
-    {
+    { "a": 0,
      "q": "Which word is an antonym of «promotion»?",
      "o": [
       "demotion",
@@ -465,7 +465,7 @@ registerLesson({
      ],
      "e": "demotion: تخفيض الدرجة."
     },
-    {
+    { "a": 0,
      "q": "Which word is a synonym of «dull»?",
      "o": [
       "boring",
@@ -475,7 +475,7 @@ registerLesson({
      ],
      "e": "boring: ممل."
     },
-    {
+    { "a": 0,
      "q": "Which word is an antonym of «dull»?",
      "o": [
       "lively",
@@ -485,7 +485,7 @@ registerLesson({
      ],
      "e": "lively: حيوي."
     },
-    {
+    { "a": 0,
      "q": "Which word is a synonym of «disaster»?",
      "o": [
       "catastrophe",
@@ -495,7 +495,7 @@ registerLesson({
      ],
      "e": "catastrophe: كارثة."
     },
-    {
+    { "a": 0,
      "q": "Which word is an antonym of «disaster»?",
      "o": [
       "success",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "success: نجاح."
     },
-    {
+    { "a": 0,
      "q": "Which word is a synonym of «unaware»?",
      "o": [
       "ignorant",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "ignorant (of): غير مدرك."
     },
-    {
+    { "a": 0,
      "q": "Which word is an antonym of «unaware»?",
      "o": [
       "aware",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "aware: مدرك."
     },
-    {
+    { "a": 0,
      "q": "Which word is a synonym of «mortifying»?",
      "o": [
       "embarrassing",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "embarrassing: محرج."
     },
-    {
+    { "a": 0,
      "q": "Which word is a synonym of «pale»?",
      "o": [
       "bloodless",
@@ -550,7 +550,7 @@ registerLesson({
   {
    "name": "Choose the correct word (e)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The manager congratulated Yara on her well-deserved ... to team leader.",
      "o": [
       "promotion",
@@ -560,7 +560,7 @@ registerLesson({
      ],
      "e": "promotion: ترقية."
     },
-    {
+    { "a": 0,
      "q": "The lecture was so ... that several students nearly fell asleep.",
      "o": [
       "dull",
@@ -570,7 +570,7 @@ registerLesson({
      ],
      "e": "dull: ممل."
     },
-    {
+    { "a": 0,
      "q": "The flood was a terrible ... for the small village.",
      "o": [
       "disaster",
@@ -580,7 +580,7 @@ registerLesson({
      ],
      "e": "disaster: كارثة."
     },
-    {
+    { "a": 0,
      "q": "He was completely ... of the danger ahead and kept walking.",
      "o": [
       "unaware",
@@ -590,7 +590,7 @@ registerLesson({
      ],
      "e": "unaware of: غير مدرك."
     },
-    {
+    { "a": 0,
      "q": "The little boy dropped the plate because he was ...",
      "o": [
       "clumsy",
@@ -600,7 +600,7 @@ registerLesson({
      ],
      "e": "clumsy: خرق."
     },
-    {
+    { "a": 0,
      "q": "The actress looked absolutely ... in her red evening gown.",
      "o": [
       "glamorous",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "glamorous: ساحر/أنيق."
     },
-    {
+    { "a": 0,
      "q": "The silence after the accident was ...",
      "o": [
       "unbearable",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "unbearable: لا يُحتمل."
     },
-    {
+    { "a": 0,
      "q": "He felt ... when he could not fix the problem.",
      "o": [
       "helpless",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "helpless: عاجز."
     },
-    {
+    { "a": 0,
      "q": "The restaurant had a ... atmosphere with music and laughter.",
      "o": [
       "lively",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "lively: حيوي."
     },
-    {
+    { "a": 0,
      "q": "She is very ... and enjoys meeting new people.",
      "o": [
       "sociable",
@@ -655,7 +655,7 @@ registerLesson({
   {
    "name": "Word forms and collocations",
    "questions": [
-    {
+    { "a": 0,
      "q": "The adjective from «embarrass» is ...",
      "o": [
       "embarrassing",
@@ -665,7 +665,7 @@ registerLesson({
      ],
      "e": "embarrassing: محرج."
     },
-    {
+    { "a": 0,
      "q": "The noun from «clumsy» is ...",
      "o": [
       "clumsiness",
@@ -675,7 +675,7 @@ registerLesson({
      ],
      "e": "clumsiness."
     },
-    {
+    { "a": 0,
      "q": "The adverb from «absolute» is ...",
      "o": [
       "absolutely",
@@ -685,7 +685,7 @@ registerLesson({
      ],
      "e": "absolutely."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «... a promotion»",
      "o": [
       "get",
@@ -695,7 +695,7 @@ registerLesson({
      ],
      "e": "get a promotion: يحصل على ترقية."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «catch up on ... times»",
      "o": [
       "old",
@@ -705,7 +705,7 @@ registerLesson({
      ],
      "e": "old times."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «brand-... dress»",
      "o": [
       "new",
@@ -715,7 +715,7 @@ registerLesson({
      ],
      "e": "brand-new: جديد تمامًا."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «... a mistake»",
      "o": [
       "make",
@@ -725,7 +725,7 @@ registerLesson({
      ],
      "e": "make a mistake."
     },
-    {
+    { "a": 0,
      "q": "Complete the collocation: «feel ... about something»",
      "o": [
       "embarrassed",
@@ -735,7 +735,7 @@ registerLesson({
      ],
      "e": "feel embarrassed: يشعر بالإحراج."
     },
-    {
+    { "a": 0,
      "q": "The verb from «apology» is ...",
      "o": [
       "apologize",
@@ -745,7 +745,7 @@ registerLesson({
      ],
      "e": "apologize."
     },
-    {
+    { "a": 0,
      "q": "The noun from «forgive» is ...",
      "o": [
       "forgiveness",
@@ -760,7 +760,7 @@ registerLesson({
   {
    "name": "Invitations (speaking tip)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which phrase invites someone politely?",
      "o": [
       "Would you like to join us for dinner?",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "Would you like to…?"
     },
-    {
+    { "a": 0,
      "q": "Which phrase accepts an invitation?",
      "o": [
       "Yes, I'd love to.",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "قبول الدعوة."
     },
-    {
+    { "a": 0,
      "q": "Which phrase declines politely?",
      "o": [
       "I'm sorry, I can't. Thanks, but maybe another time.",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "رفض مهذّب."
     },
-    {
+    { "a": 0,
      "q": "Which phrase accepts an invitation warmly?",
      "o": [
       "That sounds great.",
@@ -800,7 +800,7 @@ registerLesson({
      ],
      "e": "قبول."
     },
-    {
+    { "a": 0,
      "q": "Which is a polite way to invite a friend?",
      "o": [
       "Do you want to join us at the café?",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "Do you want to join us?"
     },
-    {
+    { "a": 0,
      "q": "How do you respond if you are busy but want to come later?",
      "o": [
       "I'd love to, but I'm busy now. Maybe another time?",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "رفض مع بديل."
     },
-    {
+    { "a": 0,
      "q": "Why is «I'm sorry» useful when declining?",
      "o": [
       "it softens the refusal and shows respect",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "تلطيف الرفض."
     },
-    {
+    { "a": 0,
      "q": "Which reply shows enthusiasm?",
      "o": [
       "I'd love to! What time?",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "حماس."
     },
-    {
+    { "a": 0,
      "q": "What should you do after declining an invitation?",
      "o": [
       "suggest another time",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "اقترح وقتًا آخر."
     },
-    {
+    { "a": 0,
      "q": "Which sentence invites someone to celebrate a promotion?",
      "o": [
       "We're celebrating Rawan's promotion on Saturday. Would you like to join us?",
@@ -865,7 +865,7 @@ registerLesson({
   {
    "name": "Grammar in context: narrative tenses",
    "questions": [
-    {
+    { "a": 0,
      "q": "«We had decided to hit the town.» The past perfect shows ...",
      "o": [
       "a decision made before the main events",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "قرار أسبق."
     },
-    {
+    { "a": 0,
      "q": "«I was feeling confident and sociable.» The past continuous describes ...",
      "o": [
       "a state in progress in the past",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "حالة مستمرة في الماضي."
     },
-    {
+    { "a": 0,
      "q": "«When the waiter brought our food, I reached for the salt.» Which tense is «brought»?",
      "o": [
       "past simple",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "ماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "«Sarah was upset, and she went to clean her dress.» The two verbs are ...",
      "o": [
       "past simple",
@@ -905,7 +905,7 @@ registerLesson({
      ],
      "e": "ماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "Complete from the book, page 83: «We had decided to hit the town and celebrate Rawan’s promotion at a cool downtown .......»",
      "o": [
       "restaurant",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "«I realized how important it is to have true friends.» Which tense is «realized»?",
      "o": [
       "past simple",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "ماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "In «An Embarrassing Moment»: which sentence is correct?",
      "o": [
       "The silence that followed was unbearable.",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "الماضي البسيط."
     },
-    {
+    { "a": 0,
      "q": "What did Sarah do after the juice splashed on her dress?",
      "o": [
       "She went to clean her dress",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "From the book, page 83."
     },
-    {
+    { "a": 0,
      "q": "Complete: «By the time Sarah came back, I ... pale as a ghost.»",
      "o": [
       "had turned",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "had + p.p. للحدث الأسبق."
     },
-    {
+    { "a": 0,
      "q": "Why do narratives often mix past simple and past continuous?",
      "o": [
       "to show a short event against a longer background action",
@@ -970,7 +970,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: what was the embarrassing accident?",
      "o": [
       "drinks splashed over a white dress",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "تناثر الشراب على الفستان."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which idiom means «support someone»?",
      "o": [
       "stand by your side",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "stand by your side."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which word means «extremely embarrassing»?",
      "o": [
       "mortifying",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "mortifying."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which pair are antonyms?",
      "o": [
       "dull / lively",
@@ -1010,7 +1010,7 @@ registerLesson({
      ],
      "e": "dull / lively."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how did Sarah prove she was a true friend?",
      "o": [
       "she forgave the narrator and reassured him",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "سامحته وطمأنته."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which phrase declines an invitation politely?",
      "o": [
       "I'm sorry, I can't. Maybe another time.",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "رفض مهذّب."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does «clumsiness» mean?",
      "o": [
       "careless, awkward movement",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "الخرق في الحركة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «pale as a ghost» describes someone who is ...",
      "o": [
       "shocked and colourless",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "شاحب من الصدمة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the lesson of the story?",
      "o": [
       "true friends support you, and you should be careful",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "الصداقة والحذر."
     },
-    {
+    { "a": 0,
      "q": "Revision of «An Embarrassing Moment» — Lesson 1 belongs to the unit ...",
      "o": [
       "Let's Hang Out!",

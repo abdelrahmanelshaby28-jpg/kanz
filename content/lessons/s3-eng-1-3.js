@@ -67,7 +67,7 @@ registerLesson({
   {
    "name": "Form and use",
    "questions": [
-    {
+    { "a": 0,
      "q": "Present Perfect Simple: have/has + ...",
      "o": [
       "past participle",
@@ -77,7 +77,7 @@ registerLesson({
      ],
      "e": "التصريف الثالث."
     },
-    {
+    { "a": 0,
      "q": "Present Perfect Continuous: have/has + been + ...",
      "o": [
       "present participle (V-ing)",
@@ -87,7 +87,7 @@ registerLesson({
      ],
      "e": "V-ing."
     },
-    {
+    { "a": 0,
      "q": "Which sentence uses the Present Perfect Simple?",
      "o": [
       "She has visited Paris three times.",
@@ -97,7 +97,7 @@ registerLesson({
      ],
      "e": "has visited."
     },
-    {
+    { "a": 0,
      "q": "Which sentence emphasises the duration of an action?",
      "o": [
       "I have been studying all night.",
@@ -107,7 +107,7 @@ registerLesson({
      ],
      "e": "الاستمرار والمدة."
     },
-    {
+    { "a": 0,
      "q": "We use the Present Perfect for an action that ...",
      "o": [
       "started in the past and is still related to the present",
@@ -117,7 +117,7 @@ registerLesson({
      ],
      "e": "مرتبط بالحاضر."
     },
-    {
+    { "a": 0,
      "q": "Which time expression fits the Present Perfect?",
      "o": [
       "since 2020",
@@ -127,7 +127,7 @@ registerLesson({
      ],
      "e": "since."
     },
-    {
+    { "a": 0,
      "q": "Which time expression does NOT fit the Present Perfect?",
      "o": [
       "yesterday",
@@ -137,7 +137,7 @@ registerLesson({
      ],
      "e": "yesterday = زمن ماضٍ محدد."
     },
-    {
+    { "a": 0,
      "q": "Present Perfect passive: object + have/has + ...",
      "o": [
       "been + past participle",
@@ -147,7 +147,7 @@ registerLesson({
      ],
      "e": "been + p.p."
     },
-    {
+    { "a": 0,
      "q": "«How many times ...» asks about ...",
      "o": [
       "experiences and repetition",
@@ -157,7 +157,7 @@ registerLesson({
      ],
      "e": "عدد المرات."
     },
-    {
+    { "a": 0,
      "q": "The Present Perfect Continuous is used for ...",
      "o": [
       "temporary habits or situations",
@@ -172,7 +172,7 @@ registerLesson({
   {
    "name": "Choose the correct answer (1)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Many doctors ...... long hours to care for patients over the years.",
      "o": [
       "have worked",
@@ -182,7 +182,7 @@ registerLesson({
      ],
      "e": "have worked."
     },
-    {
+    { "a": 0,
      "q": "Some nurses ...... the same patients for weeks.",
      "o": [
       "have been supporting",
@@ -192,7 +192,7 @@ registerLesson({
      ],
      "e": "الاستمرار للمدة."
     },
-    {
+    { "a": 0,
      "q": "Hospitals ...... their emergency systems recently.",
      "o": [
       "have improved",
@@ -202,7 +202,7 @@ registerLesson({
      ],
      "e": "recently + PP."
     },
-    {
+    { "a": 0,
      "q": "Patients have ...... better care and faster treatment.",
      "o": [
       "received",
@@ -212,7 +212,7 @@ registerLesson({
      ],
      "e": "have received."
     },
-    {
+    { "a": 0,
      "q": "The doctors ...... many patients today.",
      "o": [
       "have treated",
@@ -222,7 +222,7 @@ registerLesson({
      ],
      "e": "today + PP."
     },
-    {
+    { "a": 0,
      "q": "I have never ...... a surgery before.",
      "o": [
       "seen",
@@ -232,7 +232,7 @@ registerLesson({
      ],
      "e": "have seen."
     },
-    {
+    { "a": 0,
      "q": "The patient has just ...... to the recovery room.",
      "o": [
       "gone",
@@ -242,7 +242,7 @@ registerLesson({
      ],
      "e": "has gone."
     },
-    {
+    { "a": 0,
      "q": "Nurses ...... in the emergency room since early morning.",
      "o": [
       "have been working",
@@ -252,7 +252,7 @@ registerLesson({
      ],
      "e": "since + PP continuous."
     },
-    {
+    { "a": 0,
      "q": "He ...... medical English for three months.",
      "o": [
       "has been studying",
@@ -262,7 +262,7 @@ registerLesson({
      ],
      "e": "for + PP continuous."
     },
-    {
+    { "a": 0,
      "q": "«She has ...... him for 10 years.»",
      "o": [
       "known",
@@ -277,7 +277,7 @@ registerLesson({
   {
    "name": "Find and correct the mistake",
    "questions": [
-    {
+    { "a": 0,
      "q": "«I'm really tired because I have studied all night for my exam.» The correct form is ...",
      "o": [
       "have been studying",
@@ -287,7 +287,7 @@ registerLesson({
      ],
      "e": "المدة والاستمرار."
     },
-    {
+    { "a": 0,
      "q": "«She has know him for 10 years.» The correct form is ...",
      "o": [
       "has known",
@@ -297,7 +297,7 @@ registerLesson({
      ],
      "e": "التصريف الثالث."
     },
-    {
+    { "a": 0,
      "q": "«How many times have you been seeing that movie?» The correct form is ...",
      "o": [
       "have you seen",
@@ -307,7 +307,7 @@ registerLesson({
      ],
      "e": "عدد المرات → PP بسيط."
     },
-    {
+    { "a": 0,
      "q": "«School have be improved with technology.» The correct form is ...",
      "o": [
       "Schools have been improved",
@@ -317,7 +317,7 @@ registerLesson({
      ],
      "e": "جمع + been."
     },
-    {
+    { "a": 0,
      "q": "«He's out of breath because he has run.» The correct form is ...",
      "o": [
       "has been running",
@@ -327,7 +327,7 @@ registerLesson({
      ],
      "e": "نتيجة ظاهرة الآن."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with «since» is correct?",
      "o": [
       "They have lived here since 2015.",
@@ -337,7 +337,7 @@ registerLesson({
      ],
      "e": "since + PP."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with «already» is correct?",
      "o": [
       "I have already finished my shift.",
@@ -347,7 +347,7 @@ registerLesson({
      ],
      "e": "already + PP."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with «yet» is correct?",
      "o": [
       "She hasn't answered the phone yet.",
@@ -357,7 +357,7 @@ registerLesson({
      ],
      "e": "yet + PP."
     },
-    {
+    { "a": 0,
      "q": "Which sentence with «for two hours» is correct?",
      "o": [
       "It has been raining for two hours.",
@@ -367,7 +367,7 @@ registerLesson({
      ],
      "e": "has been + V-ing."
     },
-    {
+    { "a": 0,
      "q": "In «Tired Hands, Caring Hearts (Present Perfect)»: which sentence is correct?",
      "o": [
       "The charts have been checked by the nurse.",
@@ -382,7 +382,7 @@ registerLesson({
   {
    "name": "Rewrite in the passive",
    "questions": [
-    {
+    { "a": 0,
      "q": "«Someone has stolen my bicycle.» →",
      "o": [
       "My bicycle has been stolen.",
@@ -392,7 +392,7 @@ registerLesson({
      ],
      "e": "has been stolen."
     },
-    {
+    { "a": 0,
      "q": "«They have built a new hospital recently.» →",
      "o": [
       "A new hospital has been built recently.",
@@ -402,7 +402,7 @@ registerLesson({
      ],
      "e": "has been built."
     },
-    {
+    { "a": 0,
      "q": "«The students haven't written their essays yet.» →",
      "o": [
       "The essays haven't been written yet.",
@@ -412,7 +412,7 @@ registerLesson({
      ],
      "e": "haven't been written."
     },
-    {
+    { "a": 0,
      "q": "«Many doctors have worked long hours to care for patients over the years.» — ما الزمن؟",
      "o": [
       "المضارع التام",
@@ -422,7 +422,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "«The nurse has given the patient his medicine.» →",
      "o": [
       "The patient has been given his medicine.",
@@ -432,7 +432,7 @@ registerLesson({
      ],
      "e": "has been given."
     },
-    {
+    { "a": 0,
      "q": "«Hospitals have improved their emergency systems recently.» — ما الزمن؟",
      "o": [
       "المضارع التام",
@@ -442,7 +442,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "«Their project hasn't been finished yet.» — ما نوع الجملة؟",
      "o": [
       "مبني للمجهول",
@@ -452,7 +452,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "«They haven't finished their project yet.» — ما نوع الجملة؟",
      "o": [
       "مبني للمعلوم",
@@ -462,7 +462,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "«She has visited Paris three times.» — ماذا يفيد المضارع التام هنا؟",
      "o": [
       "عدد المرات التي حدث فيها الفعل",
@@ -472,7 +472,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "In the passive Present Perfect, «has/have» agrees with ...",
      "o": [
       "the new subject (the object of the active sentence)",
@@ -487,7 +487,7 @@ registerLesson({
   {
    "name": "Complete the sentences",
    "questions": [
-    {
+    { "a": 0,
      "q": "How long ...... (you / learn) English?",
      "o": [
       "have you been learning",
@@ -497,7 +497,7 @@ registerLesson({
      ],
      "e": "المدة المستمرة."
     },
-    {
+    { "a": 0,
      "q": "I ...... (never / see) such a beautiful sunset.",
      "o": [
       "have never seen",
@@ -507,7 +507,7 @@ registerLesson({
      ],
      "e": "have never seen."
     },
-    {
+    { "a": 0,
      "q": "My hands are dirty because I ...... (work) in the garden.",
      "o": [
       "have been working",
@@ -517,7 +517,7 @@ registerLesson({
      ],
      "e": "نتيجة ظاهرة."
     },
-    {
+    { "a": 0,
      "q": "Hospitals ...... (introduce) new technology.",
      "o": [
       "have introduced",
@@ -527,7 +527,7 @@ registerLesson({
      ],
      "e": "have introduced."
     },
-    {
+    { "a": 0,
      "q": "Staff ...... (learn) new skills and attending training sessions.",
      "o": [
       "have been learning",
@@ -537,7 +537,7 @@ registerLesson({
      ],
      "e": "have been learning."
     },
-    {
+    { "a": 0,
      "q": "She ...... (work) here since 2018.",
      "o": [
       "has worked",
@@ -547,7 +547,7 @@ registerLesson({
      ],
      "e": "since + PP."
     },
-    {
+    { "a": 0,
      "q": "They ...... (already / finish) the report.",
      "o": [
       "have already finished",
@@ -557,7 +557,7 @@ registerLesson({
      ],
      "e": "already + p.p."
     },
-    {
+    { "a": 0,
      "q": "The patient ...... (not / take) his medicine yet.",
      "o": [
       "hasn't taken",
@@ -567,7 +567,7 @@ registerLesson({
      ],
      "e": "hasn't taken."
     },
-    {
+    { "a": 0,
      "q": "The nurses ...... (be) on their feet all morning.",
      "o": [
       "have been",
@@ -577,7 +577,7 @@ registerLesson({
      ],
      "e": "have been."
     },
-    {
+    { "a": 0,
      "q": "It ...... (rain) since eight o'clock.",
      "o": [
       "has been raining",
@@ -592,7 +592,7 @@ registerLesson({
   {
    "name": "Present Perfect Simple or Continuous?",
    "questions": [
-    {
+    { "a": 0,
      "q": "I'm tired because I ...... all night.",
      "o": [
       "have been studying",
@@ -602,7 +602,7 @@ registerLesson({
      ],
      "e": "المدة/الاستمرار."
     },
-    {
+    { "a": 0,
      "q": "She ...... three cups of coffee today.",
      "o": [
       "has drunk",
@@ -612,7 +612,7 @@ registerLesson({
      ],
      "e": "كمية مكتملة."
     },
-    {
+    { "a": 0,
      "q": "He ...... for the bus for twenty minutes.",
      "o": [
       "has been waiting",
@@ -622,7 +622,7 @@ registerLesson({
      ],
      "e": "مدة مستمرة."
     },
-    {
+    { "a": 0,
      "q": "How many patients ...... today?",
      "o": [
       "have you examined",
@@ -632,7 +632,7 @@ registerLesson({
      ],
      "e": "عدد → بسيط."
     },
-    {
+    { "a": 0,
      "q": "My eyes are red because I ...... at the screen all day.",
      "o": [
       "have been looking",
@@ -642,7 +642,7 @@ registerLesson({
      ],
      "e": "نتيجة ظاهرة."
     },
-    {
+    { "a": 0,
      "q": "I ...... this film twice.",
      "o": [
       "have seen",
@@ -652,7 +652,7 @@ registerLesson({
      ],
      "e": "عدد المرات."
     },
-    {
+    { "a": 0,
      "q": "The team ...... hard since morning.",
      "o": [
       "has been working",
@@ -662,7 +662,7 @@ registerLesson({
      ],
      "e": "since + continuous."
     },
-    {
+    { "a": 0,
      "q": "«Has he ever ...... a night shift?»",
      "o": [
       "worked",
@@ -672,7 +672,7 @@ registerLesson({
      ],
      "e": "ever → بسيط."
     },
-    {
+    { "a": 0,
      "q": "The doctor ...... on the phone for an hour.",
      "o": [
       "has been talking",
@@ -682,7 +682,7 @@ registerLesson({
      ],
      "e": "مدة مستمرة."
     },
-    {
+    { "a": 0,
      "q": "Which sentence sounds wrong?",
      "o": [
       "She has been knowing him for years.",
@@ -727,7 +727,7 @@ registerLesson({
      "t": true,
      "e": "نعم."
     },
-    {
+    { "a": 0,
      "q": "«Hospitals have become less busy in recent years.» — ماذا تعني (less busy)؟",
      "e": "From the book, page 18.",
      "o": [
@@ -737,7 +737,7 @@ registerLesson({
       "أكبر"
      ]
     },
-    {
+    { "a": 0,
      "q": "«Doctor and nurses suffer emotionally.» — ماذا تعني (suffer emotionally)؟",
      "e": "From the book, page 18.",
      "o": [
@@ -762,7 +762,7 @@ registerLesson({
   {
    "name": "Grammar in context: hospital life",
    "questions": [
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: «Their project ...... yet.»",
      "o": [
       "hasn't been finished",
@@ -772,7 +772,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "«Two patients ...... admitted since midnight.»",
      "o": [
       "have been",
@@ -782,7 +782,7 @@ registerLesson({
      ],
      "e": "جمع → have been."
     },
-    {
+    { "a": 0,
      "q": "«The surgeon ...... three operations so far.»",
      "o": [
       "has performed",
@@ -792,7 +792,7 @@ registerLesson({
      ],
      "e": "so far + PP."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: «Some nurses ...... the same patients for weeks.»",
      "o": [
       "have been supporting",
@@ -802,7 +802,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: «Patients have ...... better care and faster treatment.»",
      "o": [
       "received",
@@ -812,7 +812,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: «Hospitals ...... their emergency systems recently.»",
      "o": [
       "have improved",
@@ -822,7 +822,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "«How long ...... in this hospital?»",
      "o": [
       "have you been working",
@@ -832,7 +832,7 @@ registerLesson({
      ],
      "e": "have you been working."
     },
-    {
+    { "a": 0,
      "q": "أكمل كما في الكتاب: «Nurses have been supporting the same patients for ...... .»",
      "o": [
       "months",
@@ -842,7 +842,7 @@ registerLesson({
      ],
      "e": "From the book, page 18."
     },
-    {
+    { "a": 0,
      "q": "«This is the first time I ...... a night shift.»",
      "o": [
       "have done",
@@ -852,7 +852,7 @@ registerLesson({
      ],
      "e": "first time + PP."
     },
-    {
+    { "a": 0,
      "q": "«Their project hasn't been finished yet.» — ما تركيب المبني للمجهول في المضارع التام؟",
      "o": [
       "have/has + been + past participle",
@@ -867,7 +867,7 @@ registerLesson({
   {
    "name": "Error correction practice",
    "questions": [
-    {
+    { "a": 0,
      "q": "«She have worked here for years.» Correct it:",
      "o": [
       "She has worked here for years.",
@@ -877,7 +877,7 @@ registerLesson({
      ],
      "e": "has worked."
     },
-    {
+    { "a": 0,
      "q": "«They has been waiting since noon.» Correct it:",
      "o": [
       "They have been waiting since noon.",
@@ -887,7 +887,7 @@ registerLesson({
      ],
      "e": "have been waiting."
     },
-    {
+    { "a": 0,
      "q": "«He has went to the ward.» Correct it:",
      "o": [
       "He has gone to the ward.",
@@ -897,7 +897,7 @@ registerLesson({
      ],
      "e": "has gone."
     },
-    {
+    { "a": 0,
      "q": "«I have saw the report.» Correct it:",
      "o": [
       "I have seen the report.",
@@ -907,7 +907,7 @@ registerLesson({
      ],
      "e": "have seen."
     },
-    {
+    { "a": 0,
      "q": "«The ward has been clean.» (passive, intended result) Correct it:",
      "o": [
       "The ward has been cleaned.",
@@ -917,7 +917,7 @@ registerLesson({
      ],
      "e": "has been cleaned."
     },
-    {
+    { "a": 0,
      "q": "«We are waiting since two hours.» Correct it:",
      "o": [
       "We have been waiting for two hours.",
@@ -927,7 +927,7 @@ registerLesson({
      ],
      "e": "have been waiting for."
     },
-    {
+    { "a": 0,
      "q": "«He has been knowing her for a year.» Correct it:",
      "o": [
       "He has known her for a year.",
@@ -937,7 +937,7 @@ registerLesson({
      ],
      "e": "know → بسيط."
     },
-    {
+    { "a": 0,
      "q": "«Did you ever see this patient?» (with present relevance) Correct it:",
      "o": [
       "Have you ever seen this patient?",
@@ -947,7 +947,7 @@ registerLesson({
      ],
      "e": "have you ever seen."
     },
-    {
+    { "a": 0,
      "q": "«The nurses has finished their shift.» Correct it:",
      "o": [
       "The nurses have finished their shift.",
@@ -957,7 +957,7 @@ registerLesson({
      ],
      "e": "have finished."
     },
-    {
+    { "a": 0,
      "q": "«It has be raining all day.» Correct it:",
      "o": [
       "It has been raining all day.",
@@ -972,7 +972,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which auxiliary do we use with «he» in the Present Perfect?",
      "o": [
       "has",
@@ -982,7 +982,7 @@ registerLesson({
      ],
      "e": "has."
     },
-    {
+    { "a": 0,
      "q": "The past participle of «write» is ...",
      "o": [
       "written",
@@ -992,7 +992,7 @@ registerLesson({
      ],
      "e": "written."
     },
-    {
+    { "a": 0,
      "q": "The past participle of «see» is ...",
      "o": [
       "seen",
@@ -1002,7 +1002,7 @@ registerLesson({
      ],
      "e": "seen."
     },
-    {
+    { "a": 0,
      "q": "The present participle of «run» is ...",
      "o": [
       "running",
@@ -1012,7 +1012,7 @@ registerLesson({
      ],
      "e": "running."
     },
-    {
+    { "a": 0,
      "q": "«for» is followed by ...",
      "o": [
       "a period of time",
@@ -1022,7 +1022,7 @@ registerLesson({
      ],
      "e": "مدة."
     },
-    {
+    { "a": 0,
      "q": "«since» is followed by ...",
      "o": [
       "a point in time",
@@ -1032,7 +1032,7 @@ registerLesson({
      ],
      "e": "نقطة زمنية."
     },
-    {
+    { "a": 0,
      "q": "Present Perfect passive with plural subject uses ...",
      "o": [
       "have been + p.p.",
@@ -1042,7 +1042,7 @@ registerLesson({
      ],
      "e": "have been."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a life experience?",
      "o": [
       "I have never tried Japanese food.",
@@ -1052,7 +1052,7 @@ registerLesson({
      ],
      "e": "خبرة حياتية."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows a visible present result?",
      "o": [
       "Her eyes are red because she has been crying.",
@@ -1062,7 +1062,7 @@ registerLesson({
      ],
      "e": "نتيجة ظاهرة."
     },
-    {
+    { "a": 0,
      "q": "Lesson 3 focuses on ...",
      "o": [
       "the Present Perfect Simple and Continuous",

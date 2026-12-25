@@ -75,7 +75,7 @@ registerLesson({
   {
    "name": "Reading: comprehension",
    "questions": [
-    {
+    { "a": 0,
      "q": "How old is Edmond Dantès in Chapter 1?",
      "o": [
       "nineteen",
@@ -85,7 +85,7 @@ registerLesson({
      ],
      "e": "١٩ عامًا."
     },
-    {
+    { "a": 0,
      "q": "What is the name of the ship?",
      "o": [
       "the Pharaon",
@@ -95,7 +95,7 @@ registerLesson({
      ],
      "e": "Pharaon."
     },
-    {
+    { "a": 0,
      "q": "What position does Edmond hold on the ship at the start?",
      "o": [
       "first mate",
@@ -105,7 +105,7 @@ registerLesson({
      ],
      "e": "أول مساعد."
     },
-    {
+    { "a": 0,
      "q": "Why did Edmond take command of the ship during the voyage?",
      "o": [
       "the captain fell gravely ill",
@@ -115,7 +115,7 @@ registerLesson({
      ],
      "e": "مرض القبطان."
     },
-    {
+    { "a": 0,
      "q": "What good news does Edmond bring?",
      "o": [
       "Morrel promised to make him captain",
@@ -125,7 +125,7 @@ registerLesson({
      ],
      "e": "وعد القبطانة."
     },
-    {
+    { "a": 0,
      "q": "Who waits for Edmond at the port?",
      "o": [
       "his father and Mercédès",
@@ -135,7 +135,7 @@ registerLesson({
      ],
      "e": "أبوه وMercédès."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond discover about his father?",
      "o": [
       "he had lived in poverty to pay a debt",
@@ -145,7 +145,7 @@ registerLesson({
      ],
      "e": "عاش في فقر لسدّ دين."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond give his father?",
      "o": [
       "all his wages",
@@ -155,7 +155,7 @@ registerLesson({
      ],
      "e": "كل أجره."
     },
-    {
+    { "a": 0,
      "q": "What did Edmond and Mercédès plan?",
      "o": [
       "to marry as soon as possible",
@@ -165,7 +165,7 @@ registerLesson({
      ],
      "e": "الزواج سريعًا."
     },
-    {
+    { "a": 0,
      "q": "What happens at the betrothal feast?",
      "o": [
       "Edmond is arrested",
@@ -180,7 +180,7 @@ registerLesson({
   {
    "name": "Characters and motives",
    "questions": [
-    {
+    { "a": 0,
      "q": "Who is Fernand Mondego?",
      "o": [
       "a fisherman from Catalonia who loves Mercédès",
@@ -190,7 +190,7 @@ registerLesson({
      ],
      "e": "صيّاد يحبّ Mercédès."
     },
-    {
+    { "a": 0,
      "q": "Why does Fernand hate Edmond?",
      "o": [
       "Mercédès chose Edmond",
@@ -200,7 +200,7 @@ registerLesson({
      ],
      "e": "غيرة على Mercédès."
     },
-    {
+    { "a": 0,
      "q": "Who is Danglars?",
      "o": [
       "the ship's purser",
@@ -210,7 +210,7 @@ registerLesson({
      ],
      "e": "أمين صندوق السفينة."
     },
-    {
+    { "a": 0,
      "q": "Why does Danglars hate Edmond?",
      "o": [
       "Edmond was promoted above him",
@@ -220,7 +220,7 @@ registerLesson({
      ],
      "e": "ترقية Edmond فوقه."
     },
-    {
+    { "a": 0,
      "q": "Who is Monsieur Morrel?",
      "o": [
       "the ship's owner",
@@ -230,7 +230,7 @@ registerLesson({
      ],
      "e": "مالك السفينة."
     },
-    {
+    { "a": 0,
      "q": "What kind of man is Morrel in this chapter?",
      "o": [
       "kind and fair to Edmond",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "طيّب وعادل."
     },
-    {
+    { "a": 0,
      "q": "How does the old sailors' opinion of Edmond change?",
      "o": [
       "from doubt to respect",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "من الشك إلى الاحترام."
     },
-    {
+    { "a": 0,
      "q": "What does Mercédès dream of?",
      "o": [
       "a small home near the sea and children",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "بيت صغير قرب البحر."
     },
-    {
+    { "a": 0,
      "q": "Which two men meet secretly in a dark tavern?",
      "o": [
       "Danglars and Fernand",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "Danglars وFernand."
     },
-    {
+    { "a": 0,
      "q": "What does Danglars write?",
      "o": [
       "a false letter accusing Edmond of being a traitor",
@@ -285,7 +285,7 @@ registerLesson({
   {
    "name": "Vocabulary",
    "questions": [
-    {
+    { "a": 0,
      "q": "What is the «first mate»?",
      "o": [
       "the officer second in command on a ship",
@@ -295,7 +295,7 @@ registerLesson({
      ],
      "e": "أول مساعد."
     },
-    {
+    { "a": 0,
      "q": "What does «cargo» mean?",
      "o": [
       "the goods carried by a ship",
@@ -305,7 +305,7 @@ registerLesson({
      ],
      "e": "الشحنة."
     },
-    {
+    { "a": 0,
      "q": "What does «gravely ill» mean?",
      "o": [
       "very seriously ill",
@@ -315,7 +315,7 @@ registerLesson({
      ],
      "e": "مريض بشدة."
     },
-    {
+    { "a": 0,
      "q": "What does «anchored» mean?",
      "o": [
       "stopped and secured in the port",
@@ -325,7 +325,7 @@ registerLesson({
      ],
      "e": "أرسى."
     },
-    {
+    { "a": 0,
      "q": "What does «humiliation» mean?",
      "o": [
       "a feeling of being made to look foolish",
@@ -335,7 +335,7 @@ registerLesson({
      ],
      "e": "إذلال."
     },
-    {
+    { "a": 0,
      "q": "What does «insufferable» mean?",
      "o": [
       "too unpleasant to accept",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "لا يُطاق."
     },
-    {
+    { "a": 0,
      "q": "What does «exiled» mean?",
      "o": [
       "forced to live away from your country",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "منفيّ."
     },
-    {
+    { "a": 0,
      "q": "What does «betrothal feast» mean?",
      "o": [
       "a party to celebrate an engagement",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "حفل خطوبة."
     },
-    {
+    { "a": 0,
      "q": "What does «prosecutor» mean?",
      "o": [
       "the lawyer who brings charges in court",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "المدّعي العام."
     },
-    {
+    { "a": 0,
      "q": "What does «fists clenched» show?",
      "o": [
       "anger or strong emotion",
@@ -390,7 +390,7 @@ registerLesson({
   {
    "name": "Idioms and expressions",
    "questions": [
-    {
+    { "a": 0,
      "q": "What does «his eyes burning with jealousy» mean?",
      "o": [
       "he felt very jealous",
@@ -400,7 +400,7 @@ registerLesson({
      ],
      "e": "غيرة شديدة."
     },
-    {
+    { "a": 0,
      "q": "What does «But fate had other plans» mean?",
      "o": [
       "القدر كان له رأي آخر",
@@ -410,7 +410,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 111–115."
     },
-    {
+    { "a": 0,
      "q": "What does «his bright future was slipping into darkness» suggest?",
      "o": [
       "his hopes were being destroyed",
@@ -420,7 +420,7 @@ registerLesson({
      ],
      "e": "أحلامه تُدمَّر."
     },
-    {
+    { "a": 0,
      "q": "What does «you shall rise even higher» mean?",
      "o": [
       "you will reach a higher position",
@@ -430,7 +430,7 @@ registerLesson({
      ],
      "e": "ترقٍّ أعلى."
     },
-    {
+    { "a": 0,
      "q": "What does «you will want for nothing» mean?",
      "o": [
       "you will have everything you need",
@@ -440,7 +440,7 @@ registerLesson({
      ],
      "e": "لن تحتاج شيئًا."
     },
-    {
+    { "a": 0,
      "q": "What does «I wish this happiness could last forever» express?",
      "o": [
       "أمل Mercédès في دوام السعادة",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 111–115."
     },
-    {
+    { "a": 0,
      "q": "What does «his heart was filled with anger and envy» mean?",
      "o": [
       "امتلأ قلبه غضبًا وحسدًا",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 111–115."
     },
-    {
+    { "a": 0,
      "q": "Who had fallen gravely ill on the voyage?",
      "o": [
       "the ship’s captain",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 111–115."
     },
-    {
+    { "a": 0,
      "q": "What does «fate had other plans» mean?",
      "o": [
       "life turned out differently from their hopes",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "قدّر الله غير ذلك."
     },
-    {
+    { "a": 0,
      "q": "What does «the accusation was false, but it was dangerous» mean?",
      "o": [
       "the charge was untrue yet harmful",
@@ -495,7 +495,7 @@ registerLesson({
   {
    "name": "Plot: order of events",
    "questions": [
-    {
+    { "a": 0,
      "q": "What happens first in Chapter 1?",
      "o": [
       "the Pharaon enters the port of Marseille",
@@ -505,7 +505,7 @@ registerLesson({
      ],
      "e": "وصول السفينة."
     },
-    {
+    { "a": 0,
      "q": "What happens after Edmond learns his father lived in poverty?",
      "o": [
       "he gives his father all his wages",
@@ -515,7 +515,7 @@ registerLesson({
      ],
      "e": "يعطيه أجره."
     },
-    {
+    { "a": 0,
      "q": "What happens after Edmond and Mercédès plan their wedding?",
      "o": [
       "Danglars and Fernand meet in a tavern",
@@ -525,7 +525,7 @@ registerLesson({
      ],
      "e": "لقاء الحاقدَين."
     },
-    {
+    { "a": 0,
      "q": "What happens just before the arrest?",
      "o": [
       "the betrothal feast begins",
@@ -535,7 +535,7 @@ registerLesson({
      ],
      "e": "يبدأ حفل الخطوبة."
     },
-    {
+    { "a": 0,
      "q": "What happens at the very end of Chapter 1?",
      "o": [
       "Edmond is led away by soldiers",
@@ -545,7 +545,7 @@ registerLesson({
      ],
      "e": "اقتياده."
     },
-    {
+    { "a": 0,
      "q": "Which event happens during the voyage?",
      "o": [
       "the captain falls ill and Edmond takes command",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "مرض القبطان."
     },
-    {
+    { "a": 0,
      "q": "Which event happens before the letter is written?",
      "o": [
       "Danglars and Fernand drink coffee and complain",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "شكواهما في الحانة."
     },
-    {
+    { "a": 0,
      "q": "Who delivers the false letter to the prosecutor?",
      "o": [
       "Fernand",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "Fernand."
     },
-    {
+    { "a": 0,
      "q": "When does Edmond realise something is wrong?",
      "o": [
       "when an officer enters and arrests him",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "عند الاعتقال."
     },
-    {
+    { "a": 0,
      "q": "Which event comes last in the chapter?",
      "o": [
       "Mercédès cries that Edmond is innocent",
@@ -600,7 +600,7 @@ registerLesson({
   {
    "name": "Grammar in context",
    "questions": [
-    {
+    { "a": 0,
      "q": "«On the voyage, the ship's captain had fallen gravely ill.» The past perfect shows ...",
      "o": [
       "an event before the ship reached Marseille",
@@ -610,7 +610,7 @@ registerLesson({
      ],
      "e": "حدث أسبق."
     },
-    {
+    { "a": 0,
      "q": "«Edmond had taken command.» The form is ...",
      "o": [
       "had + past participle",
@@ -620,7 +620,7 @@ registerLesson({
      ],
      "e": "had + p.p."
     },
-    {
+    { "a": 0,
      "q": "«The old sailors, who at first had doubted him, now spoke of him with respect.» The relative clause is ...",
      "o": [
       "who at first had doubted him",
@@ -630,7 +630,7 @@ registerLesson({
      ],
      "e": "جملة وصل."
     },
-    {
+    { "a": 0,
      "q": "«While Edmond celebrated, Danglars and Fernand met secretly.» The two tenses are ...",
      "o": [
       "past continuous and past simple",
@@ -640,7 +640,7 @@ registerLesson({
      ],
      "e": "ماضٍ مستمر وماضٍ بسيط."
     },
-    {
+    { "a": 0,
      "q": "«He had done nothing wrong, yet strong hands seized him.» The word «yet» expresses ...",
      "o": [
       "contrast",
@@ -650,7 +650,7 @@ registerLesson({
      ],
      "e": "التضاد."
     },
-    {
+    { "a": 0,
      "q": "In «The Arrival at Marseilles»: which sentence uses the past perfect correctly?",
      "o": [
       "The letter had been written before the feast began.",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "had been + p.p."
     },
-    {
+    { "a": 0,
      "q": "«The wind pushed the sails.» This sentence is ...",
      "o": [
       "past simple, active",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "ماضٍ بسيط مبني للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "«Edmond had been promoted above him.» This sentence is ...",
      "o": [
       "past perfect, passive",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "ماضٍ تام مبني للمجهول."
     },
-    {
+    { "a": 0,
      "q": "Which linking word shows a reason?",
      "o": [
       "for",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "for = لأنّ."
     },
-    {
+    { "a": 0,
      "q": "«As the ship neared the dock, a small crowd gathered.» «As» here means ...",
      "o": [
       "while",
@@ -760,7 +760,7 @@ registerLesson({
   {
    "name": "Themes and quotes",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which theme appears in Chapter 1?",
      "o": [
       "jealousy and betrayal",
@@ -770,7 +770,7 @@ registerLesson({
      ],
      "e": "الغيرة والخيانة."
     },
-    {
+    { "a": 0,
      "q": "What does the contrast between Edmond's hope and the plotters' hatred create?",
      "o": [
       "dramatic tension",
@@ -780,7 +780,7 @@ registerLesson({
      ],
      "e": "توتّر درامي."
     },
-    {
+    { "a": 0,
      "q": "Which sentence best shows Edmond's confidence?",
      "o": [
       "«Nothing can take it from us.»",
@@ -790,7 +790,7 @@ registerLesson({
      ],
      "e": "ثقة Edmond."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Danglars' bitterness?",
      "o": [
       "«We shall see how long that lasts.»",
@@ -800,7 +800,7 @@ registerLesson({
      ],
      "e": "مرارة Danglars."
     },
-    {
+    { "a": 0,
      "q": "Which sentence shows Mercédès' love for Edmond?",
      "o": [
       "“I wish this happiness could last forever.”",
@@ -810,7 +810,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 111–115."
     },
-    {
+    { "a": 0,
      "q": "What does Edmond's father represent in the story?",
      "o": [
       "loving sacrifice and honesty",
@@ -820,7 +820,7 @@ registerLesson({
      ],
      "e": "التضحية والحبّ."
     },
-    {
+    { "a": 0,
      "q": "Why is the false accusation so dangerous?",
      "o": [
       "the government feared Napoleon's supporters",
@@ -830,7 +830,7 @@ registerLesson({
      ],
      "e": "خوف الحكومة من أنصار نابليون."
     },
-    {
+    { "a": 0,
      "q": "What does the arrest at the feast symbolise?",
      "o": [
       "happiness destroyed by envy",
@@ -840,7 +840,7 @@ registerLesson({
      ],
      "e": "سعادة يدمرها الحسد."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes Edmond at the end of Chapter 1?",
      "o": [
       "shocked",
@@ -850,7 +850,7 @@ registerLesson({
      ],
      "e": "مصدوم."
     },
-    {
+    { "a": 0,
      "q": "What is the chapter's main message so far?",
      "o": [
       "success can attract dangerous envy",
@@ -865,7 +865,7 @@ registerLesson({
   {
    "name": "Setting and society in Marseille",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which port does the Pharaon enter?",
      "o": [
       "Marseille",
@@ -875,7 +875,7 @@ registerLesson({
      ],
      "e": "مرسيليا."
     },
-    {
+    { "a": 0,
      "q": "Which cities did the ship visit before returning home?",
      "o": [
       "Smyrna and Naples",
@@ -885,7 +885,7 @@ registerLesson({
      ],
      "e": "سميرنا ونابولي."
     },
-    {
+    { "a": 0,
      "q": "What kind of work does Fernand do?",
      "o": [
       "he is a fisherman",
@@ -895,7 +895,7 @@ registerLesson({
      ],
      "e": "صيّاد."
     },
-    {
+    { "a": 0,
      "q": "Where is Fernand from?",
      "o": [
       "Catalonia",
@@ -905,7 +905,7 @@ registerLesson({
      ],
      "e": "كتالونيا."
     },
-    {
+    { "a": 0,
      "q": "Why is a captaincy so important for a young man then?",
      "o": [
       "it brings honour, money and security",
@@ -915,7 +915,7 @@ registerLesson({
      ],
      "e": "شرف ومال وأمان."
     },
-    {
+    { "a": 0,
      "q": "What did a captain's wife gain in that society, according to Mercédès' thoughts?",
      "o": [
       "security and honour",
@@ -925,7 +925,7 @@ registerLesson({
      ],
      "e": "الأمان والشرف."
     },
-    {
+    { "a": 0,
      "q": "Why was Edmond's promotion shocking to older men like Danglars?",
      "o": [
       "he was very young for such a command",
@@ -935,7 +935,7 @@ registerLesson({
      ],
      "e": "لأنه صغير السنّ."
     },
-    {
+    { "a": 0,
      "q": "What shows that Edmond was respected by the crew?",
      "o": [
       "the old sailors spoke of him with respect",
@@ -945,7 +945,7 @@ registerLesson({
      ],
      "e": "احترام البحّارة."
     },
-    {
+    { "a": 0,
      "q": "What does the crowd at the dock show about Marseille?",
      "o": [
       "it is a busy trading port",
@@ -955,7 +955,7 @@ registerLesson({
      ],
      "e": "ميناء تجاري مزدحم."
     },
-    {
+    { "a": 0,
      "q": "Which detail shows the danger of the political situation?",
      "o": [
       "the government feared Napoleon's loyal supporters",
@@ -970,7 +970,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: where does the Pharaon arrive?",
      "o": [
       "Marseille",
@@ -980,7 +980,7 @@ registerLesson({
      ],
      "e": "مرسيليا."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who is Mercédès?",
      "o": [
       "Edmond's betrothed",
@@ -990,7 +990,7 @@ registerLesson({
      ],
      "e": "خطيبة Edmond."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Danglars do for a living on the ship?",
      "o": [
       "he is the purser",
@@ -1000,7 +1000,7 @@ registerLesson({
      ],
      "e": "أمين الصندوق."
     },
-    {
+    { "a": 0,
      "q": "What does «cargo» mean in «brought the ship safely home with its cargo untouched»?",
      "o": [
       "البضائع التي تحملها السفينة",
@@ -1010,7 +1010,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 111–115."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what is the false letter about?",
      "o": [
       "a secret message from Napoleon",
@@ -1020,7 +1020,7 @@ registerLesson({
      ],
      "e": "رسالة نابليون."
     },
-    {
+    { "a": 0,
      "q": "In the revision: who brings the letter to the prosecutor?",
      "o": [
       "Fernand",
@@ -1030,7 +1030,7 @@ registerLesson({
      ],
      "e": "Fernand."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what does Edmond promise his father?",
      "o": [
       "that he will want for nothing",
@@ -1040,7 +1040,7 @@ registerLesson({
      ],
      "e": "أنه لن يحتاج شيئًا."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «The Arrival at Marseilles»: which sentence uses the past perfect?",
      "o": [
       "The captain had fallen ill.",
@@ -1050,7 +1050,7 @@ registerLesson({
      ],
      "e": "had fallen."
     },
-    {
+    { "a": 0,
      "q": "In the revision: how does the crowd react to Morrel's promise?",
      "o": [
       "they cheer",
@@ -1060,7 +1060,7 @@ registerLesson({
      ],
      "e": "يهتفون."
     },
-    {
+    { "a": 0,
      "q": "In the revision of «The Arrival at Marseilles»: Chapter 1 is titled ...",
      "o": [
       "The Arrival at Marseilles",

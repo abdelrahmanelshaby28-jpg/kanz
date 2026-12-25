@@ -70,7 +70,7 @@ registerLesson({
   {
    "name": "Listening (1a)",
    "questions": [
-    {
+    { "a": 0,
      "q": "A/An ... helped Magda when her car broke down.",
      "o": [
       "elderly woman",
@@ -80,7 +80,7 @@ registerLesson({
      ],
      "e": "سيدة مسنّة."
     },
-    {
+    { "a": 0,
      "q": "The woman gave ... to Magda.",
      "o": [
       "hot soup and tea",
@@ -90,7 +90,7 @@ registerLesson({
      ],
      "e": "حساء وشاي."
     },
-    {
+    { "a": 0,
      "q": "Magda opened a shelter later to ...",
      "o": [
       "return the kindness she received",
@@ -100,7 +100,7 @@ registerLesson({
      ],
      "e": "تردّ الجميل."
     },
-    {
+    { "a": 0,
      "q": "Which relative pronoun refers to places in the text?",
      "o": [
       "where",
@@ -110,7 +110,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "Magda's problem happened in ...",
      "o": [
       "winter",
@@ -120,7 +120,7 @@ registerLesson({
      ],
      "e": "الشتاء."
     },
-    {
+    { "a": 0,
      "q": "The elderly woman invited Magda to ...",
      "o": [
       "a nearby café",
@@ -130,7 +130,7 @@ registerLesson({
      ],
      "e": "مقهى قريب."
     },
-    {
+    { "a": 0,
      "q": "Magda believes that kindness should be ...",
      "o": [
       "shared",
@@ -140,7 +140,7 @@ registerLesson({
      ],
      "e": "مُشارَكًا."
     },
-    {
+    { "a": 0,
      "q": "The woman asked Magda to pay for the food ...",
      "o": [
       "false — she did not ask for money",
@@ -150,7 +150,7 @@ registerLesson({
      ],
      "e": "لم تطلب مالًا."
     },
-    {
+    { "a": 0,
      "q": "Which word best describes the elderly woman?",
      "o": [
       "kind",
@@ -160,7 +160,7 @@ registerLesson({
      ],
      "e": "طيّبة."
     },
-    {
+    { "a": 0,
      "q": "What did Magda do with the kindness she received?",
      "o": [
       "she passed it on by opening a shelter",
@@ -230,7 +230,7 @@ registerLesson({
   {
    "name": "Relative pronouns: form and use",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which relative pronoun refers to people?",
      "o": [
       "who",
@@ -240,7 +240,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "Which relative pronoun refers to things or animals?",
      "o": [
       "which",
@@ -250,7 +250,7 @@ registerLesson({
      ],
      "e": "which."
     },
-    {
+    { "a": 0,
      "q": "Which relative pronoun shows possession?",
      "o": [
       "whose",
@@ -260,7 +260,7 @@ registerLesson({
      ],
      "e": "whose."
     },
-    {
+    { "a": 0,
      "q": "Which relative pronoun refers to places?",
      "o": [
       "where",
@@ -270,7 +270,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "Which relative pronoun refers to time?",
      "o": [
       "when",
@@ -280,7 +280,7 @@ registerLesson({
      ],
      "e": "when."
     },
-    {
+    { "a": 0,
      "q": "Which relative pronoun can refer to people, things or animals in informal English?",
      "o": [
       "that",
@@ -290,7 +290,7 @@ registerLesson({
      ],
      "e": "that."
     },
-    {
+    { "a": 0,
      "q": "Which relative pronoun is used for a person as an object in formal English?",
      "o": [
       "whom",
@@ -300,7 +300,7 @@ registerLesson({
      ],
      "e": "whom."
     },
-    {
+    { "a": 0,
      "q": "Which pronoun cannot be used in a non-defining clause?",
      "o": [
       "that",
@@ -310,7 +310,7 @@ registerLesson({
      ],
      "e": "that."
     },
-    {
+    { "a": 0,
      "q": "A non-defining relative clause is separated by ...",
      "o": [
       "commas",
@@ -320,7 +320,7 @@ registerLesson({
      ],
      "e": "فواصل."
     },
-    {
+    { "a": 0,
      "q": "A defining relative clause gives ...",
      "o": [
       "essential information about a noun",
@@ -335,7 +335,7 @@ registerLesson({
   {
    "name": "Complete with the pronoun (2)",
    "questions": [
-    {
+    { "a": 0,
      "q": "The family ... invited me for dinner was incredibly kind.",
      "o": [
       "that",
@@ -345,7 +345,7 @@ registerLesson({
      ],
      "e": "that/who للأشخاص."
     },
-    {
+    { "a": 0,
      "q": "Istanbul, ... is Turkey's largest city, is famous for its hospitality.",
      "o": [
       "which",
@@ -355,7 +355,7 @@ registerLesson({
      ],
      "e": "which في غير المحدِّدة."
     },
-    {
+    { "a": 0,
      "q": "The moment ... I arrived, they offered me tea and food.",
      "o": [
       "when",
@@ -365,7 +365,7 @@ registerLesson({
      ],
      "e": "when للزمن."
     },
-    {
+    { "a": 0,
      "q": "The guest house ... we stayed had a very friendly owner.",
      "o": [
       "where",
@@ -375,7 +375,7 @@ registerLesson({
      ],
      "e": "where للمكان."
     },
-    {
+    { "a": 0,
      "q": "The woman ... daughter speaks English helped translate for us.",
      "o": [
       "whose",
@@ -385,7 +385,7 @@ registerLesson({
      ],
      "e": "whose للملكية."
     },
-    {
+    { "a": 0,
      "q": "Cultures ... value community often show more hospitality.",
      "o": [
       "that",
@@ -395,7 +395,7 @@ registerLesson({
      ],
      "e": "that/which."
     },
-    {
+    { "a": 0,
      "q": "The man ... car broke down was helped by a stranger.",
      "o": [
       "whose",
@@ -405,7 +405,7 @@ registerLesson({
      ],
      "e": "whose."
     },
-    {
+    { "a": 0,
      "q": "This is the café ... the elderly woman bought me tea.",
      "o": [
       "where",
@@ -415,7 +415,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "The day ... we arrived was very cold.",
      "o": [
       "when",
@@ -425,7 +425,7 @@ registerLesson({
      ],
      "e": "when."
     },
-    {
+    { "a": 0,
      "q": "The strangers ... helped me were from a small village.",
      "o": [
       "who",
@@ -440,7 +440,7 @@ registerLesson({
   {
    "name": "Defining and non-defining",
    "questions": [
-    {
+    { "a": 0,
      "q": "Which sentence has a defining relative clause?",
      "o": [
       "The students who study hard always get good marks.",
@@ -450,7 +450,7 @@ registerLesson({
      ],
      "e": "بلا فواصل."
     },
-    {
+    { "a": 0,
      "q": "Which sentence has a non-defining relative clause?",
      "o": [
       "My brother, who studies hard, always gets high marks.",
@@ -460,7 +460,7 @@ registerLesson({
      ],
      "e": "بفواصل."
     },
-    {
+    { "a": 0,
      "q": "Why can't we use «that» in «Istanbul, which is Turkey's largest city, is famous for its hospitality»?",
      "o": [
       "لأن الجملة غير محددة (non-defining) ولا تستخدم that",
@@ -470,7 +470,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 216–217."
     },
-    {
+    { "a": 0,
      "q": "A non-defining clause can be removed and the sentence ...",
      "o": [
       "still makes sense",
@@ -480,7 +480,7 @@ registerLesson({
      ],
      "e": "يبقى مفهومًا."
     },
-    {
+    { "a": 0,
      "q": "Which sentence is punctuated correctly?",
      "o": [
       "Istanbul, which is Turkey's largest city, is famous for hospitality.",
@@ -490,7 +490,7 @@ registerLesson({
      ],
      "e": "فاصلتان."
     },
-    {
+    { "a": 0,
      "q": "In «The guest house where we stayed was friendly», the clause is ...",
      "o": [
       "defining",
@@ -500,7 +500,7 @@ registerLesson({
      ],
      "e": "defining."
     },
-    {
+    { "a": 0,
      "q": "Which sentence needs commas?",
      "o": [
       "Cairo, which has the famous Nile River, is a big city.",
@@ -510,7 +510,7 @@ registerLesson({
      ],
      "e": "معلومة إضافية."
     },
-    {
+    { "a": 0,
      "q": "Which relative pronoun does the text use for places in a non-defining clause?",
      "o": [
       "where",
@@ -520,7 +520,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 216–217."
     },
-    {
+    { "a": 0,
      "q": "«The woman whose daughter speaks English» means ...",
      "o": [
       "the woman has a daughter who speaks English",
@@ -530,7 +530,7 @@ registerLesson({
      ],
      "e": "الملكية."
     },
-    {
+    { "a": 0,
      "q": "In «A Kind Stranger (Relative Pronouns)»: which sentence is correct?",
      "o": [
       "The people who helped us were strangers.",
@@ -545,7 +545,7 @@ registerLesson({
   {
    "name": "Find and correct the mistakes (3)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Correct: «The man which helped me was very kind.»",
      "o": [
       "The man who helped me was very kind.",
@@ -555,7 +555,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The restaurant where we ate there was excellent.»",
      "o": [
       "The restaurant where we ate was excellent.",
@@ -565,7 +565,7 @@ registerLesson({
      ],
      "e": "حذف there."
     },
-    {
+    { "a": 0,
      "q": "Correct: «People, who are hospitable, make others feel welcome.»",
      "o": [
       "People who are hospitable make others feel welcome.",
@@ -575,7 +575,7 @@ registerLesson({
      ],
      "e": "لا فواصل في المحدِّدة."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The country that I visited there had amazing hospitality.»",
      "o": [
       "The country that I visited had amazing hospitality.",
@@ -585,7 +585,7 @@ registerLesson({
      ],
      "e": "حذف there."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The woman whose her house we stayed in was like a mother to us.»",
      "o": [
       "The woman whose house we stayed in was like a mother to us.",
@@ -595,7 +595,7 @@ registerLesson({
      ],
      "e": "whose بلا her."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The café which we met was near the station.»",
      "o": [
       "The café where we met was near the station.",
@@ -605,7 +605,7 @@ registerLesson({
      ],
      "e": "where للمكان."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The woman who daughter helped me was kind.»",
      "o": [
       "The woman whose daughter helped me was kind.",
@@ -615,7 +615,7 @@ registerLesson({
      ],
      "e": "whose."
     },
-    {
+    { "a": 0,
      "q": "Correct: «This is the man that he helped me.»",
      "o": [
       "This is the man who helped me.",
@@ -625,7 +625,7 @@ registerLesson({
      ],
      "e": "حذف he."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The village, that I visited, was friendly.»",
      "o": [
       "The village, which I visited, was friendly.",
@@ -635,7 +635,7 @@ registerLesson({
      ],
      "e": "which في غير المحدِّدة."
     },
-    {
+    { "a": 0,
      "q": "Correct: «The guests which arrived were very polite.»",
      "o": [
       "The guests who arrived were very polite.",
@@ -650,7 +650,7 @@ registerLesson({
   {
    "name": "Join the sentences (4)",
    "questions": [
-    {
+    { "a": 0,
      "q": "Join: «The family ... invited me for dinner was incredibly kind.»",
      "o": [
       "who",
@@ -660,7 +660,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 216–217."
     },
-    {
+    { "a": 0,
      "q": "Join: «My teacher is very kind. She helped me yesterday.»",
      "o": [
       "My teacher, who helped me yesterday, is very kind.",
@@ -670,7 +670,7 @@ registerLesson({
      ],
      "e": "who في غير المحدِّدة."
     },
-    {
+    { "a": 0,
      "q": "Join: «Cairo is a big city. It has the famous Nile River.»",
      "o": [
       "Cairo, which has the famous Nile River, is a big city.",
@@ -680,7 +680,7 @@ registerLesson({
      ],
      "e": "which."
     },
-    {
+    { "a": 0,
      "q": "Join: «This is the café. We drank tea there.»",
      "o": [
       "This is the café where we drank tea.",
@@ -690,7 +690,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "Join: «The woman ... daughter speaks English helped translate for us.»",
      "o": [
       "whose",
@@ -700,7 +700,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 216–217."
     },
-    {
+    { "a": 0,
      "q": "Join: «That was the day. I arrived in Istanbul.»",
      "o": [
       "That was the day when I arrived in Istanbul.",
@@ -710,7 +710,7 @@ registerLesson({
      ],
      "e": "when."
     },
-    {
+    { "a": 0,
      "q": "Join: «The family was generous. They invited me for dinner.»",
      "o": [
       "The family who invited me for dinner was generous.",
@@ -720,7 +720,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "Join: «The soup was hot. The woman gave it to me.»",
      "o": [
       "The soup that the woman gave me was hot.",
@@ -730,7 +730,7 @@ registerLesson({
      ],
      "e": "that للمفعول."
     },
-    {
+    { "a": 0,
      "q": "Join: «He is the shop owner. I bought tea from him.»",
      "o": [
       "He is the shop owner from whom I bought tea.",
@@ -740,7 +740,7 @@ registerLesson({
      ],
      "e": "from whom."
     },
-    {
+    { "a": 0,
      "q": "Join: «We visited a village. It was very hospitable.»",
      "o": [
       "We visited a village which was very hospitable.",
@@ -755,7 +755,7 @@ registerLesson({
   {
    "name": "Omitting and reducing clauses",
    "questions": [
-    {
+    { "a": 0,
      "q": "«The moment ... I arrived, they offered me tea and food.» — أي ضمير نسبي صحيح؟",
      "o": [
       "when",
@@ -765,7 +765,7 @@ registerLesson({
      ],
      "e": "From the book, pp. 216–217."
     },
-    {
+    { "a": 0,
      "q": "We can omit the relative pronoun when it is the ... of the clause.",
      "o": [
       "object",
@@ -775,7 +775,7 @@ registerLesson({
      ],
      "e": "المفعول."
     },
-    {
+    { "a": 0,
      "q": "«The car which was stolen last night has been found.» Reduced form:",
      "o": [
       "The car stolen last night has been found.",
@@ -785,7 +785,7 @@ registerLesson({
      ],
      "e": "p.p. للمجهول."
     },
-    {
+    { "a": 0,
      "q": "«The man who is talking to my father is my teacher.» Reduced form:",
      "o": [
       "The man talking to my father is my teacher.",
@@ -795,7 +795,7 @@ registerLesson({
      ],
      "e": "V-ing للمعلوم."
     },
-    {
+    { "a": 0,
      "q": "Which sentence cannot be reduced?",
      "o": [
       "The woman who helped me was a stranger.",
@@ -805,7 +805,7 @@ registerLesson({
      ],
      "e": "لأن الضمير فاعل فعل بسيط غير مستمر."
     },
-    {
+    { "a": 0,
      "q": "«The people who were invited arrived early.» Reduced form:",
      "o": [
       "The people invited arrived early.",
@@ -815,7 +815,7 @@ registerLesson({
      ],
      "e": "p.p."
     },
-    {
+    { "a": 0,
      "q": "«The guests who are waiting outside are from Egypt.» Reduced form:",
      "o": [
       "The guests waiting outside are from Egypt.",
@@ -825,7 +825,7 @@ registerLesson({
      ],
      "e": "V-ing."
     },
-    {
+    { "a": 0,
      "q": "Which sentence keeps the relative pronoun correctly omitted?",
      "o": [
       "The tea she made was delicious.",
@@ -835,7 +835,7 @@ registerLesson({
      ],
      "e": "حذف صحيح."
     },
-    {
+    { "a": 0,
      "q": "Which sentence cannot omit the relative pronoun?",
      "o": [
       "The woman who helped me was kind.",
@@ -845,7 +845,7 @@ registerLesson({
      ],
      "e": "الضمير فاعل هنا."
     },
-    {
+    { "a": 0,
      "q": "Which reduced sentence is correct?",
      "o": [
       "The family living next door invited us for dinner.",
@@ -860,7 +860,7 @@ registerLesson({
   {
    "name": "Relative clauses about hospitality",
    "questions": [
-    {
+    { "a": 0,
      "q": "What do you call people who always welcome guests warmly?",
      "o": [
       "hospitable hosts",
@@ -870,7 +870,7 @@ registerLesson({
      ],
      "e": "hospitable hosts."
     },
-    {
+    { "a": 0,
      "q": "What do you call a place where travellers can sleep for free?",
      "o": [
       "a shelter",
@@ -880,7 +880,7 @@ registerLesson({
      ],
      "e": "shelter."
     },
-    {
+    { "a": 0,
      "q": "What do you call a person whose car has broken down?",
      "o": [
       "a stranded driver",
@@ -890,7 +890,7 @@ registerLesson({
      ],
      "e": "stranded driver."
     },
-    {
+    { "a": 0,
      "q": "What do you call the day when a festival is celebrated?",
      "o": [
       "a feast day",
@@ -900,7 +900,7 @@ registerLesson({
      ],
      "e": "feast day."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a hospitable family?",
      "o": [
       "They are the family who always invite travellers for tea.",
@@ -910,7 +910,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a kind act?",
      "o": [
       "She is the woman who gave me hot soup.",
@@ -920,7 +920,7 @@ registerLesson({
      ],
      "e": "who."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a place?",
      "o": [
       "That is the café where the woman bought me tea.",
@@ -930,7 +930,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a memory?",
      "o": [
       "It was a winter when a stranger helped me.",
@@ -940,7 +940,7 @@ registerLesson({
      ],
      "e": "when."
     },
-    {
+    { "a": 0,
      "q": "Which sentence describes a person's possession?",
      "o": [
       "She is the neighbour whose garden we admired.",
@@ -950,7 +950,7 @@ registerLesson({
      ],
      "e": "whose."
     },
-    {
+    { "a": 0,
      "q": "Which question uses a relative clause correctly?",
      "o": [
       "What do you call someone who helps strangers?",
@@ -965,7 +965,7 @@ registerLesson({
   {
    "name": "Revision",
    "questions": [
-    {
+    { "a": 0,
      "q": "In the revision: who helped Magda?",
      "o": [
       "an elderly woman",
@@ -975,7 +975,7 @@ registerLesson({
      ],
      "e": "سيدة مسنّة."
     },
-    {
+    { "a": 0,
      "q": "In the revision: what did the woman give Magda?",
      "o": [
       "hot soup and tea",
@@ -985,7 +985,7 @@ registerLesson({
      ],
      "e": "حساء وشاي."
     },
-    {
+    { "a": 0,
      "q": "In the revision: why did Magda open a shelter?",
      "o": [
       "to return the kindness she received",
@@ -995,7 +995,7 @@ registerLesson({
      ],
      "e": "تردّ الجميل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which pronoun refers to places?",
      "o": [
       "where",
@@ -1005,7 +1005,7 @@ registerLesson({
      ],
      "e": "where."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which pronoun shows possession?",
      "o": [
       "whose",
@@ -1015,7 +1015,7 @@ registerLesson({
      ],
      "e": "whose."
     },
-    {
+    { "a": 0,
      "q": "In the revision: a non-defining clause is separated by ...",
      "o": [
       "commas",
@@ -1025,7 +1025,7 @@ registerLesson({
      ],
      "e": "فواصل."
     },
-    {
+    { "a": 0,
      "q": "In the revision: which pronoun is not used in non-defining clauses?",
      "o": [
       "that",
@@ -1035,7 +1035,7 @@ registerLesson({
      ],
      "e": "that."
     },
-    {
+    { "a": 0,
      "q": "In the revision: we omit the relative pronoun when it is the ...",
      "o": [
       "object",
@@ -1045,7 +1045,7 @@ registerLesson({
      ],
      "e": "المفعول."
     },
-    {
+    { "a": 0,
      "q": "In the revision: «the man talking to my father» is reduced from ...",
      "o": [
       "the man who is talking to my father",
@@ -1055,7 +1055,7 @@ registerLesson({
      ],
      "e": "اختزال V-ing."
     },
-    {
+    { "a": 0,
      "q": "Revision of «A Kind Stranger (Relative Pronouns)» — Lesson 3 is called ...",
      "o": [
       "A Kind Stranger",
