@@ -115,7 +115,10 @@
   function wrapFormula(p, s, ar) {
     const t = p.data;
     const base = t.match(ar ? /(?<![A-Za-z])[A-Za-z]$/ : /(?:\(?\d+(?:\.\d+)?\s*[×x]\s*10|[A-Za-z0-9.]+)$/);
-    if (!base || (!ar && /[A-Za-z0-9+=→⇌×<>≈\-−\/^\])]\s*$/.test(t.slice(0, base.index)))) return;
+    if (!base) return;
+    const lead = t.slice(0, base.index).replace(/[\s(]+$/, ""), prev = p.previousSibling;
+    // جزء من معادلة بدأت قبله (H₂O ، Mg(HCO₃)₂): العزل هنا يقطع المعادلة ويلخبط ترتيبها
+    if (!ar && (/[A-Za-z0-9+=→⇌×<>≈\-−\/^\])]$/.test(lead) || (!lead && prev && /^(?:SU[BP]|BDI)$/.test(prev.nodeName)))) return;
     const open = base[0].startsWith("(") ? 1 : 0, start = base.index + open, parts = [];
     let n = s, depth = 0, cut = 0;
     if (ar) { parts.push(s); n = null; }
