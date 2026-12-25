@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225kr";
+window.BUILD = "20261225ks";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7302,4 +7302,22 @@ window.CATALOG = [
   var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
   if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الأحياء: ختام الفصل الأول من الباب الثاني (٢٥ ديسمبر ٢٠٢٦) =====================
+// إضافة فقط: ص١١٨–١٢٠ (درس واحد). الباتش idempotent ويُطبّق بعد catalog-bio5b-patch.js.
+(function () {
+  var rows = [
+    { id: "s3-bio-5-6", file: "s3-bio-5-6.js", unit: "الفصل الأول: الحمض النووي DNA والمعلومات الوراثية — ص١١٨–١٢٠", title: "DNA المتكرر وأجزاؤه غير المشفِّرة والطفرات" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/biology"]) ? LESSONS["s3/biology"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/biology"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "biology"; })[0];
+  if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/biology"];
+  sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة كاملًا (ص٧٧–٩٨)، والباب الثاني: الفصل الأول DNA والمعلومات الوراثية كاملًا (ص١٠٥–١٢٠)، ٣٤ درسًا.";
 })();
