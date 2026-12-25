@@ -1695,6 +1695,65 @@
     ]
   });
 
+  /* ---------- kg2-ar-story1  قصة الاستماع: الوجبة المفضلة لهند ---------- */
+  L.push({
+    id: 'kg2-ar-story1',
+    letter: '',
+    title: 'قصة الاستماع: الوجبة المفضلة لهند',
+    lesson: '../l/kg2-ar-story1/',
+    questions: [
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جبن', true), W('موز'), W('دلو')
+      ]},
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خيار', true), W('شمس'), W('فيل')
+      ]},
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شوكة', true), W('قطة'), W('لوحة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg2-ar-exp1  أنا أعبر وأنا تعلمت — وحدة غذائي ---------- */
+  L.push({
+    id: 'kg2-ar-exp1',
+    letter: '',
+    title: 'أنا أعبر وأنا تعلمت — وحدة غذائي',
+    lesson: '../l/kg2-ar-exp1/',
+    questions: [
+      { kind: 'letter', letter: 'ف', glyphImg: 'img/letters/feh-big.png', glyphH: 50, choices: [
+        W('فراولة', true), W('مرآة'), W('دلو')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جزر', true), W('شمس'), W('فيل')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كوب', true), W('خبز'), W('لوحة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg2-ar-song3  أنشودة رحلة المساء ---------- */
+  L.push({
+    id: 'kg2-ar-song3',
+    letter: '',
+    title: 'أنشودة رحلة المساء',
+    lesson: '../l/kg2-ar-song3/',
+    questions: [
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('سيارة', true), W('موز'), W('فيل')
+      ]},
+      { kind: 'letter', letter: 'ط', glyphImg: 'img/letters/tah-big.png', glyphH: 50, choices: [
+        W('طائرة', true), W('قطة'), W('جبن')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قمر', true), W('شمس'), W('لوحة')
+      ]}
+    ]
+  });
+
   /* ---------- kg2-ar-10  مراجعة الحروف ---------- */
   L.push({
     id: 'kg2-ar-10',
