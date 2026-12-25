@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225hm";
+window.BUILD = "20261225hn";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6281,4 +6281,17 @@ window.CATALOG = [
   if (!sub) { sub = { id: "citizenship", name: "التربية الوطنية", icon: "🇪🇬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/citizenship"];
   sub.note = "كتاب التربية الوطنية لتالتة ثانوي: الفصول الأربعة كاملة (القانون والدستور، الديمقراطية، الأحزاب، المشاركة السياسية)، ١٢ درسًا من صفحات الكتاب.";
+})();
+
+// ===================== تالتة ثانوي — الفرنساوي (٢٥ ديسمبر ٢٠٢٦) =====================
+(function () {
+  LESSONS["s3/french"] = (LESSONS["s3/french"] || []).concat([
+    { id: "s3-french-1-1", unit: "Unité 1", title: "Leçon 1 — Une nouvelle créatrice", file: "s3-french-1-1.js" },
+    { id: "s3-french-1-2", unit: "Unité 1", title: "Leçon 2 — Apprendre une langue étrangère", file: "s3-french-1-2.js" }
+  ]);
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
 })();
