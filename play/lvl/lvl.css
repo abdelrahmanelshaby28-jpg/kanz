@@ -60,5 +60,3 @@ body{
   box-shadow:0 6px 0 var(--gold2);display:grid;place-items:center;cursor:pointer}
 .speaker svg{width:52%;height:52%;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .speaker svg path:first-child{fill:var(--ink);stroke:none}
-.fallback{display:none;font-size:min(9vw,38px);font-weight:800}
-.fallback.show{display:block}

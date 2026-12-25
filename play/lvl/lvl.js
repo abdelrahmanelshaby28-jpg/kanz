@@ -71,16 +71,18 @@
     var ar = vs.filter(function (v) { return /^ar/i.test(v.lang); });
     return ar.filter(function (v) { return /ar[-_]EG/i.test(v.lang); })[0] || ar[0] || null;
   }
-  function speak(word, fallbackEl) {
-    if (!('speechSynthesis' in window)) { fallbackEl.classList.add('show'); return; }
+  /* the question text above the cards already carries the word, so a device with
+     no Arabic voice simply stays silent; nothing is written twice. */
+  function speak(word) {
+    if (!('speechSynthesis' in window)) return;
     if (!VOICE) VOICE = pickVoice();
-    if (!VOICE) { fallbackEl.classList.add('show'); return; }
+    if (!VOICE) return;
     try {
       speechSynthesis.cancel();
       var u = new SpeechSynthesisUtterance(word);
       u.voice = VOICE; u.lang = VOICE.lang; u.rate = 0.85;
       speechSynthesis.speak(u);
-    } catch (e) { fallbackEl.classList.add('show'); }
+    } catch (e) {}
   }
 
   function shuffle(a) {
@@ -115,9 +117,8 @@
       var sp = document.createElement('button');
       sp.type = 'button'; sp.className = 'speaker'; sp.setAttribute('aria-label', 'اسمع الكلمة');
       sp.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 6a9 9 0 0 1 0 12"/></svg>';
-      var said = document.createElement('span'); said.className = 'fallback'; said.textContent = p.text;
-      sp.addEventListener('click', function () { speak(p.text, said); });
-      d.appendChild(sp); d.appendChild(said);
+      sp.addEventListener('click', function () { speak(p.text); });
+      d.appendChild(sp);
     } else if (p.kind === 'statement') {
       var c = document.createElement('div'); c.className = 'statement'; c.textContent = p.text;
       d.appendChild(c);
@@ -192,10 +193,6 @@
     var w = document.createElement('div'); w.className = 'word'; w.textContent = '';
     view.appendChild(w);
     next.disabled = true;
-    if (q.prompt.kind === 'speak') {
-      var fb = view.querySelector('.fallback');
-      setTimeout(function () { speak(q.prompt.text, fb); }, 250);
-    }
     drawStars();
   }
 
