@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225ki";
+window.BUILD = "20261225kj";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7228,6 +7228,26 @@ window.CATALOG = [
 (function () {
   var rows = [
     { id: "s3-french-bilan3-1", file: "s3-french-bilan3-1.js", unit: "Unité 3 — ص٨٠–٨١", title: "Bilan 3 — مراجعة الدروس ١٣–١٨" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الفرنساوي: قصة Le Comte de Monte-Cristo (٢٥ ديسمبر ٢٠٢٦) — الحزمة ١: الدرسان ١ و٢ =====================
+// الكتاب: Premiere_langue_francaise_Story_Sec3.pdf — Le Comte de Monte-Cristo, Alexandre Dumas (CLE International, 1100 mots)، وزارة التربية والتعليم.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: ص٥ = PDF ٦ · ص١٠ = PDF ١١ · ص١٢ = PDF ١٣ · ص١٤ = PDF ١٥ · ص١٨ = PDF ١٩ · ص٢٠ = PDF ٢١).
+// الدرس ١: ص٥–١٢ · الدرس ٢: ص١٣–٢٠. البلوك idempotent — لو السطر موجود مش بيتكرر.
+(function () {
+  var rows = [
+    { id: "s3-french-mc-1-1", file: "s3-french-mc-1-1.js", unit: "القصة: Le Comte de Monte-Cristo — Première partie — ص٥–١٢", title: "١ — وصول الـPharaon · Dantès قبطان · مقهى la Réserve" },
+    { id: "s3-french-mc-2-1", file: "s3-french-mc-2-1.js", unit: "القصة: Le Comte de Monte-Cristo — Première partie — ص١٣–٢٠", title: "٢ — رسالة الاتهام · القبض على Dantès · château d'If" }
   ];
   var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
   var have = {};
