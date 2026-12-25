@@ -7,7 +7,7 @@
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const C = (q, o, e) => ({ q, o, e: e || "" });
   const T = (q, t, e) => ({ q, t, e: e || "" });
-  const pick = (arr, n, ...not) => shuf(arr.filter(x => !not.includes(x))).slice(0, n);
+  const pick = (arr, n, ...not) => shuf([...new Set(arr.filter(x => !not.includes(x)))]).slice(0, n);
   const AR = n => String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
   const D = (n, ar) => (ar ? AR(n) : String(n));
   const W = (n, ar) => (ar ? ["صفر", "واحد", "اثنان", "ثلاثة", "أربعة", "خمسة", "ستة", "سبعة", "ثمانية", "تسعة", "عشرة"][n] : ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][n]);
@@ -15,7 +15,18 @@
   function opt4(correct, pool) {
     const out = [correct];
     for (const x of shuf(pool)) { if (out.length >= 4) break; if (!out.includes(x)) out.push(x); }
-    let k = 0; while (out.length < 4) out.push("?" + (++k));
+    // لا نكمّل بخيار وهمي زي "?1": نكمّل بأعداد مجاورة من نفس مجال الدرس (٠–٢٠)، وإلا نسيب الخيارات اللي عندنا
+    const toLatin = v => String(v).replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
+    const s0 = String(correct), plain = toLatin(s0), v = /^[0-9]+$/.test(plain) ? Number(plain) : null;
+    if (v !== null) {
+      const arabic = /[٠-٩]/.test(s0);
+      for (let d = 1; out.length < 4 && d <= 20; d++) for (const cand of [v - d, v + d]) {
+        if (out.length >= 4) break;
+        if (cand < 0 || cand > 20) continue;
+        const str = arabic ? AR(cand) : String(cand);
+        if (!out.includes(str)) out.push(str);
+      }
+    }
     return out;
   }
   function numOpts(correct, ar, lo, hi) {
@@ -217,7 +228,7 @@
       C("Is big always heavy?", opt4("no", ["yes", "always", "sometimes yes always"]), "No: a balloon is big and light."),
       C("Is small always light?", opt4("no", ["yes", "always", "never"]), "No: a small rock can be heavy.")
     ]]);
-    P.push(["Which one is heavy?", [["feather", "🪶"], ["rock", "🪨"], ["balloon", "🎈"], ["elephant", "🐘"], ["table", "🪵"], ["cup", "🥤"], ["chair", "🪑"], ["pencil", "✏️"], ["car", "🚗"], ["bicycle", "🚲"]].map(([o, e]) =>
+    P.push(["Which one is heavy?", [["rock", "🪨"], ["balloon", "🎈"], ["elephant", "🐘"], ["table", "🪵"], ["cup", "🥤"], ["chair", "🪑"], ["pencil", "✏️"], ["car", "🚗"], ["bicycle", "🚲"]].map(([o, e]) =>
       C(`Which is heavy: ${e} ${o} or a feather?`, opt4(o, ["feather", "a leaf", "a balloon"]), `${o} is heavier than a feather.`))]);
     P.push(["Finish the sentence", [
       C("The elephant is ...", opt4("heavy", ["light", "small", "soft"]), "An elephant is heavy."),
