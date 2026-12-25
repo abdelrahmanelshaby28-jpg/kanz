@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225lo3";
+window.BUILD = "20261225lo4";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7780,4 +7780,25 @@ window.CATALOG = [
   if (!sub) { sub = { id: "geography", name: "الجغرافيا السياسية", icon: "🌍", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = cur;
   sub.note = "كتاب الجغرافيا السياسية لتالتة ثانوي: التمهيدي + الوحدات الأربع كاملة + بنك أسئلة نماذج الاختبارات الرسمية (ص١٤٩–١٥٧) — ١٥ درسًا.";
+})();
+
+// ===================== تالتة ثانوي — الإنجليزي: Start Smart في الترمين (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: English_language_Sec3_tr1.pdf — ٢٨٦ صفحة (كتاب نصّي)، ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم.
+// رقم الصفحة المطبوعة = رقم صفحة الـPDF (متحقَّق: Start Smart الترم الأول ص١٠ = PDF ١٠ · الترم الثاني ص١٦٥ = PDF ١٦٥).
+// الفراغ الوحيد في الإنجليزي: صفحات Start Smart (ص١٠–١١ و١٦٥–١٦٦) — نصا القراءة وتدريبات اللغة والمفردات.
+// الباتش إضافي فقط (٠ سطر محذوف) وidempotent: لو اتطبق مرتين مفيش تكرار.
+(function () {
+  var rows = [
+    { id: "s3-eng-smart-1", file: "s3-eng-smart-1.js", unit: "Start Smart", title: "English – Start Smart: التمهيد في الترمين (ص١٠–١١ · ١٦٥–١٦٦)" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/english"]) ? LESSONS["s3/english"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/english"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "english"; })[0];
+  if (!sub) { sub = { id: "english", name: "اللغة الإنجليزية", icon: "🇬🇧", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = cur;
 })();
