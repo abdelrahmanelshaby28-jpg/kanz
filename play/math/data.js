@@ -19,16 +19,21 @@ window.KANZ_MATH = {
   objects: {
     apple: { file: 'img/apple.png', ar: 'تفاحة' },
     ball: { file: 'img/ball.png', ar: 'كرة' },
+    bee: { file: 'img/bee.png', ar: 'نحلة' },
     butterfly: { file: 'img/butterfly.png', ar: 'فراشة' },
     cake: { file: 'img/cake.png', ar: 'كعكة' },
     car: { file: 'img/car.png', ar: 'سيارة' },
     cat: { file: 'img/cat.png', ar: 'قطة' },
     chick: { file: 'img/chick.png', ar: 'صوص' },
     fish: { file: 'img/fish.png', ar: 'سمكة' },
+    gerbera: { file: 'img/gerbera.png', ar: 'زهرة' },
     grapes: { file: 'img/grapes.png', ar: 'عنب' },
     ladybug: { file: 'img/ladybug.png', ar: 'حشرة' },
     lemon: { file: 'img/lemon.png', ar: 'ليمون' },
-    star: { file: 'img/star.png', ar: 'نجم' }
+    moon: { file: 'img/moon.png', ar: 'قمر' },
+    star: { file: 'img/star.png', ar: 'نجم' },
+    strawberry: { file: 'img/strawberry.png', ar: 'فراولة' },
+    turtle: { file: 'img/turtle.png', ar: 'سلحفاة' }
   },
   lessons: [
     { id: 'kg1-ma-1', title: 'الأعداد ١ و ٢ و ٣', lang: 'ar', rounds: [
@@ -51,6 +56,34 @@ window.KANZ_MATH = {
       { n: 6, obj: 'car', opts: [6, 5, 4], from: '🚗' },
       { n: 7, obj: 'lemon', opts: [7, 6, 5], from: '🍋' },
       { n: 6, obj: 'cat', opts: [6, 7, 4], from: '🐱' }
+    ] },
+    { id: 'kg1-ma-5', title: 'الأعداد ٨ و ٩ و ١٠', lang: 'ar', rounds: [
+      { n: 8, obj: 'grapes', opts: [8, 7, 6], from: '🍇' },
+      { n: 9, obj: 'moon', opts: [9, 10, 7], from: '🌙' },
+      { n: 10, obj: 'gerbera', opts: [10, 9, 8], from: '🌸' },
+      { n: 8, obj: 'strawberry', opts: [8, 7, 6], from: '🍓' },
+      { n: 9, obj: 'cat', opts: [9, 10, 7], from: '🐱' }
+    ] },
+    { id: 'kg1-me-1', title: 'Numbers 1 to 3', lang: 'en', rounds: [
+      { n: 1, obj: 'gerbera', opts: [1, 2, 3], from: '🌸' },
+      { n: 2, obj: 'moon', opts: [2, 1, 3], from: '🌙' },
+      { n: 3, obj: 'star', opts: [3, 4, 1], from: '⭐' },
+      { n: 1, obj: 'bee', opts: [1, 2, 3], from: '🐝' },
+      { n: 2, obj: 'turtle', opts: [2, 1, 3], from: '🐢' }
+    ] },
+    { id: 'kg1-me-2', title: 'Numbers 4 and 5', lang: 'en', rounds: [
+      { n: 4, obj: 'cat', opts: [4, 3, 2], from: '🐱' },
+      { n: 5, obj: 'ball', opts: [5, 4, 3], from: '⚽' },
+      { n: 4, obj: 'chick', opts: [4, 3, 2], from: '🐤' },
+      { n: 5, obj: 'gerbera', opts: [5, 4, 3], from: '🌸' },
+      { n: 4, obj: 'strawberry', opts: [4, 3, 2], from: '🍓' }
+    ] },
+    { id: 'kg1-me-3', title: 'Numbers 6 to 10', lang: 'en', rounds: [
+      { n: 6, obj: 'gerbera', opts: [6, 5, 7], from: '🌸' },
+      { n: 7, obj: 'turtle', opts: [7, 6, 9], from: '🐢' },
+      { n: 8, obj: 'bee', opts: [8, 7, 9], from: '🐝' },
+      { n: 9, obj: 'ladybug', opts: [9, 8, 10], from: '🐞' },
+      { n: 10, obj: 'chick', opts: [10, 9, 8], from: '🐤' }
     ] }
   ]
 };

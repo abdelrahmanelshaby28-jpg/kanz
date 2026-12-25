@@ -135,8 +135,11 @@
     for (var i = 0; i < count; i++) cells += '<img src="' + o.file + '" alt="" draggable="false">';
     return '<span class="cnt-grid" style="--cols:' + cols + ';--rows:' + rows + '">' + cells + '</span>';
   }
+  /* the strip reads in the lesson's own language: Arabic puts the numeral on
+     the right and the word on its left, English the other way round */
   function countHTML(c) {
-    return '<b>' + digit(c) + '</b><span>' + WORDS[c] + '</span>';
+    var num = '<b>' + digit(c) + '</b>', word = '<span>' + WORDS[c] + '</span>';
+    return LANG === 'en' ? word + num : num + word;
   }
 
   /* ================= screens ================= */

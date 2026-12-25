@@ -24,7 +24,8 @@ from PIL import Image
 SRC = os.path.join(os.path.dirname(__file__), '..', '..', 'img', 'lib')
 DST = os.path.join(os.path.dirname(__file__), '..', 'img')
 NAMES = ['apple', 'ball', 'butterfly', 'cake', 'car', 'cat', 'chick', 'fish',
-         'grapes', 'ladybug', 'lemon', 'star']
+         'grapes', 'ladybug', 'lemon', 'star',
+         'moon', 'gerbera', 'strawberry', 'turtle', 'bee']
 
 def prep(name):
     im = Image.open(os.path.join(SRC, name + '.png')).convert('RGB')

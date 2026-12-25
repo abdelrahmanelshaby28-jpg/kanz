@@ -94,15 +94,27 @@ const OBJECTS = {
 const PLAN = [
   { id: 'kg1-ma-1', rounds: 5 },
   { id: 'kg1-ma-2', rounds: 5 },
-  { id: 'kg1-ma-4', rounds: 5 }
+  { id: 'kg1-ma-4', rounds: 5 },
+  { id: 'kg1-ma-5', rounds: 5 },
+  /* the English twins of the same three lessons (me-3 covers 6 to 10 in one) */
+  { id: 'kg1-me-1', rounds: 5 },
+  { id: 'kg1-me-2', rounds: 5 },
+  { id: 'kg1-me-3', rounds: 5 }
 ];
 const BUILD = process.env.KANZ_BUILD || '20261225m1';
+
+/* questions already used by an earlier lesson in this file. The Arabic and the
+   English version of the same lesson carry the same questions, so the second
+   one takes the half the first did not, and no two lessons ever ask the same
+   thing. */
+const usedQuestion = new Set();
+const qkey = (n, counts, obj) => n + '|' + counts.slice().sort((a, b) => a - b).join(',') + '|' + obj;
 
 function build(plan) {
   const d = store[plan.id];
   if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
   const qs = (d.levels || []).flatMap(l => l.questions || [])
-    .filter(q => /أيّ مجموعة/.test(q.q || ''));
+    .filter(q => /أيّ مجموعة|Which group/.test(q.q || ''));
   const cands = [];
   for (const q of qs) {
     const n = num(q.q);
@@ -124,7 +136,9 @@ function build(plan) {
     let added = false;
     for (const n of ns) {
       if (picked.length >= plan.rounds) break;
-      const pool = byN[n].filter(c => picked.indexOf(c) < 0).sort((a, b) => (a.sub ? 1 : 0) - (b.sub ? 1 : 0));
+      const pool = byN[n].filter(c => picked.indexOf(c) < 0)
+        .sort((a, b) => (usedQuestion.has(qkey(a.n, a.counts, a.obj)) ? 1 : 0) - (usedQuestion.has(qkey(b.n, b.counts, b.obj)) ? 1 : 0)
+          || (a.sub ? 1 : 0) - (b.sub ? 1 : 0));
       if (!pool.length) continue;
       const best = pool.filter(c => !usedObj.has(c.obj))[0] || pool[0];
       picked.push(best); usedObj.add(best.obj); added = true;
@@ -134,6 +148,7 @@ function build(plan) {
   const rounds = picked.map(c => {
     const ds = c.counts.filter(x => x !== c.n)
       .sort((a, b) => (Math.abs(a - c.n) - Math.abs(b - c.n)) || (a - b));
+    usedQuestion.add(qkey(c.n, c.counts, c.obj));
     const r = { n: c.n, obj: c.obj, opts: [c.n, ds[0], ds[1]], from: c.em };
     if (c.sub) { r.sub = 1; r.was = c.sub; }
     return r;
