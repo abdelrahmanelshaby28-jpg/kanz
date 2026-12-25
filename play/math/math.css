@@ -306,7 +306,10 @@ html.still *{animation:none !important; transition:none !important}
 .prompt .plate.seq-plate .emo.gap{opacity:.55}
 .card.emo-card{display:flex;align-items:center;justify-content:center}
 .card.emo-card .emo{font-size:clamp(52px,11vh,84px); line-height:1}
-.card.num-card .count b.zero{font-size:clamp(300px,48vh,420px);line-height:1}
+/* the Naskh zero is a dot, and a dot is a small share of its em box: at a
+   normal card size it reads as a speck. Same glyph, scaled up about its own
+   centre so the dot carries the same visual weight as the other digits. */
+.card.num-card .count b.zero{font-size:clamp(300px,48vh,420px);line-height:1;display:inline-block;transform:scale(1.5);transform-origin:center center}
 
 /* a before/after round: a two-cell number line, one cell empty */
 .prompt .plate.line-plate{
