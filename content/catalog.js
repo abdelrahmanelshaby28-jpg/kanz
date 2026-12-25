@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225jw";
+window.BUILD = "20261225jx";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7105,4 +7105,24 @@ window.CATALOG = [
   if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/biology"];
   sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة كاملًا (ص٧٧–٩٨)، ٢٨ درسًا.";
+})();
+// ===================== تالتة ثانوي — الفرنساوي: الدرسان ١٥ و١٦ (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Premiere_langue_francaise_SB_Sec3.pdf — Champion 3, Livre de l'élève، وزارة التربية والتعليم ٢٠٢٦/٢٠٢٧.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: الدرس ١٥ مطبوع ٦٤ = PDF ٦٥ · مطبوع ٦٧ = PDF ٦٨ · الدرس ١٦ مطبوع ٦٨ = PDF ٦٩ · مطبوع ٧١ = PDF ٧٢).
+// الدرس ١٥: ص٦٤–٦٧ · الدرس ١٦: ص٦٨–٧١. الباتش إضافي فقط وidempotent.
+(function () {
+  var rows = [
+    { id: "s3-french-15-1", file: "s3-french-15-1.js", unit: "Unité 3 — ص٦٤–٦٧", title: "Leçon 15 — Projets · l'expression du futur" },
+    { id: "s3-french-16-1", file: "s3-french-16-1.js", unit: "Unité 3 — ص٦٨–٧١", title: "Leçon 16 — La Terre se réchauffe · la détermination · la mise en relief" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
 })();
