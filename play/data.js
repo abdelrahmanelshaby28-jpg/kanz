@@ -241,8 +241,8 @@
       { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
         W('جرس', true), W('ثلج'), W('دلو')
       ]},
-      { kind: 'letter', letter: 'غ', glyphImg: 'img/letters/ghain-big.png', glyphH: 50, choices: [
-        W('غزال', true), W('جمل'), W('جرس')
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جرس', true), W('غزال'), W('ثلج')
       ]}
     ]
   });
@@ -392,13 +392,8 @@
       ]},
       { kind: 'letter', letter: 'ل', glyphImg: 'img/letters/lam-big.png', glyphH: 50, choices: [
         W('ليمون', true), W('جبل'), W('كوب')
-      ]},
-      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
-        W('كوب', true), W('جبل'), W('لوز')
-      ]},
-      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
-        W('جبل', true), W('لوز'), W('كوب')
       ]}
+    
     ]
   });
 
