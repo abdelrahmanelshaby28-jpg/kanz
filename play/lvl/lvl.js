@@ -48,7 +48,11 @@
   var view = document.getElementById('view');
   var next = document.getElementById('next');
   var stars = document.getElementById('stars');
+  /* a sample needs to be opened at a chosen question: ?q=7 jumps to the question
+     whose original number in the lesson is 7 (the letter خ over picture cards) */
+  var want = parseInt((location.search.match(/[?&]q=(\d+)/) || [])[1], 10);
   var i = 0;
+  if (want) { for (var k = 0; k < Q.length; k++) if (Q[k].n === want) i = k; }
 
   /* the right answer is the card whose word equals the lesson's answer; mark it
      once here so the data above stays readable. */
