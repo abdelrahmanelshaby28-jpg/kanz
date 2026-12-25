@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225kj";
+window.BUILD = "20261225kk";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7248,6 +7248,26 @@ window.CATALOG = [
   var rows = [
     { id: "s3-french-mc-1-1", file: "s3-french-mc-1-1.js", unit: "القصة: Le Comte de Monte-Cristo — Première partie — ص٥–١٢", title: "١ — وصول الـPharaon · Dantès قبطان · مقهى la Réserve" },
     { id: "s3-french-mc-2-1", file: "s3-french-mc-2-1.js", unit: "القصة: Le Comte de Monte-Cristo — Première partie — ص١٣–٢٠", title: "٢ — رسالة الاتهام · القبض على Dantès · château d'If" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الفرنساوي: قصة Le Comte de Monte-Cristo (٢٥ ديسمبر ٢٠٢٦) — الحزمة ٢: الدرسان ٣ و٤ =====================
+// الكتاب: Premiere_langue_francaise_Story_Sec3.pdf — Le Comte de Monte-Cristo, Alexandre Dumas (CLE International, 1100 mots)، وزارة التربية والتعليم.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: ص٢١ = PDF ٢٢ · ص٢٦ = PDF ٢٧ · ص٢٩ = PDF ٣٠ · ص٣٦ = PDF ٣٧).
+// الدرس ٣: ص٢١–٢٨ · الدرس ٤: ص٢٩–٣٦. البلوك idempotent.
+(function () {
+  var rows = [
+    { id: "s3-french-mc-3-1", file: "s3-french-mc-3-1.js", unit: "القصة: Le Comte de Monte-Cristo — Deuxième partie — ص٢١–٢٨", title: "٣ — الفرار المستحيل · abbé Faria والكنز" },
+    { id: "s3-french-mc-4-1", file: "s3-french-mc-4-1.js", unit: "القصة: Le Comte de Monte-Cristo — Deuxième partie — ص٢٩–٣٦", title: "٤ — الهروب في الشوال · comte de Monte-Cristo" }
   ];
   var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
   var have = {};
