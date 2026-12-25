@@ -2,6 +2,7 @@
 :root{--ink:#3a2b4f;--sky:#bfe8f7;--grass:#a5dc86;--sun:#ffc93c;--sun2:#e0a32a;--card:#fff;--ok:#2f9e5b;--pop:#ff7a6b;--soft:#5e7f92}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 html,body{margin:0;height:100%}
+html{overflow-x:clip}
 body{display:flex;flex-direction:column;min-height:100dvh;overflow-x:hidden;color:var(--ink);background:linear-gradient(#bfe8f7,#eaf8fd 80%,#c9ecb4 80.2%,#a5dc86);background-attachment:fixed;
   font-family:"Kanz Naskh","Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;user-select:none;-webkit-user-select:none}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
@@ -59,7 +60,7 @@ img{-webkit-user-drag:none;pointer-events:none;display:block}
 .ask{text-wrap:balance}
 .hint{width:120px}
 .pickbig{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;width:100%}
-.pickbig .pic{width:min(44vw,29vh,230px)}
+.pickbig .pic{width:min(calc(50% - 8px),29vh,230px)}
 
 /* drag things to places */
 .row{align-items:center;display:grid;gap:12px;width:100%;grid-auto-flow:column;grid-auto-columns:minmax(0,150px);justify-content:center}
@@ -109,7 +110,7 @@ img{-webkit-user-drag:none;pointer-events:none;display:block}
 .trace{background:#fff;border-radius:34px;box-shadow:0 6px 0 rgba(58,43,79,.13);width:min(90vw,56vh,460px);aspect-ratio:1;touch-action:none;cursor:crosshair}
 
 /* balloons and basket */
-.air{position:relative;width:100%;flex:1;min-height:330px;max-height:560px}
+.air{position:relative;contain:layout;width:100%;flex:1;min-height:330px;max-height:560px}
 .bal{position:absolute;width:25%;max-width:120px;transform-origin:50% 40%;animation:float 3s ease-in-out infinite alternate;transition:transform .2s,opacity .2s}
 .bal img{width:100%}
 .bal.pop{transform:scale(1.7);opacity:0;pointer-events:none}
@@ -132,7 +133,7 @@ img{-webkit-user-drag:none;pointer-events:none;display:block}
 .heap .away img{transform:translate(60px,-240px) rotate(20deg);opacity:0}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,130px));gap:14px;justify-content:center;width:100%}
 .strip{display:flex;gap:clamp(4px,1.4vw,10px);justify-content:center}
-.strip .pic{width:clamp(48px,13.6vw,92px);border-radius:16px;padding:4px}
+.strip .pic{width:clamp(38px,12vw,92px);border-radius:16px;padding:4px}
 
 /* well done */
 #over{position:fixed;inset:0;z-index:20;background:rgba(234,248,253,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px;text-align:center}
