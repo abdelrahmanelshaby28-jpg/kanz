@@ -31,7 +31,7 @@
   const writeKey = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} };
   const MISTAKES = "faheem-mistakes", LAST = "faheem-last", EXAM = "faheem-exam", EXAM_LOG = "faheem-exam-log";
   // رقم واتساب استقبال بلاغات الأخطاء، بصيغة دولية من غير + (مثال: 2010XXXXXXXX). فاضي = زرار البلاغ مخفي
-  const REPORT_WA = "";
+  const REPORT_WA = "201111251122";
   const SITE = "https://abdelrahmanelshaby28-jpg.github.io/kanz/";
 
   /* ---------- أخطاء الطالب: السؤال يفضل في القايمة لحد ما يتجاوب صح مرتين ---------- */
