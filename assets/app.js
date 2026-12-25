@@ -290,6 +290,7 @@
       <p class="lead">${L(d).hint}</p>
       <div class="levels">
         ${d.levels.map((lv, i) => {
+          if (!lv.questions || !lv.questions.length) return "";   /* مستوى فاضي ما بيتعرضش */
           const b = best(lid, i);
           return `
           <a class="card level" href="${PLAY_LEVEL.has(lid) ? `/kanz/play/lvl/?lesson=${lid}&level=${i + 1}` : `#/l/${lid}/q/${i}`}">
@@ -343,6 +344,7 @@
     try { d = await loadLesson(f.l); } catch { return notFound(); }
     const level = d.levels[lvl];
     if (!level) return notFound();
+    if (!level.questions || !level.questions.length) { location.hash = "#/l/" + lid; return; }   /* مستوى فاضي: نرجع لصفحة الدرس */
     const title = (f.l && f.l.title) || d.title;
     const qs = level.questions;
     let i = 0, score = 0;
