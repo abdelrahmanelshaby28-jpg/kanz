@@ -112,7 +112,7 @@
         e.src = 'emoji.js?v=' + (window.BUILD || '1');
         e.onload = function () { res(); }; e.onerror = function () { res(); };
         document.head.appendChild(e);
-        ['art', 'words', 'voice'].forEach(function (n) { var x = document.createElement('script'); x.src = '../trip/' + n + '.js?v=2'; x.async = false; x.onload = x.onerror = function () { if (n === 'voice') tripReady(); }; document.head.appendChild(x); });
+        ['art', 'words', 'talk', 'voice'].forEach(function (n) { var x = document.createElement('script'); x.src = '../trip/' + n + '.js?v=2'; x.async = false; x.onload = x.onerror = function () { if (n === 'voice') tripReady(); }; document.head.appendChild(x); });
       };
       s.onerror = function () { res(); };
       document.head.appendChild(s);
@@ -350,7 +350,7 @@
   }
   /* some phones list no voices at all and still speak, so only a list without ours means "no" */
   function canSay(t) { return !!synth && !!window.SpeechSynthesisUtterance && !(synth.getVoices().length && !voiceFor(langOf(t))); }
-  function hush() { turn++; if (synth) synth.cancel(); Array.prototype.forEach.call(view.querySelectorAll('.saying'), function (e) { e.classList.remove('saying'); }); }
+  function hush() { turn++; if (synth) synth.cancel(); if (window.KANZ_TALK) KANZ_TALK.stop(); Array.prototype.forEach.call(view.querySelectorAll('.saying'), function (e) { e.classList.remove('saying'); }); }
   function say(parts) {
     hush();
     var mine = turn, k = 0;
@@ -358,11 +358,13 @@
       if (mine !== turn) return;
       if (k) parts[k - 1].el && parts[k - 1].el.classList.remove('saying');
       if (k >= parts.length) return;
-      var p = parts[k++], u = new SpeechSynthesisUtterance(p.text), lang = langOf(p.text), v = voiceFor(lang);
+      var p = parts[k++], T = window.KANZ_TALK;
+      if (p.el) p.el.classList.add('saying');
+      if (T && T.has(p.text)) return T.play(p.text, go, function () { if (mine === turn) go(); });      /* recorded in the child's voice */
+      var u = new SpeechSynthesisUtterance(p.text), lang = langOf(p.text), v = voiceFor(lang);
       u.lang = lang === 'ar' ? 'ar-SA' : 'en-US'; if (v) { u.voice = v; u.lang = v.lang; }
       u.rate = .8; u.pitch = 1.6;
       u.onend = go; u.onerror = go;
-      if (p.el) p.el.classList.add('saying');
       window.__kanzUtter = u;            /* Safari drops an utterance nobody holds, and its onend with it */
       synth.speak(u);
     })();

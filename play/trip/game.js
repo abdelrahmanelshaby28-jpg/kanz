@@ -34,20 +34,30 @@
     var best = function (x) { return (/natural|enhanced|premium|neural|google/i.test(x.name || '') ? 2 : 0) + (/ar[-_](SA|EG|001)|en[-_]US/i.test(x.lang) ? 1 : 0); };
     return v.sort(function (a, b) { return best(b) - best(a); })[0] || null;
   }
-  function canSay() { return !!synth && !!window.SpeechSynthesisUtterance && !(synth.getVoices().length && !voice(EN ? 'en' : 'ar')); }
+  /* The recorded child's voice comes first (talk.js); the phone's own reader is only for what has no recording. */
+  var T = EN ? null : window.KANZ_TALK;
+  function reader() { return !!synth && !!window.SpeechSynthesisUtterance && !(synth.getVoices().length && !voice(EN ? 'en' : 'ar')); }
+  function canSay() { return !!T || reader(); }
+  function hush() { turn++; if (synth) synth.cancel(); if (T) T.stop(); }
   function say(list, keep) {
     list = [].concat(list); if (keep !== false) last = list;
     if (!canSay()) return;
-    turn++; synth.cancel(); var mine = turn, i = 0;
+    hush(); var mine = turn, i = 0; if (T) T.ready(list);
     (function go() {
       if (mine !== turn || i >= list.length) return;
-      if (typeof list[i] === 'number') return void setTimeout(go, list[i++]);      /* a silence: the child's turn */
-      var u = new SpeechSynthesisUtterance(list[i++]), v = voice(EN ? 'en' : 'ar');
-      u.lang = v ? v.lang : EN ? 'en-US' : 'ar-SA'; if (v) u.voice = v; u.rate = .8; u.pitch = 1.6;      /* slow and high, like a child */ u.onend = go; u.onerror = go;
-      window.__kanzUtter = u; synth.speak(u);          /* held here: Safari forgets an utterance nobody keeps */
+      var t = list[i++];
+      if (typeof t === 'number') return void setTimeout(go, t);      /* a silence: the child's turn */
+      if (T && T.has(t)) return T.play(t, go, function () { if (mine === turn) read1(t, go); });
+      read1(t, go);
     })();
   }
-  window.addEventListener('pagehide', function () { turn++; if (synth) synth.cancel(); });
+  function read1(t, go) {
+    if (!reader()) return go();
+    var u = new SpeechSynthesisUtterance(t), v = voice(EN ? 'en' : 'ar');
+    u.lang = v ? v.lang : EN ? 'en-US' : 'ar-SA'; if (v) u.voice = v; u.rate = .8; u.pitch = 1.6; u.onend = go; u.onerror = go;
+    window.__kanzUtter = u; synth.speak(u);          /* held here: Safari forgets an utterance nobody keeps */
+  }
+  window.addEventListener('pagehide', hush);
   if (synth && synth.getVoices) synth.getVoices();
   var ctx = null;
   function tone(notes) {
@@ -141,10 +151,10 @@
     },
     find: function (c, done) {
       rounds(mix(c.w).slice(0, 4), function (w, go) {
-        var t = tx('أَيْنَ ' + the(w) + '؟', 'Where is ' + the(w) + '?'); ask(t);
+        var t = tx('أَيْنَ ' + the(w) + '؟', 'Where is ' + the(w) + '?'), said = EN ? [t] : ['أَيْنَ الصُّورَة؟', spk(w)]; ask(t, said);
         if (!canSay()) { var hint = card(w, 'div', 'hint'); stage.append(hint); }       /* a phone with no voice shows what to look for */
         var opts = mix([w].concat(mix(c.w.filter(function (x) { return x !== w; })).slice(0, kg === 'kg2' ? 3 : 2))), g = h('div', 'pickbig'), ok = false;
-        opts.forEach(function (o) { var b = card(o, 'button'); b.onclick = function () { if (ok) return; if (o !== w) { nope(b); say([spk(o), t], false); return; } ok = true; ding(); b.classList.add('yes', 'hop'); sayWord(o); wait(1500, go); }; g.append(b); });
+        opts.forEach(function (o) { var b = card(o, 'button'); b.onclick = function () { if (ok) return; if (o !== w) { nope(b); say([spk(o), 250].concat(said), false); return; } ok = true; ding(); b.classList.add('yes', 'hop'); sayWord(o); wait(1500, go); }; g.append(b); });
         stage.append(g);
       }, done);
     },
@@ -168,7 +178,7 @@
     },
     puzzle: function (c, done) {
       rounds(mix(c.w).slice(0, 2), function (w, go) {
-        ask(tx('رَكِّبِ الصُّورَة: ' + the(w), 'Put ' + the(w) + ' together'));
+        ask(tx('رَكِّبِ الصُّورَة: ' + the(w), 'Put ' + the(w) + ' together'), EN ? 0 : ['رَكِّبِ الصُّورَة', spk(w)]);
         function part(i, cls) { var m = img(w, false); m.style.left = i % 2 ? '-100%' : '0'; m.style.top = i > 1 ? '-100%' : '0'; if (cls) m.className = cls; return m; }
         var cells = [0, 1, 2, 3].map(function (i) { var x = h('button', 'cell', [part(i, 'ghost')]); x.i = i; x.setAttribute('aria-label', tx('مكان', 'place') + ' ' + num(i + 1)); return x; }), left = 4;
         var ps = mix([0, 1, 2, 3]).map(function (i) { var x = h('button', 'piece drag', [part(i)]); x.i = i; x.setAttribute('aria-label', tx('قطعة', 'piece') + ' ' + num(i + 1)); return x; });
@@ -185,7 +195,7 @@
       A.w = mix(A.w).slice(0, 3);
       if (two) { B = mk(c.l[1]); B.w = mix(B.w).slice(0, 3); } else B = { tag: [img(W.box), h('span', '', [tx('حَرْفٌ آخَر', 'other')])], label: tx('حَرْفٌ آخَر', 'another letter'), w: mix(LETTERABLE.filter(function (w) { return first(w) !== c.l[0]; })).slice(0, 3) };
       var t = two ? tx('بِأَيِّ حَرْفٍ تَبْدَأُ الْكَلِمَة؟', 'Which letter does it start with?') : tx('مَا الَّذِي يَبْدَأُ بِحَرْفِ ' + (EN ? '' : V.theLetter(c.l[0])) + '؟', 'What starts with ' + c.l[0] + '?');
-      baskets([A, B], t, [t], done, true);
+      baskets([A, B], t, two || EN ? [t] : ['أَيُّ صُورَةٍ تَبْدَأُ بِهَذَا الْحَرْف؟', letName(c.l[0])], done, true);
     },
     order: function (c, done) {
       var w = c.w, at = 0; ask(tx('رَتِّبِ الصُّوَر. مَا الْأَوَّل؟', 'What comes first?'));
@@ -193,19 +203,19 @@
       var ps = mix(w).map(function (x) { var b = card(x, 'button'); b.onclick = function () { if (b.classList.contains('gone')) return; if (x !== w[at]) { nope(b); return; } ding(); b.classList.add('gone'); slots[at].append(img(x)); slots[at].classList.add('full', 'hop'); at++; if (at < w.length) say([spk(x), tx('وَمَاذَا بَعْدَ ذَلِك؟', 'What next?')], false); else { say(spk(x), false); wait(1600, done); } }; return b; });
       stage.append(h('div', 'slots', slots), h('div', 'pool', ps));
     },
-    trace: function (c, done) { rounds(c.t.map(function (t, i) { return [t, c.say[i]]; }), function (x, go) { ask(tx('اُكْتُبْ بِإِصْبَعِك: ' + x[0], 'Trace it: ' + x[0]), EN ? 'Trace ' + x[1] : 'اُكْتُبْ بِإِصْبَعِك: ' + x[1]); tracer(x[0], function () { ding(); say(x[1], false); wait(1300, go); }); }, done); },
+    trace: function (c, done) { rounds(c.t.map(function (t, i) { return [t, c.say[i]]; }), function (x, go) { ask(tx('اُكْتُبْ بِإِصْبَعِك: ' + x[0], 'Trace it: ' + x[0]), EN ? 'Trace ' + x[1] : ['اُكْتُبْ بِإِصْبَعِك', x[1]]); tracer(x[0], function () { ding(); say(x[1], false); wait(1300, go); }); }, done); },
     count: function (c, done) {
       rounds(c.n, function (n, go) {
         var tally = h('div', 'tally', [num(0)]);
         if (!n) { ask(tx('الطَّبَقُ فَارِغ. هَذَا صِفْر', 'The plate is empty. This is zero')); var z = card(W.plate, 'button', 'one'); z.onclick = function () { ding(); say(numWord(0), false); wait(1100, go); }; stage.append(tally, z); return; }
-        ask(tx('هَيَّا نَعُدّ. اِلْمِسْ كُلَّ وَاحِدَة', 'Tap each one and count')); var k = 0, w = mix(words('apple ball star duck strawberry fish'))[0];
+        ask(tx('هَيَّا نَعُدّ. اِلْمِسْ كُلَّ وَاحِدَة', 'Tap each one and count'), EN ? 0 : 'هَيَّا نَعُدُّ مَعًا'); var k = 0, w = mix(words('apple ball star duck strawberry fish'))[0];
         var g = h('div', 'tray' + (n < 6 ? ' few' : ''), range(1, n).map(function () { var b = h('button', 'drag', [img(w)]); b.setAttribute('aria-label', name(w)); b.onclick = function () { if (b.disabled) return; b.disabled = true; b.style.opacity = .35; k++; pop(); tally.textContent = num(k); say(numWord(k), false); if (k === n) { ding(); wait(1500, go); } }; return b; }));
         stage.append(tally, g);
       }, done);
     },
     pop: function (c, done) {
       rounds(c.n, function (n, go) {
-        ask(tx('فَرْقِعْ ' + V.some(n, 'balloon') + ' (' + num(n) + ')', 'Pop ' + n + (n > 1 ? ' balloons' : ' balloon')), tx('فَرْقِعْ ' + V.some(n, 'balloon'), 0));
+        ask(tx('فَرْقِعْ ' + V.some(n, 'balloon') + ' (' + num(n) + ')', 'Pop ' + n + (n > 1 ? ' balloons' : ' balloon')), EN ? 0 : ['فَرْقِعِ الْبَالُونَات', numWord(n)]);
         var tally = h('div', 'tally', [num(0)]), air = h('div', 'air'), k = 0, tot = n + 2, cols = tot > 12 ? 5 : tot > 6 ? 4 : 3, rows = Math.ceil(tot / cols);
         range(0, tot - 1).forEach(function (i) {
           var b = h('button', 'bal', [img(W.balloon)]); b.setAttribute('aria-label', name(W.balloon)); b.style.left = (i % cols + .5) / cols * 100 - (rows > 3 ? 7 : 12) + '%'; b.style.top = Math.floor(i / cols) / rows * 92 + (i % 2 ? 4 : 0) + '%'; b.style.animationDelay = -i * .4 + 's'; if (rows > 3) b.style.width = '15%';
@@ -217,7 +227,7 @@
     },
     fill: function (c, done) {
       rounds(c.n, function (n, go) {
-        ask(tx('ضَعْ ' + V.some(n, 'apple') + ' فِي السَّلَّة (' + num(n) + ')', 'Put ' + n + (n > 1 ? ' apples' : ' apple') + ' in the basket'), tx('ضَعْ ' + V.some(n, 'apple') + ' فِي السَّلَّة', 0));
+        ask(tx('ضَعْ ' + V.some(n, 'apple') + ' فِي السَّلَّة (' + num(n) + ')', 'Put ' + n + (n > 1 ? ' apples' : ' apple') + ' in the basket'), EN ? 0 : ['ضَعِ التُّفَّاحَ فِي السَّلَّة', numWord(n)]);
         var k = 0, tally = h('div', 'tally', [num(0)]), box = h('button', 'crate'), it = range(1, n + 2).map(function () { var b = h('button', 'drag', [img(W.apple)]); b.setAttribute('aria-label', name(W.apple)); return b; });
         box.setAttribute('aria-label', tx('السلة', 'basket')); stage.append(tally, box, h('div', 'tray', it));
         drags(it, [box], function () { return k < n; }, function (e) { e.remove(); box.append(img(W.apple, false)); k++; tally.textContent = num(k); say(numWord(k), false); if (k === n) { box.dataset.full = 1; wait(1500, go); } });
@@ -226,14 +236,14 @@
     add: function (c, done) {
       rounds([0, 1, 2], function (r, go) {
         var s = 2 + Math.floor(Math.random() * (c.max - 1)), a = 1 + Math.floor(Math.random() * (s - 1)), b = s - a, w = mix(words('apple strawberry orange ball star'))[0];
-        ask(tx('كَمِ الْمَجْمُوع؟', 'How many altogether?'), [numWord(a), tx('زَائِد ' + numWord(b), 'and ' + b), tx('كَمِ الْمَجْمُوع؟', 'How many altogether?')]);
+        ask(tx('كَمِ الْمَجْمُوع؟', 'How many altogether?'), (EN ? [numWord(a), 'and ' + b] : [numWord(a), 'زَائِد', numWord(b)]).concat([tx('كَمِ الْمَجْمُوع؟', 'How many altogether?')]));
         stage.append(h('div', 'heap', [heap(w, a), h('b', '', ['+']), heap(w, b)])); choose(s, c.max, go);
       }, done);
     },
     take: function (c, done) {
       rounds([0, 1, 2], function (r, go) {
         var a = 2 + Math.floor(Math.random() * (c.max - 1)), b = 1 + Math.floor(Math.random() * (a - 1)), k = 0;
-        ask(tx('طَيِّرْ ' + V.some(b, 'sparrow') + ' (' + num(b) + ')', 'Let ' + b + (b > 1 ? ' birds' : ' bird') + ' fly away'), tx('طَيِّرْ ' + V.some(b, 'sparrow'), 0));
+        ask(tx('طَيِّرْ ' + V.some(b, 'sparrow') + ' (' + num(b) + ')', 'Let ' + b + (b > 1 ? ' birds' : ' bird') + ' fly away'), EN ? 0 : ['طَيِّرِ الْعَصَافِير', numWord(b)]);
         var g = h('div', 'in', range(1, a).map(function () { var x = h('button', '', [img(W.sparrow)]); x.setAttribute('aria-label', name(W.sparrow)); x.onclick = function () { if (k >= b || x.disabled) return; x.disabled = true; x.className = 'away'; k++; pop(); say(numWord(k), false); if (k === b) wait(1000, function () { stage.querySelector('.ask').textContent = tx('كَمْ بَقِيَ؟', 'How many are left?'); say(tx('كَمْ بَقِيَ؟', 'How many are left?')); choose(a - b, c.max, go); }); }; return x; }));
         g.classList.add('birds'); stage.append(h('div', 'heap', [g]));
       }, done);

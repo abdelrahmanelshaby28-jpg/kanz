@@ -600,6 +600,7 @@ self.addEventListener("fetch", event => {
   const isLive = req.mode === "navigate" ||
     url.pathname.endsWith("/content/catalog.js") ||
     url.pathname.endsWith("/about.html") ||
+    /\/play\/(trip|lvl)\/[^/]+\.(js|css)$/.test(url.pathname) ||
     url.pathname.endsWith("/assets/app.js") ||
     url.pathname.endsWith("/assets/style.css");
   if (isLive) {
