@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225jm";
+window.BUILD = "20261225jn";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6900,4 +6900,43 @@ window.CATALOG = [
   var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
   if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الفرنساوي: الدرسان ٥ و٦ (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Premiere_langue_francaise_SB_Sec3.pdf — Champion 3, Livre de l'élève، وزارة التربية والتعليم ٢٠٢٦/٢٠٢٧.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: الدرس ٥ مطبوع ٢٠ = PDF ٢١ · الدرس ٦ مطبوع ٢٤ = PDF ٢٥ · Bilan 1 مطبوع ٢٩ = PDF ٣٠).
+// الدرس ٥: ص٢٠–٢٣ · الدرس ٦: ص٢٤–٢٧ + Bilan 1 ص٢٨–٢٩. الباتش إضافي فقط وidempotent.
+(function () {
+  var rows = [
+    { id: "s3-french-5-1", file: "s3-french-5-1.js", unit: "Unité 1 — ص٢٠–٢٣", title: "Leçon 5 — La ligne des Cévennes · l'environnement (le subjonctif présent)" },
+    { id: "s3-french-6-1", file: "s3-french-6-1.js", unit: "Unité 1 — ص٢٤–٢٩", title: "Leçon 6 — Protection des animaux sauvages · Après la tempête · Bilan 1" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — علم الاجتماع: الدرس الناقص ٢-٥ (٢٥ ديسمبر ٢٠٢٦) =====================
+// إضافة درس واحد إلى LESSONS["s3/soc"] مع الحفاظ على الـ١١ الموجودين (إضافي فقط، idempotent).
+(function () {
+  var rows = [
+    { id: "s3-soc-2-5", file: "s3-soc-2-5.js", unit: "الوحدة ٢: قضايا التنمية — ص١٠١", title: "علم الاجتماع: تقويم الوحدة الثانية" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/soc"]) ? LESSONS["s3/soc"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/soc"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "psychology"; })[0];
+  if (!sub) return;
+  sub.name = "علم النفس والاجتماع";
+  sub.lessons = (LESSONS["s3/psychology"] || []).concat(LESSONS["s3/soc"]);
+  sub.note = "كتاب علم النفس والاجتماع لتالتة ثانوي: ١٠ فصول في علم النفس + الوحدات الثلاث في علم الاجتماع (النظرية والتفاعل والظاهرة الاجتماعية، وقضايا التنمية: الثقافة والعمل التطوعي والعمل الحر، وقضايا معاصرة: البحوث والعولمة والتطرف) — " + sub.lessons.length + " درسًا.";
 })();
