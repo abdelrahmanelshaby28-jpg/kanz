@@ -885,4 +885,59 @@
   });
 
 
+  /* ---------- kg1-ar-61  حرف الذال ( ذ ) ---------- */
+  L.push({
+    id: 'kg1-ar-61',
+    letter: '',
+    title: 'حرف الذال ( ذ )',
+    lesson: '../l/kg1-ar-61/',
+    questions: [
+      { kind: 'letter', letter: 'ذ', glyphImg: 'img/letters/thal-big.png', glyphH: 50, choices: [
+        W('ذئب', true), W('فيل'), W('قبعة')
+      ]},
+      { kind: 'letter', letter: 'ذ', glyphImg: 'img/letters/thal-big.png', glyphH: 50, choices: [
+        W('ذرة', true), W('فراولة'), W('لوحة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-69  حرف الصاد ( ص ) ---------- */
+  L.push({
+    id: 'kg1-ar-69',
+    letter: '',
+    title: 'حرف الصاد ( ص )',
+    lesson: '../l/kg1-ar-69/',
+    questions: [
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صقر', true), W('فيل'), W('قبعة')
+      ]},
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صاروخ', true), W('فراولة'), W('لوحة')
+      ]},
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صندوق', true), W('سرير'), W('فأس')
+      ]},
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صابون', true), W('أذن'), W('قطار')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-71  حرف الضاد ( ض ) ---------- */
+  L.push({
+    id: 'kg1-ar-71',
+    letter: '',
+    title: 'حرف الضاد ( ض )',
+    lesson: '../l/kg1-ar-71/',
+    questions: [
+      { kind: 'letter', letter: 'ض', glyphImg: 'img/letters/dad-big.png', glyphH: 50, choices: [
+        W('ضفدع', true), W('فيل'), W('قبعة')
+      ]}
+    ]
+  });
+
+
+
 })(typeof window !== 'undefined' ? window : globalThis);
