@@ -1,0 +1,192 @@
+/* Kanz math play — round generator (block 1).
+ *
+ * Source of truth: the site's own lesson files (content/lessons/kg1-ma*.js).
+ * For each lesson it takes that lesson's own "which group has N" questions
+ * (أيّ مجموعة فيها ٣ 🍎؟), reads the target count and the distractors off them,
+ * and maps the question's own object to a picture that exists in play/img/lib.
+ *
+ * Nothing here invents a number. Every count is the lesson's own.
+ * The picture is the library's picture of the site's own object; where the
+ * library has no single-object picture of it (balloon, cookie, donut, a bunch
+ * of bananas) the round keeps the lesson's count and shows another single
+ * object, and the substitution is recorded in `sub`/`was` and in README.md.
+ *
+ * Run: node tools/gen.js   (from the repo root; writes play/math/data.js)
+ */
+const fs = require('fs');
+const path = require('path');
+
+const store = {};
+globalThis.window = globalThis;
+globalThis.registerLesson = d => { store[d.id] = d; };
+for (const f of ['kg1-ma.js', 'kg1-ma-b.js', 'kg1-ma-t2.js']) {
+  new Function(fs.readFileSync(path.join(__dirname, '../../../content/lessons', f), 'utf8'))();
+}
+
+const EMO = /[\u{1F300}-\u{1FAFF}\u2600-\u27BF\u2B00-\u2BFF]/gu;
+const digits = '٠١٢٣٤٥٦٧٨٩';
+const num = s => {
+  const m = String(s).match(/[0-9٠-٩]+/);
+  return m ? Number(m[0].replace(/[٠-٩]/g, c => digits.indexOf(c))) : null;
+};
+const emojiOf = s => (String(s).match(EMO) || [])[0] || '';
+const countEmoji = s => (String(s).match(EMO) || []).length;
+
+/* the site's object -> the library's picture of the same thing */
+const MAP = {
+  '🍎': { obj: 'apple' },
+  '🍓': { obj: 'strawberry' },
+  '🍇': { obj: 'grapes' },
+  '⭐': { obj: 'star' },
+  '🌸': { obj: 'gerbera' },
+  '🐟': { obj: 'fish' },
+  '🐤': { obj: 'chick' },
+  '🐞': { obj: 'ladybug' },
+  '⚽': { obj: 'ball' },
+  '🚗': { obj: 'car' },
+  '🦋': { obj: 'butterfly' },
+  '🐱': { obj: 'cat' },
+  '🌙': { obj: 'moon' },
+  '🍋': { obj: 'lemon' },
+  '🐢': { obj: 'turtle' },
+  '🐝': { obj: 'bee' },
+  '🎈': { obj: 'ball', sub: 'balloon' },
+  '🍪': { obj: 'cake', sub: 'cookie' },
+  '🍩': { obj: 'gift', sub: 'donut' },
+  '🍌': { obj: 'peach', sub: 'banana bunch' }
+};
+
+/* the pictures a round may show, from play/math/img (the library picture with
+   its paper pushed to pure white - see tools/prep_img.py). Every one is a
+   SINGLE object in one picture:
+   a file that shows several things (a bunch of bananas, three blocks, a stack
+   of books, a pair of shoes) can never be counted by copying it. */
+const OBJECTS = {
+  apple:      { file: 'img/apple.png',      ar: 'تفاحة' },
+  strawberry: { file: 'img/strawberry.png', ar: 'فراولة' },
+  grapes:     { file: 'img/grapes.png',     ar: 'عنب' },
+  lemon:      { file: 'img/lemon.png',      ar: 'ليمون' },
+  peach:      { file: 'img/peach.png',      ar: 'خوخ' },
+  star:       { file: 'img/star.png',       ar: 'نجم' },
+  gerbera:    { file: 'img/gerbera.png',    ar: 'زهرة' },
+  fish:       { file: 'img/fish.png',       ar: 'سمكة' },
+  chick:      { file: 'img/chick.png',      ar: 'صوص' },
+  ladybug:    { file: 'img/ladybug.png',    ar: 'حشرة' },
+  bee:        { file: 'img/bee.png',        ar: 'نحلة' },
+  butterfly:  { file: 'img/butterfly.png',  ar: 'فراشة' },
+  turtle:     { file: 'img/turtle.png',     ar: 'سلحفاة' },
+  cat:        { file: 'img/cat.png',        ar: 'قطة' },
+  rabbit:     { file: 'img/rabbit.png',     ar: 'أرنب' },
+  ball:       { file: 'img/ball.png',       ar: 'كرة' },
+  car:        { file: 'img/car.png',        ar: 'سيارة' },
+  cake:       { file: 'img/cake.png',       ar: 'كعكة' },
+  gift:       { file: 'img/gift.png',       ar: 'هدية' },
+  crown:      { file: 'img/crown.png',      ar: 'تاج' },
+  moon:       { file: 'img/moon.png',       ar: 'قمر' },
+  bell:       { file: 'img/bell.png',       ar: 'جرس' },
+  key:        { file: 'img/key.png',        ar: 'مفتاح' },
+  cup:        { file: 'img/cup.png',        ar: 'كوب' },
+  candle:     { file: 'img/candle.png',     ar: 'شمعة' },
+  tree:       { file: 'img/tree.png',       ar: 'شجرة' },
+  cloud:      { file: 'img/cloud.png',      ar: 'غيمة' }
+};
+
+const PLAN = [
+  { id: 'kg1-ma-1', rounds: 5 },
+  { id: 'kg1-ma-2', rounds: 5 },
+  { id: 'kg1-ma-4', rounds: 5 }
+];
+const BUILD = process.env.KANZ_BUILD || '20261225m1';
+
+function build(plan) {
+  const d = store[plan.id];
+  if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
+  const qs = (d.levels || []).flatMap(l => l.questions || [])
+    .filter(q => /أيّ مجموعة/.test(q.q || ''));
+  const cands = [];
+  for (const q of qs) {
+    const n = num(q.q);
+    const em = emojiOf(q.q);
+    const m = MAP[em];
+    const counts = (q.o || []).map(countEmoji);
+    if (!n || !m || counts.length !== 4) continue;
+    if (counts.filter(c => c === n).length !== 1) continue;
+    if (counts.some(c => c < 1 || c > 10)) continue;
+    cands.push({ n, em, counts, obj: m.obj, sub: m.sub || '' });
+  }
+  const byN = {};
+  for (const c of cands) (byN[c.n] = byN[c.n] || []).push(c);
+  const ns = Object.keys(byN).map(Number).sort((a, b) => a - b);
+  const picked = [];
+  const usedObj = new Set();
+  let guard = 0;
+  while (picked.length < plan.rounds && guard++ < 500) {
+    let added = false;
+    for (const n of ns) {
+      if (picked.length >= plan.rounds) break;
+      const pool = byN[n].filter(c => picked.indexOf(c) < 0).sort((a, b) => (a.sub ? 1 : 0) - (b.sub ? 1 : 0));
+      if (!pool.length) continue;
+      const best = pool.filter(c => !usedObj.has(c.obj))[0] || pool[0];
+      picked.push(best); usedObj.add(best.obj); added = true;
+    }
+    if (!added) break;
+  }
+  const rounds = picked.map(c => {
+    const ds = c.counts.filter(x => x !== c.n)
+      .sort((a, b) => (Math.abs(a - c.n) - Math.abs(b - c.n)) || (a - b));
+    const r = { n: c.n, obj: c.obj, opts: [c.n, ds[0], ds[1]], from: c.em };
+    if (c.sub) { r.sub = 1; r.was = c.sub; }
+    return r;
+  });
+  if (rounds.length < 3) throw new Error(plan.id + ': fewer than 3 rounds - do not ship it');
+  return { id: plan.id, title: d.title, lang: d.lang || 'ar', rounds };
+}
+
+const lessons = PLAN.map(build);
+const used = new Set();
+lessons.forEach(l => l.rounds.forEach(r => used.add(r.obj)));
+const objects = {};
+[...used].sort().forEach(k => { objects[k] = OBJECTS[k]; });
+
+const objLines = Object.keys(objects).sort().map(k =>
+  `    ${k}: { file: '${objects[k].file}', ar: '${objects[k].ar}' }`).join(',\n');
+const lessonLines = lessons.map(l => {
+  const rounds = l.rounds.map(r => {
+    const extra = r.sub ? `, sub: 1, was: '${r.was}'` : '';
+    return `      { n: ${r.n}, obj: '${r.obj}', opts: [${r.opts.join(', ')}], from: '${r.from}'${extra} }`;
+  }).join(',\n');
+  return `    { id: '${l.id}', title: '${l.title}', lang: '${l.lang}', rounds: [\n${rounds}\n    ] }`;
+}).join(',\n');
+
+const head = `/* Kanz math play — counting rounds.
+ *
+ * GENERATED by play/math/tools/gen.js from the site's own lesson files
+ * (content/lessons/kg1-ma*.js). Do not hand-edit: change the generator or the
+ * site lesson and regenerate.
+ *
+ * Each round is one of the lesson's own questions, "أيّ مجموعة فيها N؟":
+ *   n    the count the child must find (the lesson's own target)
+ *   obj  the picture shown in all three cards of the round (see objects)
+ *   opts three counts, exactly one of them equals n. The answer is stored first
+ *        here and math.js shuffles the three at run time, every round, so the
+ *        child cannot learn the position instead of the count.
+ *   from the object the site's own question used
+ *   sub  set when the library has no single-object picture of that object: the
+ *        round keeps the lesson's own count and shows another single object
+ */
+window.KANZ_MATH = {
+  build: '${BUILD}',
+  objects: {
+${objLines}
+  },
+  lessons: [
+${lessonLines}
+  ]
+};
+`;
+fs.writeFileSync(path.join(__dirname, '../data.js'), head);
+console.log('wrote play/math/data.js — ' + lessons.length + ' lessons, ' +
+  lessons.reduce((s, l) => s + l.rounds.length, 0) + ' rounds, ' + used.size + ' pictures');
+for (const l of lessons) {
+  console.log(' ' + l.id + ' ' + l.title + ' -> ' + l.rounds.map(r => r.n + ':' + r.obj + (r.sub ? '*' : '')).join(' '));
+}

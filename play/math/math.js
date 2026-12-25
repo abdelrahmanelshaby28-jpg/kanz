@@ -1,0 +1,350 @@
+/* Kanz — وضع اللعب للرياضيات: العدّ بالصور.
+ *
+ * One big numeral in the card on top. Under it three cards, each holding that
+ * many copies of the same picture. The child taps the card whose count is the
+ * numeral. Before the answer the cards are pictures only; on ANY tap all three
+ * counts appear complete, right or wrong. No red X, one big next button.
+ *
+ * The three choices are shuffled at run time on every round (data.js stores the
+ * answer first), so the child cannot learn the position instead of the count.
+ */
+(function () {
+  'use strict';
+
+  var D = window.KANZ_MATH || { lessons: [] };
+  var ROUND = 5;
+  var STAR_PATH = 'M12 2.6l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.7 6.1 20.8l1.2-6.6L2.5 9.6l6.6-.9z';
+  var DIG = '٠١٢٣٤٥٦٧٨٩';
+  var WORD = {
+    ar: ['صفر', 'واحد', 'اثنان', 'ثلاثة', 'أربعة', 'خمسة', 'ستة', 'سبعة', 'ثمانية', 'تسعة', 'عشرة'],
+    en: ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
+  };
+
+  var params = new URLSearchParams(location.search);
+  var lesson = D.lessons.filter(function (l) { return l.id === params.get('lesson'); })[0] || D.lessons[0];
+  if (!lesson) return;
+  var LANG = lesson.lang === 'en' ? 'en' : 'ar';
+  var WORDS = WORD[LANG];
+  function digit(n) { return LANG === 'ar' ? String(n).replace(/\d/g, function (d) { return DIG[+d]; }) : String(n); }
+
+  var view = document.getElementById('view');
+  var starsEl = document.getElementById('stars');
+  var mascotEl = document.getElementById('mascot');
+  var nextBtn = document.getElementById('next');
+  var confettiEl = document.getElementById('confetti');
+  var exitEl = document.getElementById('exit');
+  var bottomEl = document.querySelector('.bottom');
+  var stageEl = document.querySelector('.stage');
+  var STILL = params.get('anim') === 'off';
+  if (STILL) document.documentElement.classList.add('still');
+
+  exitEl.href = '../../l/' + lesson.id + '/';
+  document.title = 'كنز — ' + lesson.title;
+
+  var rounds = lesson.rounds.slice(0, ROUND);
+  var order = [];          /* the shuffled three counts, one array per round */
+  var state = { i: 0, total: rounds.length, stars: 0, solved: false, done: false };
+  var locked = false;
+
+  /* ---- shuffle: the three choices, every round, at run time ---- */
+  function shuffle(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function orderFor(i) {
+    if (!order[i]) order[i] = shuffle(rounds[i].opts);
+    return order[i];
+  }
+
+  /* ================= art ================= */
+  function mascotSVG(party) {
+    return '' +
+      '<svg viewBox="0 0 100 100" aria-hidden="true">' +
+        '<ellipse cx="50" cy="95" rx="24" ry="4.5" fill="rgba(43,33,64,.10)"/>' +
+        (party ? '<path d="M38 24 L50 1 L62 24 Z" fill="#6c3ce9"/><path d="M38 24 L50 1 L50 24 Z" fill="#8b5cf6"/>' +
+                 '<circle cx="50" cy="2" r="4.5" fill="#ffc23d"/>' : '') +
+        '<circle cx="32" cy="26" r="8.5" fill="#57c2b3"/><circle cx="68" cy="26" r="8.5" fill="#57c2b3"/>' +
+        '<circle cx="32" cy="26" r="4" fill="#7ad3c9"/><circle cx="68" cy="26" r="4" fill="#7ad3c9"/>' +
+        '<circle cx="50" cy="56" r="31" fill="#7ad3c9"/>' +
+        '<circle cx="50" cy="56" r="31" fill="none" stroke="#57c2b3" stroke-width="2"/>' +
+        '<circle cx="40" cy="52" r="8.6" fill="#fff"/><circle cx="60" cy="52" r="8.6" fill="#fff"/>' +
+        '<circle cx="40.5" cy="53" r="4.2" fill="#2b2140"/><circle cx="59.5" cy="53" r="4.2" fill="#2b2140"/>' +
+        '<circle cx="42" cy="51" r="1.5" fill="#fff"/><circle cx="61" cy="51" r="1.5" fill="#fff"/>' +
+        '<circle cx="31" cy="63" r="4.6" fill="#ffb3c1" opacity=".85"/><circle cx="69" cy="63" r="4.6" fill="#ffb3c1" opacity=".85"/>' +
+        '<path class="mouth-idle" d="M43 66 Q50 72 57 66" fill="none" stroke="#2b2140" stroke-width="2.6" stroke-linecap="round"/>' +
+        '<path class="mouth-happy" d="M41 64 Q50 78 59 64 Z" fill="#2b2140"/>' +
+        '<ellipse class="mouth-soft" cx="50" cy="69" rx="6.5" ry="7.5" fill="#2b2140"/>' +
+        '<rect class="arm-l" x="7" y="61" width="11" height="7" rx="3.5" fill="#57c2b3"/>' +
+        '<rect class="arm-r" x="82" y="61" width="11" height="7" rx="3.5" fill="#57c2b3"/>' +
+      '</svg>';
+  }
+  function starSVG(on) {
+    return '<svg viewBox="0 0 24 24"><path class="st' + (on ? ' on' : '') + '" d="' + STAR_PATH + '"/></svg>';
+  }
+  var ICONS = {
+    next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+    play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>',
+    again: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4.5V10h-5.4"/></svg>',
+    check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4.5 4.5L19 7"/></svg>'
+  };
+  function setIcon(name) { nextBtn.innerHTML = ICONS[name]; }
+
+  function paintStars() {
+    var html = '';
+    for (var i = 0; i < state.total; i++) html += starSVG(i < state.stars);
+    starsEl.innerHTML = html;
+  }
+  function lightStar(i) {
+    var p = starsEl.children[i] && starsEl.children[i].querySelector('.st');
+    if (p) p.classList.add('on');
+  }
+  function heroMode(on) {
+    stageEl.classList.toggle('hero-mode', !!on);
+    if (on) bottomEl.classList.add('no-mascot');
+    else bottomEl.classList.remove('no-mascot');
+  }
+  function partyBits(n) {
+    var out = '';
+    var spots = [[8,12],[22,6],[38,18],[54,7],[70,15],[86,9],[13,44],[30,62],[88,40],[78,66],[6,72],[46,84],[64,80],[92,78]];
+    var cols = ['#ffc23d','#6c3ce9','#17a673','#ff7a9c','#3b82f6','#f97316'];
+    for (var i = 0; i < (n || spots.length); i++) {
+      var sp = spots[i % spots.length];
+      out += '<i style="left:' + sp[0] + '%;top:' + sp[1] + '%;background:' + cols[i % cols.length] +
+        ';transform:rotate(' + (i * 47 % 180) + 'deg)"></i>';
+    }
+    return out;
+  }
+
+  /* ================= the counting card ================= */
+  /* N copies of one picture, laid out in rows of five (the ten-frame the KG
+     book uses), filled from the top row. The count is literally the number of
+     <img> in the card, so it cannot drift from what the child sees. */
+  function gridHTML(objKey, count) {
+    var o = D.objects[objKey];
+    if (!o) throw new Error('math play: unknown picture ' + objKey);
+    /* rows of at most five, and every row full: 6 is 3+3, 7 is 4+3, 10 is 5+5.
+       A half-empty row (5+1) leaves one picture stranded at the edge of the
+       card and makes the child recount the row to see whether it counts. */
+    var rows = Math.max(1, Math.ceil(count / 5));
+    var cols = Math.max(1, Math.ceil(count / rows));
+    var cells = '';
+    for (var i = 0; i < count; i++) cells += '<img src="' + o.file + '" alt="" draggable="false">';
+    return '<span class="cnt-grid" style="--cols:' + cols + ';--rows:' + rows + '">' + cells + '</span>';
+  }
+  function countHTML(c) {
+    return '<b>' + digit(c) + '</b><span>' + WORDS[c] + '</span>';
+  }
+
+  /* ================= screens ================= */
+  function renderStart() {
+    bottomEl.classList.add('no-mascot');
+    starsEl.style.visibility = 'hidden';
+    nextBtn.classList.remove('show');
+    nextBtn.classList.add('play', 'on');
+    nextBtn.setAttribute('aria-label', 'ابدأ اللعب');
+    setIcon('play');
+    heroMode(true);
+    view.innerHTML =
+      '<div class="hero">' +
+        '<div class="sunburst"></div>' +
+        '<div class="hero-mascot">' + mascotSVG() + '</div>' +
+      '</div>';
+    view.querySelector('.hero').appendChild(nextBtn);
+    mascotEl.className = 'mascot idle';
+    mascotEl.innerHTML = mascotSVG();
+    paintStars();
+  }
+
+  function renderQuestion() {
+    starsEl.style.visibility = '';
+    heroMode(false);
+    if (nextBtn.parentNode !== bottomEl) bottomEl.appendChild(nextBtn);
+    nextBtn.classList.remove('play', 'on', 'show');
+    nextBtn.setAttribute('aria-label', 'السؤال التالي');
+    setIcon('next');
+    var r = rounds[state.i];
+    var ord = orderFor(state.i);
+    view.innerHTML =
+      '<div class="prompt" id="prompt"><span class="plate">' +
+        '<span class="big">' + digit(r.n) + '</span></span></div>' +
+      '<div class="choices" id="choices">' + ord.map(function (c, k) {
+        return '<button class="card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+          '<span class="art">' + gridHTML(r.obj, c) + '</span>' +
+          '<span class="count">' + countHTML(c) + '</span></button>';
+      }).join('') + '</div>';
+    mascotEl.className = 'mascot idle';
+    mascotEl.innerHTML = mascotSVG();
+    paintStars();
+    locked = false;
+  }
+
+  function renderFinish() {
+    bottomEl.classList.add('no-mascot');
+    starsEl.style.visibility = 'hidden';
+    nextBtn.classList.remove('play', 'show');
+    nextBtn.classList.add('on');
+    nextBtn.setAttribute('aria-label', 'العب من جديد');
+    setIcon('again');
+    heroMode(true);
+    var html = '<div class="hero">' +
+      '<div class="sunburst"></div>' +
+      '<div class="party">' + partyBits(14) + '</div>' +
+      '<div class="hero-mascot cheer">' + mascotSVG(true) + '</div>' +
+      '<div class="finish-stars">';
+    for (var i = 0; i < state.total; i++) html += starSVG(true);
+    html += '</div></div>';
+    view.innerHTML = html;
+    view.querySelector('.hero').appendChild(nextBtn);
+    mascotEl.className = 'mascot happy';
+    mascotEl.innerHTML = mascotSVG(true);
+    paintStars();
+  }
+
+  /* ================= feedback ================= */
+  function burst(x, y, n) {
+    var colors = ['#ffc23d', '#6c3ce9', '#17a673', '#ff7a9c', '#3b82f6', '#f97316'];
+    for (var i = 0; i < (n || 20); i++) {
+      var el = document.createElement('i');
+      var ang = Math.random() * Math.PI * 2;
+      var dist = 60 + Math.random() * 140;
+      el.style.left = x + 'px';
+      el.style.top = y + 'px';
+      el.style.background = colors[i % colors.length];
+      el.style.setProperty('--dx', Math.cos(ang) * dist + 'px');
+      el.style.setProperty('--dy', (Math.sin(ang) * dist + 80) + 'px');
+      el.style.setProperty('--rot', (Math.random() * 720 - 360) + 'deg');
+      el.style.animationDelay = (Math.random() * 90) + 'ms';
+      confettiEl.appendChild(el);
+      (function (node) { setTimeout(function () { node.remove(); }, 1300); })(el);
+    }
+  }
+  function flyStar(fromEl, idx, done) {
+    var target = starsEl.children[idx];
+    if (!target || !fromEl.animate || STILL) { done(); return; }
+    var a = fromEl.getBoundingClientRect();
+    var b = target.getBoundingClientRect();
+    var x0 = a.left + a.width / 2, y0 = a.top + a.height / 2;
+    var dx = (b.left + b.width / 2) - x0, dy = (b.top + b.height / 2) - y0;
+    var el = document.createElement('div');
+    el.className = 'fly-star';
+    el.innerHTML = '<svg viewBox="0 0 24 24"><path class="st" d="' + STAR_PATH + '"/></svg>';
+    el.style.left = x0 + 'px';
+    el.style.top = y0 + 'px';
+    document.body.appendChild(el);
+    var anim = el.animate([
+      { transform: 'translate(0,0) scale(.6) rotate(-30deg)', opacity: .9 },
+      { transform: 'translate(' + dx * 0.55 + 'px,' + (dy * 0.55 - 70) + 'px) scale(1.45) rotate(160deg)', opacity: 1, offset: .55 },
+      { transform: 'translate(' + dx + 'px,' + dy + 'px) scale(.7) rotate(330deg)', opacity: 1 }
+    ], { duration: 520, easing: 'cubic-bezier(.35,.7,.3,1)' });
+    anim.onfinish = function () { el.remove(); done(); };
+  }
+  function markCorrect(card) {
+    card.classList.remove('wrong');
+    card.classList.add('correct', 'revealed');
+    card.style.opacity = '';
+    if (!card.querySelector('.badge')) {
+      var b = document.createElement('span');
+      b.className = 'badge';
+      b.innerHTML = ICONS.check;
+      card.appendChild(b);
+    }
+  }
+
+  /* ================= the one interaction ================= */
+  function pick(e) {
+    var card = e.target.closest('.card');
+    if (!card || locked) return;
+    var r = rounds[state.i];
+    var correct = Number(card.dataset.n) === r.n;
+
+    /* Every count appears the moment the child answers, right or wrong: the
+       point is that the child sees all three numbers, not that it learns it was
+       wrong. */
+    Array.prototype.forEach.call(view.querySelectorAll('.card'), function (c) {
+      c.classList.add('revealed');
+      c.setAttribute('aria-label', c.dataset.n);
+    });
+    var prompt = document.getElementById('prompt');
+    if (prompt) prompt.classList.add('solved');
+
+    if (correct) {
+      locked = true;
+      var idx = state.stars;
+      state.solved = true;
+      state.stars = idx + 1;
+      markCorrect(card);
+      Array.prototype.forEach.call(view.querySelectorAll('.card'), function (c) {
+        c.classList.add('done');
+      });
+      var rc = card.getBoundingClientRect();
+      burst(rc.left + rc.width / 2, rc.top + rc.height / 2);
+      mascotEl.className = 'mascot happy';
+      flyStar(card, idx, function () { lightStar(idx); });
+      setTimeout(function () { nextBtn.classList.add('show'); }, 340);
+    } else {
+      /* gentle: the card wobbles, dims, and comes back so it can be counted
+         again. No red, no X, nothing taken away. */
+      Array.prototype.forEach.call(view.querySelectorAll('.card.wrong'), function (c) {
+        c.classList.remove('wrong');
+      });
+      void card.offsetWidth;
+      card.classList.add('wrong');
+      setTimeout(function () { card.classList.remove('wrong'); }, 950);
+      mascotEl.classList.remove('encourage');
+      mascotEl.innerHTML = mascotSVG();
+      void mascotEl.offsetWidth;
+      mascotEl.className = 'mascot encourage';
+    }
+  }
+
+  function advance() {
+    if (state.done) {
+      state = { i: 0, total: rounds.length, stars: 0, solved: false, done: false };
+      order = [];
+      renderStart();
+      return;
+    }
+    state.solved = false;
+    if (state.i + 1 >= state.total) {
+      state.done = true;
+      renderFinish();
+      var r = view.getBoundingClientRect();
+      burst(r.left + r.width / 2, r.top + r.height * 0.42, 24);
+      setTimeout(function () { burst(r.left + r.width * 0.2, r.top + r.height * 0.3, 16); }, 420);
+      setTimeout(function () { burst(r.left + r.width * 0.8, r.top + r.height * 0.34, 16); }, 780);
+    } else {
+      state.i += 1;
+      renderQuestion();
+    }
+  }
+
+  /* ================= boot ================= */
+  function preload() {
+    var seen = {};
+    rounds.forEach(function (r) {
+      var o = D.objects[r.obj];
+      if (o && !seen[o.file]) { seen[o.file] = 1; var im = new Image(); im.src = o.file; }
+    });
+  }
+
+  view.addEventListener('click', function (e) {
+    if (e.target.closest('.card')) { pick(e); return; }
+  });
+  nextBtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    if (stageEl.classList.contains('hero-mode') && !state.done) {
+      /* the start button: into the first question */
+      nextBtn.classList.remove('on', 'play');
+      renderQuestion();
+      return;
+    }
+    advance();
+  });
+
+  preload();
+  renderStart();
+})();

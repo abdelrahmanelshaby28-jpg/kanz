@@ -1,0 +1,277 @@
+@font-face{
+  font-family:"Kanz Naskh";
+  src:url("../fonts/kanz-naskh.ttf") format("truetype");
+  font-weight:400 700;
+  font-display:block;
+}
+/* Kanz — وضع اللعب للرياضيات (counting play mode), phone-first, RTL.
+   Same family as play/play.css: same font, same cards, same one big button,
+   same character, no red X, nothing to read before the answer.
+
+   The screen: one big numeral in a card on top, then three cards under it, each
+   holding that many copies of the same picture. The child taps the card whose
+   count is the numeral. Nothing else is on the screen.
+
+   The three cards are stacked, not side by side: a card has to hold up to ten
+   pictures, and at 390 px wide three cards across give 115 px each, where ten
+   pictures come out at 22 px and cannot be counted. Stacked, each card is the
+   full width and the pictures land at 60-70 px, in rows of five like the
+   ten-frame the KG book uses. */
+:root{
+  /* the board is a light board, always: without this a phone in dark mode
+     flips the page and the white cards sit inside black boxes */
+  color-scheme: only light;
+  --bg:#fff8ec; --card:#fff; --ink:#2b2140;
+  --primary:#6c3ce9; --primary-dark:#4c22b8;
+  --sun:#ffc23d; --sun-dark:#f0a300;
+  --ok:#17a673; --ok-soft:#e3f8ee;
+  --line:#efe6d6;
+  --gap:9px;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:#fff8ec !important;color-scheme:only light}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;color-scheme:only light}
+body{
+  background-color:#fff8ec !important;
+  background-image:radial-gradient(120% 80% at 50% 0%, #fffdf7 0%, var(--bg) 55%, #ffeed3 100%);
+  color:var(--ink);
+  font-family:"Baloo Bhaijaan 2","Cairo","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  user-select:none; touch-action:manipulation;
+}
+.stage{
+  position:relative;
+  width:100%; max-width:460px; margin-inline:auto;
+  height:100vh; height:100dvh; height:100svh;
+  display:flex; flex-direction:column;
+  padding:calc(env(safe-area-inset-top,0px) + 8px) var(--gap) calc(env(safe-area-inset-bottom,0px) + 12px);
+  gap:var(--gap);
+}
+
+/* ---------- top bar: the five stars, and a quiet way out ---------- */
+.topbar{position:relative; flex:0 0 auto; height:46px; display:flex; align-items:center; justify-content:center}
+.stars{display:flex; gap:9px; align-items:center}
+.stars svg{width:32px;height:32px;display:block;overflow:visible}
+.stars .st{fill:#fff; stroke:#e8dcc4; stroke-width:2.2}
+.stars .st.on{fill:var(--sun); stroke:var(--sun-dark); animation:starPop .5s cubic-bezier(.2,1.6,.4,1); transform-origin:50% 50%}
+@keyframes starPop{0%{transform:scale(.3) rotate(-30deg)}55%{transform:scale(1.45) rotate(8deg)}100%{transform:scale(1)}}
+.exit{
+  position:absolute; inset-inline-start:0; top:2px;
+  width:42px;height:42px; display:grid;place-items:center;
+  border-radius:14px; background:rgba(255,255,255,.55); color:#b0a6c4;
+  text-decoration:none;
+}
+.exit svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- the question: one big numeral ---------- */
+.view{flex:1 1 auto; min-height:0; display:flex; flex-direction:column; gap:var(--gap)}
+.prompt{
+  position:relative; flex:0 0 auto; width:100%;
+  height:clamp(96px,17vh,140px);
+  display:flex; align-items:center; justify-content:center;
+  background:var(--card); border:3px solid var(--line); border-radius:30px;
+  box-shadow:0 8px 0 rgba(43,33,64,.07);
+  overflow:hidden;
+}
+.prompt::before{
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(58% 46% at 50% 44%, #fffdf5 0%, rgba(255,253,245,0) 72%);
+}
+/* the numeral sits on the same dashed number card the lesson page uses, so the
+   child meets the same token here as in the lesson. ١ and ٦ are thin strokes in
+   Naskh; on the plate they read as a number, not as a stray mark. */
+.prompt .plate{
+  position:relative; z-index:1;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  height:calc(100% - 14px); aspect-ratio:1 / 1; max-width:44vw;
+  padding:6px;
+  background:#fffdf8; border:3px dashed #c9b6ff; border-radius:26px;
+}
+.prompt .big{
+  font-family:"Kanz Naskh","Noto Naskh Arabic",sans-serif;
+  font-size:clamp(56px,12vh,96px); font-weight:700; line-height:1.05;
+  color:var(--ink);
+  transition:color .25s ease;
+}
+.prompt .bigword{
+  font-family:"Kanz Naskh","Noto Naskh Arabic",sans-serif;
+  font-size:clamp(17px,4.2vh,28px); font-weight:600; line-height:1.15;
+  color:#6b5f85; opacity:0; transform:translateY(4px);
+  transition:opacity .22s ease, transform .28s cubic-bezier(.2,1.5,.4,1);
+}
+.prompt.solved .big{color:var(--ok)}
+.prompt.solved .bigword{opacity:1; transform:none}
+
+/* ---------- the three cards ---------- */
+.choices{
+  flex:1 1 auto; min-height:0; width:100%;
+  display:grid; grid-template-columns:minmax(0,1fr);
+  grid-template-rows:repeat(3,minmax(0,1fr)); gap:var(--gap);
+}
+.card{
+  position:relative; min-height:0; width:100%;
+  background:var(--card); border:3px solid var(--line); border-radius:24px;
+  box-shadow:0 6px 0 rgba(43,33,64,.08);
+  padding:5px; display:grid; place-items:center;
+  cursor:pointer; overflow:hidden;
+  transition:transform .16s cubic-bezier(.2,1.4,.4,1), border-color .18s, background .18s, opacity .22s, box-shadow .18s;
+}
+.card .art{position:absolute; inset:0 0 32px; display:block; overflow:hidden; border-radius:21px 21px 0 0; background:#fff}
+.card:not(.revealed) .art{inset:0; border-radius:21px}
+/* the pictures of one card: rows of five, filled top row first, exactly N of
+   them and no more. The count is the DOM, not a drawing. */
+.cnt-grid{
+  display:grid; width:100%; height:100%; gap:2px; padding:2px;
+  grid-template-columns:repeat(var(--cols),minmax(0,1fr));
+  grid-template-rows:repeat(var(--rows),minmax(0,1fr));
+}
+.cnt-grid img{width:100%; height:100%; object-fit:contain; display:block; pointer-events:none}
+/* the pictures in img/ carry a pure white background (tools/prep_img.py), so a
+   row of ten reads as ten things on the white card and not as ten grey squares -
+   with no blend mode, which is what broke under a phone's forced dark mode */
+.card .count{
+  position:absolute; inset-inline:2px; bottom:2px; height:30px;
+  display:flex; align-items:center; justify-content:center; gap:7px;
+  direction:rtl;
+  opacity:0; transition:opacity .2s ease;
+}
+.card.revealed .count{opacity:1}
+.card .count b{
+  font-family:"Kanz Naskh","Noto Naskh Arabic",sans-serif;
+  font-size:24px; font-weight:700; line-height:30px; color:var(--ink);
+}
+.card .count span{
+  font-family:"Kanz Naskh","Noto Naskh Arabic",sans-serif;
+  font-size:19px; font-weight:600; line-height:30px; color:#6b5f85;
+}
+.card:active{transform:scale(.97)}
+.card.correct{
+  border-color:var(--ok); background:#fff;
+  transform:scale(1.02);
+  box-shadow:0 8px 0 rgba(23,166,115,.22), 0 0 0 5px rgba(23,166,115,.13);
+  animation:cardPop .5s cubic-bezier(.2,1.6,.4,1);
+}
+@keyframes cardPop{0%{transform:scale(1)}45%{transform:scale(1.06)}100%{transform:scale(1.02)}}
+.card .badge{
+  position:absolute; inset-block-start:6px; inset-inline-start:6px;
+  width:38px;height:38px;border-radius:50%;
+  background:var(--ok); display:grid;place-items:center;
+  box-shadow:0 3px 0 rgba(0,0,0,.12);
+  animation:badgeIn .4s .16s backwards cubic-bezier(.2,1.6,.4,1);
+}
+.card .badge svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+@keyframes badgeIn{0%{transform:scale(0) rotate(-40deg)}100%{transform:scale(1) rotate(0)}}
+/* no red X and no permanent punishment: a wrong card wobbles, dims for a
+   moment, then comes back so the child can count it again */
+.card.wrong{
+  transform:scale(.97);
+  border-color:#e8dcc4; background:#faf5ec;
+  animation:wobble .5s ease;
+}
+@keyframes wobble{0%,100%{transform:scale(.97) translateX(0) rotate(0)}
+  18%{transform:scale(.97) translateX(-6px) rotate(-1.2deg)}
+  42%{transform:scale(.97) translateX(6px) rotate(1.2deg)}
+  68%{transform:scale(.97) translateX(-4px) rotate(-.8deg)}}
+.card.wrong .art{opacity:.55; transition:opacity .25s}
+.card.done{pointer-events:none}
+
+/* ---------- floor: the character and the one big button ---------- */
+.bottom{flex:0 0 auto; min-height:min(108px,15dvh); display:flex; align-items:center; justify-content:space-between; padding-inline:2px}
+.bottom.no-mascot .mascot{visibility:hidden}
+.mascot{width:104px;height:104px;display:grid;place-items:center;transition:transform .3s cubic-bezier(.2,1.5,.4,1);transform-origin:50% 88%}
+.mascot svg{width:100%;height:100%;overflow:visible}
+.mascot .arm-l,.mascot .arm-r{transform-origin:50% 50%; transition:transform .25s ease}
+.mascot.idle svg{animation:bob 2.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.mascot.happy{transform:scale(1.12)}
+.mascot.happy svg{animation:jump .6s cubic-bezier(.2,1.5,.4,1)}
+@keyframes jump{0%{transform:translateY(0) scale(1)}35%{transform:translateY(-18px) scale(1.08) rotate(-4deg)}
+  65%{transform:translateY(-5px) scale(1.04) rotate(3deg)}100%{transform:translateY(0) scale(1)}}
+.mascot.encourage{transform:scale(1.18) rotate(-5deg)}
+.mascot.encourage svg{animation:tilt .9s ease}
+@keyframes tilt{0%,100%{transform:rotate(0)}22%{transform:rotate(-11deg)}52%{transform:rotate(8deg)}78%{transform:rotate(-4deg)}}
+.mouth-happy,.mouth-soft{display:none}
+.mascot.happy .mouth-idle,.mascot.encourage .mouth-idle{display:none}
+.mascot.happy .mouth-happy{display:block}
+.mascot.encourage .mouth-soft{display:block}
+.mascot.encourage .arm-l{transform:rotate(-38deg) translateY(-3px)}
+.mascot.encourage .arm-r{transform:rotate(38deg) translateY(-3px)}
+.mascot.happy .arm-l{transform:rotate(-58deg) translateY(-4px)}
+.mascot.happy .arm-r{transform:rotate(58deg) translateY(-4px)}
+
+.next{
+  width:94px;height:94px; border:0; border-radius:50%;
+  background:linear-gradient(180deg,#8b5cf6,var(--primary) 55%,var(--primary-dark));
+  box-shadow:0 9px 0 #3a1a8f, 0 12px 24px rgba(76,34,184,.32);
+  color:#fff; display:grid; place-items:center;
+  opacity:0; transform:scale(.5); pointer-events:none;
+  transition:opacity .22s, transform .3s cubic-bezier(.2,1.6,.4,1);
+}
+.next.show{opacity:1; transform:scale(1); pointer-events:auto; animation:btnIn .5s cubic-bezier(.2,1.7,.4,1)}
+@keyframes btnIn{0%{transform:scale(.4)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
+.next.on{opacity:1; transform:scale(1); pointer-events:auto; transition:none; animation:none}
+.next:active{transform:scale(.93); box-shadow:0 4px 0 #3a1a8f}
+.next svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.next.play svg{fill:currentColor;stroke:none;width:40px;height:40px;margin-inline-start:6px}
+
+/* ---------- start & finish ---------- */
+.hero{position:relative; flex:1 1 auto; min-height:0; width:100%; display:grid; place-items:center; gap:22px; align-content:center}
+.stage.hero-mode .bottom{display:none}
+.hero .next{width:118px;height:118px}
+.hero .next svg{width:52px;height:52px}
+.next.play{position:relative}
+.next.play::after{
+  content:''; position:absolute; inset:-13px; border-radius:50%;
+  border:3px solid rgba(108,60,233,.30);
+  animation:pulse 2.1s ease-out infinite;
+}
+@keyframes pulse{0%{transform:scale(.9); opacity:.85}70%{transform:scale(1.22); opacity:0}100%{opacity:0}}
+.party{position:absolute; inset:0; pointer-events:none; overflow:hidden}
+.party i{position:absolute; width:11px; height:16px; border-radius:3px; opacity:.85}
+.hero-mascot{position:relative; width:min(58vw,240px); height:min(58vw,240px); animation:heroIn .55s cubic-bezier(.2,1.5,.4,1) backwards}
+@keyframes heroIn{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
+.hero-mascot svg{width:100%;height:100%;overflow:visible}
+.hero-mascot.cheer svg{animation:heroJump 1.6s ease-in-out infinite}
+@keyframes heroJump{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-14px) rotate(-4deg)}60%{transform:translateY(0) rotate(3deg)}}
+.sunburst{
+  position:absolute; width:min(92vw,380px); height:min(92vw,380px);
+  border-radius:50%; z-index:-1;
+  background:repeating-conic-gradient(from 0deg, rgba(255,194,61,.30) 0deg 11deg, rgba(255,194,61,0) 11deg 22deg);
+  -webkit-mask:radial-gradient(circle, #000 18%, rgba(0,0,0,.55) 42%, transparent 68%);
+  mask:radial-gradient(circle, #000 18%, rgba(0,0,0,.55) 42%, transparent 68%);
+  animation:spin 26s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.finish-stars{display:flex; gap:9px}
+.finish-stars svg{width:clamp(38px,11vw,54px);height:clamp(38px,11vw,54px);overflow:visible;animation:starPop .6s backwards cubic-bezier(.2,1.6,.4,1)}
+.finish-stars .st{fill:var(--sun); stroke:var(--sun-dark); stroke-width:2.2}
+.finish-stars svg:nth-child(1){animation-delay:.10s}
+.finish-stars svg:nth-child(2){animation-delay:.22s}
+.finish-stars svg:nth-child(3){animation-delay:.34s}
+.finish-stars svg:nth-child(4){animation-delay:.46s}
+.finish-stars svg:nth-child(5){animation-delay:.58s}
+
+/* ---------- confetti & the flying star ---------- */
+.confetti{position:absolute; inset:0; pointer-events:none; overflow:hidden; z-index:6}
+.confetti i{position:absolute; width:10px;height:14px;border-radius:3px; opacity:0; animation:burst 1s ease-out forwards}
+@keyframes burst{0%{opacity:1; transform:translate(0,0) rotate(0) scale(.7)}70%{opacity:1}
+  100%{opacity:0; transform:translate(var(--dx),var(--dy)) rotate(var(--rot)) scale(1)}}
+.fly-star{
+  position:fixed; z-index:7; width:42px;height:42px; margin:-21px 0 0 -21px;
+  pointer-events:none;
+}
+.fly-star svg{width:100%;height:100%;overflow:visible}
+.fly-star .st{fill:var(--sun); stroke:var(--sun-dark); stroke-width:2.2}
+
+@media (max-height:700px){
+  .bottom{min-height:86px}
+  .mascot{width:80px;height:80px}
+  .next{width:76px;height:76px}
+  .next svg{width:38px;height:38px}
+  .stars svg{width:28px;height:28px}
+  .topbar{height:40px}
+  .prompt{height:clamp(96px,19vh,150px)}
+}
+html.still *{animation:none !important; transition:none !important}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:.001s !important; animation-iteration-count:1 !important; transition-duration:.001s !important}
+}
