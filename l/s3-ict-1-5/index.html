@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تكنولوجيا المعلومات – الوحدة الأولى: التحويل من النظام العشري إلى النظام الثنائي — الصف الثالث الثانوي | كنز</title>
+<meta name="description" content="الدرس الخامس (ص١٦–١٧). خطوات التحويل من العشري إلى الثنائي: القسمة المتكررة على 2 حتى يصبح خارج القسمة صفرًا، ثم كتابة البواقي من آخر باقٍ إلى أوله. ومعنى LSB و MSB، ومثالان محلولا">
+<link rel="canonical" href="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s3-ict-1-5/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="كنز">
+<meta property="og:title" content="تكنولوجيا المعلومات – الوحدة الأولى: التحويل من النظام العشري إلى النظام الثنائي — الصف الثالث الثانوي | كنز">
+<meta property="og:description" content="الدرس الخامس (ص١٦–١٧). خطوات التحويل من العشري إلى الثنائي: القسمة المتكررة على 2 حتى يصبح خارج القسمة صفرًا، ثم كتابة البواقي من آخر باقٍ إلى أوله. ومعنى LSB و MSB، ومثالان محلولا">
+<meta property="og:image" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/og-image.png">
+<meta property="og:url" content="https://abdelrahmanelshaby28-jpg.github.io/kanz/l/s3-ict-1-5/">
+<link rel="icon" href="/kanz/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/kanz/assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/kanz/assets/static.css?v=3">
+<!-- إحصاء الزيارات: GoatCounter — بدون كوكيز -->
+<script data-goatcounter="https://kanz-lessons.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" dir="rtl" href="/kanz/">كنز</a><a class="open" href="/kanz/#/l/s3-ict-1-5">التطبيق</a></header>
+<main>
+<nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s3/">ثالثة ثانوي</a> › <a href="/kanz/g/s3/ict/">تكنولوجيا المعلومات والاتصالات</a></nav>
+<h1>تكنولوجيا المعلومات – الوحدة الأولى: التحويل من النظام العشري إلى النظام الثنائي</h1>
+<p class="intro">الدرس الخامس (ص١٦–١٧). خطوات التحويل من العشري إلى الثنائي: القسمة المتكررة على 2 حتى يصبح خارج القسمة صفرًا، ثم كتابة البواقي من آخر باقٍ إلى أوله. ومعنى LSB و MSB، ومثالان محلولان للعددين 17 و12.</p>
+<p class="note-box">الوحدة الأولى: مشروع تحويل عدد بين النظم العددية — ص١٦–١٧ · صفحة ١٦</p>
+
+<section class="sec"><h2>🧭 خطوات التحويل من العشري إلى الثنائي</h2><p>لتحويل عدد في النظام العشري إلى ما يناظره في النظام الثنائي نتبع الإجراءات الآتية:</p><p><b>(١)</b> نقسم العدد العشري على <bdi>2</bdi>، وهو أساس النظام المحول إليه (النظام الثنائي).</p><p><b>(٢)</b> خارج القسمة الذي نحصل عليه يتم قسمته على <bdi>2</bdi>، وناتج القسمة نعيد قسمته على <bdi>2</bdi> وهكذا.</p><p><b>(٣)</b> نستمر في القسمة حتى نحصل على خارج قسمة يساوي صفرًا.</p><p><b>(٤)</b> باقي القسمة في كل مرة يوضع من اليمين إلى اليسار، فنحصل على العدد بالنظام الثنائي.</p><p class="pg">📄 صفحة ١٦</p></section>
+<section class="sec"><h2>🔢 أول باقٍ وآخر باقٍ: LSB و MSB</h2><p>في كل خطوة من خطوات القسمة ينتج باقي خارج القسمة، وهو الذي يشكل العدد الثنائي:</p><p><b>(١)</b> الناتج الأول الذي نحصل عليه يطلق عليه <b>Least Significant Bit (LSB)</b>، أي أقل خانة قيمة، ويوضع في أقصى يمين العدد.</p><p><b>(٢)</b> الناتج الأخير يطلق عليه <b>Most Significant Bit (MSB)</b>، أي أعلى خانة قيمة، ويوضع في أقصى يسار العدد.</p><p>ولذلك تُقرأ البواقي من آخر باقٍ إلى أول باقٍ عند كتابة العدد الثنائي.</p><p class="pg">📄 صفحة ١٦</p></section>
+<section class="sec"><h2>✍️ مثال محلول: تحويل العدد (17)₁₀</h2><p><b>مثال (إجابة الكتاب):</b> حوّل العدد <bdi>(17)10</bdi> إلى القيمة المناظرة له بالنظام الثنائي.</p><p>نقسم العدد على <bdi>2</bdi> في كل خطوة ونسجل الباقي: <bdi>17 ÷ 2 = 8</bdi> والباقي <bdi>1</bdi>، ثم <bdi>8 ÷ 2 = 4</bdi> والباقي <bdi>0</bdi>، ثم <bdi>4 ÷ 2 = 2</bdi> والباقي <bdi>0</bdi>، ثم <bdi>2 ÷ 2 = 1</bdi> والباقي <bdi>0</bdi>، ثم <bdi>1 ÷ 2 = 0</bdi> والباقي <bdi>1</bdi>.</p><p>نتوقف لأن خارج القسمة صار صفرًا، ونكتب البواقي من آخر باقٍ (MSB) إلى أول باقٍ (LSB)، فيكون الناتج: <bdi>(17)10 = (10001)2</bdi>.</p><p class="pg">📄 صفحة ١٦</p></section>
+<section class="sec"><h2>✍️ مثال محلول: تحويل العدد (12)₁₀</h2><p><b>مثال (إجابة الكتاب):</b> يمكنك تحويل العدد <bdi>(12)10</bdi> إلى القيمة المناظرة له بالنظام الثنائي كما يلي: <bdi>12 ÷ 2 = 6</bdi> والباقي <bdi>0</bdi>، ثم <bdi>6 ÷ 2 = 3</bdi> والباقي <bdi>0</bdi>، ثم <bdi>3 ÷ 2 = 1</bdi> والباقي <bdi>1</bdi>، ثم <bdi>1 ÷ 2 = 0</bdi> والباقي <bdi>1</bdi>.</p><p>إذًا <bdi>(12)10 = (1100)2</bdi>، والباقي الأول <bdi>0</bdi> هو LSB، والباقي الأخير <bdi>1</bdi> هو MSB.</p><p>ويقابل هذا المثال <b>تدريب (٣)</b> بعنوان «تحويل عدد من النظام العشري إلى ما يناظره في النظام الثنائي» في كتاب التدريبات والأنشطة صفحة ٩.</p><p class="pg">📄 صفحة ١٧</p></section>
+<section class="sec"><h2>كلمات مهمة</h2><dl class="terms"><dt>القسمة المتكررة</dt><dd>طريقة التحويل من العشري إلى الثنائي: نقسم على 2 مرة بعد مرة حتى يصبح خارج القسمة صفرًا.</dd><dt>باقي القسمة</dt><dd>ما يتبقى بعد القسمة على 2، وهو إما 0 أو 1، وهذه البواقي هي أرقام العدد الثنائي.</dd><dt>LSB</dt><dd>Least Significant Bit، أقل خانة قيمة، وهي الباقي الأول ويوضع في أقصى يمين العدد الثنائي.</dd><dt>MSB</dt><dd>Most Significant Bit، أعلى خانة قيمة، وهي الباقي الأخير ويوضع في أقصى يسار العدد الثنائي.</dd><dt>خارج القسمة Quotient</dt><dd>ناتج القسمة الصحيح دون الباقي، وهو الذي يُقسم على 2 في الخطوة التالية حتى يصبح صفرًا.</dd></dl></section>
+<section class="sec quiz"><h2>أسئلة الدرس (أول 5 من المستوى الأول)</h2><p class="note">جرّبها هنا، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p><ol class="qs"><li><p class="q">عند التحويل من النظام العشري إلى النظام الثنائي نقسم العدد العشري على:</p><ul class="opts"><li>&lt;bdi&gt;2&lt;/bdi&gt;</li><li>&lt;bdi&gt;10&lt;/bdi&gt;</li><li>&lt;bdi&gt;8&lt;/bdi&gt;</li><li>&lt;bdi&gt;16&lt;/bdi&gt;</li></ul><details><summary>الإجابة والشرح</summary><p>&lt;bdi&gt;2&lt;/bdi&gt;</p><p class="expl">ص١٦: نقسم العدد العشري على 2 وهو أساس النظام المحول إليه.</p></details></li><li><p class="q">نستمر في القسمة على &lt;bdi&gt;2&lt;/bdi&gt; حتى نحصل على خارج قسمة يساوي:</p><ul class="opts"><li>صفرًا</li><li>واحدًا</li><li>اثنين</li><li>عشرة</li></ul><details><summary>الإجابة والشرح</summary><p>صفرًا</p><p class="expl">ص١٦: نستمر في القسمة حتى نحصل على خارج قسمة يساوي صفرًا.</p></details></li><li><p class="q">باقي القسمة في كل مرة من خطوات التحويل يوضع:</p><ul class="opts"><li>من اليمين إلى اليسار</li><li>من اليسار إلى اليمين</li><li>يُجمع مع خارج القسمة</li><li>يُضرب في &lt;bdi&gt;2&lt;/bdi&gt;</li></ul><details><summary>الإجابة والشرح</summary><p>من اليمين إلى اليسار</p><p class="expl">ص١٦: باقي القسمة يوضع من اليمين إلى اليسار فنحصل على العدد الثنائي.</p></details></li><li><p class="q">أساس النظام المحوَّل إليه في هذا الدرس هو:</p><ul class="opts"><li>&lt;bdi&gt;2&lt;/bdi&gt;</li><li>&lt;bdi&gt;10&lt;/bdi&gt;</li><li>&lt;bdi&gt;8&lt;/bdi&gt;</li><li>&lt;bdi&gt;5&lt;/bdi&gt;</li></ul><details><summary>الإجابة والشرح</summary><p>&lt;bdi&gt;2&lt;/bdi&gt;</p><p class="expl">ص١٦: النظام المحول إليه هو النظام الثنائي وأساسه 2.</p></details></li><li><p class="q">الخطوة الأولى في التحويل هي:</p><ul class="opts"><li>قسمة العدد العشري على &lt;bdi&gt;2&lt;/bdi&gt;</li><li>جمع البواقي</li><li>ضرب العدد في &lt;bdi&gt;2&lt;/bdi&gt;</li><li>قراءة الجدول جاهزًا</li></ul><details><summary>الإجابة والشرح</summary><p>قسمة العدد العشري على &lt;bdi&gt;2&lt;/bdi&gt;</p><p class="expl">ص١٦: الإجراء الأول هو قسمة العدد العشري على 2.</p></details></li></ol></section>
+<p class="cta-wrap"><a class="cta" href="/kanz/#/l/s3-ict-1-5">حلّ الدرس كامل في التطبيق ←</a></p>
+</main>
+<footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
+</body>
+</html>
