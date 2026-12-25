@@ -56,7 +56,7 @@
       "Salma is a visual learner. She remembers things best when she sees pictures, charts and mind maps.",
       "Her friend Ziad is an auditory learner. He likes to listen to explanations and podcasts, and he often reads his notes aloud.",
       "Their classmate Nour is a kinaesthetic learner. She learns by doing: building models, doing experiments and moving around. Their teacher says that good learners try different methods and find what works best for them."]),
-      { icon: "🔤", h: "Grammar: like / love / enjoy + -ing", html: "<p>After <b>like, love, enjoy, hate, prefer</b> we often use the -ing form: <i>She enjoys drawing mind maps.</i> <i>He loves listening to podcasts.</i></p><p class=\"pg\">📄 Page 28</p>" }] }, [
+      { icon: "🔤", h: "Grammar: like / love / enjoy + -ing", html: "<p>After <b>like, love, enjoy, hate, prefer</b> we often use the -ing form: <i>She enjoys drawing mind maps.</i> <i>He loves listening to podcasts.</i></p><p class=\"pg\">📄 Page 28</p>" }, { icon: "📖", h: "From the book", html: "<p>I like to say things out loud to remember them, 5.</p><p>When you know how you learn best, you can choose the right methods for yourself.</p>" }] }, [
     ["Salma remembers best when she:", "sees pictures and charts", "listens to music|moves around|sleeps", "Salma remembers best when she {}."],
     ["Salma is a ___ learner.", "visual", "auditory|kinaesthetic|lazy", "Salma is a {} learner."],
     ["Ziad is a ___ learner.", "auditory", "visual|kinaesthetic|silent", "Ziad is an {} learner."],

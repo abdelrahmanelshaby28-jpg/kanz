@@ -56,7 +56,7 @@
       "Omar is thirteen and lives in Giza. His phone alarm wakes him up at six o'clock every morning. Before breakfast he checks the weather app.",
       "At school, his class uses tablets to watch science videos and answer quizzes. In the afternoon he does his homework on an online learning platform.",
       "In the evening Omar video-calls his cousin in Alexandria. He usually stops using screens one hour before bed, because his mother says it helps him sleep better."]),
-      { icon: "🔤", h: "Grammar: present simple for routines", html: "<p>We use the present simple for habits: <b>I check</b> / <b>he checks</b>. Adverbs of frequency: <b>always, usually, often, sometimes, never</b> come before the main verb: <i>He usually stops…</i></p><p class=\"pg\">📄 Page 14</p>" }] }, [
+      { icon: "🔤", h: "Grammar: present simple for routines", html: "<p>We use the present simple for habits: <b>I check</b> / <b>he checks</b>. Adverbs of frequency: <b>always, usually, often, sometimes, never</b> come before the main verb: <i>He usually stops…</i></p><p class=\"pg\">📄 Page 14</p>" }, { icon: "📖", h: "From the book", html: "<p>Which device is used to make video calls?</p><p>Do you enjoy your routine?</p><p>Ayman never uses his tablet for homework.</p><p>Ayman's mom says screen time affects his sleep.</p>" }] }, [
     ["Omar is ___ years old.", "thirteen", "ten|sixteen|twenty", "Omar is {} years old."],
     ["Omar lives in:", "Giza", "Aswan|Luxor|Port Said", "Omar lives in {}."],
     ["What wakes Omar up?", "his phone alarm", "his brother|a rooster|the radio", "Omar is woken up by {}."],
@@ -93,7 +93,7 @@
       "In Mona's home there are many digital devices. Her father uses a laptop for work, and her mother wears a smartwatch that counts her steps.",
       "Mona's little brother watches cartoons on a smart TV, while Mona prefers her tablet because it is light and she can read e-books on it.",
       "The family has one rule: devices must charge in the living room at night, not in the bedrooms. This keeps everyone safe and rested."]),
-      { icon: "🔤", h: "Grammar: comparatives", html: "<p>Short adjectives: <b>light → lighter</b>, <b>big → bigger</b>, <b>easy → easier</b>. Long adjectives: <b>more useful</b>, <b>more expensive</b>. Irregular: <b>good → better</b>, <b>bad → worse</b>. We use <b>than</b>: <i>A tablet is lighter than a laptop.</i></p><p class=\"pg\">📄 Page 16</p>" }] }, [
+      { icon: "🔤", h: "Grammar: comparatives", html: "<p>Short adjectives: <b>light → lighter</b>, <b>big → bigger</b>, <b>easy → easier</b>. Long adjectives: <b>more useful</b>, <b>more expensive</b>. Irregular: <b>good → better</b>, <b>bad → worse</b>. We use <b>than</b>: <i>A tablet is lighter than a laptop.</i></p><p class=\"pg\">📄 Page 16</p>" }, { icon: "📖", h: "From the book", html: "<p>I always start my morning by checking my phone.</p><p>With The Pronoun \"I\": Example: Rana and I love to read books.</p><p>Do digital devices help you in your day?</p>" }] }, [
     ["Mona's father uses a ___ for work.", "laptop", "smartwatch|smart TV|game console", "Her father uses a {} for work."],
     ["Mona's mother's smartwatch counts her:", "steps", "money|books|friends", "The smartwatch counts her {}."],
     ["Mona's brother watches cartoons on:", "a smart TV", "a laptop|a radio|a smartwatch", "He watches cartoons on {}."],

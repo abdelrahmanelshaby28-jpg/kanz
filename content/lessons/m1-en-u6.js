@@ -56,7 +56,7 @@
       "A global citizen knows that we all share one planet. What happens in one country can affect people in another.",
       "Global citizens respect people from different cultures, learn about world problems such as poverty and climate change, and take action to help.",
       "You don't have to be an adult to be a global citizen. You can save water and electricity, recycle, donate old clothes and be kind to everyone."]),
-      { icon: "🔤", h: "Grammar: can / can't for ability and possibility", html: "<p><b>can + verb</b>: <i>You can save water.</i> Negative: <b>can't</b>. Question: <i>Can we help?</i> — <i>Yes, we can.</i></p><p class=\"pg\">📄 Page 88</p>" }] }, [
+      { icon: "🔤", h: "Grammar: can / can't for ability and possibility", html: "<p><b>can + verb</b>: <i>You can save water.</i> Negative: <b>can't</b>. Question: <i>Can we help?</i> — <i>Yes, we can.</i></p><p class=\"pg\">📄 Page 88</p>" }, { icon: "📖", h: "From the book", html: "<p>It is important to respect different cultures, languages, and traditions.</p><p>We mustn’t waste food or throw rubbish on the ground.</p><p>Speaking Think–Pair–Share 5 Ask and answer about the following topic.</p>" }] }, [
     ["A global citizen knows we all share one:", "planet", "house|school|car", "We all share one {}."],
     ["What happens in one country can ___ people in another.", "affect", "ignore|forget|hide", "It can {} people in other countries."],
     ["Global citizens respect people from different:", "cultures", "planets|centuries|species", "They respect people from different {}."],
@@ -93,7 +93,7 @@
       "Oceans cover about 70% of the Earth's surface. They produce much of the oxygen we breathe, and millions of people depend on them for food and work.",
       "Every year, millions of tonnes of plastic go into the oceans. Sea turtles think plastic bags are jellyfish and eat them. Fishing nets left in the sea trap dolphins and fish.",
       "We can help by using reusable bags and bottles, never throwing rubbish on beaches, and joining beach clean-ups. Small actions by many people make a big difference."]),
-      { icon: "🔤", h: "Grammar: quantifiers", html: "<p>Countable: <b>many</b> fish, <b>a few</b> bottles. Uncountable: <b>much</b> plastic, <b>a little</b> water. Both: <b>a lot of</b>, <b>some</b>, <b>any</b>.</p><p class=\"pg\">📄 Page 92</p>" }] }, [
+      { icon: "🔤", h: "Grammar: quantifiers", html: "<p>Countable: <b>many</b> fish, <b>a few</b> bottles. Uncountable: <b>much</b> plastic, <b>a little</b> water. Both: <b>a lot of</b>, <b>some</b>, <b>any</b>.</p><p class=\"pg\">📄 Page 92</p>" }, { icon: "📖", h: "From the book", html: "<p>I want to keep doing more to help the environment and people in need.</p><p>To convince readers to take action and protect the oceans.</p>" }] }, [
     ["Oceans cover about ___ of the Earth's surface.", "70%", "10%|30%|100%", "Oceans cover about {} of the Earth."],
     ["Oceans produce much of the ___ we breathe.", "oxygen", "smoke|dust|carbon only", "Oceans produce much of the {} we breathe."],
     ["Millions of people depend on oceans for food and:", "work", "homework|games|cars", "People depend on oceans for food and {}."],
@@ -130,7 +130,7 @@
       "Last year, students in Grade 7 at a school in Tanta noticed that the playground had no trees and the classrooms were very hot.",
       "They started a project called \"Green School\". They collected money by selling handmade cards, planted twenty trees and put plants on the windows.",
       "They also made posters to teach others how to save energy. Now the school is cooler and more beautiful, and three other schools have copied their idea."]),
-      { icon: "🔤", h: "Grammar: present perfect (intro)", html: "<p><b>have/has + past participle</b> for past actions with a result now: <i>Three schools <b>have copied</b> their idea.</i> <i>We <b>have planted</b> twenty trees.</i></p><p class=\"pg\">📄 Page 96</p>" }] }, [
+      { icon: "🔤", h: "Grammar: present perfect (intro)", html: "<p><b>have/has + past participle</b> for past actions with a result now: <i>Three schools <b>have copied</b> their idea.</i> <i>We <b>have planted</b> twenty trees.</i></p><p class=\"pg\">📄 Page 96</p>" }, { icon: "📖", h: "From the book", html: "<p>We can plant trees, share with others, and help keep our community safe and clean.</p><p>What are the posters about?</p>" }] }, [
     ["The students were in Grade:", "7", "1|10|12", "The students were in Grade {}."],
     ["The school is in:", "Tanta", "Luxor|Ismailia|Hurghada", "The school is in {}."],
     ["The students noticed the playground had no:", "trees", "students|walls|balls", "The playground had no {}."],

@@ -56,7 +56,7 @@
       "Adam gets 200 pounds pocket money every month. Last month he spent it all on snacks and phone games in the first week, and then he had nothing left.",
       "This month he decided to make a budget. He wrote down his needs and his wants. Needs are things he must have, like a bus ticket and a notebook. Wants are things that are nice to have, like sweets.",
       "Now Adam saves 50 pounds every month. He wants to buy a bike at the end of the year."]),
-      { icon: "🔤", h: "Grammar: must / have to / don't have to", html: "<p><b>must / have to</b> = it is necessary: <i>I have to buy a bus ticket.</i> <b>don't have to</b> = it is not necessary: <i>You don't have to buy sweets.</i> <b>mustn't</b> = it is not allowed.</p><p class=\"pg\">📄 Page 60</p>" }] }, [
+      { icon: "🔤", h: "Grammar: must / have to / don't have to", html: "<p><b>must / have to</b> = it is necessary: <i>I have to buy a bus ticket.</i> <b>don't have to</b> = it is not necessary: <i>You don't have to buy sweets.</i> <b>mustn't</b> = it is not allowed.</p><p class=\"pg\">📄 Page 60</p>" }, { icon: "📖", h: "From the book", html: "<p>They want advice on whether to spend it now or save it for something bigger later.</p><p>If she eats too much candy, she .......................</p>" }] }, [
     ["Adam gets ___ pounds pocket money every month.", "200", "50|500|20", "Adam gets {} pounds a month."],
     ["Last month Adam spent his money on snacks and:", "phone games", "books|bus tickets|clothes", "He spent it on snacks and {}."],
     ["Last month Adam's money finished in the first:", "week", "day of the year|hour only|month after", "His money finished in the first {}."],
@@ -93,7 +93,7 @@
       "On Wednesday night Laila had a maths test the next day. Her friends invited her to play an online game until midnight.",
       "Laila thought: \"If I play until midnight, I will be tired tomorrow. If I study and sleep early, I will feel ready.\"",
       "She decided to study for an hour and go to bed at ten. The next day she felt calm and got a good mark. She played the game with her friends at the weekend."]),
-      { icon: "🔤", h: "Grammar: first conditional", html: "<p><b>If + present simple, will + verb</b> for real possible results: <i>If I study, I will pass.</i> <i>If you don't sleep, you will feel tired.</i></p><p class=\"pg\">📄 Page 62</p>" }] }, [
+      { icon: "🔤", h: "Grammar: first conditional", html: "<p><b>If + present simple, will + verb</b> for real possible results: <i>If I study, I will pass.</i> <i>If you don't sleep, you will feel tired.</i></p><p class=\"pg\">📄 Page 62</p>" }, { icon: "📖", h: "From the book", html: "<p>What is a synonym of consequence?</p><p>Why did Akmal stay home?</p><p>How many people did Youssef invite to his party ?</p><p>Nader is a wise man.</p><p>I decided I shouldn't run.</p>" }] }, [
     ["Laila had a ___ test the next day.", "maths", "music|art|PE", "Laila had a {} test."],
     ["Laila's friends invited her to play:", "an online game", "football|chess at school|cards in the park", "Her friends invited her to play {}."],
     ["Her friends wanted to play until:", "midnight", "noon|seven o'clock|sunrise", "They wanted to play until {}."],
@@ -131,7 +131,7 @@
       "Rana: What do you enjoy doing?  Tamer: I like drawing and I'm good at computers.",
       "Rana: If I were you, I'd join the design club. You can use computers to draw. You could also try the coding club.",
       "Tamer: That's a great idea! Thanks a lot.  Rana: You're welcome. Good luck!"]),
-      { icon: "💬", h: "Useful phrases", html: "<p><b>Asking</b>: Can I ask you for some advice? / What should I do? / What do you think I should do?</p><p><b>Giving</b>: You should… / Why don't you…? / If I were you, I'd… / You could… / It's a good idea to…</p><p><b>Responding</b>: That's a great idea! / Thanks, I'll try that.</p><p class=\"pg\">📄 Page 68</p>" }] }, [
+      { icon: "💬", h: "Useful phrases", html: "<p><b>Asking</b>: Can I ask you for some advice? / What should I do? / What do you think I should do?</p><p><b>Giving</b>: You should… / Why don't you…? / If I were you, I'd… / You could… / It's a good idea to…</p><p><b>Responding</b>: That's a great idea! / Thanks, I'll try that.</p><p class=\"pg\">📄 Page 68</p>" }, { icon: "📖", h: "From the book", html: "<p>Word-building skills 4 Choose the correct answer from a, b, c or d.</p><p>If Nawal didn't get to school early, she'll skip the first lesson.</p><p>Before You Write: Let´s Get Ready Target language You should ask your teacher for help.</p>" }] }, [
     ["Tamer wants to join a:", "club", "bank|team bus|shop", "Tamer wants to join a {}."],
     ["Tamer's problem is that he doesn't know:", "which club to choose", "where the school is|Rana's name|how to read", "Tamer doesn't know {}."],
     ["Tamer likes:", "drawing", "swimming|cooking|singing", "Tamer likes {}."],
