@@ -132,6 +132,6 @@ footer{max-width:820px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font
 .cont a{text-decoration:none;font-weight:700;color:var(--primary-dark)}
 .cont .quo{color:var(--ink)}
 
-/* الأس والدليل معزولان: يمنع التصاق حروفهما بالحرف اللي قبلهم (س + ن ← سن)، ومن غير ما ينزلوا لوحدهم في سطر جديد */
-sup, sub { unicode-bidi: isolate; line-height: 1; }
+/* حرف فاصل غير مرئي يمنع التصاق الأس أو الدليل بالحرف اللي قبله (س + ن ← سن) */
+sup, sub { line-height: 1; }
 sup::before, sub::before { content: "\200C"; }

@@ -201,8 +201,8 @@ span.m { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 /* النص البرمجي/الصيغ داخل درس عربي: يُقرأ من اليسار لليمين ومعزول عن اتجاه السطر */
 code, kbd, samp { direction: ltr; unicode-bidi: isolate; }
 
-/* الأس والدليل معزولان: يمنع التصاق حروفهما بالحرف اللي قبلهم (س + ن ← سن)، ومن غير ما ينزلوا لوحدهم في سطر جديد */
-sup, sub { unicode-bidi: isolate; line-height: 1; }
+/* حرف فاصل غير مرئي يمنع التصاق الأس أو الدليل بالحرف اللي قبله (س + ن ← سن) */
+sup, sub { line-height: 1; }
 sup::before, sub::before { content: "\200C"; }
 
 /* البحث ونقل التقدّم */

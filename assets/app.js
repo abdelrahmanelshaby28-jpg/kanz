@@ -96,6 +96,78 @@
     });
   }
 
+  // الأس المكتوب بعلامة ^ (س^٢ ، 10^-3 ، a^(m+n)) يظهر أسًّا مرفوعًا. دروس الكمبيوتر مستثناة: العلامة فيها جزء من الكود
+  const POWER = /\^(?:\(((?:[^()]|\([^()]*\))+)\)|\{([^{}]+)\}|([−\-+±]?(?:\d+(?:\.\d+)?(?![A-Za-z\d])|[٠-٩]+(?:٫[٠-٩]+)?|[A-Za-zα-ω](?![A-Za-z])|[ء-ي]ـ?(?![ء-ي]))))/g;
+  function raisePowers(root, lid) {
+    if (!root) return;
+    if (!/-ict-/.test(lid)) caretPowers(root);
+    // مكان الأس: على شمال الأساس العربي (س²)، وعلى يمين الأساس اللاتيني (10²³ ، eˢ)
+    root.querySelectorAll("sup, sub").forEach(s => {
+      if (!s.previousSibling || s.closest("svg") || getComputedStyle(s.parentNode).direction !== "rtl") return;
+      const p = s.previousSibling, t = p.textContent, ar = /[\u0621-\u064A\u0660-\u0669]/.test(s.textContent);
+      if (/[\u0621-\u064A\u0660-\u0669]$/.test(t)) { if (ar) s.dir = "rtl"; return; }
+      if (!/[A-Za-z0-9)\]]$/.test(t)) return;
+      if (p.nodeName === "BDI" && p.dir === "ltr") { if (ar) s.dir = "rtl"; p.append(s); return; }
+      if (p.nodeType === 3) wrapFormula(p, s, ar);
+    });
+  }
+  // صيغة لاتينية لوحدها وسط كلام عربي (CO₃²⁻ ، 10⁻¹⁵ ، eˢ) تتعزل كقطعة واحدة. لو جزء من معادلة أطول بنسيبها للمتصفح
+  function wrapFormula(p, s, ar) {
+    const t = p.data;
+    const base = t.match(ar ? /(?<![A-Za-z])[A-Za-z]$/ : /(?:\(?\d+(?:\.\d+)?\s*[×x]\s*10|[A-Za-z0-9.]+)$/);
+    if (!base || (!ar && /[A-Za-z0-9+=→⇌×<>≈\-−\/^\])]\s*$/.test(t.slice(0, base.index)))) return;
+    const open = base[0].startsWith("(") ? 1 : 0, start = base.index + open, parts = [];
+    let n = s, depth = 0, cut = 0;
+    if (ar) { parts.push(s); n = null; }
+    while (n) {
+      if (/^SU[BP]$/.test(n.nodeName)) { parts.push(n); n = n.nextSibling; continue; }
+      if (n.nodeType !== 3) break;
+      cut = 0;
+      for (const c of n.data) {
+        if (c === "(" && /[A-Za-z0-9]/.test(n.data[cut + 1] || "")) depth++;
+        else if (c === ")" && depth) depth--;
+        else if (!/[A-Za-z0-9]/.test(c)) break;
+        cut++;
+      }
+      if (cut < n.data.length) break;
+      parts.push(n); cut = 0; n = n.nextSibling;
+    }
+    const rest = n ? n.textContent.slice(n.nodeType === 3 ? cut : 0) : "";
+    if (!ar && (depth || !/^\s*(?:$|[\u0600-\u06FF).,:؟«»])/.test(rest))) return;
+    const b = document.createElement("bdi");
+    b.dir = "ltr";
+    b.append(t.slice(start));
+    p.data = t.slice(0, start);
+    p.after(b);
+    parts.forEach(x => { if (x.nodeType !== 3 && ar) x.dir = "rtl"; b.append(x); });
+    if (n && n.nodeType === 3 && cut) { b.append(n.data.slice(0, cut)); n.data = n.data.slice(cut); }
+  }
+  function caretPowers(root) {
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [];
+    while (w.nextNode()) if (w.currentNode.nodeValue.includes("^") && !w.currentNode.parentNode.closest("svg, code, script, style")) nodes.push(w.currentNode);
+    nodes.forEach(n => {
+      const t = n.nodeValue, rtl = getComputedStyle(n.parentNode).direction === "rtl", frag = document.createDocumentFragment();
+      let last = 0;
+      for (const m of t.matchAll(POWER)) {
+        const s = document.createElement("sup"), before = t.slice(last, m.index), arabic = /[ء-ي٠-٩]/.test(m[0]);
+        s.textContent = m[1] || m[2] || m[3];
+        if (!m.index) continue;
+        const latin = rtl && /[A-Za-z0-9\]]/.test(t[m.index - 1]);
+        if (latin && !(arabic && /(?:\]|(?<![A-Za-z])[A-Za-z])$/.test(before))) {
+          // الصيغة العلمية (6.02 × 10^23) وسط سطر عربي تتعزل كقطعة واحدة، وأي أساس لاتيني تاني يفضل زي ما هو
+          const base = before.match(/\d+(?:\.\d+)?\s*[×x]\s*10$/);
+          if (!base) continue;
+          const b = document.createElement("bdi");
+          b.dir = "ltr";
+          b.append(base[0], s);
+          frag.append(before.slice(0, base.index), b);
+        } else frag.append(before, s);
+        last = m.index + m[0].length;
+      }
+      if (last) { frag.append(t.slice(last)); n.replaceWith(frag); }
+    });
+  }
+
   function fixMath(root) {
     if (!root) return;
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
@@ -395,6 +467,7 @@
       </div>`;
     wrapTables(app);
     if (d.lang !== "en") fixMath(app);
+    raisePowers(app, lid);
   }
 
   // جداول الشرح تُلفّ بحاوية تتمرر أفقيًا بدل ما تخرج عن الصفحة على الموبايل
@@ -467,6 +540,7 @@
           <div id="fb"></div>
         </div>`;
       if (d.lang !== "en") fixMath(app);
+    raisePowers(app, lid);
       const btns = [...app.querySelectorAll(".opt")];
       btns.forEach(b => b.onclick = () => {
         const pick = opts[+b.dataset.k];
@@ -481,6 +555,7 @@
           </div>
           <button class="btn" id="next">${last ? L(d).result : L(d).next}</button>`;
         if (d.lang !== "en") fixMath(document.getElementById("fb"));
+        raisePowers(document.getElementById("fb"), lid);
         const nx = document.getElementById("next");
         nx.onclick = () => { i++; last ? finish() : ask(); };
         nx.focus();
