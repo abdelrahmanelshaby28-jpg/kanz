@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225is";
+window.BUILD = "20261225it";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6570,4 +6570,27 @@ window.CATALOG = [
   sub.name = "الجغرافيا السياسية"; sub.icon = "🌍";
   sub.lessons = cur;
   sub.note = "كتاب الجغرافيا السياسية لتالتة ثانوي: التمهيدي + الوحدة الأولى + الوحدة الثانية + الوحدة الثالثة (التكتلات الاقتصادية والأحلاف العسكرية) — ١٢ درسًا من ص١ إلى ص١٠٢.";
+})();
+
+// ===================== تالتة ثانوي — الجغرافيا السياسية: الوحدة الرابعة (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Geography_Sec3.pdf — ١٧٢ صفحة (الكتاب مصوّر صفحات صور)، ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم.
+// إزاحة الصفحة: صفحة الكتاب المطبوعة = صفحة PDF − ٧ (متحقَّق: ص١٠٤ = PDF ١١١ · ص١٠٩ = PDF ١١٦ · ص١١٢ = PDF ١١٩).
+// الوحدة الرابعة كاملة: درسان (ص١٠٤–١١٢). الباتش إضافي فقط (٠ سطر محذوف) وidempotent: لو اتطبق مرتين مفيش تكرار.
+(function () {
+  var rows = [
+    { id: "s3-geo-4-1", file: "s3-geo-4-1.js", unit: "الوحدة الرابعة", title: "الجغرافيا السياسية – الوحدة الرابعة، الدرس الأول: ماهية العلاقات الدولية" },
+    { id: "s3-geo-4-2", file: "s3-geo-4-2.js", unit: "الوحدة الرابعة", title: "الجغرافيا السياسية – الوحدة الرابعة، الدرس الثاني: النظام العالمي الجديد" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/geography"]) ? LESSONS["s3/geography"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/geography"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "geography"; })[0];
+  if (!sub) { sub = { id: "geography", name: "الجغرافيا السياسية", icon: "🌍", lessons: [] }; s3.subjects.push(sub); }
+  sub.name = "الجغرافيا السياسية"; sub.icon = "🌍";
+  sub.lessons = cur;
+  sub.note = "كتاب الجغرافيا السياسية لتالتة ثانوي: التمهيدي + الوحدات الأربع كاملة — ١٤ درسًا من ص١ إلى ص١١٢.";
 })();
