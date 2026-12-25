@@ -112,7 +112,7 @@
         e.src = 'emoji.js?v=' + (window.BUILD || '1');
         e.onload = function () { res(); }; e.onerror = function () { res(); };
         document.head.appendChild(e);
-        ['art', 'words'].forEach(function (n) { var x = document.createElement('script'); x.src = '../trip/' + n + '.js?v=1'; x.async = false; x.onload = x.onerror = function () { if (n === 'words') tripReady(); }; document.head.appendChild(x); });
+        ['art', 'words', 'voice'].forEach(function (n) { var x = document.createElement('script'); x.src = '../trip/' + n + '.js?v=2'; x.async = false; x.onload = x.onerror = function () { if (n === 'voice') tripReady(); }; document.head.appendChild(x); });
       };
       s.onerror = function () { res(); };
       document.head.appendChild(s);
@@ -336,11 +336,12 @@
     'د': 'دال', 'ذ': 'ذال', 'ر': 'راء', 'ز': 'زاي', 'س': 'سين', 'ش': 'شين', 'ص': 'صاد', 'ض': 'ضاد', 'ط': 'طاء', 'ظ': 'ظاء', 'ع': 'عين', 'غ': 'غين',
     'ف': 'فاء', 'ق': 'قاف', 'ك': 'كاف', 'ل': 'لام', 'م': 'ميم', 'ن': 'نون', 'ه': 'هاء', 'و': 'واو', 'ي': 'ياء', 'ى': 'ألف مقصورة', 'ة': 'تاء مربوطة', 'ء': 'همزة' };
   function speech(t) {
-    return String(t).replace(/<[^>]*>/g, ' ')
+    var V = window.KANZ_SAY, out = String(t).replace(/<[^>]*>/g, ' ')
       .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}\u{20E3}]/gu, ' ')
       .replace(/[.…_]{2,}/g, '، ').replace(/[()«»\[\]"]/g, ' ')
       .replace(/(^|[\s،:])([\u0621-\u064A])(?=$|[\s،:؟?.!])/g, function (m, p, c) { return c === 'و' && p ? m : p + (LETTER[c] || c); })
       .replace(/\s+/g, ' ').trim();
+    return V ? V.fix(out) : out;          /* vowels on the words we know: the reader stops guessing them */
   }
   function langOf(t) { return /[\u0621-\u064A\u0660-\u0669]/.test(t) || !/[A-Za-z]/.test(t) && !/-(en|me)-/.test(lid) ? 'ar' : 'en'; }
   function voiceFor(lang) {
@@ -359,7 +360,7 @@
       if (k >= parts.length) return;
       var p = parts[k++], u = new SpeechSynthesisUtterance(p.text), lang = langOf(p.text), v = voiceFor(lang);
       u.lang = lang === 'ar' ? 'ar-SA' : 'en-US'; if (v) { u.voice = v; u.lang = v.lang; }
-      u.rate = .85;
+      u.rate = .8; u.pitch = 1.6;
       u.onend = go; u.onerror = go;
       if (p.el) p.el.classList.add('saying');
       window.__kanzUtter = u;            /* Safari drops an utterance nobody holds, and its onend with it */
@@ -422,7 +423,7 @@
     else Array.prototype.forEach.call(cards, function (el, idx) { if (q.shown[idx].ok) el.classList.add('ok'); });
     var w = view.querySelector('.word');
     w.textContent = q.answerWord; w.classList.add('show');
-    if (auto && readable(q) && speech(q.answerWord)) say([{ text: LETTER[q.answerWord] || speech(q.answerWord) }]);
+    if (auto && readable(q) && speech(q.answerWord)) say([{ text: speech(LETTER[q.answerWord] || q.answerWord) }]);
     next.disabled = false;
   }
 

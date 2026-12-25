@@ -51,21 +51,21 @@
   };
   /* two baskets to sort into: [picture and name of each basket, its words] */
   var S = {
-    living: [['tree', 'نبات', 'plants', 'tree rose gerbera palm wheat plant'], ['lion', 'حيوان', 'animals', 'lion cat cow rabbit elephant horse']],
-    fruitveg: [['apple', 'فاكهة', 'fruit', 'apple banana orange strawberry grapes watermelon'], ['carrot', 'خضار', 'vegetables', 'carrot tomato cucumber onion potato pepper']],
-    seasky: [['whale', 'في البحر', 'in the sea', 'fish whale dolphin shark octopus turtle'], ['cloud', 'في السماء', 'in the sky', 'sun moon star cloud rainbow airplane']],
-    farmwild: [['cow', 'المزرعة', 'on the farm', 'cow sheep goat horse hen donkey'], ['lion', 'الغابة', 'in the wild', 'lion elephant giraffe monkey tiger bear']],
-    flywalk: [['butterfly', 'بيطير', 'can fly', 'bee butterfly sparrow dove eagle parrot'], ['cat', 'بيمشي', 'walks', 'cat dog cow lion horse camel']],
-    natureman: [['tree', 'من الطبيعة', 'from nature', 'tree mountain sun rose cloud sand'], ['car', 'صنع الإنسان', 'made by people', 'car house book chair phone train']],
-    schoolhome: [['bag', 'المدرسة', 'for school', 'book pen ruler bag glue easel'], ['house', 'البيت', 'at home', 'bed pillow fridge television plate iron']],
-    foodtoy: [['bread', 'نأكله', 'food', 'bread apple cheese banana eggs carrot'], ['ball', 'نلعب به', 'toys', 'ball blocks robot balloon drum bicycle']],
-    cleaneat: [['soap', 'للنظافة', 'for cleaning', 'soap toothbrush towel comb broom bin'], ['spoon', 'للأكل', 'for eating', 'spoon fork plate cup jug bread']],
-    wearuse: [['shirt', 'نلبسه', 'we wear it', 'shirt trousers dress sock shoe beanie'], ['spoon', 'للأكل', 'for eating', 'spoon fork plate cup jug bread']],
-    hotcold: [['fire', 'ساخن', 'hot', 'fire sun tea candle iron light-bulb'], ['ice', 'بارد', 'cold', 'ice snow winter fridge juice yogurt']],
-    landair: [['car', 'على الأرض', 'on the ground', 'car bus train bicycle cart'], ['airplane', 'في الجو', 'in the air', 'airplane rocket balloon eagle sparrow']],
-    heavy: [['elephant', 'ثقيل', 'heavy', 'elephant car whale house train fridge'], ['reesha', 'خفيف', 'light', 'reesha balloon butterfly ant pen sock']],
-    big: [['elephant', 'كبير', 'big', 'elephant whale house train mountain giraffe'], ['ant', 'صغير', 'small', 'ant ladybug seed ring key strawberry']],
-    longshort: [['giraffe', 'طويل', 'tall', 'giraffe tower palm building ostrich'], ['mouse', 'قصير', 'short', 'mouse chick hedgehog frog cup']]
+    living: [['tree', 'نَبَات', 'plants', 'tree rose gerbera palm wheat plant'], ['lion', 'حَيَوَان', 'animals', 'lion cat cow rabbit elephant horse']],
+    fruitveg: [['apple', 'فَاكِهَة', 'fruit', 'apple banana orange strawberry grapes watermelon'], ['carrot', 'خُضَار', 'vegetables', 'carrot tomato cucumber onion potato pepper']],
+    seasky: [['whale', 'فِي الْبَحْر', 'in the sea', 'fish whale dolphin shark octopus turtle'], ['cloud', 'فِي السَّمَاء', 'in the sky', 'sun moon star cloud rainbow airplane']],
+    farmwild: [['cow', 'الْمَزْرَعَة', 'on the farm', 'cow sheep goat horse hen donkey'], ['lion', 'الْغَابَة', 'in the wild', 'lion elephant giraffe monkey tiger bear']],
+    flywalk: [['butterfly', 'يَطِير', 'can fly', 'bee butterfly sparrow dove eagle parrot'], ['cat', 'يَمْشِي', 'walks', 'cat dog cow lion horse camel']],
+    natureman: [['tree', 'مِنَ الطَّبِيعَة', 'from nature', 'tree mountain sun rose cloud sand'], ['car', 'صُنْعُ الْإِنْسَان', 'made by people', 'car house book chair phone train']],
+    schoolhome: [['bag', 'الْمَدْرَسَة', 'for school', 'book pen ruler bag glue easel'], ['house', 'الْبَيْت', 'at home', 'bed pillow fridge television plate iron']],
+    foodtoy: [['bread', 'نَأْكُلُه', 'food', 'bread apple cheese banana eggs carrot'], ['ball', 'نَلْعَبُ بِه', 'toys', 'ball blocks robot balloon drum bicycle']],
+    cleaneat: [['soap', 'لِلنَّظَافَة', 'for cleaning', 'soap toothbrush towel comb broom bin'], ['spoon', 'لِلْأَكْل', 'for eating', 'spoon fork plate cup jug bread']],
+    wearuse: [['shirt', 'نَلْبَسُه', 'we wear it', 'shirt trousers dress sock shoe beanie'], ['spoon', 'لِلْأَكْل', 'for eating', 'spoon fork plate cup jug bread']],
+    hotcold: [['fire', 'سَاخِن', 'hot', 'fire sun tea candle iron light-bulb'], ['ice', 'بَارِد', 'cold', 'ice snow winter fridge juice yogurt']],
+    landair: [['car', 'عَلَى الْأَرْض', 'on the ground', 'car bus train bicycle cart'], ['airplane', 'فِي الْجَوّ', 'in the air', 'airplane rocket balloon eagle sparrow']],
+    heavy: [['elephant', 'ثَقِيل', 'heavy', 'elephant car whale house train fridge'], ['reesha', 'خَفِيف', 'light', 'reesha balloon butterfly ant pen sock']],
+    big: [['elephant', 'كَبِير', 'big', 'elephant whale house train mountain giraffe'], ['ant', 'صَغِير', 'small', 'ant ladybug seed ring key strawberry']],
+    longshort: [['giraffe', 'طَوِيل', 'tall', 'giraffe tower palm building ostrich'], ['mouse', 'قَصِير', 'short', 'mouse chick hedgehog frog cup']]
   };
   /* things that happen in order */
   var O = { wudu: 'w_hands w_mouth w_nose w_face w_arms w_head w_feet', prayer: 'p_takbir p_stand p_ruku p_sujud p_sit', grow: 'seed stem plant tree', hen: 'eggs chick hen', seasons: 'winter spring summer autumn', day: 'sun book moon bed', people: 'baby boy father grandpa' };
