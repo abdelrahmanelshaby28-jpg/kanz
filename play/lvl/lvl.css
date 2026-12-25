@@ -14,14 +14,14 @@ body{
 .stars{display:flex;gap:5px;margin-inline-start:auto}
 .star{width:14px;height:14px;border-radius:50%;background:#e7dcc8}
 .star.on{background:var(--gold)}
-.view{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:min(4vh,26px);padding:8px 16px 4px}
+.view{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:min(5vh,34px);padding:8px 3vw 4px}
 .prompt{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
 .prompt .bigimg{width:min(56vw,240px);height:min(56vw,240px);object-fit:contain;background:#fff;border:3px solid var(--line);border-radius:26px;padding:6px}
 .prompt .bigletter{width:min(42vw,180px);height:min(42vw,180px);object-fit:contain}
 .prompt .bigtext{font-size:min(13vw,52px);font-weight:800;line-height:1.2}
 .prompt .ask{font-size:min(4.6vw,18px);color:#6b5f85;font-weight:700}
 .prompt .ask.said{color:var(--ok)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;max-width:560px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:min(2.6vw,16px);width:100%;max-width:min(94vw,720px)}
 .card{
   position:relative;background:var(--card);border:3px solid var(--line);border-radius:22px;
   padding:6px;display:grid;place-items:center;aspect-ratio:1/1;overflow:visible;cursor:pointer;
@@ -68,8 +68,14 @@ body{
 .cards.many{grid-template-columns:repeat(2,1fr);max-width:420px}
 
 /* every prompt lives in one big card at the top, whatever it holds */
-.prompt{width:100%;max-width:560px}
+.prompt{width:100%;max-width:min(94vw,720px)}
 .prompt .bigtext,.prompt .statement,.prompt .bigletter{background:#fff;border:3px solid var(--line);
   border-radius:24px;padding:14px 16px;box-shadow:0 5px 0 rgba(43,33,64,.07)}
-.prompt .bigtext{font-size:min(7vw,30px);font-weight:800;line-height:1.6;text-align:center}
+.prompt .bigtext{font-size:clamp(20px,5.4vw,42px);font-weight:800;line-height:1.6;text-align:center}
 .prompt .bigletter{width:min(40vw,170px);height:min(40vw,170px);object-fit:contain;margin:0 auto}
+
+@media (min-height:900px){
+  .view{gap:6vh}
+  .card{border-radius:28px}
+  .word{font-size:clamp(18px,3.4vw,30px)}
+}
