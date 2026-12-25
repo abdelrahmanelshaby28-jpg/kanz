@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225lf";
+window.BUILD = "20261225lg";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7517,4 +7517,26 @@ window.CATALOG = [
   var sub = s3.subjects.filter(function (s) { return s.id === "chemistry"; })[0];
   if (!sub) return;
   sub.lessons = cur;
+})();
+// ===================== تالتة ثانوي — تكنولوجيا المعلومات والاتصالات: الوحدة الأولى (دروس ١–٤) — ٢٥ ديسمبر ٢٠٢٦ =====================
+// إضافة واستبدال: الدروس الحيّة s3-ict-1-1…1-3 بتتحول لمحتوى جديد أوفى، ويضاف s3-ict-1-4. الباتش idempotent.
+(function () {
+  var rows = [
+    { id: "s3-ict-1-1", file: "s3-ict-1-1.js", unit: "الوحدة الأولى: مشروع تحويل عدد بين النظم العددية — ص٥–٧", title: "تكنولوجيا المعلومات – الوحدة الأولى: أهداف الوحدة والنظم العددية والرقم والعدد" },
+    { id: "s3-ict-1-2", file: "s3-ict-1-2.js", unit: "الوحدة الأولى: مشروع تحويل عدد بين النظم العددية — ص٨–١٠", title: "تكنولوجيا المعلومات – الوحدة الأولى: النظام العددي العشري وتحليل العدد" },
+    { id: "s3-ict-1-3", file: "s3-ict-1-3.js", unit: "الوحدة الأولى: مشروع تحويل عدد بين النظم العددية — ص١١–١٣", title: "تكنولوجيا المعلومات – الوحدة الأولى: النظام الثنائي وbit وByte وعدد الاحتمالات" },
+    { id: "s3-ict-1-4", file: "s3-ict-1-4.js", unit: "الوحدة الأولى: مشروع تحويل عدد بين النظم العددية — ص١٤–١٥", title: "تكنولوجيا المعلومات – الوحدة الأولى: تحليل العدد الثنائي والتحويل منه إلى العشري" }
+  ];
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "ict"; })[0];
+  if (!sub) { sub = { id: "ict", name: "تكنولوجيا المعلومات والاتصالات", icon: "💻", lessons: [] }; s3.subjects.push(sub); }
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/ict"]) ? LESSONS["s3/ict"] : (sub.lessons || []);
+  var idx = -1;
+  for (var k = 0; k < cur.length; k++) { if (/^s3-ict-1-[0-9]+$/.test(cur[k].id)) { idx = k; break; } }
+  var keep = cur.filter(function (l) { return !/^s3-ict-1-[0-9]+$/.test(l.id); });
+  if (idx < 0) idx = keep.length;
+  var out = keep.slice(0, idx).concat(rows, keep.slice(idx));
+  if (typeof LESSONS !== "undefined") LESSONS["s3/ict"] = out;
+  sub.lessons = out;
 })();
