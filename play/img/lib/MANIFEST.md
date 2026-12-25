@@ -100,3 +100,54 @@ that had no usable word of its own.
 | ريشة | feather | reesha.png | a single soft bird feather, pale brown and cream with a visible central shaft and fine barbs, lying flat | new word for حرف الراء (kg1-ar-43) |
 
 All four went through the same `tools/norm.py` pass and are 1000x1000.
+
+## 25 Dec: batch 1 of the play pictures (40 words)
+
+Batch 1 of the play-mode picture list, same template, same phrases as the rows below, same
+`smart` / 1:1 / 1K render and the same three post-processing steps, so every file is a
+1000x1000 PNG. Measured after the fact: longest side 0.797-0.800 of the frame, tightest edge
+margin 8.0%. Every picture was looked at before it was committed: one object, white seamless
+background, nothing written on it. Nothing was substituted.
+
+| word (book spelling) | object | file | prompt object phrase | note |
+|---|---|---|---|---|
+| سمكة | fish | fish.png | a single whole fish in side view, silver scales, complete body with tail and fins |  |
+| دلفين | dolphin | dolphin.png | a single grey dolphin in side view, full body, curved back and tail fluke |  |
+| سلحفاة | turtle | turtle.png | a single green turtle seen from the side, complete shell and all four legs |  |
+| سفينة | ship | ship.png | a large ship with a white hull and a red funnel, seen in side view, whole vessel |  |
+| رمل | sand | sand.png | a small soft mound of golden sand, nothing else |  |
+| ماء | water | water.png | a clear glass filled with still water, seen straight on |  |
+| كرسي | chair | chair.png | a single wooden chair with four legs and a backrest, seen straight on |  |
+| سكر | sugar | sugar.png | a small white bowl filled with white sugar cubes |  |
+| ساعة | clock | clock.png | a round wall clock with a white face, black numbers and two hands |  |
+| سنجاب | squirrel | squirrel.png | a single small brown squirrel sitting upright, full body, bushy tail curled behind |  |
+| تراب | soil | soil.png | a small heap of dark brown garden soil, nothing else |  |
+| تين | fig | fig.png | a single whole purple fig with a short green stalk, uncut |  |
+| نملة | ant | ant.png | a single black ant in side view, full body, six legs and two antennae |  |
+| عنب | grapes | grapes.png | a single bunch of green grapes with a short stem |  |
+| نعامة | ostrich | ostrich.png | a single ostrich standing, whole body, long neck and long legs |  |
+| أسنان | teeth | teeth.png | a set of clean white teeth on a soft pink gum, seen straight on, no face |  |
+| هدية | gift | gift.png | a single gift box wrapped in red paper with a gold ribbon and bow |  |
+| جحر | burrow | burrow.png | a round hole in a grassy earth bank, a rabbit hole seen from the front |  |
+| يمامة | turtledove | turtledove.png | a single pale grey-brown turtledove standing, whole body, small black half-collar on the side of its neck, plain closed beak | own picture, not the white dove already in dove.png: a pale grey-brown turtledove with a black half-collar |
+| ياسمين | jasmine | jasmine.png | a small sprig of white jasmine flowers with green leaves |  |
+| يقطين | pumpkin | pumpkin.png | a single whole orange pumpkin with a short green stem, uncut |  |
+| بيض | eggs | eggs.png | a small group of three whole white eggs in a shallow nest |  |
+| يوسفي | tangerine | tangerine.png | a single whole tangerine, orange skin, with one green leaf, uncut |  |
+| شارع | street | street.png | a quiet street with a road, two pavements and a few buildings, seen from eye level |  |
+| شمعة | candle | candle.png | a single white candle standing with a small yellow flame |  |
+| أرنب | rabbit | rabbit.png | a single white rabbit sitting, whole body, long ears upright |  |
+| عسل | honey | honey.png | a small glass jar of golden honey with a wooden dipper |  |
+| عربة | cart | cart.png | a small wooden hand cart with two wheels, seen from the side |  |
+| ثعلب | fox | fox.png | a single red fox standing, whole body, bushy tail |  |
+| توت | mulberry | mulberry.png | a small pile of dark red mulberries with two green leaves |  |
+| ثور | bull | bull.png | a single brown bull standing in side view, whole body, two horns |  |
+| تلفاز | television | television.png | a flat television set on a small stand, screen facing front |  |
+| ثعبان | snake | snake.png | a single green snake in side view, whole long body, head raised |  |
+| بيت | house | house.png | a single small house with a red roof, a door and two windows |  |
+| ثوم | garlic | garlic.png | a single whole garlic bulb with white papery skin, uncut |  |
+| جورب | sock | sock.png | a single pair of woollen socks, one standing folded over the other |  |
+| خيمة | tent | tent.png | a single triangular canvas tent with a flap entrance, seen from the front |  |
+| خاتم | ring | ring.png | a single gold ring with a red stone, seen from above |  |
+| حذاء | shoe | shoe.png | a single pair of brown leather shoes side by side, seen from the side |  |
+| حقيبة | bag | bag.png | a single school bag with two straps and a front pocket |  |
