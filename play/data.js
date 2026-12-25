@@ -1144,4 +1144,359 @@
 
 
 
+  /* ---------- kg1-ar-51  حرف الياء ( ي ) ---------- */
+  L.push({
+    id: 'kg1-ar-51',
+    letter: '',
+    title: 'حرف الياء ( ي )',
+    lesson: '../l/kg1-ar-51/',
+    questions: [
+      { kind: 'letter', letter: 'ي', glyphImg: 'img/letters/yeh-big.png', glyphH: 50, choices: [
+        W('ياسمين', true), W('مركب'), W('كلب')
+      ]},
+      { kind: 'letter', letter: 'ي', glyphImg: 'img/letters/yeh-big.png', glyphH: 50, choices: [
+        W('يقطين', true), W('ثوم'), W('غوريلا')
+      ]},
+      { kind: 'letter', letter: 'ي', glyphImg: 'img/letters/yeh-big.png', glyphH: 50, choices: [
+        W('يوسفي', true), W('مرآة'), W('كرسي')
+      ]},
+      { kind: 'letter', letter: 'ي', glyphImg: 'img/letters/yeh-big.png', glyphH: 50, choices: [
+        W('ياقوت', true), W('سرير'), W('ماعز')
+      ]},
+      { kind: 'letter', letter: 'ي', glyphImg: 'img/letters/yeh-big.png', glyphH: 50, choices: [
+        W('يمامة', true), W('ماء'), W('وطواط')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-54  حيوانات المزرعة ---------- */
+  L.push({
+    id: 'kg1-ar-54',
+    letter: '',
+    title: 'حيوانات المزرعة',
+    lesson: '../l/kg1-ar-54/',
+    questions: [
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شجرة', true), W('مركب'), W('كلب')
+      ]},
+      { kind: 'letter', letter: 'ر', glyphImg: 'img/letters/reh-big.png', glyphH: 50, choices: [
+        W('ريشة', true), W('ثوم'), W('غوريلا')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('موز', true), W('بطة'), W('فراولة')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قرش', true), W('سرير'), W('ماعز')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('مشمش', true), W('وطواط'), W('تراب')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-56  حيوانات الغابة ---------- */
+  L.push({
+    id: 'kg1-ar-56',
+    letter: '',
+    title: 'حيوانات الغابة',
+    lesson: '../l/kg1-ar-56/',
+    questions: [
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دلو', true), W('مركب'), W('نجمة')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('موز', true), W('فهد'), W('كرسي')
+      ]},
+      { kind: 'letter', letter: 'و', glyphImg: 'img/letters/waw-big.png', glyphH: 50, choices: [
+        W('وجه', true), W('غوريلا'), W('دماغ')
+      ]},
+      { kind: 'letter', letter: 'و', glyphImg: 'img/letters/waw-big.png', glyphH: 50, choices: [
+        W('وردة', true), W('كرسي'), W('فراولة')
+      ]},
+      { kind: 'letter', letter: 'ط', glyphImg: 'img/letters/tah-big.png', glyphH: 50, choices: [
+        W('طاووس', true), W('فراولة'), W('زرافة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-57  حرف الواو ( و ) ---------- */
+  L.push({
+    id: 'kg1-ar-57',
+    letter: '',
+    title: 'حرف الواو ( و )',
+    lesson: '../l/kg1-ar-57/',
+    questions: [
+      { kind: 'letter', letter: 'و', glyphImg: 'img/letters/waw-big.png', glyphH: 50, choices: [
+        W('وسادة', true), W('مركب'), W('نجمة')
+      ]},
+      { kind: 'letter', letter: 'و', glyphImg: 'img/letters/waw-big.png', glyphH: 50, choices: [
+        W('وردة', true), W('كلب'), W('محراث')
+      ]},
+      { kind: 'letter', letter: 'و', glyphImg: 'img/letters/waw-big.png', glyphH: 50, choices: [
+        W('وجه', true), W('غوريلا'), W('دماغ')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-58  الكائنات البحرية ---------- */
+  L.push({
+    id: 'kg1-ar-58',
+    letter: '',
+    title: 'الكائنات البحرية',
+    lesson: '../l/kg1-ar-58/',
+    questions: [
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هدية', true), W('مركب'), W('زيتون')
+      ]},
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هدهد', true), W('نجمة'), W('بطة')
+      ]},
+      { kind: 'letter', letter: 'ف', glyphImg: 'img/letters/feh-big.png', glyphH: 50, choices: [
+        W('فهد', true), W('محراث'), W('لوحة')
+      ]},
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هلال', true), W('لوحة'), W('شباك')
+      ]},
+      { kind: 'letter', letter: 'و', glyphImg: 'img/letters/waw-big.png', glyphH: 50, choices: [
+        W('وجه', true), W('بطيخ'), W('جمل')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-59  حرف الهاء ( ه ) ---------- */
+  L.push({
+    id: 'kg1-ar-59',
+    letter: '',
+    title: 'حرف الهاء ( ه )',
+    lesson: '../l/kg1-ar-59/',
+    questions: [
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هدية', true), W('مركب'), W('زيتون')
+      ]},
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هدهد', true), W('نجمة'), W('بطة')
+      ]},
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هرم', true), W('ليمون'), W('خوخ')
+      ]},
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هلال', true), W('لوحة'), W('شباك')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-62  الحشرات ---------- */
+  L.push({
+    id: 'kg1-ar-62',
+    letter: '',
+    title: 'الحشرات',
+    lesson: '../l/kg1-ar-62/',
+    questions: [
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بطيخ', true), W('مركب'), W('كلب')
+      ]},
+      { kind: 'letter', letter: 'ن', glyphImg: 'img/letters/noon-big.png', glyphH: 50, choices: [
+        W('نظارة', true), W('ثوم'), W('محراث')
+      ]},
+      { kind: 'letter', letter: 'ظ', glyphImg: 'img/letters/zah-big.png', glyphH: 50, choices: [
+        W('ظرف', true), W('سرير'), W('ماعز')
+      ]},
+      { kind: 'letter', letter: 'ع', glyphImg: 'img/letters/ain-big.png', glyphH: 50, choices: [
+        W('عظم', true), W('ماء'), W('ياسمين')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-63  حرف الظاء ( ظ ) ---------- */
+  L.push({
+    id: 'kg1-ar-63',
+    letter: '',
+    title: 'حرف الظاء ( ظ )',
+    lesson: '../l/kg1-ar-63/',
+    questions: [
+      { kind: 'letter', letter: 'ظ', glyphImg: 'img/letters/zah-big.png', glyphH: 50, choices: [
+        W('ظرف', true), W('مركب'), W('كلب')
+      ]},
+      { kind: 'letter', letter: 'ظ', glyphImg: 'img/letters/zah-big.png', glyphH: 50, choices: [
+        W('ظبي', true), W('ثوم'), W('غوريلا')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-65  أنا أعبر وأنا تعلمت (الوحدة الثانية) ---------- */
+  L.push({
+    id: 'kg1-ar-65',
+    letter: '',
+    title: 'أنا أعبر وأنا تعلمت (الوحدة الثانية)',
+    lesson: '../l/kg1-ar-65/',
+    questions: [
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شمس', true), W('فيل'), W('قبعة')
+      ]},
+      { kind: 'letter', letter: 'و', glyphImg: 'img/letters/waw-big.png', glyphH: 50, choices: [
+        W('وردة', true), W('فراولة'), W('لوحة')
+      ]},
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هلال', true), W('سرير'), W('فأس')
+      ]},
+      { kind: 'letter', letter: 'ذ', glyphImg: 'img/letters/thal-big.png', glyphH: 50, choices: [
+        W('ذئب', true), W('أذن'), W('قطار')
+      ]},
+      { kind: 'letter', letter: 'ز', glyphImg: 'img/letters/zain-big.png', glyphH: 50, choices: [
+        W('زرافة', true), W('قطار'), W('غزال')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-67  حرف الطاء ( ط ) ---------- */
+  L.push({
+    id: 'kg1-ar-67',
+    letter: '',
+    title: 'حرف الطاء ( ط )',
+    lesson: '../l/kg1-ar-67/',
+    questions: [
+      { kind: 'letter', letter: 'ط', glyphImg: 'img/letters/tah-big.png', glyphH: 50, choices: [
+        W('طاووس', true), W('هدهد'), W('نجمة')
+      ]},
+      { kind: 'letter', letter: 'ط', glyphImg: 'img/letters/tah-big.png', glyphH: 50, choices: [
+        W('طماطم', true), W('كلب'), W('محراث')
+      ]},
+      { kind: 'letter', letter: 'ط', glyphImg: 'img/letters/tah-big.png', glyphH: 50, choices: [
+        W('طائرة', true), W('غوريلا'), W('دماغ')
+      ]},
+      { kind: 'letter', letter: 'ط', glyphImg: 'img/letters/tah-big.png', glyphH: 50, choices: [
+        W('طين', true), W('كرسي'), W('فراولة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-68  أرى ---------- */
+  L.push({
+    id: 'kg1-ar-68',
+    letter: '',
+    title: 'أرى',
+    lesson: '../l/kg1-ar-68/',
+    questions: [
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صقر', true), W('هدهد'), W('نجمة')
+      ]},
+      { kind: 'letter', letter: 'ع', glyphImg: 'img/letters/ain-big.png', glyphH: 50, choices: [
+        W('عصير', true), W('كلب'), W('محراث')
+      ]},
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صندوق', true), W('غوريلا'), W('دماغ')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('مقص', true), W('خوخ'), W('ياسمين')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-70  أشم ---------- */
+  L.push({
+    id: 'kg1-ar-70',
+    letter: '',
+    title: 'أشم',
+    lesson: '../l/kg1-ar-70/',
+    questions: [
+      { kind: 'letter', letter: 'ز', glyphImg: 'img/letters/zain-big.png', glyphH: 50, choices: [
+        W('زهرة', true), W('هدهد'), W('نجمة')
+      ]},
+      { kind: 'letter', letter: 'ع', glyphImg: 'img/letters/ain-big.png', glyphH: 50, choices: [
+        W('عطر', true), W('ثوم'), W('غوريلا')
+      ]},
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بصل', true), W('مرآة'), W('دماغ')
+      ]},
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صابون', true), W('سرير'), W('ماعز')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-72  أتذوق ---------- */
+  L.push({
+    id: 'kg1-ar-72',
+    letter: '',
+    title: 'أتذوق',
+    lesson: '../l/kg1-ar-72/',
+    questions: [
+      { kind: 'letter', letter: 'ث', glyphImg: 'img/letters/theh-big.png', glyphH: 50, choices: [
+        W('ثلج', true), W('مركب'), W('نجمة')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('موز', true), W('نجمة'), W('سرير')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كمثرى', true), W('غوريلا'), W('لوحة')
+      ]},
+      { kind: 'letter', letter: 'ث', glyphImg: 'img/letters/theh-big.png', glyphH: 50, choices: [
+        W('ثور', true), W('كرسي'), W('فراولة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-74  ألمس ---------- */
+  L.push({
+    id: 'kg1-ar-74',
+    letter: '',
+    title: 'ألمس',
+    lesson: '../l/kg1-ar-74/',
+    questions: [
+      { kind: 'letter', letter: 'غ', glyphImg: 'img/letters/ghain-big.png', glyphH: 50, choices: [
+        W('غزال', true), W('مركب'), W('كلب')
+      ]},
+      { kind: 'letter', letter: 'غ', glyphImg: 'img/letters/ghain-big.png', glyphH: 50, choices: [
+        W('غراب', true), W('ثوم'), W('محراث')
+      ]},
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دماغ', true), W('مرآة'), W('كرسي')
+      ]},
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صمغ', true), W('سرير'), W('فراولة')
+      ]},
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('ببغاء', true), W('فراولة'), W('كوب')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-75  حرف الغين ( غ ) ---------- */
+  L.push({
+    id: 'kg1-ar-75',
+    letter: '',
+    title: 'حرف الغين ( غ )',
+    lesson: '../l/kg1-ar-75/',
+    questions: [
+      { kind: 'letter', letter: 'غ', glyphImg: 'img/letters/ghain-big.png', glyphH: 50, choices: [
+        W('غزال', true), W('مركب'), W('كلب')
+      ]},
+      { kind: 'letter', letter: 'غ', glyphImg: 'img/letters/ghain-big.png', glyphH: 50, choices: [
+        W('غراب', true), W('ثوم'), W('محراث')
+      ]},
+      { kind: 'letter', letter: 'غ', glyphImg: 'img/letters/ghain-big.png', glyphH: 50, choices: [
+        W('غيمة', true), W('مرآة'), W('لوحة')
+      ]},
+      { kind: 'letter', letter: 'غ', glyphImg: 'img/letters/ghain-big.png', glyphH: 50, choices: [
+        W('غواصة', true), W('كرسي'), W('بطيخ')
+      ]}
+    ]
+  });
+
+
+
 })(typeof window !== 'undefined' ? window : globalThis);
