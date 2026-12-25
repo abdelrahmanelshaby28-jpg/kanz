@@ -27,7 +27,7 @@
         { kind: 'dot', word: 'في وسط الحرف', src: NODOT, dot: 'mid' }
       ] },
     { n: 4, ask: 'أين صورة بطيخ؟',
-      prompt: { kind: 'text', text: 'بطيخ' },
+      prompt: { kind: 'speak', text: 'بطيخ' },
       cards: [ pic('بطيخ', 'watermelon.png'), pic('جبن', 'cheese.png'), pic('برتقال', 'orange.png') ],
       answerWord: 'بطيخ' },
     { n: 5, ask: 'ما اسم هذا الحرف؟',
@@ -64,6 +64,25 @@
     else if (!q.cards.some(function (c) { return c.ok; })) q.cards[0].ok = true;
   });
 
+  var VOICE = null;
+  function pickVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    var vs = speechSynthesis.getVoices() || [];
+    var ar = vs.filter(function (v) { return /^ar/i.test(v.lang); });
+    return ar.filter(function (v) { return /ar[-_]EG/i.test(v.lang); })[0] || ar[0] || null;
+  }
+  function speak(word, fallbackEl) {
+    if (!('speechSynthesis' in window)) { fallbackEl.classList.add('show'); return; }
+    if (!VOICE) VOICE = pickVoice();
+    if (!VOICE) { fallbackEl.classList.add('show'); return; }
+    try {
+      speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(word);
+      u.voice = VOICE; u.lang = VOICE.lang; u.rate = 0.85;
+      speechSynthesis.speak(u);
+    } catch (e) { fallbackEl.classList.add('show'); }
+  }
+
   function shuffle(a) {
     a = a.slice();
     for (var k = a.length - 1; k > 0; k--) {
@@ -90,6 +109,15 @@
     } else if (p.kind === 'pic') {
       var im2 = document.createElement('img'); im2.className = 'bigimg'; im2.src = p.src; im2.alt = '';
       d.appendChild(im2);
+    } else if (p.kind === 'speak') {
+      /* the child cannot read yet: a big speaker is the prompt, the word is only
+         written when the device has no Arabic voice at all (the English fallback). */
+      var sp = document.createElement('button');
+      sp.type = 'button'; sp.className = 'speaker'; sp.setAttribute('aria-label', 'اسمع الكلمة');
+      sp.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 6a9 9 0 0 1 0 12"/></svg>';
+      var said = document.createElement('span'); said.className = 'fallback'; said.textContent = p.text;
+      sp.addEventListener('click', function () { speak(p.text, said); });
+      d.appendChild(sp); d.appendChild(said);
     } else if (p.kind === 'statement') {
       var c = document.createElement('div'); c.className = 'statement'; c.textContent = p.text;
       d.appendChild(c);
@@ -164,6 +192,10 @@
     var w = document.createElement('div'); w.className = 'word'; w.textContent = '';
     view.appendChild(w);
     next.disabled = true;
+    if (q.prompt.kind === 'speak') {
+      var fb = view.querySelector('.fallback');
+      setTimeout(function () { speak(q.prompt.text, fb); }, 250);
+    }
     drawStars();
   }
 
