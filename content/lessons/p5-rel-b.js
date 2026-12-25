@@ -20,7 +20,7 @@
   let seed = 7;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const C = (q, o, e) => ({ q, o, e: e || "" });
+  const C = (q, o, e) => ({ q, o, a: 0, e: e || "" });
   const T = (q, t, e) => ({ q, t, e: e || "" });
   const ar = n => String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
   const LV = ["خطوة أولى", "نفكّر معًا", "نتذكّر", "نفهم أكثر", "نراجع", "بطل صغير", "نجم لامع", "فارس المعرفة", "ممتاز", "التحدي الكبير"];
