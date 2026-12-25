@@ -102,6 +102,13 @@
     if (cs.some(function (c) { return !c; })) return null;
     var ai = answerIndex(q);
     if (!cs[ai]) return null;
+    /* the pattern is three cards: keep the right one and two wrong ones */
+    if (cs.length > 3) {
+      var right = cs[ai], wrong = cs.filter(function (c, k) { return k !== ai; });
+      wrong = shuffle(wrong).slice(0, 2);
+      cs = shuffle([right].concat(wrong));
+      ai = cs.indexOf(right);
+    }
     cs[ai].ok = true;
     /* a letter named in the question becomes the big prompt */
     var m = String(q.q).match(/\(\s*([\u0621-\u064A])\s*\)/);
