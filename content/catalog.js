@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225hq";
+window.BUILD = "20261225hr";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6326,4 +6326,25 @@ window.CATALOG = [
   if (!sub) { sub = { id: "christian", name: "التربية الدينية المسيحية", icon: "⛪", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/christian"];
   sub.note = "كتاب التربية الدينية المسيحية لتالتة ثانوي: الوحدات الخمس كاملة (العقيدة، العبادة، قضايا معاصرة، تاريخ الكنيسة، القيم والعلاقات)، ١٤ درسًا من صفحات الكتاب + درس مراجعة عامة على الاختبارات العامة (ص١٣٤–١٣٦).";
+})();
+
+// ===================== p4/science_en — عناوين محدَّثة + ٣ دروس جديدة (٢٥ ديسمبر ٢٠٢٦) =====================
+(function () {
+  var L = LESSONS["p4/science_en"]; if (!L) return;
+  var T = {
+  "p4-scie-1-1": "Features of Living Things & Scientific Observation",
+  "p4-scie-2-2": "Complete & Incomplete Metamorphosis",
+  "p4-scie-3-1": "Seeds & Germination",
+  "p4-scie-4-1": "Light Sources & Focusing Light",
+  "p4-scie-5-1": "Vibration & Sound Intensity",
+  "p4-scie-6-1": "Wind Energy, Sail Size & Turbines",
+  "p4-scie-6-2": "Sail Size",
+  "p4-scie-7-1": "Elasticity & Rubber Band Force",
+  "p4-scie-8-1": "Soil, Water & Life in Egypt"
+};
+  for (var i = 0; i < L.length; i++) if (T[L[i].id]) L[i].title = T[L[i].id];
+  var ins = function (afterId, row) { for (var j = 0; j < L.length; j++) if (L[j].id === afterId) { L.splice(j + 1, 0, row); return; } };
+  ins("p4-scie-8-1", { id: "p4-scie-8-2", unit: "Chapter 8: Soil, Water and Life in Egypt", title: "Moving Heavy Objects", file: "p4-sci-ch8.js" });
+  ins("p4-scie-3-2", { id: "p4-scie-3-3", unit: "Chapter 3: How Plants Grow", title: "Flowers and Fruits", file: "p4-sci-ch3.js" });
+  ins("p4-scie-4-2", { id: "p4-scie-4-5", unit: "Chapter 4: Characteristics of Light", title: "Sun and Shadow", file: "p4-sci-ch4.js" });
 })();
