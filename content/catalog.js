@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225ir";
+window.BUILD = "20261225is";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6521,4 +6521,53 @@ window.CATALOG = [
   if (!fr.note) {
     fr.note = "كتاب Première langue française (Sec1): ست وحدات في الكتاب. الموقع كان فيه أربع وحدات، والوحدة الخامسة «Choisir un lieu de vie» (logement، ص٦٨–٧٨) أُضيفت كاملة: ٦ دروس، ٣٠٠ سؤال.";
   }
+})();
+
+// ===================== تالتة ثانوي — الجغرافيا السياسية: الوحدة الثانية (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Geography_Sec3.pdf — ١٧٢ صفحة (الكتاب مصوّر صفحات صور)، ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم.
+// إزاحة الصفحة: صفحة الكتاب المطبوعة = صفحة PDF − ٧ (متحقَّق: ص٤٤ = PDF ٥١ · ص٥١ = PDF ٥٨ · ص٦٠ = PDF ٦٧ · ص٧٠ = PDF ٧٧ · ص٧٤ = PDF ٨١).
+// الوحدة الثانية كاملة: ٥ دروس (ص٤٤–٨٠). الباتش إضافي فقط (٠ سطر محذوف) وidempotent: لو اتطبق مرتين مفيش تكرار.
+(function () {
+  var rows = [
+    { id: "s3-geo-2-1", file: "s3-geo-2-1.js", unit: "الوحدة الثانية", title: "الجغرافيا السياسية – الوحدة الثانية: الحدود السياسية (مفهومها وأهميتها ووظائفها)" },
+    { id: "s3-geo-2-2", file: "s3-geo-2-2.js", unit: "الوحدة الثانية", title: "الجغرافيا السياسية – الوحدة الثانية: أنواع الحدود السياسية" },
+    { id: "s3-geo-2-3", file: "s3-geo-2-3.js", unit: "الوحدة الثانية", title: "الجغرافيا السياسية – الوحدة الثانية: تطور خريطة العالم السياسية والمشكلات المرتبطة بها" },
+    { id: "s3-geo-2-4", file: "s3-geo-2-4.js", unit: "الوحدة الثانية", title: "الجغرافيا السياسية – الوحدة الثانية: مشكلات اقتصادية ذات بعد سياسي" },
+    { id: "s3-geo-2-5", file: "s3-geo-2-5.js", unit: "الوحدة الثانية", title: "الجغرافيا السياسية – الوحدة الثانية: مشكلات اجتماعية ذات بعد سياسي" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/geography"]) ? LESSONS["s3/geography"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/geography"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "geography"; })[0];
+  if (!sub) { sub = { id: "geography", name: "الجغرافيا السياسية", icon: "🌍", lessons: [] }; s3.subjects.push(sub); }
+  sub.name = "الجغرافيا السياسية"; sub.icon = "🌍";
+  sub.lessons = cur;
+  sub.note = "كتاب الجغرافيا السياسية لتالتة ثانوي: التمهيدي + الوحدة الأولى + الوحدة الثانية (الحدود السياسية وأنواعها، تطور خريطة العالم، مشكلات اقتصادية واجتماعية ذات بعد سياسي) — ١٠ دروس من ص١ إلى ص٨٠.";
+})();
+
+// ===================== تالتة ثانوي — الجغرافيا السياسية: الوحدة الثالثة (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Geography_Sec3.pdf — ١٧٢ صفحة (الكتاب مصوّر صفحات صور)، ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم.
+// إزاحة الصفحة: صفحة الكتاب المطبوعة = صفحة PDF − ٧ (متحقَّق: ص٨٢ = PDF ٨٩ · ص٩٦ = PDF ١٠٣ · ص٩٧ = PDF ١٠٤ · ص١٠٢ = PDF ١٠٩).
+// الوحدة الثالثة كاملة: درسان (ص٨٢–١٠٢). الباتش إضافي فقط (٠ سطر محذوف) وidempotent: لو اتطبق مرتين مفيش تكرار.
+(function () {
+  var rows = [
+    { id: "s3-geo-3-1", file: "s3-geo-3-1.js", unit: "الوحدة الثالثة", title: "الجغرافيا السياسية – الوحدة الثالثة، الدرس الأول: التكتلات الاقتصادية" },
+    { id: "s3-geo-3-2", file: "s3-geo-3-2.js", unit: "الوحدة الثالثة", title: "الجغرافيا السياسية – الوحدة الثالثة، الدرس الثاني: الأحلاف العسكرية" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/geography"]) ? LESSONS["s3/geography"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/geography"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "geography"; })[0];
+  if (!sub) { sub = { id: "geography", name: "الجغرافيا السياسية", icon: "🌍", lessons: [] }; s3.subjects.push(sub); }
+  sub.name = "الجغرافيا السياسية"; sub.icon = "🌍";
+  sub.lessons = cur;
+  sub.note = "كتاب الجغرافيا السياسية لتالتة ثانوي: التمهيدي + الوحدة الأولى + الوحدة الثانية + الوحدة الثالثة (التكتلات الاقتصادية والأحلاف العسكرية) — ١٢ درسًا من ص١ إلى ص١٠٢.";
 })();
