@@ -42,7 +42,34 @@
 
   function param(n) { var m = location.search.match(new RegExp('[?&]' + n + '=([^&]+)')); return m ? decodeURIComponent(m[1]) : ''; }
 
-  function answerIndex(q) { return (typeof q.a === 'number') ? q.a : 0; }
+  /* The right answer: `a` when the builder set it, otherwise the counting rule for
+     "كم <emoji> هنا؟" questions, otherwise the first option (the builders' own
+     convention). A counting question whose answer is not among its options is
+     broken and gets skipped, never shown with an answer that cannot be tapped. */
+  var AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
+  function emojiCount(text) {
+    var m = String(text).match(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}]/gu);
+    return m ? m.length : 0;
+  }
+  function toNum(s) {
+    s = String(s).trim();
+    if (/^[0-9]+$/.test(s)) return parseInt(s, 10);
+    var v = 0, any = false;
+    for (var i = 0; i < s.length; i++) { var k = AR_DIGITS.indexOf(s[i]); if (k < 0) return null; v = v * 10 + k; any = true; }
+    return any ? v : null;
+  }
+  function resolveAnswer(q) {
+    var o = (q.o || []).map(function (x) { return String(x).trim(); });
+    if (typeof q.a === 'number') return { i: q.a, how: 'a' };
+    if (emojiCount(q.q) > 0) {
+      var n = emojiCount(q.q), hit = -1;
+      for (var k = 0; k < o.length; k++) if (toNum(o[k]) === n) { hit = k; break; }
+      if (hit < 0) return { i: -1, how: 'counted ' + n + ' but no option matches' };
+      return { i: hit, how: 'counted ' + n };
+    }
+    return { i: 0, how: 'first option' };
+  }
+  function answerIndex(q) { return resolveAnswer(q).i; }
   function mayShuffle(q) { return typeof q.a === 'number'; }
 
   function shuffle(a) {
@@ -100,8 +127,9 @@
     if (!o.length) return null;
     var cs = o.map(card);
     if (cs.some(function (c) { return !c; })) return null;
-    var ai = answerIndex(q);
-    if (!cs[ai]) return null;
+    var ra = resolveAnswer(q);
+    if (ra.i < 0 || !cs[ra.i]) return null;      /* no answer in the options: never shown */
+    var ai = ra.i;
     /* the pattern is three cards: keep the right one and two wrong ones */
     if (cs.length > 3) {
       var right = cs[ai], wrong = cs.filter(function (c, k) { return k !== ai; });
@@ -110,10 +138,10 @@
       ai = cs.indexOf(right);
     }
     cs[ai].ok = true;
-    /* a letter named in the question becomes the big prompt */
+    /* the big top card: a letter named in the question, or the question itself */
     var m = String(q.q).match(/\(\s*([\u0621-\u064A])\s*\)/);
-    var prompt = m && GLYPH[m[1]] ? { kind: 'letter', src: LET + GLYPH[m[1]] + '-big.png' }
-                                  : { kind: 'ask' };
+    var prompt = (m && GLYPH[m[1]]) ? { kind: 'letter', src: LET + GLYPH[m[1]] + '-big.png' }
+                                    : { kind: 'text', text: String(q.q) };
     return { ask: String(q.q), prompt: prompt, cards: cs, answerWord: cs[ai].word, shuffle: mayShuffle(q) };
   }
 
@@ -171,6 +199,12 @@
     if (p.kind === 'letter') {
       var im = document.createElement('img'); im.className = 'bigletter'; im.src = p.src; im.alt = '';
       d.appendChild(im);
+    } else if (p.kind === 'text') {
+      var t = document.createElement('div'); t.className = 'bigtext'; t.textContent = p.text;
+      d.appendChild(t);
+    } else if (p.kind === 'statement') {
+      var c = document.createElement('div'); c.className = 'statement'; c.textContent = p.text;
+      d.appendChild(c);
     }
     return d;
   }
@@ -217,8 +251,10 @@
     q.shown = q.shuffle ? shuffle(q.cards) : q.cards.slice();
     view.innerHTML = '';
     var p = promptEl(q.prompt);
-    var ask = document.createElement('div'); ask.className = 'ask'; ask.textContent = q.ask;
-    p.appendChild(ask);
+    if (q.prompt.kind === 'letter') {
+      var ask = document.createElement('div'); ask.className = 'ask'; ask.textContent = q.ask;
+      p.appendChild(ask);
+    }
     view.appendChild(p);
     var wrap = document.createElement('div');
     wrap.className = 'cards' + (q.shown.length === 2 ? ' two' : '') + (q.shown.length > 3 ? ' many' : '');

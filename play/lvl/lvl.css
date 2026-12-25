@@ -66,3 +66,10 @@ body{
 .emoji{font-size:min(18vw,76px);line-height:1}
 .swatch{width:78%;height:78%;border-radius:16px;border:3px solid rgba(43,33,64,.15)}
 .cards.many{grid-template-columns:repeat(2,1fr);max-width:420px}
+
+/* every prompt lives in one big card at the top, whatever it holds */
+.prompt{width:100%;max-width:520px}
+.prompt .bigtext,.prompt .statement,.prompt .bigletter{background:#fff;border:3px solid var(--line);
+  border-radius:24px;padding:14px 16px;box-shadow:0 5px 0 rgba(43,33,64,.07)}
+.prompt .bigtext{font-size:min(6vw,26px);font-weight:800;line-height:1.6;text-align:center}
+.prompt .bigletter{width:min(40vw,170px);height:min(40vw,170px);object-fit:contain;margin:0 auto}
