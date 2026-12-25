@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225jl";
+window.BUILD = "20261225jm";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6880,4 +6880,24 @@ window.CATALOG = [
   sub.name = "التاريخ"; sub.icon = "🏛️";
   sub.lessons = cur;
   sub.note = "كتاب تاريخ مصر والعرب الحديث لتالتة ثانوي كامل: الفصل الأول (الحملة الفرنسية ١٧٩٨–١٨٠١م) ص١–١٢، والفصل الثاني (بناء الدولة الحديثة) ص١٣–٤٢ في ٣ دروس، والفصل الثالث (مصر حتى الحرب العالمية الأولى) ص٤٣–٦٦ في درسين، والفصل الرابع (من ثورة ١٩١٩ إلى ٢٣ يوليو ١٩٥٢م) ص٦٧–٨٨ في درسين، والفصل الخامس (التوسع الاستعماري حتى الاستقلال) ص٨٩–٩٩، والفصل السادس (البلاد العربية بعد الحرب العالمية الأولى حتى الاستقلال) ص١٠٠–١٠٧، والفصل السابع (مصر وقضايا العالم العربي المعاصر) ص١٠٨–١٣٩ في ٣ دروس، والفصل الثامن (ثورة ٢٥ يناير ٢٠١١م و٣٠ يونيو ٢٠١٣م) ص١٤٠–١٤٢، ثم مراجعة نهائية على المنهج كله بنماذج الأسئلة الاسترشادية ص١٤٣–١٤٨.";
+})();
+// ===================== تالتة ثانوي — الفرنساوي: الدرسان ٣ و٤ (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Premiere_langue_francaise_SB_Sec3.pdf — Champion 3, Livre de l'élève، وزارة التربية والتعليم ٢٠٢٦/٢٠٢٧.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: الدرس ٣ مطبوع ١٢ = PDF ١٣ · الدرس ٤ مطبوع ١٦ = PDF ١٧ · الدرس ١٩ = PDF ٢٠).
+// الدرس ٣: ص١٢–١٥ · الدرس ٤: ص١٦–١٩. الباتش إضافي فقط وidempotent.
+(function () {
+  var rows = [
+    { id: "s3-french-3-1", file: "s3-french-3-1.js", unit: "Unité 1 — ص١٢–١٥", title: "Leçon 3 — Suppositions · Donner votre avis (le conditionnel présent)" },
+    { id: "s3-french-4-1", file: "s3-french-4-1.js", unit: "Unité 1 — ص١٦–١٩", title: "Leçon 4 — Quelle époque ! · Le gymnase de Nancy (raconter une anecdote)" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
 })();
