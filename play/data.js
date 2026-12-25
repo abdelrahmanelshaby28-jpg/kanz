@@ -479,4 +479,84 @@
   });
 
 
+  /* ---------- kg1-ar-20  الدرس الرابع: بيتي الجميل ---------- */
+  L.push({
+    id: 'kg1-ar-20',
+    letter: '',
+    title: 'الدرس الرابع: بيتي الجميل',
+    lesson: '../l/kg1-ar-20/',
+    questions: [
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('سرير', true), W('ثلاجة'), W('مفتاح')
+      ]},
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('سيارة', true), W('مفتاح'), W('ثلاجة')
+      ]},
+      { kind: 'letter', letter: 'ث', glyphImg: 'img/letters/theh-big.png', glyphH: 50, choices: [
+        W('ثلاجة', true), W('سرير'), W('سيارة')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('مفتاح', true), W('سيارة'), W('سرير')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-40  أنا أعبر وأنا تعلمت (الوحدة الثالثة) ---------- */
+  L.push({
+    id: 'kg1-ar-40',
+    letter: '',
+    title: 'أنا أعبر وأنا تعلمت (الوحدة الثالثة)',
+    lesson: '../l/kg1-ar-40/',
+    questions: [
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شمس', true), W('زهرة'), W('نخلة')
+      ]},
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شجرة', true), W('خبز'), W('زهرة')
+      ]},
+      { kind: 'letter', letter: 'ز', glyphImg: 'img/letters/zain-big.png', glyphH: 50, choices: [
+        W('زهرة', true), W('شمس'), W('خبز')
+      ]},
+      { kind: 'letter', letter: 'ن', glyphImg: 'img/letters/noon-big.png', glyphH: 50, choices: [
+        W('نخلة', true), W('شجرة'), W('خبز')
+      ]},
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خبز', true), W('شمس'), W('شجرة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-43  حرف الراء ( ر ) ---------- */
+  L.push({
+    id: 'kg1-ar-43',
+    letter: '',
+    title: 'حرف الراء ( ر )',
+    lesson: '../l/kg1-ar-43/',
+    questions: [
+      { kind: 'letter', letter: 'ر', glyphImg: 'img/letters/reh-big.png', glyphH: 50, choices: [
+        W('رمانة', true), W('جزر'), W('شجرة')
+      ]},
+      { kind: 'letter', letter: 'ر', glyphImg: 'img/letters/reh-big.png', glyphH: 50, choices: [
+        W('ريشة', true), W('برج'), W('جزر')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-64  حرف الزاي ( ز ) ---------- */
+  L.push({
+    id: 'kg1-ar-64',
+    letter: '',
+    title: 'حرف الزاي ( ز )',
+    lesson: '../l/kg1-ar-64/',
+    questions: [
+      { kind: 'letter', letter: 'ز', glyphImg: 'img/letters/zain-big.png', glyphH: 50, choices: [
+        W('زهرة', true), W('جزر'), W('خبز')
+      ]}
+    ]
+  });
+
+
 })(typeof window !== 'undefined' ? window : globalThis);
