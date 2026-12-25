@@ -42,6 +42,27 @@
     'pen':      { file: '../img/lib/pen.png',      phrase: 'a pen' },
 
     'door': { file: '../img/lib/door.png', phrase: 'a door' },
+    'airplane': { file: '../img/lib/airplane.png', phrase: 'a airplane' },
+    'bed': { file: '../img/lib/bed.png', phrase: 'a bed' },
+    'bicycle': { file: '../img/lib/bicycle.png', phrase: 'a bicycle' },
+    'boat': { file: '../img/lib/boat.png', phrase: 'a boat' },
+    'car': { file: '../img/lib/car.png', phrase: 'a car' },
+    'chair': { file: '../img/lib/chair.png', phrase: 'a chair' },
+    'clock': { file: '../img/lib/clock.png', phrase: 'a clock' },
+    'cup': { file: '../img/lib/cup.png', phrase: 'a cup' },
+    'dolphin': { file: '../img/lib/dolphin.png', phrase: 'a dolphin' },
+    'dove': { file: '../img/lib/dove.png', phrase: 'a dove' },
+    'eagle': { file: '../img/lib/eagle.png', phrase: 'a eagle' },
+    'octopus': { file: '../img/lib/octopus.png', phrase: 'a octopus' },
+    'ostrich': { file: '../img/lib/ostrich.png', phrase: 'a ostrich' },
+    'owl': { file: '../img/lib/owl.png', phrase: 'a owl' },
+    'parrot': { file: '../img/lib/parrot.png', phrase: 'a parrot' },
+    'peacock': { file: '../img/lib/peacock.png', phrase: 'a peacock' },
+    'penguin': { file: '../img/lib/penguin.png', phrase: 'a penguin' },
+    'shark': { file: '../img/lib/shark.png', phrase: 'a shark' },
+    'ship': { file: '../img/lib/ship.png', phrase: 'a ship' },
+    'whale': { file: '../img/lib/whale.png', phrase: 'a whale' },
+    'window': { file: '../img/lib/window.png', phrase: 'a window' },
   };
 
   /* the only way a lesson gets a picture: by word */

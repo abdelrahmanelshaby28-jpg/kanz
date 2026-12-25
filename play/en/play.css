@@ -248,3 +248,7 @@ html.still *{animation:none !important; transition:none !important}
   animation:letterPop .45s cubic-bezier(.2,1.6,.4,1)}
 @keyframes letterPop{0%{transform:scale(.6)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
 .tile.correct .word .w{color:var(--ok)}
+/* ---------- a letter choice ----------
+   The prompt is the picture, the three choices are capital letters. */
+.tile .big-letter{font-size:clamp(44px,11vh,86px); font-weight:800; line-height:1; color:var(--primary)}
+.tile.correct .big-letter{color:var(--ok)}

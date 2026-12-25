@@ -109,6 +109,8 @@ for lesson in lessons:
             prompt = 'word ' + (q.get('word') or '?')
         elif kind == 'pick':
             prompt = 'pick ' + (q.get('promptWord') or q.get('promptImg') or '?')
+        elif kind == 'initial':
+            prompt = 'initial ' + (q.get('word') or '?')
         else:
             prompt = 'kind ' + str(kind)
             fail('%s q%d: unknown kind %r' % (lid, n, kind))
@@ -142,11 +144,21 @@ for lesson in lessons:
         if kind == 'pick' and oks:
             if oks[0] == (q.get('promptWord') or ''):
                 problems.append('the answer repeats the picture in the prompt')
+        if kind == 'initial' and oks:
+            word = (q.get('word') or '')
+            if oks[0] != word[:1].upper():
+                problems.append('the right letter is not the first letter of %r' % word)
+            for w in words:
+                if len(w) != 1:
+                    problems.append('a letter choice is not one letter: %r' % w)
+            others = [w for w in words if w != oks[0] and w == word[:1].upper()]
+            if others:
+                problems.append('two choices are the right letter')
         for c in ch:
             img = c.get('img')
             if not img:
-                if not c.get('colour'):
-                    problems.append('a choice with no picture and no colour')
+                if not c.get('colour') and not c.get('letter'):
+                    problems.append('a choice with no picture, no colour and no letter')
                 continue
             p = os.path.normpath(os.path.join(DIR, img))
             if not os.path.exists(p):

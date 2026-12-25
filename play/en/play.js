@@ -92,6 +92,8 @@
     return { say: say, ready: function () { return !!voice; } };
   })();
 
+  function img(word) { return window.KANZ_WORD(word).file; }
+
   function sayPrompt(q) {
     if (!q) return;
     TTS.say(q.word || q.colour || q.letter || '');
@@ -194,6 +196,9 @@
     if (q.kind === 'letter') {
       return '<div class="prompt"><span class="bigletter">' + (q.letter || '') + '</span></div>';
     }
+    if (q.kind === 'initial') {
+      return '<div class="prompt"><img src="' + (q.promptImg || img(q.word)) + '" alt=""></div>';
+    }
     var w = q.word || '';
     /* a long word must not spill out of the card: the size follows the length */
     var fs = Math.max(30, Math.min(104, Math.floor(700 / Math.max(1, w.length))));
@@ -201,6 +206,12 @@
   }
 
   function wordHTML(c, q) {
+    /* a letter round: the word is the answer's own word, and it is written under
+       the letter only once the child has found it */
+    if (q.kind === 'initial') {
+      if (!c.ok) return '';
+      return '<span class="word" style="font-size:18px"><span class="w">' + (q.word || '') + '</span></span>';
+    }
     var label = c.label || c.word || '';
     if (!label) return '';
     /* the word sits in a tile 130px wide: a long word shrinks, it never spills */
@@ -216,6 +227,7 @@
     var inner;
     if (c.img) inner = '<img src="' + c.img + '" alt="">';
     else if (c.colour) inner = '<span class="swatch" style="background:' + colourOf(c.colour) + '"></span>';
+    else if (c.letter) inner = '<span class="big-letter">' + c.letter + '</span>';
     else inner = '';
     var label = c.label || c.word || '';
     return '<button class="tile" type="button" data-i="' + i + '" aria-label="' + label + '">' +
@@ -416,6 +428,7 @@
   /* ================= boot ================= */
   function preload() {
     questions.forEach(function (q) {
+      if (q.kind === 'initial') { var p = new Image(); p.src = q.promptImg || img(q.word); }
       q.choices.forEach(function (c) { if (c.img) { var im = new Image(); im.src = c.img; } });
     });
   }

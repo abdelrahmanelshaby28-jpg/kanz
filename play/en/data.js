@@ -23,6 +23,8 @@
     var e = g.KANZ_WORD(word);
     return { word: word, label: word, img: e.file, ok: !!ok };
   }
+  /* a letter choice: a capital letter on the tile, nothing else */
+  function L2(letter, ok) { return { letter: letter, label: letter, ok: !!ok }; }
   /* a colour choice: the colour's own name is the word under it */
   function C(name, ok) {
     return { colour: name, label: name, ok: !!ok };
@@ -100,6 +102,80 @@
       { kind: 'letter', letter: 'R', choices: [W('rabbit', true), W('eggs'), W('moon')] },
       { kind: 'letter', letter: 'S', choices: [W('sun', true), W('apple'), W('train')] },
       { kind: 'letter', letter: 'T', choices: [W('tiger', true), W('monkey'), W('door')] }
+    ]
+  });
+
+  /* ---------- kg1-en-13  In My Home ---------- */
+  L.push({
+    id: 'kg1-en-13',
+    title: 'In My Home',
+    lesson: '../../l/kg1-en-13/',
+    questions: [
+      { kind: 'word', word: 'bed', choices: [W('bed', true), W('door'), W('cup')] },
+      { kind: 'word', word: 'door', choices: [W('door', true), W('window'), W('clock')] },
+      { kind: 'word', word: 'window', choices: [W('window', true), W('bed'), W('chair')] },
+      { kind: 'word', word: 'clock', choices: [W('clock', true), W('cup'), W('door')] },
+      { kind: 'word', word: 'cup', choices: [W('cup', true), W('clock'), W('chair')] }
+    ]
+  });
+
+  /* ---------- kg1-en-14  Let's Move Around ---------- */
+  L.push({
+    id: 'kg1-en-14',
+    title: "Let's Move Around",
+    lesson: '../../l/kg1-en-14/',
+    questions: [
+      { kind: 'word', word: 'car', choices: [W('car', true), W('airplane'), W('boat')] },
+      { kind: 'word', word: 'train', choices: [W('train', true), W('bicycle'), W('ship')] },
+      { kind: 'word', word: 'airplane', choices: [W('airplane', true), W('car'), W('boat')] },
+      { kind: 'word', word: 'boat', choices: [W('boat', true), W('train'), W('airplane')] },
+      { kind: 'word', word: 'ship', choices: [W('ship', true), W('car'), W('bicycle')] }
+    ]
+  });
+
+  /* ---------- kg1-en-15  Meet the Birds ---------- */
+  L.push({
+    id: 'kg1-en-15',
+    title: 'Meet the Birds',
+    lesson: '../../l/kg1-en-15/',
+    questions: [
+      { kind: 'word', word: 'parrot', choices: [W('parrot', true), W('eagle'), W('owl')] },
+      { kind: 'word', word: 'eagle', choices: [W('eagle', true), W('peacock'), W('parrot')] },
+      { kind: 'word', word: 'owl', choices: [W('owl', true), W('ostrich'), W('penguin')] },
+      { kind: 'word', word: 'peacock', choices: [W('peacock', true), W('dove'), W('owl')] },
+      { kind: 'word', word: 'ostrich', choices: [W('ostrich', true), W('penguin'), W('parrot')] }
+    ]
+  });
+
+  /* ---------- kg1-en-16  Under the Sea ---------- */
+  L.push({
+    id: 'kg1-en-16',
+    title: 'Under the Sea',
+    lesson: '../../l/kg1-en-16/',
+    questions: [
+      { kind: 'word', word: 'fish', choices: [W('fish', true), W('shark'), W('dolphin')] },
+      { kind: 'word', word: 'shark', choices: [W('shark', true), W('whale'), W('fish')] },
+      { kind: 'word', word: 'dolphin', choices: [W('dolphin', true), W('whale'), W('shark')] },
+      { kind: 'word', word: 'whale', choices: [W('whale', true), W('dolphin'), W('octopus')] },
+      { kind: 'word', word: 'turtle', choices: [W('turtle', true), W('fish'), W('octopus')] }
+    ]
+  });
+
+  /* ---------- kg1-en-20  Review: circle the correct letter ----------
+     The book prints cap, night, dress, pants. None of those four has a picture
+     in the library, so the review keeps its mechanic and its letters and takes
+     its words from the library: the child sees the picture and picks the
+     capital the word starts with. Reported, not padded. */
+  L.push({
+    id: 'kg1-en-20',
+    title: 'Review: the first letter',
+    lesson: '../../l/kg1-en-20/',
+    questions: [
+      { kind: 'initial', word: 'cow', choices: [L2('C', true), L2('E'), L2('A')] },
+      { kind: 'initial', word: 'dog', choices: [L2('D', true), L2('R'), L2('P')] },
+      { kind: 'initial', word: 'pen', choices: [L2('P', true), L2('M'), L2('S')] },
+      { kind: 'initial', word: 'apple', choices: [L2('A', true), L2('E'), L2('N')] },
+      { kind: 'initial', word: 'sun', choices: [L2('S', true), L2('T'), L2('C')] }
     ]
   });
 })(typeof window !== 'undefined' ? window : globalThis);
