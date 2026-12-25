@@ -10,6 +10,9 @@
  */
 (function () {
   var LIB = '/kanz/play/img/lib/', LET = '/kanz/play/img/letters/';
+  /* the letter body with its dot cut out, made from beh-big.png: the dot question
+     shows the bare letter above and one dot per card below, never two dots. */
+  var NODOT = '/kanz/play/lvl/beh-nodot.png';
 
   function pic(word, file) { return { kind: 'pic', word: word, src: LIB + file }; }
   function let_(name, file) { return { kind: 'let', word: name, src: LET + file }; }
@@ -17,18 +20,18 @@
   /* the six questions, in the lesson's own order (1 and 3 wait for the balloon) */
   var Q = [
     { n: 2, ask: 'أين نقط حرف ( ب )؟',
-      prompt: { kind: 'letter', src: LET + 'beh-big.png' },
+      prompt: { kind: 'letter', src: NODOT },
       cards: [
-        { kind: 'dot', word: 'تحت الحرف', src: LET + 'beh-big.png', dot: 'under', ok: true },
-        { kind: 'dot', word: 'فوق الحرف', src: LET + 'beh-big.png', dot: 'over' },
-        { kind: 'dot', word: 'في وسط الحرف', src: LET + 'beh-big.png', dot: 'mid' }
+        { kind: 'dot', word: 'تحت الحرف', src: NODOT, dot: 'under', ok: true },
+        { kind: 'dot', word: 'فوق الحرف', src: NODOT, dot: 'over' },
+        { kind: 'dot', word: 'في وسط الحرف', src: NODOT, dot: 'mid' }
       ] },
     { n: 4, ask: 'أين صورة بطيخ؟',
       prompt: { kind: 'text', text: 'بطيخ' },
       cards: [ pic('بطيخ', 'watermelon.png'), pic('جبن', 'cheese.png'), pic('برتقال', 'orange.png') ],
       answerWord: 'بطيخ' },
-    { n: 5, ask: 'اختار الحرف اللي اسمه باء',
-      prompt: { kind: 'text', text: 'باء' },
+    { n: 5, ask: 'ما اسم هذا الحرف؟',
+      prompt: { kind: 'letter', src: LET + 'beh-big.png' },
       cards: [ let_('باء', 'beh-big.png'), let_('ظاء', 'zah-big.png'), let_('قاف', 'qaf-big.png') ],
       answerWord: 'باء' },
     { n: 6, ask: 'ماذا نفتح لدخول البيت؟',
@@ -39,10 +42,10 @@
       prompt: { kind: 'letter', src: LET + 'khah-big.png' },
       cards: [ pic('بطيخ', 'watermelon.png'), pic('بيت', 'house.png'), pic('برتقالة', 'orange.png') ],
       answerWord: 'بطيخ' },
-    { n: 8, ask: 'اختار الحرف اللي اسمه باء',
-      prompt: { kind: 'text', text: 'باء' },
-      cards: [ let_('باء', 'beh-big.png'), let_('قاف', 'qaf-big.png'), let_('ظاء', 'zah-big.png') ],
-      answerWord: 'باء' }
+    { n: 8, ask: 'صح ولا خطأ؟',
+      prompt: { kind: 'statement', text: 'حرف ( ب ) اسمه «باء».' },
+      cards: [ { kind: 'tf', word: 'صح', mark: '✓', ok: true }, { kind: 'tf', word: 'خطأ', mark: '✗' } ],
+      answerWord: 'صح' }
   ];
 
   var view = document.getElementById('view');
@@ -87,6 +90,9 @@
     } else if (p.kind === 'pic') {
       var im2 = document.createElement('img'); im2.className = 'bigimg'; im2.src = p.src; im2.alt = '';
       d.appendChild(im2);
+    } else if (p.kind === 'statement') {
+      var c = document.createElement('div'); c.className = 'statement'; c.textContent = p.text;
+      d.appendChild(c);
     } else {
       var t = document.createElement('div'); t.className = 'bigtext'; t.textContent = p.text;
       d.appendChild(t);
@@ -102,6 +108,10 @@
       var im = document.createElement('img'); im.src = c.src; im.alt = '';
       var dot = document.createElement('i'); dot.className = 'dot ' + c.dot;
       g.appendChild(im); g.appendChild(dot); b.appendChild(g);
+    } else if (c.kind === 'tf') {
+      var tf = document.createElement('span'); tf.className = 'tfmark'; tf.textContent = c.mark;
+      var lbl = document.createElement('span'); lbl.className = 'tflabel'; lbl.textContent = c.word;
+      b.appendChild(tf); b.appendChild(lbl);
     } else {
       var im2 = document.createElement('img'); im2.src = c.src; im2.alt = c.word;
       b.appendChild(im2);
@@ -148,7 +158,7 @@
     var ask = document.createElement('div'); ask.className = 'ask'; ask.textContent = q.ask;
     p.appendChild(ask);
     view.appendChild(p);
-    var wrap = document.createElement('div'); wrap.className = 'cards';
+    var wrap = document.createElement('div'); wrap.className = 'cards' + (q.shuffled.length === 2 ? ' two' : '');
     q.shuffled.forEach(function (c) { wrap.appendChild(cardEl(c, q)); });
     view.appendChild(wrap);
     var w = document.createElement('div'); w.className = 'word'; w.textContent = '';

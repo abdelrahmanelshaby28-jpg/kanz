@@ -46,3 +46,11 @@ body{
 .next:disabled{opacity:.45}
 .next svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transform:rotate(180deg)}
 .done-note{text-align:center;font-size:min(5.2vw,20px);font-weight:800}
+
+/* the dot question: the bare letter above, one dot per card below */
+.cards.two{grid-template-columns:repeat(2,1fr);max-width:400px}
+.card .tfmark{font-size:min(18vw,64px);font-weight:900;line-height:1;color:var(--ok)}
+.card .tflabel{font-size:min(5vw,20px);font-weight:800;margin-top:4px}
+.card{flex-direction:column}
+.statement{background:#fff;border:3px solid var(--line);border-radius:22px;padding:16px 18px;
+  font-size:min(5.6vw,24px);font-weight:800;line-height:1.6;max-width:520px}
