@@ -127,12 +127,14 @@
   }
 
   /* how a single option is drawn, or null when the repo has nothing for it */
-  /* broken option text: pure symbols or the placeholders the builders left behind */
+  /* broken option text: the placeholders the builders left behind. A run of emoji
+     like ⭐⭐⭐ or ⚫⬜⬜ is NOT broken - it is how these lessons draw a count, and a
+     five-year-old reads it faster than a numeral. */
   function brokenText(t) {
     if (/^[?؟]\s*\d+$/.test(t)) return true;
-    if (/^[\u2600-\u27BF\u2B00-\u2BFF\uFE0F]+$/u.test(t) && !isEmoji(t)) return true;
     return false;
   }
+  function isEmojiRun(t) { return /^[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{20E3}\s]+$/u.test(t); }
 
   function card(c) {
     var t = String(c).trim();
@@ -146,10 +148,10 @@
        fallback for a word the library has no picture for, never the first choice */
     var f = wordFile(t);
     if (f) return { kind: 'pic', word: t, src: LIB + f.replace('img/lib/', '') };
-    if (isEmoji(t)) {
+    if (isEmoji(t) || isEmojiRun(t)) {
       var em = (window.KANZ_EMOJI || {})[t];
       if (em && em[1]) return { kind: 'pic', word: em[0], src: LIB + em[1] };
-      return { kind: 'emo', word: t, text: t };
+      return { kind: 'emo', word: t, text: t, seq: t.length > 2 };
     }
     if (brokenText(t)) return { kind: 'broken', word: t };
     /* a word with no picture may still have an emoji that IS the word */
@@ -265,7 +267,7 @@
     else if (c.kind === 'num') { var n = document.createElement('span'); n.className = 'bigcard'; n.textContent = c.text; b.appendChild(n); }
     else if (c.kind === 'en') { var e = document.createElement('span'); e.className = 'bigcard en'; e.dir = 'ltr'; e.textContent = c.text; b.appendChild(e); }
     else if (c.kind === 'emo') {
-      var m = document.createElement('span'); m.className = 'emoji'; m.textContent = c.text; b.appendChild(m);
+      var m = document.createElement('span'); m.className = 'emoji' + (c.seq ? ' seq' : ''); m.textContent = c.text; b.appendChild(m);
       var cap2 = document.createElement('span'); cap2.className = 'cap'; cap2.dir = 'auto'; cap2.textContent = digits(c.word); b.appendChild(cap2);
     }
     else if (c.kind === 'shape') { var sh = document.createElement('span'); sh.className = 'shape ' + c.shape; b.appendChild(sh); }
@@ -294,7 +296,7 @@
   }
 
   function render() {
-    if (!items.length) {
+    if (items.length < 5) {
       /* a level whose questions all wait on pictures says so plainly, instead of
          opening an empty screen */
       view.innerHTML = '<div class="done-note">المستوى ده لسه مش جاهز للعب<br>' +

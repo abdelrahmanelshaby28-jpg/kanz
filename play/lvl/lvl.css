@@ -102,3 +102,6 @@ body{
 .shape.oval{width:78%;height:48%;border-radius:50%}
 .shape.star{background:transparent;border:0;clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);background:#ffc23d}
 .shape.heart{background:transparent;border:0;clip-path:path('M32 58 C6 40 0 24 10 12 C20 0 32 6 32 14 C32 6 44 0 54 12 C64 24 58 40 32 58 Z');background:#ffc23d}
+
+/* a run of emoji as a count: the longer the run, the smaller the glyphs */
+.emoji.seq{font-size:clamp(18px,5vw,46px);letter-spacing:1px;line-height:1.15;text-align:center;word-break:break-all}
