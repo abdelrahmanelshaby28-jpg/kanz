@@ -98,7 +98,9 @@ body{
   color:#6b5f85; opacity:0; transform:translateY(4px);
   transition:opacity .22s ease, transform .28s cubic-bezier(.2,1.5,.4,1);
 }
-.prompt.solved .big{color:var(--ok)}
+/* the numeral is the prompt and keeps ONE colour for every question and every
+   state; the answered state shows on the card, the tick and the star, never by
+   repainting the number the child is reading */
 .prompt.solved .bigword{opacity:1; transform:none}
 
 /* ---------- the three cards ---------- */
@@ -112,7 +114,7 @@ body{
   background:var(--card); border:3px solid var(--line); border-radius:24px;
   box-shadow:0 6px 0 rgba(43,33,64,.08);
   padding:5px; display:grid; place-items:center;
-  cursor:pointer; overflow:hidden;
+  cursor:pointer; overflow:visible;
   transition:transform .16s cubic-bezier(.2,1.4,.4,1), border-color .18s, background .18s, opacity .22s, box-shadow .18s;
 }
 .card .art{position:absolute; inset:0 0 32px; display:block; overflow:hidden; border-radius:21px 21px 0 0; background:#fff}
@@ -152,8 +154,11 @@ body{
 }
 @keyframes cardPop{0%{transform:scale(1)}45%{transform:scale(1.06)}100%{transform:scale(1.02)}}
 .card .badge{
-  position:absolute; inset-block-start:6px; inset-inline-start:6px;
-  width:38px;height:38px;border-radius:50%;
+  /* the tick sits on the card's corner, half outside it: inside the card it
+     covered one of the pictures, and a card that shows eight things must show
+     eight things */
+  position:absolute; inset-block-start:-13px; inset-inline-start:-11px;
+  width:36px;height:36px;border-radius:50%;
   background:var(--ok); display:grid;place-items:center;
   box-shadow:0 3px 0 rgba(0,0,0,.12);
   animation:badgeIn .4s .16s backwards cubic-bezier(.2,1.6,.4,1);
