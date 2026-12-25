@@ -101,13 +101,18 @@
   }
 
   var ICONS = {
-    next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+    next: '<span class="lbl">التالي</span>',
     play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>',
     again: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4.5V10h-5.4"/></svg>',
     check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4.5 4.5L19 7"/></svg>'
   };
 
-  function setIcon(name) { nextBtn.innerHTML = ICONS[name]; }
+  function setIcon(name) {
+    nextBtn.innerHTML = ICONS[name];
+    /* only the "next question" button is a word; start and again stay round icons,
+       and the back arrow above stays the one and only arrow on the screen */
+    nextBtn.classList.toggle('wide', name === 'next');
+  }
 
   function paintStars() {
     var html = '';
@@ -152,6 +157,7 @@
               '<svg class="word-svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
                 '<g class="glow"><rect class="glow-ring" rx="7" y="1" height="28"/>' +
                 '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
+                '<rect class="slot" rx="12"/>' +
                 '<text class="word-t full" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + tw + '</text>' +
                 '<text class="word-t cut" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + tw.slice(1) + '</text>' +
               '</svg></span></div>'
@@ -238,6 +244,29 @@
        not the full word with a shape laid over it. The two runs swap on reveal. */
     /* 2. The glow marks the lesson's own letter, only where the word carries it. */
     if (idx < 0) { tile.setAttribute('data-letterbox', 'none'); return; }
+    /* The empty slot: the child must see WHERE the letter will land. The cut run
+       is pushed left by exactly the slot's width and the slot is drawn in the gap,
+       so the group is centred as a whole and, on reveal, the full word's first
+       letter lands on the slot's own box. */
+    var slot = svg.querySelector('.slot');
+    if (slot) {
+      var cut = w.querySelector('.word-t.cut');
+      var Lcut = 0;
+      try { Lcut = cut.getComputedTextLength(); } catch (e) { Lcut = 0; }
+      /* the box is the size of a letter, not of the whole word's ink box: it sits
+         inside the word card and never spills below it */
+      var slotH = Math.round(H * 0.68);
+      var slotY = Math.round((H - slotH) / 2);
+      var slotW = Math.max(34, Math.min(Math.round(L - Lcut + 10), Math.round(slotH * 1.15)));
+      var total = Lcut + slotW;
+      var rightEdge = (W + total) / 2;
+      if (Lcut > 0) cut.setAttribute('x', rightEdge - slotW);
+      slot.setAttribute('x', rightEdge - slotW);
+      slot.setAttribute('width', slotW);
+      slot.setAttribute('y', slotY);
+      slot.setAttribute('height', slotH);
+      tile.setAttribute('data-slot', slotW);
+    }
     var box = extent(idx);
     if (!box) {
       tile.setAttribute('data-letterbox', 'empty');

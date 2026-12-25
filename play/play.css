@@ -185,6 +185,9 @@ body{
 @keyframes btnIn{0%{transform:scale(.4)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
 .next.on{opacity:1; transform:scale(1); pointer-events:auto; transition:none; animation:none}
 .next:active{transform:scale(.93); box-shadow:0 4px 0 #3a1a8f}
+.next.wide{width:auto; min-width:252px; height:88px; border-radius:44px; padding:0 24px}
+.next.wide .lbl{font-family:"Kanz Naskh","Noto Naskh Arabic","Baloo Bhaijaan 2",sans-serif;
+  font-size:40px; font-weight:700; line-height:1.25; letter-spacing:0; transform:translateY(-1px)}
 .next svg{width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
 .next.play svg{fill:currentColor;stroke:none;width:42px;height:42px;margin-inline-start:7px}
 
@@ -262,6 +265,10 @@ html.still *{animation:none !important; transition:none !important}
 /* before the answer the word is drawn without its first letter as its own run,
    so there is no fill, no border and no box sitting on the word, and what the
    child reads is exactly the word minus its first letter */
+/* the empty box where the missing letter will land: dashed, pale, the size of
+   the letter itself, at the right of the word where Arabic starts */
+.word-svg .slot{fill:#f6edda; stroke:#d8c3a0; stroke-width:2.5; stroke-dasharray:8 7; opacity:1}
+.target.done .word-svg .slot{opacity:0}
 .word-svg .word-t.cut{opacity:1}
 .word-svg .word-t.full{opacity:0}
 .tile.revealed .word-svg .word-t.cut, .target.done .word-svg .word-t.cut{opacity:0}

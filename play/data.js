@@ -2221,4 +2221,17 @@
   });
 
 
+  /* ---------- kg2-ar-u2l5  الدرس الخامس: أحافظ على أدواتي (حرف النون) ---------- */
+  L.push({
+    id: 'kg2-ar-u2l5',
+    letter: '',
+    title: 'الدرس الخامس: أحافظ على أدواتي (حرف النون)',
+    lesson: '../l/kg2-ar-u2l5/',
+    questions: [
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('مقلمة', true), W('قطة'), W('زهرة')
+      ]}
+    ]
+  });
+
 })(typeof window !== 'undefined' ? window : globalThis);
