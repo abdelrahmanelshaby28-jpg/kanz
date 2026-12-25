@@ -12,9 +12,10 @@
  *     reported and left out, never padded with a repeated card.
  *  4. every round has exactly three choices, all different, all 1..10, and
  *     exactly one of them is the number the prompt shows.
- *  5. no question is repeated anywhere: the same number with the same three
- *     choices and the same picture can only appear once, and the same picture
- *     cannot be asked for the same number twice in one lesson.
+ *  5. no question is repeated inside one grade and language: the same number
+ *     with the same three choices and the same picture can only appear once
+ *     there, and the same picture cannot be asked for the same number twice in
+ *     one lesson.
  *  6. every lesson id is unique and every round points at a picture the lesson
  *     file actually defines.
  */
@@ -73,10 +74,11 @@ for (const l of data.lessons || []) {
     continue;
   }
   const perLesson = new Set();
+  const group = l.id.slice(0, 3) + '|' + (l.lang || 'ar');
   for (const r of l.rounds) {
     rounds++;
     const where = l.id + ' round ' + (l.rounds.indexOf(r) + 1);
-    if (!Number.isInteger(r.n) || r.n < 1 || r.n > 10) bad(where + ': n must be a whole number 1..10');
+    if (!Number.isInteger(r.n) || r.n < 0 || r.n > 10) bad(where + ': n must be a whole number 0..10');
     if (!data.objects || !data.objects[r.obj]) {
       bad(where + ': picture "' + r.obj + '" is not defined in objects');
       continue;
@@ -88,10 +90,13 @@ for (const l of data.lessons || []) {
     pics.add(file);
     if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 choices'); continue; }
     if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same number: ' + r.opts.join(','));
-    if (r.opts.some(o => !Number.isInteger(o) || o < 1 || o > 10)) bad(where + ': a choice is outside 1..10: ' + r.opts.join(','));
+    if (r.opts.some(o => !Number.isInteger(o) || o < 0 || o > 10)) bad(where + ': a choice is outside 0..10: ' + r.opts.join(','));
     const hits = r.opts.filter(o => o === r.n).length;
     if (hits !== 1) bad(where + ': ' + hits + ' choices equal the prompt number ' + r.n);
-    const key = r.n + '|' + r.opts.slice().sort((a, b) => a - b).join(',') + '|' + r.obj;
+    /* a question may not repeat inside the same grade and language: a KG1 child
+       never meets a KG2 lesson, and the Arabic and English version of one lesson
+       are two subjects on the site */
+    const key = group + '|' + r.n + '|' + r.opts.slice().sort((a, b) => a - b).join(',') + '|' + r.obj;
     if (seenQuestion.has(key)) bad(where + ' repeats ' + seenQuestion.get(key) + ': ' + key);
     else seenQuestion.set(key, where);
     const per = r.n + '|' + r.obj;

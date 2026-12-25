@@ -27,6 +27,7 @@ window.KANZ_MATH = {
     chick: { file: 'img/chick.png', ar: 'صوص' },
     fish: { file: 'img/fish.png', ar: 'سمكة' },
     gerbera: { file: 'img/gerbera.png', ar: 'زهرة' },
+    gift: { file: 'img/gift.png', ar: 'هدية' },
     grapes: { file: 'img/grapes.png', ar: 'عنب' },
     ladybug: { file: 'img/ladybug.png', ar: 'حشرة' },
     lemon: { file: 'img/lemon.png', ar: 'ليمون' },
@@ -84,6 +85,65 @@ window.KANZ_MATH = {
       { n: 8, obj: 'bee', opts: [8, 7, 9], from: '🐝' },
       { n: 9, obj: 'ladybug', opts: [9, 8, 10], from: '🐞' },
       { n: 10, obj: 'chick', opts: [10, 9, 8], from: '🐤' }
+    ] },
+    { id: 'kg2-ma-1', title: 'العددان ١ و ٢', lang: 'ar', rounds: [
+      { n: 1, obj: 'strawberry', opts: [1, 2, 3], from: '🍓' },
+      { n: 2, obj: 'chick', opts: [2, 1, 3], from: '🐤' },
+      { n: 1, obj: 'moon', opts: [1, 2, 3], from: '🌙' },
+      { n: 2, obj: 'ladybug', opts: [2, 1, 4], from: '🐞' },
+      { n: 1, obj: 'lemon', opts: [1, 2, 3], from: '🍋' }
+    ] },
+    { id: 'kg2-ma-2', title: 'العددان ٣ و ٤', lang: 'ar', rounds: [
+      { n: 3, obj: 'cat', opts: [3, 4, 1], from: '🐱' },
+      { n: 4, obj: 'chick', opts: [4, 3, 5], from: '🐤' },
+      { n: 3, obj: 'star', opts: [3, 2, 4], from: '⭐' },
+      { n: 4, obj: 'car', opts: [4, 3, 2], from: '🚗' },
+      { n: 3, obj: 'fish', opts: [3, 2, 1], from: '🐟' }
+    ] },
+    { id: 'kg2-ma-3', title: 'العددان ٥ و ٦', lang: 'ar', rounds: [
+      { n: 5, obj: 'gerbera', opts: [5, 4, 6], from: '🌸' },
+      { n: 6, obj: 'apple', opts: [6, 5, 4], from: '🍎' },
+      { n: 5, obj: 'star', opts: [5, 4, 6], from: '⭐' },
+      { n: 6, obj: 'chick', opts: [6, 5, 4], from: '🐤' },
+      { n: 5, obj: 'ladybug', opts: [5, 4, 6], from: '🐞' }
+    ] },
+    { id: 'kg2-ma-4', title: 'العددان ٧ و ٨', lang: 'ar', rounds: [
+      { n: 7, obj: 'bee', opts: [7, 6, 8], from: '🐝' },
+      { n: 8, obj: 'chick', opts: [8, 7, 6], from: '🐤' },
+      { n: 7, obj: 'star', opts: [7, 6, 8], from: '⭐' },
+      { n: 8, obj: 'turtle', opts: [8, 7, 6], from: '🐢' },
+      { n: 7, obj: 'ladybug', opts: [7, 6, 8], from: '🐞' }
+    ] },
+    { id: 'kg2-ma-5', title: 'العددان ٩ و ١٠', lang: 'ar', rounds: [
+      { n: 9, obj: 'lemon', opts: [9, 8, 7], from: '🍋' },
+      { n: 10, obj: 'fish', opts: [10, 9, 8], from: '🐟' },
+      { n: 9, obj: 'ladybug', opts: [9, 8, 10], from: '🐞' },
+      { n: 10, obj: 'butterfly', opts: [10, 9, 8], from: '🦋' },
+      { n: 9, obj: 'chick', opts: [9, 10, 7], from: '🐤' }
+    ] },
+    { id: 'kg2-me-1', title: 'Numbers 1 to 5', lang: 'en', rounds: [
+      { n: 1, obj: 'grapes', opts: [1, 2, 3], from: '🍇' },
+      { n: 2, obj: 'gift', opts: [2, 3, 4], from: '🍩', sub: 1, was: 'donut' },
+      { n: 3, obj: 'ball', opts: [3, 2, 1], from: '⚽' },
+      { n: 4, obj: 'moon', opts: [4, 3, 2], from: '🌙' },
+      { n: 5, obj: 'apple', opts: [5, 4, 3], from: '🍎' }
+    ] },
+    { id: 'kg2-me-2', title: 'Numbers 6 to 10', lang: 'en', rounds: [
+      { n: 6, obj: 'gerbera', opts: [6, 5, 7], from: '🌸' },
+      { n: 7, obj: 'car', opts: [7, 6, 4], from: '🚗' },
+      { n: 8, obj: 'moon', opts: [8, 9, 6], from: '🌙' },
+      { n: 9, obj: 'ladybug', opts: [9, 8, 10], from: '🐞' },
+      { n: 10, obj: 'apple', opts: [10, 9, 8], from: '🍎' }
+    ] },
+    { id: 'kg1-ma-10', title: 'العدد صفر', lang: 'ar', rounds: [
+      { n: 0, obj: 'apple', opts: [0, 1, 2], from: '🍎' },
+      { n: 0, obj: 'star', opts: [0, 1, 2], from: '⭐' },
+      { n: 0, obj: 'moon', opts: [0, 1, 2], from: '🌙' }
+    ] },
+    { id: 'kg1-me-9', title: 'Zero', lang: 'en', rounds: [
+      { n: 0, obj: 'apple', opts: [0, 1, 2], from: '🍎' },
+      { n: 0, obj: 'star', opts: [0, 1, 2], from: '⭐' },
+      { n: 0, obj: 'moon', opts: [0, 1, 2], from: '🌙' }
     ] }
   ]
 };

@@ -19,7 +19,7 @@ const path = require('path');
 const store = {};
 globalThis.window = globalThis;
 globalThis.registerLesson = d => { store[d.id] = d; };
-for (const f of ['kg1-ma.js', 'kg1-ma-b.js', 'kg1-ma-t2.js']) {
+for (const f of ['kg1-ma.js', 'kg1-ma-b.js', 'kg1-ma-t2.js', 'kg2-ma.js']) {
   new Function(fs.readFileSync(path.join(__dirname, '../../../content/lessons', f), 'utf8'))();
 }
 
@@ -99,7 +99,19 @@ const PLAN = [
   /* the English twins of the same three lessons (me-3 covers 6 to 10 in one) */
   { id: 'kg1-me-1', rounds: 5 },
   { id: 'kg1-me-2', rounds: 5 },
-  { id: 'kg1-me-3', rounds: 5 }
+  { id: 'kg1-me-3', rounds: 5 },
+  /* KG2 numbers that the site's own lessons ask as "which group has N" - the
+     11 to 20 lessons ask tens and units instead, so they do not come here */
+  { id: 'kg2-ma-1', rounds: 5 },
+  { id: 'kg2-ma-2', rounds: 5 },
+  { id: 'kg2-ma-3', rounds: 5 },
+  { id: 'kg2-ma-4', rounds: 5 },
+  { id: 'kg2-ma-5', rounds: 5 },
+  { id: 'kg2-me-1', rounds: 5 },
+  { id: 'kg2-me-2', rounds: 5 },
+  /* the zero lesson: its own "كم X هنا؟" question with an empty group */
+  { id: 'kg1-ma-10', rounds: 5, zero: true },
+  { id: 'kg1-me-9', rounds: 5, zero: true }
 ];
 const BUILD = process.env.KANZ_BUILD || '20261225m1';
 
@@ -157,7 +169,41 @@ function build(plan) {
   return { id: plan.id, title: d.title, lang: d.lang || 'ar', rounds };
 }
 
-const lessons = PLAN.map(build);
+/* The zero lesson asks the mirror of the same question: "كم 🍎 هنا؟" with an
+   empty group and 0 as the answer, and the numbers 0,1,2,3 as the options. Same
+   question, same object, same option values; only the shape flips - the number
+   goes on top and the pictures under it. The zero card is an empty card with a
+   dotted frame, so it reads as "nothing here" and not as a broken picture. */
+function buildZero(plan) {
+  const d = store[plan.id];
+  if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
+  const qs = (d.levels || []).flatMap(l => l.questions || []).filter(q => /كم |How many/.test(q.q || ''));
+  const cands = [];
+  for (const q of qs) {
+    const opts = (q.o || []).map(x => Number(String(x).replace(/[٠-٩]/g, c => digits.indexOf(c))));
+    if (!opts.length || opts[0] !== 0) continue;
+    const em = emojiOf(q.q);
+    const m = MAP[em];
+    if (!m) continue;
+    const ds = opts.slice(1).filter(x => x > 0 && x <= 10).sort((a, b) => a - b);
+    if (ds.length < 2) continue;
+    cands.push({ n: 0, obj: m.obj, opts: [0, ds[0], ds[1]], from: em, sub: m.sub || '' });
+  }
+  const picked = [], usedObj = new Set();
+  for (const c of cands) if (!usedObj.has(c.obj) && picked.length < plan.rounds) { picked.push(c); usedObj.add(c.obj); }
+  for (const c of cands) if (picked.indexOf(c) < 0 && picked.length < plan.rounds) picked.push(c);
+  if (picked.length < 3) throw new Error(plan.id + ': fewer than 3 rounds - do not ship it');
+  return {
+    id: plan.id, title: d.title, lang: d.lang || 'ar',
+    rounds: picked.map(c => {
+      const r = { n: 0, obj: c.obj, opts: c.opts, from: c.from };
+      if (c.sub) { r.sub = 1; r.was = c.sub; }
+      return r;
+    })
+  };
+}
+
+const lessons = PLAN.map(plan => plan.zero ? buildZero(plan) : build(plan));
 const used = new Set();
 lessons.forEach(l => l.rounds.forEach(r => used.add(r.obj)));
 const objects = {};

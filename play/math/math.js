@@ -126,6 +126,9 @@
   function gridHTML(objKey, count) {
     var o = D.objects[objKey];
     if (!o) throw new Error('math play: unknown picture ' + objKey);
+    /* zero is an empty card on purpose: a dotted frame says "nothing here", so
+       the child never reads it as a picture that failed to load */
+    if (count === 0) return '<span class="cnt-grid empty" aria-hidden="true"></span>';
     /* rows of at most five, and every row full: 6 is 3+3, 7 is 4+3, 10 is 5+5.
        A half-empty row (5+1) leaves one picture stranded at the edge of the
        card and makes the child recount the row to see whether it counts. */
