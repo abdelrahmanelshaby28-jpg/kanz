@@ -100,3 +100,31 @@ that had no usable word of its own.
 | ريشة | feather | reesha.png | a single soft bird feather, pale brown and cream with a visible central shaft and fine barbs, lying flat | new word for حرف الراء (kg1-ar-43) |
 
 All four went through the same `tools/norm.py` pass and are 1000x1000.
+
+## Batch 3 — 40 words, 25 Dec 2026
+
+The third batch: 40 words from the remaining KG1 Arabic lessons, generated with the same template,
+`smart` quality, 1:1, 1K, and the same `tools/norm.py` pass, so every file is a 1000x1000 PNG.
+
+36 are new files. Four words reuse a picture the library already had, because the object was already
+drawn and a second file of the same object would only be a duplicate:
+
+| word | file already in the library | why |
+|---|---|---|
+| وردة | rose.png (ورد) | same object: a red rose with a green stem and leaves |
+| نجمة | star.png (نجم) | same object: a five-pointed star |
+| مظروف | envelope.png (ظرف) | same object, same phrase: a closed white envelope with a red stamp |
+| ظبي | gazelle.png (غزال) | same object: a gazelle standing, slender horns |
+
+The 36 new files: apricot, bone, brain, building, cheetah, clay, crow, desk, eagle, fire, glasses,
+glue, hamster, hazelnut, hedgehog, hoopoe, iron, juice, ladybug, mosquito, octopus, onion, owl,
+parrot, pear, penguin, perfume, pillow, plow, pyramid, ruby, scissors, shark, submarine, umbrella,
+window. Nothing was rejected and nothing was regenerated; nothing was substituted.
+
+Every file was looked at: one object, pure white background, nothing printed on the object. Two
+pictures carry a note for later:
+
+- **وسادة** (pillow) is white on white. It reads as a pillow from its shading and contact shadow, but
+  it is the lowest-contrast card in the set.
+- **حشرة** (ladybug): the lesson word is the general "insect"; the picture is the ladybug the batch
+  table named. If a lesson needs the general word, that is a question about the word, not the picture.
