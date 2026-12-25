@@ -1,0 +1,158 @@
+/* Kanz — sample of the new question pattern, level 1 of kg1-ar-17.
+ *
+ * PROOF OF SHAPE ONLY. Six of the lesson's eight level-1 questions, in the
+ * lesson's own order; q1 and q3 need a balloon picture the library does not
+ * hold yet, so they are left out and go back in when the picture exists.
+ *
+ * The pattern: one big prompt (picture, letter or word), three cards below
+ * (pictures or letters), the answer's word or name appears after any answer,
+ * one big next button, no red cross, and the cards are shuffled at runtime.
+ */
+(function () {
+  var LIB = '/kanz/play/img/lib/', LET = '/kanz/play/img/letters/';
+
+  function pic(word, file) { return { kind: 'pic', word: word, src: LIB + file }; }
+  function let_(name, file) { return { kind: 'let', word: name, src: LET + file }; }
+
+  /* the six questions, in the lesson's own order (1 and 3 wait for the balloon) */
+  var Q = [
+    { n: 2, ask: 'أين نقط حرف ( ب )؟',
+      prompt: { kind: 'letter', src: LET + 'beh-big.png' },
+      cards: [
+        { kind: 'dot', word: 'تحت الحرف', src: LET + 'beh-big.png', dot: 'under', ok: true },
+        { kind: 'dot', word: 'فوق الحرف', src: LET + 'beh-big.png', dot: 'over' },
+        { kind: 'dot', word: 'في وسط الحرف', src: LET + 'beh-big.png', dot: 'mid' }
+      ] },
+    { n: 4, ask: 'أين صورة بطيخ؟',
+      prompt: { kind: 'text', text: 'بطيخ' },
+      cards: [ pic('بطيخ', 'watermelon.png'), pic('جبن', 'cheese.png'), pic('برتقال', 'orange.png') ],
+      answerWord: 'بطيخ' },
+    { n: 5, ask: 'اختار الحرف اللي اسمه باء',
+      prompt: { kind: 'text', text: 'باء' },
+      cards: [ let_('باء', 'beh-big.png'), let_('ظاء', 'zah-big.png'), let_('قاف', 'qaf-big.png') ],
+      answerWord: 'باء' },
+    { n: 6, ask: 'ماذا نفتح لدخول البيت؟',
+      prompt: { kind: 'pic', src: LIB + 'house.png' },
+      cards: [ pic('الباب', 'door.png'), pic('البطيخ', 'watermelon.png'), pic('الجبن', 'cheese.png') ],
+      answerWord: 'الباب' },
+    { n: 7, ask: 'أيّ كلمة من درسنا تنتهي بحرف ( خ )؟',
+      prompt: { kind: 'letter', src: LET + 'khah-big.png' },
+      cards: [ pic('بطيخ', 'watermelon.png'), pic('بيت', 'house.png'), pic('برتقالة', 'orange.png') ],
+      answerWord: 'بطيخ' },
+    { n: 8, ask: 'اختار الحرف اللي اسمه باء',
+      prompt: { kind: 'text', text: 'باء' },
+      cards: [ let_('باء', 'beh-big.png'), let_('قاف', 'qaf-big.png'), let_('ظاء', 'zah-big.png') ],
+      answerWord: 'باء' }
+  ];
+
+  var view = document.getElementById('view');
+  var next = document.getElementById('next');
+  var stars = document.getElementById('stars');
+  var i = 0;
+
+  /* the right answer is the card whose word equals the lesson's answer; mark it
+     once here so the data above stays readable. */
+  Q.forEach(function (q) {
+    if (q.answerWord) q.cards.forEach(function (c) { if (c.word === q.answerWord) c.ok = true; });
+    else if (!q.cards.some(function (c) { return c.ok; })) q.cards[0].ok = true;
+  });
+
+  function shuffle(a) {
+    a = a.slice();
+    for (var k = a.length - 1; k > 0; k--) {
+      var j = Math.floor(Math.random() * (k + 1)), t = a[k]; a[k] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function drawStars() {
+    stars.innerHTML = '';
+    for (var k = 0; k < Q.length; k++) {
+      var s = document.createElement('i');
+      s.className = 'star' + (k < i ? ' on' : '');
+      stars.appendChild(s);
+    }
+  }
+
+  function promptEl(p) {
+    var d = document.createElement('div');
+    d.className = 'prompt';
+    if (p.kind === 'letter') {
+      var im = document.createElement('img'); im.className = 'bigletter'; im.src = p.src; im.alt = '';
+      d.appendChild(im);
+    } else if (p.kind === 'pic') {
+      var im2 = document.createElement('img'); im2.className = 'bigimg'; im2.src = p.src; im2.alt = '';
+      d.appendChild(im2);
+    } else {
+      var t = document.createElement('div'); t.className = 'bigtext'; t.textContent = p.text;
+      d.appendChild(t);
+    }
+    return d;
+  }
+
+  function cardEl(c, q) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'card';
+    if (c.kind === 'dot') {
+      var g = document.createElement('span'); g.className = 'glyph';
+      var im = document.createElement('img'); im.src = c.src; im.alt = '';
+      var dot = document.createElement('i'); dot.className = 'dot ' + c.dot;
+      g.appendChild(im); g.appendChild(dot); b.appendChild(g);
+    } else {
+      var im2 = document.createElement('img'); im2.src = c.src; im2.alt = c.word;
+      b.appendChild(im2);
+    }
+    b.setAttribute('aria-label', c.word);
+    b.addEventListener('click', function () { pick(b, c, q); });
+    return b;
+  }
+
+  function pick(btn, c, q) {
+    if (q.answered) return;
+    q.answered = true;
+    var cards = view.querySelectorAll('.card');
+    Array.prototype.forEach.call(cards, function (el) {
+      el.classList.add('done');
+      if (el !== btn) el.classList.add('miss');
+    });
+    if (c.ok) btn.classList.add('ok');
+    else {
+      Array.prototype.forEach.call(cards, function (el, idx) {
+        if (q.shuffled[idx].ok) el.classList.add('ok');
+      });
+    }
+    var w = view.querySelector('.word');
+    w.textContent = q.answerWord || c.word;
+    w.classList.add('show');
+    var ask = view.querySelector('.ask');
+    if (ask) ask.classList.add('said');
+    next.disabled = false;
+  }
+
+  function render() {
+    if (i >= Q.length) {
+      view.innerHTML = '<div class="done-note">خلص المستوى 🎉<br><span style="font-size:15px;color:#6b5f85">٦ أسئلة من ٨ — سؤالا «البالون» مستنيين الصورة</span></div>';
+      next.disabled = true;
+      drawStars();
+      return;
+    }
+    var q = Q[i];
+    q.answered = false;
+    q.shuffled = shuffle(q.cards);
+    view.innerHTML = '';
+    var p = promptEl(q.prompt);
+    var ask = document.createElement('div'); ask.className = 'ask'; ask.textContent = q.ask;
+    p.appendChild(ask);
+    view.appendChild(p);
+    var wrap = document.createElement('div'); wrap.className = 'cards';
+    q.shuffled.forEach(function (c) { wrap.appendChild(cardEl(c, q)); });
+    view.appendChild(wrap);
+    var w = document.createElement('div'); w.className = 'word'; w.textContent = '';
+    view.appendChild(w);
+    next.disabled = true;
+    drawStars();
+  }
+
+  next.addEventListener('click', function () { i++; render(); });
+  render();
+})();
