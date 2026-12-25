@@ -63,6 +63,17 @@
     'ship': { file: '../img/lib/ship.png', phrase: 'a ship' },
     'whale': { file: '../img/lib/whale.png', phrase: 'a whale' },
     'window': { file: '../img/lib/window.png', phrase: 'a window' },
+    'bag': { file: '../img/lib/bag.png', phrase: 'a bag' },
+    'book': { file: '../img/lib/book.png', phrase: 'a book' },
+    'box': { file: '../img/lib/box.png', phrase: 'a box' },
+    'juice': { file: '../img/lib/juice.png', phrase: 'a juice' },
+    'rose': { file: '../img/lib/rose.png', phrase: 'a rose' },
+    'ruler': { file: '../img/lib/ruler.png', phrase: 'a ruler' },
+    'scissors': { file: '../img/lib/scissors.png', phrase: 'a scissors' },
+    'soap': { file: '../img/lib/soap.png', phrase: 'a soap' },
+    'teeth': { file: '../img/lib/teeth.png', phrase: 'a teeth' },
+    'tree': { file: '../img/lib/tree.png', phrase: 'a tree' },
+    'water': { file: '../img/lib/water.png', phrase: 'a water' },
   };
 
   /* the only way a lesson gets a picture: by word */

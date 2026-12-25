@@ -178,4 +178,49 @@
       { kind: 'initial', word: 'sun', choices: [L2('S', true), L2('T'), L2('C')] }
     ]
   });
+
+  /* ---------- kg1-en-2  My classroom ---------- */
+  L.push({
+    id: 'kg1-en-2',
+    title: 'My classroom',
+    lesson: '../../l/kg1-en-2/',
+    questions: [
+      { kind: 'word', word: 'book', choices: [W('book', true), W('bag'), W('chair')] },
+      { kind: 'word', word: 'bag', choices: [W('bag', true), W('box'), W('book')] },
+      { kind: 'word', word: 'chair', choices: [W('chair', true), W('bed'), W('box')] },
+      { kind: 'word', word: 'scissors', choices: [W('scissors', true), W('ruler'), W('pen')] },
+      { kind: 'word', word: 'box', choices: [W('box', true), W('bag'), W('cup')] }
+    ]
+  });
+
+  /* ---------- kg1-en-9  My Body, My Care ----------
+     The lesson's own words are eyes, ears, soap, star. Eyes and ears have no
+     picture in the library, so the round keeps only what the lesson really
+     shows and what the library can carry: soap, water, teeth. Three rounds,
+     not five, and reported as thin rather than filled with words the lesson
+     never teaches. */
+  L.push({
+    id: 'kg1-en-9',
+    title: 'My Body, My Care',
+    lesson: '../../l/kg1-en-9/',
+    questions: [
+      { kind: 'word', word: 'soap', choices: [W('soap', true), W('cup'), W('book')] },
+      { kind: 'word', word: 'water', choices: [W('water', true), W('milk'), W('juice')] },
+      { kind: 'word', word: 'teeth', choices: [W('teeth', true), W('soap'), W('water')] }
+    ]
+  });
+
+  /* ---------- kg1-en-10  My Family Picnic ---------- */
+  L.push({
+    id: 'kg1-en-10',
+    title: 'My Family Picnic',
+    lesson: '../../l/kg1-en-10/',
+    questions: [
+      { kind: 'word', word: 'tree', choices: [W('tree', true), W('rose'), W('apple')] },
+      { kind: 'word', word: 'rose', choices: [W('rose', true), W('tree'), W('banana')] },
+      { kind: 'word', word: 'apple', choices: [W('apple', true), W('banana'), W('juice')] },
+      { kind: 'word', word: 'banana', choices: [W('banana', true), W('apple'), W('rose')] },
+      { kind: 'word', word: 'juice', choices: [W('juice', true), W('apple'), W('tree')] }
+    ]
+  });
 })(typeof window !== 'undefined' ? window : globalThis);
