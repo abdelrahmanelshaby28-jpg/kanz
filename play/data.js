@@ -1754,6 +1754,256 @@
     ]
   });
 
+  /* ---------- kg1-ar-16  الدرس الثاني: أمي وأبي ---------- */
+  L.push({
+    id: 'kg1-ar-16',
+    letter: '',
+    title: 'الدرس الثاني: أمي وأبي',
+    lesson: '../l/kg1-ar-16/',
+    questions: [
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دب', true), W('فيل'), W('لوحة')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قطة', true), W('شمس'), W('كتاب')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كرة', true), W('موز'), W('بطة')
+      ]},
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('سرير', true), W('جبن'), W('نجمة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-24  أغنية: أسرتي ---------- */
+  L.push({
+    id: 'kg1-ar-24',
+    letter: '',
+    title: 'أغنية: أسرتي',
+    lesson: '../l/kg1-ar-24/',
+    questions: [
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بيت', true), W('كرسي'), W('ماء')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قطة', true), W('فيل'), W('دلو')
+      ]},
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('سيارة', true), W('خبز'), W('وردة')
+      ]},
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شارع', true), W('نملة'), W('قمر')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-26  أنا أعبر وأنا تعلمت (الوحدة الثانية) ---------- */
+  L.push({
+    id: 'kg1-ar-26',
+    letter: '',
+    title: 'أنا أعبر وأنا تعلمت (الوحدة الثانية)',
+    lesson: '../l/kg1-ar-26/',
+    questions: [
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جمل', true), W('كرة'), W('شمس')
+      ]},
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دب', true), W('قمر'), W('كتاب')
+      ]},
+      { kind: 'letter', letter: 'ح', glyphImg: 'img/letters/hah-big.png', glyphH: 50, choices: [
+        W('حصان', true), W('ليمون'), W('بيت')
+      ]},
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بطة', true), W('فيل'), W('ماء')
+      ]},
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خبز', true), W('سمكة'), W('زهرة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-32  الدرس الثالث: الشمس والقمر ---------- */
+  L.push({
+    id: 'kg1-ar-32',
+    letter: '',
+    title: 'الدرس الثالث: الشمس والقمر',
+    lesson: '../l/kg1-ar-32/',
+    questions: [
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شمس', true), W('جبن'), W('حصان')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قمر', true), W('زهرة'), W('كتاب')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('ماء', true), W('دلو'), W('سيارة')
+      ]},
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بيت', true), W('موز'), W('نجمة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-39  مراجعة الوحدة الثالثة ---------- */
+  L.push({
+    id: 'kg1-ar-39',
+    letter: '',
+    title: 'مراجعة الوحدة الثالثة',
+    lesson: '../l/kg1-ar-39/',
+    questions: [
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خيار', true), W('كرسي'), W('قمر')
+      ]},
+      { kind: 'letter', letter: 'ت', glyphImg: 'img/letters/teh-big.png', glyphH: 50, choices: [
+        W('تمساح', true), W('فيل'), W('شمس')
+      ]},
+      { kind: 'letter', letter: 'ل', glyphImg: 'img/letters/lam-big.png', glyphH: 50, choices: [
+        W('ليمون', true), W('بطة'), W('كتاب')
+      ]},
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('سمكة', true), W('حصان'), W('زهرة')
+      ]},
+      { kind: 'letter', letter: 'ن', glyphImg: 'img/letters/noon-big.png', glyphH: 50, choices: [
+        W('نملة', true), W('جبن'), W('دلو')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-53  أنا أعبر وأنا تعلمت (الوحدة الأولى) ---------- */
+  L.push({
+    id: 'kg1-ar-53',
+    letter: '',
+    title: 'أنا أعبر وأنا تعلمت (الوحدة الأولى)',
+    lesson: '../l/kg1-ar-53/',
+    questions: [
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كرسي', true), W('موز'), W('بيت')
+      ]},
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('أسنان', true), W('فيل'), W('شمس')
+      ]},
+      { kind: 'letter', letter: 'ص', glyphImg: 'img/letters/sad-big.png', glyphH: 50, choices: [
+        W('صابون', true), W('قطة'), W('ليمون')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قمر', true), W('بطة'), W('كتاب')
+      ]},
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('سرير', true), W('زهرة'), W('دلو')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-76  مراجعة الترم الثاني ---------- */
+  L.push({
+    id: 'kg1-ar-76',
+    letter: '',
+    title: 'مراجعة الترم الثاني',
+    lesson: '../l/kg1-ar-76/',
+    questions: [
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بقرة', true), W('قمر'), W('سرير')
+      ]},
+      { kind: 'letter', letter: 'ع', glyphImg: 'img/letters/ain-big.png', glyphH: 50, choices: [
+        W('عصفور', true), W('كتاب'), W('موز')
+      ]},
+      { kind: 'letter', letter: 'ن', glyphImg: 'img/letters/noon-big.png', glyphH: 50, choices: [
+        W('نحلة', true), W('فيل'), W('بيت')
+      ]},
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شمس', true), W('جبن'), W('كرة')
+      ]},
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('أسد', true), W('دلو'), W('زهرة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-78  مراجعة الحروف: أنطق وأضع دائرة ---------- */
+  L.push({
+    id: 'kg1-ar-78',
+    letter: '',
+    title: 'مراجعة الحروف: أنطق وأضع دائرة',
+    lesson: '../l/kg1-ar-78/',
+    questions: [
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('أسد', true), W('قمر'), W('كتاب')
+      ]},
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بطة', true), W('فيل'), W('شمس')
+      ]},
+      { kind: 'letter', letter: 'ت', glyphImg: 'img/letters/teh-big.png', glyphH: 50, choices: [
+        W('تفاحة', true), W('موز'), W('سرير')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جمل', true), W('كرة'), W('زهرة')
+      ]},
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('ديك', true), W('جبن'), W('بيت')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg2-ar-exp3  أنا أعبر وأنا تعلمت — وحدة وسائل المواصلات ---------- */
+  L.push({
+    id: 'kg2-ar-exp3',
+    letter: '',
+    title: 'أنا أعبر وأنا تعلمت — وحدة وسائل المواصلات',
+    lesson: '../l/kg2-ar-exp3/',
+    questions: [
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('سيارة', true), W('جبن'), W('وردة')
+      ]},
+      { kind: 'letter', letter: 'ح', glyphImg: 'img/letters/hah-big.png', glyphH: 50, choices: [
+        W('حافلة', true), W('فيل'), W('ماء')
+      ]},
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دراجة', true), W('قمر'), W('كتاب')
+      ]},
+      { kind: 'letter', letter: 'ط', glyphImg: 'img/letters/tah-big.png', glyphH: 50, choices: [
+        W('طائرة', true), W('بطة'), W('زهرة')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قطار', true), W('سرير'), W('موز')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg2-ar-rev105  مراجعة الحروف والكلمات — صفحة ١٠٥ ---------- */
+  L.push({
+    id: 'kg2-ar-rev105',
+    letter: '',
+    title: 'مراجعة الحروف والكلمات — صفحة ١٠٥',
+    lesson: '../l/kg2-ar-rev105/',
+    questions: [
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بطة', true), W('شمس'), W('دلو')
+      ]},
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('أرنب', true), W('قطة'), W('سرير')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جبن', true), W('فيل'), W('وردة')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كتاب', true), W('موز'), W('بيت')
+      ]},
+      { kind: 'letter', letter: 'ه', glyphImg: 'img/letters/heh-big.png', glyphH: 50, choices: [
+        W('هرم', true), W('حصان'), W('زهرة')
+      ]}
+    ]
+  });
+
   /* ---------- kg2-ar-10  مراجعة الحروف ---------- */
   L.push({
     id: 'kg2-ar-10',

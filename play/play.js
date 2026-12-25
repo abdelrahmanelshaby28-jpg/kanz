@@ -42,14 +42,35 @@
   if (!lesson) { view.innerHTML = ''; return; }
   exitEl.href = lesson.lesson || '../';
 
-  /* Deterministic per-question rotation so the right picture is not always in
-     the same slot. Fixed (not random) so every screen stays reproducible. */
-  function rotate(arr, n) { n = n % arr.length; return arr.slice(n).concat(arr.slice(0, n)); }
-  var questions = lesson.questions.slice(0, ROUND).map(function (q, i) {
-    return Object.assign({}, q, { choices: rotate(q.choices, (i * 2 + 1) % q.choices.length) });
-  });
   var STILL = params.get('anim') === 'off';
   if (STILL) document.documentElement.classList.add('still');
+
+  /* The right picture must not sit in the same slot every time, or a child learns
+     the position instead of the letter. So the answer slot walks a shuffled cycle
+     of the slots: within any three questions it lands on each slot exactly once,
+     and the cycle starts somewhere new on every play. The choice objects carry
+     their own ok flag, so the picture that is right before the shuffle is the one
+     that is right after it - the slot moves, the answer never does. */
+  var seed = STILL ? 20261225 : (Date.now() % 2147483647);
+  function rnd() { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }
+  function shuffledCycle(n) {
+    var a = []; for (var i = 0; i < n; i++) a.push(i);
+    for (var j = a.length - 1; j > 0; j--) { var k = Math.floor(rnd() * (j + 1)); var t = a[j]; a[j] = a[k]; a[k] = t; }
+    return a;
+  }
+  function place(choices, slot) {
+    var ok = null, rest = [];
+    choices.forEach(function (c) { if (c.ok && !ok) { ok = c; } else { rest.push(c); } });
+    for (var j = rest.length - 1; j > 0; j--) { var k = Math.floor(rnd() * (j + 1)); var t = rest[j]; rest[j] = rest[k]; rest[k] = t; }
+    var out = [];
+    for (var i = 0; i < choices.length; i++) out.push(i === slot ? ok : rest.shift());
+    return out;
+  }
+  var cycle = shuffledCycle(3);
+  var questions = lesson.questions.slice(0, ROUND).map(function (q, i) {
+    var slot = cycle[i % cycle.length] % q.choices.length;
+    return Object.assign({}, q, { choices: place(q.choices, slot) });
+  });
   var state = window.PlayLogic.create(questions, ROUND);
   var locked = false;
 
