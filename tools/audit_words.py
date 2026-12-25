@@ -26,7 +26,32 @@ lib = open('play/wordlib.js').read()
 lib_words = set(re.findall(r"^\s*'([^']+)':\s*\{", lib, re.M))
 if not lib_words:
     sys.exit('LOUD FAIL: no words parsed from wordlib.js')
-lessons = re.findall(r"id: '(kg1-ar-\d+)',\s*\n\s*letter: '(.*?)',.*?questions: \[(.*?)\n    \]", src, re.S)
+lessons = re.findall(r"id: '([a-z0-9][a-z0-9-]+)',\s*\n\s*letter: '(.*?)',.*?questions: \[(.*?)\n    \]", src, re.S)
+
+# No two questions anywhere may be the same QUESTION. The key is (prompt letter + right answer),
+# NOT the whole choice set: "جرس" asked twice with different wrong choices is still the same request
+# to the child, and the wider key let exactly that through in kg1-ar-23. Proven by injecting a
+# same-letter same-answer pair with different wrongs (it must fail).
+_seen_q = {}
+_dup = 0        # hard failure: the SAME lesson asks the same thing twice
+_xdup = 0       # reported, not fatal: the same question appears again in ANOTHER lesson
+for _lid, _body in re.findall(r"id: '([a-z0-9][a-z0-9-]+)',.*?questions: \[(.*?)\n    \]\n  \}\);", src, re.S):
+    _mine = set()
+    for _l, _a, _w1, _w2 in re.findall(r"letter: '(.*?)'.*?W\('([^']+)', true\), W\('([^']+)'\), W\('([^']+)'\)", _body, re.S):
+        _k = (_l, _a)
+        if _k in _mine:
+            print('DUPLICATE QUESTION: %s asks letter %s with the same answer %s twice' % (_lid, _l, _a))
+            _dup += 1
+            continue
+        _mine.add(_k)
+        if _k in _seen_q:
+            _xdup += 1
+        else:
+            _seen_q[_k] = _lid
+if _xdup:
+    print('NOTE: %d questions repeat a question from another lesson (same letter, same answer). '
+          'Not fatal - the vocabulary is finite - but the count belongs in every report.' % _xdup)
+
 pushed = src.count('L.push(')
 if not lessons:
     sys.exit('LOUD FAIL: no lessons parsed from data.js')
@@ -71,5 +96,6 @@ for lid, letter, block in lessons:
         if w not in lib_words:
             print('   MISSING FROM THE LIBRARY: %s' % w)
             bad += 1
+bad += _dup
 print('\nproblems:', bad)
 sys.exit(1 if bad else 0)

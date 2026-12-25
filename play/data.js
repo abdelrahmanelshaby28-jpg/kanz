@@ -242,7 +242,7 @@
         W('جرس', true), W('ثلج'), W('دلو')
       ]},
       { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
-        W('جرس', true), W('غزال'), W('ثلج')
+        W('جبل', true), W('غزال'), W('دلو')
       ]}
     ]
   });
@@ -2191,34 +2191,6 @@
     ]
   });
 
-
-
-  /* ---------- kg2-ar-story3  قصة الاستماع: رحلة سلمى إلى الروضة ---------- */
-  L.push({
-    id: 'kg2-ar-story3',
-    letter: '',
-    title: 'قصة الاستماع: رحلة سلمى إلى الروضة',
-    lesson: '../l/kg2-ar-story3/',
-    questions: [
-      { kind: 'letter', letter: 'ح', glyphImg: 'img/letters/hah-big.png', glyphH: 50, choices: [
-        W('حافلة', true), W('فيل'), W('قبعة')
-      ]}
-    ]
-  });
-
-
-  /* ---------- kg2-ar-u1l5  الدرس الخامس: آداب الطعام (حرف الجيم) ---------- */
-  L.push({
-    id: 'kg2-ar-u1l5',
-    letter: '',
-    title: 'الدرس الخامس: آداب الطعام (حرف الجيم)',
-    lesson: '../l/kg2-ar-u1l5/',
-    questions: [
-      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
-        W('مائدة', true), W('قطة'), W('زهرة')
-      ]}
-    ]
-  });
 
 
 })(typeof window !== 'undefined' ? window : globalThis);
