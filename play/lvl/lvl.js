@@ -113,7 +113,7 @@
   /* how a single option is drawn, or null when the repo has nothing for it */
   function card(c) {
     var t = String(c).trim();
-    if (isNum(t)) return { kind: 'num', word: t, text: t };
+    if (isNum(t)) return { kind: 'num', word: t, text: digits(t) };
     if (isArLetter(t)) return { kind: 'let', word: t, src: LET + GLYPH[t] + '-big.png' };
     if (isEnLetter(t)) return { kind: 'en', word: t, text: t };
     if (COL[t]) return { kind: 'col', word: t, color: COL[t] };
@@ -158,8 +158,8 @@
     /* the big top card: a letter named in the question, or the question itself */
     var m = String(q.q).match(/\(\s*([\u0621-\u064A])\s*\)/);
     var prompt = (m && GLYPH[m[1]]) ? { kind: 'letter', src: LET + GLYPH[m[1]] + '-big.png' }
-                                    : { kind: 'text', text: String(q.q) };
-    return { ask: String(q.q), prompt: prompt, cards: cs, answerWord: cs[ai].word, shuffle: mayShuffle(q) };
+                                    : { kind: 'text', text: digits(String(q.q)) };
+    return { ask: digits(String(q.q)), prompt: prompt, cards: cs, answerWord: digits(cs[ai].word), shuffle: mayShuffle(q) };
   }
 
   /* the lesson files call registerLesson(); on this page nothing else defines it,
@@ -284,6 +284,12 @@
   next.addEventListener('click', function () { i++; render(); });
 
   var lid = param('lesson') || 'kg1-ar-17';
+  /* Arabic subjects print Arabic-Indic digits; maths and English print Latin ones */
+  var ARABIC_DIGITS = !/-(ma|me|en)-/.test(lid);
+  function digits(t) {
+    if (!ARABIC_DIGITS) return t;
+    return String(t).replace(/[0-9]/g, function (d) { return AR_DIGITS[+d]; });
+  }
   var lvl = parseInt(param('level') || '1', 10);
   Promise.all([loadWordlib(), loadLesson(lid)]).then(function (r) {
     lesson = r[1];

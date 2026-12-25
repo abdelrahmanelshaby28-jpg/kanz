@@ -57,6 +57,8 @@
     msgs: ["Essaie encore, tu peux le faire 💪", "Bon début ! Relis la leçon et réessaie", "Bravo ! Tu y es presque", "Excellent ! Tu es un champion 🏆"]
   };
   const L = d => (d.lang === "en" ? EN : d.lang === "fr" ? FR : AR);
+  /* every lesson that has a level renderer under play/lvl/ (the play data's own ids) */
+  const PLAY_LEVEL = new Set("kg1-ar-1 kg1-ar-10 kg1-ar-12 kg1-ar-13 kg1-ar-14 kg1-ar-15 kg1-ar-17 kg1-ar-18 kg1-ar-19 kg1-ar-2 kg1-ar-20 kg1-ar-21 kg1-ar-22 kg1-ar-23 kg1-ar-25 kg1-ar-27 kg1-ar-28 kg1-ar-29 kg1-ar-3 kg1-ar-30 kg1-ar-31 kg1-ar-33 kg1-ar-34 kg1-ar-35 kg1-ar-36 kg1-ar-37 kg1-ar-38 kg1-ar-4 kg1-ar-40 kg1-ar-42 kg1-ar-43 kg1-ar-44 kg1-ar-45 kg1-ar-46 kg1-ar-47 kg1-ar-48 kg1-ar-49 kg1-ar-5 kg1-ar-50 kg1-ar-51 kg1-ar-52 kg1-ar-54 kg1-ar-55 kg1-ar-56 kg1-ar-57 kg1-ar-58 kg1-ar-59 kg1-ar-6 kg1-ar-60 kg1-ar-61 kg1-ar-62 kg1-ar-63 kg1-ar-64 kg1-ar-65 kg1-ar-66 kg1-ar-67 kg1-ar-68 kg1-ar-69 kg1-ar-7 kg1-ar-70 kg1-ar-71 kg1-ar-72 kg1-ar-73 kg1-ar-74 kg1-ar-75 kg1-ar-77 kg1-ar-8 kg1-ar-9 kg2-ar-10 kg2-ar-2 kg2-ar-3 kg2-ar-4 kg2-ar-5 kg2-ar-6 kg2-ar-7 kg2-ar-8 kg2-ar-9 kg2-ar-exp1 kg2-ar-song1 kg2-ar-song2 kg2-ar-song3 kg2-ar-story1 kg2-ar-story2 kg2-ar-story3 kg2-ar-t2exp1 kg2-ar-t2exp2 kg2-ar-t2exp3 kg2-ar-t2rev97 kg2-ar-t2u1l1 kg2-ar-t2u1l2 kg2-ar-t2u2l1 kg2-ar-t2u2l2 kg2-ar-t2u3l1 kg2-ar-t2u3l2 kg2-ar-t2u3l3 kg2-ar-t2u3l4 kg2-ar-t2u3l5 kg2-ar-u1l1 kg2-ar-u1l2 kg2-ar-u1l3 kg2-ar-u1l4 kg2-ar-u1l5 kg2-ar-u2l1 kg2-ar-u2l2 kg2-ar-u2l3 kg2-ar-u2l4 kg2-ar-u2l5 kg2-ar-u3l1 kg2-ar-u3l2 kg2-ar-u3l3 kg2-ar-u3l4 kg2-ar-u3l5".split(" "));
   const dirAttr = d => (!d.lang || d.lang === "ar" ? "" : `dir="ltr" lang="${d.lang}"`);
 
   // في الدروس العربية: التعبيرات الرياضية (مثل 12 + 18 = 6 × (2 + 3)) تُعرض من اليسار لليمين
@@ -290,7 +292,7 @@
         ${d.levels.map((lv, i) => {
           const b = best(lid, i);
           return `
-          <a class="card level" href="#/l/${lid}/q/${i}">
+          <a class="card level" href="${PLAY_LEVEL.has(lid) ? `/kanz/play/lvl/?lesson=${lid}&level=${i + 1}` : `#/l/${lid}/q/${i}`}">
             <div class="n">${L(d).level(i + 1)}</div>
             ${lv.name ? `<h3>${lv.name}</h3>` : ""}
             ${stars(b == null ? 0 : starCount(b, lv.questions.length))}
