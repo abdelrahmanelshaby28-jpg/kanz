@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225lm";
+window.BUILD = "20261225ln";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7692,4 +7692,43 @@ window.CATALOG = [
   var out = keep.slice(0, idx).concat(rows, keep.slice(idx));
   if (typeof LESSONS !== "undefined") LESSONS["s3/ict"] = out;
   sub.lessons = out;
+})();
+// ===================== تالتة ثانوي — الفرنساوي: قصة Le Comte de Monte-Cristo (٢٥ ديسمبر ٢٠٢٦) — الحزمة ٣: الدرسان ٥ و٦ =====================
+// الكتاب: Premiere_langue_francaise_Story_Sec3.pdf — Le Comte de Monte-Cristo, Alexandre Dumas (CLE International, 1100 mots)، وزارة التربية والتعليم.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: ص٣٧ = PDF ٣٨ · ص٤٢ = PDF ٤٣ · ص٤٨ = PDF ٤٩ · ص٥٢ = PDF ٥٣).
+// الدرس ٥: ص٣٧–٤٤ · الدرس ٦: ص٤٥–٥٢. البلوك idempotent.
+(function () {
+  var rows = [
+    { id: "s3-french-mc-5-1", file: "s3-french-mc-5-1.js", unit: "القصة: Le Comte de Monte-Cristo — Troisième partie — ص٣٧–٤٤", title: "٥ — باريس · بيت Morcerf · crédit Danglars" },
+    { id: "s3-french-mc-6-1", file: "s3-french-mc-6-1.js", unit: "القصة: Le Comte de Monte-Cristo — Troisième partie — ص٤٥–٥٢", title: "٦ — فضيحة Janina · شهادة Haydée" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الفرنساوي: قصة Le Comte de Monte-Cristo (٢٥ ديسمبر ٢٠٢٦) — الحزمة ٤: الدرس ٧ =====================
+// الكتاب: Premiere_langue_francaise_Story_Sec3.pdf — Le Comte de Monte-Cristo, Alexandre Dumas (CLE International, 1100 mots)، وزارة التربية والتعليم.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: ص٥٣ = PDF ٥٤ · ص٥٥ = PDF ٥٦ · ص٥٨ = PDF ٥٩ · ص٦٠ = PDF ٦١).
+// الدرس ٧: ص٥٣–٦٠ (نهاية القصة). البلوك idempotent.
+(function () {
+  var rows = [
+    { id: "s3-french-mc-7-1", file: "s3-french-mc-7-1.js", unit: "القصة: Le Comte de Monte-Cristo — نهاية القصة — ص٥٣–٦٠", title: "٧ — خطف Danglars · Edmond Dantès · Haydée" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
 })();
