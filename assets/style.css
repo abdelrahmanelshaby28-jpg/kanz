@@ -200,3 +200,17 @@ span.m { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 
 /* النص البرمجي/الصيغ داخل درس عربي: يُقرأ من اليسار لليمين ومعزول عن اتجاه السطر */
 code, kbd, samp { direction: ltr; unicode-bidi: isolate; }
+
+/* الأس والدليل معزولان: يمنع التصاق حروفهما بالحرف اللي قبلهم (س + ن ← سن)، ومن غير ما ينزلوا لوحدهم في سطر جديد */
+sup, sub { unicode-bidi: isolate; line-height: 1; }
+sup::before, sub::before { content: "\200C"; }
+
+/* البحث ونقل التقدّم */
+.find-label { display: block; font-weight: 700; margin: 0 0 8px; }
+.field { width: 100%; font: inherit; color: var(--ink); background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 10px 16px; }
+.field:focus-visible { outline: 3px solid var(--primary); outline-offset: 1px; }
+#found { margin: 12px 0 24px; }
+.backup { margin-top: 32px; }
+.backup summary { cursor: pointer; font-weight: 700; }
+.backup textarea { font-family: monospace; font-size: 13px; resize: vertical; }
+.backup .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }

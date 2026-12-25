@@ -19,6 +19,14 @@
     Object.values(load()).forEach(l => Object.values(l).forEach(s => (t += s * 10)));
     document.getElementById("points").textContent = t;
   }
+  // عدد أسئلة كل مستوى في الدروس اللي اتفتحت، عشان صفحة المادة تحسب النجوم صح (مش كل المستويات 10)
+  const TOTALS = "faheem-totals";
+  const totals = () => { try { return JSON.parse(localStorage.getItem(TOTALS)) || {}; } catch { return {}; } };
+  function noteTotals(lid, d) {
+    const t = totals();
+    t[lid] = d.levels.map(l => (l.questions || []).length);
+    try { localStorage.setItem(TOTALS, JSON.stringify(t)); } catch {}
+  }
   const starCount = (score, total) => {
     const r = score / total;
     return r >= 0.9 ? 3 : r >= 0.7 ? 2 : r >= 0.5 ? 1 : 0;
@@ -31,8 +39,9 @@
   /* ---------- نصوص الواجهة حسب لغة الدرس (lang: "en" للدروس الإنجليزية) ---------- */
   const AR = {
     terms: "كلمات مهمة", quiz: n => `🎯 تحدّي الـ ${n} سؤال`,
-    hint: "كل مستوى 10 أسئلة. جاوب صح على 9 أو أكثر عشان تاخد 3 نجوم!",
-    level: i => `المستوى ${i}`, notStarted: "لم يبدأ", best: (b, n) => `أفضل نتيجة ${b} / ${n}`,
+    hint: (lo, hi) => lo === 10 && hi === 10 ? "كل مستوى 10 أسئلة. جاوب صح على 9 أو أكثر عشان تاخد 3 نجوم!"
+      : `${lo === hi ? `كل مستوى فيه ${lo}` : `كل مستوى فيه من ${lo} إلى ${hi}`} ${hi > 10 ? "سؤال" : "أسئلة"}. جاوب صح على 90% أو أكثر عشان تاخد 3 نجوم!`,
+    answerIs: "الإجابة الصحيحة:", level: i => `المستوى ${i}`, notStarted: "لم يبدأ", best: (b, n) => `أفضل نتيجة ${b} / ${n}`,
     qOf: (i, n) => `سؤال ${i} من ${n}`, yes: "✔️ صح", no: "✖️ خطأ",
     right: "🎉 إجابة صحيحة!", wrong: "💡 مش دي… خلّينا نفهمها",
     next: "السؤال التالي ←", result: "النتيجة ←", nextLevel: "المستوى التالي ←", again: "إعادة المستوى", back: "رجوع للدرس",
@@ -40,8 +49,9 @@
   };
   const EN = {
     terms: "Key words", quiz: n => `🎯 The ${n}-Question Challenge`,
-    hint: "Each level has 10 questions. Get 9 or more right to earn 3 stars!",
-    level: i => `Level ${i}`, notStarted: "Not started", best: (b, n) => `Best score ${b} / ${n}`,
+    hint: (lo, hi) => lo === 10 && hi === 10 ? "Each level has 10 questions. Get 9 or more right to earn 3 stars!"
+      : `Each level has ${lo === hi ? lo : `${lo} to ${hi}`} questions. Get 90% or more right to earn 3 stars!`,
+    answerIs: "Correct answer:", level: i => `Level ${i}`, notStarted: "Not started", best: (b, n) => `Best score ${b} / ${n}`,
     qOf: (i, n) => `Question ${i} of ${n}`, yes: "✔️ True", no: "✖️ False",
     right: "🎉 Correct!", wrong: "💡 Not quite… here is why",
     next: "Next question →", result: "See result →", nextLevel: "Next level →", again: "Try again", back: "Back to lesson",
@@ -49,8 +59,9 @@
   };
   const FR = {
     terms: "Mots clés", quiz: n => `🎯 Le défi des ${n} questions`,
-    hint: "Chaque niveau compte 10 questions. 9 bonnes réponses ou plus pour gagner 3 étoiles !",
-    level: i => `Niveau ${i}`, notStarted: "Pas commencé", best: (b, n) => `Meilleur score ${b} / ${n}`,
+    hint: (lo, hi) => lo === 10 && hi === 10 ? "Chaque niveau compte 10 questions. 9 bonnes réponses ou plus pour gagner 3 étoiles !"
+      : `Chaque niveau compte ${lo === hi ? lo : `${lo} à ${hi}`} questions. 90 % de bonnes réponses ou plus pour gagner 3 étoiles !`,
+    answerIs: "Bonne réponse :", level: i => `Niveau ${i}`, notStarted: "Pas commencé", best: (b, n) => `Meilleur score ${b} / ${n}`,
     qOf: (i, n) => `Question ${i} sur ${n}`, yes: "✔️ Vrai", no: "✖️ Faux",
     right: "🎉 Bonne réponse !", wrong: "💡 Pas tout à fait… voici pourquoi",
     next: "Question suivante →", result: "Voir le résultat →", nextLevel: "Niveau suivant →", again: "Recommencer", back: "Retour à la leçon",
@@ -194,6 +205,72 @@
   const crumbs = parts => `<div class="crumbs">${parts.map(([t, h]) => (h ? `<a href="${h}"><bdi>${t}</bdi></a>` : `<bdi>${t}</bdi>`)).join(" ‹ ")}</div>`;
   const notFound = () => { app.innerHTML = `<div class="empty"><div class="big">🧭</div><p>الصفحة غير موجودة.</p><a class="btn" href="#/">الرئيسية</a></div>`; };
 
+  /* ---------- البحث عن درس ---------- */
+  const plain = s => String(s).replace(/<[^>]*>/g, "");
+  let index = null;
+  function searchIndex() {
+    return index || (index = CAT.flatMap(st => st.grades).flatMap(g => g.subjects.filter(s => !s.hidden).flatMap(s =>
+      s.lessons.filter(l => l.file).map(l => ({ l, g, s, title: normAns(plain(l.title)).toLowerCase(),
+        all: normAns(plain(`${l.title} ${l.unit || ""} ${s.name} ${g.name}`)).toLowerCase() })))));
+  }
+  function findLessons(text) {
+    const words = normAns(text).toLowerCase().split(" ").filter(Boolean);
+    if (words.join("").length < 2) return null;
+    const inTitle = x => words.filter(w => x.title.includes(w)).length;
+    return searchIndex().filter(x => words.every(w => x.all.includes(w)))
+      .map(x => [inTitle(x), x]).sort((a, b) => b[0] - a[0]).map(p => p[1]);
+  }
+  function wireSearch() {
+    const box = document.getElementById("find"), out = document.getElementById("found");
+    box.oninput = () => {
+      const r = findLessons(box.value);
+      out.innerHTML = !r ? "" : !r.length ? `<p class="lead">مفيش درس بالاسم ده. جرّب كلمة تانية.</p>` : `
+        <p class="lead">${r.length > 30 ? `أول 30 نتيجة من ${r.length}. اكتب اسم الصف أو المادة عشان تضيّق البحث.` : `عدد النتائج: ${r.length}`}</p>
+        ${r.slice(0, 30).map(x => `<a class="card lesson-row" href="#/l/${x.l.id}">
+          <div class="grow"><h3>${x.l.title}</h3><small>${x.g.name} · ${x.s.name}</small></div></a>`).join("")}`;
+    };
+  }
+
+  /* ---------- نقل التقدّم لجهاز تاني (كود يتنسخ ويتلصق، من غير حساب) ---------- */
+  const LID = /^[a-z0-9-]{1,40}$/i;
+  const makeCode = () => "KANZ1." + btoa(JSON.stringify({ p: load(), t: totals() }));
+  function useCode(code) {
+    const text = code.replace(/\s+/g, "");
+    if (!text.startsWith("KANZ1.")) throw new Error("bad code");
+    const got = JSON.parse(atob(text.slice(6))), p = load(), t = totals();
+    let n = 0;
+    for (const [lid, lv] of Object.entries(got.p || {})) {
+      if (!LID.test(lid) || !lv || typeof lv !== "object") continue;
+      for (const [k, v] of Object.entries(lv)) {
+        if (!/^\d{1,2}$/.test(k) || !Number.isInteger(v) || v < 0 || v > 50) continue;
+        p[lid] = p[lid] || {};
+        if (!(p[lid][k] >= v)) p[lid][k] = v;       // الأعلى بين الجهازين هو اللي يفضل
+        n++;
+      }
+    }
+    for (const [lid, a] of Object.entries(got.t || {}))
+      if (LID.test(lid) && !t[lid] && Array.isArray(a) && a.every(Number.isInteger)) t[lid] = a.slice(0, 30);
+    save(p);
+    try { localStorage.setItem(TOTALS, JSON.stringify(t)); } catch {}
+    paintPoints();
+    return n;
+  }
+  function wireBackup() {
+    const box = document.getElementById("code"), say = m => (document.getElementById("code-msg").textContent = m);
+    document.getElementById("code-make").onclick = async () => {
+      if (!Object.keys(load()).length) return say("لسه مفيش تقدّم على الجهاز ده. حلّ أول مستوى وارجع.");
+      box.value = makeCode();
+      box.select();
+      try { await navigator.clipboard.writeText(box.value); say("الكود اتنسخ. ابعته لنفسك والصقه هنا على الجهاز التاني."); }
+      catch { say("انسخ الكود من الخانة، والصقه هنا على الجهاز التاني."); }
+    };
+    document.getElementById("code-use").onclick = () => {
+      if (!box.value.trim()) return say("الصق الكود في الخانة الأول.");
+      try { say(`تمام، رجّعنا ${useCode(box.value)} مستوى.`); }
+      catch { say("الكود ناقص أو مش مظبوط. انسخه كله وجرّب تاني."); }
+    };
+  }
+
   /* ---------- الصفحات ---------- */
   function home() {
     const total = CAT.flatMap(s => s.grades).flatMap(g => g.subjects).filter(s => !s.hidden).reduce((n, s) => n + ready(s), 0);
@@ -207,6 +284,9 @@
           <span class="chip">🆕 دروس جديدة باستمرار</span>
         </div>
       </section>
+      <label class="find-label" for="find">🔎 دوّر على درس</label>
+      <input id="find" class="field" type="search" autocomplete="off" placeholder="مثال: ذات الحدين">
+      <div id="found" aria-live="polite"></div>
       ${CAT.map(st => `
         <h2 class="sec">${st.icon} ${st.name}</h2>
         <div class="grid">
@@ -216,7 +296,16 @@
               <h3>${g.name}</h3>
               <small>${g.subjects.filter(s => !s.hidden).reduce((n, s) => n + ready(s), 0)} درس</small>
             </a>`).join("")}
-        </div>`).join("")}`;
+        </div>`).join("")}
+      <details class="block backup">
+        <summary>📲 انقل تقدّمك لجهاز تاني</summary>
+        <p>نجومك محفوظة على الجهاز ده بس. اعمل كود، وبعدين الصقه هنا على الجهاز التاني.</p>
+        <textarea id="code" class="field" dir="ltr" rows="3" aria-label="كود التقدّم"></textarea>
+        <div class="row"><button class="btn" id="code-make">اعمل كود وانسخه</button><button class="btn ghost" id="code-use">رجّع تقدّمي من الكود</button></div>
+        <p id="code-msg" role="status"></p>
+      </details>`;
+    wireSearch();
+    wireBackup();
   }
 
   function gradeView(gid) {
@@ -241,14 +330,14 @@
     const g = findGrade(gid);
     const s = g && g.subjects.find(x => x.id === sid);
     if (!s) return notFound();
-    const p = load();
+    const p = load(), tot = totals();
     app.innerHTML = `
       ${crumbs([["الرئيسية", "#/"], [g.name, "#/g/" + g.id], [s.name]])}
       <h1 class="page-title">${s.icon} ${s.name}</h1>
       <p class="lead">${g.name}</p>
       ${s.label ? `<p class="lead">${s.label}</p>` : ""}
       ${s.lessons.length ? s.lessons.map((l, i) => {
-        const got = Object.values(p[l.id] || {}).reduce((n, sc) => n + starCount(sc, 10), 0);
+        const got = Object.entries(p[l.id] || {}).reduce((n, [k, sc]) => n + starCount(sc, (tot[l.id] || [])[k] || 10), 0);
         const head = l.unit && l.unit !== (s.lessons[i - 1] || {}).unit ? `<h2 class="unit">${l.unit}</h2>` : "";
         if (!l.file) return `${head}
         <div class="card lesson-row soon">
@@ -272,6 +361,8 @@
     try { d = await loadLesson(f.l); } catch { return notFound(); }
     // اسم الدرس من الفهرس (مطابق للكتاب)؛ عنوان الملف احتياطي فقط
     const title = (f.l && f.l.title) || d.title;
+    noteTotals(lid, d);
+    const sizes = d.levels.map(l => (l.questions || []).length).filter(Boolean);
     app.innerHTML = `
       ${crumbs([["الرئيسية", "#/"], [f.g.name, "#/g/" + f.g.id], [f.s.name, `#/g/${f.g.id}/${f.s.id}`], [title]])}
       <div ${dirAttr(d)}>
@@ -287,7 +378,7 @@
         <div class="terms">${terms(d).map(([w, m]) => `<div class="term"><b>${w}</b>${m ? `<span>${m}</span>` : ""}</div>`).join("")}</div>
       </article>` : ""}
       <h2 class="sec" id="quiz">${L(d).quiz(d.levels.reduce((n, l) => n + l.questions.length, 0))}</h2>
-      <p class="lead">${L(d).hint}</p>
+      <p class="lead">${L(d).hint(Math.min(...sizes), Math.max(...sizes))}</p>
       <div class="levels">
         ${d.levels.map((lv, i) => {
           if (!lv.questions || !lv.questions.length) return "";   /* مستوى فاضي ما بيتعرضش */
@@ -337,6 +428,13 @@
     return 0;
   }
 
+  // سؤال من غير شرح مكتوب: نعرض الإجابة الصح بدل ما المكان يفضل فاضي أو يظهر فيه undefined
+  function explain(q, opts, d) {
+    if (q.e != null && String(q.e).trim()) return q.e;
+    const right = (opts.find(o => o.ok) || {}).t || "";
+    return `${L(d).answerIs} ${right}`;
+  }
+
   async function quizView(lid, lvl) {
     const f = findLesson(lid);
     if (!f) return notFound();
@@ -347,6 +445,7 @@
     if (!level.questions || !level.questions.length) { location.hash = "#/l/" + lid; return; }   /* مستوى فاضي: نرجع لصفحة الدرس */
     const title = (f.l && f.l.title) || d.title;
     const qs = level.questions;
+    noteTotals(lid, d);
     let i = 0, score = 0;
 
     const shuffle = a => { for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
@@ -378,7 +477,7 @@
         const last = i === qs.length - 1;
         document.getElementById("fb").innerHTML = `
           <div class="fb ${pick.ok ? "ok" : "no"}">
-            <b>${pick.ok ? L(d).right : L(d).wrong}</b>${q.e}
+            <b>${pick.ok ? L(d).right : L(d).wrong}</b>${explain(q, opts, d)}
           </div>
           <button class="btn" id="next">${last ? L(d).result : L(d).next}</button>`;
         if (d.lang !== "en") fixMath(document.getElementById("fb"));
