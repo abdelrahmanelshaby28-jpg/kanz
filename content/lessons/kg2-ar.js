@@ -58,7 +58,7 @@
   let seed = 7;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const C = (q, o, e) => ({ q, o, e: e || "" });
+  const C = (q, o, e) => ({ q, o, a: 0, e: e || "" });
   const T = (q, t, e) => ({ q, t, e: e || "" });
   // 3 حروف مشتتة: المتشابهة أولًا ثم حروف الدرس ثم أي حرف
   function lettersBut(x, pref) {
@@ -1023,7 +1023,7 @@ function rng(seed){ let s = seed % 2147483647; if (s <= 0) s += 2147483646; retu
 function shuffle(a, r){ a = a.slice(); for (let i=a.length-1;i>0;i--){ const j=Math.floor(r()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 const uniq = a => [...new Set(a)];
 const toksOf = s => (bare(s).match(/[\u0621-\u064a]{2,}/g)||[]);
-const C = (q,o,e) => ({q, o, e: e||''});
+const C = (q,o,e) => ({q, o, a: 0, e: e||''});
 const T = (q,t,e) => ({q, t: !!t, e: e||''});
 
 const POS = ['أول الكلمة','وسط الكلمة','آخر الكلمة'];

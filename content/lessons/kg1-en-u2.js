@@ -5,7 +5,7 @@
   let seed = 771;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const C = (q, o, e) => ({ q, o, e: e || "" });
+  const C = (q, o, e) => ({ q, o, a: 0, e: e || "" });
   const T = (q, t, e) => ({ q, t, e: e || "" });
   const em = w => w[1] + " " + w[0];
   const pick = (arr, n, ...not) => shuf(arr.filter(x => !not.includes(x))).slice(0, n);
