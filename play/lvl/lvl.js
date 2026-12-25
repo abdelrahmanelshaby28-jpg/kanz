@@ -92,7 +92,13 @@
     return new Promise(function (res) {
       var s = document.createElement('script');
       s.src = '../wordlib.js?v=' + (window.BUILD || '1');
-      s.onload = function () { res(); }; s.onerror = function () { res(); };
+      s.onload = function () {
+        var e = document.createElement('script');
+        e.src = 'emoji.js?v=' + (window.BUILD || '1');
+        e.onload = function () { res(); }; e.onerror = function () { res(); };
+        document.head.appendChild(e);
+      };
+      s.onerror = function () { res(); };
       document.head.appendChild(s);
     });
   }
@@ -115,7 +121,11 @@
        fallback for a word the library has no picture for, never the first choice */
     var f = wordFile(t);
     if (f) return { kind: 'pic', word: t, src: LIB + f.replace('img/lib/', '') };
-    if (isEmoji(t)) return { kind: 'emo', word: t, text: t };
+    if (isEmoji(t)) {
+      var em = (window.KANZ_EMOJI || {})[t];
+      if (em && em[1]) return { kind: 'pic', word: em[0], src: LIB + em[1] };
+      return { kind: 'emo', word: t, text: t };
+    }
     return null;
   }
 
