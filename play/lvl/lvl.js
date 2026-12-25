@@ -162,6 +162,34 @@
     return { kind: 'txt', word: t, text: t };
   }
 
+  /* An emoji that stands for two different words in the same level makes a
+     question unanswerable: the child sees the same picture on two cards. An
+     emoji stays only when one word in this level owns it; every card that used
+     a shared emoji falls back to its library picture, else to plain text. */
+  function dedupeEmoji(list) {
+    var owners = {};
+    list.forEach(function (q) {
+      (q.cards || []).forEach(function (c) {
+        if (c.kind !== 'emo') return;
+        (owners[c.text] = owners[c.text] || {})[c.word] = true;
+      });
+    });
+    var clash = {}, any = false;
+    for (var e in owners) { if (Object.keys(owners[e]).length > 1) { clash[e] = true; any = true; } }
+    if (!any) return 0;
+    var n = 0;
+    list.forEach(function (q) {
+      (q.cards || []).forEach(function (c) {
+        if (c.kind !== 'emo' || !clash[c.text]) return;
+        var f = wordFile(c.word);
+        if (f) { c.kind = 'pic'; c.src = LIB + f.replace('img/lib/', ''); }
+        else { c.kind = 'txt'; c.text = c.word; }
+        n++;
+      });
+    });
+    return n;
+  }
+
   function build(q) {
     if (q.t !== undefined) {
       return { ask: String(q.q), prompt: { kind: 'statement', text: String(q.q) },
@@ -344,6 +372,7 @@
       var b = build(q);
       if (b) items.push(b); else skipped.push(String(q.q).slice(0, 60));
     });
+    window.__kanzEmojiDemoted = dedupeEmoji(items);
     document.title = 'كنز — ' + (lesson.title || '') + ' — المستوى ' + lvl;
     render();
   }).catch(function (e) {
