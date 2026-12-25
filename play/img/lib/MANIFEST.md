@@ -100,3 +100,70 @@ that had no usable word of its own.
 | ريشة | feather | reesha.png | a single soft bird feather, pale brown and cream with a visible central shaft and fine barbs, lying flat | new word for حرف الراء (kg1-ar-43) |
 
 All four went through the same `tools/norm.py` pass and are 1000x1000.
+
+## Batch 2 — 40 pictures, produced on branch kg-play-img-batch2 (commit 5b031b2)
+
+Same template and same `tools/norm.py` pass as everything else. Reviewed one by one at full size
+
+before merging; all 40 accepted. Notes worth keeping: **طائرة** is a three-quarter view rather than a
+side view (it carried more weight on the card, and reads as a plane at a glance); **وجه** is a
+photograph of a child's face, not a drawing, so **شمس** stays the only drawn object in the set;
+**غيمة** and **هلال** sit on a very light sky rather than pure white, which still reads cleanly on
+the white card; **طبل** and **لعبة** hold more than one object because the object phrase asks for it.
+
+| word (book spelling) | object | file | prompt object phrase | note |
+|---|---|---|---|---|
+| طائرة | airplane | airplane.png | a single passenger airplane in side view, whole aircraft, wings and tail |  |
+| ذراع | arm | arm.png | a bare human arm from shoulder to hand, seen from the side, no body |  |
+| وطواط | bat | bat.png | a single brown bat in flight with wings spread, full body |  |
+| زجاجة | bottle | bottle.png | a single clear glass bottle with a cork, seen straight on |  |
+| صندوق | box | box.png | a single closed wooden crate with visible planks, seen at an angle |  |
+| زبدة | butter | butter.png | a block of pale yellow butter on a small white plate |  |
+| فراشة | butterfly | butterfly.png | a single butterfly with open orange and black wings, seen from above |  |
+| صوص | chick | chick.png | a single small yellow chick standing, whole body |  |
+| غيمة | cloud | cloud.png | a single soft white cloud on a plain sky |  |
+| ذرة | corn | corn.png | a single whole corn cob with green husk leaves peeled back |  |
+| هلال | crescent | crescent.png | a single golden crescent moon on a plain sky |  |
+| كلب | dog | dog.png | a single brown dog standing, whole body, tail up |  |
+| طبل | drum | drum.png | a single round drum with a red rim and two drumsticks |  |
+| ظرف | envelope | envelope.png | a single closed white envelope with a red stamp, seen at an angle |  |
+| وجه | face | face.png | a round child's face, simple features, eyes, nose and mouth, no hair |  |
+| صقر | falcon | falcon.png | a single falcon perched, whole body, hooked beak, folded wings |  |
+| علم | flag | flag.png | a single flag on a pole, cloth hanging loose, plain green |  |
+| ذبابة | fly | fly.png | a single housefly in side view, full body, two wings |  |
+| غابة | forest | forest.png | a small group of green trees standing close together on grass |  |
+| شوكة | fork | fork.png | a single silver table fork, seen flat from above |  |
+| ضفدع | frog | frog.png | a single green frog sitting, whole body, four legs |  |
+| زرافة | giraffe | giraffe.png | a single giraffe standing, whole body, long neck, brown patches |  |
+| غوريلا | gorilla | gorilla.png | a single gorilla sitting upright, whole body, dark fur |  |
+| لمبة | light bulb | light-bulb.png | a single glass light bulb glowing warm yellow |  |
+| مسجد | mosque | mosque.png | a single small mosque with one dome and one minaret |  |
+| زيتون | olives | olives.png | a small bowl of green olives with two leaves |  |
+| طاووس | peacock | peacock.png | a single peacock standing with its tail fanned, whole body |  |
+| هاتف | phone | phone.png | a single smartphone seen from the front, plain dark screen |  |
+| فطيرة | pie | pie.png | a single round pie with a golden lattice crust in a dish |  |
+| راديو | radio | radio.png | a small portable radio with a speaker grille and a dial |  |
+| روبوت | robot | robot.png | a small toy robot standing, square head, two arms, two legs |  |
+| صاروخ | rocket | rocket.png | a single white rocket standing upright with red fins and a pointed nose |  |
+| قارب | rowboat | rowboat.png | a small wooden rowboat with two oars, seen from the side |  |
+| صابون | soap | soap.png | a single bar of pale soap with a soft lather beside it |  |
+| شاي | tea | tea.png | a small glass cup of dark tea on a saucer |  |
+| نمر | tiger | tiger.png | a single tiger standing in side view, whole body, orange with black stripes |  |
+| طماطم | tomato | tomato.png | a single whole red tomato with a green stalk, uncut |  |
+| لعبة | toy | toy.png | a small pile of children's toys: a ball, a wooden block and a small car |  |
+| ذئب | wolf | wolf.png | a single grey wolf standing, whole body, pointed ears and tail |  |
+| يخت | yacht | yacht.png | a single white sailing yacht with one tall mast, seen from the side |  |
+
+## Four shared pictures (25 Dec 2026, for KG2 Arabic)
+
+These four KG2 words use a picture that already existed. The library is keyed by the word, so each
+word still needs its own entry, but no new file was made:
+
+| word | file it shares | with |
+|---|---|---|
+| منزل | house.png | بيت |
+| فراشات | butterfly.png | فراشة |
+| لبن | milk.png | حليب |
+| مكعب | blocks.png | مكعبات |
+| حافلة | bus.png | حافلة مدرسة — قصّة من كتاب كي جي ٢ العربي، صفحة ٧٩ المطبوعة |
+| مائدة | table.png | طاولة بكرسيّن — قصّة من كتاب كي جي ٢ العربي، صفحة ٤٨ المطبوعة |

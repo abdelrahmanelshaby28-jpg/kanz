@@ -34,6 +34,8 @@
     'إبريق': { file: 'img/lib/jug.png', phrase: 'a single metal water jug with a curved handle and a narrow spout', date: '2026-12-25', size: '1000x1000' },
     'أناناس': { file: 'img/lib/pineapple.png', phrase: 'a single whole pineapple with its green leafy crown', date: '2026-12-25', size: '1000x1000' },
     'سيارة': { file: 'img/lib/car.png', phrase: 'a single small red passenger car in three-quarter view, whole car', date: '2026-12-25', size: '1000x1000' },
+    'حافلة': { file: 'img/lib/bus.png', phrase: 'a yellow school bus, side view, a child with a backpack stepping in at the open door (cropped from the KG2 Arabic book, printed page 79)', date: '2026-12-25', size: '1000x1000' },
+    'مائدة': { file: 'img/lib/table.png', phrase: 'a blue dining table with two wooden chairs, one red and one orange (cropped from the KG2 Arabic book, printed page 48)', date: '2026-12-25', size: '1000x1000' },
     'دراجة': { file: 'img/lib/bicycle.png', phrase: 'a single bicycle in side view, whole bicycle with both wheels', date: '2026-12-25', size: '1000x1000' },
     'قطار': { file: 'img/lib/train.png', phrase: 'a single blue and yellow train locomotive in side view, whole engine', date: '2026-12-25', size: '1000x1000' },
     'كعكة': { file: 'img/lib/cake.png', phrase: 'a single round sponge cake with pink icing on a plate', date: '2026-12-25', size: '1000x1000' },
