@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225jz";
+window.BUILD = "20261225ka";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7144,4 +7144,24 @@ window.CATALOG = [
   if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/biology"];
   sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة كاملًا (ص٧٧–٩٨)، والباب الثاني البيولوجيا الجزيئية من ص١٠٥، ٣٠ درسًا.";
+})();
+// ===================== تالتة ثانوي — الأحياء: الباب الثاني، الفصل الأول (تكملة، ٢٥ ديسمبر ٢٠٢٦) =====================
+// إضافة فقط: ص١١٢–١١٧ (٣ دروس). الباتش idempotent ويُطبّق بعد catalog-bio5a-patch.js.
+(function () {
+  var rows = [
+    { id: "s3-bio-5-3", file: "s3-bio-5-3.js", unit: "الفصل الأول: الحمض النووي DNA والمعلومات الوراثية — ص١١٢–١١٣", title: "تضاعف DNA والإنزيمات المشاركة" },
+    { id: "s3-bio-5-4", file: "s3-bio-5-4.js", unit: "الفصل الأول: الحمض النووي DNA والمعلومات الوراثية — ص١١٤–١١٥", title: "إصلاح عيوب DNA وDNA في أوليات النواة" },
+    { id: "s3-bio-5-5", file: "s3-bio-5-5.js", unit: "الفصل الأول: الحمض النووي DNA والمعلومات الوراثية — ص١١٦–١١٧", title: "تكاثف DNA في حقيقات النواة والمحتوى الجيني" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/biology"]) ? LESSONS["s3/biology"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/biology"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "biology"; })[0];
+  if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/biology"];
+  sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة كاملًا (ص٧٧–٩٨)، والباب الثاني البيولوجيا الجزيئية من ص١٠٥، ٣٣ درسًا.";
 })();
