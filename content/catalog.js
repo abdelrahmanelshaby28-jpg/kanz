@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225ka";
+window.BUILD = "20261225kb";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7164,4 +7164,22 @@ window.CATALOG = [
   if (!sub) { sub = { id: "biology", name: "الأحياء", icon: "🧬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/biology"];
   sub.note = "كتاب الأحياء لتالتة ثانوي (الترم الأول): الفصل الأول الدعامة والحركة كاملًا (ص٧–٢٢)، والفصل الثاني التناسق الهرموني كاملًا (ص٢٥–٣٨)، والفصل الثالث التكاثر كاملًا (ص٤١–٧٢)، والفصل الرابع المناعة كاملًا (ص٧٧–٩٨)، والباب الثاني البيولوجيا الجزيئية من ص١٠٥، ٣٣ درسًا.";
+})();
+// ===================== تالتة ثانوي — الفرنساوي: الدرس ١٧ (٢٥ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Premiere_langue_francaise_SB_Sec3.pdf — Champion 3. إزاحة الصفحة: المطبوعة = PDF − ١.
+// الدرس ١٧: ص٧٢–٧٥. الباتش إضافي فقط وidempotent. (باتش ١٨ وBilan 3 هييجي معاهم.)
+(function () {
+  var rows = [
+    { id: "s3-french-17-1", file: "s3-french-17-1.js", unit: "Unité 3 — ص٧٢–٧٥", title: "Leçon 17 — Deux femmes, deux générations" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
 })();
