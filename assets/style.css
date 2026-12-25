@@ -247,3 +247,4 @@ sup::before, sub::before { content: "\200C"; }
 .miss .qtext { font-size: 19px; margin-bottom: 10px; }
 .miss .mine { color: #c22f34; }
 .miss .right-one { color: #0d7a53; font-weight: 700; }
+.go-pic { width: 60px; height: 60px; object-fit: contain; }

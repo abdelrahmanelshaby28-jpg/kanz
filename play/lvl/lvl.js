@@ -112,10 +112,25 @@
         e.src = 'emoji.js?v=' + (window.BUILD || '1');
         e.onload = function () { res(); }; e.onerror = function () { res(); };
         document.head.appendChild(e);
+        ['art', 'words'].forEach(function (n) { var x = document.createElement('script'); x.src = '../trip/' + n + '.js?v=1'; x.async = false; x.onload = x.onerror = function () { if (n === 'words') tripReady(); }; document.head.appendChild(x); });
       };
       s.onerror = function () { res(); };
       document.head.appendChild(s);
     });
+  }
+  /* the trip's pictures (photos cut out, and drawings) replace emoji and bare words here too.
+     عين is left out: in these lessons it is as often the letter as the eye. */
+  var TRIP = null, tripReady, tripDone = new Promise(function (res) { tripReady = function () {
+    var K = window.KANZ_TRIP; TRIP = {};
+    if (K) for (var k in K.W) { var w = K.W[k]; if (/^(p_|w_|s_)/.test(k) || w.ar === 'عين') continue; [w.ar, w.en, w.def].forEach(function (n) { if (!TRIP[n]) TRIP[n] = (window.KANZ_ART || {})[w.pic || k] || '/kanz/play/img/small/' + (w.pic || k) + '.webp'; }); }
+    res();
+  }; });
+  function tripPic(t) {
+    if (!TRIP) return null;
+    var bare = t.replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu, '').trim();
+    if (!bare) { var E = window.KANZ_WORD_EMOJI || {}; for (var w in E) if (E[w] === t && TRIP[w]) return { word: w, src: TRIP[w] }; return null; }
+    var src = TRIP[bare] || TRIP[bare.toLowerCase()];
+    return src ? { word: bare, src: src } : null;
   }
   function wordFile(w) {
     var e = (window.KANZ_WORD && (function () { try { return KANZ_WORD(w); } catch (e) { return null; } })());
@@ -147,6 +162,8 @@
        fallback for a word the library has no picture for, never the first choice */
     var f = wordFile(t);
     if (f) return { kind: 'pic', word: t, src: LIB + f.replace('img/lib/', '') };
+    var tp = tripPic(t);
+    if (tp) return { kind: 'pic', word: tp.word, src: tp.src };
     if (isEmoji(t) || isEmojiRun(t)) {
       var em = (window.KANZ_EMOJI || {})[t];
       if (em && em[1]) return { kind: 'pic', word: em[0], src: LIB + em[1] };
@@ -414,7 +431,7 @@
       /* a level whose questions all wait on pictures says so plainly, instead of
          opening an empty screen */
       view.innerHTML = '<div class="done-note">المستوى ده لسه مش جاهز للعب<br>' +
-        '<span style="font-size:15px;color:#6b5f85">أسئلته مستنية صورها — هيتفتح لما تيجي</span></div>';
+        '<span class="count">العب رحلة الدرس بالصور</span><div class="after"><a class="go" href="/kanz/play/trip/?lesson=' + encodeURIComponent(lid) + '">يلا نلعب</a><a class="go plain" href="' + HOME + '">رجوع للدرس</a></div></div>';
       return;
     }
     if (i >= items.length) {
@@ -458,7 +475,7 @@
   var lvl = parseInt(param('level') || '1', 10);
   var HOME = '/kanz/#/l/' + encodeURIComponent(lid);
   document.querySelector('.exit').href = HOME;
-  Promise.all([loadWordlib(), loadLesson(lid)]).then(function (r) {
+  Promise.all([loadWordlib(), loadLesson(lid), Promise.race([tripDone, new Promise(function (r) { setTimeout(r, 4000); })])]).then(function (r) {
     lesson = r[1];
     var L = (lesson.levels || [])[lvl - 1];
     if (!L) { view.innerHTML = '<div class="done-note">المستوى مش موجود.</div>'; return; }

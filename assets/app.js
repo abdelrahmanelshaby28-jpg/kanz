@@ -415,11 +415,16 @@
   }
 
   const levelHref = (lid, i) => PLAY_LEVEL.has(lid) ? `/kanz/play/lvl/?lesson=${lid}&level=${i + 1}` : `#/l/${lid}/q/${i}`;
+  // كي جي: كل درس رحلة ألعاب بالصور في play/trip/، والشرح والأسئلة للأهل
+  const isKg = id => /^kg[12]-/.test(id);
+  const tripHref = lid => `/kanz/play/trip/?lesson=${lid}`;
+  const KG_PIC = { arabic: "book", english: "cat", math: "blocks", math_en: "ball", discovery: "tree", religion: "mosque" };
+  const stickers = () => readKey("faheem-stickers", {});
   function homeCards() {
     const out = [], last = readKey(LAST, null), f = last && findLesson(last.l), ex = readKey(EXAM, null), bad = mistakes().length;
     const card = (href, icon, title, text) => `<a class="card go-card" href="${href}"><span class="go-icon" aria-hidden="true">${icon}</span><span class="grow"><b>${title}</b><small>${text}</small></span></a>`;
     if (ex && ex.items && ex.end > Date.now()) out.push(card("#/exam/run", "⏱️", "عندك امتحان شغال", "الوقت ماشي. ارجع كمّله."));
-    if (f && Number.isInteger(last.v)) out.push(card(levelHref(last.l, last.v), "▶️", "كمّل من حيث وقفت", `<bdi>${f.l.title}</bdi> · المستوى ${last.v + 1}`));
+    if (f && Number.isInteger(last.v)) out.push(last.t && isKg(last.l) ? card(tripHref(last.l), "🎈", "كمّل اللعب", `<bdi>${f.l.title}</bdi>`) : card(levelHref(last.l, last.v), "▶️", "كمّل من حيث وقفت", `<bdi>${f.l.title}</bdi> · المستوى ${last.v + 1}`));
     if (bad) out.push(card("#/review", "🔁", "راجع أخطاءك", bad === 1 ? "سؤال واحد مستنيك" : bad === 2 ? "سؤالين مستنيينك" : `${bad} ${bad <= 10 ? "أسئلة مستنيينك" : "سؤال مستنيك"}`));
     return out.length ? `<div class="go-cards">${out.join("")}</div>` : "";
   }
@@ -430,11 +435,12 @@
     app.innerHTML = `
       ${crumbs([["الرئيسية", "#/"], [g.name]])}
       <h1 class="page-title">${g.name}</h1>
-      <p class="lead">اختر المادة اللي عايز تذاكرها.</p>
+      ${/^kg/.test(g.id) ? `<p class="lead">كل درس رحلة ألعاب بالصور، وفي آخرها ملصق.</p>
+      <a class="card go-card exam-entry" href="/kanz/play/trip/?album=${g.id}"><img class="go-pic" src="/kanz/play/img/small/gift.webp" alt=""><span class="grow"><b>ألبوم الملصقات</b><small>معاك ${Object.keys(stickers()).filter(x => x.startsWith(g.id)).length} من ${g.subjects.filter(s => !s.hidden).reduce((n, s) => n + ready(s), 0)}</small></span></a>` : `<p class="lead">اختر المادة اللي عايز تذاكرها.</p>`}
       <div class="grid">
         ${g.subjects.filter(s => !s.hidden).map(s => `
           <a class="card ${ready(s) ? "" : "soon"}" href="#/g/${g.id}/${s.id}">
-            <div class="big">${s.icon}</div>
+            ${/^kg/.test(g.id) && KG_PIC[s.id] ? `<img class="go-pic" src="/kanz/play/img/small/${KG_PIC[s.id]}.webp" alt="">` : `<div class="big">${s.icon}</div>`}
             <h3>${s.name}</h3>
             <small>${ready(s) ? ready(s) + " درس" : "قريبًا"}</small>
             ${s.label ? `<small class="own">${s.label}</small>` : ""}
@@ -446,7 +452,7 @@
     const g = findGrade(gid);
     const s = g && g.subjects.find(x => x.id === sid);
     if (!s) return notFound();
-    const p = load(), tot = totals();
+    const p = load(), tot = totals(), st = stickers();
     app.innerHTML = `
       ${crumbs([["الرئيسية", "#/"], [g.name, "#/g/" + g.id], [s.name]])}
       <h1 class="page-title">${s.icon} ${s.name}</h1>
@@ -463,10 +469,10 @@
           <span class="pill">قريبًا</span>
         </div>`;
         return `${head}
-        <a class="card lesson-row" href="#/l/${l.id}">
+        <a class="card lesson-row" href="${isKg(l.id) ? tripHref(l.id) : `#/l/${l.id}`}">
           <div class="num">${i + 1}</div>
           <div class="grow"><h3>${l.title}</h3></div>
-          <span class="pill">⭐ ${got} / 30</span>
+          <span class="pill">${isKg(l.id) ? (st[l.id] ? "معاك الملصق" : "العب") : `⭐ ${got} / 30`}</span>
         </a>`;
       }).join("") : `<div class="empty"><div class="big">🚧</div><p>دروس المادة دي بتتجهز… ارجع قريب!</p></div>`}`;
   }
@@ -484,6 +490,7 @@
       ${crumbs([["الرئيسية", "#/"], [f.g.name, "#/g/" + f.g.id], [f.s.name, `#/g/${f.g.id}/${f.s.id}`], [title]])}
       <div ${dirAttr(d)}>
       <h1 class="page-title">${title}</h1>
+      ${isKg(lid) ? `<a class="card go-card exam-entry" dir="rtl" href="${tripHref(lid)}"><img class="go-pic" src="/kanz/play/img/small/ball.webp" alt=""><span class="grow"><b>العب رحلة الدرس</b><small>5 ألعاب بالصور. الشرح والأسئلة اللي تحت للأهل.</small></span></a>` : ""}
       <p class="lead">${d.intro}</p>
       ${(d.sections || []).map(s => {
         if (typeof s === "string") return `<article class="block"><h2>${s}</h2></article>`;
