@@ -152,7 +152,8 @@
               '<svg class="word-svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
                 '<g class="glow"><rect class="glow-ring" rx="7" y="1" height="28"/>' +
                 '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
-                '<text class="word-t" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + tw + '</text>' +
+                '<text class="word-t full" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + tw + '</text>' +
+                '<text class="word-t cut" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + tw.slice(1) + '</text>' +
               '</svg></span></div>'
         : '';
       return '<div class="prompt"><img class="letter" src="' + q.glyphImg + '" alt=""></div>' + target;
@@ -174,7 +175,8 @@
       '<svg class="word-svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
         '<g class="glow"><rect class="glow-ring" rx="7" y="1" height="28"/>' +
         '<rect class="glow-fill" rx="6" y="2" height="26"/></g>' +
-        '<text class="word-t" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + label + '</text>' +
+        '<text class="word-t full" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + label + '</text>' +
+        '<text class="word-t cut" direction="rtl" text-anchor="start" dominant-baseline="central" x="50%" y="50%">' + label.slice(1) + '</text>' +
       '</svg></span>' : '';
     var snd = (c.sound || (c.word ? (window.KANZ_WORDLIB[c.word] || {}).sound : '') || '');
     return '<button class="tile" type="button" data-i="' + i + '"' +
@@ -205,7 +207,8 @@
     var g = w.querySelector('.glow');
     if (!svg || !t || !g) return;
     var letter = w.getAttribute('data-letter') || '';
-    var text = t.textContent;
+    var full = w.querySelector('.word-t.full');
+    var text = (full || t).textContent;
     var idx = letter ? text.indexOf(letter) : -1;
     /* Anchor the run by hand, in px: percentages and text-anchor were letting
        the painted run and the reported boxes disagree. With direction rtl the
@@ -213,14 +216,14 @@
     var r0 = svg.getBoundingClientRect();
     var W = r0.width, H = r0.height;
     var L = 0;
-    try { L = t.getComputedTextLength(); } catch (e) { L = 0; }
+    try { L = (full || t).getComputedTextLength(); } catch (e) { L = 0; }
     if (!(W > 0) || !(L > 0)) { tile.setAttribute('data-glow', 'held'); return; }
     /* pin the user space to the element's own px box, so what is measured and
        what is painted cannot use two different coordinate systems */
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
     svg.setAttribute('width', W); svg.setAttribute('height', H);
     var anchor = (W + L) / 2;
-    t.setAttribute('x', anchor);
+    (full || t).setAttribute('x', anchor);
     var pad = 3;
     /* the painted box of character i, in the svg's own px space */
     function extent(i) {
@@ -230,43 +233,9 @@
       try { for (var j = 0; j < i; j++) right -= t.getExtentOfChar(j).width; } catch (e) { return null; }
       return { x: right - b.width, w: b.width, y: b.y, h: b.height };
     }
-    /* 1. The word's FIRST letter is taken out of the run with a mask, not covered
-       with a box: nothing is drawn in its place, so there is no card, no fill and
-       no border sitting on the word in light mode or dark mode. Every word loses
-       its own first letter, right answers and wrong ones alike. */
-    var first = text.length ? extent(0) : null;
-    var mask = w.querySelector('mask.gap-mask');
-    if (!mask) {
-      var NS = 'http://www.w3.org/2000/svg';
-      maskSeq += 1;
-      mask = document.createElementNS(NS, 'mask');
-      mask.setAttribute('class', 'gap-mask');
-      mask.setAttribute('id', 'gap' + maskSeq);
-      mask.setAttribute('maskUnits', 'userSpaceOnUse');
-      var bgRect = document.createElementNS(NS, 'rect');
-      bgRect.setAttribute('class', 'gap-bg');
-      bgRect.setAttribute('fill', '#fff');
-      var hole = document.createElementNS(NS, 'rect');
-      hole.setAttribute('class', 'gap-hole');
-      hole.setAttribute('fill', '#000');
-      mask.appendChild(bgRect);
-      mask.appendChild(hole);
-      svg.appendChild(mask);
-      t.setAttribute('mask', 'url(#gap' + maskSeq + ')');
-    }
-    var bgRect = mask.querySelector('.gap-bg');
-    var hole = mask.querySelector('.gap-hole');
-    bgRect.setAttribute('x', 0); bgRect.setAttribute('y', 0);
-    bgRect.setAttribute('width', W); bgRect.setAttribute('height', H);
-    if (first && hole) {
-      hole.setAttribute('x', first.x - pad);
-      hole.setAttribute('width', first.w + pad * 2);
-      hole.setAttribute('y', first.y - pad);
-      hole.setAttribute('height', first.h + pad * 2);
-    } else if (hole) {
-      hole.setAttribute('width', 0);
-      tile.setAttribute('data-blank', 'held');
-    }
+    /* 1. Before the answer the word is drawn WITHOUT its first letter as its own
+       run, so what the child reads is exactly the word minus its first letter -
+       not the full word with a shape laid over it. The two runs swap on reveal. */
     /* 2. The glow marks the lesson's own letter, only where the word carries it. */
     if (idx < 0) { tile.setAttribute('data-letterbox', 'none'); return; }
     var box = extent(idx);

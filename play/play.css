@@ -251,7 +251,10 @@ html.still *{animation:none !important; transition:none !important}
 .target .word{position:relative; display:block; width:100%}
 .target .word-svg{width:100%; height:62px; display:block}
 .target .word-svg text{font-size:52px}
-/* the missing letter is cut out of the run with a mask, so nothing sits on the
-   word: no fill, no border, no box in light mode or dark mode */
-.word-svg .gap-hole{transition:width .18s ease}
-.tile.revealed .word-svg .gap-hole, .target.done .word-svg .gap-hole{width:0}
+/* before the answer the word is drawn without its first letter as its own run,
+   so there is no fill, no border and no box sitting on the word, and what the
+   child reads is exactly the word minus its first letter */
+.word-svg .word-t.cut{opacity:1}
+.word-svg .word-t.full{opacity:0}
+.tile.revealed .word-svg .word-t.cut, .target.done .word-svg .word-t.cut{opacity:0}
+.tile.revealed .word-svg .word-t.full, .target.done .word-svg .word-t.full{opacity:1}

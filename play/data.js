@@ -208,4 +208,198 @@
     ]
   });
 
+
+  /* ---------- kg1-ar-13  قصة الاستماع: أسرتي الحبيبة ----------
+     Only three of this lesson's words can be pictured (حليب، سرير، تفاحة), so it
+     gets one honest round instead of three padded ones. */
+  L.push({
+    id: 'kg1-ar-13',
+    letter: '',
+    title: 'قصة الاستماع: أسرتي الحبيبة',
+    lesson: '../l/kg1-ar-13/',
+    questions: [
+      { kind: 'letter', letter: 'ح', glyphImg: 'img/letters/hah-big.png', glyphH: 50, choices: [
+        W('حليب', true), W('سرير'), W('تفاحة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-23  حرف الجيم ( ج ) ---------- */
+  L.push({
+    id: 'kg1-ar-23',
+    letter: '',
+    title: 'حرف الجيم ( ج )',
+    lesson: '../l/kg1-ar-23/',
+    questions: [
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جمل', true), W('غزال'), W('حمار')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جزر', true), W('برج'), W('نجم')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جرس', true), W('ثلج'), W('دلو')
+      ]},
+      { kind: 'letter', letter: 'غ', glyphImg: 'img/letters/ghain-big.png', glyphH: 50, choices: [
+        W('غزال', true), W('جمل'), W('جرس')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-25  حرف الدال ( د ) ---------- */
+  L.push({
+    id: 'kg1-ar-25',
+    letter: '',
+    title: 'حرف الدال ( د )',
+    lesson: '../l/kg1-ar-25/',
+    questions: [
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دلو', true), W('ورد'), W('جرس')
+      ]},
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('ديك', true), W('ورد'), W('حمار')
+      ]},
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دب', true), W('جرس'), W('نجم')
+      ]},
+      { kind: 'letter', letter: 'د', glyphImg: 'img/letters/dal-big.png', glyphH: 50, choices: [
+        W('دجاجة', true), W('ورد'), W('جمل')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-27  قصة الاستماع: رحلة أرنوب في الطبيعة ---------- */
+  L.push({
+    id: 'kg1-ar-27',
+    letter: '',
+    title: 'قصة الاستماع: رحلة أرنوب في الطبيعة',
+    lesson: '../l/kg1-ar-27/',
+    questions: [
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قمر', true), W('شمس'), W('زهرة')
+      ]},
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شمس', true), W('زهرة'), W('حمامة')
+      ]},
+      { kind: 'letter', letter: 'ز', glyphImg: 'img/letters/zain-big.png', glyphH: 50, choices: [
+        W('زهرة', true), W('قمر'), W('شمس')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-28  الزهور والألوان ---------- */
+  L.push({
+    id: 'kg1-ar-28',
+    letter: '',
+    title: 'الزهور والألوان',
+    lesson: '../l/kg1-ar-28/',
+    questions: [
+      { kind: 'letter', letter: 'ز', glyphImg: 'img/letters/zain-big.png', glyphH: 50, choices: [
+        W('زهرة', true), W('شجرة'), W('نخلة')
+      ]},
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شجرة', true), W('نخلة'), W('بذرة')
+      ]},
+      { kind: 'letter', letter: 'ن', glyphImg: 'img/letters/noon-big.png', glyphH: 50, choices: [
+        W('نخلة', true), W('زهرة'), W('شجرة')
+      ]},
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بذرة', true), W('زهرة'), W('نخلة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-29  حرف الخاء ( خ ) ---------- */
+  L.push({
+    id: 'kg1-ar-29',
+    letter: '',
+    title: 'حرف الخاء ( خ )',
+    lesson: '../l/kg1-ar-29/',
+    questions: [
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خروف', true), W('نجم'), W('ورد')
+      ]},
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خيار', true), W('جرس'), W('حمار')
+      ]},
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خوخ', true), W('دلو'), W('برج')
+      ]},
+      { kind: 'letter', letter: 'خ', glyphImg: 'img/letters/khah-big.png', glyphH: 50, choices: [
+        W('خبز', true), W('غزال'), W('ثلج')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-30  الدرس الثاني: أشجار خضراء ---------- */
+  L.push({
+    id: 'kg1-ar-30',
+    letter: '',
+    title: 'الدرس الثاني: أشجار خضراء',
+    lesson: '../l/kg1-ar-30/',
+    questions: [
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شجرة', true), W('ساق'), W('جذر')
+      ]},
+      { kind: 'letter', letter: 'س', glyphImg: 'img/letters/seen-big.png', glyphH: 50, choices: [
+        W('ساق', true), W('جذر'), W('بذرة')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جذر', true), W('شجرة'), W('ساق')
+      ]},
+      { kind: 'letter', letter: 'ب', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
+        W('بذرة', true), W('جذر'), W('شجرة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-31  حرف التاء ( ت ) ---------- */
+  L.push({
+    id: 'kg1-ar-31',
+    letter: '',
+    title: 'حرف التاء ( ت )',
+    lesson: '../l/kg1-ar-31/',
+    questions: [
+      { kind: 'letter', letter: 'ت', glyphImg: 'img/letters/teh-big.png', glyphH: 50, choices: [
+        W('تاج', true), W('نجم'), W('ورد')
+      ]},
+      { kind: 'letter', letter: 'ت', glyphImg: 'img/letters/teh-big.png', glyphH: 50, choices: [
+        W('تمر', true), W('جرس'), W('حمار')
+      ]},
+      { kind: 'letter', letter: 'ت', glyphImg: 'img/letters/teh-big.png', glyphH: 50, choices: [
+        W('تمساح', true), W('دلو'), W('برج')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-33  حرف اللام ( ل ) ---------- */
+  L.push({
+    id: 'kg1-ar-33',
+    letter: '',
+    title: 'حرف اللام ( ل )',
+    lesson: '../l/kg1-ar-33/',
+    questions: [
+      { kind: 'letter', letter: 'ل', glyphImg: 'img/letters/lam-big.png', glyphH: 50, choices: [
+        W('لوز', true), W('كوب'), W('ثلج')
+      ]},
+      { kind: 'letter', letter: 'ل', glyphImg: 'img/letters/lam-big.png', glyphH: 50, choices: [
+        W('ليمون', true), W('جبل'), W('كوب')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كوب', true), W('جبل'), W('لوز')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جبل', true), W('لوز'), W('كوب')
+      ]}
+    ]
+  });
+
 })(typeof window !== 'undefined' ? window : globalThis);
