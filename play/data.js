@@ -402,4 +402,81 @@
     ]
   });
 
+  /* ---------- kg1-ar-45  حرف الفاء ( ف ) ---------- */
+  L.push({
+    id: 'kg1-ar-45',
+    letter: '',
+    title: 'حرف الفاء ( ف )',
+    lesson: '../l/kg1-ar-45/',
+    questions: [
+      { kind: 'letter', letter: 'ف', glyphImg: 'img/letters/feh-big.png', glyphH: 50, choices: [
+        W('فيل', true), W('جمل'), W('موز')
+      ]},
+      { kind: 'letter', letter: 'ف', glyphImg: 'img/letters/feh-big.png', glyphH: 50, choices: [
+        W('فراولة', true), W('قطة'), W('باب')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-47  حرف الكاف ( ك ) ---------- */
+  L.push({
+    id: 'kg1-ar-47',
+    letter: '',
+    title: 'حرف الكاف ( ك )',
+    lesson: '../l/kg1-ar-47/',
+    questions: [
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كتاب', true), W('شمس'), W('تاج')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كرة', true), W('حوت'), W('دلو')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كوب', true), W('نحلة'), W('جبل')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-49  حرف القاف ( ق ) ---------- */
+  L.push({
+    id: 'kg1-ar-49',
+    letter: '',
+    title: 'حرف القاف ( ق )',
+    lesson: '../l/kg1-ar-49/',
+    questions: [
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قلم', true), W('تفاحة'), W('حمار')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قبعة', true), W('سرير'), W('نجم')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قرد', true), W('خبز'), W('دب')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قمر', true), W('فيل'), W('لوز')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-55  حرف الشين ( ش ) ---------- */
+  L.push({
+    id: 'kg1-ar-55',
+    letter: '',
+    title: 'حرف الشين ( ش )',
+    lesson: '../l/kg1-ar-55/',
+    questions: [
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شجرة', true), W('كوب'), W('قمر')
+      ]},
+      { kind: 'letter', letter: 'ش', glyphImg: 'img/letters/sheen-big.png', glyphH: 50, choices: [
+        W('شمس', true), W('خروف'), W('برتقال')
+      ]}
+    ]
+  });
+
+
 })(typeof window !== 'undefined' ? window : globalThis);
