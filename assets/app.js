@@ -316,6 +316,26 @@
     });
   }
 
+  // الإجابة الصح: فهرس رقم لو q.a رقم، أو مكان النص في الخيارات لو q.a نص،
+  // وإلا الخيار الأول زي السلوك القديم بالظبط (الأسئلة اللي ملهاش a)
+  const normAns = s => String(s)
+    .replace(/[\u064B-\u0652\u0670\u0640\u200c\u200d]/g, "")
+    .replace(/[\u0660-\u0669]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d))
+    .replace(/[\u0623\u0625\u0622\u0671]/g, "\u0627")
+    .replace(/\u0649/g, "\u064A").replace(/\u0629/g, "\u0647")
+    .replace(/[^\p{L}\p{N}.]+/gu, " ").replace(/\s+/g, " ").trim();
+  function answerIndex(q) {
+    const o = (q.o || []).map(x => String(x));
+    if (Number.isInteger(q.a)) return (q.a >= 0 && q.a < o.length) ? q.a : 0;
+    if (typeof q.a === "string" && q.a.trim()) {
+      const t = q.a.trim();
+      let k = o.findIndex(x => x.trim() === t);            // المطابقة الحرفية الأول
+      if (k < 0) k = o.findIndex(x => normAns(x) === normAns(t));  // وبعدين بعد التوحيد
+      if (k >= 0) return k;
+    }
+    return 0;
+  }
+
   async function quizView(lid, lvl) {
     const f = findLesson(lid);
     if (!f) return notFound();
@@ -332,9 +352,10 @@
     function ask() {
       const q = qs[i];
       // أسئلة صح/خطأ لها الحقل t، وأسئلة الاختيار أول اختيار فيها هو الصحيح ثم تُخلط
+      const ai = "t" in q ? 0 : answerIndex(q);
       const opts = "t" in q
         ? [{ t: L(d).yes, ok: q.t === true }, { t: L(d).no, ok: q.t === false }]
-        : shuffle(q.o.map((t, k) => ({ t, ok: k === 0 })));
+        : shuffle(q.o.map((t, k) => ({ t, ok: k === ai })));
       app.innerHTML = `
         <div class="quiz" ${dirAttr(d)}>
           ${crumbs([[title, "#/l/" + lid], [level.name ? `${L(d).level(lvl + 1)}: ${level.name}` : L(d).level(lvl + 1)]])}
