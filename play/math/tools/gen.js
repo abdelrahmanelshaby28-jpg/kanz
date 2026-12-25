@@ -111,7 +111,10 @@ const PLAN = [
   { id: 'kg2-me-2', rounds: 5 },
   /* the zero lesson: its own "كم X هنا؟" question with an empty group */
   { id: 'kg1-ma-10', rounds: 5, zero: true },
-  { id: 'kg1-me-9', rounds: 5, zero: true }
+  { id: 'kg1-me-9', rounds: 5, zero: true },
+  /* the count kind: the same "كم X هنا؟" question, but the pictures are on top
+     and the numbers are the cards. These lessons' own questions, nothing added. */
+  { id: 'kg1-ma-14', rounds: 5, kinds: ['count'] }
 ];
 const BUILD = process.env.KANZ_BUILD || '20261225m1';
 
@@ -169,6 +172,62 @@ function build(plan) {
   return { id: plan.id, title: d.title, lang: d.lang || 'ar', rounds };
 }
 
+/* The count kind turns the same question the other way: the pictures are on
+   top and the child picks the number. Every count is the number of pictures the
+   lesson's own question prints - nothing is added or estimated. A question whose
+   options are not three usable numbers is dropped, never guessed. */
+function buildCount(plan) {
+  const d = store[plan.id];
+  if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
+  const toNum = x => Number(String(x).replace(/[٠-٩]/g, c => digits.indexOf(c)).replace(/[^0-9]/g, ''));
+  const qs = (d.levels || []).flatMap(l => l.questions || []);
+  const cands = [];
+  for (const q of qs) {
+    const t = q.q || '';
+    if (!/كم |How many/.test(t)) continue;
+    const n = countEmoji(t);
+    const em = emojiOf(t);
+    const m = MAP[em];
+    if (!m || n < 1) continue;      /* a question with no pictures to count is not a count round */
+    const nums = (q.o || []).map(toNum).filter(x => Number.isFinite(x) && x >= 0 && x <= 10);
+    const ds = nums.filter(x => x !== n);
+    if (ds.length < 2) continue;
+    const uniq = [...new Set(ds)].sort((a, b) => (Math.abs(a - n) - Math.abs(b - n)) || (a - b));
+    if (uniq.length < 2) continue;
+    cands.push({ n, obj: m.obj, opts: [n, uniq[0], uniq[1]], from: em, sub: m.sub || '' });
+  }
+  /* first one round per distinct count, so the child never answers the same
+     number five times in a row, then fill the rest without repeating a picture */
+  const picked = [], usedObj = new Set(), usedKey = new Set(), usedN = new Set();
+  for (const c of cands) {
+    const k = c.n + '|' + c.obj;
+    if (usedN.has(c.n) || usedObj.has(c.obj) || usedKey.has(k)) continue;
+    picked.push(c); usedN.add(c.n); usedObj.add(c.obj); usedKey.add(k);
+    if (picked.length >= plan.rounds) break;
+  }
+  for (const c of cands) {
+    if (picked.length >= plan.rounds) break;
+    const k = c.n + '|' + c.obj;
+    if (usedKey.has(k) || usedObj.has(c.obj)) continue;
+    picked.push(c); usedObj.add(c.obj); usedKey.add(k);
+  }
+  for (const c of cands) {
+    if (picked.length >= plan.rounds) break;
+    const k = c.n + '|' + c.obj;
+    if (usedKey.has(k)) continue;
+    picked.push(c); usedKey.add(k);
+  }
+  if (picked.length < 3) throw new Error(plan.id + ': fewer than 3 count rounds - do not ship it');
+  return {
+    id: plan.id, title: d.title, lang: d.lang || 'ar',
+    rounds: picked.map(c => {
+      const r = { kind: 'count', n: c.n, obj: c.obj, opts: c.opts, from: c.from };
+      if (c.sub) { r.sub = 1; r.was = c.sub; }
+      return r;
+    })
+  };
+}
+
 /* The zero lesson asks the mirror of the same question: "كم 🍎 هنا؟" with an
    empty group and 0 as the answer, and the numbers 0,1,2,3 as the options. Same
    question, same object, same option values; only the shape flips - the number
@@ -203,7 +262,9 @@ function buildZero(plan) {
   };
 }
 
-const lessons = PLAN.map(plan => plan.zero ? buildZero(plan) : build(plan));
+const lessons = PLAN.map(plan => plan.zero ? buildZero(plan)
+  : (plan.kinds && plan.kinds.includes('count')) ? buildCount(plan)
+  : build(plan));
 const used = new Set();
 lessons.forEach(l => l.rounds.forEach(r => used.add(r.obj)));
 const objects = {};
@@ -214,7 +275,10 @@ const objLines = Object.keys(objects).sort().map(k =>
 const lessonLines = lessons.map(l => {
   const rounds = l.rounds.map(r => {
     const extra = r.sub ? `, sub: 1, was: '${r.was}'` : '';
-    return `      { n: ${r.n}, obj: '${r.obj}', opts: [${r.opts.join(', ')}], from: '${r.from}'${extra} }`;
+    /* kind is written only for the rounds that are not the original group round,
+       so the sixteen live lessons keep their exact bytes */
+    const kind = r.kind ? `kind: '${r.kind}', ` : '';
+    return `      { ${kind}n: ${r.n}, obj: '${r.obj}', opts: [${r.opts.join(', ')}], from: '${r.from}'${extra} }`;
   }).join(',\n');
   return `    { id: '${l.id}', title: '${l.title}', lang: '${l.lang}', rounds: [\n${rounds}\n    ] }`;
 }).join(',\n');

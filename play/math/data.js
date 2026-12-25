@@ -144,6 +144,13 @@ window.KANZ_MATH = {
       { n: 0, obj: 'apple', opts: [0, 1, 2], from: '🍎' },
       { n: 0, obj: 'star', opts: [0, 1, 2], from: '⭐' },
       { n: 0, obj: 'moon', opts: [0, 1, 2], from: '🌙' }
+    ] },
+    { id: 'kg1-ma-14', title: 'مسائل الطرح اللفظية', lang: 'ar', rounds: [
+      { kind: 'count', n: 1, obj: 'apple', opts: [1, 0, 2], from: '🍎' },
+      { kind: 'count', n: 2, obj: 'star', opts: [2, 1, 3], from: '⭐' },
+      { kind: 'count', n: 4, obj: 'cake', opts: [4, 3, 5], from: '🍪', sub: 1, was: 'cookie' },
+      { kind: 'count', n: 1, obj: 'star', opts: [1, 0, 2], from: '⭐' },
+      { kind: 'count', n: 3, obj: 'star', opts: [3, 2, 4], from: '⭐' }
     ] }
   ]
 };

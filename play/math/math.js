@@ -174,13 +174,24 @@
     setIcon('next');
     var r = rounds[state.i];
     var ord = orderFor(state.i);
+    /* two shapes of the same question:
+       group - a numeral on top, three cards of pictures, the child finds the card
+               that holds that many. This is the original round and stays as it is.
+       count - the pictures on top, three numeral cards, the child counts them.
+               Same numbers, same pictures, the question turned the other way. */
+    var counting = r.kind === 'count';
     view.innerHTML =
-      '<div class="prompt" id="prompt"><span class="plate">' +
-        '<span class="big">' + digit(r.n) + '</span></span></div>' +
+      (counting
+        ? '<div class="prompt" id="prompt"><span class="plate count-plate">' +
+            gridHTML(r.obj, r.n) + '</span></div>'
+        : '<div class="prompt" id="prompt"><span class="plate">' +
+            '<span class="big">' + digit(r.n) + '</span></span></div>') +
       '<div class="choices" id="choices">' + ord.map(function (c, k) {
-        return '<button class="card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
-          '<span class="art">' + gridHTML(r.obj, c) + '</span>' +
-          '<span class="count">' + countHTML(c) + '</span></button>';
+        return '<button class="card' + (counting ? ' num-card' : '') + '" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+          (counting
+            ? '<span class="count">' + countHTML(c) + '</span>'
+            : '<span class="art">' + gridHTML(r.obj, c) + '</span><span class="count">' + countHTML(c) + '</span>') +
+          '</button>';
       }).join('') + '</div>';
     mascotEl.className = 'mascot idle';
     mascotEl.innerHTML = mascotSVG();

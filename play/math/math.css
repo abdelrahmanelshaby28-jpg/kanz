@@ -285,3 +285,13 @@ html.still *{animation:none !important; transition:none !important}
 @media (prefers-reduced-motion: reduce){
   *{animation-duration:.001s !important; animation-iteration-count:1 !important; transition-duration:.001s !important}
 }
+
+/* a "count these" round: the pictures are the prompt and the cards are numbers.
+   The numeral is the only thing on the card, so the child reads the count, not
+   a word: the word stays for the group round's reveal strip. */
+.prompt .plate.count-plate{padding:8px}
+.prompt .plate.count-plate .cnt-grid{width:100%;height:100%}
+.card.num-card{display:flex;align-items:center;justify-content:center}
+.card.num-card .count{position:static;opacity:1;height:auto;inset:auto}
+.card.num-card .count b{font-size:clamp(92px,20vh,150px);line-height:1}
+.card.num-card .count span{display:none}
