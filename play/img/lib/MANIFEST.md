@@ -68,3 +68,21 @@ substitute. Adding a word to KG means adding one entry here and one picture besi
 
 All three pilot lessons (`kg1-ar-17`, `kg1-ar-19`, `kg1-ar-21`) now show this set, through the word
 library. The older Fluent set in `img/3d/` is still on disk, unused, kept only as a reference.
+
+## 25 Dec: every picture regenerated at 1000 px
+
+The user asked for the picture quality to match or beat the three pilot lessons and for nothing to be
+downscaled to 600. All 17 were regenerated with the same template and the same prompt phrases, and 29
+new words were generated for the KG1 Arabic build. Every file is now a 1000x1000 PNG produced by
+`tools/norm.py`, which applies the same three steps as before, measured on the raw render:
+
+1. object box = any channel below 225 (the soft shadow stays out),
+2. longest side scaled to 80% of a 1000 px canvas,
+3. bottom edge on the baseline at 88% of the height, horizontally centred.
+
+One picture was rejected and regenerated: the toy block came back with a red "A" printed on its face,
+which is text on a picture and wrong for an Arabic KG app. The replacement is a plain wooden cube.
+
+Words added for KG1 Arabic: apple, ball, beanie, bed, bell, blocks, books, cat, easel, elephant,
+fridge, gerbera, lion, milk, pen, ruler, sparrow, strawberry, toyblock, ear, axe, jug, pineapple,
+car, bicycle, train, cake, mirror, book.

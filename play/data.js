@@ -32,16 +32,16 @@
     title: 'حرف الباء ( ب )',
     lesson: '../l/kg1-ar-17/',
     questions: [
-      { kind: 'letter', glyphImg: 'img/letters/ba-big.png', glyphH: 50, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
         W('برتقال', true), W('موز'), W('قرد')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ba-big.png', glyphH: 50, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
         W('بطيخ', true), W('نحلة'), W('فأر')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ba-big.png', glyphH: 50, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
         W('باب', true), W('حوت'), W('ماعز')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ba-big.png', glyphH: 50, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/beh-big.png', glyphH: 50, choices: [
         W('بطة', true), W('حمامة'), W('حصان')
       ]}
     ]
@@ -54,16 +54,16 @@
     title: 'حرف الميم ( م )',
     lesson: '../l/kg1-ar-19/',
     questions: [
-      { kind: 'letter', glyphImg: 'img/letters/mim-big.png', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/meem-big.png', glyphH: 58, choices: [
         W('مفتاح', true), W('نحلة'), W('بطة')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/mim-big.png', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/meem-big.png', glyphH: 58, choices: [
         W('مركب', true), W('جبن'), W('قرد')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/mim-big.png', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/meem-big.png', glyphH: 58, choices: [
         W('ماعز', true), W('برتقال'), W('حصان')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/mim-big.png', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/meem-big.png', glyphH: 58, choices: [
         W('موز', true), W('فأر'), W('بقرة')
       ]}
     ]
@@ -76,13 +76,13 @@
     title: 'حرف الحاء ( ح )',
     lesson: '../l/kg1-ar-21/',
     questions: [
-      { kind: 'letter', glyphImg: 'img/letters/ha-big.png', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/hah-big.png', glyphH: 58, choices: [
         W('حمامة', true), W('بطة'), W('فأر')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ha-big.png', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/hah-big.png', glyphH: 58, choices: [
         W('حوت', true), W('جبن'), W('موز')
       ]},
-      { kind: 'letter', glyphImg: 'img/letters/ha-big.png', glyphH: 58, choices: [
+      { kind: 'letter', glyphImg: 'img/letters/hah-big.png', glyphH: 58, choices: [
         W('حصان', true), W('برتقال'), W('مركب')
       ]},
       /* ح has only three clean printed words on its own pages, so the fourth
@@ -93,4 +93,119 @@
       ]}
     ]
   });
+
+  /* ---------- kg1-ar-1  الوعي البصري والصوتي ومهارات الإدراك ---------- */
+  L.push({
+    id: 'kg1-ar-1',
+    letter: '',
+    title: 'الوعي البصري والصوتي ومهارات الإدراك',
+    lesson: '../l/kg1-ar-1/',
+    questions: [
+      { kind: 'letter', letter: 'ف', glyphImg: 'img/letters/feh-big.png', glyphH: 50, choices: [
+        W('فيل', true), W('تفاحة'), W('قطة')
+      ]},
+      { kind: 'letter', letter: 'ت', glyphImg: 'img/letters/teh-big.png', glyphH: 50, choices: [
+        W('تفاحة', true), W('أسد'), W('قلم')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قلم', true), W('عصفور'), W('فراولة')
+      ]},
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('أسد', true), W('قبعة'), W('مسطرة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-12  الاستعداد للكتابة والتمهيد لتعلم الحروف ---------- */
+  L.push({
+    id: 'kg1-ar-12',
+    letter: '',
+    title: 'الاستعداد للكتابة والتمهيد لتعلم الحروف',
+    lesson: '../l/kg1-ar-12/',
+    questions: [
+      { kind: 'letter', letter: 'ف', glyphImg: 'img/letters/feh-big.png', glyphH: 50, choices: [
+        W('فأر', true), W('موز'), W('جبن')
+      ]},
+      { kind: 'letter', letter: 'ن', glyphImg: 'img/letters/noon-big.png', glyphH: 50, choices: [
+        W('نحلة', true), W('قرد'), W('زهرة')
+      ]},
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('موز', true), W('جبن'), W('فأر')
+      ]},
+      { kind: 'letter', letter: 'ج', glyphImg: 'img/letters/jeem-big.png', glyphH: 50, choices: [
+        W('جبن', true), W('نحلة'), W('قرد')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-14  الدرس الأول: هذا أنا ---------- */
+  L.push({
+    id: 'kg1-ar-14',
+    letter: '',
+    title: 'الدرس الأول: هذا أنا',
+    lesson: '../l/kg1-ar-14/',
+    questions: [
+      { kind: 'letter', letter: 'م', glyphImg: 'img/letters/meem-big.png', glyphH: 50, choices: [
+        W('مفتاح', true), W('كرة'), W('سرير')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كرة', true), W('لوحة'), W('مكعبات')
+      ]},
+      { kind: 'letter', letter: 'ل', glyphImg: 'img/letters/lam-big.png', glyphH: 50, choices: [
+        W('لوحة', true), W('سرير'), W('كتب')
+      ]},
+      { kind: 'letter', letter: 'ث', glyphImg: 'img/letters/theh-big.png', glyphH: 50, choices: [
+        W('ثلاجة', true), W('مفتاح'), W('كرة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-15  حرف الألف ( أ ) ---------- */
+  L.push({
+    id: 'kg1-ar-15',
+    letter: '',
+    title: 'حرف الألف ( أ )',
+    lesson: '../l/kg1-ar-15/',
+    questions: [
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('أذن', true), W('فأس'), W('سيارة')
+      ]},
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('إبريق', true), W('دراجة'), W('قطار')
+      ]},
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('أناناس', true), W('سيارة'), W('فأس')
+      ]},
+      { kind: 'letter', letter: 'أ', glyphImg: 'img/letters/alef-big.png', glyphH: 50, choices: [
+        W('أسد', true), W('قطار'), W('دراجة')
+      ]}
+    ]
+  });
+
+
+  /* ---------- kg1-ar-18  الدرس الثالث: إخوتي وألعابي ---------- */
+  L.push({
+    id: 'kg1-ar-18',
+    letter: '',
+    title: 'الدرس الثالث: إخوتي وألعابي',
+    lesson: '../l/kg1-ar-18/',
+    questions: [
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كرة', true), W('قبعة'), W('مرآة')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كعكة', true), W('قبعة'), W('قلم')
+      ]},
+      { kind: 'letter', letter: 'ك', glyphImg: 'img/letters/kaf-big.png', glyphH: 50, choices: [
+        W('كتاب', true), W('مرآة'), W('قلم')
+      ]},
+      { kind: 'letter', letter: 'ق', glyphImg: 'img/letters/qaf-big.png', glyphH: 50, choices: [
+        W('قلم', true), W('مكعبات'), W('مرآة')
+      ]}
+    ]
+  });
+
 })(typeof window !== 'undefined' ? window : globalThis);
