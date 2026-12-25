@@ -78,6 +78,42 @@ for (const l of data.lessons || []) {
   for (const r of l.rounds) {
     rounds++;
     const where = l.id + ' round ' + (l.rounds.indexOf(r) + 1);
+    /* a pattern round carries a sequence of pictures and the picture that comes
+       next, not a number. Its own checks: the sequence really repeats, the
+       answer really is what the sequence asks for, and the three choices are
+       three different pictures with the answer among them. */
+    if (r.kind === 'seq') {
+      if (r.dir !== 'after' && r.dir !== 'before') bad(where + ': dir must be after or before');
+      if (!Number.isInteger(r.from) || r.from < 0 || r.from > 10) bad(where + ': from must be 0..10');
+      const want = r.dir === 'after' ? r.from + 1 : r.from - 1;
+      if (r.n !== want) bad(where + ': the answer ' + r.n + ' is not ' + (r.dir === 'after' ? 'after' : 'before') + ' ' + r.from + ' (' + want + ')');
+      if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 choices'); continue; }
+      if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same number: ' + r.opts.join(','));
+      if (r.opts.indexOf(r.n) < 0) bad(where + ': the answer is not one of the choices');
+      const skey = group + '|seq|' + r.dir + '|' + r.from;
+      if (seenQuestion.has(skey)) bad(where + ' repeats ' + seenQuestion.get(skey));
+      else seenQuestion.set(skey, where);
+      continue;
+    }
+    if (r.kind === 'pattern') {
+      if (!Array.isArray(r.seq) || r.seq.length < 4) { bad(where + ': pattern sequence is too short'); continue; }
+      let period = 0;
+      for (let p = 1; p <= Math.floor(r.seq.length / 2); p++) {
+        let okp = true;
+        for (let i = p; i < r.seq.length; i++) if (r.seq[i] !== r.seq[i - p]) { okp = false; break; }
+        if (okp) { period = p; break; }
+      }
+      if (!period) { bad(where + ': the sequence does not repeat'); continue; }
+      const want = r.seq[r.seq.length - period];
+      if (r.ans !== want) bad(where + ': the answer ' + r.ans + ' is not what the sequence asks for (' + want + ')');
+      if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 choices'); continue; }
+      if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same picture: ' + r.opts.join(' '));
+      if (r.opts.indexOf(r.ans) < 0) bad(where + ': the answer is not one of the choices');
+      const pkey = group + '|pattern|' + r.seq.join('') + '|' + r.ans;
+      if (seenQuestion.has(pkey)) bad(where + ' repeats ' + seenQuestion.get(pkey));
+      else seenQuestion.set(pkey, where);
+      continue;
+    }
     if (!Number.isInteger(r.n) || r.n < 0 || r.n > 10) bad(where + ': n must be a whole number 0..10');
     if (!data.objects || !data.objects[r.obj]) {
       bad(where + ': picture "' + r.obj + '" is not defined in objects');

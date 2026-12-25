@@ -151,6 +151,20 @@ window.KANZ_MATH = {
       { kind: 'count', n: 4, obj: 'cake', opts: [4, 3, 5], from: '🍪', sub: 1, was: 'cookie' },
       { kind: 'count', n: 1, obj: 'star', opts: [1, 0, 2], from: '⭐' },
       { kind: 'count', n: 3, obj: 'star', opts: [3, 2, 4], from: '⭐' }
+    ] },
+    { id: 'kg1-ma-7', title: 'الأنماط', lang: 'ar', rounds: [
+      { kind: 'pattern', seq: ['⭐', '🍌', '⭐', '🍌', '⭐'], opts: ['🍌', '⭐', '🟡'], ans: '🍌' },
+      { kind: 'pattern', seq: ['🚗', '🔵', '🚗', '🔵', '🚗'], opts: ['🔵', '🚗', '🔴'], ans: '🔵' },
+      { kind: 'pattern', seq: ['🔴', '🟢', '🔴', '🟢', '🔴'], opts: ['🟢', '🔴', '🌸'], ans: '🟢' },
+      { kind: 'pattern', seq: ['🎈', '🟡', '🎈', '🟡', '🎈'], opts: ['🟡', '🎈', '🌸'], ans: '🟡' },
+      { kind: 'pattern', seq: ['🟢', '🍎', '🟢', '🍎', '🟢'], opts: ['🍎', '🟢', '🐱'], ans: '🍎' }
+    ] },
+    { id: 'kg1-ma-12', title: 'خط الأعداد', lang: 'ar', rounds: [
+      { kind: 'seq', dir: 'after', from: 0, n: 1, opts: [1, 0, 2] },
+      { kind: 'seq', dir: 'after', from: 1, n: 2, opts: [2, 1, 3] },
+      { kind: 'seq', dir: 'after', from: 2, n: 3, opts: [3, 2, 4] },
+      { kind: 'seq', dir: 'after', from: 3, n: 4, opts: [4, 3, 5] },
+      { kind: 'seq', dir: 'after', from: 4, n: 5, opts: [5, 4, 6] }
     ] }
   ]
 };

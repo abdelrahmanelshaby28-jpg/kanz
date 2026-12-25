@@ -114,7 +114,15 @@ const PLAN = [
   { id: 'kg1-me-9', rounds: 5, zero: true },
   /* the count kind: the same "كم X هنا؟" question, but the pictures are on top
      and the numbers are the cards. These lessons' own questions, nothing added. */
-  { id: 'kg1-ma-14', rounds: 5, kinds: ['count'] }
+  { id: 'kg1-ma-14', rounds: 5, kinds: ['count'] },
+  /* the pattern kind: the sequence the lesson prints, the child picks what
+     comes next. The answer is computed from the sequence itself, never read
+     off the option order. */
+  { id: 'kg1-ma-7', rounds: 5, kinds: ['pattern'] },
+  /* the before/after kind: the lesson's own "what comes after ٣?" question as a
+     two-cell number line with one cell empty. The answer is computed from the
+     number, never read off the option order. */
+  { id: 'kg1-ma-12', rounds: 5, kinds: ['seq'] }
 ];
 const BUILD = process.env.KANZ_BUILD || '20261225m1';
 
@@ -170,6 +178,92 @@ function build(plan) {
   });
   if (rounds.length < 3) throw new Error(plan.id + ': fewer than 3 rounds - do not ship it');
   return { id: plan.id, title: d.title, lang: d.lang || 'ar', rounds };
+}
+
+/* The pattern kind: the lesson prints a sequence of pictures and asks what
+   comes next. The next picture is worked out from the sequence itself (its
+   shortest repeating period), and the round is kept only when that picture is
+   one of the lesson's own options - so the answer can never be a guess. */
+function buildPattern(plan) {
+  const d = store[plan.id];
+  if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
+  const seqOf = t => (String(t).match(EMO) || []);
+  const qs = (d.levels || []).flatMap(l => l.questions || []);
+  const cands = [];
+  for (const q of qs) {
+    const t = q.q || '';
+    if (!/يأتي بعد|comes next/.test(t)) continue;
+    const seq = seqOf(t).filter(x => x !== '❓');   /* the question mark is not part of the pattern */
+    if (seq.length < 4) continue;
+    let period = 0;
+    for (let p = 1; p <= Math.floor(seq.length / 2); p++) {
+      let okp = true;
+      for (let i = p; i < seq.length; i++) if (seq[i] !== seq[i - p]) { okp = false; break; }
+      if (okp) { period = p; break; }
+    }
+    if (!period) continue;
+    const next = seq[seq.length - period];
+    const given = [...new Set((q.o || []).map(x => (String(x).match(EMO) || [])[0]).filter(Boolean))];
+    if (given.indexOf(next) < 0) continue;
+    /* the lesson prints four options; the round takes three, and the right one
+       is always among them */
+    const others = given.filter(x => x !== next).slice(0, 2);
+    if (others.length < 2) continue;
+    cands.push({ seq, next, opts: [next, ...others] });
+  }
+  const picked = [], usedSeq = new Set();
+  for (const c of cands) {
+    const k = c.seq.join('') + '|' + c.next;
+    if (usedSeq.has(k)) continue;
+    picked.push(c); usedSeq.add(k);
+    if (picked.length >= plan.rounds) break;
+  }
+  if (picked.length < 3) throw new Error(plan.id + ': fewer than 3 pattern rounds - do not ship it');
+  return {
+    id: plan.id, title: d.title, lang: d.lang || 'ar',
+    rounds: picked.map(c => ({ kind: 'pattern', seq: c.seq, opts: c.opts, ans: c.next }))
+  };
+}
+
+/* The before/after kind: "ما العدد الذي يأتي بعد ٣؟" becomes a two-cell number
+   line with one cell empty. The missing number is computed from the number the
+   lesson prints (+1 after, -1 before) and the round is kept only when that
+   number is one of the lesson's own options. */
+function buildSeq(plan) {
+  const d = store[plan.id];
+  if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
+  const toNum = x => Number(String(x).replace(/[٠-٩]/g, c => digits.indexOf(c)).replace(/[^0-9]/g, ''));
+  const qs = (d.levels || []).flatMap(l => l.questions || []);
+  const cands = [];
+  for (const q of qs) {
+    const t = q.q || '';
+    const after = /يأتي بعد|comes after/.test(t);
+    const before = /يأتي قبل|comes before/.test(t);
+    if (!after && !before) continue;
+    const m = t.match(/بعد\s*([0-9٠-٩]+)|after\s*([0-9٠-٩]+)|قبل\s*([0-9٠-٩]+)|before\s*([0-9٠-٩]+)/);
+    if (!m) continue;
+    const from = toNum(m[1] || m[2] || m[3] || m[4]);
+    if (!Number.isFinite(from)) continue;
+    const n = after ? from + 1 : from - 1;
+    if (n < 0 || n > 10) continue;
+    const opts = [...new Set((q.o || []).map(toNum).filter(x => Number.isFinite(x) && x >= 0 && x <= 10))];
+    if (opts.indexOf(n) < 0 || opts.length < 3) continue;
+    const others = opts.filter(x => x !== n).slice(0, 2);
+    if (others.length < 2) continue;
+    cands.push({ dir: after ? 'after' : 'before', from, n, opts: [n, ...others] });
+  }
+  const picked = [], used = new Set();
+  for (const c of cands) {
+    const k = c.dir + '|' + c.from;
+    if (used.has(k)) continue;
+    picked.push(c); used.add(k);
+    if (picked.length >= plan.rounds) break;
+  }
+  if (picked.length < 3) throw new Error(plan.id + ': fewer than 3 before/after rounds - do not ship it');
+  return {
+    id: plan.id, title: d.title, lang: d.lang || 'ar',
+    rounds: picked.map(c => ({ kind: 'seq', dir: c.dir, from: c.from, n: c.n, opts: c.opts }))
+  };
 }
 
 /* The count kind turns the same question the other way: the pictures are on
@@ -264,9 +358,11 @@ function buildZero(plan) {
 
 const lessons = PLAN.map(plan => plan.zero ? buildZero(plan)
   : (plan.kinds && plan.kinds.includes('count')) ? buildCount(plan)
+  : (plan.kinds && plan.kinds.includes('pattern')) ? buildPattern(plan)
+  : (plan.kinds && plan.kinds.includes('seq')) ? buildSeq(plan)
   : build(plan));
 const used = new Set();
-lessons.forEach(l => l.rounds.forEach(r => used.add(r.obj)));
+lessons.forEach(l => l.rounds.forEach(r => { if (r.obj) used.add(r.obj); }));  /* pattern rounds carry emoji, not a library picture */
 const objects = {};
 [...used].sort().forEach(k => { objects[k] = OBJECTS[k]; });
 
@@ -278,6 +374,13 @@ const lessonLines = lessons.map(l => {
     /* kind is written only for the rounds that are not the original group round,
        so the sixteen live lessons keep their exact bytes */
     const kind = r.kind ? `kind: '${r.kind}', ` : '';
+    if (r.kind === 'seq') {
+      return `      { kind: 'seq', dir: '${r.dir}', from: ${r.from}, n: ${r.n}, opts: [${r.opts.join(', ')}] }`;
+    }
+    if (r.kind === 'pattern') {
+      const q = a => a.map(x => `'${x}'`).join(', ');
+      return `      { kind: 'pattern', seq: [${q(r.seq)}], opts: [${q(r.opts)}], ans: '${r.ans}' }`;
+    }
     return `      { ${kind}n: ${r.n}, obj: '${r.obj}', opts: [${r.opts.join(', ')}], from: '${r.from}'${extra} }`;
   }).join(',\n');
   return `    { id: '${l.id}', title: '${l.title}', lang: '${l.lang}', rounds: [\n${rounds}\n    ] }`;

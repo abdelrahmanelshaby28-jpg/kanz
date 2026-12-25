@@ -141,7 +141,10 @@
   /* the strip reads in the lesson's own language: Arabic puts the numeral on
      the right and the word on its left, English the other way round */
   function countHTML(c) {
-    var num = '<b>' + digit(c) + '</b>', word = '<span>' + WORDS[c] + '</span>';
+    /* ٠ in Naskh is a small dot by design, so on a big card it reads as a speck
+       next to ١. It gets its own class and a much larger size: same glyph, same
+       shape, only big enough to see from across the room. */
+    var num = '<b' + (c === 0 ? ' class="zero"' : '') + '>' + digit(c) + '</b>', word = '<span>' + WORDS[c] + '</span>';
     return LANG === 'en' ? word + num : num + word;
   }
 
@@ -180,6 +183,45 @@
        count - the pictures on top, three numeral cards, the child counts them.
                Same numbers, same pictures, the question turned the other way. */
     var counting = r.kind === 'count';
+    var patterning = r.kind === 'pattern';
+    var lining = r.kind === 'seq';
+    if (lining) {
+      /* before/after as a two-cell number line: one cell holds the lesson's own
+         number, the other is empty. Reading right to left, "after" puts the
+         number first and the gap second, "before" the other way round. */
+      var numCell = function (v) { return '<span class="cell">' + digit(v) + '</span>'; };
+      var gapCell = '<span class="cell gap">؟</span>';
+      var line = r.dir === 'after' ? numCell(r.from) + gapCell : gapCell + numCell(r.from);
+      view.innerHTML =
+        '<div class="prompt" id="prompt"><span class="plate line-plate">' + line + '</span></div>' +
+        '<div class="choices" id="choices">' + ord.map(function (c, k) {
+          return '<button class="card num-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            '<span class="count">' + countHTML(c) + '</span></button>';
+        }).join('') + '</div>';
+      mascotEl.className = 'mascot idle';
+      mascotEl.innerHTML = mascotSVG();
+      paintStars();
+      locked = false;
+      return;
+    }
+    if (patterning) {
+      /* the pattern round: the lesson's own sequence, then a gap, and the three
+         pictures to choose from. The answer is the picture the sequence itself
+         asks for; nothing on screen says which one it is. */
+      view.innerHTML =
+        '<div class="prompt seq" id="prompt"><span class="plate seq-plate">' +
+          r.seq.map(function (e) { return '<span class="emo">' + e + '</span>'; }).join('') +
+          '<span class="emo gap">؟</span></span></div>' +
+        '<div class="choices" id="choices">' + ord.map(function (c, k) {
+          return '<button class="card emo-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            '<span class="emo">' + c + '</span></button>';
+        }).join('') + '</div>';
+      mascotEl.className = 'mascot idle';
+      mascotEl.innerHTML = mascotSVG();
+      paintStars();
+      locked = false;
+      return;
+    }
     view.innerHTML =
       (counting
         ? '<div class="prompt" id="prompt"><span class="plate count-plate">' +
@@ -276,7 +318,7 @@
     var card = e.target.closest('.card');
     if (!card || locked) return;
     var r = rounds[state.i];
-    var correct = Number(card.dataset.n) === r.n;
+    var correct = r.kind === 'pattern' ? (card.dataset.n === r.ans) : (Number(card.dataset.n) === r.n);
 
     /* Every count appears the moment the child answers, right or wrong: the
        point is that the child sees all three numbers, not that it learns it was
