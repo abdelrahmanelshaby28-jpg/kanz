@@ -103,7 +103,7 @@
   // التعبير الرياضي كوحدة واحدة: حروف لاتينية وأرقام ورموز ومسافات بينها،
   // ثم يُعزل بـ<bdi dir="ltr"> حتى لا يقلب اتجاه السطر العربي ترتيبه.
   const MATH = /[A-Za-z0-9\u0660-\u0669\u00B2\u00B3\u00B9\u02B0-\u02FF\u1D00-\u1DBF\u2070-\u209F\u0370-\u03FF\u2190-\u21FF+\-−–×÷*/^=<>≤≥().,:%|°′\[\]{}!?'" ]+/g;
-  const HAS_MATH = /[A-Za-z0-9\u00B2\u00B3\u00B9\u2070-\u207F\u2090-\u209C\u1D00-\u1DBF\u0370-\u03FF]/;
+  const HAS_MATH = /[A-Za-z0-9\u0660-\u0669\u00B2\u00B3\u00B9\u2070-\u207F\u2090-\u209C\u1D00-\u1DBF\u0370-\u03FF]/;
   const count = (s, c) => s.split(c).length - 1;
   function terms(d) {
     const list = Array.isArray(d && d.terms) ? d.terms : [];
