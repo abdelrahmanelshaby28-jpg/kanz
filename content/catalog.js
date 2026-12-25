@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225go";
+window.BUILD = "20261225gp";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -6116,3 +6116,19 @@ window.CATALOG = [
   sub.lessons = LESSONS["s3/applied_math"];
   sub.note = "كتاب الرياضيات التطبيقية لتالتة ثانوي (الترم الأول): الاستاتيكا والديناميكا، ١٢ درسًا من صفحات الكتاب.";
 })();
+
+// ===================== تالتة ثانوي — الفيزياء (٢٥ ديسمبر ٢٠٢٦) =====================
+// كتاب الفيزياء لتالتة ثانوي — الترم الأول. دروس تُضاف درسًا درسًا من باني المادة.
+(function () {
+  LESSONS["s3/physics"] = (LESSONS["s3/physics"] || []).concat([
+    { id: "s3-physics-1-1", file: "s3-physics-1-1.js", unit: "الوحدة الأولى: الكهربية التيارية والكهرومغناطيسية — الفصل الأول — ص٣–٤", title: "التيار الكهربي وقانون أوم (المفاهيم الأساسية)" },
+    { id: "s3-physics-1-2", file: "s3-physics-1-2.js", unit: "الوحدة الأولى: الكهربية التيارية والكهرومغناطيسية — الفصل الأول — ص٤–٧", title: "توصيل المقاومات على التوالي وعلى التوازي" }
+  ]);
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "physics"; })[0];
+  if (!sub) { sub = { id: "physics", name: "الفيزياء", icon: "⚡", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/physics"];
+  sub.note = "كتاب الفيزياء لتالتة ثانوي (الترم الأول): الوحدة الأولى الكهربية التيارية، تُضاف الدروس تدريجيًا.";
+})();
+
