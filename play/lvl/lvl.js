@@ -85,6 +85,12 @@
     } catch (e) {}
   }
 
+  /* SHUFFLE RULE: a question without `a` has its right answer at index 0 and must
+     not be shuffled - shuffling it turns the answer into a wrong one silently.
+     (s3-nahw unit 2 has 1,324 such questions; app.js grades by position too.) */
+  function answerIndex(q) { return (typeof q.a === 'number') ? q.a : 0; }
+  function mayShuffle(q) { return typeof q.a === 'number'; }
+
   function shuffle(a) {
     a = a.slice();
     for (var k = a.length - 1; k > 0; k--) {
