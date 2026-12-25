@@ -140,11 +140,21 @@
   }
   /* the strip reads in the lesson's own language: Arabic puts the numeral on
      the right and the word on its left, English the other way round */
+  /* inside a number like ٢٠ the zero is one digit of several, so it is scaled
+     about its own centre instead of being blown up to a whole card */
+  function digitsHTML(n) {
+    return digit(n).split('').map(function (ch) {
+      return ch === DIG[0] ? '<b class="z0">' + ch + '</b>' : ch;
+    }).join('');
+  }
+
   function countHTML(c) {
     /* ٠ in Naskh is a small dot by design, so on a big card it reads as a speck
        next to ١. It gets its own class and a much larger size: same glyph, same
        shape, only big enough to see from across the room. */
-    var num = '<b' + (c === 0 ? ' class="zero"' : '') + '>' + digit(c) + '</b>', word = '<span>' + WORDS[c] + '</span>';
+    /* dir=ltr: each digit is its own run now, and an RTL box would put them in
+       the wrong order, so ٢٠ would read as ٠٢ */
+    var num = '<b' + (c === 0 ? ' class="zero"' : ' dir="ltr"') + '>' + digitsHTML(c) + '</b>', word = '<span>' + WORDS[c] + '</span>';
     return LANG === 'en' ? word + num : num + word;
   }
 
@@ -213,7 +223,7 @@
       var cell = function (html, cls) { return '<span class="cell' + (cls || '') + '">' + html + '</span>'; };
       /* a zero anywhere in the question gets the same treatment as a zero on a
          card: its own class and a larger size, so it is not a speck next to ١ */
-      var numIn = function (v) { return '<b' + (v === 0 ? ' class="zero"' : '') + '>' + digit(v) + '</b>'; };
+      var numIn = function (v) { return '<b' + (v === 0 ? ' class="zero"' : ' dir="ltr"') + '>' + digitsHTML(v) + '</b>'; };
       view.innerHTML =
         '<div class="prompt" id="prompt"><span class="plate line-plate">' +
           cell(numIn(r.a), ' num') + cell(r.op === '+' ? '+' : '−', ' op') + cell(numIn(r.b), ' num') +

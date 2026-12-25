@@ -128,7 +128,13 @@ const PLAN = [
   { id: 'kg1-ma-13', rounds: 5, kinds: ['sum'] },
   /* the shape kind: the lesson's own shape drawing, and the child finds the
      same shape among three. The drawings are the lesson's own SVGs. */
-  { id: 'kg1-ma-3', rounds: 5, kinds: ['shape'] }
+  { id: 'kg1-ma-3', rounds: 5, kinds: ['shape'] },
+  /* KG2 Arabic: the numbers 11 to 20 are printed as "كم X هنا؟" groups, so the
+     count kind takes them; the patterns lesson prints its own sequences. */
+  { id: 'kg2-ma-8', rounds: 5, kinds: ['pattern'] },
+  /* KG2 Arabic addition and subtraction to 20: the lesson's own "٧ + ٦" sums */
+  { id: 'kg2-ma-16', rounds: 5, kinds: ['sum'] },
+  { id: 'kg2-ma-17', rounds: 5, kinds: ['sum'] }
 ];
 const BUILD = process.env.KANZ_BUILD || '20261225m1';
 
@@ -239,6 +245,11 @@ function buildSeq(plan) {
   const d = store[plan.id];
   if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
   const toNum = x => Number(String(x).replace(/[٠-٩]/g, c => digits.indexOf(c)).replace(/[^0-9]/g, ''));
+  /* a lesson titled "العددان ١١ و ١٢" is about those two numbers only: a round
+     counting one apple is not that lesson's question, so it is dropped */
+  const titleNums = (String(d.title || '').match(/[٠-٩]+/g) || [])
+    .map(x => Number(x.replace(/[٠-٩]/g, c => digits.indexOf(c))));
+  const own = titleNums.length === 2 ? new Set(titleNums) : null;
   const qs = (d.levels || []).flatMap(l => l.questions || []);
   const cands = [];
   for (const q of qs) {
@@ -252,7 +263,7 @@ function buildSeq(plan) {
     if (!Number.isFinite(from)) continue;
     const n = after ? from + 1 : from - 1;
     if (n < 0 || n > 10) continue;
-    const opts = [...new Set((q.o || []).map(toNum).filter(x => Number.isFinite(x) && x >= 0 && x <= 10))];
+    const opts = [...new Set((q.o || []).map(toNum).filter(x => Number.isFinite(x) && x >= 0 && x <= 20))];
     if (opts.indexOf(n) < 0 || opts.length < 3) continue;
     const others = opts.filter(x => x !== n).slice(0, 2);
     if (others.length < 2) continue;
@@ -279,6 +290,11 @@ function buildSum(plan) {
   const d = store[plan.id];
   if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
   const toNum = x => Number(String(x).replace(/[٠-٩]/g, c => digits.indexOf(c)).replace(/[^0-9]/g, ''));
+  /* a lesson titled "العددان ١١ و ١٢" is about those two numbers only: a round
+     counting one apple is not that lesson's question, so it is dropped */
+  const titleNums = (String(d.title || '').match(/[٠-٩]+/g) || [])
+    .map(x => Number(x.replace(/[٠-٩]/g, c => digits.indexOf(c))));
+  const own = titleNums.length === 2 ? new Set(titleNums) : null;
   const qs = (d.levels || []).flatMap(l => l.questions || []);
   const cands = [];
   for (const q of qs) {
@@ -365,6 +381,11 @@ function buildCount(plan) {
   const d = store[plan.id];
   if (!d) throw new Error('no such lesson in the site content: ' + plan.id);
   const toNum = x => Number(String(x).replace(/[٠-٩]/g, c => digits.indexOf(c)).replace(/[^0-9]/g, ''));
+  /* a lesson titled "العددان ١١ و ١٢" is about those two numbers only: a round
+     counting one apple is not that lesson's question, so it is dropped */
+  const titleNums = (String(d.title || '').match(/[٠-٩]+/g) || [])
+    .map(x => Number(x.replace(/[٠-٩]/g, c => digits.indexOf(c))));
+  const own = titleNums.length === 2 ? new Set(titleNums) : null;
   const qs = (d.levels || []).flatMap(l => l.questions || []);
   const cands = [];
   for (const q of qs) {
@@ -374,7 +395,9 @@ function buildCount(plan) {
     const em = emojiOf(t);
     const m = MAP[em];
     if (!m || n < 1) continue;      /* a question with no pictures to count is not a count round */
-    const nums = (q.o || []).map(toNum).filter(x => Number.isFinite(x) && x >= 0 && x <= 10);
+    if (own && !own.has(n)) continue;   /* off the lesson's own two numbers */
+    if (!fs.existsSync(path.join(__dirname, '..', 'img', (m.obj || '') + '.png'))) continue; /* no picture on disk: never ship a broken round */
+    const nums = (q.o || []).map(toNum).filter(x => Number.isFinite(x) && x >= 0 && x <= 20);
     const ds = nums.filter(x => x !== n);
     if (ds.length < 2) continue;
     const uniq = [...new Set(ds)].sort((a, b) => (Math.abs(a - n) - Math.abs(b - n)) || (a - b));
@@ -383,11 +406,12 @@ function buildCount(plan) {
   }
   /* first one round per distinct count, so the child never answers the same
      number five times in a row, then fill the rest without repeating a picture */
-  const picked = [], usedObj = new Set(), usedKey = new Set(), usedN = new Set();
+  const picked = [], usedObj = new Set(), usedKey = new Set(), usedN = new Set(), perN = {};
+  const CAP = own ? 3 : 1;   /* a two-number lesson may repeat a number, but not fill the round with it */
   for (const c of cands) {
     const k = c.n + '|' + c.obj;
-    if (usedN.has(c.n) || usedObj.has(c.obj) || usedKey.has(k)) continue;
-    picked.push(c); usedN.add(c.n); usedObj.add(c.obj); usedKey.add(k);
+    if ((perN[c.n] || 0) >= CAP || usedObj.has(c.obj) || usedKey.has(k)) continue;
+    picked.push(c); usedN.add(c.n); usedObj.add(c.obj); usedKey.add(k); perN[c.n] = (perN[c.n] || 0) + 1;
     if (picked.length >= plan.rounds) break;
   }
   for (const c of cands) {

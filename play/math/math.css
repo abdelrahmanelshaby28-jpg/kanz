@@ -337,6 +337,9 @@ html.still *{animation:none !important; transition:none !important}
 }
 .prompt .plate.line-plate .cell.num b{font-weight:700}
 .prompt .plate.line-plate .cell.num b.zero{font-size:clamp(120px,26vh,180px)}
+/* a zero that is one digit of a bigger number keeps the number's own size,
+   just scaled about its centre so it is not a speck inside ٢٠ */
+.count b.z0{display:inline-block;transform:scale(1.5);transform-origin:center center}
 
 /* a shape round: the drawing is the prompt and the drawings are the cards */
 .prompt .plate.shape-plate{

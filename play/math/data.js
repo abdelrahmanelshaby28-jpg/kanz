@@ -184,6 +184,27 @@ window.KANZ_MATH = {
       { kind: 'shape', ans: 'مثلث', opts: ['مثلث', 'دائرة', 'مربع'] },
       { kind: 'shape', ans: 'دائرة', opts: ['دائرة', 'مربع', 'مثلث'] },
       { kind: 'shape', ans: 'مربع', opts: ['مربع', 'دائرة', 'مثلث'] }
+    ] },
+    { id: 'kg2-ma-8', title: 'الأنماط', lang: 'ar', rounds: [
+      { kind: 'pattern', seq: ['🍎', '🐶', '🍎', '🐶', '🍎'], opts: ['🐶', '🍎', '🚗'], ans: '🐶' },
+      { kind: 'pattern', seq: ['🍌', '🌸', '🍌', '🌸', '🍌'], opts: ['🌸', '🍌', '🌙'], ans: '🌸' },
+      { kind: 'pattern', seq: ['🚗', '🔵', '🚗', '🔵', '🚗'], opts: ['🔵', '🚗', '🐶'], ans: '🔵' },
+      { kind: 'pattern', seq: ['⭐', '🍌', '⭐', '🍌', '⭐'], opts: ['🍌', '⭐', '🌸'], ans: '🍌' },
+      { kind: 'pattern', seq: ['⚽', '🔴', '⚽', '🔴', '⚽'], opts: ['🔴', '⚽', '🌙'], ans: '🔴' }
+    ] },
+    { id: 'kg2-ma-16', title: 'الجمع حتى ٢٠', lang: 'ar', rounds: [
+      { kind: 'sum', a: 1, op: '+', b: 6, n: 7, opts: [7, 4, 10] },
+      { kind: 'sum', a: 9, op: '+', b: 5, n: 14, opts: [14, 15, 16] },
+      { kind: 'sum', a: 8, op: '+', b: 12, n: 20, opts: [20, 18, 19] },
+      { kind: 'sum', a: 1, op: '+', b: 9, n: 10, opts: [10, 11, 12] },
+      { kind: 'sum', a: 13, op: '+', b: 6, n: 19, opts: [19, 17, 18] }
+    ] },
+    { id: 'kg2-ma-17', title: 'الطرح حتى ٢٠', lang: 'ar', rounds: [
+      { kind: 'sum', a: 14, op: '-', b: 5, n: 9, opts: [9, 10, 6] },
+      { kind: 'sum', a: 10, op: '-', b: 4, n: 6, opts: [6, 5, 7] },
+      { kind: 'sum', a: 6, op: '-', b: 5, n: 1, opts: [1, 4, 2] },
+      { kind: 'sum', a: 11, op: '-', b: 6, n: 5, opts: [5, 4, 8] },
+      { kind: 'sum', a: 12, op: '-', b: 2, n: 10, opts: [10, 13, 8] }
     ] }
   ]
 };

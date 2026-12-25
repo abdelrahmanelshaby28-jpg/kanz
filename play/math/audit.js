@@ -137,7 +137,7 @@ for (const l of data.lessons || []) {
       else seenQuestion.set(pkey, where);
       continue;
     }
-    if (!Number.isInteger(r.n) || r.n < 0 || r.n > 10) bad(where + ': n must be a whole number 0..10');
+    if (!Number.isInteger(r.n) || r.n < 0 || r.n > 20) bad(where + ': n must be a whole number 0..20');
     if (!data.objects || !data.objects[r.obj]) {
       bad(where + ': picture "' + r.obj + '" is not defined in objects');
       continue;
@@ -149,7 +149,7 @@ for (const l of data.lessons || []) {
     pics.add(file);
     if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 choices'); continue; }
     if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same number: ' + r.opts.join(','));
-    if (r.opts.some(o => !Number.isInteger(o) || o < 0 || o > 10)) bad(where + ': a choice is outside 0..10: ' + r.opts.join(','));
+    if (r.opts.some(o => !Number.isInteger(o) || o < 0 || o > 20)) bad(where + ': a choice is outside 0..20: ' + r.opts.join(','));
     const hits = r.opts.filter(o => o === r.n).length;
     if (hits !== 1) bad(where + ': ' + hits + ' choices equal the prompt number ' + r.n);
     /* a question may not repeat inside the same grade and language: a KG1 child
