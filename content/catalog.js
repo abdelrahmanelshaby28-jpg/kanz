@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225kc";
+window.BUILD = "20261225kd";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7189,6 +7189,25 @@ window.CATALOG = [
 (function () {
   var rows = [
     { id: "s3-french-18-1", file: "s3-french-18-1.js", unit: "Unité 3 — ص٧٦–٧٩", title: "Leçon 18 — Un petit service" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
+})();
+// ===================== تالتة ثانوي — الفرنساوي: Bilan 3 (٢٥ ديسمبر ٢٠٢٦) — الدرسان ١٧ و١٨ منشورين بالفعل =====================
+// الكتاب: Premiere_langue_francaise_SB_Sec3.pdf — Champion 3, Livre de l'élève، وزارة التربية والتعليم ٢٠٢٦/٢٠٢٧.
+// إزاحة الصفحة: المطبوعة = PDF − ١ (متحقَّق: الدرس ١٧ مطبوع ٧٢ = PDF ٧٣ · مطبوع ٧٥ = PDF ٧٦ · الدرس ١٨ مطبوع ٧٦ = PDF ٧٧ · مطبوع ٧٩ = PDF ٨٠ · Bilan 3 مطبوع ٨٠ = PDF ٨١).
+// Bilan 3: ص٨٠–٨١. الدرسان ١٧ و١٨ اتضافوا للكتالوج قبل كده، فالباتش ده بيضيف سطر Bilan 3 بس (والبلوك idempotent).
+(function () {
+  var rows = [
+    { id: "s3-french-bilan3-1", file: "s3-french-bilan3-1.js", unit: "Unité 3 — ص٨٠–٨١", title: "Bilan 3 — مراجعة الدروس ١٣–١٨" }
   ];
   var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
   var have = {};
