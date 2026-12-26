@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227bh";
+window.BUILD = "20261227bi";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9854,5 +9854,57 @@ window.CATALOG = [
     const have2 = {};
     LESSONS["m2/french"].forEach(l => { have2[l.id] = 1; });
     rows.forEach(r => { if (!have2[r.id]) LESSONS["m2/french"].push(r); });
+  }
+})();
+
+/* ===== m3 — français · module 1 (Mes activités de loisir) ===== */
+// تالتة إعدادي — اللغة الفرنسية، الترم الأول (5 درسًا، 100 سؤال لكل درس)
+// الموديول ١ كامل (٥ دروس / ٥٠٠ سؤال).
+(function () {
+  const rows = [
+ {
+  "id": "m3-fr-1-1",
+  "file": "m3-fr-1-1.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 1 : J'aime jouer au basket"
+ },
+ {
+  "id": "m3-fr-1-2",
+  "file": "m3-fr-1-2.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 2 : Je fais du sport le week-end"
+ },
+ {
+  "id": "m3-fr-1-3",
+  "file": "m3-fr-1-3.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 3 : Le tchat de Lucas"
+ },
+ {
+  "id": "m3-fr-1-4",
+  "file": "m3-fr-1-4.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 4 : Poser des questions sur les loisirs"
+ },
+ {
+  "id": "m3-fr-1-5",
+  "file": "m3-fr-1-5.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 5 : Tâche finale et évaluation"
+ }
+];
+  const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m3");
+  if (!g) return;
+  let fr = g.subjects.find(s => s.id === "french");
+  if (!fr) { fr = { id: "french", ...SUBJECTS.french, lessons: [] }; g.subjects.push(fr); }
+  fr.lessons = fr.lessons || [];
+  const have = {};
+  fr.lessons.forEach(l => { have[l.id] = 1; });
+  rows.forEach(r => { if (!have[r.id]) fr.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/french"] = LESSONS["m3/french"] || [];
+    const have2 = {};
+    LESSONS["m3/french"].forEach(l => { have2[l.id] = 1; });
+    rows.forEach(r => { if (!have2[r.id]) LESSONS["m3/french"].push(r); });
   }
 })();

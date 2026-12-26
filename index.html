@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261227bh">
+  <link rel="stylesheet" href="assets/style.css?v=20261227bi">
   <!-- إحصاء الزيارات: GoatCounter — بدون كوكيز، وبيعد كل صفحة درس لوحدها -->
   <script data-goatcounter="https://kanz-lessons.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="//gc.zgo.at/count.js"></script>
   <script>
@@ -56,30 +56,32 @@
       send();
     })();
   </script>
-  <!-- شريط «ثبّت كنز» تحت: بيفضل ظاهر لحد ما التطبيق يتثبت، ومفيش زرار يقفله -->
+
+  <!-- زرار «ثبّت كنز»: شكله صغير في الآخر، وبيظهر بس لما المتصفح يقدر يثبّت -->
   <style>
     #install-bar {
       position: fixed; inset-inline: 12px;
       bottom: calc(12px + env(safe-area-inset-bottom, 0px));
       z-index: 20; display: flex; align-items: center; justify-content: center;
-      flex-wrap: wrap; gap: 10px;
-      max-width: 560px; margin-inline: auto;
-      padding: 9px 14px;
+      flex-wrap: wrap; gap: 8px;
+      padding: 8px 12px;
       background: #fff; color: var(--ink, #2b2140);
-      border: 2px solid var(--line, #efe6d6); border-radius: 18px;
-      box-shadow: 0 6px 18px rgba(43, 33, 64, .16);
+      border: 2px solid var(--line, #efe6d6); border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(43, 33, 64, .14);
       font-family: "Baloo Bhaijaan 2", "Cairo", sans-serif; font-size: 14px; line-height: 1.5;
     }
     #install-bar[hidden] { display: none !important; }
-    #install-bar .ib-text { font-weight: 600; text-align: center; }
+    #install-bar .ib-text { font-weight: 600; }
     #install-btn {
-      font: inherit; font-weight: 800; cursor: pointer; white-space: nowrap;
+      font: inherit; font-weight: 800; cursor: pointer;
       background: var(--primary, #6c3ce9); color: #fff;
-      border: 0; border-radius: 999px; padding: 7px 18px;
-      box-shadow: 0 3px 0 var(--primary-dark, #4c22b8);
+      border: 0; border-radius: 999px; padding: 6px 18px;
     }
     #install-btn[hidden] { display: none !important; }
-    #install-btn:active { transform: translateY(1px); box-shadow: 0 2px 0 var(--primary-dark, #4c22b8); }
+    #install-x {
+      font: inherit; font-size: 18px; line-height: 1; cursor: pointer;
+      background: none; border: 0; color: var(--muted, #6f6787); padding: 0 4px;
+    }
   </style>
 </head>
 <body>
@@ -100,8 +102,8 @@
     </nav>
   </footer>
   <!-- غيّر رقم v هنا وقيمة BUILD في catalog.js مع كل تحديث حتى لا يعرض المتصفح نسخة قديمة -->
-  <script src="content/catalog.js?v=20261227bh"></script>
-  <script src="assets/app.js?v=20261227bh"></script>
+  <script src="content/catalog.js?v=20261227bi"></script>
+  <script src="assets/app.js?v=20261227bi"></script>
   <script>
     // يعمل التطبيق بدون إنترنت بعد أول فتح (لا يعمل داخل الإطارات أو من ملف محلي)
     if ("serviceWorker" in navigator && location.protocol !== "file:") {
@@ -126,57 +128,66 @@
       });
     }
   </script>
-  <!-- شريط التثبيت: أندرويد/كروم بيبعت beforeinstallprompt، وآيفون بيوري خطوات المشاركة -->
+
+  <!-- زرار التثبيت: بيظهر على أندرويد/كروم لما المتصفح يسمح بالتثبيت، وعلى آيفون بيظهر تلميح الخطوات -->
   <div id="install-bar" hidden>
     <span class="ib-text" id="install-text">ثبّت كنز على شاشتك</span>
     <button id="install-btn" type="button" hidden>ثبّت كنز</button>
+    <button id="install-x" type="button" aria-label="إخفاء">×</button>
   </div>
   <script>
     (function () {
       var bar = document.getElementById("install-bar");
       var btn = document.getElementById("install-btn");
       var txt = document.getElementById("install-text");
-      if (!bar || !btn || !txt) return;
+      var x = document.getElementById("install-x");
+      if (!bar || !btn || !txt || !x) return;
 
-      // متثبّت خلاص؟ مفيش شريط
-      if ((window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
-          window.navigator.standalone === true) return;
+      // لو التطبيق مفتوح أصلاً كأبلكيشن مثبّت، أو المستخدم خبّى الزرار قبل كده: مفيش داعي نعرضه
+      var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+        window.navigator.standalone === true;
+      if (standalone) return;
+      var KEY = "kanz-install-hidden";
+      try { if (localStorage.getItem(KEY) === "1") return; } catch (e) {}
 
       var ua = navigator.userAgent || "";
       var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
       var isIOSSafari = isIOS && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA/.test(ua);
       var deferred = null;
 
-      // أندرويد/كروم: الشريط بيظهر لما المتصفح يسمح بالتثبيت
+      function show() { bar.hidden = false; }
+      function hide() { bar.hidden = true; }
+
+      // أندرويد/كروم: المتصفح بيقول لنا إمتى التثبيت متاح
       window.addEventListener("beforeinstallprompt", function (e) {
         e.preventDefault();
         deferred = e;
         txt.textContent = "ثبّت كنز على شاشتك";
-        btn.textContent = "ثبّت كنز";
         btn.hidden = false;
-        bar.hidden = false;
+        show();
       });
 
-      // اتثبت فعلاً: الشريط يختفي خلاص
-      window.addEventListener("appinstalled", function () { bar.hidden = true; });
+      window.addEventListener("appinstalled", function () { hide(); });
 
       btn.addEventListener("click", function () {
-        if (deferred) {
-          var p = deferred;
-          deferred = null;
-          try { p.prompt(); } catch (e) {}
-          return;   // لو المستخدم قفل نافذة التثبيت، الشريط بيفضل زي ما هو
-        }
-        // آيفون: مفيش تثبيت من الزرار، فبنوري الخطوات
-        txt.textContent = "على سفاري: اضغط زر المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية»";
-        btn.hidden = true;
+        if (!deferred) return;
+        var p = deferred;
+        deferred = null;
+        try { p.prompt(); } catch (e) {}
+        if (p.userChoice && p.userChoice.then) p.userChoice.then(function () { hide(); }, function () { hide(); });
+        else hide();
       });
 
-      // آيفون سفاري: الشريط ظاهر من الأول، والزرار بيفتح الخطوات
+      x.addEventListener("click", function () {
+        hide();
+        try { localStorage.setItem(KEY, "1"); } catch (e) {}
+      });
+
+      // آيفون: مفيش beforeinstallprompt، فالزرار بيبقى تلميح بالخطوات
       if (isIOSSafari) {
-        btn.textContent = "إزاي أثبّت؟";
-        btn.hidden = false;
-        bar.hidden = false;
+        txt.textContent = "ثبّت كنز: اضغط زر المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية»";
+        btn.hidden = true;
+        setTimeout(show, 2000);
       }
     })();
   </script>
