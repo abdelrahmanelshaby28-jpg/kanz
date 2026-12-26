@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ah";
+window.BUILD = "20261227ai";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8509,5 +8509,35 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
+  }
+})();
+
+/* ===== m2 — المكتبات ومهارات البحث (الترم الأول) ===== */
+(function () {
+  var rows = [
+  { "id": "m2-lib-1", "file": "m2-lib-1.js", "unit": "الترم الأول", "title": "اكتشف مصادر المعرفة: المراجع" },
+  { "id": "m2-lib-2", "file": "m2-lib-2.js", "unit": "الترم الأول", "title": "هيا نبحث عن الحقيقة" },
+  { "id": "m2-lib-3", "file": "m2-lib-3.js", "unit": "الترم الأول", "title": "أنواع المكتبات" },
+  { "id": "m2-lib-4", "file": "m2-lib-4.js", "unit": "الترم الأول", "title": "فكرة بين الرفوف" },
+  { "id": "m2-lib-5", "file": "m2-lib-5.js", "unit": "الترم الأول", "title": "رحلة في عالم البحث الرقمي" },
+  { "id": "m2-lib-6", "file": "m2-lib-6.js", "unit": "الترم الأول", "title": "تطبيقات جوجل" },
+  { "id": "m2-lib-7", "file": "m2-lib-7.js", "unit": "الترم الأول", "title": "مواقع المعلومات" },
+  { "id": "m2-lib-8", "file": "m2-lib-8.js", "unit": "الترم الأول", "title": "عام ومتخصص" },
+  { "id": "m2-lib-9", "file": "m2-lib-9.js", "unit": "الترم الأول", "title": "البحث بأمان وأمانة" },
+  { "id": "m2-lib-10", "file": "m2-lib-10.js", "unit": "الترم الأول", "title": "استخدام المعلومات وتنظيمها" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "libraries"; })[0];
+  if (!s) { s = { id: "libraries", name: "المكتبات ومهارات البحث", icon: "📚", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/libraries"] = LESSONS["m2/libraries"] || [];
+    var have2 = {};
+    LESSONS["m2/libraries"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/libraries"].push(r); });
   }
 })();
