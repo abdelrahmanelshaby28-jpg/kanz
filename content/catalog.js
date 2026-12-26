@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227an";
+window.BUILD = "20261227ao";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -21,6 +21,7 @@ const SUBJECTS = {
   religion:   { name: "التربية الدينية",      icon: "🕌" },
   ict:        { name: "تكنولوجيا المعلومات",  icon: "💻" },
   french:     { name: "اللغة الفرنسية",       icon: "🥐" },
+  theater: { name: "التربية المسرحية", icon: "🎭" },
   industry: { name: "مهارات الصناعة وريادة الأعمال", icon: "🛠️" },
   media: { name: "الإعلام التربوي", icon: "📰" },
   libraries: { name: "المكتبات ومهارات البحث", icon: "📚" },
@@ -9018,5 +9019,35 @@ window.CATALOG = [
     const have2 = {};
     LESSONS["m2/french"].forEach(l => { have2[l.id] = 1; });
     rows.forEach(r => { if (!have2[r.id]) LESSONS["m2/french"].push(r); });
+  }
+})();
+
+/* ===== m1 — التربية المسرحية ===== */
+(function () {
+  var rows = [
+  { "id": "m1-th-1", "file": "m1-th-1.js", "unit": "الترم الأول", "title": "مسابقة المسرح: أسس الكتابة المسرحية" },
+  { "id": "m1-th-2", "file": "m1-th-2.js", "unit": "الترم الأول", "title": "عام دراسي جديد: بداية موفقة" },
+  { "id": "m1-th-3", "file": "m1-th-3.js", "unit": "الترم الأول", "title": "خلافات فنية: المسرحية والاسكتش" },
+  { "id": "m1-th-4", "file": "m1-th-4.js", "unit": "الترم الأول", "title": "يوم المسرح: كيف نكتب اسكتشًا مسرحيًا" },
+  { "id": "m1-th-5", "file": "m1-th-5.js", "unit": "الترم الأول", "title": "لدي مشكلة: تحويل الدرس إلى مسرحية" },
+  { "id": "m1-th-6", "file": "m1-th-6.js", "unit": "الترم الأول", "title": "فريقي المسرحي: التخطيط للعرض" },
+  { "id": "m1-th-7", "file": "m1-th-7.js", "unit": "الترم الأول", "title": "المسرح التفاعلي: الجمهور شريك في العرض" },
+  { "id": "m1-th-8", "file": "m1-th-8.js", "unit": "الترم الأول", "title": "فكرة رائعة: المسرح التفاعلي والمواطنة" },
+  { "id": "m1-th-9", "file": "m1-th-9.js", "unit": "الترم الأول", "title": "المهرجان الرياضي: التنوع الصوتي" },
+  { "id": "m1-th-10", "file": "m1-th-10.js", "unit": "الترم الأول", "title": "يوم المعلم: المعلم القائد والتنوع الصوتي" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "theater"; })[0];
+  if (!s) { s = { id: "theater", name: "التربية المسرحية", icon: "🎭", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m1/theater"] = LESSONS["m1/theater"] || [];
+    var have2 = {};
+    LESSONS["m1/theater"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m1/theater"].push(r); });
   }
 })();
