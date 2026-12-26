@@ -57,37 +57,51 @@
     })();
   </script>
 
-  <!-- زرار «ثبّت كنز»: شكله صغير في الآخر، وبيظهر بس لما المتصفح يقدر يثبّت -->
+  <!-- زرار «ثبّت» في الهيدر: بيظهر لما المتصفح يقدر يثبّت، وبيختفي بعد التثبيت -->
   <style>
-    #install-bar {
-      position: fixed; inset-inline: 12px;
-      bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-      z-index: 20; display: flex; align-items: center; justify-content: center;
-      flex-wrap: wrap; gap: 8px;
-      padding: 8px 12px;
+    .top-actions { display: flex; align-items: center; gap: 8px; position: relative; flex: 0 0 auto; }
+    .top-actions .score { flex: 0 0 auto; white-space: nowrap; }
+    .ib-btn {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-family: "Baloo Bhaijaan 2", "Cairo", sans-serif;
+      font-size: 14px; font-weight: 800; line-height: 1;
+      padding: 7px 12px; border-radius: 999px; cursor: pointer;
+      background: var(--primary, #6c3ce9); color: #fff; border: 0;
+      white-space: nowrap; flex: 0 0 auto;
+      box-shadow: 0 3px 0 var(--primary-dark, #4c22b8);
+    }
+    .ib-btn[hidden] { display: none !important; }
+    .ib-btn:active { transform: translateY(1px); box-shadow: 0 2px 0 var(--primary-dark, #4c22b8); }
+    .ib-icon { width: 15px; height: 15px; display: block; }
+    .ib-hint {
+      position: absolute; top: calc(100% + 10px); inset-inline-end: 0;
+      z-index: 30; width: max-content; max-width: min(280px, 78vw);
       background: #fff; color: var(--ink, #2b2140);
-      border: 2px solid var(--line, #efe6d6); border-radius: 999px;
-      box-shadow: 0 6px 18px rgba(43, 33, 64, .14);
-      font-family: "Baloo Bhaijaan 2", "Cairo", sans-serif; font-size: 14px; line-height: 1.5;
+      border: 2px solid var(--line, #efe6d6); border-radius: 14px;
+      padding: 10px 12px; font-size: 13px; font-weight: 600; line-height: 1.7;
+      box-shadow: 0 8px 22px rgba(43, 33, 64, .16); text-align: start;
     }
-    #install-bar[hidden] { display: none !important; }
-    #install-bar .ib-text { font-weight: 600; }
-    #install-btn {
-      font: inherit; font-weight: 800; cursor: pointer;
-      background: var(--primary, #6c3ce9); color: #fff;
-      border: 0; border-radius: 999px; padding: 6px 18px;
-    }
-    #install-btn[hidden] { display: none !important; }
-    #install-x {
-      font: inherit; font-size: 18px; line-height: 1; cursor: pointer;
-      background: none; border: 0; color: var(--muted, #6f6787); padding: 0 4px;
+    .ib-hint[hidden] { display: none !important; }
+    @media (max-width: 380px) {
+      .top { padding-inline: 12px; }
+      .top-actions { gap: 6px; }
+      .ib-btn { font-size: 13px; padding: 6px 9px; gap: 4px; }
+      .ib-icon { width: 14px; height: 14px; }
+      .score { padding-inline: 11px; font-size: 14px; }
     }
   </style>
 </head>
 <body>
   <header class="top">
     <a class="brand" href="#/"><img class="logo" src="assets/icons/icon-192.png" alt=""> كنز</a>
-    <div class="score" title="مجموع نقاطك">⭐ <b id="points">0</b> نقطة</div>
+    <div class="top-actions">
+      <div class="score" title="مجموع نقاطك">⭐ <b id="points">0</b> نقطة</div>
+      <button class="ib-btn" id="install-btn" type="button" hidden aria-label="ثبّت كنز على شاشتك">
+        <svg class="ib-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10"/><path d="M8.5 9.5 12 13l3.5-3.5"/><path d="M4.5 16v3.5A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-1.5V16"/></svg>
+        <span>ثبّت</span>
+      </button>
+      <div class="ib-hint" id="install-hint" hidden>على سفاري: اضغط زر المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية»</div>
+    </div>
   </header>
   <main id="app"></main>
   <footer class="foot">
@@ -129,66 +143,53 @@
     }
   </script>
 
-  <!-- زرار التثبيت: بيظهر على أندرويد/كروم لما المتصفح يسمح بالتثبيت، وعلى آيفون بيظهر تلميح الخطوات -->
-  <div id="install-bar" hidden>
-    <span class="ib-text" id="install-text">ثبّت كنز على شاشتك</span>
-    <button id="install-btn" type="button" hidden>ثبّت كنز</button>
-    <button id="install-x" type="button" aria-label="إخفاء">×</button>
-  </div>
+  <!-- زرار التثبيت في الهيدر: أندرويد/كروم بيبعت beforeinstallprompt، وآيفون بيفتح تلميح الخطوات -->
   <script>
     (function () {
-      var bar = document.getElementById("install-bar");
       var btn = document.getElementById("install-btn");
-      var txt = document.getElementById("install-text");
-      var x = document.getElementById("install-x");
-      if (!bar || !btn || !txt || !x) return;
+      var hint = document.getElementById("install-hint");
+      if (!btn || !hint) return;
 
-      // لو التطبيق مفتوح أصلاً كأبلكيشن مثبّت، أو المستخدم خبّى الزرار قبل كده: مفيش داعي نعرضه
+      // متثبّت خلاص؟ مفيش زرار
       var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
         window.navigator.standalone === true;
       if (standalone) return;
-      var KEY = "kanz-install-hidden";
-      try { if (localStorage.getItem(KEY) === "1") return; } catch (e) {}
 
       var ua = navigator.userAgent || "";
       var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
       var isIOSSafari = isIOS && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA/.test(ua);
       var deferred = null;
 
-      function show() { bar.hidden = false; }
-      function hide() { bar.hidden = true; }
-
-      // أندرويد/كروم: المتصفح بيقول لنا إمتى التثبيت متاح
       window.addEventListener("beforeinstallprompt", function (e) {
         e.preventDefault();
         deferred = e;
-        txt.textContent = "ثبّت كنز على شاشتك";
         btn.hidden = false;
-        show();
       });
 
-      window.addEventListener("appinstalled", function () { hide(); });
+      window.addEventListener("appinstalled", function () {
+        btn.hidden = true;
+        hint.hidden = true;
+      });
 
       btn.addEventListener("click", function () {
-        if (!deferred) return;
-        var p = deferred;
-        deferred = null;
-        try { p.prompt(); } catch (e) {}
-        if (p.userChoice && p.userChoice.then) p.userChoice.then(function () { hide(); }, function () { hide(); });
-        else hide();
+        if (deferred) {
+          var p = deferred;
+          deferred = null;
+          try { p.prompt(); } catch (e) {}
+          if (p.userChoice && p.userChoice.then) p.userChoice.then(function () { btn.hidden = true; }, function () {});
+          return;
+        }
+        // آيفون: مفيش تثبيت من الزرار، فبنوري الخطوات
+        hint.hidden = !hint.hidden;
       });
 
-      x.addEventListener("click", function () {
-        hide();
-        try { localStorage.setItem(KEY, "1"); } catch (e) {}
+      document.addEventListener("click", function (e) {
+        if (hint.hidden) return;
+        if (hint.contains(e.target) || btn.contains(e.target)) return;
+        hint.hidden = true;
       });
 
-      // آيفون: مفيش beforeinstallprompt، فالزرار بيبقى تلميح بالخطوات
-      if (isIOSSafari) {
-        txt.textContent = "ثبّت كنز: اضغط زر المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية»";
-        btn.hidden = true;
-        setTimeout(show, 2000);
-      }
+      if (isIOSSafari) btn.hidden = false;
     })();
   </script>
 </body>
