@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261226b";
+window.BUILD = "20261226c";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7858,9 +7858,9 @@ window.CATALOG = [
   sub.lessons = cur;
 })();
 
-/* ===== أولى إعدادي — اللغة الفرنسية (الموديول ١) ===== */
+/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٢) ===== */
 // أولى إعدادي — اللغة الفرنسية، الترم الأول (30 درسًا، 100 سؤال لكل درس)
-// الدفعة الأولى: الموديول 1 (٥ دروس). الموديولات ٢-٦ هتتضاف بنفس الشكل.
+// الدفعة الحالية: الموديولات ١-٢ (١٠ دروس). الباقي ٣-٦ هيتضاف بنفس الشكل.
 (function () {
   const rows = [
   {
@@ -7892,6 +7892,36 @@ window.CATALOG = [
     "file": "m1-fr-1-5.js",
     "unit": "Module 1 : Bonjour !",
     "title": "Module 1 – Leçon 5 : Les pays francophones"
+  },
+  {
+    "id": "m1-fr-2-1",
+    "file": "m1-fr-2-1.js",
+    "unit": "Module 2 : Je suis égyptien, et toi ?",
+    "title": "Module 2 – Leçon 1 : Je me présente !"
+  },
+  {
+    "id": "m1-fr-2-2",
+    "file": "m1-fr-2-2.js",
+    "unit": "Module 2 : Je suis égyptien, et toi ?",
+    "title": "Module 2 – Leçon 2 : Tu as quel âge ?"
+  },
+  {
+    "id": "m1-fr-2-3",
+    "file": "m1-fr-2-3.js",
+    "unit": "Module 2 : Je suis égyptien, et toi ?",
+    "title": "Module 2 – Leçon 3 : Un drapeau, une nationalité"
+  },
+  {
+    "id": "m1-fr-2-4",
+    "file": "m1-fr-2-4.js",
+    "unit": "Module 2 : Je suis égyptien, et toi ?",
+    "title": "Module 2 – Leçon 4 : J'habite à Louxor"
+  },
+  {
+    "id": "m1-fr-2-5",
+    "file": "m1-fr-2-5.js",
+    "unit": "Module 2 : Je suis égyptien, et toi ?",
+    "title": "Module 2 – Leçon 5 : Les villes et les monuments"
   }
 ];
   const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m1");
