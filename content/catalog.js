@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ab";
+window.BUILD = "20261227ac";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8298,5 +8298,31 @@ window.CATALOG = [
     const have2 = {};
     LESSONS["m2/french"].forEach(l => { have2[l.id] = 1; });
     rows.forEach(r => { if (!have2[r.id]) LESSONS["m2/french"].push(r); });
+  }
+})();
+
+/* ===== p4 — رياضيات بالفرنساوي (Math FR) · unité 6 ===== */
+(function () {
+  var rows = [
+  { "id": "p4-mfr-6-1", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Identification des facteurs des nombres entiers" },
+  { "id": "p4-mfr-6-2", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Nombres premiers et composés" },
+  { "id": "p4-mfr-6-3", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Le Plus Grand Commun Diviseur (P.G.C.D)" },
+  { "id": "p4-mfr-6-4", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Identification des multiples de nombres entiers" },
+  { "id": "p4-mfr-6-5", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Multiples communs" },
+  { "id": "p4-mfr-6-6", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Relations entre les facteurs et les multiples" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/math_fr"] = LESSONS["p4/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p4/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/math_fr"].push(r); });
   }
 })();
