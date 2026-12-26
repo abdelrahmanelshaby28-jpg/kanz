@@ -56,6 +56,33 @@
       send();
     })();
   </script>
+
+  <!-- زرار «ثبّت كنز»: شكله صغير في الآخر، وبيظهر بس لما المتصفح يقدر يثبّت -->
+  <style>
+    #install-bar {
+      position: fixed; inset-inline: 12px;
+      bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+      z-index: 20; display: flex; align-items: center; justify-content: center;
+      flex-wrap: wrap; gap: 8px;
+      padding: 8px 12px;
+      background: #fff; color: var(--ink, #2b2140);
+      border: 2px solid var(--line, #efe6d6); border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(43, 33, 64, .14);
+      font-family: "Baloo Bhaijaan 2", "Cairo", sans-serif; font-size: 14px; line-height: 1.5;
+    }
+    #install-bar[hidden] { display: none !important; }
+    #install-bar .ib-text { font-weight: 600; }
+    #install-btn {
+      font: inherit; font-weight: 800; cursor: pointer;
+      background: var(--primary, #6c3ce9); color: #fff;
+      border: 0; border-radius: 999px; padding: 6px 18px;
+    }
+    #install-btn[hidden] { display: none !important; }
+    #install-x {
+      font: inherit; font-size: 18px; line-height: 1; cursor: pointer;
+      background: none; border: 0; color: var(--muted, #6f6787); padding: 0 4px;
+    }
+  </style>
 </head>
 <body>
   <header class="top">
@@ -100,6 +127,69 @@
         navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {});
       });
     }
+  </script>
+
+  <!-- زرار التثبيت: بيظهر على أندرويد/كروم لما المتصفح يسمح بالتثبيت، وعلى آيفون بيظهر تلميح الخطوات -->
+  <div id="install-bar" hidden>
+    <span class="ib-text" id="install-text">ثبّت كنز على شاشتك</span>
+    <button id="install-btn" type="button" hidden>ثبّت كنز</button>
+    <button id="install-x" type="button" aria-label="إخفاء">×</button>
+  </div>
+  <script>
+    (function () {
+      var bar = document.getElementById("install-bar");
+      var btn = document.getElementById("install-btn");
+      var txt = document.getElementById("install-text");
+      var x = document.getElementById("install-x");
+      if (!bar || !btn || !txt || !x) return;
+
+      // لو التطبيق مفتوح أصلاً كأبلكيشن مثبّت، أو المستخدم خبّى الزرار قبل كده: مفيش داعي نعرضه
+      var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+        window.navigator.standalone === true;
+      if (standalone) return;
+      var KEY = "kanz-install-hidden";
+      try { if (localStorage.getItem(KEY) === "1") return; } catch (e) {}
+
+      var ua = navigator.userAgent || "";
+      var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      var isIOSSafari = isIOS && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA/.test(ua);
+      var deferred = null;
+
+      function show() { bar.hidden = false; }
+      function hide() { bar.hidden = true; }
+
+      // أندرويد/كروم: المتصفح بيقول لنا إمتى التثبيت متاح
+      window.addEventListener("beforeinstallprompt", function (e) {
+        e.preventDefault();
+        deferred = e;
+        txt.textContent = "ثبّت كنز على شاشتك";
+        btn.hidden = false;
+        show();
+      });
+
+      window.addEventListener("appinstalled", function () { hide(); });
+
+      btn.addEventListener("click", function () {
+        if (!deferred) return;
+        var p = deferred;
+        deferred = null;
+        try { p.prompt(); } catch (e) {}
+        if (p.userChoice && p.userChoice.then) p.userChoice.then(function () { hide(); }, function () { hide(); });
+        else hide();
+      });
+
+      x.addEventListener("click", function () {
+        hide();
+        try { localStorage.setItem(KEY, "1"); } catch (e) {}
+      });
+
+      // آيفون: مفيش beforeinstallprompt، فالزرار بيبقى تلميح بالخطوات
+      if (isIOSSafari) {
+        txt.textContent = "ثبّت كنز: اضغط زر المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية»";
+        btn.hidden = true;
+        setTimeout(show, 2000);
+      }
+    })();
   </script>
 </body>
 </html>

@@ -3,7 +3,9 @@ const VERSION = "faheem-20261227bh";
 const FONT_CACHE = "faheem-fonts";
 const FILES = [
  "./",
+ "./offline.html",
  "about.html",
+ "manifest.webmanifest",
  "assets/app.js",
  "assets/style.css",
  "assets/icons/apple-touch-icon.png",
@@ -319,11 +321,6 @@ const WARM = [
  "content/lessons/m2-fr-5-3.js",
  "content/lessons/m2-fr-5-4.js",
  "content/lessons/m2-fr-5-5.js",
- "content/lessons/m2-fr-6-1.js",
- "content/lessons/m2-fr-6-2.js",
- "content/lessons/m2-fr-6-3.js",
- "content/lessons/m2-fr-6-4.js",
- "content/lessons/m2-fr-6-5.js",
  "content/lessons/p1-ar.js",
  "content/lessons/p1-en.js",
  "content/lessons/p1-math-ar.js",
@@ -744,6 +741,14 @@ async function warm() {
   warming = true;
   try {
     const cache = await caches.open(VERSION);
+    // الصدفة الأول: الفهرس والأصول وصفحة «مفيش نت» — عشان التطبيق يفتح من غير إنترنت
+    for (const f of FILES) {
+      if (await cache.match(f, { ignoreSearch: true })) continue;
+      try {
+        const res = await fetch(new Request(f, { cache: "reload" }));
+        if (res && res.ok) await cache.put(f, res.clone());
+      } catch (e) {}
+    }
     for (const f of WARM) {
       if (await cache.match(f, { ignoreSearch: true })) continue;
       try {
@@ -754,6 +759,18 @@ async function warm() {
     }
   } catch (e) {}
   warming = false;
+}
+
+// صفحة «مفيش نت»: بتتخزّن مع الصدفة، ولو مش موجودة بنجيبها مرة واحدة
+async function offlinePage() {
+  try {
+    const cache = await caches.open(VERSION);
+    const hit = await cache.match("./offline.html", { ignoreSearch: true });
+    if (hit) return hit;
+    const res = await fetch(new Request("./offline.html", { cache: "reload" }));
+    if (res && res.ok) { await cache.put("./offline.html", res.clone()); return res; }
+  } catch (e) {}
+  return null;
 }
 
 self.addEventListener("fetch", event => {
@@ -790,6 +807,7 @@ self.addEventListener("fetch", event => {
         if (res && res.ok) return res;
         throw new Error("bad response " + (res && res.status));
       } catch (e) {
+        if (req.mode === "navigate") return (await offlinePage()) || Response.error();
         return Response.error();
       }
     })());
@@ -813,7 +831,10 @@ self.addEventListener("fetch", event => {
       } catch (e) {
         const hit = await cache.match(key, { ignoreSearch: true });
         if (hit) return hit;
-        if (req.mode === "navigate") return (await cache.match("./", { ignoreSearch: true })) || Response.error();
+        if (req.mode === "navigate") {
+          const shell = await cache.match("./", { ignoreSearch: true });
+          return shell || (await offlinePage()) || Response.error();
+        }
         return Response.error();
       }
     })());
@@ -831,7 +852,9 @@ self.addEventListener("fetch", event => {
       if (res.ok) cache.put(req, res.clone());
       return res;
     } catch (e) {
-      if (req.mode === "navigate") return (await cache.match("./")) || Response.error();
+      if (req.mode === "navigate") {
+        return (await cache.match("./", { ignoreSearch: true })) || (await offlinePage()) || Response.error();
+      }
       return Response.error();
     }
   })());
