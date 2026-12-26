@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227j";
+window.BUILD = "20261227k";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7859,160 +7859,190 @@ window.CATALOG = [
   sub.lessons = cur;
 })();
 
-/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٥) ===== */
+/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٦) ===== */
 // أولى إعدادي — اللغة الفرنسية، الترم الأول (30 درسًا، 100 سؤال لكل درس)
-// الدفعة الحالية: الموديولات ١-٥ (٢٥ درس). الباقي موديول ٦ هيتضاف بنفس الشكل.
+// الموديولات ١-٦ كاملة (٣٠ درس / ٣٠٠٠ سؤال).
 (function () {
   const rows = [
   {
-    "id": "m1-fr-1-1",
-    "file": "m1-fr-1-1.js",
-    "unit": "Module 1 : Bonjour !",
-    "title": "Module 1 – Leçon 1 : Le français, c'est facile !"
+   "id": "m1-fr-1-1",
+   "file": "m1-fr-1-1.js",
+   "unit": "Module 1 : Bonjour !",
+   "title": "Module 1 – Leçon 1 : Le français, c'est facile !"
   },
   {
-    "id": "m1-fr-1-2",
-    "file": "m1-fr-1-2.js",
-    "unit": "Module 1 : Bonjour !",
-    "title": "Module 1 – Leçon 2 : Salut !"
+   "id": "m1-fr-1-2",
+   "file": "m1-fr-1-2.js",
+   "unit": "Module 1 : Bonjour !",
+   "title": "Module 1 – Leçon 2 : Salut !"
   },
   {
-    "id": "m1-fr-1-3",
-    "file": "m1-fr-1-3.js",
-    "unit": "Module 1 : Bonjour !",
-    "title": "Module 1 – Leçon 3 : Comment tu t'appelles ?"
+   "id": "m1-fr-1-3",
+   "file": "m1-fr-1-3.js",
+   "unit": "Module 1 : Bonjour !",
+   "title": "Module 1 – Leçon 3 : Comment tu t'appelles ?"
   },
   {
-    "id": "m1-fr-1-4",
-    "file": "m1-fr-1-4.js",
-    "unit": "Module 1 : Bonjour !",
-    "title": "Module 1 – Leçon 4 : Un, deux, trois…"
+   "id": "m1-fr-1-4",
+   "file": "m1-fr-1-4.js",
+   "unit": "Module 1 : Bonjour !",
+   "title": "Module 1 – Leçon 4 : Un, deux, trois…"
   },
   {
-    "id": "m1-fr-1-5",
-    "file": "m1-fr-1-5.js",
-    "unit": "Module 1 : Bonjour !",
-    "title": "Module 1 – Leçon 5 : Les pays francophones"
+   "id": "m1-fr-1-5",
+   "file": "m1-fr-1-5.js",
+   "unit": "Module 1 : Bonjour !",
+   "title": "Module 1 – Leçon 5 : Les pays francophones"
   },
   {
-    "id": "m1-fr-2-1",
-    "file": "m1-fr-2-1.js",
-    "unit": "Module 2 : Je suis égyptien, et toi ?",
-    "title": "Module 2 – Leçon 1 : Je me présente !"
+   "id": "m1-fr-2-1",
+   "file": "m1-fr-2-1.js",
+   "unit": "Module 2 : Je suis égyptien, et toi ?",
+   "title": "Module 2 – Leçon 1 : Je me présente !"
   },
   {
-    "id": "m1-fr-2-2",
-    "file": "m1-fr-2-2.js",
-    "unit": "Module 2 : Je suis égyptien, et toi ?",
-    "title": "Module 2 – Leçon 2 : Tu as quel âge ?"
+   "id": "m1-fr-2-2",
+   "file": "m1-fr-2-2.js",
+   "unit": "Module 2 : Je suis égyptien, et toi ?",
+   "title": "Module 2 – Leçon 2 : Tu as quel âge ?"
   },
   {
-    "id": "m1-fr-2-3",
-    "file": "m1-fr-2-3.js",
-    "unit": "Module 2 : Je suis égyptien, et toi ?",
-    "title": "Module 2 – Leçon 3 : Un drapeau, une nationalité"
+   "id": "m1-fr-2-3",
+   "file": "m1-fr-2-3.js",
+   "unit": "Module 2 : Je suis égyptien, et toi ?",
+   "title": "Module 2 – Leçon 3 : Un drapeau, une nationalité"
   },
   {
-    "id": "m1-fr-2-4",
-    "file": "m1-fr-2-4.js",
-    "unit": "Module 2 : Je suis égyptien, et toi ?",
-    "title": "Module 2 – Leçon 4 : J'habite à Louxor"
+   "id": "m1-fr-2-4",
+   "file": "m1-fr-2-4.js",
+   "unit": "Module 2 : Je suis égyptien, et toi ?",
+   "title": "Module 2 – Leçon 4 : J'habite à Louxor"
   },
   {
-    "id": "m1-fr-2-5",
-    "file": "m1-fr-2-5.js",
-    "unit": "Module 2 : Je suis égyptien, et toi ?",
-    "title": "Module 2 – Leçon 5 : Les villes et les monuments"
+   "id": "m1-fr-2-5",
+   "file": "m1-fr-2-5.js",
+   "unit": "Module 2 : Je suis égyptien, et toi ?",
+   "title": "Module 2 – Leçon 5 : Les villes et les monuments"
   },
   {
-    "id": "m1-fr-3-1",
-    "file": "m1-fr-3-1.js",
-    "unit": "Module 3 : J'habite à Louxor",
-    "title": "Module 3 – Leçon 1 : Joyeux anniversaire !"
+   "id": "m1-fr-3-1",
+   "file": "m1-fr-3-1.js",
+   "unit": "Module 3 : J'habite à Louxor",
+   "title": "Module 3 – Leçon 1 : Joyeux anniversaire !"
   },
   {
-    "id": "m1-fr-3-2",
-    "file": "m1-fr-3-2.js",
-    "unit": "Module 3 : J'habite à Louxor",
-    "title": "Module 3 – Leçon 2 : Il habite à Paris"
+   "id": "m1-fr-3-2",
+   "file": "m1-fr-3-2.js",
+   "unit": "Module 3 : J'habite à Louxor",
+   "title": "Module 3 – Leçon 2 : Il habite à Paris"
   },
   {
-    "id": "m1-fr-3-3",
-    "file": "m1-fr-3-3.js",
-    "unit": "Module 3 : J'habite à Louxor",
-    "title": "Module 3 – Leçon 3 : Je suis docteur"
+   "id": "m1-fr-3-3",
+   "file": "m1-fr-3-3.js",
+   "unit": "Module 3 : J'habite à Louxor",
+   "title": "Module 3 – Leçon 3 : Je suis docteur"
   },
   {
-    "id": "m1-fr-3-4",
-    "file": "m1-fr-3-4.js",
-    "unit": "Module 3 : J'habite à Louxor",
-    "title": "Module 3 – Leçon 4 : Dire la date"
+   "id": "m1-fr-3-4",
+   "file": "m1-fr-3-4.js",
+   "unit": "Module 3 : J'habite à Louxor",
+   "title": "Module 3 – Leçon 4 : Dire la date"
   },
   {
-    "id": "m1-fr-3-5",
-    "file": "m1-fr-3-5.js",
-    "unit": "Module 3 : J'habite à Louxor",
-    "title": "Module 3 – Leçon 5 : Les anniversaires"
+   "id": "m1-fr-3-5",
+   "file": "m1-fr-3-5.js",
+   "unit": "Module 3 : J'habite à Louxor",
+   "title": "Module 3 – Leçon 5 : Les anniversaires"
   },
   {
-    "id": "m1-fr-4-1",
-    "file": "m1-fr-4-1.js",
-    "unit": "Module 4 : Bienvenue dans mon collège !",
-    "title": "Module 4 – Leçon 1 : Dans mon collège, il y a…"
+   "id": "m1-fr-4-1",
+   "file": "m1-fr-4-1.js",
+   "unit": "Module 4 : Bienvenue dans mon collège !",
+   "title": "Module 4 – Leçon 1 : Dans mon collège, il y a…"
   },
   {
-    "id": "m1-fr-4-2",
-    "file": "m1-fr-4-2.js",
-    "unit": "Module 4 : Bienvenue dans mon collège !",
-    "title": "Module 4 – Leçon 2 : Je mets quoi dans mon sac ?"
+   "id": "m1-fr-4-2",
+   "file": "m1-fr-4-2.js",
+   "unit": "Module 4 : Bienvenue dans mon collège !",
+   "title": "Module 4 – Leçon 2 : Je mets quoi dans mon sac ?"
   },
   {
-    "id": "m1-fr-4-3",
-    "file": "m1-fr-4-3.js",
-    "unit": "Module 4 : Bienvenue dans mon collège !",
-    "title": "Module 4 – Leçon 3 : C'est… / Ce sont…"
+   "id": "m1-fr-4-3",
+   "file": "m1-fr-4-3.js",
+   "unit": "Module 4 : Bienvenue dans mon collège !",
+   "title": "Module 4 – Leçon 3 : C'est… / Ce sont…"
   },
   {
-    "id": "m1-fr-4-4",
-    "file": "m1-fr-4-4.js",
-    "unit": "Module 4 : Bienvenue dans mon collège !",
-    "title": "Module 4 – Leçon 4 : Les consignes et les nombres jusqu'à 60"
+   "id": "m1-fr-4-4",
+   "file": "m1-fr-4-4.js",
+   "unit": "Module 4 : Bienvenue dans mon collège !",
+   "title": "Module 4 – Leçon 4 : Les consignes et les nombres jusqu'à 60"
   },
   {
-    "id": "m1-fr-4-5",
-    "file": "m1-fr-4-5.js",
-    "unit": "Module 4 : Bienvenue dans mon collège !",
-    "title": "Module 4 – Leçon 5 : Le collège en France et en Égypte"
+   "id": "m1-fr-4-5",
+   "file": "m1-fr-4-5.js",
+   "unit": "Module 4 : Bienvenue dans mon collège !",
+   "title": "Module 4 – Leçon 5 : Le collège en France et en Égypte"
   },
   {
-    "id": "m1-fr-5-1",
-    "file": "m1-fr-5-1.js",
-    "unit": "Module 5 : J'aime le sport !",
-    "title": "Module 5 – Leçon 1 : Tu aimes le foot ?"
+   "id": "m1-fr-5-1",
+   "file": "m1-fr-5-1.js",
+   "unit": "Module 5 : J'aime le sport !",
+   "title": "Module 5 – Leçon 1 : Tu aimes le foot ?"
   },
   {
-    "id": "m1-fr-5-2",
-    "file": "m1-fr-5-2.js",
-    "unit": "Module 5 : J'aime le sport !",
-    "title": "Module 5 – Leçon 2 : Les couleurs"
+   "id": "m1-fr-5-2",
+   "file": "m1-fr-5-2.js",
+   "unit": "Module 5 : J'aime le sport !",
+   "title": "Module 5 – Leçon 2 : Les couleurs"
   },
   {
-    "id": "m1-fr-5-3",
-    "file": "m1-fr-5-3.js",
-    "unit": "Module 5 : J'aime le sport !",
-    "title": "Module 5 – Leçon 3 : J'aime… Je n'aime pas…"
+   "id": "m1-fr-5-3",
+   "file": "m1-fr-5-3.js",
+   "unit": "Module 5 : J'aime le sport !",
+   "title": "Module 5 – Leçon 3 : J'aime… Je n'aime pas…"
   },
   {
-    "id": "m1-fr-5-4",
-    "file": "m1-fr-5-4.js",
-    "unit": "Module 5 : J'aime le sport !",
-    "title": "Module 5 – Leçon 4 : Je préfère…"
+   "id": "m1-fr-5-4",
+   "file": "m1-fr-5-4.js",
+   "unit": "Module 5 : J'aime le sport !",
+   "title": "Module 5 – Leçon 4 : Je préfère…"
   },
   {
-    "id": "m1-fr-5-5",
-    "file": "m1-fr-5-5.js",
-    "unit": "Module 5 : J'aime le sport !",
-    "title": "Module 5 – Leçon 5 : Les sports préférés des jeunes"
+   "id": "m1-fr-5-5",
+   "file": "m1-fr-5-5.js",
+   "unit": "Module 5 : J'aime le sport !",
+   "title": "Module 5 – Leçon 5 : Les sports préférés des jeunes"
+  },
+  {
+   "id": "m1-fr-6-1",
+   "file": "m1-fr-6-1.js",
+   "unit": "Module 6 : Je suis grand et j'ai les yeux marron",
+   "title": "Module 6 – Leçon 1 : Ma famille"
+  },
+  {
+   "id": "m1-fr-6-2",
+   "file": "m1-fr-6-2.js",
+   "unit": "Module 6 : Je suis grand et j'ai les yeux marron",
+   "title": "Module 6 – Leçon 2 : Mon, ma, mes"
+  },
+  {
+   "id": "m1-fr-6-3",
+   "file": "m1-fr-6-3.js",
+   "unit": "Module 6 : Je suis grand et j'ai les yeux marron",
+   "title": "Module 6 - Lecon 3 : Les professions (2)"
+  },
+  {
+   "id": "m1-fr-6-4",
+   "file": "m1-fr-6-4.js",
+   "unit": "Module 6 : Je suis grand et j'ai les yeux marron",
+   "title": "Module 6 – Leçon 4 : La description physique"
+  },
+  {
+   "id": "m1-fr-6-5",
+   "file": "m1-fr-6-5.js",
+   "unit": "Module 6 : Je suis grand et j'ai les yeux marron",
+   "title": "Module 6 – Leçon 5 : Les célébrités"
   }
 ];
   const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m1");
