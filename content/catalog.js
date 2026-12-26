@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227d";
+window.BUILD = "20261227e";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7859,9 +7859,9 @@ window.CATALOG = [
   sub.lessons = cur;
 })();
 
-/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٣) ===== */
+/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٤) ===== */
 // أولى إعدادي — اللغة الفرنسية، الترم الأول (30 درسًا، 100 سؤال لكل درس)
-// الدفعة الحالية: الموديولات ١-٣ (١٥ درس). الباقي ٤-٦ هيتضاف بنفس الشكل.
+// الدفعة الحالية: الموديولات ١-٤ (٢٠ درس). الباقي ٥-٦ هيتضاف بنفس الشكل.
 (function () {
   const rows = [
   {
@@ -7953,6 +7953,36 @@ window.CATALOG = [
     "file": "m1-fr-3-5.js",
     "unit": "Module 3 : J'habite à Louxor",
     "title": "Module 3 – Leçon 5 : Les anniversaires"
+  },
+  {
+    "id": "m1-fr-4-1",
+    "file": "m1-fr-4-1.js",
+    "unit": "Module 4 : Bienvenue dans mon collège !",
+    "title": "Module 4 – Leçon 1 : Dans mon collège, il y a…"
+  },
+  {
+    "id": "m1-fr-4-2",
+    "file": "m1-fr-4-2.js",
+    "unit": "Module 4 : Bienvenue dans mon collège !",
+    "title": "Module 4 – Leçon 2 : Je mets quoi dans mon sac ?"
+  },
+  {
+    "id": "m1-fr-4-3",
+    "file": "m1-fr-4-3.js",
+    "unit": "Module 4 : Bienvenue dans mon collège !",
+    "title": "Module 4 – Leçon 3 : C'est… / Ce sont…"
+  },
+  {
+    "id": "m1-fr-4-4",
+    "file": "m1-fr-4-4.js",
+    "unit": "Module 4 : Bienvenue dans mon collège !",
+    "title": "Module 4 – Leçon 4 : Les consignes et les nombres jusqu'à 60"
+  },
+  {
+    "id": "m1-fr-4-5",
+    "file": "m1-fr-4-5.js",
+    "unit": "Module 4 : Bienvenue dans mon collège !",
+    "title": "Module 4 – Leçon 5 : Le collège en France et en Égypte"
   }
 ];
   const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m1");
