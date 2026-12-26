@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227bf";
+window.BUILD = "20261227bg";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9480,5 +9480,177 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["p6/math_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/math_fr"].push(r); });
+  }
+})();
+
+/* ===== m2 — français · module 5 (Dans ma ville) ===== */
+// تانية إعدادي — اللغة الفرنسية، الترم الأول (25 درسًا، 100 سؤال لكل درس)
+// الموديولات ١-٥ كاملة (٢٥ درس / ٢٥٠٠ سؤال).
+(function () {
+  const rows = [
+ {
+  "id": "m2-fr-1-1",
+  "file": "m2-fr-1-1.js",
+  "unit": "Module 1 : Mes vêtements",
+  "title": "Module 1 – Leçon 1 : Qu'est-ce que tu portes ?"
+ },
+ {
+  "id": "m2-fr-1-2",
+  "file": "m2-fr-1-2.js",
+  "unit": "Module 1 : Mes vêtements",
+  "title": "Module 1 – Leçon 2 : Porter, mettre, acheter"
+ },
+ {
+  "id": "m2-fr-1-3",
+  "file": "m2-fr-1-3.js",
+  "unit": "Module 1 : Mes vêtements",
+  "title": "Module 1 – Leçon 3 : Ce, cet, cette, ces"
+ },
+ {
+  "id": "m2-fr-1-4",
+  "file": "m2-fr-1-4.js",
+  "unit": "Module 1 : Mes vêtements",
+  "title": "Module 1 – Leçon 4 : Quel, quelle, quels, quelles"
+ },
+ {
+  "id": "m2-fr-1-5",
+  "file": "m2-fr-1-5.js",
+  "unit": "Module 1 : Mes vêtements",
+  "title": "Module 1 – Leçon 5 : Les vêtements des jeunes"
+ },
+ {
+  "id": "m2-fr-2-1",
+  "file": "m2-fr-2-1.js",
+  "unit": "Module 2 : Chez moi",
+  "title": "Module 2 – Leçon 1 : Voici ma maison !"
+ },
+ {
+  "id": "m2-fr-2-2",
+  "file": "m2-fr-2-2.js",
+  "unit": "Module 2 : Chez moi",
+  "title": "Module 2 – Leçon 2 : Les pièces et les meubles"
+ },
+ {
+  "id": "m2-fr-2-3",
+  "file": "m2-fr-2-3.js",
+  "unit": "Module 2 : Chez moi",
+  "title": "Module 2 – Leçon 3 : Comment est ta chambre ?"
+ },
+ {
+  "id": "m2-fr-2-4",
+  "file": "m2-fr-2-4.js",
+  "unit": "Module 2 : Chez moi",
+  "title": "Module 2 – Leçon 4 : Où est mon ballon ?"
+ },
+ {
+  "id": "m2-fr-2-5",
+  "file": "m2-fr-2-5.js",
+  "unit": "Module 2 : Chez moi",
+  "title": "Module 2 – Leçon 5 : La maison en France et en Égypte"
+ },
+ {
+  "id": "m2-fr-3-1",
+  "file": "m2-fr-3-1.js",
+  "unit": "Module 3 : Je prends le train pour Alexandrie",
+  "title": "Module 3 – Leçon 1 : J'habite au sud du Caire"
+ },
+ {
+  "id": "m2-fr-3-2",
+  "file": "m2-fr-3-2.js",
+  "unit": "Module 3 : Je prends le train pour Alexandrie",
+  "title": "Module 3 – Leçon 2 : J'habite au bord de la mer"
+ },
+ {
+  "id": "m2-fr-3-3",
+  "file": "m2-fr-3-3.js",
+  "unit": "Module 3 : Je prends le train pour Alexandrie",
+  "title": "Module 3 – Leçon 3 : Tu prends le train ou l'autocar ?"
+ },
+ {
+  "id": "m2-fr-3-4",
+  "file": "m2-fr-3-4.js",
+  "unit": "Module 3 : Je prends le train pour Alexandrie",
+  "title": "Module 3 – Leçon 4 : Le mail et le téléphone"
+ },
+ {
+  "id": "m2-fr-3-5",
+  "file": "m2-fr-3-5.js",
+  "unit": "Module 3 : Je prends le train pour Alexandrie",
+  "title": "Module 3 – Leçon 5 : Les villes et la géographie"
+ },
+ {
+  "id": "m2-fr-4-1",
+  "file": "m2-fr-4-1.js",
+  "unit": "Module 4 : Ma journée",
+  "title": "Module 4 – Leçon 1 : Ma routine du matin"
+ },
+ {
+  "id": "m2-fr-4-2",
+  "file": "m2-fr-4-2.js",
+  "unit": "Module 4 : Ma journée",
+  "title": "Module 4 – Leçon 2 : Le tchat d'Ayla et la routine de Mona"
+ },
+ {
+  "id": "m2-fr-4-3",
+  "file": "m2-fr-4-3.js",
+  "unit": "Module 4 : Ma journée",
+  "title": "Module 4 – Leçon 3 : Mon emploi du temps"
+ },
+ {
+  "id": "m2-fr-4-4",
+  "file": "m2-fr-4-4.js",
+  "unit": "Module 4 : Ma journée",
+  "title": "Module 4 – Leçon 4 : Le texto de Leila et la télé"
+ },
+ {
+  "id": "m2-fr-4-5",
+  "file": "m2-fr-4-5.js",
+  "unit": "Module 4 : Ma journée",
+  "title": "Module 4 – Leçon 5 : Culture, tâche finale et évaluation"
+ },
+ {
+  "id": "m2-fr-5-1",
+  "file": "m2-fr-5-1.js",
+  "unit": "Module 5 : Dans ma ville",
+  "title": "Module 5 – Leçon 1 : Les lieux de la ville"
+ },
+ {
+  "id": "m2-fr-5-2",
+  "file": "m2-fr-5-2.js",
+  "unit": "Module 5 : Dans ma ville",
+  "title": "Module 5 – Leçon 2 : Situer dans l'espace"
+ },
+ {
+  "id": "m2-fr-5-3",
+  "file": "m2-fr-5-3.js",
+  "unit": "Module 5 : Dans ma ville",
+  "title": "Module 5 – Leçon 3 : Se déplacer et indiquer le chemin"
+ },
+ {
+  "id": "m2-fr-5-4",
+  "file": "m2-fr-5-4.js",
+  "unit": "Module 5 : Dans ma ville",
+  "title": "Module 5 – Leçon 4 : L'impératif et l'itinéraire"
+ },
+ {
+  "id": "m2-fr-5-5",
+  "file": "m2-fr-5-5.js",
+  "unit": "Module 5 : Dans ma ville",
+  "title": "Module 5 – Leçon 5 : Culture, tâche finale et évaluation"
+ }
+];
+  const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m2");
+  if (!g) return;
+  let fr = g.subjects.find(s => s.id === "french");
+  if (!fr) { fr = { id: "french", ...SUBJECTS.french, lessons: [] }; g.subjects.push(fr); }
+  fr.lessons = fr.lessons || [];
+  const have = {};
+  fr.lessons.forEach(l => { have[l.id] = 1; });
+  rows.forEach(r => { if (!have[r.id]) fr.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/french"] = LESSONS["m2/french"] || [];
+    const have2 = {};
+    LESSONS["m2/french"].forEach(l => { have2[l.id] = 1; });
+    rows.forEach(r => { if (!have2[r.id]) LESSONS["m2/french"].push(r); });
   }
 })();
