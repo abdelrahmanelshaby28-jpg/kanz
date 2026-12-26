@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261226u";
+window.BUILD = "20261226v";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7968,7 +7968,10 @@ window.CATALOG = [
   { "id": "p1-mfr-4-2", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Soustraction (Partie 2)" },
   { "id": "p1-mfr-4-3", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Soustraction avec zéro « 0 »" },
   { "id": "p1-mfr-4-4", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Quelle est la différence ?" },
-  { "id": "p1-mfr-4-5", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Créer des histoires de soustraction" }  ];
+  { "id": "p1-mfr-4-5", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Créer des histoires de soustraction" },
+  { "id": "p1-mfr-5-1", "file": "p1-mfr-u5.js", "unit": "Chapitre 5 : Comparer les longueurs", "title": "Lequel est le plus long ?" },
+  { "id": "p1-mfr-5-2", "file": "p1-mfr-u5.js", "unit": "Chapitre 5 : Comparer les longueurs", "title": "Comment pouvons-nous mesurer ?" },
+  { "id": "p1-mfr-5-3", "file": "p1-mfr-u5.js", "unit": "Chapitre 5 : Comparer les longueurs", "title": "Comparons les longueurs" }  ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p1"; })[0];
   if (!g) return;
   var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
