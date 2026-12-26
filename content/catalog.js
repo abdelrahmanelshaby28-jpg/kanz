@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261226x";
+window.BUILD = "20261226y";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7980,7 +7980,8 @@ window.CATALOG = [
   { "id": "p1-mfr-7-3", "file": "p1-mfr-u7.js", "unit": "Chapitre 7 : Nombres supérieurs à 10", "title": "Droite numérique" },
   { "id": "p1-mfr-7-4", "file": "p1-mfr-u7.js", "unit": "Chapitre 7 : Nombres supérieurs à 10", "title": "Addition et soustraction des nombres (partie 1)" },
   { "id": "p1-mfr-7-5", "file": "p1-mfr-u7.js", "unit": "Chapitre 7 : Nombres supérieurs à 10", "title": "Addition et soustraction des nombres (partie 2)" },
-  { "id": "p1-mfr-7-6", "file": "p1-mfr-u7.js", "unit": "Chapitre 7 : Nombres supérieurs à 10", "title": "Nombres supérieurs à 20" }  ];
+  { "id": "p1-mfr-7-6", "file": "p1-mfr-u7.js", "unit": "Chapitre 7 : Nombres supérieurs à 10", "title": "Nombres supérieurs à 20" },
+  { "id": "p1-mfr-8-1", "file": "p1-mfr-u8.js", "unit": "Chapitre 8 : Lire l'horloge", "title": "Lire l'heure sur une horloge" }  ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p1"; })[0];
   if (!g) return;
   var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
