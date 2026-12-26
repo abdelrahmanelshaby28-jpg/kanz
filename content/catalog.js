@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227bd";
+window.BUILD = "20261227be";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9413,6 +9413,32 @@ window.CATALOG = [
   { "id": "p6-mfr-1-2", "file": "p6-mfr-u1.js", "unit": "Chapitre 1 : Algorithme de division, P.G.C.D et P.P.C.M", "title": "Factoriser un nombre en ses facteurs premiers" },
   { "id": "p6-mfr-1-3", "file": "p6-mfr-u1.js", "unit": "Chapitre 1 : Algorithme de division, P.G.C.D et P.P.C.M", "title": "Écriture d'expressions à l'aide du P.G.C.D" },
   { "id": "p6-mfr-1-4", "file": "p6-mfr-u1.js", "unit": "Chapitre 1 : Algorithme de division, P.G.C.D et P.P.C.M", "title": "Analyse des multiples les moins communs" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/math_fr"] = LESSONS["p6/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p6/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p6 — رياضيات بالفرنساوي (Math FR) · chapitre 2 ===== */
+(function () {
+  var rows = [
+  { "id": "p6-mfr-2-1", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Utiliser une droite numérique pour décrire des données" },
+  { "id": "p6-mfr-2-2", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Utiliser une droite numérique et des symboles pour comparer des nombres" },
+  { "id": "p6-mfr-2-3", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Analyser des nombres rationnels à l'aide de modèles" },
+  { "id": "p6-mfr-2-4", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Comparer et commander Nombres rationnels" },
+  { "id": "p6-mfr-2-5", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Explorer la valeur absolue" },
+  { "id": "p6-mfr-2-6", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Comparaison de valeurs absolues" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
   if (!g) return;
