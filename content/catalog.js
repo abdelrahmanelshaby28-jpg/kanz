@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ay";
+window.BUILD = "20261227az";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9294,6 +9294,28 @@ window.CATALOG = [
   { "id": "p3-mfr-6-2", "file": "p3-mfr-u6.js", "unit": "Chapitre 6 : Organisation des Données", "title": "Lecture de diagrammes à barres" },
   { "id": "p3-mfr-6-3", "file": "p3-mfr-u6.js", "unit": "Chapitre 6 : Organisation des Données", "title": "Dessiner des diagrammes à barres" },
   { "id": "p3-mfr-6-4", "file": "p3-mfr-u6.js", "unit": "Chapitre 6 : Organisation des Données", "title": "Tableaux organisés (pour deux informations)" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p3/math_fr"] = LESSONS["p3/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p3/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p3/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p3 — رياضيات بالفرنساوي (Math FR) · chapitre 7 ===== */
+(function () {
+  var rows = [
+  { "id": "p3-mfr-7-1", "file": "p3-mfr-u7.js", "unit": "Chapitre 7 : Calcul Mental", "title": "Calcul Mental pour L'Addition" },
+  { "id": "p3-mfr-7-2", "file": "p3-mfr-u7.js", "unit": "Chapitre 7 : Calcul Mental", "title": "Calcul Mental pour La Soustraction" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
   if (!g) return;
