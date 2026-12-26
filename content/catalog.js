@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227z";
+window.BUILD = "20261227aa";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8258,5 +8258,45 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["p4/math_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/math_fr"].push(r); });
+  }
+})();
+
+/* ===== تانية إعدادي — اللغة الفرنسية (الموديولات ١) ===== */
+// تانية إعدادي — اللغة الفرنسية، الترم الأول (3 درسًا حتى الآن)
+// موديول ١ « Mes vêtements » — الدروس ١-٣ جاهزة، ٤-٥ الباقيين.
+(function () {
+  const rows = [
+  {
+   "id": "m2-fr-1-1",
+   "file": "m2-fr-1-1.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 1 : Qu'est-ce que tu portes ?"
+  },
+  {
+   "id": "m2-fr-1-2",
+   "file": "m2-fr-1-2.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 2 : Porter, mettre, acheter"
+  },
+  {
+   "id": "m2-fr-1-3",
+   "file": "m2-fr-1-3.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 3 : Ce, cet, cette, ces"
+  }
+];
+  const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m2");
+  if (!g) return;
+  let fr = g.subjects.find(s => s.id === "french");
+  if (!fr) { fr = { id: "french", ...SUBJECTS.french, lessons: [] }; g.subjects.push(fr); }
+  fr.lessons = fr.lessons || [];
+  const have = {};
+  fr.lessons.forEach(l => { have[l.id] = 1; });
+  rows.forEach(r => { if (!have[r.id]) fr.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/french"] = LESSONS["m2/french"] || [];
+    const have2 = {};
+    LESSONS["m2/french"].forEach(l => { have2[l.id] = 1; });
+    rows.forEach(r => { if (!have2[r.id]) LESSONS["m2/french"].push(r); });
   }
 })();
