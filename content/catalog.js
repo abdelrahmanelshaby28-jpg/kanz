@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227be";
+window.BUILD = "20261227bf";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9439,6 +9439,33 @@ window.CATALOG = [
   { "id": "p6-mfr-2-4", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Comparer et commander Nombres rationnels" },
   { "id": "p6-mfr-2-5", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Explorer la valeur absolue" },
   { "id": "p6-mfr-2-6", "file": "p6-mfr-u2.js", "unit": "Chapitre 2 : Nombres Rationnels", "title": "Comparaison de valeurs absolues" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/math_fr"] = LESSONS["p6/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p6/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p6 — رياضيات بالفرنساوي (Math FR) · chapitre 3 ===== */
+(function () {
+  var rows = [
+  { "id": "p6-mfr-3-1", "file": "p6-mfr-u3.js", "unit": "Chapitre 3 : Expressions algébriques", "title": "Créer des expressions mathématiques" },
+  { "id": "p6-mfr-3-2", "file": "p6-mfr-u3.js", "unit": "Chapitre 3 : Expressions algébriques", "title": "Analyser des expressions mathématiques" },
+  { "id": "p6-mfr-3-3", "file": "p6-mfr-u3.js", "unit": "Chapitre 3 : Expressions algébriques", "title": "Écrire des expressions algébriques" },
+  { "id": "p6-mfr-3-4", "file": "p6-mfr-u3.js", "unit": "Chapitre 3 : Expressions algébriques", "title": "Ordre des opérations et des exposants" },
+  { "id": "p6-mfr-3-5", "file": "p6-mfr-u3.js", "unit": "Chapitre 3 : Expressions algébriques", "title": "Évaluation d'expressions algébriques" },
+  { "id": "p6-mfr-3-6", "file": "p6-mfr-u3.js", "unit": "Chapitre 3 : Expressions algébriques", "title": "Applications sur les expressions algébriques" },
+  { "id": "p6-mfr-3-7", "file": "p6-mfr-u3.js", "unit": "Chapitre 3 : Expressions algébriques", "title": "Détermination d'expressions algébriques équivalentes" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
   if (!g) return;
