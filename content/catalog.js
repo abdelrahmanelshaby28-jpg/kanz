@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227aj";
+window.BUILD = "20261227ak";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -21,6 +21,8 @@ const SUBJECTS = {
   religion:   { name: "التربية الدينية",      icon: "🕌" },
   ict:        { name: "تكنولوجيا المعلومات",  icon: "💻" },
   french:     { name: "اللغة الفرنسية",       icon: "🥐" },
+  industry: { name: "مهارات الصناعة وريادة الأعمال", icon: "🛠️" },
+  media: { name: "الإعلام التربوي", icon: "📰" },
   libraries: { name: "المكتبات ومهارات البحث", icon: "📚" },
   physics:    { name: "الفيزياء",             icon: "⚡" },
   chemistry:  { name: "الكيمياء",             icon: "⚗️" },
@@ -8594,5 +8596,61 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["m3/libraries"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/libraries"].push(r); });
+  }
+})();
+
+/* ===== m1 — الإعلام التربوي ===== */
+(function () {
+  var rows = [
+  { "id": "m1-me-1", "file": "m1-me-1.js", "unit": "الموضوع الأول", "title": "الخبر الصحفي: أنواعه وعناصره ومتطلباته" },
+  { "id": "m1-me-2", "file": "m1-me-2.js", "unit": "الموضوع الثاني", "title": "صياغة الخبر الصحفي: القوالب والسمات" },
+  { "id": "m1-me-3", "file": "m1-me-3.js", "unit": "الموضوع الثالث", "title": "الإذاعة المدرسية: فقراتها وصفات مقدمها" },
+  { "id": "m1-me-4", "file": "m1-me-4.js", "unit": "الموضوع الرابع", "title": "لدينا ميكروفون: كيف يعمل ومراحل تنفيذ البرنامج" },
+  { "id": "m1-me-5", "file": "m1-me-5.js", "unit": "الموضوع الخامس", "title": "قلمي يكتب: المقال الصحفي" },
+  { "id": "m1-me-6", "file": "m1-me-6.js", "unit": "الموضوع السادس", "title": "الكاتب الصغير: أجزاء المقال ومهارات كاتبه" },
+  { "id": "m1-me-7", "file": "m1-me-7.js", "unit": "الموضوع السابع", "title": "الحديث الصحفي (الحوار): أشكاله وأنواعه" },
+  { "id": "m1-me-8", "file": "m1-me-8.js", "unit": "الموضوع الثامن", "title": "المحاور الصغير: خطوات إجراء الحوار" },
+  { "id": "m1-me-9", "file": "m1-me-9.js", "unit": "الموضوع التاسع", "title": "التصوير الصحفي: مهاراته وأنواع الصور" },
+  { "id": "m1-me-10", "file": "m1-me-10.js", "unit": "الموضوع العاشر", "title": "عدسة الإعلامي الصغير: جودة الصورة وزوايا التصوير" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "media"; })[0];
+  if (!s) { s = { id: "media", name: "الإعلام التربوي", icon: "📰", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m1/media"] = LESSONS["m1/media"] || [];
+    var have2 = {};
+    LESSONS["m1/media"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m1/media"].push(r); });
+  }
+})();
+
+/* ===== m1 — مهارات الصناعة وريادة الأعمال ===== */
+(function () {
+  var rows = [
+  { "id": "m1-ind-1", "file": "m1-ind-1.js", "unit": "الترم الأول", "title": "الأخشاب الطبيعية في البيئات المختلفة" },
+  { "id": "m1-ind-2", "file": "m1-ind-2.js", "unit": "الترم الأول", "title": "التعاشيق الخشبية" },
+  { "id": "m1-ind-3", "file": "m1-ind-3.js", "unit": "الترم الأول", "title": "فن الأركت" },
+  { "id": "m1-ind-4", "file": "m1-ind-4.js", "unit": "الترم الأول", "title": "الوعي المائي وترشيد استهلاك المياه" },
+  { "id": "m1-ind-5", "file": "m1-ind-5.js", "unit": "الترم الأول", "title": "السباكة الصحية (الخامات والأدوات)" },
+  { "id": "m1-ind-6", "file": "m1-ind-6.js", "unit": "الترم الأول", "title": "أنشطة وممارسات عملية" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "industry"; })[0];
+  if (!s) { s = { id: "industry", name: "مهارات الصناعة وريادة الأعمال", icon: "🛠️", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m1/industry"] = LESSONS["m1/industry"] || [];
+    var have2 = {};
+    LESSONS["m1/industry"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m1/industry"].push(r); });
   }
 })();
