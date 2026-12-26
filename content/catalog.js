@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ao";
+window.BUILD = "20261227ap";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9049,5 +9049,35 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["m1/theater"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m1/theater"].push(r); });
+  }
+})();
+
+/* ===== m2 — التربية المسرحية ===== */
+(function () {
+  var rows = [
+  { "id": "m2-th-1", "file": "m2-th-1.js", "unit": "الترم الأول", "title": "فن التعبير المسرحي: اللفظي وغير اللفظي" },
+  { "id": "m2-th-2", "file": "m2-th-2.js", "unit": "الترم الأول", "title": "وقفتي تتكلم: الوقفة المسرحية وأنواعها" },
+  { "id": "m2-th-3", "file": "m2-th-3.js", "unit": "الترم الأول", "title": "أنا... وشخصيتي المسرحية" },
+  { "id": "m2-th-4", "file": "m2-th-4.js", "unit": "الترم الأول", "title": "المونودراما... أنا وحدي" },
+  { "id": "m2-th-5", "file": "m2-th-5.js", "unit": "الترم الأول", "title": "حكايتي: كيف نكتب مشهدًا مونودراميًا" },
+  { "id": "m2-th-6", "file": "m2-th-6.js", "unit": "الترم الأول", "title": "عرضي المسرحي: كيف أُمثّل ما كتبت؟" },
+  { "id": "m2-th-7", "file": "m2-th-7.js", "unit": "الترم الأول", "title": "المسرح يوحّدنا: الفن يعالج الخلافات" },
+  { "id": "m2-th-8", "file": "m2-th-8.js", "unit": "الترم الأول", "title": "مسرح التاريخ: تحويل الحدث إلى مشهد" },
+  { "id": "m2-th-9", "file": "m2-th-9.js", "unit": "الترم الأول", "title": "خشبة المسرح... أين أقف؟" },
+  { "id": "m2-th-10", "file": "m2-th-10.js", "unit": "الترم الأول", "title": "مشروعنا المسرحي: من الفكرة إلى العرض" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "theater"; })[0];
+  if (!s) { s = { id: "theater", name: "التربية المسرحية", icon: "🎭", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/theater"] = LESSONS["m2/theater"] || [];
+    var have2 = {};
+    LESSONS["m2/theater"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/theater"].push(r); });
   }
 })();
