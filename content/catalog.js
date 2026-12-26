@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227af";
+window.BUILD = "20261227ag";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8419,5 +8419,36 @@ window.CATALOG = [
     const have2 = {};
     LESSONS["m2/french"].forEach(l => { have2[l.id] = 1; });
     rows.forEach(r => { if (!have2[r.id]) LESSONS["m2/french"].push(r); });
+  }
+})();
+
+/* ===== p5 — رياضيات بالفرنساوي (Math FR) · unité 1 ===== */
+(function () {
+  var rows = [
+  { "id": "p5-mfr-1-1", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Les nombres décimaux jusqu'aux millièmes" },
+  { "id": "p5-mfr-1-2", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Changement de la valeur de position" },
+  { "id": "p5-mfr-1-3", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Composer et décomposer des nombres décimaux" },
+  { "id": "p5-mfr-1-4", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Comparer des nombres décimaux" },
+  { "id": "p5-mfr-1-5", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Arrondir les décimaux" },
+  { "id": "p5-mfr-1-6", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Estimer la somme des décimaux" },
+  { "id": "p5-mfr-1-7", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Modéliser l'addition décimale" },
+  { "id": "p5-mfr-1-8", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Soustraire des nombres décimaux" },
+  { "id": "p5-mfr-1-9", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Estimer la différence des décimaux" },
+  { "id": "p5-mfr-1-10", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Soustraire jusqu'aux millièmes" },
+  { "id": "p5-mfr-1-11", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Problèmes sur les décimaux" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/math_fr"] = LESSONS["p5/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
   }
 })();
