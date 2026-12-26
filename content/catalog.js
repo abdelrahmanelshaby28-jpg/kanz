@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261226t";
+window.BUILD = "20261226u";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7963,7 +7963,12 @@ window.CATALOG = [
   { "id": "p1-mfr-3-2", "file": "p1-mfr-u3.js", "unit": "Chapitre 3 : Addition", "title": "Addition (Partie 2)" },
   { "id": "p1-mfr-3-3", "file": "p1-mfr-u3.js", "unit": "Chapitre 3 : Addition", "title": "Addition avec zéro \"0\"" },
   { "id": "p1-mfr-3-4", "file": "p1-mfr-u3.js", "unit": "Chapitre 3 : Addition", "title": "Créer des histoires d'addition" }
-  ];
+,
+  { "id": "p1-mfr-4-1", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Soustraction (Partie 1)" },
+  { "id": "p1-mfr-4-2", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Soustraction (Partie 2)" },
+  { "id": "p1-mfr-4-3", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Soustraction avec zéro « 0 »" },
+  { "id": "p1-mfr-4-4", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Quelle est la différence ?" },
+  { "id": "p1-mfr-4-5", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Créer des histoires de soustraction" }  ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p1"; })[0];
   if (!g) return;
   var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
@@ -7978,4 +7983,13 @@ window.CATALOG = [
     LESSONS["p1/math_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p1/math_fr"].push(r); });
   }
+})();
+
+/* ===== حماية: مفيش مادة فاضية تظهر في أي صف (بتمسح أي مادة صفر دروس) ===== */
+(function () {
+  window.CATALOG.forEach(function (st) {
+    (st.grades || []).forEach(function (g) {
+      g.subjects = g.subjects.filter(function (x) { return x.lessons && x.lessons.length; });
+    });
+  });
 })();
