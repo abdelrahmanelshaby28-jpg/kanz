@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261225lpt";
+window.BUILD = "20261226a";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7856,4 +7856,46 @@ window.CATALOG = [
   var sub = s3.subjects.filter(function (s) { return s.id === "citizenship"; })[0];
   if (!sub) { sub = { id: "citizenship", name: "التربية الوطنية", icon: "🇪🇬", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = cur;
+})();
+
+/* ===== أولى إعدادي — اللغة الفرنسية (الموديول ١) ===== */
+// أولى إعدادي — اللغة الفرنسية، الترم الأول (30 درسًا، 100 سؤال لكل درس)
+// الدفعة الأولى: الموديول 1 (٥ دروس). الموديولات ٢-٦ هتتضاف بنفس الشكل.
+(function () {
+  const rows = [
+  {
+    "id": "m1-fr-1-1",
+    "file": "m1-fr-1-1.js",
+    "unit": "Module 1 : Bonjour !",
+    "title": "Module 1 – Leçon 1 : Le français, c'est facile !"
+  },
+  {
+    "id": "m1-fr-1-2",
+    "file": "m1-fr-1-2.js",
+    "unit": "Module 1 : Bonjour !",
+    "title": "Module 1 – Leçon 2 : Salut !"
+  },
+  {
+    "id": "m1-fr-1-3",
+    "file": "m1-fr-1-3.js",
+    "unit": "Module 1 : Bonjour !",
+    "title": "Module 1 – Leçon 3 : Comment tu t'appelles ?"
+  },
+  {
+    "id": "m1-fr-1-4",
+    "file": "m1-fr-1-4.js",
+    "unit": "Module 1 : Bonjour !",
+    "title": "Module 1 – Leçon 4 : Un, deux, trois…"
+  },
+  {
+    "id": "m1-fr-1-5",
+    "file": "m1-fr-1-5.js",
+    "unit": "Module 1 : Bonjour !",
+    "title": "Module 1 – Leçon 5 : Les pays francophones"
+  }
+];
+  const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m1");
+  let fr = g.subjects.find(s => s.id === "french");
+  if (!fr) { fr = { id: "french", ...SUBJECTS.french, lessons: [] }; g.subjects.push(fr); }
+  fr.lessons = rows;
 })();
