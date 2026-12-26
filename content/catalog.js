@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ba";
+window.BUILD = "20261227bb";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9340,6 +9340,30 @@ window.CATALOG = [
   { "id": "p3-mfr-8-2", "file": "p3-mfr-u8.js", "unit": "Chapitre 8 : Division avec restes", "title": "Vérifier la Réponse" },
   { "id": "p3-mfr-8-3", "file": "p3-mfr-u8.js", "unit": "Chapitre 8 : Division avec restes", "title": "Utilisation de la Division avec un reste (Partie 1)" },
   { "id": "p3-mfr-8-4", "file": "p3-mfr-u8.js", "unit": "Chapitre 8 : Division avec restes", "title": "Utilisation de la Division avec un reste (Partie 2)" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p3/math_fr"] = LESSONS["p3/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p3/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p3/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p3 — رياضيات بالفرنساوي (Math FR) · chapitre 9 ===== */
+(function () {
+  var rows = [
+  { "id": "p3-mfr-9-1", "file": "p3-mfr-u9.js", "unit": "Chapitre 9 : Nombres plus Grands que 10 000", "title": "Comment Écrire les grands Nombres" },
+  { "id": "p3-mfr-9-2", "file": "p3-mfr-u9.js", "unit": "Chapitre 9 : Nombres plus Grands que 10 000", "title": "La structure des grands nombres" },
+  { "id": "p3-mfr-9-3", "file": "p3-mfr-u9.js", "unit": "Chapitre 9 : Nombres plus Grands que 10 000", "title": "Comparaison des grands Nombres" },
+  { "id": "p3-mfr-9-4", "file": "p3-mfr-u9.js", "unit": "Chapitre 9 : Nombres plus Grands que 10 000", "title": "Nombres multipliés par 10 et divisés par 10" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
   if (!g) return;
