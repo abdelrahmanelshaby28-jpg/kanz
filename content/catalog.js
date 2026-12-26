@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ad";
+window.BUILD = "20261227ae";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8262,8 +8262,8 @@ window.CATALOG = [
 })();
 
 /* ===== تانية إعدادي — اللغة الفرنسية (الموديولات ١) ===== */
-// تانية إعدادي — اللغة الفرنسية، الترم الأول (3 درسًا حتى الآن)
-// موديول ١ « Mes vêtements » — الدروس ١-٣ جاهزة، ٤-٥ الباقيين.
+// تانية إعدادي — اللغة الفرنسية، الترم الأول (5 درسًا، 100 سؤال لكل درس)
+// موديول ١ « Mes vêtements » كامل (٥ دروس / ٥٠٠ سؤال).
 (function () {
   const rows = [
   {
@@ -8283,6 +8283,18 @@ window.CATALOG = [
    "file": "m2-fr-1-3.js",
    "unit": "Module 1 : Mes vêtements",
    "title": "Module 1 – Leçon 3 : Ce, cet, cette, ces"
+  },
+  {
+   "id": "m2-fr-1-4",
+   "file": "m2-fr-1-4.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 4 : Quel, quelle, quels, quelles"
+  },
+  {
+   "id": "m2-fr-1-5",
+   "file": "m2-fr-1-5.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 5 : Les vêtements des jeunes"
   }
 ];
   const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m2");
@@ -8341,6 +8353,28 @@ window.CATALOG = [
   { "id": "p4-mfr-7-9", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "L'algorithme des quotients partiels" },
   { "id": "p4-mfr-7-10", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "L'algorithme de division standard" },
   { "id": "p4-mfr-7-11", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "Division et multiplication" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/math_fr"] = LESSONS["p4/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p4/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p4 — رياضيات بالفرنساوي (Math FR) · unité 8 ===== */
+(function () {
+  var rows = [
+  { "id": "p4-mfr-8-1", "file": "p4-mfr-u8.js", "unit": "Unité 8 : Ordre des Opérations", "title": "Ordre des opérations" },
+  { "id": "p4-mfr-8-2", "file": "p4-mfr-u8.js", "unit": "Unité 8 : Ordre des Opérations", "title": "L'ordre des opérations et Problèmes" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
   if (!g) return;
