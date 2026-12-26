@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ar";
+window.BUILD = "20261227as";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9142,5 +9142,29 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["m3/theater"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/theater"].push(r); });
+  }
+})();
+
+/* ===== p5 — رياضيات بالفرنساوي (Math FR) · unité 6 ===== */
+(function () {
+  var rows = [
+  { "id": "p5-mfr-6-1", "file": "p5-mfr-u6.js", "unit": "Unité 6 : Évaluer des expressions numériques", "title": "L'ordre des opérations mathématiques" },
+  { "id": "p5-mfr-6-2", "file": "p5-mfr-u6.js", "unit": "Unité 6 : Évaluer des expressions numériques", "title": "Expressions numériques avec des symboles de regroupement" },
+  { "id": "p5-mfr-6-3", "file": "p5-mfr-u6.js", "unit": "Unité 6 : Évaluer des expressions numériques", "title": "Écrire des expressions pour représenter des scénarios" },
+  { "id": "p5-mfr-6-4", "file": "p5-mfr-u6.js", "unit": "Unité 6 : Évaluer des expressions numériques", "title": "Identifier les régularités numériques" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/math_fr"] = LESSONS["p5/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
   }
 })();
