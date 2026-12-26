@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227a";
+window.BUILD = "20261227b";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7859,9 +7859,9 @@ window.CATALOG = [
   sub.lessons = cur;
 })();
 
-/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٢) ===== */
+/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٣) ===== */
 // أولى إعدادي — اللغة الفرنسية، الترم الأول (30 درسًا، 100 سؤال لكل درس)
-// الدفعة الحالية: الموديولات ١-٢ (١٠ دروس). الباقي ٣-٦ هيتضاف بنفس الشكل.
+// الدفعة الحالية: الموديولات ١-٣ (١٥ درس). الباقي ٤-٦ هيتضاف بنفس الشكل.
 (function () {
   const rows = [
   {
@@ -7923,6 +7923,36 @@ window.CATALOG = [
     "file": "m1-fr-2-5.js",
     "unit": "Module 2 : Je suis égyptien, et toi ?",
     "title": "Module 2 – Leçon 5 : Les villes et les monuments"
+  },
+  {
+    "id": "m1-fr-3-1",
+    "file": "m1-fr-3-1.js",
+    "unit": "Module 3 : J'habite à Louxor",
+    "title": "Module 3 – Leçon 1 : Joyeux anniversaire !"
+  },
+  {
+    "id": "m1-fr-3-2",
+    "file": "m1-fr-3-2.js",
+    "unit": "Module 3 : J'habite à Louxor",
+    "title": "Module 3 – Leçon 2 : Il habite à Paris"
+  },
+  {
+    "id": "m1-fr-3-3",
+    "file": "m1-fr-3-3.js",
+    "unit": "Module 3 : J'habite à Louxor",
+    "title": "Module 3 – Leçon 3 : Je suis docteur"
+  },
+  {
+    "id": "m1-fr-3-4",
+    "file": "m1-fr-3-4.js",
+    "unit": "Module 3 : J'habite à Louxor",
+    "title": "Module 3 – Leçon 4 : Dire la date"
+  },
+  {
+    "id": "m1-fr-3-5",
+    "file": "m1-fr-3-5.js",
+    "unit": "Module 3 : J'habite à Louxor",
+    "title": "Module 3 – Leçon 5 : Les anniversaires"
   }
 ];
   const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m1");
