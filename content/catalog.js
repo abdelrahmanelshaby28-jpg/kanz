@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227aq";
+window.BUILD = "20261227ar";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9112,5 +9112,35 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
+  }
+})();
+
+/* ===== m3 — التربية المسرحية ===== */
+(function () {
+  var rows = [
+  { "id": "m3-th-1", "file": "m3-th-1.js", "unit": "الترم الأول", "title": "مسرحية الفصل الواحد: هندسة الصراع والتكثيف" },
+  { "id": "m3-th-2", "file": "m3-th-2.js", "unit": "الترم الأول", "title": "الدراماتورج: من القصة إلى خشبة المسرح" },
+  { "id": "m3-th-3", "file": "m3-th-3.js", "unit": "الترم الأول", "title": "الذاكرة الانفعالية: سر الأداء الصادق" },
+  { "id": "m3-th-4", "file": "m3-th-4.js", "unit": "الترم الأول", "title": "الميزانسين: لغة الصورة المسرحية" },
+  { "id": "m3-th-5", "file": "m3-th-5.js", "unit": "الترم الأول", "title": "فن المونولوج والمحاورة: كيف تتحدث وكيف تستمع؟" },
+  { "id": "m3-th-6", "file": "m3-th-6.js", "unit": "الترم الأول", "title": "فن الكوميديا الهادفة: الضحك الذي يبني ولا يهدم" },
+  { "id": "m3-th-7", "file": "m3-th-7.js", "unit": "الترم الأول", "title": "المسرح الغنائي والأوبريت: عندما تنطق الألحان بالدراما" },
+  { "id": "m3-th-8", "file": "m3-th-8.js", "unit": "الترم الأول", "title": "السينوغرافيا التعبيرية والرمز: كيف نرى المعاني المخفية؟" },
+  { "id": "m3-th-9", "file": "m3-th-9.js", "unit": "الترم الأول", "title": "المدارس المسرحية العالمية: لغات مختلفة لنفس الفن" },
+  { "id": "m3-th-10", "file": "m3-th-10.js", "unit": "الترم الأول", "title": "مهرجان مسرح الفصل الواحد: تتويج الإبداع" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "theater"; })[0];
+  if (!s) { s = { id: "theater", name: "التربية المسرحية", icon: "🎭", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/theater"] = LESSONS["m3/theater"] || [];
+    var have2 = {};
+    LESSONS["m3/theater"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/theater"].push(r); });
   }
 })();
