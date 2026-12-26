@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261226s";
+window.BUILD = "20261226t";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -14,6 +14,7 @@ const SUBJECTS = {
   english:    { name: "اللغة الإنجليزية",     icon: "🔤" },
   math:       { name: "الرياضيات",            icon: "➗" },
   math_en:    { name: "Math (لغات)",          icon: "📐" },
+  math_fr:    { name: "Math (فرنساوي)",        icon: "🔢" },
   science:    { name: "العلوم",               icon: "🔬" },
   science_en: { name: "Science (لغات)",       icon: "🧪" },
   social:     { name: "الدراسات الاجتماعية",  icon: "🌍" },
@@ -7937,5 +7938,44 @@ window.CATALOG = [
     const have2 = {};
     LESSONS["m1/french"].forEach(l => { have2[l.id] = 1; });
     rows.forEach(r => { if (!have2[r.id]) LESSONS["m1/french"].push(r); });
+  }
+})();
+
+/* ===== أولى ابتدائي — رياضيات بالفرنساوي (Math FR) · m1-mfr-catalog-marker ===== */
+(function () {
+  var rows = [
+  { "id": "p1-mfr-1-1", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Combien ?" },
+  { "id": "p1-mfr-1-2", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Les nombres de 1 à 5" },
+  { "id": "p1-mfr-1-3", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Comptons ! (de 1 à 5)" },
+  { "id": "p1-mfr-1-4", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Qu'est-ce qui fait 5 ?" },
+  { "id": "p1-mfr-1-5", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Les nombres de 6 à 10" },
+  { "id": "p1-mfr-1-6", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Comptons! (de 6 à 10)" },
+  { "id": "p1-mfr-1-7", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Qu'est-ce qui fait 6 ?" },
+  { "id": "p1-mfr-1-8", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Qu'est-ce qui fait 7 ?" },
+  { "id": "p1-mfr-1-9", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Qu'est-ce qui fait 8 ?" },
+  { "id": "p1-mfr-1-10", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Qu'est-ce qui fait 9 ?" },
+  { "id": "p1-mfr-1-11", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Qu'est-ce qui fait 10 ?" },
+  { "id": "p1-mfr-1-12", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Comparons les nombres" },
+  { "id": "p1-mfr-1-13", "file": "p1-mfr-u1.js", "unit": "Chapitre 1 : Les nombres jusqu'à 10", "title": "Le nombre zéro" },
+  { "id": "p1-mfr-2-1", "file": "p1-mfr-u2.js", "unit": "Chapitre 2 : Quelle est la position ?", "title": "Quelle est la position ?" },
+  { "id": "p1-mfr-2-2", "file": "p1-mfr-u2.js", "unit": "Chapitre 2 : Quelle est la position ?", "title": "Où est-ce ?" },
+  { "id": "p1-mfr-3-1", "file": "p1-mfr-u3.js", "unit": "Chapitre 3 : Addition", "title": "Addition (Partie 1)" },
+  { "id": "p1-mfr-3-2", "file": "p1-mfr-u3.js", "unit": "Chapitre 3 : Addition", "title": "Addition (Partie 2)" },
+  { "id": "p1-mfr-3-3", "file": "p1-mfr-u3.js", "unit": "Chapitre 3 : Addition", "title": "Addition avec zéro \"0\"" },
+  { "id": "p1-mfr-3-4", "file": "p1-mfr-u3.js", "unit": "Chapitre 3 : Addition", "title": "Créer des histoires d'addition" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p1/math_fr"] = LESSONS["p1/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p1/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p1/math_fr"].push(r); });
   }
 })();
