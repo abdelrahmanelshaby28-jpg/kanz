@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ap";
+window.BUILD = "20261227aq";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9079,5 +9079,38 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["m2/theater"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/theater"].push(r); });
+  }
+})();
+
+/* ===== p5 — رياضيات بالفرنساوي (Math FR) · unité 5 ===== */
+(function () {
+  var rows = [
+  { "id": "p5-mfr-5-1", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Multiplication par des puissances de dix" },
+  { "id": "p5-mfr-5-2", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Multiplier des nombres décimaux par des nombres entiers" },
+  { "id": "p5-mfr-5-3", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Multiplier des dixièmes par des dixièmes" },
+  { "id": "p5-mfr-5-4", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Utiliser le modèle de l'aire du rectangle pour multiplier des nombres décimaux" },
+  { "id": "p5-mfr-5-5", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Multiplier des nombres décimaux jusqu'aux centièmes près" },
+  { "id": "p5-mfr-5-6", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Multiplier des nombres décimaux jusqu'aux millièmes près" },
+  { "id": "p5-mfr-5-7", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Les nombres décimaux et le système métrique" },
+  { "id": "p5-mfr-5-8", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Mesure, nombres décimaux et puissances de dix" },
+  { "id": "p5-mfr-5-9", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Résoudre des situations-problèmes à plusieurs étapes" },
+  { "id": "p5-mfr-5-10", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Diviser par puissances de dix" },
+  { "id": "p5-mfr-5-11", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Modèles et relations avec des puissances de dix" },
+  { "id": "p5-mfr-5-12", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Diviser des nombres décimaux par des nombres entiers" },
+  { "id": "p5-mfr-5-13", "file": "p5-mfr-u5.js", "unit": "Unité 5 : Multiplication et division avec des décimaux", "title": "Diviser deux nombres décimaux" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/math_fr"] = LESSONS["p5/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
   }
 })();
