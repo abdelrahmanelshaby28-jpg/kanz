@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227az";
+window.BUILD = "20261227ba";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9316,6 +9316,30 @@ window.CATALOG = [
   var rows = [
   { "id": "p3-mfr-7-1", "file": "p3-mfr-u7.js", "unit": "Chapitre 7 : Calcul Mental", "title": "Calcul Mental pour L'Addition" },
   { "id": "p3-mfr-7-2", "file": "p3-mfr-u7.js", "unit": "Chapitre 7 : Calcul Mental", "title": "Calcul Mental pour La Soustraction" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p3/math_fr"] = LESSONS["p3/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p3/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p3/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p3 — رياضيات بالفرنساوي (Math FR) · chapitre 8 ===== */
+(function () {
+  var rows = [
+  { "id": "p3-mfr-8-1", "file": "p3-mfr-u8.js", "unit": "Chapitre 8 : Division avec restes", "title": "Division avec un reste (Rappel)" },
+  { "id": "p3-mfr-8-2", "file": "p3-mfr-u8.js", "unit": "Chapitre 8 : Division avec restes", "title": "Vérifier la Réponse" },
+  { "id": "p3-mfr-8-3", "file": "p3-mfr-u8.js", "unit": "Chapitre 8 : Division avec restes", "title": "Utilisation de la Division avec un reste (Partie 1)" },
+  { "id": "p3-mfr-8-4", "file": "p3-mfr-u8.js", "unit": "Chapitre 8 : Division avec restes", "title": "Utilisation de la Division avec un reste (Partie 2)" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
   if (!g) return;
