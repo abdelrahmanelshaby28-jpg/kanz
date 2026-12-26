@@ -202,6 +202,20 @@
     if (q.kind === 'initial') {
       return '<div class="prompt"><img src="' + (q.promptImg || img(q.word)) + '" alt=""></div>';
     }
+    /* a count round: the same picture repeated as many times as the child has
+       to count. The number itself is never written above; it is the answer. */
+    if (q.kind === 'count') {
+      var n = q.n || 0;
+      /* the pictures are laid out to fit the card: two columns while there are
+         few, three when the child has to count further, and every cell is sized
+         from the number of rows so nothing spills out of the box */
+      var cols = n <= 4 ? 2 : (n <= 6 ? 3 : 5);
+      var rows = Math.ceil(n / cols) || 1;
+      var st = 'width:calc((100% - ' + (cols - 1) * 4 + 'px)/' + cols + ');height:calc((100% - ' + (rows - 1) * 4 + 'px)/' + rows + ')';
+      var cells = '';
+      for (var k = 0; k < n; k++) cells += '<img style="' + st + '" src="' + img(q.word) + '" alt="">';
+      return '<div class="prompt count" data-n="' + n + '">' + cells + '</div>';
+    }
     var w = q.word || '';
     /* a long word must not spill out of the card: the size follows the length */
     var fs = Math.max(30, Math.min(104, Math.floor(700 / Math.max(1, w.length))));
@@ -228,6 +242,17 @@
 
   function choiceHTML(c, i, q) {
     var inner;
+    /* a word tile: the choice is a word to read, with no picture of its own.
+       Days of the week have nothing to photograph, so the card is the word. */
+    if (c.text) {
+      return '<button class="tile txt" type="button" data-i="' + i + '" aria-label="' + c.text + '">' +
+        '<span class="art"><span class="textword">' + c.text + '</span></span></button>';
+    }
+    /* a number tile: the numeral is the whole card, nothing is written under it */
+    if (c.n != null) {
+      return '<button class="tile num" type="button" data-i="' + i + '" aria-label="' + c.n + '">' +
+        '<span class="art"><span class="bignum">' + c.n + '</span></span></button>';
+    }
     if (c.img) inner = '<img src="' + c.img + '" alt="">';
     else if (c.colour) inner = '<span class="swatch" style="background:' + colourOf(c.colour) + '"></span>';
     else if (c.letter) inner = '<span class="big-letter">' + c.letter + '</span>';

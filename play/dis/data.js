@@ -12,9 +12,9 @@
   var BASE = '../';
 
   /* اختيار صورة: الكلمة، والصورة من المكتبة، وهل هي الإجابة */
-  function P(word, ok) {
+  function P(word, ok, label) {
     var e = g.KANZ_WORD(word);
-    return { word: word, label: word, img: BASE + e.file, ok: !!ok };
+    return { word: word, label: label || word, img: BASE + e.file, ok: !!ok };
   }
 
   /* ---------- kg1-dis-10  حديقة من الورق ---------- */
@@ -163,9 +163,9 @@
     lesson: '../../l/kg1-dis-11/',
     questions: [
       { kind: 'pick', promptWord: 'سعيد', caption: 'الوش ده مبسوط. مين الوش الخايف؟',
-        choices: [P('خائف', true), P('حزين'), P('غضب')] },
+        choices: [P('خائف', true), P('حزين'), P('غضب', false, 'غاضب')] },
       { kind: 'pick', promptWord: 'حزين', caption: 'الوش ده زعلان. مين الوش المبسوط؟',
-        choices: [P('سعيد', true), P('خائف'), P('غضب')] },
+        choices: [P('سعيد', true), P('خائف'), P('غضب', false, 'غاضب')] },
       { kind: 'pick', promptWord: 'لوحة', caption: 'اللوحة دي فيها إيه؟',
         choices: [P('كرسي', true), P('موز'), P('قطار')] },
       { kind: 'pick', promptWord: 'كرسي', caption: 'الكرسي ده في اللوحة. مين كمان في اللوحة؟',
