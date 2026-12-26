@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227at";
+window.BUILD = "20261227au";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9177,6 +9177,29 @@ window.CATALOG = [
   { "id": "p3-mfr-1-3", "file": "p3-mfr-u1.js", "unit": "Chapitre 1 : Règles de Multiplication", "title": "Multiplication par 10 et par 0 (Partie 1)" },
   { "id": "p3-mfr-1-4", "file": "p3-mfr-u1.js", "unit": "Chapitre 1 : Règles de Multiplication", "title": "Multiplication par 10 et par 0 (Partie 2)" },
   { "id": "p3-mfr-1-5", "file": "p3-mfr-u1.js", "unit": "Chapitre 1 : Règles de Multiplication", "title": "Trouver le nombre manquant" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p3/math_fr"] = LESSONS["p3/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p3/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p3/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p3 — رياضيات بالفرنساوي (Math FR) · chapitre 2 ===== */
+(function () {
+  var rows = [
+  { "id": "p3-mfr-2-1", "file": "p3-mfr-u2.js", "unit": "Chapitre 2 : Temps et Durée", "title": "Trouver le Temps Avant et Après (Partie 1)" },
+  { "id": "p3-mfr-2-2", "file": "p3-mfr-u2.js", "unit": "Chapitre 2 : Temps et Durée", "title": "Trouver l'Heure Avant et Après (Partie 2)" },
+  { "id": "p3-mfr-2-3", "file": "p3-mfr-u2.js", "unit": "Chapitre 2 : Temps et Durée", "title": "Unités de Temps Plus Courtes" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
   if (!g) return;
