@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227g";
+window.BUILD = "20261227h";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7859,9 +7859,9 @@ window.CATALOG = [
   sub.lessons = cur;
 })();
 
-/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٤) ===== */
+/* ===== أولى إعدادي — اللغة الفرنسية (الموديولات ١-٥) ===== */
 // أولى إعدادي — اللغة الفرنسية، الترم الأول (30 درسًا، 100 سؤال لكل درس)
-// الدفعة الحالية: الموديولات ١-٤ (٢٠ درس). الباقي ٥-٦ هيتضاف بنفس الشكل.
+// الدفعة الحالية: الموديولات ١-٥ (٢٥ درس). الباقي موديول ٦ هيتضاف بنفس الشكل.
 (function () {
   const rows = [
   {
@@ -7983,6 +7983,36 @@ window.CATALOG = [
     "file": "m1-fr-4-5.js",
     "unit": "Module 4 : Bienvenue dans mon collège !",
     "title": "Module 4 – Leçon 5 : Le collège en France et en Égypte"
+  },
+  {
+    "id": "m1-fr-5-1",
+    "file": "m1-fr-5-1.js",
+    "unit": "Module 5 : J'aime le sport !",
+    "title": "Module 5 – Leçon 1 : Tu aimes le foot ?"
+  },
+  {
+    "id": "m1-fr-5-2",
+    "file": "m1-fr-5-2.js",
+    "unit": "Module 5 : J'aime le sport !",
+    "title": "Module 5 – Leçon 2 : Les couleurs"
+  },
+  {
+    "id": "m1-fr-5-3",
+    "file": "m1-fr-5-3.js",
+    "unit": "Module 5 : J'aime le sport !",
+    "title": "Module 5 – Leçon 3 : J'aime… Je n'aime pas…"
+  },
+  {
+    "id": "m1-fr-5-4",
+    "file": "m1-fr-5-4.js",
+    "unit": "Module 5 : J'aime le sport !",
+    "title": "Module 5 – Leçon 4 : Je préfère…"
+  },
+  {
+    "id": "m1-fr-5-5",
+    "file": "m1-fr-5-5.js",
+    "unit": "Module 5 : J'aime le sport !",
+    "title": "Module 5 – Leçon 5 : Les sports préférés des jeunes"
   }
 ];
   const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m1");
