@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261226v";
+window.BUILD = "20261226w";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7971,7 +7971,10 @@ window.CATALOG = [
   { "id": "p1-mfr-4-5", "file": "p1-mfr-u4.js", "unit": "Chapitre 4 : Soustraction", "title": "Créer des histoires de soustraction" },
   { "id": "p1-mfr-5-1", "file": "p1-mfr-u5.js", "unit": "Chapitre 5 : Comparer les longueurs", "title": "Lequel est le plus long ?" },
   { "id": "p1-mfr-5-2", "file": "p1-mfr-u5.js", "unit": "Chapitre 5 : Comparer les longueurs", "title": "Comment pouvons-nous mesurer ?" },
-  { "id": "p1-mfr-5-3", "file": "p1-mfr-u5.js", "unit": "Chapitre 5 : Comparer les longueurs", "title": "Comparons les longueurs" }  ];
+  { "id": "p1-mfr-5-3", "file": "p1-mfr-u5.js", "unit": "Chapitre 5 : Comparer les longueurs", "title": "Comparons les longueurs" },
+  { "id": "p1-mfr-6-1", "file": "p1-mfr-u6.js", "unit": "Chapitre 6 : Représenter les données", "title": "Représenter les données avec des images" },
+  { "id": "p1-mfr-6-2", "file": "p1-mfr-u6.js", "unit": "Chapitre 6 : Représenter les données", "title": "Ce que nous apprenons des résultats" },
+  { "id": "p1-mfr-6-3", "file": "p1-mfr-u6.js", "unit": "Chapitre 6 : Représenter les données", "title": "Comparons les résultats" }  ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p1"; })[0];
   if (!g) return;
   var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
