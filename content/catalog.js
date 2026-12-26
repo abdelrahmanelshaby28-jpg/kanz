@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227al";
+window.BUILD = "20261227am";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8677,5 +8677,204 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
+  }
+})();
+
+/* ===== تانية إعدادي — اللغة الفرنسية (الموديولات ١-٣) ===== */
+// تانية إعدادي — اللغة الفرنسية، الترم الأول (15 درسًا، 100 سؤال لكل درس)
+// الموديولات ١-٣ كاملة (١٥ درس / ١٥٠٠ سؤال).
+(function () {
+  const rows = [
+  {
+   "id": "m2-fr-1-1",
+   "file": "m2-fr-1-1.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 1 : Qu'est-ce que tu portes ?"
+  },
+  {
+   "id": "m2-fr-1-2",
+   "file": "m2-fr-1-2.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 2 : Porter, mettre, acheter"
+  },
+  {
+   "id": "m2-fr-1-3",
+   "file": "m2-fr-1-3.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 3 : Ce, cet, cette, ces"
+  },
+  {
+   "id": "m2-fr-1-4",
+   "file": "m2-fr-1-4.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 4 : Quel, quelle, quels, quelles"
+  },
+  {
+   "id": "m2-fr-1-5",
+   "file": "m2-fr-1-5.js",
+   "unit": "Module 1 : Mes vêtements",
+   "title": "Module 1 – Leçon 5 : Les vêtements des jeunes"
+  },
+  {
+   "id": "m2-fr-2-1",
+   "file": "m2-fr-2-1.js",
+   "unit": "Module 2 : Chez moi",
+   "title": "Module 2 – Leçon 1 : Voici ma maison !"
+  },
+  {
+   "id": "m2-fr-2-2",
+   "file": "m2-fr-2-2.js",
+   "unit": "Module 2 : Chez moi",
+   "title": "Module 2 – Leçon 2 : Les pièces et les meubles"
+  },
+  {
+   "id": "m2-fr-2-3",
+   "file": "m2-fr-2-3.js",
+   "unit": "Module 2 : Chez moi",
+   "title": "Module 2 – Leçon 3 : Comment est ta chambre ?"
+  },
+  {
+   "id": "m2-fr-2-4",
+   "file": "m2-fr-2-4.js",
+   "unit": "Module 2 : Chez moi",
+   "title": "Module 2 – Leçon 4 : Où est mon ballon ?"
+  },
+  {
+   "id": "m2-fr-2-5",
+   "file": "m2-fr-2-5.js",
+   "unit": "Module 2 : Chez moi",
+   "title": "Module 2 – Leçon 5 : La maison en France et en Égypte"
+  },
+  {
+   "id": "m2-fr-3-1",
+   "file": "m2-fr-3-1.js",
+   "unit": "Module 3 : Je prends le train pour Alexandrie",
+   "title": "Module 3 – Leçon 1 : J'habite au sud du Caire"
+  },
+  {
+   "id": "m2-fr-3-2",
+   "file": "m2-fr-3-2.js",
+   "unit": "Module 3 : Je prends le train pour Alexandrie",
+   "title": "Module 3 – Leçon 2 : J'habite au bord de la mer"
+  },
+  {
+   "id": "m2-fr-3-3",
+   "file": "m2-fr-3-3.js",
+   "unit": "Module 3 : Je prends le train pour Alexandrie",
+   "title": "Module 3 – Leçon 3 : Tu prends le train ou l'autocar ?"
+  },
+  {
+   "id": "m2-fr-3-4",
+   "file": "m2-fr-3-4.js",
+   "unit": "Module 3 : Je prends le train pour Alexandrie",
+   "title": "Module 3 – Leçon 4 : Le mail et le téléphone"
+  },
+  {
+   "id": "m2-fr-3-5",
+   "file": "m2-fr-3-5.js",
+   "unit": "Module 3 : Je prends le train pour Alexandrie",
+   "title": "Module 3 – Leçon 5 : Les villes et la géographie"
+  }
+];
+  const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m2");
+  if (!g) return;
+  let fr = g.subjects.find(s => s.id === "french");
+  if (!fr) { fr = { id: "french", ...SUBJECTS.french, lessons: [] }; g.subjects.push(fr); }
+  fr.lessons = fr.lessons || [];
+  const have = {};
+  fr.lessons.forEach(l => { have[l.id] = 1; });
+  rows.forEach(r => { if (!have[r.id]) fr.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/french"] = LESSONS["m2/french"] || [];
+    const have2 = {};
+    LESSONS["m2/french"].forEach(l => { have2[l.id] = 1; });
+    rows.forEach(r => { if (!have2[r.id]) LESSONS["m2/french"].push(r); });
+  }
+})();
+
+/* ===== m2 — مهارات الصناعة وريادة الأعمال ===== */
+(function () {
+  var rows = [
+  { "id": "m2-ind-1", "file": "m2-ind-1.js", "unit": "الترم الأول", "title": "الحفر على الخشب (المفهوم والأنواع والأدوات)" },
+  { "id": "m2-ind-2", "file": "m2-ind-2.js", "unit": "الترم الأول", "title": "أنشطة تطبيقية وممارسات عملية للحفر على الخشب" },
+  { "id": "m2-ind-3", "file": "m2-ind-3.js", "unit": "الترم الأول", "title": "مهارات إنتاج مشغولات الأركت" },
+  { "id": "m2-ind-4", "file": "m2-ind-4.js", "unit": "الترم الأول", "title": "أنشطة تقييمية على مهارات إنتاج مشغولات الأركت" },
+  { "id": "m2-ind-5", "file": "m2-ind-5.js", "unit": "الترم الأول", "title": "مواسير الصرف (المقاسات والخامات والأنواع)" },
+  { "id": "m2-ind-6", "file": "m2-ind-6.js", "unit": "الترم الأول", "title": "أنشطة وممارسات على أعمال السباكة في مجال الصرف" },
+  { "id": "m2-ind-7", "file": "m2-ind-7.js", "unit": "الترم الأول", "title": "أنشطة تقييمية على أعمال السباكة" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "industry"; })[0];
+  if (!s) { s = { id: "industry", name: "مهارات الصناعة وريادة الأعمال", icon: "🛠️", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/industry"] = LESSONS["m2/industry"] || [];
+    var have2 = {};
+    LESSONS["m2/industry"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/industry"].push(r); });
+  }
+})();
+
+/* ===== m2 — الإعلام التربوي ===== */
+(function () {
+  var rows = [
+  { "id": "m2-me-1", "file": "m2-me-1.js", "unit": "الترم الأول", "title": "التربية الإعلامية والإعلام التربوي" },
+  { "id": "m2-me-2", "file": "m2-me-2.js", "unit": "الترم الأول", "title": "الرأي والحقيقة: كيف تفرّق بينهما" },
+  { "id": "m2-me-3", "file": "m2-me-3.js", "unit": "الترم الأول", "title": "أخلاقيات الإعلام التربوي" },
+  { "id": "m2-me-4", "file": "m2-me-4.js", "unit": "الترم الأول", "title": "النشرة الإخبارية المدرسية المصورة" },
+  { "id": "m2-me-5", "file": "m2-me-5.js", "unit": "الترم الأول", "title": "المطوية: أنواعها وأجزاؤها وخطوات تصميمها" },
+  { "id": "m2-me-6", "file": "m2-me-6.js", "unit": "الترم الأول", "title": "الإخراج الصحفي وتنسيق العناصر الصحفية" },
+  { "id": "m2-me-7", "file": "m2-me-7.js", "unit": "الترم الأول", "title": "المجلة الطائرة: حين تطير الكلمات" },
+  { "id": "m2-me-8", "file": "m2-me-8.js", "unit": "الترم الأول", "title": "الاستفادة من الذكاء الاصطناعي في الإعلام التربوي" },
+  { "id": "m2-me-9", "file": "m2-me-9.js", "unit": "الترم الأول", "title": "الحملة الإعلامية وتغيير السلوك" },
+  { "id": "m2-me-10", "file": "m2-me-10.js", "unit": "الترم الأول", "title": "المعارض الصحفية: أنواعها وخطوات إعدادها" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "media"; })[0];
+  if (!s) { s = { id: "media", name: "الإعلام التربوي", icon: "📰", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/media"] = LESSONS["m2/media"] || [];
+    var have2 = {};
+    LESSONS["m2/media"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/media"].push(r); });
+  }
+})();
+
+/* ===== m3 — الإعلام التربوي ===== */
+(function () {
+  var rows = [
+  { "id": "m3-me-1", "file": "m3-me-1.js", "unit": "الترم الأول", "title": "التغطية الإعلامية: نقل أم تأثير" },
+  { "id": "m3-me-2", "file": "m3-me-2.js", "unit": "الترم الأول", "title": "الكابشن: مفتاح لفهم الصورة" },
+  { "id": "m3-me-3", "file": "m3-me-3.js", "unit": "الترم الأول", "title": "البيان الإعلامي: وسيلة تواصل رسمية" },
+  { "id": "m3-me-4", "file": "m3-me-4.js", "unit": "الترم الأول", "title": "المؤتمر الصحفي: خلف ميكروفونات الإعلام" },
+  { "id": "m3-me-5", "file": "m3-me-5.js", "unit": "الترم الأول", "title": "الصالون الثقافي: مساحة للمعرفة وتبادل الأفكار" },
+  { "id": "m3-me-6", "file": "m3-me-6.js", "unit": "الترم الأول", "title": "القصة الإذاعية الرمزية: أصوات تحمل رمزًا خلف الكلمات" },
+  { "id": "m3-me-7", "file": "m3-me-7.js", "unit": "الترم الأول", "title": "إخراج الصورة الصحفية بالصحف الحائطية" },
+  { "id": "m3-me-8", "file": "m3-me-8.js", "unit": "الترم الأول", "title": "الخبر العاجل: وردنا الآن" },
+  { "id": "m3-me-9", "file": "m3-me-9.js", "unit": "الترم الأول", "title": "المنصات الإعلامية: منصتك.. صوتك.. وقصتك" },
+  { "id": "m3-me-10", "file": "m3-me-10.js", "unit": "الترم الأول", "title": "افتتاحية العدد: همس البداية" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "media"; })[0];
+  if (!s) { s = { id: "media", name: "الإعلام التربوي", icon: "📰", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/media"] = LESSONS["m3/media"] || [];
+    var have2 = {};
+    LESSONS["m3/media"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/media"].push(r); });
   }
 })();
