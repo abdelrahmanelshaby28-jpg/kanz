@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227av";
+window.BUILD = "20261227aw";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9224,6 +9224,30 @@ window.CATALOG = [
   { "id": "p3-mfr-3-2", "file": "p3-mfr-u3.js", "unit": "Chapitre 3 : La Division", "title": "Le partage et la Division" },
   { "id": "p3-mfr-3-3", "file": "p3-mfr-u3.js", "unit": "Chapitre 3 : La Division", "title": "Scénarios pour La Division" },
   { "id": "p3-mfr-3-4", "file": "p3-mfr-u3.js", "unit": "Chapitre 3 : La Division", "title": "Division pour Comparer" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p3/math_fr"] = LESSONS["p3/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p3/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p3/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p3 — رياضيات بالفرنساوي (Math FR) · chapitre 4 ===== */
+(function () {
+  var rows = [
+  { "id": "p3-mfr-4-1", "file": "p3-mfr-u4.js", "unit": "Chapitre 4 : Addition et Soustraction", "title": "Addition des nombres de 3 chiffres et de 4 chiffres" },
+  { "id": "p3-mfr-4-2", "file": "p3-mfr-u4.js", "unit": "Chapitre 4 : Addition et Soustraction", "title": "Soustraction des nombres de 3 et de 4 chiffres (Partie 1)" },
+  { "id": "p3-mfr-4-3", "file": "p3-mfr-u4.js", "unit": "Chapitre 4 : Addition et Soustraction", "title": "Soustraction des nombres de 3 et de 4 chiffres (Partie 2)" },
+  { "id": "p3-mfr-4-4", "file": "p3-mfr-u4.js", "unit": "Chapitre 4 : Addition et Soustraction", "title": "Addition et Soustraction" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
   if (!g) return;
