@@ -1341,10 +1341,13 @@
     lesson: '../../l/kg2-en-u3/',
     questions: [
       { kind: 'letter', letter: 'O', choices: [W('orange', true), W('bag'), W('leg')] },
-      { kind: 'letter', letter: 'B', choices: [W('bag', true), W('flag'), W('orange')] },
-      { kind: 'letter', letter: 'F', choices: [W('flag', true), W('bus'), W('leg')] },
       { kind: 'letter', letter: 'L', choices: [W('leg', true), W('bag'), W('flag')] },
-      { kind: 'text', word: 'Today is Sunday', choices: [{ text: 'Monday', ok: true }, { text: 'Friday' }, { text: 'Tuesday' }] }
+      { kind: 'text', word: 'Today is Sunday. What day is tomorrow?',
+        choices: [{ text: 'Monday', ok: true }, { text: 'Saturday' }, { text: 'Tuesday' }] },
+      { kind: 'text', word: 'Today is Wednesday. What day was yesterday?',
+        choices: [{ text: 'Tuesday', ok: true }, { text: 'Thursday' }, { text: 'Monday' }] },
+      { kind: 'text', word: 'Which day comes before Monday?',
+        choices: [{ text: 'Sunday', ok: true }, { text: 'Tuesday' }, { text: 'Saturday' }] }
     ]
   });
 })(typeof window !== 'undefined' ? window : globalThis);

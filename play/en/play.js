@@ -217,8 +217,17 @@
       return '<div class="prompt count" data-n="' + n + '">' + cells + '</div>';
     }
     var w = q.word || '';
-    /* a long word must not spill out of the card: the size follows the length */
-    var fs = Math.max(30, Math.min(104, Math.floor(700 / Math.max(1, w.length))));
+    /* a long word must not spill out of the card: the size follows the length.
+       A days question is a whole sentence, so it shrinks further and still
+       stays on one line. */
+    var fs = q.kind === 'text'
+      ? Math.max(15, Math.min(30, Math.floor(640 / Math.max(1, w.length))))
+      : Math.max(30, Math.min(104, Math.floor(700 / Math.max(1, w.length))));
+    /* a days question is a sentence: it may take two lines rather than run off
+       the card, and the last word is never cut */
+    if (q.kind === 'text') {
+      return '<div class="prompt"><span class="qtext" style="font-size:' + fs + 'px">' + w + '</span></div>';
+    }
     return '<div class="prompt"><span class="bigword" style="font-size:' + fs + 'px">' + w + '</span></div>';
   }
 

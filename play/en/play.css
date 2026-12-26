@@ -232,7 +232,7 @@ html.still *{animation:none !important; transition:none !important}
 
 /* ---------- the prompt of an English round ----------
    A word, a letter, or the colour itself. Nothing else sits in the card. */
-.prompt .bigword{position:relative; display:inline-block; white-space:nowrap; font-size:clamp(52px,13vh,104px); font-weight:800; letter-spacing:1px; line-height:1; color:var(--ink)}
+.prompt .bigword{position:relative; z-index:1; display:inline-block; white-space:nowrap; font-size:clamp(52px,13vh,104px); font-weight:800; letter-spacing:1px; line-height:1; color:var(--ink)}
 .prompt .bigletter{position:relative; font-size:clamp(96px,25vh,190px); font-weight:800; line-height:.9; color:var(--primary);
   text-shadow:0 8px 0 rgba(108,60,233,.14)}
 .prompt .swatch{position:relative; width:clamp(92px,22vh,168px); aspect-ratio:1; border-radius:50%;
@@ -279,3 +279,7 @@ html.still *{animation:none !important; transition:none !important}
 .tile.txt .textword{font-size:clamp(13px,2.6dvh,20px); font-weight:700; line-height:1.15; color:#2b2140; text-align:center;
   max-width:100%; overflow-wrap:anywhere; hyphens:auto}
 .tile.txt.revealed .textword{color:#17a673}
+
+/* ---------- a sentence prompt: it wraps instead of running off the card ---------- */
+.prompt .qtext{position:relative; z-index:1; display:block; max-width:100%; padding:0 14px; text-align:center; line-height:1.3;
+  font-weight:800; color:#2b2140; white-space:normal; overflow-wrap:break-word; box-sizing:border-box}
