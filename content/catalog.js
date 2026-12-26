@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ac";
+window.BUILD = "20261227ad";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8310,6 +8310,37 @@ window.CATALOG = [
   { "id": "p4-mfr-6-4", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Identification des multiples de nombres entiers" },
   { "id": "p4-mfr-6-5", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Multiples communs" },
   { "id": "p4-mfr-6-6", "file": "p4-mfr-u6.js", "unit": "Unité 6 : Comprendre les facteurs", "title": "Relations entre les facteurs et les multiples" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/math_fr"] = LESSONS["p4/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p4/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p4 — رياضيات بالفرنساوي (Math FR) · unité 7 ===== */
+(function () {
+  var rows = [
+  { "id": "p4-mfr-7-1", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "La stratégie de modèle de l'aire" },
+  { "id": "p4-mfr-7-2", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "La propriété distributive" },
+  { "id": "p4-mfr-7-3", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "L'algorithme des produits partiels" },
+  { "id": "p4-mfr-7-4", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "Multiplication à un chiffre" },
+  { "id": "p4-mfr-7-5", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "Multiplication à deux chiffres de 10" },
+  { "id": "p4-mfr-7-6", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "Explorer les restes" },
+  { "id": "p4-mfr-7-7", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "Modèle de la division" },
+  { "id": "p4-mfr-7-8", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "Modèle de l'aire et la division" },
+  { "id": "p4-mfr-7-9", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "L'algorithme des quotients partiels" },
+  { "id": "p4-mfr-7-10", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "L'algorithme de division standard" },
+  { "id": "p4-mfr-7-11", "file": "p4-mfr-u7.js", "unit": "Unité 7 : Division par 1 chiffre", "title": "Division et multiplication" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
   if (!g) return;
