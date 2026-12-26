@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261226z";
+window.BUILD = "20261227a";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8008,4 +8008,32 @@ window.CATALOG = [
       g.subjects = g.subjects.filter(function (x) { return x.lessons && x.lessons.length; });
     });
   });
+})();
+
+/* ===== p4 — رياضيات بالفرنساوي (Math FR) · block p4 ===== */
+(function () {
+  var rows = [
+  { "id": "p4-mfr-1-1", "file": "p4-mfr-u1.js", "unit": "Unité 1 : La valeur de position", "title": "Les grands nombres" },
+  { "id": "p4-mfr-1-2", "file": "p4-mfr-u1.js", "unit": "Unité 1 : La valeur de position", "title": "Changer les valeurs de position" },
+  { "id": "p4-mfr-1-3", "file": "p4-mfr-u1.js", "unit": "Unité 1 : La valeur de position", "title": "De nombreuses façons d'écrire les nombres" },
+  { "id": "p4-mfr-1-4", "file": "p4-mfr-u1.js", "unit": "Unité 1 : La valeur de position", "title": "Composer et décomposer" },
+  { "id": "p4-mfr-1-5", "file": "p4-mfr-u1.js", "unit": "Unité 1 : La valeur de position", "title": "La comparaison de grands nombres" },
+  { "id": "p4-mfr-1-6", "file": "p4-mfr-u1.js", "unit": "Unité 1 : La valeur de position", "title": "Comparer des nombres sous plusieurs formes" },
+  { "id": "p4-mfr-1-7", "file": "p4-mfr-u1.js", "unit": "Unité 1 : La valeur de position", "title": "Nombres croissants et décroissants" },
+  { "id": "p4-mfr-1-8", "file": "p4-mfr-u1.js", "unit": "Unité 1 : La valeur de position", "title": "Règles de faire une approximation des nombres" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/math_fr"] = LESSONS["p4/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p4/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/math_fr"].push(r); });
+  }
 })();
