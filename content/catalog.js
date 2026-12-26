@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ai";
+window.BUILD = "20261227aj";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8539,5 +8539,60 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["m2/libraries"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/libraries"].push(r); });
+  }
+})();
+
+/* ===== p5 — رياضيات بالفرنساوي (Math FR) · unité 3 ===== */
+(function () {
+  var rows = [
+  { "id": "p5-mfr-3-1", "file": "p5-mfr-u3.js", "unit": "Unité 3 : Modèles pour la multiplication", "title": "Utiliser le modèle de l'aire du rectangle pour multiplier" },
+  { "id": "p5-mfr-3-2", "file": "p5-mfr-u3.js", "unit": "Unité 3 : Modèles pour la multiplication", "title": "La propriété de distributivité de la multiplication" },
+  { "id": "p5-mfr-3-3", "file": "p5-mfr-u3.js", "unit": "Unité 3 : Modèles pour la multiplication", "title": "La multiplication des nombres composé de deux chiffres en utilisant l'algorithme standard" },
+  { "id": "p5-mfr-3-4", "file": "p5-mfr-u3.js", "unit": "Unité 3 : Modèles pour la multiplication", "title": "Multiplication de nombres à plusieurs chiffres" },
+  { "id": "p5-mfr-3-5", "file": "p5-mfr-u3.js", "unit": "Unité 3 : Modèles pour la multiplication", "title": "Problèmes de multiplication dans le monde réel" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/math_fr"] = LESSONS["p5/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
+  }
+})();
+
+/* ===== m3 — المكتبات ومهارات البحث (الترم الأول) ===== */
+(function () {
+  var rows = [
+  { "id": "m3-lib-1", "file": "m3-lib-1.js", "unit": "الترم الأول", "title": "الفرق بين الملخص والمستخلص" },
+  { "id": "m3-lib-2", "file": "m3-lib-2.js", "unit": "الترم الأول", "title": "ملخص ومستخلص يكشفان خطورة إهدار المال العام" },
+  { "id": "m3-lib-3", "file": "m3-lib-3.js", "unit": "الترم الأول", "title": "كن باحثًا.. اصنع فكرتك" },
+  { "id": "m3-lib-4", "file": "m3-lib-4.js", "unit": "الترم الأول", "title": "ابحث عن الذكاء الاصطناعي" },
+  { "id": "m3-lib-5", "file": "m3-lib-5.js", "unit": "الترم الأول", "title": "منصات المعرفة" },
+  { "id": "m3-lib-6", "file": "m3-lib-6.js", "unit": "الترم الأول", "title": "رحلة المعرفة عبر المنصات" },
+  { "id": "m3-lib-7", "file": "m3-lib-7.js", "unit": "الترم الأول", "title": "تنظيم المعلومات مهارة أساسية للفهم الجيد" },
+  { "id": "m3-lib-8", "file": "m3-lib-8.js", "unit": "الترم الأول", "title": "من الفكرة إلى المعرفة" },
+  { "id": "m3-lib-9", "file": "m3-lib-9.js", "unit": "الترم الأول", "title": "أدوات جوجل المجانية" },
+  { "id": "m3-lib-10", "file": "m3-lib-10.js", "unit": "الترم الأول", "title": "تطبيق أدوات جوجل المجانية" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "libraries"; })[0];
+  if (!s) { s = { id: "libraries", name: "المكتبات ومهارات البحث", icon: "📚", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/libraries"] = LESSONS["m3/libraries"] || [];
+    var have2 = {};
+    LESSONS["m3/libraries"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/libraries"].push(r); });
   }
 })();
