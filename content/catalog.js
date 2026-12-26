@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227f";
+window.BUILD = "20261227g";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8157,6 +8157,33 @@ window.CATALOG = [
   { "id": "p4-mfr-4-2", "file": "p4-mfr-u4.js", "unit": "Unité 4 : Aire et périmètre", "title": "Trouver l'aire" },
   { "id": "p4-mfr-4-3", "file": "p4-mfr-u4.js", "unit": "Unité 4 : Aire et périmètre", "title": "Dimensions inconnues" },
   { "id": "p4-mfr-4-4", "file": "p4-mfr-u4.js", "unit": "Unité 4 : Aire et périmètre", "title": "Formes complexes" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/math_fr"] = LESSONS["p4/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p4/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p4 — رياضيات بالفرنساوي (Math FR) · block p4 ===== */
+(function () {
+  var rows = [
+  { "id": "p4-mfr-5-1", "file": "p4-mfr-u5.js", "unit": "Unité 5 : La multiplication en tant que relation", "title": "Comparaison des nombres en utilisant la multiplication" },
+  { "id": "p4-mfr-5-2", "file": "p4-mfr-u5.js", "unit": "Unité 5 : La multiplication en tant que relation", "title": "Création d'équation de comparaison multiplicative" },
+  { "id": "p4-mfr-5-3", "file": "p4-mfr-u5.js", "unit": "Unité 5 : La multiplication en tant que relation", "title": "Résolution d'équation de comparaison multiplicative" },
+  { "id": "p4-mfr-5-4", "file": "p4-mfr-u5.js", "unit": "Unité 5 : La multiplication en tant que relation", "title": "Propriété commutative de multiplication" },
+  { "id": "p4-mfr-5-5", "file": "p4-mfr-u5.js", "unit": "Unité 5 : La multiplication en tant que relation", "title": "La propriété d'identité et la propriété de zéro de multiplication" },
+  { "id": "p4-mfr-5-6", "file": "p4-mfr-u5.js", "unit": "Unité 5 : La multiplication en tant que relation", "title": "Propriété associative de la multiplication" },
+  { "id": "p4-mfr-5-7", "file": "p4-mfr-u5.js", "unit": "Unité 5 : La multiplication en tant que relation", "title": "Application de modèles dans la multiplication" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
   if (!g) return;
