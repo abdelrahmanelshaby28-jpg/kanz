@@ -223,4 +223,30 @@
       { kind: 'word', word: 'juice', choices: [W('juice', true), W('apple'), W('tree')] }
     ]
   });
+  /* ---------- kg2-en-6  Animals ---------- */
+  L.push({
+    id: 'kg2-en-6',
+    title: 'Animals',
+    lesson: '../../l/kg2-en-6/',
+    questions: [
+      { kind: 'word', word: 'owl', choices: [W('owl', true), W('hen'), W('cow')] },
+      { kind: 'word', word: 'duck', choices: [W('duck', true), W('hen'), W('monkey')] },
+      { kind: 'word', word: 'horse', choices: [W('horse', true), W('rabbit'), W('snake')] },
+      { kind: 'word', word: 'bee', choices: [W('bee', true), W('giraffe'), W('lion')] },
+      { kind: 'word', word: 'cat', choices: [W('cat', true), W('horse'), W('cow')] }
+    ]
+  });
+  /* ---------- kg1-en-17  Review units 1-4 (Term 2) ---------- */
+  L.push({
+    id: 'kg1-en-17',
+    title: 'Review units 1–4 (Term 2)',
+    lesson: '../../l/kg1-en-17/',
+    questions: [
+      { kind: 'word', word: 'grapes', choices: [W('grapes', true), W('fork'), W('umbrella')] },
+      { kind: 'word', word: 'orange', choices: [W('orange', true), W('fork'), W('grapes')] },
+      { kind: 'word', word: 'lion', choices: [W('lion', true), W('orange'), W('fork')] },
+      { kind: 'word', word: 'umbrella', choices: [W('umbrella', true), W('fox'), W('fork')] },
+      { kind: 'word', word: 'whale', choices: [W('whale', true), W('lion'), W('fox')] }
+    ]
+  });
 })(typeof window !== 'undefined' ? window : globalThis);

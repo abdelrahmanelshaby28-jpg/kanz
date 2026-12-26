@@ -16,6 +16,22 @@
  */
 window.KANZ_MATH = {
   build: '20261225m1',
+  syms: {
+    p0: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"17\" fill=\"#e53935\"/></svg>",
+    p1: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"32\" height=\"32\" rx=\"4\" fill=\"#1e88e5\"/></svg>",
+    p2: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><polygon points=\"22,3 27.6,15.6 41,17.1 31,26.4 33.6,40 22,33.2 10.4,40 13,26.4 3,17.1 16.4,15.6\" fill=\"#fdd835\"/></svg>",
+    p3: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><polygon points=\"22,4 40,38 4,38\" fill=\"#43a047\"/></svg>",
+    p4: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><polygon points=\"22,3 41,22 22,41 3,22\" fill=\"#8e24aa\"/></svg>",
+    p5: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"15\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"7\"/></svg>",
+    p6: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"17\" fill=\"#e53935\"/></svg>",
+    p7: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"32\" height=\"32\" rx=\"4\" fill=\"#1e88e5\"/></svg>",
+    p8: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><polygon points=\"22,3 27.6,15.6 41,17.1 31,26.4 33.6,40 22,33.2 10.4,40 13,26.4 3,17.1 16.4,15.6\" fill=\"#fdd835\"/></svg>",
+    p9: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><polygon points=\"22,4 40,38 4,38\" fill=\"#43a047\"/></svg>",
+    p10: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><polygon points=\"22,3 41,22 22,41 3,22\" fill=\"#8e24aa\"/></svg>",
+    p11: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"15\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"7\"/></svg>",
+    p12: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"17\" fill=\"#e53935\"/></svg>",
+    p13: "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"32\" height=\"32\" rx=\"4\" fill=\"#1e88e5\"/></svg>"
+  },
   objects: {
     apple: { file: 'img/apple.png', ar: 'تفاحة' },
     ball: { file: 'img/ball.png', ar: 'كرة' },
@@ -37,6 +53,10 @@ window.KANZ_MATH = {
     turtle: { file: 'img/turtle.png', ar: 'سلحفاة' }
   },
   shapes: {
+    "circle": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><circle cx=\"22\" cy=\"22\" r=\"18\" fill=\"#43a047\"/></svg>",
+    "rectangle": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><rect x=\"2\" y=\"11\" width=\"40\" height=\"22\" fill=\"#fdd835\"/></svg>",
+    "square": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><rect x=\"5\" y=\"5\" width=\"34\" height=\"34\" fill=\"#e53935\"/></svg>",
+    "triangle": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><polygon points=\"22,3 41,40 3,40\" fill=\"#e53935\"/></svg>",
     "دائرة": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><circle cx=\"22\" cy=\"22\" r=\"18\" fill=\"#fdd835\"/></svg>",
     "مثلث": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><polygon points=\"22,3 41,40 3,40\" fill=\"#8e24aa\"/></svg>",
     "مربع": "<svg width=\"44\" height=\"44\" viewBox=\"0 0 44 44\" style=\"vertical-align:middle\"><rect x=\"5\" y=\"5\" width=\"34\" height=\"34\" fill=\"#fdd835\"/></svg>",
@@ -93,6 +113,13 @@ window.KANZ_MATH = {
       { n: 10, obj: 'chick', opts: [10, 9, 8], from: '🐤' }
     ] },
     { id: 'kg2-ma-1', title: 'العددان ١ و ٢', lang: 'ar', rounds: [
+      { n: 1, obj: 'strawberry', opts: [1, 2, 3], from: '🍓' },
+      { n: 2, obj: 'chick', opts: [2, 1, 3], from: '🐤' },
+      { n: 1, obj: 'moon', opts: [1, 2, 3], from: '🌙' },
+      { n: 2, obj: 'ladybug', opts: [2, 1, 4], from: '🐞' },
+      { n: 1, obj: 'lemon', opts: [1, 2, 3], from: '🍋' }
+    ] },
+    { id: 'kg2-ma-6', title: 'العد والمقارنة حتى ١٠', lang: 'ar', rounds: [
       { n: 1, obj: 'strawberry', opts: [1, 2, 3], from: '🍓' },
       { n: 2, obj: 'chick', opts: [2, 1, 3], from: '🐤' },
       { n: 1, obj: 'moon', opts: [1, 2, 3], from: '🌙' },
@@ -159,11 +186,11 @@ window.KANZ_MATH = {
       { kind: 'count', n: 3, obj: 'star', opts: [3, 2, 4], from: '⭐' }
     ] },
     { id: 'kg1-ma-7', title: 'الأنماط', lang: 'ar', rounds: [
-      { kind: 'pattern', seq: ['⭐', '🍌', '⭐', '🍌', '⭐'], opts: ['🍌', '⭐', '🟡'], ans: '🍌' },
-      { kind: 'pattern', seq: ['🚗', '🔵', '🚗', '🔵', '🚗'], opts: ['🔵', '🚗', '🔴'], ans: '🔵' },
-      { kind: 'pattern', seq: ['🔴', '🟢', '🔴', '🟢', '🔴'], opts: ['🟢', '🔴', '🌸'], ans: '🟢' },
-      { kind: 'pattern', seq: ['🎈', '🟡', '🎈', '🟡', '🎈'], opts: ['🟡', '🎈', '🌸'], ans: '🟡' },
-      { kind: 'pattern', seq: ['🟢', '🍎', '🟢', '🍎', '🟢'], opts: ['🍎', '🟢', '🐱'], ans: '🍎' }
+      { kind: 'pattern', seq: ['p0', 'p1', 'p0', 'p1', 'p0'], opts: ['p1', 'p0', 'p2'], ans: 'p1' },
+      { kind: 'pattern', seq: ['p3', 'p4', 'p3', 'p4', 'p3'], opts: ['p4', 'p3', 'p5'], ans: 'p4' },
+      { kind: 'pattern', seq: ['p5', 'p6', 'p5', 'p6', 'p5'], opts: ['p6', 'p5', 'p7'], ans: 'p6' },
+      { kind: 'pattern', seq: ['p8', 'p2', 'p8', 'p2', 'p8'], opts: ['p2', 'p8', 'p7'], ans: 'p2' },
+      { kind: 'pattern', seq: ['p6', 'p9', 'p6', 'p9', 'p6'], opts: ['p9', 'p6', 'p10'], ans: 'p9' }
     ] },
     { id: 'kg1-ma-12', title: 'خط الأعداد', lang: 'ar', rounds: [
       { kind: 'seq', dir: 'after', from: 0, n: 1, opts: [1, 0, 2] },
@@ -173,11 +200,11 @@ window.KANZ_MATH = {
       { kind: 'seq', dir: 'after', from: 4, n: 5, opts: [5, 4, 6] }
     ] },
     { id: 'kg1-ma-13', title: 'الجمع على خط الأعداد (١–٥)', lang: 'ar', rounds: [
-      { kind: 'sum', a: 0, op: '+', b: 1, n: 1, opts: [1, 2, 0] },
-      { kind: 'sum', a: 0, op: '+', b: 2, n: 2, opts: [2, 3, 1] },
-      { kind: 'sum', a: 0, op: '+', b: 3, n: 3, opts: [3, 4, 2] },
-      { kind: 'sum', a: 0, op: '+', b: 4, n: 4, opts: [4, 5, 3] },
-      { kind: 'sum', a: 0, op: '+', b: 5, n: 5, opts: [5, 6, 4] }
+      { kind: 'sum', a: 0, op: '+', b: 1, n: 1, obj: 'apple', opts: [1, 2, 0] },
+      { kind: 'sum', a: 0, op: '+', b: 2, n: 2, obj: 'star', opts: [2, 3, 1] },
+      { kind: 'sum', a: 0, op: '+', b: 3, n: 3, obj: 'ball', opts: [3, 4, 2] },
+      { kind: 'sum', a: 0, op: '+', b: 4, n: 4, obj: 'apple', opts: [4, 5, 3] },
+      { kind: 'sum', a: 0, op: '+', b: 5, n: 5, obj: 'star', opts: [5, 6, 4] }
     ] },
     { id: 'kg1-ma-3', title: 'الأشكال الهندسية', lang: 'ar', rounds: [
       { kind: 'shape', ans: 'مستطيل', opts: ['مستطيل', 'دائرة', 'مربع'] },
@@ -186,25 +213,213 @@ window.KANZ_MATH = {
       { kind: 'shape', ans: 'مربع', opts: ['مربع', 'دائرة', 'مثلث'] }
     ] },
     { id: 'kg2-ma-8', title: 'الأنماط', lang: 'ar', rounds: [
-      { kind: 'pattern', seq: ['🍎', '🐶', '🍎', '🐶', '🍎'], opts: ['🐶', '🍎', '🚗'], ans: '🐶' },
-      { kind: 'pattern', seq: ['🍌', '🌸', '🍌', '🌸', '🍌'], opts: ['🌸', '🍌', '🌙'], ans: '🌸' },
-      { kind: 'pattern', seq: ['🚗', '🔵', '🚗', '🔵', '🚗'], opts: ['🔵', '🚗', '🐶'], ans: '🔵' },
-      { kind: 'pattern', seq: ['⭐', '🍌', '⭐', '🍌', '⭐'], opts: ['🍌', '⭐', '🌸'], ans: '🍌' },
-      { kind: 'pattern', seq: ['⚽', '🔴', '⚽', '🔴', '⚽'], opts: ['🔴', '⚽', '🌙'], ans: '🔴' }
+      { kind: 'pattern', seq: ['p9', 'p11', 'p9', 'p11', 'p9'], opts: ['p11', 'p9', 'p3'], ans: 'p11' },
+      { kind: 'pattern', seq: ['p1', 'p7', 'p1', 'p7', 'p1'], opts: ['p7', 'p1', 'p12'], ans: 'p7' },
+      { kind: 'pattern', seq: ['p3', 'p4', 'p3', 'p4', 'p3'], opts: ['p4', 'p3', 'p11'], ans: 'p4' },
+      { kind: 'pattern', seq: ['p0', 'p1', 'p0', 'p1', 'p0'], opts: ['p1', 'p0', 'p7'], ans: 'p1' },
+      { kind: 'pattern', seq: ['p13', 'p5', 'p13', 'p5', 'p13'], opts: ['p5', 'p13', 'p12'], ans: 'p5' }
+    ] },
+    { id: 'kg1-me-4', title: 'Shapes', lang: 'en', rounds: [
+      { kind: 'shape', ans: 'triangle', opts: ['triangle', 'circle', 'square'] },
+      { kind: 'shape', ans: 'square', opts: ['square', 'circle', 'triangle'] },
+      { kind: 'shape', ans: 'circle', opts: ['circle', 'square', 'triangle'] },
+      { kind: 'shape', ans: 'rectangle', opts: ['rectangle', 'circle', 'square'] }
+    ] },
+    { id: 'kg2-me-5', title: 'Shapes', lang: 'en', rounds: [
+      { kind: 'shape', ans: 'triangle', opts: ['triangle', 'circle', 'square'] },
+      { kind: 'shape', ans: 'square', opts: ['square', 'circle', 'triangle'] },
+      { kind: 'shape', ans: 'rectangle', opts: ['rectangle', 'circle', 'square'] },
+      { kind: 'shape', ans: 'circle', opts: ['circle', 'square', 'triangle'] }
+    ] },
+    { id: 'kg1-me-6', title: 'Patterns', lang: 'en', rounds: [
+      { kind: 'pattern', seq: ['p3', 'p4', 'p3', 'p4', 'p3'], opts: ['p4', 'p3', 'p5'], ans: 'p4' },
+      { kind: 'pattern', seq: ['p13', 'p5', 'p13', 'p5', 'p13'], opts: ['p5', 'p13', 'p4'], ans: 'p5' },
+      { kind: 'pattern', seq: ['p11', 'p3', 'p11', 'p3', 'p11'], opts: ['p3', 'p11', 'p13'], ans: 'p3' },
+      { kind: 'pattern', seq: ['p4', 'p0', 'p4', 'p0', 'p4'], opts: ['p0', 'p4', 'p9'], ans: 'p0' },
+      { kind: 'pattern', seq: ['p5', 'p6', 'p5', 'p6', 'p5'], opts: ['p6', 'p5', 'p2'], ans: 'p6' }
+    ] },
+    { id: 'kg2-me-6', title: 'Patterns', lang: 'en', rounds: [
+      { kind: 'pattern', seq: ['p11', 'p3', 'p11', 'p3', 'p11'], opts: ['p3', 'p11', 'p9'], ans: 'p3' },
+      { kind: 'pattern', seq: ['p7', 'p8', 'p7', 'p8', 'p7'], opts: ['p8', 'p7', 'p3'], ans: 'p8' },
+      { kind: 'pattern', seq: ['p6', 'p9', 'p6', 'p9', 'p6'], opts: ['p9', 'p6', 'p11'], ans: 'p9' },
+      { kind: 'pattern', seq: ['p10', 'p13', 'p10', 'p13', 'p10'], opts: ['p13', 'p10', 'p3'], ans: 'p13' },
+      { kind: 'pattern', seq: ['p13', 'p5', 'p13', 'p5', 'p13'], opts: ['p5', 'p13', 'p1'], ans: 'p5' }
+    ] },
+    { id: 'kg1-me-7', title: 'Adding', lang: 'en', rounds: [
+      { kind: 'sum', a: 3, op: '+', b: 4, n: 7, obj: 'apple', opts: [7, 10, 6] },
+      { kind: 'sum', a: 3, op: '+', b: 7, n: 10, obj: 'star', opts: [10, 8, 9] },
+      { kind: 'sum', a: 5, op: '+', b: 5, n: 10, obj: 'ball', opts: [10, 8, 7] },
+      { kind: 'sum', a: 2, op: '+', b: 7, n: 9, obj: 'apple', opts: [9, 10, 8] },
+      { kind: 'sum', a: 7, op: '+', b: 2, n: 9, obj: 'star', opts: [9, 8, 6] }
+    ] },
+    { id: 'kg1-me-14', title: 'Subtraction stories', lang: 'en', rounds: [
+      { kind: 'sum', a: 1, op: '-', b: 0, n: 1, obj: 'apple', opts: [1, 2, 0] },
+      { kind: 'sum', a: 1, op: '-', b: 1, n: 0, obj: 'star', opts: [0, 1, 2] },
+      { kind: 'sum', a: 2, op: '-', b: 0, n: 2, obj: 'ball', opts: [2, 3, 1] },
+      { kind: 'sum', a: 2, op: '-', b: 1, n: 1, obj: 'apple', opts: [1, 2, 0] },
+      { kind: 'sum', a: 2, op: '-', b: 2, n: 0, obj: 'star', opts: [0, 1, 2] }
+    ] },
+    { id: 'kg2-me-8', title: 'Addition to 20', lang: 'en', rounds: [
+      { kind: 'sum', a: 2, op: '+', b: 14, n: 16, obj: 'apple', opts: [16, 18, 17] },
+      { kind: 'sum', a: 8, op: '+', b: 9, n: 17, obj: 'ball', opts: [17, 19, 16] },
+      { kind: 'sum', a: 14, op: '+', b: 6, n: 20, obj: 'apple', opts: [20, 18, 19] },
+      { kind: 'sum', a: 2, op: '+', b: 1, n: 3, obj: 'star', opts: [3, 5, 2] }
+    ] },
+    { id: 'kg2-me-9', title: 'Subtraction to 20', lang: 'en', rounds: [
+      { kind: 'sum', a: 11, op: '-', b: 1, n: 10, obj: 'apple', opts: [10, 13, 11] },
+      { kind: 'sum', a: 13, op: '-', b: 1, n: 12, obj: 'star', opts: [12, 11, 10] },
+      { kind: 'sum', a: 12, op: '-', b: 7, n: 5, obj: 'ball', opts: [5, 3, 8] },
+      { kind: 'sum', a: 17, op: '-', b: 1, n: 16, obj: 'apple', opts: [16, 19, 14] },
+      { kind: 'sum', a: 10, op: '-', b: 4, n: 6, obj: 'star', opts: [6, 5, 7] }
+    ] },
+    { id: 'kg1-me-10', title: 'Making 10 and the ten-frame', lang: 'en', rounds: [
+      { kind: 'fill', k: 1, ans: 9, opts: [9, 8, 10] },
+      { kind: 'fill', k: 2, ans: 8, opts: [8, 7, 9] },
+      { kind: 'fill', k: 3, ans: 7, opts: [7, 6, 8] },
+      { kind: 'fill', k: 4, ans: 6, opts: [6, 5, 7] },
+      { kind: 'fill', k: 5, ans: 5, opts: [5, 4, 6] }
+    ] },
+    { id: 'kg1-me-15', title: 'Making 10 and the ten-frame', lang: 'en', rounds: [
+      { kind: 'fill', k: 1, ans: 9, opts: [9, 8, 10] },
+      { kind: 'fill', k: 2, ans: 8, opts: [8, 7, 9] },
+      { kind: 'fill', k: 3, ans: 7, opts: [7, 6, 8] },
+      { kind: 'fill', k: 4, ans: 6, opts: [6, 5, 7] },
+      { kind: 'fill', k: 5, ans: 5, opts: [5, 4, 6] }
+    ] },
+    { id: 'kg1-me-11', title: 'The number line', lang: 'en', rounds: [
+      { kind: 'seq', dir: 'after', from: 0, n: 1, opts: [1, 0, 2] },
+      { kind: 'seq', dir: 'after', from: 1, n: 2, opts: [2, 1, 3] },
+      { kind: 'seq', dir: 'after', from: 2, n: 3, opts: [3, 2, 4] },
+      { kind: 'seq', dir: 'after', from: 3, n: 4, opts: [4, 3, 5] },
+      { kind: 'seq', dir: 'after', from: 4, n: 5, opts: [5, 4, 6] }
+    ] },
+    { id: 'kg1-me-13', title: 'Adding on the number line (1–5)', lang: 'en', rounds: [
+      { kind: 'hop', from: 0, steps: 1, n: 1, opts: [1, 0, 2] },
+      { kind: 'hop', from: 0, steps: 2, n: 2, opts: [2, 1, 3] },
+      { kind: 'hop', from: 0, steps: 3, n: 3, opts: [3, 2, 4] },
+      { kind: 'hop', from: 0, steps: 4, n: 4, opts: [4, 3, 5] },
+      { kind: 'hop', from: 0, steps: 5, n: 5, opts: [5, 4, 6] }
+    ] },
+    { id: 'kg2-me-3', title: 'Numbers 11 to 20', lang: 'en', rounds: [
+      { kind: 'count', n: 12, obj: 'fish', opts: [12, 11, 10], from: '🐟' },
+      { kind: 'count', n: 15, obj: 'car', opts: [15, 14, 13], from: '🚗' },
+      { kind: 'count', n: 18, obj: 'butterfly', opts: [18, 17, 20], from: '🦋' },
+      { kind: 'count', n: 13, obj: 'ball', opts: [13, 12, 14], from: '⚽' }
+    ] },
+    { id: 'kg2-me-4', title: 'Counting and comparing', lang: 'en', rounds: [
+      { kind: 'count', n: 11, obj: 'gerbera', opts: [11, 10, 13], from: '🌸' },
+      { kind: 'count', n: 3, obj: 'butterfly', opts: [3, 2, 4], from: '🦋' },
+      { kind: 'count', n: 4, obj: 'cat', opts: [4, 3, 5], from: '🐱' },
+      { kind: 'count', n: 7, obj: 'chick', opts: [7, 6, 8], from: '🐤' },
+      { kind: 'count', n: 6, obj: 'grapes', opts: [6, 5, 7], from: '🍇' }
+    ] },
+    { id: 'kg2-me-12', title: 'Data: count and record', lang: 'en', rounds: [
+      { kind: 'count', n: 4, obj: 'apple', opts: [4, 3, 6], from: '🍎' },
+      { kind: 'count', n: 6, obj: 'ball', opts: [6, 5, 7], from: '⚽' },
+      { kind: 'count', n: 8, obj: 'gerbera', opts: [8, 7, 6], from: '🌸' },
+      { kind: 'count', n: 9, obj: 'star', opts: [9, 8, 10], from: '⭐' },
+      { kind: 'count', n: 10, obj: 'fish', opts: [10, 9, 8], from: '🐟' }
+    ] },
+    { id: 'kg2-me-7', title: 'Part and whole: numbers to 20', lang: 'en', rounds: [
+      { kind: 'part', a: 8, b: 6, n: 14, obj: 'apple', opts: [14, 11, 12] },
+      { kind: 'part', a: 5, b: 7, n: 12, obj: 'ball', opts: [12, 14, 11] },
+      { kind: 'part', a: 7, b: 9, n: 16, obj: 'star', opts: [16, 17, 18] },
+      { kind: 'part', a: 19, b: 1, n: 20, obj: 'apple', opts: [20, 17, 18] },
+      { kind: 'part', a: 7, b: 10, n: 17, obj: 'ball', opts: [17, 18, 15] }
+    ] },
+    { id: 'kg2-me-10', title: 'Word problems: imagine, draw, answer', lang: 'en', rounds: [
+      { kind: 'sum', a: 1, op: '+', b: 9, n: 10, obj: 'apple', opts: [10, 9, 11] },
+      { kind: 'sum', a: 3, op: '-', b: 2, n: 1, obj: 'star', opts: [1, 0, 3] },
+      { kind: 'sum', a: 4, op: '-', b: 1, n: 3, obj: 'ball', opts: [3, 2, 4] },
+      { kind: 'sum', a: 6, op: '-', b: 1, n: 5, obj: 'apple', opts: [5, 3, 7] },
+      { kind: 'sum', a: 8, op: '-', b: 2, n: 6, obj: 'star', opts: [6, 4, 3] }
+    ] },
+    { id: 'kg2-ma-20', title: 'البيانات: نعدّ ونسجّل', lang: 'ar', rounds: [
+      { kind: 'count', n: 4, obj: 'apple', opts: [4, 3, 5], from: '🍎' },
+      { kind: 'count', n: 6, obj: 'ball', opts: [6, 5, 7], from: '⚽' },
+      { kind: 'count', n: 8, obj: 'gerbera', opts: [8, 7, 6], from: '🌸' },
+      { kind: 'count', n: 9, obj: 'star', opts: [9, 8, 7], from: '⭐' },
+      { kind: 'count', n: 10, obj: 'fish', opts: [10, 9, 12], from: '🐟' }
+    ] },
+    { id: 'kg2-ma-18', title: 'المسائل اللفظية: تخيّل وارسم وأجب', lang: 'ar', rounds: [
+      { kind: 'sum', a: 1, op: '+', b: 6, n: 7, obj: 'apple', opts: [7, 6, 4] },
+      { kind: 'sum', a: 1, op: '+', b: 9, n: 10, obj: 'star', opts: [10, 11, 12] },
+      { kind: 'sum', a: 10, op: '-', b: 2, n: 8, obj: 'ball', opts: [8, 9, 5] },
+      { kind: 'sum', a: 9, op: '-', b: 1, n: 8, obj: 'apple', opts: [8, 7, 9] },
+      { kind: 'sum', a: 4, op: '-', b: 1, n: 3, obj: 'star', opts: [3, 2, 5] }
+    ] },
+    { id: 'kg1-ma-11', title: 'تكوين العدد ١٠ وإطار الخانات العشر', lang: 'ar', rounds: [
+      { kind: 'fill', k: 1, ans: 9, opts: [9, 8, 10] },
+      { kind: 'fill', k: 2, ans: 8, opts: [8, 7, 9] },
+      { kind: 'fill', k: 3, ans: 7, opts: [7, 6, 8] },
+      { kind: 'fill', k: 4, ans: 6, opts: [6, 5, 7] },
+      { kind: 'fill', k: 5, ans: 5, opts: [5, 4, 6] }
+    ] },
+    { id: 'kg1-ma-15', title: 'تكوين العدد ١٠ وإطار الخانات العشر', lang: 'ar', rounds: [
+      { kind: 'fill', k: 1, ans: 9, opts: [9, 8, 10] },
+      { kind: 'fill', k: 2, ans: 8, opts: [8, 7, 9] },
+      { kind: 'fill', k: 3, ans: 7, opts: [7, 6, 8] },
+      { kind: 'fill', k: 4, ans: 6, opts: [6, 5, 7] },
+      { kind: 'fill', k: 5, ans: 5, opts: [5, 4, 6] }
+    ] },
+    { id: 'kg2-ma-10', title: 'العددان ١١ و ١٢', lang: 'ar', rounds: [
+      { kind: 'tens', n: 11, unit: 1, opts: [1, 2, 3] },
+      { kind: 'tens', n: 12, unit: 2, opts: [2, 1, 4] },
+      { kind: 'count', n: 13, obj: 'car', opts: [13, 12, 11], from: '🚗' },
+      { kind: 'count', n: 13, obj: 'ball', opts: [13, 12, 11], from: '⚽' }
+    ] },
+    { id: 'kg2-ma-11', title: 'العددان ١٣ و ١٤', lang: 'ar', rounds: [
+      { kind: 'tens', n: 14, unit: 4, opts: [4, 3, 6] },
+      { kind: 'tens', n: 13, unit: 3, opts: [3, 4, 5] },
+      { kind: 'count', n: 15, obj: 'lemon', opts: [15, 14, 13], from: '🍋' }
+    ] },
+    { id: 'kg2-ma-12', title: 'العددان ١٥ و ١٦', lang: 'ar', rounds: [
+      { kind: 'tens', n: 15, unit: 5, opts: [5, 4, 6] },
+      { kind: 'tens', n: 16, unit: 6, opts: [6, 5, 3] },
+      { kind: 'count', n: 17, obj: 'chick', opts: [17, 16, 15], from: '🐤' }
+    ] },
+    { id: 'kg2-ma-13', title: 'العددان ١٧ و ١٨', lang: 'ar', rounds: [
+      { kind: 'tens', n: 18, unit: 8, opts: [8, 7, 9] },
+      { kind: 'tens', n: 17, unit: 7, opts: [7, 6, 5] },
+      { kind: 'count', n: 19, obj: 'gerbera', opts: [19, 18, 17], from: '🌸' },
+      { kind: 'count', n: 19, obj: 'cat', opts: [19, 18, 17], from: '🐱' }
+    ] },
+    { id: 'kg2-ma-14', title: 'العددان ١٩ و ٢٠', lang: 'ar', rounds: [
+      { kind: 'tens', n: 19, unit: 9, opts: [9, 8, 7] },
+      { kind: 'count', n: 20, obj: 'grapes', opts: [20, 19, 18], from: '🍇' },
+      { kind: 'count', n: 20, obj: 'strawberry', opts: [20, 19, 18], from: '🍓' }
+    ] },
+    { id: 'kg2-ma-15', title: 'الكل والجزء: مكونات الأعداد', lang: 'ar', rounds: [
+      { kind: 'part', a: 15, b: 5, n: 20, obj: 'apple', opts: [20, 17, 18] },
+      { kind: 'part', a: 4, b: 1, n: 5, obj: 'ball', opts: [5, 4, 8] },
+      { kind: 'part', a: 8, b: 6, n: 14, obj: 'star', opts: [14, 16, 11] },
+      { kind: 'part', a: 5, b: 6, n: 11, obj: 'apple', opts: [11, 14, 13] },
+      { kind: 'part', a: 4, b: 15, n: 19, obj: 'ball', opts: [19, 17, 16] }
+    ] },
+    { id: 'kg1-ma-8', title: 'الجمع: نضمّ مجموعتين', lang: 'ar', rounds: [
+      { kind: 'sum', a: 3, op: '+', b: 3, n: 6, obj: 'apple', opts: [6, 5, 7] },
+      { kind: 'sum', a: 2, op: '+', b: 7, n: 9, obj: 'star', opts: [9, 6, 10] },
+      { kind: 'sum', a: 6, op: '+', b: 2, n: 8, obj: 'ball', opts: [8, 10, 7] },
+      { kind: 'sum', a: 2, op: '+', b: 1, n: 3, obj: 'apple', opts: [3, 5, 4] },
+      { kind: 'sum', a: 3, op: '+', b: 7, n: 10, obj: 'star', opts: [10, 7, 9] }
+    ] },
+    { id: 'kg2-ma-7', title: 'الأشكال الهندسية', lang: 'ar', rounds: [
+      { kind: 'shape', ans: 'مستطيل', opts: ['مستطيل', 'دائرة', 'مربع'] },
+      { kind: 'shape', ans: 'مثلث', opts: ['مثلث', 'دائرة', 'مربع'] },
+      { kind: 'shape', ans: 'مربع', opts: ['مربع', 'دائرة', 'مثلث'] },
+      { kind: 'shape', ans: 'دائرة', opts: ['دائرة', 'مربع', 'مثلث'] }
     ] },
     { id: 'kg2-ma-16', title: 'الجمع حتى ٢٠', lang: 'ar', rounds: [
-      { kind: 'sum', a: 1, op: '+', b: 6, n: 7, opts: [7, 4, 10] },
-      { kind: 'sum', a: 9, op: '+', b: 5, n: 14, opts: [14, 15, 16] },
-      { kind: 'sum', a: 8, op: '+', b: 12, n: 20, opts: [20, 18, 19] },
-      { kind: 'sum', a: 1, op: '+', b: 9, n: 10, opts: [10, 11, 12] },
-      { kind: 'sum', a: 13, op: '+', b: 6, n: 19, opts: [19, 17, 18] }
+      { kind: 'sum', a: 9, op: '+', b: 5, n: 14, obj: 'star', opts: [14, 15, 16] },
+      { kind: 'sum', a: 8, op: '+', b: 12, n: 20, obj: 'ball', opts: [20, 18, 19] },
+      { kind: 'sum', a: 13, op: '+', b: 6, n: 19, obj: 'star', opts: [19, 17, 18] }
     ] },
     { id: 'kg2-ma-17', title: 'الطرح حتى ٢٠', lang: 'ar', rounds: [
-      { kind: 'sum', a: 14, op: '-', b: 5, n: 9, opts: [9, 10, 6] },
-      { kind: 'sum', a: 10, op: '-', b: 4, n: 6, opts: [6, 5, 7] },
-      { kind: 'sum', a: 6, op: '-', b: 5, n: 1, opts: [1, 4, 2] },
-      { kind: 'sum', a: 11, op: '-', b: 6, n: 5, opts: [5, 4, 8] },
-      { kind: 'sum', a: 12, op: '-', b: 2, n: 10, opts: [10, 13, 8] }
+      { kind: 'sum', a: 14, op: '-', b: 5, n: 9, obj: 'apple', opts: [9, 10, 6] },
+      { kind: 'sum', a: 10, op: '-', b: 4, n: 6, obj: 'star', opts: [6, 5, 7] },
+      { kind: 'sum', a: 6, op: '-', b: 5, n: 1, obj: 'ball', opts: [1, 4, 2] },
+      { kind: 'sum', a: 11, op: '-', b: 6, n: 5, obj: 'apple', opts: [5, 4, 8] },
+      { kind: 'sum', a: 12, op: '-', b: 2, n: 10, obj: 'star', opts: [10, 13, 8] }
     ] }
   ]
 };

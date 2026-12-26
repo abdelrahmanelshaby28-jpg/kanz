@@ -27,6 +27,8 @@ const vm = require('vm');
 const ROOT = process.cwd();
 const DIR = path.join(ROOT, 'play/math');
 const problems = [];
+/* lessons that reuse another lesson's rounds on purpose (see tools/gen.js) */
+const SHARED = { 'kg2-ma-6': 'kg2-ma-1', 'kg1-ma-15': 'kg1-ma-11', 'kg1-me-15': 'kg1-me-10' };
 const bad = m => problems.push(m);
 
 /* ---- 1. the files parse ---- */
@@ -75,6 +77,9 @@ for (const l of data.lessons || []) {
   }
   const perLesson = new Set();
   const group = l.id.slice(0, 3) + '|' + (l.lang || 'ar');
+  /* a lesson declared as sharing another lesson's rounds is allowed to repeat
+     them: the owner decided kg2-ma-6 and kg2-ma-1 are the same five questions */
+  const sharing = !!SHARED[l.id];
   for (const r of l.rounds) {
     rounds++;
     const where = l.id + ' round ' + (l.rounds.indexOf(r) + 1);
@@ -82,13 +87,58 @@ for (const l of data.lessons || []) {
        next, not a number. Its own checks: the sequence really repeats, the
        answer really is what the sequence asks for, and the three choices are
        three different pictures with the answer among them. */
+    if (r.kind === 'tens') {
+      /* "عشرة و ...؟": the total is a ten plus the units, the answer is the
+         units, and the units must be one of the choices exactly once */
+      if (!Number.isInteger(r.n) || r.n < 11 || r.n > 19) bad(where + ': the total must be 11..19');
+      if (r.unit !== r.n - 10) bad(where + ': the units must be the total minus ten: ' + r.n + ' -> ' + r.unit);
+      if (!(r.unit >= 1 && r.unit <= 9)) bad(where + ': the units must be 1..9');
+      if (!Array.isArray(r.opts) || r.opts.length !== 3) bad(where + ': three choices');
+      else {
+        if (r.opts.filter(o => o === r.unit).length !== 1) bad(where + ': the units must appear exactly once');
+        if (new Set(r.opts).size !== 3) bad(where + ': the choices repeat: ' + r.opts.join(','));
+        if (r.opts.some(o => !Number.isInteger(o) || o < 0 || o > 9)) bad(where + ': a choice is outside 0..9');
+      }
+      continue;
+    }
+    if (r.kind === 'hop') {
+      /* "Start at 0 and hop 3 steps": the line is drawn, the hops are drawn, and
+         the answer is where they land. The answer must be one of the choices. */
+      if (!Number.isInteger(r.from) || r.from < 0 || r.from > 9) bad(where + ': the start must be 0..9');
+      if (!Number.isInteger(r.steps) || r.steps < 1 || r.steps > 6) bad(where + ': the hops must be 1..6');
+      if (r.n !== r.from + r.steps) bad(where + ': the answer is not where the hops land');
+      if (r.n > 10) bad(where + ': the line stops at ten');
+      if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 numbers'); continue; }
+      if (new Set(r.opts).size !== 3) bad(where + ': the choices repeat: ' + r.opts.join(','));
+      if (r.opts.filter(o => o === r.n).length !== 1) bad(where + ': the answer must appear exactly once');
+      if (r.opts.some(o => !Number.isInteger(o) || o < 0 || o > 10)) bad(where + ': a choice is outside 0..10');
+      const hkey = group + '|hop|' + r.from + '|' + r.steps;
+      if (!sharing && seenQuestion.has(hkey)) bad(where + ' repeats ' + seenQuestion.get(hkey));
+      else seenQuestion.set(hkey, where);
+      continue;
+    }
+    if (r.kind === 'fill') {
+      /* "معك ٣، كم تحتاج ليكمل ١٠؟": the frame holds ten places, k of them
+         filled, and the child counts the empty ones. The answer is 10 - k and
+         it must be one of the three numbers exactly once. */
+      if (!Number.isInteger(r.k) || r.k < 1 || r.k > 9) bad(where + ': the filled places must be 1..9');
+      if (r.ans !== 10 - r.k) bad(where + ': the answer must be the empty places');
+      if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 numbers'); continue; }
+      if (new Set(r.opts).size !== 3) bad(where + ': the choices repeat: ' + r.opts.join(','));
+      if (r.opts.filter(o => o === r.ans).length !== 1) bad(where + ': the answer must appear exactly once');
+      if (r.opts.some(o => !Number.isInteger(o) || o < 0 || o > 10)) bad(where + ': a choice is outside 0..10');
+      const fkey = group + '|fill|' + r.k;
+      if (!sharing && seenQuestion.has(fkey)) bad(where + ' repeats ' + seenQuestion.get(fkey));
+      else seenQuestion.set(fkey, where);
+      continue;
+    }
     if (r.kind === 'shape') {
       if (!r.ans) bad(where + ': no shape named');
       if (!Array.isArray(r.opts) || r.opts.length !== 3) { bad(where + ': needs exactly 3 shapes'); continue; }
       if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same shape: ' + r.opts.join(','));
       if (r.opts.indexOf(r.ans) < 0) bad(where + ': the answer shape is not one of the choices');
       const shkey = group + '|shape|' + r.ans;
-      if (seenQuestion.has(shkey)) bad(where + ' repeats ' + seenQuestion.get(shkey));
+      if (!sharing && seenQuestion.has(shkey)) bad(where + ' repeats ' + seenQuestion.get(shkey));
       else seenQuestion.set(shkey, where);
       continue;
     }
@@ -101,7 +151,7 @@ for (const l of data.lessons || []) {
       if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same number: ' + r.opts.join(','));
       if (r.opts.indexOf(r.n) < 0) bad(where + ': the answer is not one of the choices');
       const mkey = group + '|sum|' + r.a + r.op + r.b;
-      if (seenQuestion.has(mkey)) bad(where + ' repeats ' + seenQuestion.get(mkey));
+      if (!sharing && seenQuestion.has(mkey)) bad(where + ' repeats ' + seenQuestion.get(mkey));
       else seenQuestion.set(mkey, where);
       continue;
     }
@@ -114,7 +164,7 @@ for (const l of data.lessons || []) {
       if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same number: ' + r.opts.join(','));
       if (r.opts.indexOf(r.n) < 0) bad(where + ': the answer is not one of the choices');
       const skey = group + '|seq|' + r.dir + '|' + r.from;
-      if (seenQuestion.has(skey)) bad(where + ' repeats ' + seenQuestion.get(skey));
+      if (!sharing && seenQuestion.has(skey)) bad(where + ' repeats ' + seenQuestion.get(skey));
       else seenQuestion.set(skey, where);
       continue;
     }
@@ -133,7 +183,7 @@ for (const l of data.lessons || []) {
       if (new Set(r.opts).size !== 3) bad(where + ': two choices are the same picture: ' + r.opts.join(' '));
       if (r.opts.indexOf(r.ans) < 0) bad(where + ': the answer is not one of the choices');
       const pkey = group + '|pattern|' + r.seq.join('') + '|' + r.ans;
-      if (seenQuestion.has(pkey)) bad(where + ' repeats ' + seenQuestion.get(pkey));
+      if (!sharing && seenQuestion.has(pkey)) bad(where + ' repeats ' + seenQuestion.get(pkey));
       else seenQuestion.set(pkey, where);
       continue;
     }
@@ -156,7 +206,7 @@ for (const l of data.lessons || []) {
        never meets a KG2 lesson, and the Arabic and English version of one lesson
        are two subjects on the site */
     const key = group + '|' + r.n + '|' + r.opts.slice().sort((a, b) => a - b).join(',') + '|' + r.obj;
-    if (seenQuestion.has(key)) bad(where + ' repeats ' + seenQuestion.get(key) + ': ' + key);
+    if (!sharing && seenQuestion.has(key)) bad(where + ' repeats ' + seenQuestion.get(key) + ': ' + key);
     else seenQuestion.set(key, where);
     const per = r.n + '|' + r.obj;
     if (perLesson.has(per)) bad(where + ': the same picture is asked for the same number twice in ' + l.id);

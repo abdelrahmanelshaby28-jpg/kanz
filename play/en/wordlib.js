@@ -11,6 +11,22 @@
  */
 (function (g) {
   var LIB = {
+    /* review units 1-4 (kg1-en-17) */
+    'grapes': { file: '../img/lib/grapes.png', phrase: 'a bunch of grapes' },
+    'fork': { file: '../img/lib/fork.png', phrase: 'a fork' },
+    'umbrella': { file: '../img/lib/umbrella.png', phrase: 'an umbrella' },
+    'orange': { file: '../img/lib/orange.png', phrase: 'an orange' },
+    'fox': { file: '../img/lib/fox.png', phrase: 'a fox' },
+    'bus': { file: '../img/lib/bus.png', phrase: 'a bus' },
+
+    /* animals (kg2-en-6) */
+    'hen': { file: '../img/lib/hen.png', phrase: 'a hen' },
+    'duck': { file: '../img/lib/duck.png', phrase: 'a duck' },
+    'snake': { file: '../img/lib/snake.png', phrase: 'a snake' },
+    'bee': { file: '../img/lib/bee.png', phrase: 'a bee' },
+    'giraffe': { file: '../img/lib/giraffe.png', phrase: 'a giraffe' },
+    'lion': { file: '../img/lib/lion.png', phrase: 'a lion' },
+
     /* farm animals (kg1-en-5) */
     'cow':      { file: '../img/lib/cow.png',      phrase: 'a cow' },
     'sheep':    { file: '../img/lib/sheep.png',    phrase: 'a sheep' },

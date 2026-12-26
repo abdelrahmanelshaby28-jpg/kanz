@@ -2601,4 +2601,186 @@
     ]
   });
 
+  /* ---------- kg2-ar-1  الحركات القصيرة والطويلة ---------- */
+  L.push({
+    id: 'kg2-ar-1',
+    letter: '',
+    title: 'الحركات القصيرة والطويلة',
+    lesson: '../l/kg2-ar-1/',
+    questions: [
+      { kind: 'haraka', mark: 'َ', choices: [{ label: 'وَ', ok: true, mark: 1 }, { label: 'وِ', mark: 1 }, { label: 'وُ', mark: 1 }] },
+      { kind: 'haraka', mark: 'ِ', choices: [{ label: 'كِ', ok: true, mark: 1 }, { label: 'كَ', mark: 1 }, { label: 'كُ', mark: 1 }] },
+      { kind: 'haraka', mark: 'َ', choices: [{ label: 'عَ', ok: true, mark: 1 }, { label: 'عِ', mark: 1 }, { label: 'عُ', mark: 1 }] },
+      { kind: 'haraka', mark: 'َ', choices: [{ label: 'كَ', ok: true, mark: 1 }, { label: 'كِ', mark: 1 }, { label: 'كُ', mark: 1 }] },
+      { kind: 'haraka', mark: 'َ', choices: [{ label: 'حَ', ok: true, mark: 1 }, { label: 'حِ', mark: 1 }, { label: 'حُ', mark: 1 }] }
+    ]
+  });
+  /* ---------- kg2-ar-exp2 ---------- */
+  L.push({
+    id: 'kg2-ar-exp2',
+    letter: '',
+    title: 'أنا أعبر وأنا تعلمت — وحدة أدواتي وألعابي',
+    lesson: '../l/kg2-ar-exp2/',
+    questions: [
+      { kind: 'initial', word: 'شوكة', choices: [{ glyph: 'img/letters/sheen-big.png', ok: true }, { glyph: 'img/letters/lam-big.png' }, { glyph: 'img/letters/qaf-big.png' }] },
+      { kind: 'initial', word: 'ممحاة', choices: [{ glyph: 'img/letters/meem-big.png', ok: true }, { glyph: 'img/letters/waw-big.png' }, { glyph: 'img/letters/beh-big.png' }] },
+      { kind: 'initial', word: 'فرشاة أسنان', choices: [{ glyph: 'img/letters/feh-big.png', ok: true }, { glyph: 'img/letters/thal-big.png' }, { glyph: 'img/letters/theh-big.png' }] },
+      { kind: 'initial', word: 'قلم', choices: [{ glyph: 'img/letters/qaf-big.png', ok: true }, { glyph: 'img/letters/reh-big.png' }, { glyph: 'img/letters/feh-big.png' }] },
+      { kind: 'initial', word: 'ملعقة', choices: [{ glyph: 'img/letters/meem-big.png', ok: true }, { glyph: 'img/letters/qaf-big.png' }, { glyph: 'img/letters/noon-big.png' }] }
+    ]
+  });
+
+  /* ---------- kg2-ar-t2song1 ---------- */
+  L.push({
+    id: 'kg2-ar-t2song1',
+    letter: '',
+    title: 'أغنية المهن',
+    lesson: '../l/kg2-ar-t2song1/',
+    questions: [
+      { kind: 'initial', word: 'فلاح', choices: [{ glyph: 'img/letters/feh-big.png', ok: true }, { glyph: 'img/letters/qaf-big.png' }, { glyph: 'img/letters/jeem-big.png' }] },
+      { kind: 'initial', word: 'طبيب', choices: [{ glyph: 'img/letters/tah-big.png', ok: true }, { glyph: 'img/letters/jeem-big.png' }, { glyph: 'img/letters/meem-big.png' }] },
+      { kind: 'initial', word: 'عامل', choices: [{ glyph: 'img/letters/ain-big.png', ok: true }, { glyph: 'img/letters/tah-big.png' }, { glyph: 'img/letters/hah-big.png' }] },
+      { kind: 'initial', word: 'جندي', choices: [{ glyph: 'img/letters/jeem-big.png', ok: true }, { glyph: 'img/letters/tah-big.png' }, { glyph: 'img/letters/ain-big.png' }] },
+      { kind: 'initial', word: 'معلمة', choices: [{ glyph: 'img/letters/meem-big.png', ok: true }, { glyph: 'img/letters/feh-big.png' }, { glyph: 'img/letters/ain-big.png' }] }
+    ]
+  });
+
+  /* ---------- kg2-ar-t2song2 ---------- */
+  L.push({
+    id: 'kg2-ar-t2song2',
+    letter: '',
+    title: 'أغنية كيف أشعر؟',
+    lesson: '../l/kg2-ar-t2song2/',
+    questions: [
+      { kind: 'initial', word: 'خائف', choices: [{ glyph: 'img/letters/khah-big.png', ok: true }, { glyph: 'img/letters/hah-big.png' }, { glyph: 'img/letters/feh-big.png' }] },
+      { kind: 'initial', word: 'سعيد', choices: [{ glyph: 'img/letters/seen-big.png', ok: true }, { glyph: 'img/letters/feh-big.png' }, { glyph: 'img/letters/sheen-big.png' }] },
+      { kind: 'initial', word: 'حزين', choices: [{ glyph: 'img/letters/hah-big.png', ok: true }, { glyph: 'img/letters/jeem-big.png' }, { glyph: 'img/letters/khah-big.png' }] }
+    ]
+  });
+
+  /* ---------- kg2-ar-t2story1 ---------- */
+  L.push({
+    id: 'kg2-ar-t2story1',
+    letter: '',
+    title: 'قصة الاستماع: من أكون؟',
+    lesson: '../l/kg2-ar-t2story1/',
+    questions: [
+      { kind: 'initial', word: 'طبيب', choices: [{ glyph: 'img/letters/tah-big.png', ok: true }, { glyph: 'img/letters/dal-big.png' }, { glyph: 'img/letters/alef-big.png' }] },
+      { kind: 'initial', word: 'مزرعة', choices: [{ glyph: 'img/letters/meem-big.png', ok: true }, { glyph: 'img/letters/feh-big.png' }, { glyph: 'img/letters/tah-big.png' }] },
+      { kind: 'initial', word: 'ألوان', choices: [{ glyph: 'img/letters/alef-big.png', ok: true }, { glyph: 'img/letters/lam-big.png' }, { glyph: 'img/letters/meem-big.png' }] },
+      { kind: 'initial', word: 'مستشفى', choices: [{ glyph: 'img/letters/meem-big.png', ok: true }, { glyph: 'img/letters/noon-big.png' }, { glyph: 'img/letters/khah-big.png' }] },
+      { kind: 'initial', word: 'ورقة', choices: [{ glyph: 'img/letters/waw-big.png', ok: true }, { glyph: 'img/letters/alef-big.png' }, { glyph: 'img/letters/meem-big.png' }] }
+    ]
+  });
+
+  /* ---------- kg2-ar-t2story2 ---------- */
+  L.push({
+    id: 'kg2-ar-t2story2',
+    letter: '',
+    title: 'قصة الاستماع: أعبّر عن مشاعري',
+    lesson: '../l/kg2-ar-t2story2/',
+    questions: [
+      { kind: 'initial', word: 'معلمة', choices: [{ glyph: 'img/letters/meem-big.png', ok: true }, { glyph: 'img/letters/hah-big.png' }, { glyph: 'img/letters/noon-big.png' }] },
+      { kind: 'initial', word: 'حزين', choices: [{ glyph: 'img/letters/hah-big.png', ok: true }, { glyph: 'img/letters/khah-big.png' }, { glyph: 'img/letters/ghain-big.png' }] },
+      { kind: 'initial', word: 'غضب', choices: [{ glyph: 'img/letters/ghain-big.png', ok: true }, { glyph: 'img/letters/khah-big.png' }, { glyph: 'img/letters/sad-big.png' }] },
+      { kind: 'initial', word: 'سعيد', choices: [{ glyph: 'img/letters/seen-big.png', ok: true }, { glyph: 'img/letters/alef-big.png' }, { glyph: 'img/letters/meem-big.png' }] }
+    ]
+  });
+  /* ---------- kg2-dis-5 ---------- */
+  L.push({
+    id: 'kg2-dis-5',
+    letter: '',
+    title: 'المحور الثاني – الفصل الثاني: عالم من صنع الإنسان',
+    lesson: '../l/kg2-dis-5/',
+    questions: [
+      { kind: 'initial', word: 'كتاب', choices: [{ glyph: 'img/letters/kaf-big.png', ok: true }, { glyph: 'img/letters/ain-big.png' }, { glyph: 'img/letters/zain-big.png' }] },
+      { kind: 'initial', word: 'سيارة', choices: [{ glyph: 'img/letters/seen-big.png', ok: true }, { glyph: 'img/letters/jeem-big.png' }, { glyph: 'img/letters/reh-big.png' }] },
+      { kind: 'initial', word: 'شجرة', choices: [{ glyph: 'img/letters/sheen-big.png', ok: true }, { glyph: 'img/letters/hah-big.png' }, { glyph: 'img/letters/seen-big.png' }] },
+      { kind: 'initial', word: 'جبل', choices: [{ glyph: 'img/letters/jeem-big.png', ok: true }, { glyph: 'img/letters/alef-big.png' }, { glyph: 'img/letters/hah-big.png' }] },
+      { kind: 'initial', word: 'بيت', choices: [{ glyph: 'img/letters/beh-big.png', ok: true }, { glyph: 'img/letters/zain-big.png' }, { glyph: 'img/letters/waw-big.png' }] }
+    ]
+  });
+
+  /* ---------- kg1-dis-10 ---------- */
+  L.push({
+    id: 'kg1-dis-10',
+    letter: '',
+    title: 'حديقة من الورق',
+    lesson: '../l/kg1-dis-10/',
+    questions: [
+      { kind: 'initial', word: 'زهرة', choices: [{ glyph: 'img/letters/zain-big.png', ok: true }, { glyph: 'img/letters/sad-big.png' }, { glyph: 'img/letters/alef-big.png' }] },
+      { kind: 'initial', word: 'ساق', choices: [{ glyph: 'img/letters/seen-big.png', ok: true }, { glyph: 'img/letters/feh-big.png' }, { glyph: 'img/letters/tah-big.png' }] },
+      { kind: 'initial', word: 'شجرة', choices: [{ glyph: 'img/letters/sheen-big.png', ok: true }, { glyph: 'img/letters/feh-big.png' }, { glyph: 'img/letters/thal-big.png' }] },
+      { kind: 'initial', word: 'سلحفاة', choices: [{ glyph: 'img/letters/seen-big.png', ok: true }, { glyph: 'img/letters/noon-big.png' }, { glyph: 'img/letters/beh-big.png' }] }
+    ]
+  });
+
+  /* ---------- kg2-dis-10 ---------- */
+  L.push({
+    id: 'kg2-dis-10',
+    letter: '',
+    title: 'المحور الرابع – الفصل الثاني: قصص نرويها بالرسم',
+    lesson: '../l/kg2-dis-10/',
+    questions: [
+      { kind: 'initial', word: 'فراشة', choices: [{ glyph: 'img/letters/feh-big.png', ok: true }, { glyph: 'img/letters/seen-big.png' }, { glyph: 'img/letters/heh-big.png' }] },
+      { kind: 'initial', word: 'فيل', choices: [{ glyph: 'img/letters/feh-big.png', ok: true }, { glyph: 'img/letters/lam-big.png' }, { glyph: 'img/letters/teh-big.png' }] },
+      { kind: 'initial', word: 'مقص', choices: [{ glyph: 'img/letters/meem-big.png', ok: true }, { glyph: 'img/letters/beh-big.png' }, { glyph: 'img/letters/alef-big.png' }] }
+    ]
+  });
+  /* ---------- kg1-rel-5 ---------- */
+  L.push({
+    id: 'kg1-rel-5',
+    letter: '',
+    title: 'أحاديث نبوية',
+    lesson: '../l/kg1-rel-5/',
+    questions: [
+      { kind: 'pickword', word: 'طبيب', choices: [{ text: 'الطبيب', ok: true }, { text: 'المعلم' }, { text: 'البائع' }] },
+      { kind: 'pickword', word: 'لعبة', choices: [{ text: 'لعبة', ok: true }, { text: 'عمل سيئ' }, { text: 'عقاب' }] },
+      { kind: 'pickword', word: 'غضب', choices: [{ text: 'غضب', ok: true }, { text: 'صدقة' }, { text: 'عيب' }] },
+      { kind: 'pickword', word: 'غضب', choices: [{ text: 'الغضب', ok: true }, { text: 'الابتسامة' }, { text: 'العبوس' }] }
+    ]
+  });
+
+  /* ---------- kg2-rel-3 ---------- */
+  L.push({
+    id: 'kg2-rel-3',
+    letter: '',
+    title: 'الصلاة',
+    lesson: '../l/kg2-rel-3/',
+    questions: [
+      { kind: 'pickword', word: 'فيل', choices: [{ text: 'الفيل', ok: true }, { text: 'الفاتحة' }, { text: 'قريش' }] },
+      { kind: 'pickword', word: 'مسجد', choices: [{ text: 'المسجد', ok: true }, { text: 'النادي' }, { text: 'السوق' }] },
+      { kind: 'pickword', word: 'جرس', choices: [{ text: 'الجرس', ok: true }, { text: 'الأذان' }, { text: 'الصفارة' }] },
+      { kind: 'pickword', word: 'طبيب', choices: [{ text: 'الطبيب', ok: true }, { text: 'المؤذّن' }, { text: 'الطيار' }] }
+    ]
+  });
+
+  /* ---------- kg2-rel-4 ---------- */
+  L.push({
+    id: 'kg2-rel-4',
+    letter: '',
+    title: 'سورة الفيل وقصة أصحاب الفيل',
+    lesson: '../l/kg2-rel-4/',
+    questions: [
+      { kind: 'pickword', word: 'أهرامات', choices: [{ text: 'الأهرامات', ok: true }, { text: 'الكعبة' }, { text: 'بيته' }] },
+      { kind: 'pickword', word: 'فيل', choices: [{ text: 'الفيل', ok: true }, { text: 'الله تعالى' }, { text: 'الجيش' }] },
+      { kind: 'pickword', word: 'فراشات', choices: [{ text: 'فراشات', ok: true }, { text: 'طيرًا أبابيل' }, { text: 'مطرًا جميلًا' }] },
+      { kind: 'pickword', word: 'بيت', choices: [{ text: 'الْبَيْتِ', ok: true }, { text: 'سِجِّيلٍ' }, { text: 'وَالصَّيْفِ' }] },
+      { kind: 'pickword', word: 'ماء', choices: [{ text: 'ماء', ok: true }, { text: 'ورود' }, { text: 'حلوى' }] }
+    ]
+  });
+
+  /* ---------- kg2-rel-5 ---------- */
+  L.push({
+    id: 'kg2-rel-5',
+    letter: '',
+    title: 'سورة قريش',
+    lesson: '../l/kg2-rel-5/',
+    questions: [
+      { kind: 'pickword', word: 'غضب', choices: [{ text: 'الغضب', ok: true }, { text: 'عبادته وطاعته' }, { text: 'النوم' }] },
+      { kind: 'pickword', word: 'فيل', choices: [{ text: 'الفيل', ok: true }, { text: 'قريش' }, { text: 'أبرهة' }] },
+      { kind: 'pickword', word: 'بيت', choices: [{ text: 'الْبَيْتِ', ok: true }, { text: 'قُرَيْشٍ' }, { text: 'تَضْلِيلٍ' }] },
+      { kind: 'pickword', word: 'فيل', choices: [{ text: 'الْفِيلِ', ok: true }, { text: 'وَالصَّيْفِ' }, { text: 'تَضْلِيلٍ' }] }
+    ]
+  });
 })(typeof window !== 'undefined' ? window : globalThis);

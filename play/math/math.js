@@ -15,9 +15,16 @@
   var ROUND = 5;
   var STAR_PATH = 'M12 2.6l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.7 6.1 20.8l1.2-6.6L2.5 9.6l6.6-.9z';
   var DIG = '٠١٢٣٤٥٦٧٨٩';
+  /* the number's name up to twenty: the counting lessons stop at ten, but the
+     addition, subtraction and whole-and-part lessons go to twenty, and a card
+     that says "undefined" under ٢٠ is a bug a child would see */
   var WORD = {
-    ar: ['صفر', 'واحد', 'اثنان', 'ثلاثة', 'أربعة', 'خمسة', 'ستة', 'سبعة', 'ثمانية', 'تسعة', 'عشرة'],
-    en: ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
+    ar: ['صفر', 'واحد', 'اثنان', 'ثلاثة', 'أربعة', 'خمسة', 'ستة', 'سبعة', 'ثمانية', 'تسعة', 'عشرة',
+         'أحد عشر', 'اثنا عشر', 'ثلاثة عشر', 'أربعة عشر', 'خمسة عشر', 'ستة عشر', 'سبعة عشر',
+         'ثمانية عشر', 'تسعة عشر', 'عشرون'],
+    en: ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten',
+         'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen',
+         'eighteen', 'nineteen', 'twenty']
   };
 
   var params = new URLSearchParams(location.search);
@@ -123,7 +130,7 @@
   /* N copies of one picture, laid out in rows of five (the ten-frame the KG
      book uses), filled from the top row. The count is literally the number of
      <img> in the card, so it cannot drift from what the child sees. */
-  function gridHTML(objKey, count) {
+  function gridHTML(objKey, count, cut) {
     var o = D.objects[objKey];
     if (!o) throw new Error('math play: unknown picture ' + objKey);
     /* zero is an empty card on purpose: a dotted frame says "nothing here", so
@@ -135,7 +142,14 @@
     var rows = Math.max(1, Math.ceil(count / 5));
     var cols = Math.max(1, Math.ceil(count / rows));
     var cells = '';
-    for (var i = 0; i < count; i++) cells += '<img src="' + o.file + '" alt="" draggable="false">';
+    for (var i = 0; i < count; i++) {
+      var img = '<img src="' + o.file + '" alt="" draggable="false">';
+      /* a subtraction draws the ones taken away struck through, so the child
+         counts what is left instead of working a numeral sum in the head */
+      cells += (cut && i >= count - cut)
+        ? '<span class="it cut">' + img + '</span>'
+        : '<span class="it">' + img + '</span>';
+    }
     return '<span class="cnt-grid" style="--cols:' + cols + ';--rows:' + rows + '">' + cells + '</span>';
   }
   /* the strip reads in the lesson's own language: Arabic puts the numeral on
@@ -154,7 +168,7 @@
        shape, only big enough to see from across the room. */
     /* dir=ltr: each digit is its own run now, and an RTL box would put them in
        the wrong order, so ٢٠ would read as ٠٢ */
-    var num = '<b' + (c === 0 ? ' class="zero"' : ' dir="ltr"') + '>' + digitsHTML(c) + '</b>', word = '<span>' + WORDS[c] + '</span>';
+    var num = '<b' + (c === 0 ? ' class="zero"' : ' dir="ltr"') + '>' + digitsHTML(c) + '</b>', word = '<span>' + (WORDS[c] || '') + '</span>';
     return LANG === 'en' ? word + num : num + word;
   }
 
@@ -196,7 +210,97 @@
     var patterning = r.kind === 'pattern';
     var lining = r.kind === 'seq';
     var summing = r.kind === 'sum';
+    var parting = r.kind === 'part';
     var shaping = r.kind === 'shape';
+  var tensing = r.kind === 'tens';
+    var NUMWORD = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+    if (window.KanzSpeech) window.KanzSpeech.speak('');
+    var hopping = r.kind === 'hop';
+    if (hopping) {
+      /* the number line drawn: the start has a dot, every hop is a coloured arc,
+         and the landing place carries the question mark. The child counts the
+         arcs and picks the number they land on - no words anywhere. */
+      var W = 360, H = 104, pad = 22, step = (W - 2 * pad) / 10;
+      var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg">';
+      svg += '<line x1="' + pad + '" y1="68" x2="' + (pad + 10 * step) + '" y2="68" stroke="#6c3ce9" stroke-width="3" stroke-linecap="round"/>';
+      for (var ti = 0; ti <= 10; ti++) {
+        var tx = pad + ti * step;
+        svg += '<line x1="' + tx + '" y1="64" x2="' + tx + '" y2="76" stroke="#6c3ce9" stroke-width="2"/>';
+        svg += '<text x="' + tx + '" y="96" text-anchor="middle" font-size="17" font-weight="700" fill="#2b2140">' + ti + '</text>';
+      }
+      for (var hk = 0; hk < r.steps; hk++) {
+        var ax = pad + (r.from + hk) * step, bx = pad + (r.from + hk + 1) * step;
+        svg += '<path d="M' + ax + ' 70 Q' + ((ax + bx) / 2) + ' 34 ' + bx + ' 70" fill="none" stroke="#ff8a3d" stroke-width="4" stroke-linecap="round"/>';
+      }
+      svg += '<circle cx="' + (pad + r.from * step) + '" cy="68" r="6" fill="#6c3ce9"/>';
+      svg += '<text x="' + (pad + r.n * step) + '" y="18" text-anchor="middle" font-size="24" font-weight="700" fill="#6c3ce9">؟</text>';
+      svg += '</svg>';
+      view.innerHTML =
+        '<div class="prompt" id="prompt"><span class="plate hop-plate">' + svg + '</span></div>' +
+        '<div class="choices" id="choices">' + ord.map(function (c, k) {
+          return '<button class="card num-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            '<span class="count">' + countHTML(c) + '</span></button>';
+        }).join('') + '</div>';
+      mascotEl.className = 'mascot idle';
+      mascotEl.innerHTML = mascotSVG();
+      paintStars();
+      /* the line and the arcs are the question; the sentence says it out loud */
+      if (window.KanzSpeech) {
+        window.KanzSpeech.speak('Start at ' + NUMWORD[r.from] + ' and hop ' + NUMWORD[r.steps] +
+          (r.steps === 1 ? ' step.' : ' steps.'), 'en-US');
+      }
+      locked = false;
+      return;
+    }
+    var filling = r.kind === 'fill';
+    if (filling) {
+      /* "معك ٣، كم تحتاج ليكمل ١٠؟" drawn: the frame holds ten places, some
+         filled and the rest still empty. The child counts the empty places -
+         they are the answer, and nothing on screen says it. */
+      /* the empty places carry a question mark of their own, and one big "؟"
+         sits above the frame: the child can see which places are being asked
+         about without a single word on screen */
+      var places = '';
+      for (var pi = 0; pi < 10; pi++) places += pi < r.k ? '<i></i>' : '<i class="off">؟</i>';
+      view.innerHTML =
+        '<div class="prompt" id="prompt"><span class="plate fill-plate">' +
+          '<b class="ask" aria-hidden="true">؟</b>' +
+          '<span class="ten-frame fill-frame">' + places + '</span>' +
+        '</span></div>' +
+        '<div class="choices" id="choices">' + ord.map(function (c, k) {
+          return '<button class="card num-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            '<span class="count">' + countHTML(c) + '</span></button>';
+        }).join('') + '</div>';
+      mascotEl.className = 'mascot idle';
+      mascotEl.innerHTML = mascotSVG();
+      paintStars();
+      locked = false;
+      return;
+    }
+    if (tensing) {
+      /* "العدد ١١ يساوي عشرة و ... ؟" drawn: a full ten in its frame, and the
+         units beside it. The ten is never counted one by one - that is the
+         point of the frame - so the child counts the units and picks that
+         number. The answer is the units, exactly as the lesson asks. */
+      var dotsOf = function (k, cls) {
+        var out = '';
+        for (var i = 0; i < k; i++) out += '<i></i>';
+        return '<span class="' + cls + '">' + out + '</span>';
+      };
+      view.innerHTML =
+        '<div class="prompt" id="prompt"><span class="plate tens-plate">' +
+          dotsOf(10, 'ten-frame') + dotsOf(r.unit, 'unit-dots') +
+        '</span></div>' +
+        '<div class="choices" id="choices">' + ord.map(function (c, k) {
+          return '<button class="card num-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            '<span class="count">' + countHTML(c) + '</span></button>';
+        }).join('') + '</div>';
+      mascotEl.className = 'mascot idle';
+      mascotEl.innerHTML = mascotSVG();
+      paintStars();
+      locked = false;
+      return;
+    }
     if (shaping) {
       /* a shape round: the lesson's own drawing on top, and three drawings to
          choose from. The child matches the shape; no name is written on screen. */
@@ -217,17 +321,50 @@
       locked = false;
       return;
     }
+    if (parting) {
+      /* the whole and its two parts: one frame, a divider, the child counts the
+         whole. The answer cards are groups of the same picture, so nothing is
+         read on screen. */
+      view.innerHTML =
+        '<div class="prompt" id="prompt"><span class="plate part-plate">' +
+          '<span class="grp">' + gridHTML(r.obj, r.a) + '</span>' +
+          '<span class="split" aria-hidden="true"></span>' +
+          '<span class="grp">' + gridHTML(r.obj, r.b) + '</span>' +
+        '</span></div>' +
+        '<div class="choices" id="choices">' + ord.map(function (c, k) {
+          return '<button class="card num-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            '<span class="count">' + countHTML(c) + '</span>' +
+          '</button>';
+        }).join('') + '</div>';
+      mascotEl.className = 'mascot idle';
+      mascotEl.innerHTML = mascotSVG();
+      paintStars();
+      locked = false;
+      return;
+    }
     if (summing) {
       /* a sum round: the lesson's own numbers and operator, then an empty cell
          for the answer. Nothing on screen names the operation in words. */
       var cell = function (html, cls) { return '<span class="cell' + (cls || '') + '">' + html + '</span>'; };
       /* a zero anywhere in the question gets the same treatment as a zero on a
          card: its own class and a larger size, so it is not a speck next to ١ */
-      var numIn = function (v) { return '<b' + (v === 0 ? ' class="zero"' : ' dir="ltr"') + '>' + digitsHTML(v) + '</b>'; };
+      /* the sum drawn with pictures: two groups for an addition, and for a
+         subtraction the whole group with the ones taken away struck through in
+         red. The numbers are on the cards, not in the question. */
+      var promptHTML;
+      if (r.op === '+') {
+        promptHTML = '<span class="plate sum-plate">' +
+          '<span class="grp">' + gridHTML(r.obj, r.a) + '</span>' +
+          '<span class="op">+</span>' +
+          '<span class="grp">' + gridHTML(r.obj, r.b) + '</span>' +
+        '</span>';
+      } else {
+        promptHTML = '<span class="plate sum-plate strike-plate">' +
+          '<span class="grp">' + gridHTML(r.obj, r.a, r.b) + '</span>' +
+        '</span>';
+      }
       view.innerHTML =
-        '<div class="prompt" id="prompt"><span class="plate line-plate">' +
-          cell(numIn(r.a), ' num') + cell(r.op === '+' ? '+' : '−', ' op') + cell(numIn(r.b), ' num') +
-        '</span></div>' +
+        '<div class="prompt" id="prompt">' + promptHTML + '</div>' +
         '<div class="choices" id="choices">' + ord.map(function (c, k) {
           return '<button class="card num-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
             '<span class="count">' + countHTML(c) + '</span></button>';
@@ -261,13 +398,21 @@
       /* the pattern round: the lesson's own sequence, then a gap, and the three
          pictures to choose from. The answer is the picture the sequence itself
          asks for; nothing on screen says which one it is. */
+      /* the sequence is drawn: each element is a shape in a colour from a fixed
+         palette (data.js carries the drawings), so it looks the same on every
+         device and never depends on an emoji font */
+      var symOf = function (k) {
+        var g = (D.syms || {})[k];
+        if (!g) throw new Error('math play: no drawing for symbol ' + k);
+        return g;
+      };
       view.innerHTML =
         '<div class="prompt seq" id="prompt"><span class="plate seq-plate">' +
-          r.seq.map(function (e) { return '<span class="emo">' + e + '</span>'; }).join('') +
-          '<span class="emo gap">؟</span></span></div>' +
+          r.seq.map(function (e) { return '<span class="sym">' + symOf(e) + '</span>'; }).join('') +
+          '<span class="sym gap">؟</span></span></div>' +
         '<div class="choices" id="choices">' + ord.map(function (c, k) {
-          return '<button class="card emo-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
-            '<span class="emo">' + c + '</span></button>';
+          return '<button class="card sym-card" type="button" data-i="' + k + '" data-n="' + c + '" aria-label="اختيار ' + (k + 1) + '">' +
+            '<span class="sym">' + symOf(c) + '</span></button>';
         }).join('') + '</div>';
       mascotEl.className = 'mascot idle';
       mascotEl.innerHTML = mascotSVG();
@@ -371,7 +516,11 @@
     var card = e.target.closest('.card');
     if (!card || locked) return;
     var r = rounds[state.i];
-    var correct = (r.kind === 'pattern' || r.kind === 'shape') ? (card.dataset.n === r.ans) : (Number(card.dataset.n) === r.n);
+    var correct = (r.kind === 'pattern' || r.kind === 'shape') ? (card.dataset.n === r.ans)
+      : (r.kind === 'tens') ? (Number(card.dataset.n) === r.unit)
+      : (r.kind === 'fill') ? (Number(card.dataset.n) === r.ans)
+      : (r.kind === 'hop') ? (Number(card.dataset.n) === r.n)
+      : (Number(card.dataset.n) === r.n);
 
     /* Every count appears the moment the child answers, right or wrong: the
        point is that the child sees all three numbers, not that it learns it was

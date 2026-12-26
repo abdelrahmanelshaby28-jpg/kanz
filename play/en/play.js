@@ -96,7 +96,10 @@
 
   function sayPrompt(q) {
     if (!q) return;
-    TTS.say(q.word || q.colour || q.letter || '');
+    var text = q.word || q.colour || q.letter || '';
+    /* one voice for the whole play mode: the shared module, English voice */
+    if (window.KanzSpeech) window.KanzSpeech.speak(text, 'en-US');
+    else TTS.say(text);
   }
 
   var STILL = params.get('anim') === 'off';

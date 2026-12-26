@@ -165,7 +165,26 @@
     paintStars();
   }
 
+  function sayLetter(q) {
+    if (!window.KanzSpeech || !q) return;
+    var ch = q.letter || lesson.letter || '';
+    if (ch) window.KanzSpeech.speak(ch, 'ar-EG');
+  }
+
   function promptHTML(q) {
+    if (q.kind === 'pickword') {
+      return '<div class="prompt initial"><img src="' + window.KANZ_WORD(q.word).file + '" alt=""></div>';
+    }
+    /* an initial round: the picture is the question - which letter does its
+       word start with? Nothing is written and nothing is read. */
+    if (q.kind === 'initial') {
+      return '<div class="prompt initial"><img src="' + window.KANZ_WORD(q.word).file + '" alt=""></div>';
+    }
+    /* a haraka round: the mark itself, drawn on a bare stroke, is the question.
+       The child looks for the letter that carries the same mark. No words. */
+    if (q.kind === 'haraka') {
+      return '<div class="prompt haraka"><span class="mark-big"><i class="mark-base">' + String.fromCharCode(0x640) + '</i><b class="mark-glyph">' + q.mark + '</b></span></div>';
+    }
     if (q.kind === 'shape') {
       return '<div class="prompt shape">' + shapeSVG(q.promptShape.shape, q.promptShape.color) + '</div>';
     }
@@ -191,6 +210,20 @@
   }
 
   function choiceHTML(c, i, qLetter) {
+    if (c.text) {
+      return '<button class="tile word-tile" type="button" data-i="' + i + '" aria-label="' + c.text + '">' +
+        '<span class="word-label">' + c.text + '</span></button>';
+    }
+    /* an initial tile: one letter glyph */
+    if (c.glyph) {
+      return '<button class="tile glyph-tile" type="button" data-i="' + i + '" aria-label="">' +
+        '<img src="' + c.glyph + '" alt=""></button>';
+    }
+    /* a haraka tile: the letter with its mark, nothing else */
+    if (c.mark) {
+      return '<button class="tile mark-tile" type="button" data-i="' + i + '" aria-label="">' +
+        '<span class="letter-mark">' + c.label + '</span></button>';
+    }
     var inner = c.img
       ? '<img src="' + c.img + '" alt="">'
       : shapeSVG(c.shape, c.color);
@@ -320,6 +353,7 @@
     mascotEl.className = 'mascot idle';
     mascotEl.innerHTML = mascotSVG();
     paintStars();
+    sayLetter(q);
     Array.prototype.forEach.call(view.querySelectorAll('.tile, .target'), function (t) { placeGlow(t); });
 
     if (opts.solved) {
