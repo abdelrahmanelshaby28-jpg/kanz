@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ag";
+window.BUILD = "20261227ah";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -21,6 +21,7 @@ const SUBJECTS = {
   religion:   { name: "التربية الدينية",      icon: "🕌" },
   ict:        { name: "تكنولوجيا المعلومات",  icon: "💻" },
   french:     { name: "اللغة الفرنسية",       icon: "🥐" },
+  libraries: { name: "المكتبات ومهارات البحث", icon: "📚" },
   physics:    { name: "الفيزياء",             icon: "⚡" },
   chemistry:  { name: "الكيمياء",             icon: "⚗️" },
   biology:    { name: "الأحياء",              icon: "🧬" },
@@ -8436,6 +8437,64 @@ window.CATALOG = [
   { "id": "p5-mfr-1-9", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Estimer la différence des décimaux" },
   { "id": "p5-mfr-1-10", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Soustraire jusqu'aux millièmes" },
   { "id": "p5-mfr-1-11", "file": "p5-mfr-u1.js", "unit": "Unité 1 : La valeur de position de nombres décimaux et calcul", "title": "Problèmes sur les décimaux" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/math_fr"] = LESSONS["p5/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
+  }
+})();
+
+/* ===== m1 — المكتبات ومهارات البحث (الترم الأول) ===== */
+(function () {
+  var rows = [
+  { "id": "m1-lib-1", "file": "m1-lib-1.js", "unit": "الترم الأول", "title": "أقسام المعرفة العشرة" },
+  { "id": "m1-lib-2", "file": "m1-lib-2.js", "unit": "الترم الأول", "title": "ديوي يتحدث" },
+  { "id": "m1-lib-3", "file": "m1-lib-3.js", "unit": "الترم الأول", "title": "مصادر المعلومات الرقمية" },
+  { "id": "m1-lib-4", "file": "m1-lib-4.js", "unit": "الترم الأول", "title": "عروسة النيل" },
+  { "id": "m1-lib-5", "file": "m1-lib-5.js", "unit": "الترم الأول", "title": "الأستاذ سجل" },
+  { "id": "m1-lib-6", "file": "m1-lib-6.js", "unit": "الترم الأول", "title": "قصة زجاجة" },
+  { "id": "m1-lib-7", "file": "m1-lib-7.js", "unit": "الترم الأول", "title": "قوة المعرفة" },
+  { "id": "m1-lib-8", "file": "m1-lib-8.js", "unit": "الترم الأول", "title": "حديث مع قط" },
+  { "id": "m1-lib-9", "file": "m1-lib-9.js", "unit": "الترم الأول", "title": "مفتاح الحياة" },
+  { "id": "m1-lib-10", "file": "m1-lib-10.js", "unit": "الترم الأول", "title": "الكلمات المفتاحية هي السر" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "libraries"; })[0];
+  if (!s) { s = { id: "libraries", name: "المكتبات ومهارات البحث", icon: "📚", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m1/libraries"] = LESSONS["m1/libraries"] || [];
+    var have2 = {};
+    LESSONS["m1/libraries"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m1/libraries"].push(r); });
+  }
+})();
+
+/* ===== p5 — رياضيات بالفرنساوي (Math FR) · unité 2 ===== */
+(function () {
+  var rows = [
+  { "id": "p5-mfr-2-1", "file": "p5-mfr-u2.js", "unit": "Unité 2 : Relations entre les nombres", "title": "Expressions, équations et variables" },
+  { "id": "p5-mfr-2-2", "file": "p5-mfr-u2.js", "unit": "Unité 2 : Relations entre les nombres", "title": "Variables dans les équations" },
+  { "id": "p5-mfr-2-3", "file": "p5-mfr-u2.js", "unit": "Unité 2 : Relations entre les nombres", "title": "Raconter des histoires au moyen des nombres" },
+  { "id": "p5-mfr-2-4", "file": "p5-mfr-u2.js", "unit": "Unité 2 : Relations entre les nombres", "title": "Décomposer en facteurs premiers" },
+  { "id": "p5-mfr-2-5", "file": "p5-mfr-u2.js", "unit": "Unité 2 : Relations entre les nombres", "title": "Le grand facteur commun (P.G.C.D)" },
+  { "id": "p5-mfr-2-6", "file": "p5-mfr-u2.js", "unit": "Unité 2 : Relations entre les nombres", "title": "Identifier les multiples" },
+  { "id": "p5-mfr-2-7", "file": "p5-mfr-u2.js", "unit": "Unité 2 : Relations entre les nombres", "title": "Plus petit commun multiple (P.P.C.M)" },
+  { "id": "p5-mfr-2-8", "file": "p5-mfr-u2.js", "unit": "Unité 2 : Relations entre les nombres", "title": "Facteurs et multiples" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
   if (!g) return;
