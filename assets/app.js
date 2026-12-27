@@ -380,9 +380,17 @@
   }
 
   /* ---------- الصفحات ---------- */
+  /* شريط الصفوف: الصف على بعد لمسة واحدة من أول ما الصفحة تفتح */
+  function gradeStrip() {
+    const gs = CAT.flatMap(st => st.grades);
+    return `<nav class="gradestrip" aria-label="الصفوف">${gs.map(g =>
+      `<a class="gchip" href="#/g/${g.id}">${g.name}</a>`).join("")}</nav>`;
+  }
+
   function home() {
     const total = CAT.flatMap(s => s.grades).flatMap(g => g.subjects).filter(s => !s.hidden).reduce((n, s) => n + ready(s), 0);
     app.innerHTML = `
+      ${gradeStrip()}
       <section class="hero">
         <h1>اتعلّم، العب، وجمّع نجوم!</h1>
         <p>شرح بسيط وممتع لكل درس، وبعده أسئلة وإجابة على مستويات تثبّت المعلومة.</p>
@@ -392,10 +400,10 @@
           <span class="chip">🆕 دروس جديدة باستمرار</span>
         </div>
       </section>
-      ${homeCards()}
       <label class="find-label" for="find">🔎 دوّر على درس</label>
       <input id="find" class="field" type="search" autocomplete="off" placeholder="مثال: ذات الحدين">
       <div id="found" aria-live="polite"></div>
+      ${homeCards()}
       ${CAT.map(st => `
         <h2 class="sec">${st.icon} ${st.name}</h2>
         <div class="grid">

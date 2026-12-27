@@ -49,14 +49,14 @@ button { font: inherit; cursor: pointer; }
 /* hero */
 .hero {
   background: linear-gradient(135deg, var(--primary), #9b5cff);
-  color: #fff; border-radius: 28px; padding: 40px 28px; margin-bottom: 36px;
+  color: #fff; border-radius: 24px; padding: 20px 20px 18px; margin-bottom: 20px;
   position: relative; overflow: hidden;
 }
 .hero::after {
-  content: "⭐"; position: absolute; left: 24px; top: 10px; font-size: 110px; opacity: .22; transform: rotate(-15deg);
+  content: "⭐"; position: absolute; left: 18px; top: 6px; font-size: 72px; opacity: .18; transform: rotate(-15deg);
 }
-.hero h1 { font-size: clamp(30px, 5vw, 46px); margin: 0 0 8px; }
-.hero p { margin: 0 0 20px; max-width: 560px; font-size: 19px; opacity: .95; }
+.hero h1 { font-size: clamp(22px, 3.4vw, 32px); margin: 0 0 6px; }
+.hero p { margin: 0 0 12px; max-width: 560px; font-size: 16px; opacity: .95; }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .chip { background: rgba(255, 255, 255, .18); border-radius: 999px; padding: 4px 14px; font-weight: 600; font-size: 15px; }
 
@@ -248,3 +248,16 @@ sup::before, sub::before { content: "\200C"; }
 .miss .mine { color: #c22f34; }
 .miss .right-one { color: #0d7a53; font-weight: 700; }
 .go-pic { width: 60px; height: 60px; object-fit: contain; }
+
+/* شريط الصفوف أعلى الرئيسية */
+.gradestrip {
+  display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 14px;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch;
+}
+.gradestrip::-webkit-scrollbar { display: none; }
+.gchip {
+  flex: 0 0 auto; white-space: nowrap; text-decoration: none;
+  background: var(--card); color: var(--ink); border: 2px solid var(--line);
+  border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 15px;
+}
+.gchip:hover { border-color: var(--primary); }
