@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ca";
+window.BUILD = "20261227cb";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -10618,5 +10618,52 @@ window.CATALOG = [
     const have2 = {};
     LESSONS["m3/french"].forEach(l => { have2[l.id] = 1; });
     rows.forEach(r => { if (!have2[r.id]) LESSONS["m3/french"].push(r); });
+  }
+})();
+
+/* ===== p6 math_fr · chapitre 4 (Équations et inégalités) ===== */
+(function () {
+  var rows = [
+  { "id": "p6-mfr-4-1", "file": "p6-mfr-u4.js", "unit": "Chapitre 4 : Équations et inégalités", "title": "Résoudre des équations algébriques" },
+  { "id": "p6-mfr-4-2", "file": "p6-mfr-u4.js", "unit": "Chapitre 4 : Équations et inégalités", "title": "Explorer les inégalités" },
+  { "id": "p6-mfr-4-3", "file": "p6-mfr-u4.js", "unit": "Chapitre 4 : Équations et inégalités", "title": "Résoudre les inégalités" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/math_fr"] = LESSONS["p6/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p6/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p6 math_fr · chapitre 5 (Variables dépendantes et indépendantes) ===== */
+(function () {
+  var rows = [
+  { "id": "p6-mfr-5-1", "file": "p6-mfr-u5.js", "unit": "Chapitre 5 : Variables dépendantes et indépendantes", "title": "La relation entre les variables indépendantes et dépendantes" },
+  { "id": "p6-mfr-5-2", "file": "p6-mfr-u5.js", "unit": "Chapitre 5 : Variables dépendantes et indépendantes", "title": "Applications sur les variables dépendantes et indépendantes" },
+  { "id": "p6-mfr-5-3", "file": "p6-mfr-u5.js", "unit": "Chapitre 5 : Variables dépendantes et indépendantes", "title": "Analyser la relation entre la variable dépendante et indépendante" },
+  { "id": "p6-mfr-5-4", "file": "p6-mfr-u5.js", "unit": "Chapitre 5 : Variables dépendantes et indépendantes", "title": "Représentation graphique des variables dépendantes et indépendantes" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/math_fr"] = LESSONS["p6/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p6/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/math_fr"].push(r); });
   }
 })();
