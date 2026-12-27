@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227cf";
+window.BUILD = "20261227cg";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -10811,4 +10811,23 @@ SUBJECTS.story = { name: "القصة", icon: "📜" };
     LESSONS["m1/social"] = LESSONS["m1/social"] || [];
     if (!LESSONS["m1/social"].some(function (l) { return l.id === row.id; })) LESSONS["m1/social"].push(row);
   }
+})();
+
+// ===================== أولى ثانوي — اللغة الألمانية =====================
+// Schritte international 1 — Lektionen 1–4. أول لغة تانية على الموقع.
+SUBJECTS.german = { name: "اللغة الألمانية", icon: "🇩🇪" };
+(function () {
+  const rows = [
+    { id: "m1-de-1", file: "m1-de-1.js", unit: "Lektion 1: Guten Tag. Mein Name ist ...", title: "Lektion 1 – Guten Tag. Mein Name ist ..." },
+    { id: "m1-de-2", file: "m1-de-2.js", unit: "Lektion 2: Familie und Freunde", title: "Lektion 2 – Familie und Freunde" },
+    { id: "m1-de-3", file: "m1-de-3.js", unit: "Lektion 3: Essen und Trinken", title: "Lektion 3 – Essen und Trinken" },
+    { id: "m1-de-4", file: "m1-de-4.js", unit: "Lektion 4: Meine Wohnung", title: "Lektion 4 – Meine Wohnung" }
+  ];
+  LESSONS["s1/german"] = rows;
+  const s1 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s1");
+  if (!s1) return;
+  let sub = s1.subjects.find(x => x.id === "german");
+  if (!sub) { sub = { id: "german", name: "اللغة الألمانية", icon: "🇩🇪", lessons: [] }; s1.subjects.push(sub); }
+  sub.lessons = rows;
+  sub.note = "اللغة الألمانية — الصف الأول الثانوي، كتاب Schritte international 1. المنشور حتى الآن Lektionen 1–4.";
 })();
