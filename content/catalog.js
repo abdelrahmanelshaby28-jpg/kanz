@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227br";
+window.BUILD = "20261227bs";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -9973,6 +9973,118 @@ window.CATALOG = [
   "file": "m3-fr-2-5.js",
   "unit": "Module 2 : Tu veux aller à la fête de la musique ?",
   "title": "Module 2 – Leçon 5 : Les fêtes, tâche finale et évaluation"
+ }
+];
+  const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m3");
+  if (!g) return;
+  let fr = g.subjects.find(s => s.id === "french");
+  if (!fr) { fr = { id: "french", ...SUBJECTS.french, lessons: [] }; g.subjects.push(fr); }
+  fr.lessons = fr.lessons || [];
+  const have = {};
+  fr.lessons.forEach(l => { have[l.id] = 1; });
+  rows.forEach(r => { if (!have[r.id]) fr.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/french"] = LESSONS["m3/french"] || [];
+    const have2 = {};
+    LESSONS["m3/french"].forEach(l => { have2[l.id] = 1; });
+    rows.forEach(r => { if (!have2[r.id]) LESSONS["m3/french"].push(r); });
+  }
+})();
+
+/* ===== m3 — français · module 3 (Je vais au restaurant) ===== */
+// تالتة إعدادي — اللغة الفرنسية، الترم الأول (15 درسًا، 100 سؤال لكل درس)
+// الموديولات ١-٣ كاملة (١٥ درس / ١٥٠٠ سؤال).
+(function () {
+  const rows = [
+ {
+  "id": "m3-fr-1-1",
+  "file": "m3-fr-1-1.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 1 : J'aime jouer au basket"
+ },
+ {
+  "id": "m3-fr-1-2",
+  "file": "m3-fr-1-2.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 2 : Je fais du sport le week-end"
+ },
+ {
+  "id": "m3-fr-1-3",
+  "file": "m3-fr-1-3.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 3 : Le tchat de Lucas"
+ },
+ {
+  "id": "m3-fr-1-4",
+  "file": "m3-fr-1-4.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 4 : Poser des questions sur les loisirs"
+ },
+ {
+  "id": "m3-fr-1-5",
+  "file": "m3-fr-1-5.js",
+  "unit": "Module 1 : Mes activités de loisir",
+  "title": "Module 1 – Leçon 5 : Tâche finale et évaluation"
+ },
+ {
+  "id": "m3-fr-2-1",
+  "file": "m3-fr-2-1.js",
+  "unit": "Module 2 : Tu veux aller à la fête de la musique ?",
+  "title": "Module 2 – Leçon 1 : Je vais à la fête à vélo"
+ },
+ {
+  "id": "m3-fr-2-2",
+  "file": "m3-fr-2-2.js",
+  "unit": "Module 2 : Tu veux aller à la fête de la musique ?",
+  "title": "Module 2 – Leçon 2 : Tu veux venir à la fête ?"
+ },
+ {
+  "id": "m3-fr-2-3",
+  "file": "m3-fr-2-3.js",
+  "unit": "Module 2 : Tu veux aller à la fête de la musique ?",
+  "title": "Module 2 – Leçon 3 : Proposer, accepter, refuser"
+ },
+ {
+  "id": "m3-fr-2-4",
+  "file": "m3-fr-2-4.js",
+  "unit": "Module 2 : Tu veux aller à la fête de la musique ?",
+  "title": "Module 2 – Leçon 4 : Pouvoir, vouloir, devoir"
+ },
+ {
+  "id": "m3-fr-2-5",
+  "file": "m3-fr-2-5.js",
+  "unit": "Module 2 : Tu veux aller à la fête de la musique ?",
+  "title": "Module 2 – Leçon 5 : Les fêtes, tâche finale et évaluation"
+ },
+ {
+  "id": "m3-fr-3-1",
+  "file": "m3-fr-3-1.js",
+  "unit": "Module 3 : Je vais au restaurant",
+  "title": "Module 3 – Leçon 1 : Quel restaurant tu préfères ?"
+ },
+ {
+  "id": "m3-fr-3-2",
+  "file": "m3-fr-3-2.js",
+  "unit": "Module 3 : Je vais au restaurant",
+  "title": "Module 3 – Leçon 2 : Je voudrais des frites"
+ },
+ {
+  "id": "m3-fr-3-3",
+  "file": "m3-fr-3-3.js",
+  "unit": "Module 3 : Je vais au restaurant",
+  "title": "Module 3 – Leçon 3 : C'est délicieux !"
+ },
+ {
+  "id": "m3-fr-3-4",
+  "file": "m3-fr-3-4.js",
+  "unit": "Module 3 : Je vais au restaurant",
+  "title": "Module 3 – Leçon 4 : L'addition, s'il vous plaît !"
+ },
+ {
+  "id": "m3-fr-3-5",
+  "file": "m3-fr-3-5.js",
+  "unit": "Module 3 : Je vais au restaurant",
+  "title": "Module 3 – Leçon 5 : Culture, tâche finale et évaluation"
  }
 ];
   const g = window.CATALOG.flatMap(st => st.grades).find(x => x.id === "m3");
