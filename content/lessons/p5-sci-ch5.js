@@ -2,7 +2,7 @@
 (() => {
   const g = (typeof window !== "undefined") ? window : globalThis;
   const inner = g.registerLesson;
-  const PG = {"p5-sci-5-1":"صفحة ٥٣","p5-scie-5-1":"Page 53","p5-sci-5-2":"صفحة ٦٠","p5-scie-5-2":"Page 60"};
+  const PG = {"p5-sci-5-4":"صفحة ٥٣","p5-scie-5-1":"Page 53","p5-sci-5-5":"صفحة ٦٠","p5-scie-5-2":"Page 60"};
   g.registerLesson = function (o) {
     if (o && PG[o.id]) {
       const s = o.sections || [];
@@ -58,8 +58,9 @@
   // lesson(n, {ar:{title,intro,sections}, en:{...}}, facts, terms) → p4-sci-CH-n و p4-scie-CH-n
   function lesson(n, D, F, K) {
     [0, 1].forEach(L => {
-      const id = (L ? "p5-scie-" : "p5-sci-") + CH + "-" + n, d = L ? D.en : D.ar;
-      seed = hash(id);
+      const base = (L ? "p5-scie-" : "p5-sci-") + CH + "-" + n;
+      const id = L ? base : "p5-sci-" + CH + "-" + (n + 3), d = L ? D.en : D.ar;
+      seed = hash(base);
       registerLesson({ id, lang: L ? "en" : undefined, title: d.title, intro: d.intro, sections: d.sections,
         terms: K.map(k => ({ t: k[L][0], d: k[L][1] })), levels: build(F, K, L) });
     });
