@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227cd";
+window.BUILD = "20261227ce";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -10750,8 +10750,8 @@ window.CATALOG = [
 // STORY_READY = ملفات الدروس الجاهزة فقط؛ غير الجاهز لا يظهر، فلا روابط مكسورة.
 SUBJECTS.story = { name: "القصة", icon: "📜" };
 (function () {
-  const STORY_READY = new Set(["s1-story-0-1.js","s1-story-1-1.js","s1-story-10-1.js","s1-story-2-1.js","s1-story-3-1.js","s1-story-4-1.js","s1-story-5-1.js","s1-story-6-1.js","s1-story-7-1.js","s1-story-8-1.js","s1-story-9-1.js"]);
-  const rows = [{"id":"s1-story-0-1","file":"s1-story-0-1.js","unit":"أبو الفوارس عنترة","title":"بين يدي القصة"},{"id":"s1-story-1-1","file":"s1-story-1-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الأول: مغنى القافلة"},{"id":"s1-story-2-1","file":"s1-story-2-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثاني: البطل الثائر"},{"id":"s1-story-3-1","file":"s1-story-3-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثالث: الطريق إلى الحقيقة"},{"id":"s1-story-4-1","file":"s1-story-4-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الرابع: حوار ساخن"},{"id":"s1-story-5-1","file":"s1-story-5-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الخامس: خطبة عبلة"},{"id":"s1-story-6-1","file":"s1-story-6-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السادس: البطل الحر"},{"id":"s1-story-7-1","file":"s1-story-7-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السابع: انتصار"},{"id":"s1-story-8-1","file":"s1-story-8-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثامن: علاقة قلقة"},{"id":"s1-story-9-1","file":"s1-story-9-1.js","unit":"أبو الفوارس عنترة","title":"الفصل التاسع: رحيل عبلة"},{"id":"s1-story-10-1","file":"s1-story-10-1.js","unit":"أبو الفوارس عنترة","title":"الفصل العاشر: حياة الغرباء"}];
+  const STORY_READY = new Set(["s1-story-0-1.js","s1-story-1-1.js","s1-story-10-1.js","s1-story-11-1.js","s1-story-12-1.js","s1-story-13-1.js","s1-story-14-1.js","s1-story-15-1.js","s1-story-16-1.js","s1-story-2-1.js","s1-story-3-1.js","s1-story-4-1.js","s1-story-5-1.js","s1-story-6-1.js","s1-story-7-1.js","s1-story-8-1.js","s1-story-9-1.js"]);
+  const rows = [{"id":"s1-story-0-1","file":"s1-story-0-1.js","unit":"أبو الفوارس عنترة","title":"بين يدي القصة"},{"id":"s1-story-1-1","file":"s1-story-1-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الأول: مغنى القافلة"},{"id":"s1-story-2-1","file":"s1-story-2-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثاني: البطل الثائر"},{"id":"s1-story-3-1","file":"s1-story-3-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثالث: الطريق إلى الحقيقة"},{"id":"s1-story-4-1","file":"s1-story-4-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الرابع: حوار ساخن"},{"id":"s1-story-5-1","file":"s1-story-5-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الخامس: خطبة عبلة"},{"id":"s1-story-6-1","file":"s1-story-6-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السادس: البطل الحر"},{"id":"s1-story-7-1","file":"s1-story-7-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السابع: انتصار"},{"id":"s1-story-8-1","file":"s1-story-8-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثامن: علاقة قلقة"},{"id":"s1-story-9-1","file":"s1-story-9-1.js","unit":"أبو الفوارس عنترة","title":"الفصل التاسع: رحيل عبلة"},{"id":"s1-story-10-1","file":"s1-story-10-1.js","unit":"أبو الفوارس عنترة","title":"الفصل العاشر: حياة الغرباء"},{"id":"s1-story-11-1","file":"s1-story-11-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الحادي عشر: الفارس النبيل"},{"id":"s1-story-12-1","file":"s1-story-12-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثاني عشر: المهر الغالي"},{"id":"s1-story-13-1","file":"s1-story-13-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثالث عشر: رحلة المخاطر"},{"id":"s1-story-14-1","file":"s1-story-14-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الرابع عشر: إقامة كريمة"},{"id":"s1-story-15-1","file":"s1-story-15-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الخامس عشر: عودة إلى الديار"},{"id":"s1-story-16-1","file":"s1-story-16-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السادس عشر: خاتمة سعيدة"}];
   LESSONS["s1/story"] = rows.filter(l => STORY_READY.has(l.file));
   const s1 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s1");
   if (!s1) return;
@@ -10761,4 +10761,36 @@ SUBJECTS.story = { name: "القصة", icon: "📜" };
   sub.icon = "📜";
   sub.lessons = LESSONS["s1/story"];
   sub.note = "قصة «أبو الفوارس عنترة بن شداد» — كتاب الوزارة، الصف الأول الثانوي. المنشور حتى الآن " + rows.filter(l => STORY_READY.has(l.file)).length + " من ١٨ درسًا، والباقي يُضاف بالترتيب.";
+})();
+
+/* ===== m3 — مهارات الصناعة وريادة الأعمال ===== */
+(function () {
+  var rows = [
+  { "id": "m3-ind-1", "file": "m3-ind-1.js", "unit": "الترم الأول", "title": "احتياطات الأمان والسلامة المهنية في أعمال النجارة" },
+  { "id": "m3-ind-2", "file": "m3-ind-2.js", "unit": "الترم الأول", "title": "نشاط (1): تصنيع كرسي خشبي قابل للطي" },
+  { "id": "m3-ind-3", "file": "m3-ind-3.js", "unit": "الترم الأول", "title": "نشاط (2): عمل رف خشبي مكون من ٣ استاند" },
+  { "id": "m3-ind-4", "file": "m3-ind-4.js", "unit": "الترم الأول", "title": "نشاط (3): استخدام فن الأركت في تفريغ العبارات الوطنية" },
+  { "id": "m3-ind-5", "file": "m3-ind-5.js", "unit": "الترم الأول", "title": "نشاط (4): عمل قاعدة أكواب مطعمة بالصدف" },
+  { "id": "m3-ind-6", "file": "m3-ind-6.js", "unit": "الترم الأول", "title": "نشاط (5): عمل برواز خشبي باستخدام الحفر" },
+  { "id": "m3-ind-7", "file": "m3-ind-7.js", "unit": "الترم الأول", "title": "نشاط إثرائي: تكسية سطح منضدة بالقرشة الخشبية" },
+  { "id": "m3-ind-8", "file": "m3-ind-8.js", "unit": "الترم الأول", "title": "احتياطات الأمان والسلامة المهنية" },
+  { "id": "m3-ind-9", "file": "m3-ind-9.js", "unit": "الترم الأول", "title": "العدد والأدوات المستخدمة في أعمال الدهانات المختلفة" },
+  { "id": "m3-ind-10", "file": "m3-ind-10.js", "unit": "الترم الأول", "title": "نشاط (1): دهان سطح منضدة بالورنيش" },
+  { "id": "m3-ind-11", "file": "m3-ind-11.js", "unit": "الترم الأول", "title": "نشاط (2): دهان رف زينة خشبي باللاكية" },
+  { "id": "m3-ind-12", "file": "m3-ind-12.js", "unit": "الترم الأول", "title": "نشاط إثرائي: دهان سطح صندوق خشبي باللاكية" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "industry"; })[0];
+  if (!s) { s = { id: "industry", name: "مهارات الصناعة وريادة الأعمال", icon: "🛠️", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/industry"] = LESSONS["m3/industry"] || [];
+    var have2 = {};
+    LESSONS["m3/industry"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/industry"].push(r); });
+  }
 })();
