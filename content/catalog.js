@@ -10750,8 +10750,8 @@ window.CATALOG = [
 // STORY_READY = ملفات الدروس الجاهزة فقط؛ غير الجاهز لا يظهر، فلا روابط مكسورة.
 SUBJECTS.story = { name: "القصة", icon: "📜" };
 (function () {
-  const STORY_READY = new Set(["s1-story-0-1.js","s1-story-1-1.js","s1-story-10-1.js","s1-story-11-1.js","s1-story-12-1.js","s1-story-13-1.js","s1-story-14-1.js","s1-story-15-1.js","s1-story-16-1.js","s1-story-2-1.js","s1-story-3-1.js","s1-story-4-1.js","s1-story-5-1.js","s1-story-6-1.js","s1-story-7-1.js","s1-story-8-1.js","s1-story-9-1.js"]);
-  const rows = [{"id":"s1-story-0-1","file":"s1-story-0-1.js","unit":"أبو الفوارس عنترة","title":"بين يدي القصة"},{"id":"s1-story-1-1","file":"s1-story-1-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الأول: مغنى القافلة"},{"id":"s1-story-2-1","file":"s1-story-2-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثاني: البطل الثائر"},{"id":"s1-story-3-1","file":"s1-story-3-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثالث: الطريق إلى الحقيقة"},{"id":"s1-story-4-1","file":"s1-story-4-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الرابع: حوار ساخن"},{"id":"s1-story-5-1","file":"s1-story-5-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الخامس: خطبة عبلة"},{"id":"s1-story-6-1","file":"s1-story-6-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السادس: البطل الحر"},{"id":"s1-story-7-1","file":"s1-story-7-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السابع: انتصار"},{"id":"s1-story-8-1","file":"s1-story-8-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثامن: علاقة قلقة"},{"id":"s1-story-9-1","file":"s1-story-9-1.js","unit":"أبو الفوارس عنترة","title":"الفصل التاسع: رحيل عبلة"},{"id":"s1-story-10-1","file":"s1-story-10-1.js","unit":"أبو الفوارس عنترة","title":"الفصل العاشر: حياة الغرباء"},{"id":"s1-story-11-1","file":"s1-story-11-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الحادي عشر: الفارس النبيل"},{"id":"s1-story-12-1","file":"s1-story-12-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثاني عشر: المهر الغالي"},{"id":"s1-story-13-1","file":"s1-story-13-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثالث عشر: رحلة المخاطر"},{"id":"s1-story-14-1","file":"s1-story-14-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الرابع عشر: إقامة كريمة"},{"id":"s1-story-15-1","file":"s1-story-15-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الخامس عشر: عودة إلى الديار"},{"id":"s1-story-16-1","file":"s1-story-16-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السادس عشر: خاتمة سعيدة"}];
+  const STORY_READY = new Set(["s1-story-0-1.js","s1-story-1-1.js","s1-story-10-1.js","s1-story-11-1.js","s1-story-12-1.js","s1-story-13-1.js","s1-story-14-1.js","s1-story-15-1.js","s1-story-16-1.js","s1-story-17-1.js","s1-story-2-1.js","s1-story-3-1.js","s1-story-4-1.js","s1-story-5-1.js","s1-story-6-1.js","s1-story-7-1.js","s1-story-8-1.js","s1-story-9-1.js"]);
+  const rows = [{"id":"s1-story-0-1","file":"s1-story-0-1.js","unit":"أبو الفوارس عنترة","title":"بين يدي القصة"},{"id":"s1-story-1-1","file":"s1-story-1-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الأول: مغنى القافلة"},{"id":"s1-story-2-1","file":"s1-story-2-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثاني: البطل الثائر"},{"id":"s1-story-3-1","file":"s1-story-3-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثالث: الطريق إلى الحقيقة"},{"id":"s1-story-4-1","file":"s1-story-4-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الرابع: حوار ساخن"},{"id":"s1-story-5-1","file":"s1-story-5-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الخامس: خطبة عبلة"},{"id":"s1-story-6-1","file":"s1-story-6-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السادس: البطل الحر"},{"id":"s1-story-7-1","file":"s1-story-7-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السابع: انتصار"},{"id":"s1-story-8-1","file":"s1-story-8-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثامن: علاقة قلقة"},{"id":"s1-story-9-1","file":"s1-story-9-1.js","unit":"أبو الفوارس عنترة","title":"الفصل التاسع: رحيل عبلة"},{"id":"s1-story-10-1","file":"s1-story-10-1.js","unit":"أبو الفوارس عنترة","title":"الفصل العاشر: حياة الغرباء"},{"id":"s1-story-11-1","file":"s1-story-11-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الحادي عشر: الفارس النبيل"},{"id":"s1-story-12-1","file":"s1-story-12-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثاني عشر: المهر الغالي"},{"id":"s1-story-13-1","file":"s1-story-13-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الثالث عشر: رحلة المخاطر"},{"id":"s1-story-14-1","file":"s1-story-14-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الرابع عشر: إقامة كريمة"},{"id":"s1-story-15-1","file":"s1-story-15-1.js","unit":"أبو الفوارس عنترة","title":"الفصل الخامس عشر: عودة إلى الديار"},{"id":"s1-story-16-1","file":"s1-story-16-1.js","unit":"أبو الفوارس عنترة","title":"الفصل السادس عشر: خاتمة سعيدة"},{"id":"s1-story-17-1","file":"s1-story-17-1.js","unit":"أبو الفوارس عنترة","title":"تذييل وتعقيب"}];
   LESSONS["s1/story"] = rows.filter(l => STORY_READY.has(l.file));
   const s1 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s1");
   if (!s1) return;
@@ -10792,5 +10792,23 @@ SUBJECTS.story = { name: "القصة", icon: "📜" };
     var have2 = {};
     LESSONS["m3/industry"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/industry"].push(r); });
+  }
+})();
+
+/* ===== m1 — مراجعة عامة على الفصل الدراسي الأول (الدراسات الاجتماعية) ===== */
+(function () {
+  var row = { "id": "m1-soc-review", "file": "m1-soc-review.js", "unit": "مراجعة عامة",
+              "title": "مراجعة عامة على الفصل الدراسي الأول (مراجعة شاملة — ليست درسًا جديدًا)" };
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m1"; })[0];
+  if (g) {
+    var s = g.subjects.filter(function (x) { return x.id === "social"; })[0];
+    if (s) {
+      s.lessons = s.lessons || [];
+      if (!s.lessons.some(function (l) { return l.id === row.id; })) s.lessons.push(row);
+    }
+  }
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m1/social"] = LESSONS["m1/social"] || [];
+    if (!LESSONS["m1/social"].some(function (l) { return l.id === row.id; })) LESSONS["m1/social"].push(row);
   }
 })();
