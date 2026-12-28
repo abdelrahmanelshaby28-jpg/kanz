@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dn";
+window.BUILD = "20261228do";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12041,5 +12041,62 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p4/family"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/family"].push(r); });
+  }
+})();
+
+/* ===== p5 — مهارات إدارة الأسرة (الترم الأول) ===== */
+(function () {
+  SUBJECTS["family"] = SUBJECTS["family"] || { name: "مهارات إدارة الأسرة", icon: "🏠" };
+  var rows = [
+ {
+  "id": "p5-fam-1",
+  "file": "p5-fam.js",
+  "unit": "الوحدة الأولى: تحدي وإرادة",
+  "title": "معًا نستطيع"
+ },
+ {
+  "id": "p5-fam-2",
+  "file": "p5-fam.js",
+  "unit": "الوحدة الأولى: تحدي وإرادة",
+  "title": "مدرستي المنتجة"
+ },
+ {
+  "id": "p5-fam-3",
+  "file": "p5-fam.js",
+  "unit": "الوحدة الأولى: تحدي وإرادة",
+  "title": "الإسعافات الأولية"
+ },
+ {
+  "id": "p5-fam-4",
+  "file": "p5-fam.js",
+  "unit": "الوحدة الثانية: بيدي أصنع الفرق",
+  "title": "تغذية سليمة"
+ },
+ {
+  "id": "p5-fam-5",
+  "file": "p5-fam.js",
+  "unit": "الوحدة الثانية: بيدي أصنع الفرق",
+  "title": "مواردي واحتياجاتي"
+ },
+ {
+  "id": "p5-fam-6",
+  "file": "p5-fam.js",
+  "unit": "الوحدة الثانية: بيدي أصنع الفرق",
+  "title": "إعادة التدوير"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "family"; })[0];
+  if (!s) { s = { id: "family", name: SUBJECTS["family"].name, icon: SUBJECTS["family"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/family"] = LESSONS["p5/family"] || [];
+    var have2 = {};
+    LESSONS["p5/family"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/family"].push(r); });
   }
 })();
