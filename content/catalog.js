@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228di";
+window.BUILD = "20261228dj";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11805,5 +11805,38 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p4/farming"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/farming"].push(r); });
+  }
+})();
+
+/* ===== m1 — علوم بالفرنساوي (Science FR) — ١٢ درس ===== */
+(function () {
+  SUBJECTS["science_fr"] = SUBJECTS["science_fr"] || { name: "Science (فرنساوي)", icon: "🧪" };
+  var rows = [
+  { "id": "m1-sc-1-1", "file": "m1-scfr-u1.js", "unit": "Unite 1 : La matiere", "title": "La structure de l'atome" },
+  { "id": "m1-sc-1-2", "file": "m1-scfr-u1.js", "unit": "Unite 1 : La matiere", "title": "Le tableau périodique de classification des éléments" },
+  { "id": "m1-sc-1-3", "file": "m1-scfr-u1.js", "unit": "Unite 1 : La matiere", "title": "La matière et ses propriétés" },
+  { "id": "m1-sc-1-4", "file": "m1-scfr-u1.js", "unit": "Unite 1 : La matiere", "title": "Les liaisons chimiques" },
+  { "id": "m1-sc-2-1", "file": "m1-scfr-u2.js", "unit": "Unite 2 : Les champs de forces", "title": "La force électrique" },
+  { "id": "m1-sc-2-2", "file": "m1-scfr-u2.js", "unit": "Unite 2 : Les champs de forces", "title": "La force magnétique" },
+  { "id": "m1-sc-2-3", "file": "m1-scfr-u2.js", "unit": "Unite 2 : Les champs de forces", "title": "La force gravitationnelle" },
+  { "id": "m1-sc-3-1", "file": "m1-scfr-u3.js", "unit": "Unite 3 : Les organismes vivants", "title": "Les cellules et la vie" },
+  { "id": "m1-sc-3-2", "file": "m1-scfr-u3.js", "unit": "Unite 3 : Les organismes vivants", "title": "Les caractéristiques générales des organismes vivants" },
+  { "id": "m1-sc-3-3", "file": "m1-scfr-u3.js", "unit": "Unite 3 : Les organismes vivants", "title": "Les microbes" },
+  { "id": "m1-sc-4-1", "file": "m1-scfr-u4.js", "unit": "Unite 4 : Le systeme (Terre - Soleil - Lune)", "title": "La Terre et le système solaire" },
+  { "id": "m1-sc-4-2", "file": "m1-scfr-u4.js", "unit": "Unite 4 : Le systeme (Terre - Soleil - Lune)", "title": "L'éclipse de la Lune" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "science_fr"; })[0];
+  if (!s) { s = { id: "science_fr", ...SUBJECTS.science_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m1/science_fr"] = LESSONS["m1/science_fr"] || [];
+    var have2 = {};
+    LESSONS["m1/science_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m1/science_fr"].push(r); });
   }
 })();
