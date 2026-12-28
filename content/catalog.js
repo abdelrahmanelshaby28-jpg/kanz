@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dd";
+window.BUILD = "20261228de";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11528,4 +11528,97 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
   if (!sub) { sub = { id: "spanish", name: "اللغة الإسبانية", icon: "🇪🇸", lessons: [] }; s1.subjects.push(sub); }
   sub.lessons = rows;
   sub.note = "اللغة الإسبانية — الصف الأول الثانوي. المنشور حتى الآن ٦ وحدات (Unidad 1–6).";
+})();
+
+/* ===== p4 — التربية المسرحية (الترم الأول) ===== */
+(function () {
+  SUBJECTS["theater"] = SUBJECTS["theater"] || { name: "التربية المسرحية", icon: "🎭" };
+  var rows = [
+ {
+  "id": "p4-th-1",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "حواسي تكتشف"
+ },
+ {
+  "id": "p4-th-2",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "جسدي يتحرك"
+ },
+ {
+  "id": "p4-th-3",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "صوتي الملون"
+ },
+ {
+  "id": "p4-th-4",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "عروستي من الورق"
+ },
+ {
+  "id": "p4-th-5",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "صندوق الخيال"
+ },
+ {
+  "id": "p4-th-6",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "لعبة المرآة"
+ },
+ {
+  "id": "p4-th-7",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "أصوات الطبيعة"
+ },
+ {
+  "id": "p4-th-8",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "مشاعري في لوحة"
+ },
+ {
+  "id": "p4-th-9",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "أنا والآخر"
+ },
+ {
+  "id": "p4-th-10",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "أدواتي تمثل"
+ },
+ {
+  "id": "p4-th-11",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "حكايتي بعروستي"
+ },
+ {
+  "id": "p4-th-12",
+  "file": "p4-th.js",
+  "unit": "الترم الأول",
+  "title": "مسرحنا الصغير"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "theater"; })[0];
+  if (!s) { s = { id: "theater", name: SUBJECTS["theater"].name, icon: SUBJECTS["theater"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/theater"] = LESSONS["p4/theater"] || [];
+    var have2 = {};
+    LESSONS["p4/theater"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/theater"].push(r); });
+  }
 })();
