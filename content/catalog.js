@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228cv";
+window.BUILD = "20261228cw";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8639,6 +8639,31 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["p4/libraries"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/libraries"].push(r); });
+  }
+})();
+
+/* ===== s3 — اللغة الألمانية ===== */
+(function () {
+  var rows = [
+  { "id": "s3-de-1", "file": "s3-de-1.js", "unit": "Lektion 10 – Gesundheit", "title": "Lektion 10 – Gesundheit" },
+  { "id": "s3-de-2", "file": "s3-de-2.js", "unit": "Lektion 11 – In der Stadt unterwegs", "title": "Lektion 11 – In der Stadt unterwegs" },
+  { "id": "s3-de-3", "file": "s3-de-3.js", "unit": "Lektion 12 – Der Kunde ist König", "title": "Lektion 12 – Der Kunde ist König" },
+  { "id": "s3-de-4", "file": "s3-de-4.js", "unit": "Lektion 13 – Neue Kleider", "title": "Lektion 13 – Neue Kleider" },
+  { "id": "s3-de-5", "file": "s3-de-5.js", "unit": "Lektion 14 – Feste", "title": "Lektion 14 – Feste" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "german"; })[0];
+  if (!s) { s = { id: "german", name: "اللغة الألمانية", icon: "🇩🇪", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["s3/german"] = LESSONS["s3/german"] || [];
+    var have2 = {};
+    LESSONS["s3/german"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s3/german"].push(r); });
   }
 })();
 
