@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dj";
+window.BUILD = "20261228dk";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11838,5 +11838,62 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["m1/science_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m1/science_fr"].push(r); });
+  }
+})();
+
+/* ===== p5 — مهارات الزراعة (الترم الأول) ===== */
+(function () {
+  SUBJECTS["farming"] = SUBJECTS["farming"] || { name: "مهارات الزراعة", icon: "🌱" };
+  var rows = [
+ {
+  "id": "p5-fm-1",
+  "file": "p5-fm.js",
+  "unit": "الوحدة الأولى: الزراعة المستدامة",
+  "title": "الزراعة في حديقة المدرسة"
+ },
+ {
+  "id": "p5-fm-2",
+  "file": "p5-fm.js",
+  "unit": "الوحدة الأولى: الزراعة المستدامة",
+  "title": "إعادة تدوير مخلفات النباتات"
+ },
+ {
+  "id": "p5-fm-3",
+  "file": "p5-fm.js",
+  "unit": "الوحدة الثانية: الصناعات الغذائية",
+  "title": "الشراب المستخلص"
+ },
+ {
+  "id": "p5-fm-4",
+  "file": "p5-fm.js",
+  "unit": "الوحدة الثانية: الصناعات الغذائية",
+  "title": "جولة داخل مصنع شراب الفاكهة"
+ },
+ {
+  "id": "p5-fm-5",
+  "file": "p5-fm.js",
+  "unit": "الوحدة الثالثة: الألبان",
+  "title": "اللبن (مصادر إنتاج اللبن)"
+ },
+ {
+  "id": "p5-fm-6",
+  "file": "p5-fm.js",
+  "unit": "الوحدة الثالثة: الألبان",
+  "title": "المنتجات اللبنية"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "farming"; })[0];
+  if (!s) { s = { id: "farming", name: SUBJECTS["farming"].name, icon: SUBJECTS["farming"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/farming"] = LESSONS["p5/farming"] || [];
+    var have2 = {};
+    LESSONS["p5/farming"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/farming"].push(r); });
   }
 })();
