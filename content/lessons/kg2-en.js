@@ -2188,7 +2188,7 @@
     sections: [
       { icon: "🙂", h: "It's Practice Time! (page 75)", html: `<p><b>Circle the smiley faces for the good actions.</b></p><p><b>Color the smiley faces if you did the following:</b> Did you save water today? · Did you keep your school clean today? · Did you share something with a friend?</p><p>If you colored all the 3 smiley faces, you deserve the <b>Earth Hero Medal</b>. Color it!</p><p>Discuss with your teacher: <b>Why is it important to keep our home planet clean?</b></p>` }
     ],
-    terms: [{ t: "save water", d: "do not waste water" }, { t: "medal", d: "a prize you wear" }, { t: "planet", d: "Earth is one" }]
+    terms: [{ t: "save water", d: "do not waste water" }, { t: "medal", d: "a prize you wear" }, { t: "planet", d: "Earth is one" },{"t":"hero","d":"someone who does brave or great things. (هتدرسه بالتفصيل في الصف الأول الإعدادي)"}]
   });
   unitLesson({
     id: "kg2-en-t2u3story", title: "Term 2 Unit 3 Story: Yasmine and the Sky", names: UT2,
