@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dh";
+window.BUILD = "20261228di";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11748,5 +11748,62 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p5/theater"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/theater"].push(r); });
+  }
+})();
+
+/* ===== p4 — مهارات الزراعة (الترم الأول) ===== */
+(function () {
+  SUBJECTS["farming"] = SUBJECTS["farming"] || { name: "مهارات الزراعة", icon: "🌱" };
+  var rows = [
+ {
+  "id": "p4-fm-1",
+  "file": "p4-fm.js",
+  "unit": "الوحدة الأولى: نباتات الزينة",
+  "title": "رعاية نباتات الزينة"
+ },
+ {
+  "id": "p4-fm-2",
+  "file": "p4-fm.js",
+  "unit": "الوحدة الأولى: نباتات الزينة",
+  "title": "النباتات المصرية... عنوان الجمال والسياحة"
+ },
+ {
+  "id": "p4-fm-3",
+  "file": "p4-fm.js",
+  "unit": "الوحدة الأولى: نباتات الزينة",
+  "title": "الزراعة في المنزل (أنا أزرع وأتعلم)"
+ },
+ {
+  "id": "p4-fm-4",
+  "file": "p4-fm.js",
+  "unit": "الوحدة الثانية: الصناعات الغذائية",
+  "title": "الشراب الطبيعي والشراب الصناعي"
+ },
+ {
+  "id": "p4-fm-5",
+  "file": "p4-fm.js",
+  "unit": "الوحدة الثالثة: الاستدامة في الزراعة",
+  "title": "تصميم الحدائق بأنواع مختلفة من النباتات"
+ },
+ {
+  "id": "p4-fm-6",
+  "file": "p4-fm.js",
+  "unit": "الوحدة الثالثة: الاستدامة في الزراعة",
+  "title": "تدوير الخامات لحياة زراعية مستدامة"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "farming"; })[0];
+  if (!s) { s = { id: "farming", name: SUBJECTS["farming"].name, icon: SUBJECTS["farming"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/farming"] = LESSONS["p4/farming"] || [];
+    var have2 = {};
+    LESSONS["p4/farming"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/farming"].push(r); });
   }
 })();
