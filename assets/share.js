@@ -44,8 +44,12 @@
     else if (main) main.appendChild(row);
   }
 
-  /* goatcounter binds at load; the share row is built after that, so bind it now */
-  if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events();
+  /* goatcounter binds once at load, and count.js is async: the row is built after that,
+     so bind it now if count.js is ready, otherwise wait for it (bounded). */
+  (function bindGoat(tries) {
+    if (window.goatcounter && window.goatcounter.bind_events) { window.goatcounter.bind_events(); return; }
+    if (tries > 0) setTimeout(function () { bindGoat(tries - 1); }, 150);
+  })(40);
 
   var btn = row.querySelector('.share-copy');
   btn.addEventListener('click', function () {
