@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228cy";
+window.BUILD = "20261228cz";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8754,6 +8754,99 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["s2/english2"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s2/english2"].push(r); });
+  }
+})();
+
+/* ===== p5 — المكتبات ومهارات البحث (الترم الأول) ===== */
+(function () {
+  SUBJECTS["libraries"] = SUBJECTS["libraries"] || { name: "المكتبات ومهارات البحث", icon: "📚" };
+  var rows = [
+ {
+  "id": "p5-lib-1",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "في كتب الحقائق العامة"
+ },
+ {
+  "id": "p5-lib-2",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "كنز الأخلاق"
+ },
+ {
+  "id": "p5-lib-3",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "حكايات من نور"
+ },
+ {
+  "id": "p5-lib-4",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "نتعلم عن مجتمعنا"
+ },
+ {
+  "id": "p5-lib-5",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "اكتشف اللغات"
+ },
+ {
+  "id": "p5-lib-6",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "عجائب الحقائق العلمية"
+ },
+ {
+  "id": "p5-lib-7",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "عالم الاختراعات"
+ },
+ {
+  "id": "p5-lib-8",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "أنا فنان"
+ },
+ {
+  "id": "p5-lib-9",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "عالم القصص"
+ },
+ {
+  "id": "p5-lib-10",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "رحلة عبر الزمان والمكان"
+ },
+ {
+  "id": "p5-lib-11",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "أصدقاء المعرفة"
+ },
+ {
+  "id": "p5-lib-12",
+  "file": "p5-lib.js",
+  "unit": "الترم الأول",
+  "title": "سفير المكتبة"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "libraries"; })[0];
+  if (!s) { s = { id: "libraries", name: SUBJECTS["libraries"].name, icon: SUBJECTS["libraries"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/libraries"] = LESSONS["p5/libraries"] || [];
+    var have2 = {};
+    LESSONS["p5/libraries"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/libraries"].push(r); });
   }
 })();
 
