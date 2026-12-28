@@ -44,6 +44,9 @@
     else if (main) main.appendChild(row);
   }
 
+  /* goatcounter binds at load; the share row is built after that, so bind it now */
+  if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events();
+
   var btn = row.querySelector('.share-copy');
   btn.addEventListener('click', function () {
     var done = function () { btn.textContent = 'تم النسخ ✓'; btn.setAttribute('data-done', '1');

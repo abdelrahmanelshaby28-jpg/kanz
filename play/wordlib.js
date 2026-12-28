@@ -320,6 +320,14 @@
     'بطاقة': { file: 'img/lib/card.png', phrase: 'a single small blank card with a rounded corner, no writing', date: '2026-12-27', size: '1000x1000' },
     'duck': { file: 'img/lib/duck.png', phrase: '', date: '2026-12-27', size: '1000x1000' },
     'رسالة': { file: 'img/lib/letter.png', phrase: 'a kraft-brown paper envelope with a blank sheet of paper inside and a red wax seal', date: '2026-12-27', size: '1000x1000' },
+    /* batch 3 (28 Dec): tools and jobs */
+    'حلة': { file: 'img/lib/pot.webp', phrase: '', date: '2026-12-28', size: '1000x1000' },
+    'مثقاب': { file: 'img/lib/drill.webp', phrase: '', date: '2026-12-28', size: '1000x1000' },
+    'مفك': { file: 'img/lib/screwdriver.webp', phrase: '', date: '2026-12-28', size: '1000x1000' },
+    'حفارة': { file: 'img/lib/excavator.webp', phrase: '', date: '2026-12-28', size: '1000x1000' },
+    'طباخ': { file: 'img/lib/cook.webp', phrase: '', date: '2026-12-28', size: '1000x1000' },
+    'رجل إطفاء': { file: 'img/lib/firefighter.webp', phrase: '', date: '2026-12-28', size: '1000x1000' },
+    'بوق': { file: 'img/lib/trumpet.webp', phrase: '', date: '2026-12-28', size: '1000x1000' },
   };
 
   /* an entry may carry a sound: audio/<english>.m4a. Only the seven animals that

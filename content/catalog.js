@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227ch";
+window.BUILD = "20261227ci";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -10830,4 +10830,44 @@ SUBJECTS.german = { name: "اللغة الألمانية", icon: "🇩🇪" };
   if (!sub) { sub = { id: "german", name: "اللغة الألمانية", icon: "🇩🇪", lessons: [] }; s1.subjects.push(sub); }
   sub.lessons = rows;
   sub.note = "اللغة الألمانية — الصف الأول الثانوي، كتاب Schritte international 1. المنشور حتى الآن Lektionen 1–4.";
+})();
+
+// ===================== أولى ثانوي — اللغة الإيطالية =====================
+SUBJECTS.italian = { name: "اللغة الإيطالية", icon: "🇮🇹" };
+(function () {
+  const rows = [
+    { id: "m1-it-1", file: "m1-it-1.js", unit: "Unità 1: Benvenuti!", title: "Unità 1 – Benvenuti!" },
+    { id: "m1-it-2", file: "m1-it-2.js", unit: "Unità 2: Il ragazzo o la ragazza?", title: "Unità 2 – Il ragazzo o la ragazza?" },
+    { id: "m1-it-3", file: "m1-it-3.js", unit: "Unità 3: A scuola", title: "Unità 3 – A scuola" },
+    { id: "m1-it-4", file: "m1-it-4.js", unit: "Unità 4: Di dove sei?", title: "Unità 4 – Di dove sei?" },
+    { id: "m1-it-5", file: "m1-it-5.js", unit: "Unità 5: Tempo libero", title: "Unità 5 – Tempo libero" },
+    { id: "m1-it-6", file: "m1-it-6.js", unit: "Unità 6: Perché non venite a casa mia?", title: "Unità 6 – Perché non venite a casa mia?" }
+  ];
+  LESSONS["s1/italian"] = rows;
+  const s1 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s1");
+  if (!s1) return;
+  let sub = s1.subjects.find(x => x.id === "italian");
+  if (!sub) { sub = { id: "italian", name: "اللغة الإيطالية", icon: "🇮🇹", lessons: [] }; s1.subjects.push(sub); }
+  sub.lessons = rows;
+  sub.note = "اللغة الإيطالية — الصف الأول الثانوي. المنشور حتى الآن ٦ وحدات (Unità 1–6).";
+})();
+
+// ===================== أولى ثانوي — اللغة الإسبانية =====================
+SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
+(function () {
+  const rows = [
+    { id: "m1-es-1", file: "m1-es-1.js", unit: "Unidad 1: ¡Hola!", title: "Unidad 1 – ¡Hola!" },
+    { id: "m1-es-2", file: "m1-es-2.js", unit: "Unidad 2: Mi clase", title: "Unidad 2 – Mi clase" },
+    { id: "m1-es-3", file: "m1-es-3.js", unit: "Unidad 3: Mis compañeros", title: "Unidad 3 – Mis compañeros" },
+    { id: "m1-es-4", file: "m1-es-4.js", unit: "Unidad 4: Mi escuela", title: "Unidad 4 – Mi escuela" },
+    { id: "m1-es-5", file: "m1-es-5.js", unit: "Unidad 5: El recreo", title: "Unidad 5 – El recreo" },
+    { id: "m1-es-6", file: "m1-es-6.js", unit: "Unidad 6: Mi familia", title: "Unidad 6 – Mi familia" }
+  ];
+  LESSONS["s1/spanish"] = rows;
+  const s1 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s1");
+  if (!s1) return;
+  let sub = s1.subjects.find(x => x.id === "spanish");
+  if (!sub) { sub = { id: "spanish", name: "اللغة الإسبانية", icon: "🇪🇸", lessons: [] }; s1.subjects.push(sub); }
+  sub.lessons = rows;
+  sub.note = "اللغة الإسبانية — الصف الأول الثانوي. المنشور حتى الآن ٦ وحدات (Unidad 1–6).";
 })();
