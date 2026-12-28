@@ -459,6 +459,53 @@
       </div>`;
   }
 
+
+  /* ---------- ربط المناهج: السلسلة من KG لثانوي ---------- */
+  const LINKS = () => (window.KANZ_LINKS && window.KANZ_LINKS.links) || {};
+  const CHAIN = sid => (window.KANZ_LINKS && window.KANZ_LINKS.subj && window.KANZ_LINKS.subj[sid]) || null;
+  const lessonTitle = id => { const f = findLesson(id); return f ? f.l.title : id; };
+  const lessonGrade = id => { const f = findLesson(id); return f ? f.g.name : ""; };
+  // شريط السلسلة: كل صفوف المادة في سطر واحد، والصف الحالي معلّم
+  function chainStrip(gid, sid) {
+    const S = CHAIN(sid);
+    if (!S) return "";
+    const cur = S.chain.findIndex(x => x.g === gid);
+    return `<nav class="chainbar" aria-label="سلسلة ${S.name}">
+      ${S.chain.map((x, i) => `<a class="cchip${i === cur ? " now" : ""}" href="#/g/${x.g}/${sid}" title="${x.name}">${x.short}${i === cur ? "" : `<small>${x.n}</small>`}</a>`).join('<span class="carrow">‹</span>')}
+      <a class="cchip all" href="#/chain/${sid}">السلسلة كاملة</a></nav>`;
+  }
+  // بلوك الدرس: بيبني على إيه وبيوصل لإيه
+  function linkBlock(lid) {
+    const L = LINKS()[lid];
+    if (!L) return "";
+    const row = x => {
+      const why = String(x[1] || "").split("|").filter(Boolean).slice(0, 2);
+      return `<li><a href="#/l/${x[0]}"><bdi>${lessonTitle(x[0])}</bdi></a> <small>${lessonGrade(x[0])}</small>${why.length ? `<span class="why">${why.map(t => `<span class="ct">${t}</span>`).join("")}</span>` : ""}</li>`;
+    };
+    const b = (L.b || []), n = (L.n || []);
+    return `<article class="block linkblock">
+      <h2><span>🧵</span>مكان الدرس في السلسلة</h2>
+      <div class="linkcols">
+        <div><b class="linkhead">⬅️ بيبني على</b>${b.length ? `<ul class="linklist">${b.map(row).join("")}</ul>` : `<p class="lead">${isKg(lid) ? "بداية السلسلة: مفيش صف قبله." : "أول درس في مساره، مفيش درس قبله في الصفوف اللي فاتت."}</p>`}</div>
+        <div><b class="linkhead">➡️ بيوصل لإيه</b>${n.length ? `<ul class="linklist">${n.map(row).join("")}</ul>` : `<p class="lead">آخر السلسلة لحد دلوقتي: مفيش درس بعده بيبني عليه.</p>`}</div>
+      </div>
+    </article>`;
+  }
+  // صفحة السلسلة الكاملة لمادة واحدة
+  function chainView(sid) {
+    const S = CHAIN(sid);
+    if (!S) return notFound();
+    app.innerHTML = `
+      ${crumbs([["الرئيسية", "#/"], ["سلسلة " + S.name]])}
+      <h1 class="page-title">🧵 ${S.name}: من كي جي لتالتة ثانوي</h1>
+      <p class="lead">${S.chain.length} صف ورا بعض في سلسلة واحدة. افتح أي صف تشوف دروسه بالترتيب، وكل درس بيقول بيبني على إيه وبيوصل لإيه.</p>
+      ${S.chain.map((g, i) => `<details class="block chain-grade" ${i === 0 ? "open" : ""}>
+        <summary><b>${g.name}</b> <small>${g.n} درس</small></summary>
+        <p><a class="pill" href="#/g/${g.g}/${sid}">صفحة الصف كاملة</a></p>
+        <ol class="chain-lessons">${(findGrade(g.g).subjects.find(x => x.id === sid).lessons).map(l => `<li><a href="#/l/${l.id}"><bdi>${l.title}</bdi></a></li>`).join("")}</ol>
+      </details>`).join("")}`;
+  }
+
   function subjectView(gid, sid) {
     const g = findGrade(gid);
     const s = g && g.subjects.find(x => x.id === sid);
@@ -469,6 +516,7 @@
       <h1 class="page-title">${s.icon} ${s.name}</h1>
       <p class="lead">${g.name}</p>
       ${s.label ? `<p class="lead">${s.label}</p>` : ""}
+      ${chainStrip(gid, sid)}
       ${examOpen(g, s) ? `<a class="card go-card exam-entry" href="#/exam/${gid}/${sid}"><span class="go-icon" aria-hidden="true">📝</span><span class="grow"><b>امتحان شامل بوقت</b><small>اختار الدروس اللي ذاكرتها، والأسئلة بتتغيّر كل مرة</small></span></a>` : ""}
       ${s.lessons.length ? s.lessons.map((l, i) => {
         const got = Object.entries(p[l.id] || {}).reduce((n, [k, sc]) => n + starCount(sc, (tot[l.id] || [])[k] || 10), 0);
@@ -501,6 +549,7 @@
       ${crumbs([["الرئيسية", "#/"], [f.g.name, "#/g/" + f.g.id], [f.s.name, `#/g/${f.g.id}/${f.s.id}`], [title]])}
       <div ${dirAttr(d)}>
       <h1 class="page-title">${title}</h1>
+      ${linkBlock(lid)}
       ${isKg(lid) ? `<a class="card go-card exam-entry" dir="rtl" href="${tripHref(lid)}"><img class="go-pic" src="/kanz/play/img/small/ball.webp" alt=""><span class="grow"><b>العب رحلة الدرس</b><small>5 ألعاب بالصور. الشرح والأسئلة اللي تحت للأهل.</small></span></a>` : ""}
       <p class="lead">${d.intro}</p>
       ${(d.sections || []).map(s => {
@@ -888,6 +937,7 @@
     if (p[0] === "g") return gradeView(p[1]);
     if (p[0] === "l" && p[2] === "q") return quizView(p[1], +p[3]);
     if (p[0] === "l") return lessonView(p[1]);
+    if (p[0] === "chain") return chainView(p[1]);
     home();
   }
   window.addEventListener("hashchange", route);
