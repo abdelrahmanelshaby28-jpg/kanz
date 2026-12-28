@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228df";
+window.BUILD = "20261228dg";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11620,5 +11620,40 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p4/theater"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/theater"].push(r); });
+  }
+})();
+
+/* ===== m3 — رياضيات بالفرنساوي (Math FR) — ١٥ درس ===== */
+(function () {
+  var rows = [
+  { "id": "m3-mf-1-1", "file": "m3-mathfr-u1.js", "unit": "Unité 1 : Les nombres (puissances et équations exponentielles)", "title": "Les puissances de puissances" },
+  { "id": "m3-mf-1-2", "file": "m3-mathfr-u1.js", "unit": "Unité 1 : Les nombres (puissances et équations exponentielles)", "title": "Les équations exponentielles" },
+  { "id": "m3-mf-2-1", "file": "m3-mathfr-u2.js", "unit": "Unité 2 : L'algèbre (fonction quadratique et fractions algébriques)", "title": "La fonction quadratique" },
+  { "id": "m3-mf-2-2", "file": "m3-mathfr-u2.js", "unit": "Unité 2 : L'algèbre (fonction quadratique et fractions algébriques)", "title": "L'ensemble des zéros réels des fonctions polynômes" },
+  { "id": "m3-mf-2-3", "file": "m3-mathfr-u2.js", "unit": "Unité 2 : L'algèbre (fonction quadratique et fractions algébriques)", "title": "Les fonctions algébriques rationnelles" },
+  { "id": "m3-mf-2-4", "file": "m3-mathfr-u2.js", "unit": "Unité 2 : L'algèbre (fonction quadratique et fractions algébriques)", "title": "L'ensemble de définition commun et l'égalité des fonctions algébriques rationnelles" },
+  { "id": "m3-mf-2-5", "file": "m3-mathfr-u2.js", "unit": "Unité 2 : L'algèbre (fonction quadratique et fractions algébriques)", "title": "Les opérations sur les fractions algébriques rationnelles" },
+  { "id": "m3-mf-3-1", "file": "m3-mathfr-u3.js", "unit": "Unité 3 : La géométrie (similitude, homothétie et trigonométrie)", "title": "La similitude des polygones" },
+  { "id": "m3-mf-3-2", "file": "m3-mathfr-u3.js", "unit": "Unité 3 : La géométrie (similitude, homothétie et trigonométrie)", "title": "La similitude des triangles" },
+  { "id": "m3-mf-3-3", "file": "m3-mathfr-u3.js", "unit": "Unité 3 : La géométrie (similitude, homothétie et trigonométrie)", "title": "L'homothétie" },
+  { "id": "m3-mf-3-4", "file": "m3-mathfr-u3.js", "unit": "Unité 3 : La géométrie (similitude, homothétie et trigonométrie)", "title": "Les rapports trigonométriques d'un angle aigu" },
+  { "id": "m3-mf-3-5", "file": "m3-mathfr-u3.js", "unit": "Unité 3 : La géométrie (similitude, homothétie et trigonométrie)", "title": "Les rapports trigonométriques d'angles particuliers" },
+  { "id": "m3-mf-3-6", "file": "m3-mathfr-u3.js", "unit": "Unité 3 : La géométrie (similitude, homothétie et trigonométrie)", "title": "Les pentes de deux droites parallèles ou perpendiculaires" },
+  { "id": "m3-mf-3-7", "file": "m3-mathfr-u3.js", "unit": "Unité 3 : La géométrie (similitude, homothétie et trigonométrie)", "title": "L'équation de la droite" },
+  { "id": "m3-mf-4-1", "file": "m3-mathfr-u4.js", "unit": "Unité 4 : La statistique (mesures de dispersion)", "title": "Les mesures de dispersion" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/math_fr"] = LESSONS["m3/math_fr"] || [];
+    var have2 = {};
+    LESSONS["m3/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/math_fr"].push(r); });
   }
 })();
