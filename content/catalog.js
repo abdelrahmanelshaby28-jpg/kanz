@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228da";
+window.BUILD = "20261228db";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8914,6 +8914,99 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["s3/english2"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s3/english2"].push(r); });
+  }
+})();
+
+/* ===== p6 — المكتبات ومهارات البحث (الترم الأول) ===== */
+(function () {
+  SUBJECTS["libraries"] = SUBJECTS["libraries"] || { name: "المكتبات ومهارات البحث", icon: "📚" };
+  var rows = [
+ {
+  "id": "p6-lib-1",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "رحلة في أنشطة المكتبة"
+ },
+ {
+  "id": "p6-lib-2",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "أشارك وأميز"
+ },
+ {
+  "id": "p6-lib-3",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "الباحث الصغير"
+ },
+ {
+  "id": "p6-lib-4",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "اكتشف مكونات الكتاب"
+ },
+ {
+  "id": "p6-lib-5",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "ماذا تخبرنا صفحة العنوان؟"
+ },
+ {
+  "id": "p6-lib-6",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "المحتويات أم المراجع"
+ },
+ {
+  "id": "p6-lib-7",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "المعلومات في كل مكان"
+ },
+ {
+  "id": "p6-lib-8",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "مستكشف المعلومات بين الورق والإنترنت"
+ },
+ {
+  "id": "p6-lib-9",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "رحلة البحث عن المعلومات"
+ },
+ {
+  "id": "p6-lib-10",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "نتحاور في المكتبة"
+ },
+ {
+  "id": "p6-lib-11",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "من الحوار إلى الفكرة"
+ },
+ {
+  "id": "p6-lib-12",
+  "file": "p6-lib.js",
+  "unit": "الترم الأول",
+  "title": "مكتبتي المنزلية"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "libraries"; })[0];
+  if (!s) { s = { id: "libraries", name: SUBJECTS["libraries"].name, icon: SUBJECTS["libraries"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/libraries"] = LESSONS["p6/libraries"] || [];
+    var have2 = {};
+    LESSONS["p6/libraries"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/libraries"].push(r); });
   }
 })();
 
