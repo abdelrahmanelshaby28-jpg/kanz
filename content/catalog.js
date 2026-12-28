@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dm";
+window.BUILD = "20261228dn";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11984,5 +11984,62 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p6/farming"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/farming"].push(r); });
+  }
+})();
+
+/* ===== p4 — مهارات إدارة الأسرة (الترم الأول) ===== */
+(function () {
+  SUBJECTS["family"] = SUBJECTS["family"] || { name: "مهارات إدارة الأسرة", icon: "🏠" };
+  var rows = [
+ {
+  "id": "p4-fam-1",
+  "file": "p4-fam.js",
+  "unit": "الوحدة الأولى: فن ومهارة",
+  "title": "أسرتي الصغيرة"
+ },
+ {
+  "id": "p4-fam-2",
+  "file": "p4-fam.js",
+  "unit": "الوحدة الأولى: فن ومهارة",
+  "title": "ميزانيتي"
+ },
+ {
+  "id": "p4-fam-3",
+  "file": "p4-fam.js",
+  "unit": "الوحدة الأولى: فن ومهارة",
+  "title": "إبرة وخيط"
+ },
+ {
+  "id": "p4-fam-4",
+  "file": "p4-fam.js",
+  "unit": "الوحدة الثانية: مهارة وإبداع",
+  "title": "أحافظ على أدواتي"
+ },
+ {
+  "id": "p4-fam-5",
+  "file": "p4-fam.js",
+  "unit": "الوحدة الثانية: مهارة وإبداع",
+  "title": "كيف أحافظ على البيئة؟"
+ },
+ {
+  "id": "p4-fam-6",
+  "file": "p4-fam.js",
+  "unit": "الوحدة الثانية: مهارة وإبداع",
+  "title": "هدايا من صنع يدي"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "family"; })[0];
+  if (!s) { s = { id: "family", name: SUBJECTS["family"].name, icon: SUBJECTS["family"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/family"] = LESSONS["p4/family"] || [];
+    var have2 = {};
+    LESSONS["p4/family"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/family"].push(r); });
   }
 })();
