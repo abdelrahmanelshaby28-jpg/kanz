@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dk";
+window.BUILD = "20261228dl";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11895,5 +11895,37 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p5/farming"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/farming"].push(r); });
+  }
+})();
+
+/* ===== m2 — علوم بالفرنساوي (Science FR) — ١١ درس ===== */
+(function () {
+  SUBJECTS["science_fr"] = SUBJECTS["science_fr"] || { name: "Science (فرنساوي)", icon: "🧪" };
+  var rows = [
+  { "id": "m2-sc-1-1", "file": "m2-scfr-u1.js", "unit": "Unite 1 : La matiere et l'energie", "title": "Les états de la matière" },
+  { "id": "m2-sc-1-2", "file": "m2-scfr-u1.js", "unit": "Unite 1 : La matiere et l'energie", "title": "Les changements d'états de la matière" },
+  { "id": "m2-sc-1-3", "file": "m2-scfr-u1.js", "unit": "Unite 1 : La matiere et l'energie", "title": "L'énergie interne et la température" },
+  { "id": "m2-sc-1-4", "file": "m2-scfr-u1.js", "unit": "Unite 1 : La matiere et l'energie", "title": "Les modes de transfert de la chaleur" },
+  { "id": "m2-sc-2-1", "file": "m2-scfr-u2.js", "unit": "Unite 2 : La matiere et les reactions chimiques", "title": "Les réactions chimiques" },
+  { "id": "m2-sc-2-2", "file": "m2-scfr-u2.js", "unit": "Unite 2 : La matiere et les reactions chimiques", "title": "L'équation chimique" },
+  { "id": "m2-sc-2-3", "file": "m2-scfr-u2.js", "unit": "Unite 2 : La matiere et les reactions chimiques", "title": "La chimie nutritionnelle" },
+  { "id": "m2-sc-3-1", "file": "m2-scfr-u3.js", "unit": "Unite 3 : Le flux d'energie dans la photosynthese et la respiration cellulaire", "title": "Le processus de la photosynthèse" },
+  { "id": "m2-sc-3-2", "file": "m2-scfr-u3.js", "unit": "Unite 3 : Le flux d'energie dans la photosynthese et la respiration cellulaire", "title": "Le processus de la respiration cellulaire" },
+  { "id": "m2-sc-4-1", "file": "m2-scfr-u4.js", "unit": "Unite 4 : Les processus geologiques", "title": "La modification de la surface de la Terre" },
+  { "id": "m2-sc-4-2", "file": "m2-scfr-u4.js", "unit": "Unite 4 : Les processus geologiques", "title": "La formation des minéraux et du sol" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "science_fr"; })[0];
+  if (!s) { s = { id: "science_fr", ...SUBJECTS.science_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/science_fr"] = LESSONS["m2/science_fr"] || [];
+    var have2 = {};
+    LESSONS["m2/science_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/science_fr"].push(r); });
   }
 })();
