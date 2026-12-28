@@ -18,7 +18,7 @@ registerLesson({
     { t: "pressure", d: "ضغط: إجبار غير مباشر على فعل شيء." },
     { t: "guard", d: "يحافظ على/يحمي." },
     { t: "red flag", d: "علامة تحذير." }
-  ],
+  ,{"t":"should have","d":"كان يجب أن (تحسّر على ما لم يُفعل). (هتدرسه بالتفصيل في ثانية ثانوي)"}],
   levels: [
     { name: "Listening: Main Ideas", questions: [
       { a: 0, q: "What is one example Dr. Sarah gives of exploitation for teenagers?", o: ["Friends pressuring them to join risky behaviour", "Being asked to volunteer at a charity", "Teachers asking for extra homework", "Parents asking for help at home"], e: "من الكتاب." },

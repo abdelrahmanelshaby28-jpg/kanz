@@ -221,7 +221,7 @@
         { icon: "🔢", h: "Numbers, shapes and colours", html: "<p><b>Numbers</b>: 6, 7, 8, 9, 10.</p><p><b>Shapes</b>: oval, rectangle, moon, diamond.</p><p><b>Colours</b>: black, white, brown, pink.</p>" },
         { icon: "✂️", h: "Project: Cut and paste shapes", html: "<p>Cut shapes from paper and paste them to make a picture. Say the name of every shape.</p>" }
       ],
-      terms: [{ t: "review", d: "we look at what we learned" }, { t: "shape", d: "oval, rectangle, moon, diamond" }, { t: "colour", d: "black, white, brown, pink" }],
+      terms: [{ t: "review", d: "we look at what we learned" }, { t: "shape", d: "oval, rectangle, moon, diamond" }, { t: "colour", d: "black, white, brown, pink" },{"t":"project","d":"planned work to reach a goal. (هتدرسه بالتفصيل في الصف الأول الإعدادي)"}],
       words: W, levels: build(P)
     });
   })();

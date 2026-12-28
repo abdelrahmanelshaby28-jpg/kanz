@@ -20,7 +20,7 @@ registerLesson({
     { t: "topic sentence", d: "الجملة الأولى في فقرة الجسم وتعلن فكرتها." },
     { t: "supporting details", d: "تفاصيل وأمثلة تدعم الفكرة." },
     { t: "conclusion", d: "الخاتمة: تلخص وتعيد صياغة الفكرة." }
-  ],
+  ,{"t":"essay","d":"مقال: نص منظم عن موضوع محدد بأجزاء ثلاثة. (هتدرسه بالتفصيل في ثانية ثانوي)"}],
   levels: [
     { name: "Essay Structure", questions: [
       { a: 0, q: "An essay is compared in the lesson to …", o: ["a journey", "a race", "a building site", "a meal"], e: "من الكتاب." },
