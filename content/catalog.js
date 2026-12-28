@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dv";
+window.BUILD = "20261228dw";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12305,5 +12305,32 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p1/discovery"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p1/discovery"].push(r); });
+  }
+})();
+
+/* ===== p2 - اكتشف (كتاب كامل، الصف الثاني الابتدائي — الترم الأول) =====
+   يُضاف في نهاية content/catalog.js. الملفات المطلوبة في content/lessons/:
+   p2-dis-u1.js, p2-dis-u2.js
+   ويرفع BUILD في أول الملف لرقم جديد عشان المتصفح يحمّل النسخة الجديدة.
+   ملاحظة: المصدر إصدار ٢٠٢٥-٢٠٢٦ (provisional) — الترم الأول فقط. */
+(function () {
+  var rows = [
+  { id: "p2-dis-1", file: "p2-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "يوم في حياتي" },
+  { id: "p2-dis-2", file: "p2-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "أعتني بنفسي" },
+  { id: "p2-dis-3", file: "p2-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "عندما أكبر" },
+  { id: "p2-dis-4", file: "p2-dis-u2.js", unit: "المحور الثاني: العالم من حولي", title: "ماذا ترى في السماء ليلاً؟ وأساعد بيئتي الطبيعية" },
+  { id: "p2-dis-5", file: "p2-dis-u2.js", unit: "المحور الثاني: العالم من حولي", title: "تصميمات تذكارية" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p2"; })[0];
+  if (!g) return;
+  if (!SUBJECTS.discovery) { SUBJECTS.discovery = { name: "اكتشف", icon: "🔍" }; }
+  var s = g.subjects.filter(function (x) { return x.id === "discovery"; })[0];
+  if (!s) { s = { id: "discovery", ...SUBJECTS.discovery, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p2/discovery"] = rows.slice();
   }
 })();
