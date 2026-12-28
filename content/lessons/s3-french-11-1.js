@@ -3,7 +3,7 @@
 // نطاق هذا الملف: Leçon 11 — ص٤٦–٤٩ (Dépenses des Français · la gradation · différents types de lettres).
 registerLesson({
   id: "s3-french-11-1",
-  title: "فرنساوي — الصف الثالث الثانوي · Leçon 11: Dépenses des Français · la gradation · différents types de lettres (ص٤٦–٤٩)",
+  title: "Leçon 11 — Dépenses des Français · la gradation · différents types de lettres",
   intro: "الدرس الحادي عشر من Champion 3 (ص٤٦–٤٩): جدول توزيع نفقات الفرنسيين سنة ١٩٩٩ ومفرداته وتمارينه، ثم إعلان Carte Fnac ومقال «Des prix à la tête du client» عن ماكينة Coca-Cola، وقاعدة la gradation (de plus en plus / de moins en moins · plus… plus… · moins… plus…) وتمارينها، ثم أربعة أنواع من الرسائل (شكوى · استدعاء · مطالبة باسترداد · طلب تصريح) مع معجمها وتمارينها. عشرة مستويات، خمسة أسئلة لكل مستوى.",
   sections: [
     { icon: "📊", h: "Leçon 11 — Dépenses des Français (ص٤٦)", html: "<p><b>Répartition des dépenses des Français 1999</b> (en % de la consommation totale):</p><p>Produits alimentaires, boissons et tabac <b>18,1</b> · Habillement (y compris chaussures) <b>5,3</b> · <b>Logement, chauffage, éclairage 24,4</b> · Meubles, matériel ménager, articles de ménage et d'entretien <b>6,5</b> · Services médicaux et de santé <b>3,6</b> · Transports et communications <b>17,2</b> · Loisirs, spectacles, enseignement et culture <b>9,5</b> · Autres biens et services <b>15,4</b>.</p><p><i>(Gérard Mermet, Francoscopie, © Larousse, 2000.)</i></p><p class=\"pg\">📄 صفحة ٤٦</p>" },

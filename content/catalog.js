@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dx";
+window.BUILD = "20261228dy";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -7034,7 +7034,7 @@ window.CATALOG = [
 (function () {
   var rows = [
     { id: "s3-french-3-1", file: "s3-french-3-1.js", unit: "Unité 1 — ص١٢–١٥", title: "Leçon 3 — Suppositions · Donner votre avis (le conditionnel présent)" },
-    { id: "s3-french-4-1", file: "s3-french-4-1.js", unit: "Unité 1 — ص١٦–١٩", title: "Leçon 4 — Quelle époque ! · Le gymnase de Nancy (raconter une anecdote)" }
+    { id: "s3-french-4-1", file: "s3-french-4-1.js", unit: "Unité 1 — ص١٦–١٩", title: "Leçon 4: Quelle époque ! · Le gymnase de Nancy" }
   ];
   var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
   var have = {};

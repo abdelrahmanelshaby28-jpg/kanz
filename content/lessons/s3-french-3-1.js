@@ -4,7 +4,7 @@
 // نطاق هذا الملف: Leçon 3 — ص١٢–١٥ (Suppositions · Donner votre avis · le conditionnel présent).
 registerLesson({
   id: "s3-french-3-1",
-  title: "فرنساوي — الصف الثالث الثانوي · Leçon 3: Suppositions · Donner votre avis (ص١٢–١٥)",
+  title: "Leçon 3 — Suppositions · Donner votre avis (le conditionnel présent)",
   intro: "الدرس الثالث من Champion 3 (ص١٢–١٥): حوار في Grenoble عن الرالي ودعوة Floriane (Suppositions)، وقاعدة le conditionnel présent، ثم صفحة Donnez votre avis للتعبير عن الرأي والموافقة والرفض وطلب التوضيح، ومفردات ص١٥ حول الفن والمراقبة والبيئة. عشرة مستويات، خمسة أسئلة لكل مستوى، وكل شرح بيذكر الصفحة.",
   sections: [
     { icon: "📘", h: "Leçon 3 — Suppositions (ص١٢): الحوار", html: "<p><b>المكان:</b> Grenoble، بعد ماتش كرة يد. <b>Dylan</b> و<b>Arthur</b> بيتكلموا عن <b>Floriane Moretti</b> وعن <b>الرالي</b>.</p><p><b>الإعلان:</b> «Le club de handball de Grenoble — <b>Le 3e Rallye du Vercors</b> par équipe de 4 — <b>DIMANCHE 25 MAI</b>».</p><p><b>Dylan:</b> J'ai vu Lisa. Elle est d'accord pour participer au rallye. Qui d'autre tu verrais pour faire équipe avec nous ? Floriane Moretti ?</p><p><b>Arthur:</b> La fille de Moretti, l'industriel ? — <b>Dylan:</b> Je vous ai vus chez Lacour. — <b>Arthur:</b> Et alors ?</p><p><b>Dylan:</b> À mon avis, si tu lui proposais de venir, elle accepterait.</p><p><b>Arthur:</b> Ça m'étonnerait. Ah ! Si je l'invitais à une randonnée à cheval, j'aurais peut-être une chance, mais les rallyes, c'est pas son truc.</p><p><b>Dylan:</b> Et si on lui posait la question ? — <b>Arthur:</b> Comment ça ? — <b>Dylan:</b> Ce soir, on pourrait aller dîner au restaurant de la fac de droit…</p><p class=\"pg\">📄 صفحة ١٢</p>" },

@@ -3,7 +3,7 @@
 // نطاق هذا الملف: Leçon 4 — ص١٦–١٩ (Quelle époque ! · Le gymnase de Nancy · raconter une anecdote · l'image de soi).
 registerLesson({
   id: "s3-french-4-1",
-  title: "فرنساوي — الصف الثالث الثانوي · Leçon 4: Quelle époque ! · Le gymnase de Nancy (ص١٦–١٩)",
+  title: "Leçon 4: Quelle époque ! · Le gymnase de Nancy",
   intro: "الدرس الرابع من Champion 3 (ص١٦–١٩): مقال عن بار الأكسجين في Bangkok، وحوار عن حكايات غريبة (distributeurs d'oxygène والكابينة في صحراء Nevada)، وأدوات «Comment faire pour» لبدء الكلام وتحديد الزمان والمكان وجذب الانتباه، ثم reportage عن Gymnase de Nancy وصورة الذات l'image de soi. عشرة مستويات، خمسة أسئلة لكل مستوى، وكل شرح بيذكر الصفحة.",
   sections: [
     { icon: "📰", h: "Leçon 4 — Quelle époque ! (ص١٦): نص « bar à oxygène »", html: "<p><b>Bangkok – 25 avril 2001.</b> Pour échapper à la pollution et à la chaleur de Bangkok, rien de tel qu'une boisson fraîche dans un bar… à oxygène.</p><p>Le premier bar de ce type en Thaïlande a ouvert ses portes cette semaine dans la capitale. Il propose à ses clients de s'offrir une dose de <b>20 minutes d'oxygène parfumé</b> et une boisson fraîche dans une atmosphère bercée par une musique apaisante, le tout pour <b>180 bahts (4 dollars)</b>.</p><p>Les clients du bar à oxygène — <b>une tradition à Hong Kong et au Japon</b> — peuvent choisir entre plusieurs parfums d'oxygène, dont <b>citron, eucalyptus, géranium et lavande</b>.</p><p>« C'est très relaxant, note un client. Ici on manque d'oxygène, surtout à Bangkok. Je crois que c'est une bonne idée. » — © 2001, Reuters Limited.</p><p class=\"pg\">📄 صفحة ١٦</p>" },

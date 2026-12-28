@@ -3,7 +3,7 @@
 // نطاق هذا الملف: Leçon 7 — ص٣٠–٣٣ (Les grands événements · la construction passive · La découverte).
 registerLesson({
   id: "s3-french-7-1",
-  title: "فرنساوي — الصف الثالث الثانوي · Leçon 7: Les grands événements · la construction passive (ص٣٠–٣٣)",
+  title: "Leçon 7 — Les grands événements · la construction passive",
   intro: "الدرس السابع من Champion 3 (ص٣٠–٣٣): عناوين أحداث كبرى (الهبوط على القمر، اتفاقيات السلام، انتخاب ميتران، مقتل كينيدي، سقوط سور برلين)، وقاعدة la construction passive (تكوينها، الماضي والمستقبل، de بدل par، اتفاق اسم المفعول)، ثم نص «La découverte» عن ألواح Glozel ومعجمه وصندوق apparence/possibilité/probabilité. عشرة مستويات، خمسة أسئلة لكل مستوى.",
   sections: [
     { icon: "📰", h: "Leçon 7 — Les grands événements (ص٣٠)", html: "<p><b>عناوين أحداث كبرى:</b></p><p>« <b>L'HOMME A MARCHÉ SUR LA LUNE.</b> » — L'événement a été suivi par des millions de téléspectateurs dans le monde.</p><p>« <b>LES ACCORDS DE PAIX ONT ÉTÉ SIGNÉS.</b> » — Un <b>référendum</b> sur l'<b>indépendance</b> de l'Algérie est prévu pour le <b>8 avril</b>.</p><p>« <b>Coupe du monde de football — NOUS AVONS ÉTÉ BATTUS…</b> »</p><p>« <b>À DALLAS LE PRÉSIDENT J. F. KENNEDY A ÉTÉ ASSASSINÉ.</b> »</p><p>« <b>FRANÇOIS MITTERRAND A ÉTÉ ÉLU PRÉSIDENT DE LA RÉPUBLIQUE.</b> » Quand la nouvelle a été connue, hier soir à <b>20 heures</b>, beaucoup de gens sont sortis dans la rue. « J'ai été <b>bouleversée</b> par cette élection », déclarait une jeune fille.</p><p>« <b>Destruction des 43 km du mur de Berlin. 400 M SONT DÉMOLIS TOUS LES JOURS. Six morceaux du mur seront conservés pour servir de témoins.</b> »</p><p class=\"pg\">📄 صفحة ٣٠</p>" },

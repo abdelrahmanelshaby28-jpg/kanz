@@ -3,7 +3,7 @@
 // نطاق هذا الملف: Leçon 8 — ص٣٤–٣٧ (Coup de cœur · pronoms interrogatifs et démonstratifs · Le jean · Tendances).
 registerLesson({
   id: "s3-french-8-1",
-  title: "فرنساوي — الصف الثالث الثانوي · Leçon 8: Coup de cœur · pronoms interrogatifs et démonstratifs (ص٣٤–٣٧)",
+  title: "Leçon 8 — Coup de cœur · pronoms interrogatifs et démonstratifs",
   intro: "الدرس الثامن من Champion 3 (ص٣٤–٣٧): حوار في معرض لوحات (Coup de cœur) ومعجمه، ثم قاعدة الضمائر: interrogatifs (lequel/laquelle/lesquels/lesquelles) و démonstratifs (celui/celle/ceux/celles + ci/là) و ce qui/ce que، ثم نص «Le Jean — symbole d'égalité et de liberté» بتاريخه ومفرداته، ثم تقرير TENDANCES مع مصممة الأزياء Delphine Murat وصندوق de l'idée à la réalisation. عشرة مستويات، خمسة أسئلة لكل مستوى.",
   sections: [
     { icon: "🖼️", h: "Leçon 8 — Coup de cœur (ص٣٤)", html: "<p><b>Chez une marchande de tableaux du 6<sup>e</sup> arrondissement.</b></p><p><b>Élise:</b> Regarde <b>celui-ci</b>. Je le trouve génial. — <b>Franck:</b> <b>Lequel</b> ? Le marché de Provence ? — <b>Élise:</b> Mais non. <b>Celui qui</b> est au-dessus. — <b>Franck:</b> Ça représente quoi ? — <b>Élise:</b> <b>Ce que</b> tu veux. C'est de la peinture abstraite.</p><p><b>La marchande de tableaux:</b> C'est un Mazelier… Claire Mazelier est une jeune artiste qui monte. Mais vous la connaissez, c'est <b>celle qui</b> a dessiné le nouveau timbre de 1 euro. — <b>Franck:</b> Ah bon. — <b>Élise:</b> En tout cas, j'adore ses couleurs. Elles iraient parfaitement avec <b>celles</b> du salon. Qu'est-ce que tu en penses ? — <b>Franck:</b> Rien. — <b>Élise:</b> C'est tout <b>ce que</b> tu trouves à dire… — <b>Franck:</b> Écoute, Élise, pour le salon tu choisis <b>ce qui</b> te plaît…</p><p class=\"pg\">📄 صفحة ٣٤</p>" },
