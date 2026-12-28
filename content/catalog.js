@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dq";
+window.BUILD = "20261228dr";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12186,5 +12186,98 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["m3/science_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/science_fr"].push(r); });
+  }
+})();
+
+/* ===== p6 — الإعلام التربوي (الترم الأول) ===== */
+(function () {
+  SUBJECTS["media"] = SUBJECTS["media"] || { name: "الإعلام التربوي", icon: "📺" };
+  var rows = [
+ {
+  "id": "p6-em-1",
+  "file": "p6-em.js",
+  "unit": "الوحدة الأولى: فنون التحرير المتقدمة",
+  "title": "استطلاع الرأي"
+ },
+ {
+  "id": "p6-em-2",
+  "file": "p6-em.js",
+  "unit": "الوحدة الأولى: فنون التحرير المتقدمة",
+  "title": "القصة الإنسانية"
+ },
+ {
+  "id": "p6-em-3",
+  "file": "p6-em.js",
+  "unit": "الوحدة الأولى: فنون التحرير المتقدمة",
+  "title": "الاستطلاع المصور (Vox Pop)"
+ },
+ {
+  "id": "p6-em-4",
+  "file": "p6-em.js",
+  "unit": "الوحدة الأولى: فنون التحرير المتقدمة",
+  "title": "تصميم الغلاف"
+ },
+ {
+  "id": "p6-em-5",
+  "file": "p6-em.js",
+  "unit": "الوحدة الأولى: فنون التحرير المتقدمة",
+  "title": "صحافة الهاتف (MoJo)"
+ },
+ {
+  "id": "p6-em-6",
+  "file": "p6-em.js",
+  "unit": "الوحدة الأولى: فنون التحرير المتقدمة",
+  "title": "الإنفوجرافيك"
+ },
+ {
+  "id": "p6-em-7",
+  "file": "p6-em.js",
+  "unit": "الوحدة الأولى: فنون التحرير المتقدمة",
+  "title": "التعليق الصوتي (Voice Over)"
+ },
+ {
+  "id": "p6-em-8",
+  "file": "p6-em.js",
+  "unit": "الوحدة الأولى: فنون التحرير المتقدمة",
+  "title": "النشرة البريدية (Newsletter)"
+ },
+ {
+  "id": "p6-em-9",
+  "file": "p6-em.js",
+  "unit": "الوحدة الثانية: التربية الإعلامية",
+  "title": "خوارزميات الشاشة"
+ },
+ {
+  "id": "p6-em-10",
+  "file": "p6-em.js",
+  "unit": "الوحدة الثانية: التربية الإعلامية",
+  "title": "فخ التصيد"
+ },
+ {
+  "id": "p6-em-11",
+  "file": "p6-em.js",
+  "unit": "الوحدة الثانية: التربية الإعلامية",
+  "title": "الانحياز والحيادية"
+ },
+ {
+  "id": "p6-em-12",
+  "file": "p6-em.js",
+  "unit": "الوحدة الثانية: التربية الإعلامية",
+  "title": "رخص النشر (مسك الختام)"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "media"; })[0];
+  if (!s) { s = { id: "media", name: SUBJECTS["media"].name, icon: SUBJECTS["media"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/media"] = LESSONS["p6/media"] || [];
+    var have2 = {};
+    LESSONS["p6/media"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/media"].push(r); });
   }
 })();
