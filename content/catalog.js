@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dr";
+window.BUILD = "20261228ds";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12279,5 +12279,31 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p6/media"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/media"].push(r); });
+  }
+})();
+
+/* ===== p1 — اكتشف (٦ دروس) ===== */
+(function () {
+  var rows = [
+  { "id": "p1-dis-1", "file": "p1-dis-u1.js", "unit": "المحور الأول: من أكون؟", "title": "من أكون؟ — صورتي وعائلتي وحواسي" },
+  { "id": "p1-dis-2", "file": "p1-dis-u1.js", "unit": "المحور الأول: من أكون؟", "title": "مجتمعنا والبيئة من حولنا" },
+  { "id": "p1-dis-3", "file": "p1-dis-u1.js", "unit": "المحور الأول: من أكون؟", "title": "تجول في البيئة" },
+  { "id": "p1-dis-4", "file": "p1-dis-u2.js", "unit": "المحور الثاني: العالم من حولي", "title": "الغذاء والاحتفالات في العالم من حولنا" },
+  { "id": "p1-dis-5", "file": "p1-dis-u3.js", "unit": "المحور الثالث: كيف يعمل العالم؟", "title": "كيف تُصنع المنتجات وكيف يقوم الناس بالأعمال" },
+  { "id": "p1-dis-6", "file": "p1-dis-u4.js", "unit": "المحور الرابع: التواصل", "title": "التسوق والتواصل: الأرقام والفن" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "discovery"; })[0];
+  if (!s) { s = { id: "discovery", ...SUBJECTS.discovery, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p1/discovery"] = LESSONS["p1/discovery"] || [];
+    var have2 = {};
+    LESSONS["p1/discovery"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p1/discovery"].push(r); });
   }
 })();
