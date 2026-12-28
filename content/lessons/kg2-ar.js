@@ -58,7 +58,10 @@
   let seed = 7;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const C = (q, o, e) => ({ q, o, a: 0, e: e || "" });
+  // أول حرف عربي فعلي في الخيار (بيتجاهل الإيموجي والتشكيل)
+  const firstAr = v => { const t = String(v).replace(/[^\u0621-\u064A\s]/g, " ").trim().split(/\s+/)[0] || ""; return t[0] || ""; };
+  // a = موضع الخيار اللي فعلاً بيحقق الشرط، وإلا 0
+  const C = (q, o, e, ok) => { let a = 0; if (ok) { const k = o.findIndex(ok); if (k > 0) a = k; } return { q, o, a, e: e || "" }; };
   const T = (q, t, e) => ({ q, t, e: e || "" });
   // 3 حروف مشتتة: المتشابهة أولًا ثم حروف الدرس ثم أي حرف
   function lettersBut(x, pref) {
@@ -122,8 +125,13 @@
       return C(`أين يقع حرف ${LET[x].n} ( ${x} ) في كلمة «${w[0]}» ${w[1]}؟`, pick4(POSN[k], [...POSN.filter((v, j) => j !== k), "لا يوجد في الكلمة"]), `في «${w[0]}» حرف ${LET[x].n} في ${POSN[k]}.`);
     })],
     ["أيّ كلمة تبدأ بالحرف؟", (x, ls) => {
-      const st = [`أيّ صورة تبدأ بحرف ( ${x} )؟`, `اختر الكلمة التي أولها حرف ( ${x} ):`, `أيّ هذه الأشياء يبدأ اسمه بحرف ${LET[x].n}؟`, `ابحث عن كلمة تبدأ بصوت ( ${har(x, FA)} ):`, `أيّ كلمة أولها ( ${x} )؟`];
-      return INIT(x).map((w, i) => C(st[i % st.length], pick4(wd(w), shuf(wordsNot(x)).slice(0, 6).map(wd)), `«${w[0]}» تبدأ بحرف ( ${x} ).`));
+      const stOf = k => { const nm = (LET[k] && LET[k].n) || k; return [`أيّ صورة تبدأ بحرف ( ${k} )؟`, `اختر الكلمة التي أولها حرف ( ${k} ):`, `أيّ هذه الأشياء يبدأ اسمه بحرف ${nm}؟`, `ابحث عن كلمة تبدأ بصوت ( ${har(k, FA)} ):`, `أيّ كلمة أولها ( ${k} )؟`]; };
+      return INIT(x).map((w, i) => {
+        const o = pick4(wd(w), shuf(wordsNot(x)).slice(0, 6).map(wd));
+        // لو مفيش خيار بيبدأ بالحرف المطلوب، نسأل بالحرف اللي الإجابة بتبدأ بيه فعلاً
+        const ask = o.some(v => firstAr(v) === x) ? x : (firstAr(o[0]) || x);
+        const st = stOf(ask);
+        return C(st[i % st.length], o, `«${w[0]}» تبدأ بحرف ( ${ask} ).`, v => firstAr(v) === ask); });
     }],
     ["أكمل الحرف الناقص", (x, ls) => LET[x].w.map(w =>
       C(`أكمل الحرف الناقص: ${cut(x, w[0])} ${w[1]}`, [x, ...lettersBut(x, ls)], `الكلمة «${w[0]}» فيها ( ${x} ) في ${POSN[posOf(x, w[0])]}.`))],
