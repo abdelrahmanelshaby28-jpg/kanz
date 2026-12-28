@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dc";
+window.BUILD = "20261228dd";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8853,15 +8853,23 @@ window.CATALOG = [
 /* ===== m2 — رياضيات بالفرنساوي (Math FR) ===== */
 (function () {
   var rows = [
-  { "id": "m2-mf-1-1", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les nombres réels" },
-  { "id": "m2-mf-1-2", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les intervalles et les opérations sur les intervalles" },
-  { "id": "m2-mf-1-3", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les opérations sur les nombres réels" },
-  { "id": "m2-mf-1-4", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les lois des racines carrées et cubiques" },
-  { "id": "m2-mf-1-5", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les lois des exposants dans les nombres réels" },
-  { "id": "m2-mf-2-1", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : La factorisation", "title": "La factorisation en extrayant le plus grand commun diviseur" },
-  { "id": "m2-mf-2-2", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : La factorisation", "title": "La factorisation d'un trinôme" },
-  { "id": "m2-mf-2-3", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : La factorisation", "title": "La factorisation des cas particuliers" },
-  { "id": "m2-mf-2-4", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : La factorisation", "title": "La factorisation par regroupement et complétion du carré" }
+  { "id": "m2-mf-1-1", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres et les opérations sur les nombres", "title": "Les nombres réels" },
+  { "id": "m2-mf-1-2", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres et les opérations sur les nombres", "title": "Les intervalles et les opérations sur les intervalles" },
+  { "id": "m2-mf-1-3", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres et les opérations sur les nombres", "title": "Les opérations sur les nombres réels" },
+  { "id": "m2-mf-1-4", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres et les opérations sur les nombres", "title": "Les lois des racines carrées et cubiques" },
+  { "id": "m2-mf-1-5", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres et les opérations sur les nombres", "title": "Les lois des exposants dans les nombres réels" },
+  { "id": "m2-mf-2-1", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : L'algèbre", "title": "La factorisation en extrayant le plus grand commun diviseur" },
+  { "id": "m2-mf-2-2", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : L'algèbre", "title": "La factorisation d'un trinôme" },
+  { "id": "m2-mf-2-3", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : L'algèbre", "title": "La factorisation des cas particuliers" },
+  { "id": "m2-mf-2-4", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : L'algèbre", "title": "La factorisation par partition" },
+  { "id": "m2-mf-3-1", "file": "m2-mathfr-u3.js", "unit": "Unité 3 : La géométrie", "title": "La congruence" },
+  { "id": "m2-mf-3-2", "file": "m2-mathfr-u3.js", "unit": "Unité 3 : La géométrie", "title": "Le théorème de Pythagore et sa réciproque" },
+  { "id": "m2-mf-3-3", "file": "m2-mathfr-u3.js", "unit": "Unité 3 : La géométrie", "title": "Les applications du parallélisme" },
+  { "id": "m2-mf-3-4", "file": "m2-mathfr-u3.js", "unit": "Unité 3 : La géométrie", "title": "Les médianes du triangle" },
+  { "id": "m2-mf-3-5", "file": "m2-mathfr-u3.js", "unit": "Unité 3 : La géométrie", "title": "Le triangle isocèle" },
+  { "id": "m2-mf-3-6", "file": "m2-mathfr-u3.js", "unit": "Unité 3 : La géométrie", "title": "Les angles intérieurs et extérieurs des polygones" },
+  { "id": "m2-mf-4-1", "file": "m2-mathfr-u4.js", "unit": "Unité 4 : Les statistiques", "title": "Le tableau des effectifs cumulés croissants et sa représentation graphique" },
+  { "id": "m2-mf-4-2", "file": "m2-mathfr-u4.js", "unit": "Unité 4 : Les statistiques", "title": "Les mesures de la tendance centrale du tableau des données par intervalles" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m2"; })[0];
   if (!g) return;
