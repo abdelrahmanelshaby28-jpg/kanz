@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228db";
+window.BUILD = "20261228dc";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8899,7 +8899,25 @@ window.CATALOG = [
   { "id": "s3-en2-15", "file": "s3-en2-15.js", "unit": "Unit 3 : Role Models", "title": "Lesson 3 – A Great Egyptian Thinker: Dr. Gamal Hemdan (Unit 3)" },
   { "id": "s3-en2-16", "file": "s3-en2-16.js", "unit": "Unit 3 : Role Models", "title": "Lesson 4 – Story Time: The Magic Classroom, Chapter Three (Unit 3)" },
   { "id": "s3-en2-17", "file": "s3-en2-17.js", "unit": "Unit 3 : Role Models", "title": "Lesson 5 – Dr Mohamed Ghoniem: A Hero Who Made a Difference (Unit 3)" },
-  { "id": "s3-en2-18", "file": "s3-en2-18.js", "unit": "Unit 3 : Role Models", "title": "Lesson 6 – Team-Project: Roundtable (Unit 3)" }
+  { "id": "s3-en2-18", "file": "s3-en2-18.js", "unit": "Unit 3 : Role Models", "title": "Lesson 6 – Team-Project: Roundtable (Unit 3)" },
+  { "id": "s3-en2-19", "file": "s3-en2-19.js", "unit": "Unit 4 : Smart Choices", "title": "Lesson 1 – Think Before You Choose (Unit 4)" },
+  { "id": "s3-en2-20", "file": "s3-en2-20.js", "unit": "Unit 4 : Smart Choices", "title": "Lesson 2 – Decisions and Consequences (Unit 4)" },
+  { "id": "s3-en2-21", "file": "s3-en2-21.js", "unit": "Unit 4 : Smart Choices", "title": "Lesson 3 – An Interview with an Athlete (Unit 4)" },
+  { "id": "s3-en2-22", "file": "s3-en2-22.js", "unit": "Unit 4 : Smart Choices", "title": "Lesson 4 – Story Time: The Dream Team, Chapter One (Unit 4)" },
+  { "id": "s3-en2-23", "file": "s3-en2-23.js", "unit": "Unit 4 : Smart Choices", "title": "Lesson 5 – Asking for and Giving Advice (Unit 4)" },
+  { "id": "s3-en2-24", "file": "s3-en2-24.js", "unit": "Unit 4 : Smart Choices", "title": "Lesson 6 – Team-Project: Roundtable (Unit 4)" },
+  { "id": "s3-en2-25", "file": "s3-en2-25.js", "unit": "Unit 5 : Future Dreams", "title": "Lesson 1 – Discover Your Future (Unit 5)" },
+  { "id": "s3-en2-26", "file": "s3-en2-26.js", "unit": "Unit 5 : Future Dreams", "title": "Lesson 2 – An Interview with a Scientist (Unit 5)" },
+  { "id": "s3-en2-27", "file": "s3-en2-27.js", "unit": "Unit 5 : Future Dreams", "title": "Lesson 3 – My Plan for a Future Career (Unit 5)" },
+  { "id": "s3-en2-28", "file": "s3-en2-28.js", "unit": "Unit 5 : Future Dreams", "title": "Lesson 4 – Story Time: The Dream Team, Chapter Two (Unit 5)" },
+  { "id": "s3-en2-29", "file": "s3-en2-29.js", "unit": "Unit 5 : Future Dreams", "title": "Lesson 5 – My Dream Job! (Unit 5)" },
+  { "id": "s3-en2-30", "file": "s3-en2-30.js", "unit": "Unit 5 : Future Dreams", "title": "Lesson 6 – Team-Project: Roundtable (Unit 5)" },
+  { "id": "s3-en2-31", "file": "s3-en2-31.js", "unit": "Unit 6 : Global Citizens", "title": "Lesson 1 – Being a Global Citizen (Unit 6)" },
+  { "id": "s3-en2-32", "file": "s3-en2-32.js", "unit": "Unit 6 : Global Citizens", "title": "Lesson 2 – Global Citizen Talk (Unit 6)" },
+  { "id": "s3-en2-33", "file": "s3-en2-33.js", "unit": "Unit 6 : Global Citizens", "title": "Lesson 3 – Ocean Circle (Unit 6)" },
+  { "id": "s3-en2-34", "file": "s3-en2-34.js", "unit": "Unit 6 : Global Citizens", "title": "Lesson 4 – Story Time: The Dream Team, Chapter Three (Unit 6)" },
+  { "id": "s3-en2-35", "file": "s3-en2-35.js", "unit": "Unit 6 : Global Citizens", "title": "Lesson 5 – Let's Make a Difference (Unit 6)" },
+  { "id": "s3-en2-36", "file": "s3-en2-36.js", "unit": "Unit 6 : Global Citizens", "title": "Lesson 6 – Team-Project: Roundtable (Unit 6)" }
   ];
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s3"; })[0];
   if (!g) return;
