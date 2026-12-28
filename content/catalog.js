@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dg";
+window.BUILD = "20261228dh";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11655,5 +11655,98 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["m3/math_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p5 — التربية المسرحية (الترم الأول) ===== */
+(function () {
+  SUBJECTS["theater"] = SUBJECTS["theater"] || { name: "التربية المسرحية", icon: "🎭" };
+  var rows = [
+ {
+  "id": "p5-th-1",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "من أكون؟"
+ },
+ {
+  "id": "p5-th-2",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "لغة الجسد: رسائل صامتة"
+ },
+ {
+  "id": "p5-th-3",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "بناء الشخصية: مفتاح الروح"
+ },
+ {
+  "id": "p5-th-4",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "ارتجال المواقف: فن حل المشكلات بذكاء"
+ },
+ {
+  "id": "p5-th-5",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "فن الحوار (أصوات الشخصيات)"
+ },
+ {
+  "id": "p5-th-6",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "المسرح والبيئة (الديكور الخيالي)"
+ },
+ {
+  "id": "p5-th-7",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "الأداء الإيقاعي"
+ },
+ {
+  "id": "p5-th-8",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "تحليل القصة (من الحكاية إلى خشبة المسرح)"
+ },
+ {
+  "id": "p5-th-9",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "أزياء الشخصية (رسالة اللون والزمان)"
+ },
+ {
+  "id": "p5-th-10",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "الجمهور والمسرح (فن المشاهدة)"
+ },
+ {
+  "id": "p5-th-11",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "تجارب الأداء (الجرأة الفنية وكسر الخوف)"
+ },
+ {
+  "id": "p5-th-12",
+  "file": "p5-th.js",
+  "unit": "الترم الأول",
+  "title": "مسرحنا الصغير (مشروع ختام الترم الأول)"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "theater"; })[0];
+  if (!s) { s = { id: "theater", name: SUBJECTS["theater"].name, icon: SUBJECTS["theater"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p5/theater"] = LESSONS["p5/theater"] || [];
+    var have2 = {};
+    LESSONS["p5/theater"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/theater"].push(r); });
   }
 })();
