@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261227cl";
+window.BUILD = "20261227cm";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -10761,6 +10761,55 @@ SUBJECTS.story = { name: "القصة", icon: "📜" };
   sub.icon = "📜";
   sub.lessons = LESSONS["s1/story"];
   sub.note = "قصة «أبو الفوارس عنترة بن شداد» — كتاب الوزارة، الصف الأول الثانوي. المنشور حتى الآن " + rows.filter(l => STORY_READY.has(l.file)).length + " من ١٨ درسًا، والباقي يُضاف بالترتيب.";
+})();
+
+/* ===== p6 math_fr · chapitre 6 (Distribution des données) ===== */
+(function () {
+  var rows = [
+  { "id": "p6-mfr-6-1", "file": "p6-mfr-u6.js", "unit": "Chapitre 6 : Distribution des données", "title": "Données et questions statistiques" },
+  { "id": "p6-mfr-6-2", "file": "p6-mfr-u6.js", "unit": "Chapitre 6 : Distribution des données", "title": "Explorer l'histogramme" },
+  { "id": "p6-mfr-6-3", "file": "p6-mfr-u6.js", "unit": "Chapitre 6 : Distribution des données", "title": "Représenter des données à l'aide d'histogrammes" },
+  { "id": "p6-mfr-6-4", "file": "p6-mfr-u6.js", "unit": "Chapitre 6 : Distribution des données", "title": "Explorer la boîte à moustaches" },
+  { "id": "p6-mfr-6-5", "file": "p6-mfr-u6.js", "unit": "Chapitre 6 : Distribution des données", "title": "Applications sur les représentations de données" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/math_fr"] = LESSONS["p6/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p6/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/math_fr"].push(r); });
+  }
+})();
+
+/* ===== p6 math_fr · chapitre 7 (Mesures de tendance centrale et de propagation) ===== */
+(function () {
+  var rows = [
+  { "id": "p6-mfr-7-1", "file": "p6-mfr-u7.js", "unit": "Chapitre 7 : Mesures de tendance centrale et de propagation", "title": "Explorer l'équilibre des ensembles de données" },
+  { "id": "p6-mfr-7-2", "file": "p6-mfr-u7.js", "unit": "Chapitre 7 : Mesures de tendance centrale et de propagation", "title": "Explication de la moyenne arithmétique" },
+  { "id": "p6-mfr-7-3", "file": "p6-mfr-u7.js", "unit": "Chapitre 7 : Mesures de tendance centrale et de propagation", "title": "Explorer la médiane, le mode et les valeurs aberrantes" },
+  { "id": "p6-mfr-7-4", "file": "p6-mfr-u7.js", "unit": "Chapitre 7 : Mesures de tendance centrale et de propagation", "title": "Explorer l'étendue" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/math_fr"] = LESSONS["p6/math_fr"] || [];
+    var have2 = {};
+    LESSONS["p6/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/math_fr"].push(r); });
+  }
 })();
 
 /* ===== m3 — مهارات الصناعة وريادة الأعمال ===== */
