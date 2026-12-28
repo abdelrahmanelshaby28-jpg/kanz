@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228ee";
+window.BUILD = "20261228ef";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12332,5 +12332,32 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
   rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
   if (typeof LESSONS !== "undefined") {
     LESSONS["p2/discovery"] = rows.slice();
+  }
+})();
+
+/* ===== p3 - اكتشف (كتاب كامل، الصف الثالث الابتدائي — الترم الأول) =====
+   يُضاف في نهاية content/catalog.js. الملفات المطلوبة في content/lessons/:
+   p3-dis-u1.js, p3-dis-u2.js
+   ويرفع BUILD في أول الملف لرقم جديد عشان المتصفح يحمّل النسخة الجديدة.
+   ملاحظة: المصدر إصدار ٢٠٢٥-٢٠٢٦ (provisional) — الترم الأول فقط. */
+(function () {
+  var rows = [
+  { id: "p3-dis-1", file: "p3-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "تنمية مهاراتي" },
+  { id: "p3-dis-2", file: "p3-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "الحفاظ على صحة الجسم" },
+  { id: "p3-dis-3", file: "p3-dis-u1.js", unit: "المحور الأول: من أكون؟", title: "الجسم السليم والطعام الصحي" },
+  { id: "p3-dis-4", file: "p3-dis-u2.js", unit: "المحور الثاني: العالم من حولي", title: "آثار التغيرات البيئية" },
+  { id: "p3-dis-5", file: "p3-dis-u2.js", unit: "المحور الثاني: العالم من حولي", title: "المياه على كوكبنا ومساهمتي نحو بيتي" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p3"; })[0];
+  if (!g) return;
+  if (!SUBJECTS.discovery) { SUBJECTS.discovery = { name: "اكتشف", icon: "🔍" }; }
+  var s = g.subjects.filter(function (x) { return x.id === "discovery"; })[0];
+  if (!s) { s = { id: "discovery", ...SUBJECTS.discovery, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p3/discovery"] = rows.slice();
   }
 })();
