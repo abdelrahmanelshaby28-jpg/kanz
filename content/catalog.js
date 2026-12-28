@@ -6,12 +6,13 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228ct";
+window.BUILD = "20261228cu";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
   discovery:  { name: "اكتشف",                icon: "🔍" },
   english:    { name: "اللغة الإنجليزية",     icon: "🔤" },
+  english2:   { name: "إنجليزي كلغة تانية",   icon: "🇬🇧" },
   math:       { name: "الرياضيات",            icon: "➗" },
   math_en:    { name: "Math (لغات)",          icon: "📐" },
   math_fr:    { name: "Math (فرنساوي)",        icon: "🔢" },
@@ -8456,6 +8457,127 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["p5/math_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/math_fr"].push(r); });
+  }
+})();
+
+/* ===== m2 — إنجليزي كلغة تانية ===== */
+(function () {
+  var rows = [
+  { "id": "m2-en2-1", "file": "m2-en2-1.js", "unit": "Unit 1: My Family", "title": "Lesson 1 – My Family Members" },
+  { "id": "m2-en2-2", "file": "m2-en2-2.js", "unit": "Unit 1: My Family", "title": "Lesson 2 – My Friend and Cousin" },
+  { "id": "m2-en2-3", "file": "m2-en2-3.js", "unit": "Unit 1: My Family", "title": "Lesson 3 – My Sister’s Friend" },
+  { "id": "m2-en2-4", "file": "m2-en2-4.js", "unit": "Unit 1: My Family", "title": "Lesson 4 – My Family: Reading & Phonics" },
+  { "id": "m2-en2-5", "file": "m2-en2-5.js", "unit": "Unit 2: My Home", "title": "Lesson 1 – My Home" },
+  { "id": "m2-en2-6", "file": "m2-en2-6.js", "unit": "Unit 2: My Home", "title": "Lesson 2 – In My Bedroom" },
+  { "id": "m2-en2-7", "file": "m2-en2-7.js", "unit": "Unit 2: My Home", "title": "Lesson 3 – My Favorite Room" },
+  { "id": "m2-en2-8", "file": "m2-en2-8.js", "unit": "Unit 2: My Home", "title": "Lesson 4 – My Home: Reading & Phonics" },
+  { "id": "m2-en2-9", "file": "m2-en2-9.js", "unit": "Unit 3: At School", "title": "Lesson 1 – At School" },
+  { "id": "m2-en2-10", "file": "m2-en2-10.js", "unit": "Unit 3: At School", "title": "Lesson 2 – In the Classroom" },
+  { "id": "m2-en2-11", "file": "m2-en2-11.js", "unit": "Unit 3: At School", "title": "Lesson 3 – Where Are My Glasses?" },
+  { "id": "m2-en2-12", "file": "m2-en2-12.js", "unit": "Unit 3: At School", "title": "Lesson 4 – My School Routine" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "english2"; })[0];
+  if (!s) { s = { id: "english2", ...SUBJECTS.english2, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/english2"] = LESSONS["m2/english2"] || [];
+    var have2 = {};
+    LESSONS["m2/english2"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/english2"].push(r); });
+  }
+})();
+
+/* ===== m3 — إنجليزي كلغة تانية ===== */
+(function () {
+  var rows = [
+  { "id": "m3-en2-1", "file": "m3-en2-1.js", "unit": "Unit 1: My School Day", "title": "Lesson 1 – My School Day" },
+  { "id": "m3-en2-2", "file": "m3-en2-2.js", "unit": "Unit 1: My School Day", "title": "Lesson 2 – Learning Outside the Classroom" },
+  { "id": "m3-en2-3", "file": "m3-en2-3.js", "unit": "Unit 1: My School Day", "title": "Lesson 3 – Good Habits at School" },
+  { "id": "m3-en2-4", "file": "m3-en2-4.js", "unit": "Unit 1: My School Day", "title": "Lesson 4 – A Day in the Park" },
+  { "id": "m3-en2-5", "file": "m3-en2-5.js", "unit": "Unit 2: Town and School", "title": "Lesson 1 – Town Places" },
+  { "id": "m3-en2-6", "file": "m3-en2-6.js", "unit": "Unit 2: Town and School", "title": "Lesson 2 – A Creative Day at School" },
+  { "id": "m3-en2-7", "file": "m3-en2-7.js", "unit": "Unit 2: Town and School", "title": "Lesson 3 – A Walk Around Town" },
+  { "id": "m3-en2-8", "file": "m3-en2-8.js", "unit": "Unit 2: Town and School", "title": "Lesson 4 – Stories from My Town" },
+  { "id": "m3-en2-9", "file": "m3-en2-9.js", "unit": "Unit 3: People Around Us", "title": "Lesson 1 – People Around Us" },
+  { "id": "m3-en2-10", "file": "m3-en2-10.js", "unit": "Unit 3: People Around Us", "title": "Lesson 2 – Describe People" },
+  { "id": "m3-en2-11", "file": "m3-en2-11.js", "unit": "Unit 3: People Around Us", "title": "Lesson 3 – My People Day" },
+  { "id": "m3-en2-12", "file": "m3-en2-12.js", "unit": "Unit 3: People Around Us", "title": "Lesson 4 – Great Jobs, Great People" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "english2"; })[0];
+  if (!s) { s = { id: "english2", ...SUBJECTS.english2, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/english2"] = LESSONS["m3/english2"] || [];
+    var have2 = {};
+    LESSONS["m3/english2"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/english2"].push(r); });
+  }
+})();
+
+/* ===== s2 — اللغة الألمانية ===== */
+(function () {
+  var rows = [
+  { "id": "s2-de-1", "file": "s2-de-1.js", "unit": "Lektion 5 – Mein Tag", "title": "Lektion 5 – Mein Tag" },
+  { "id": "s2-de-2", "file": "s2-de-2.js", "unit": "Lektion 6 – Freizeit", "title": "Lektion 6 – Freizeit" },
+  { "id": "s2-de-3", "file": "s2-de-3.js", "unit": "Lektion 7 – Lernen – ein Leben lang", "title": "Lektion 7 – Lernen – ein Leben lang" },
+  { "id": "s2-de-4", "file": "s2-de-4.js", "unit": "Lektion 8 – Beruf und Arbeit", "title": "Lektion 8 – Beruf und Arbeit" },
+  { "id": "s2-de-5", "file": "s2-de-5.js", "unit": "Lektion 9 – In einer fremden Stadt", "title": "Lektion 9 – In einer fremden Stadt" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "german"; })[0];
+  if (!s) { s = { id: "german", ...SUBJECTS.german, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["s2/german"] = LESSONS["s2/german"] || [];
+    var have2 = {};
+    LESSONS["s2/german"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s2/german"].push(r); });
+  }
+})();
+
+/* ===== m1 — إنجليزي كلغة تانية (English as a Second Language) ===== */
+(function () {
+  var rows = [
+  { "id": "m1-en2-1", "file": "m1-en2-1.js", "unit": "Unit 1: New Friends", "title": "Lesson 1 – New Friends" },
+  { "id": "m1-en2-2", "file": "m1-en2-2.js", "unit": "Unit 1: New Friends", "title": "Lesson 2 – My First Day at School" },
+  { "id": "m1-en2-3", "file": "m1-en2-3.js", "unit": "Unit 1: New Friends", "title": "Lesson 3 – Let’s Play Together" },
+  { "id": "m1-en2-4", "file": "m1-en2-4.js", "unit": "Unit 1: New Friends", "title": "Lesson 4 – A Day in the Park" },
+  { "id": "m1-en2-5", "file": "m1-en2-5.js", "unit": "Unit 2: My Family", "title": "Lesson 1 – My Big Family" },
+  { "id": "m1-en2-6", "file": "m1-en2-6.js", "unit": "Unit 2: My Family", "title": "Lesson 2 – At the Shop" },
+  { "id": "m1-en2-7", "file": "m1-en2-7.js", "unit": "Unit 2: My Family", "title": "Lesson 3 – Shady’s Happy Family" },
+  { "id": "m1-en2-8", "file": "m1-en2-8.js", "unit": "Unit 2: My Family", "title": "Lesson 4 – My Family" },
+  { "id": "m1-en2-9", "file": "m1-en2-9.js", "unit": "Unit 3: My Classroom", "title": "Lesson 1 – In My Classroom" },
+  { "id": "m1-en2-10", "file": "m1-en2-10.js", "unit": "Unit 3: My Classroom", "title": "Lesson 2 – My School Things" },
+  { "id": "m1-en2-11", "file": "m1-en2-11.js", "unit": "Unit 3: My Classroom", "title": "Lesson 3 – My Busy Classroom" },
+  { "id": "m1-en2-12", "file": "m1-en2-12.js", "unit": "Unit 3: My Classroom", "title": "Lesson 5 – My Classroom" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "english2"; })[0];
+  if (!s) { s = { id: "english2", ...SUBJECTS.english2, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m1/english2"] = LESSONS["m1/english2"] || [];
+    var have2 = {};
+    LESSONS["m1/english2"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m1/english2"].push(r); });
   }
 })();
 
