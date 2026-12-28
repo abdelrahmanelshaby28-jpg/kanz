@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dp";
+window.BUILD = "20261228dq";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12155,5 +12155,36 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["p6/family"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/family"].push(r); });
+  }
+})();
+
+/* ===== m3 — علوم بالفرنساوي (Science FR) — ١٠ دروس ===== */
+(function () {
+  SUBJECTS["science_fr"] = SUBJECTS["science_fr"] || { name: "Science (فرنساوي)", icon: "🧪" };
+  var rows = [
+  { "id": "m3-sc-1-1", "file": "m3-scfr-u1.js", "unit": "Unite 1 : Les reactions chimiques et leur effet sur l'environnement", "title": "Les types de réactions chimiques" },
+  { "id": "m3-sc-1-2", "file": "m3-scfr-u1.js", "unit": "Unite 1 : Les reactions chimiques et leur effet sur l'environnement", "title": "Les réactions de combustion et la pollution environnementale" },
+  { "id": "m3-sc-1-3", "file": "m3-scfr-u1.js", "unit": "Unite 1 : Les reactions chimiques et leur effet sur l'environnement", "title": "Le tabagisme et ses risques" },
+  { "id": "m3-sc-2-1", "file": "m3-scfr-u2.js", "unit": "Unite 2 : L'electricite et le magnetisme", "title": "Le courant électrique" },
+  { "id": "m3-sc-2-2", "file": "m3-scfr-u2.js", "unit": "Unite 2 : L'electricite et le magnetisme", "title": "Les circuits électriques" },
+  { "id": "m3-sc-2-3", "file": "m3-scfr-u2.js", "unit": "Unite 2 : L'electricite et le magnetisme", "title": "Les forces électriques et magnétiques" },
+  { "id": "m3-sc-3-1", "file": "m3-scfr-u3.js", "unit": "Unite 3 : La variation des caracteres chez les organismes vivants", "title": "L'hérédité et la variation des caractères" },
+  { "id": "m3-sc-3-2", "file": "m3-scfr-u3.js", "unit": "Unite 3 : La variation des caracteres chez les organismes vivants", "title": "La sélection naturelle et la sélection artificielle" },
+  { "id": "m3-sc-4-1", "file": "m3-scfr-u4.js", "unit": "Unite 4 : La datation de la Terre", "title": "Les archives fossiles" },
+  { "id": "m3-sc-4-2", "file": "m3-scfr-u4.js", "unit": "Unite 4 : La datation de la Terre", "title": "Le temps géologique" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "science_fr"; })[0];
+  if (!s) { s = { id: "science_fr", ...SUBJECTS.science_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m3/science_fr"] = LESSONS["m3/science_fr"] || [];
+    var have2 = {};
+    LESSONS["m3/science_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m3/science_fr"].push(r); });
   }
 })();
