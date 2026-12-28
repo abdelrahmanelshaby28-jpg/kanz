@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-4",
  "lang": "en",
- "title": "Lesson 4 – A Day in the Park (Unit 1)",
+ "title": "Lesson 4 – A Day in the Park",
  "intro": "آخر درس في الوحدة الأولى: قصة Lina في الفصل والمسرحية المدرسية، وقاعدة الـ«e» الساكنة (magic e) اللي بتحوّل الصوت القصير لطويل: mat → mate · not → note · cap → cape.",
  "sections": [
   {

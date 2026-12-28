@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m1-en2-11",
  "lang": "en",
- "title": "Lesson 3 – My Busy Classroom (Unit 3)",
+ "title": "Lesson 3 – My Busy Classroom",
  "intro": "تالت درس في وحدة المدرسة: الفصل المشغول والكلمات اللي بتوصفه (teacher, desk, bag, chair)، وقاعدة المفرد والجمع is / are، وقيمة الحفاظ على الفصل.",
  "sections": [
   {

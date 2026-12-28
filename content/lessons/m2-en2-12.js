@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-12",
  "lang": "en",
- "title": "Lesson 4 – My School Routine (Unit 3)",
+ "title": "Lesson 4 – My School Routine",
  "intro": "آخر درس في وحدة حياة المدرسة: الروتين اليومي (arrive on time، wait near the gate، paint and write)، وصوت ai (rain – train – wait – paint).",
  "sections": [
   {

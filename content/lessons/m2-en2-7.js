@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-7",
  "lang": "en",
- "title": "Lesson 3 – My Favorite Room (Unit 2)",
+ "title": "Lesson 3 – My Favorite Room",
  "intro": "تالت درس في وحدة البيت: قصة Karma في بيتها، وتعريفات أوض البيت (kitchen / bedroom / sofa / park)، وحروف الجر in / on / under / between / in front of.",
  "sections": [
   {

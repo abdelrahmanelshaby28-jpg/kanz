@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-5",
  "lang": "en",
- "title": "Lesson 1 – Town Places (Unit 2)",
+ "title": "Lesson 1 – Town Places",
  "intro": "أول درس في الوحدة التانية My Town: أماكن المدينة (park, library, market, shop, school, cinema)، و there is / there are في الإثبات والنفي والسؤال.",
  "sections": [
   {

@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-2",
  "lang": "en",
- "title": "Lesson 2 – My Friend and Cousin (Unit 1)",
+ "title": "Lesson 2 – My Friend and Cousin",
  "intro": "تاني درس في وحدة العيلة: Mona مع ابن عمها وصاحبها في الحديقة، وكلمات kind / friendly، والأصوات القصيرة للحروف المتحركة (cat – pen – sit – hot – sun).",
  "sections": [
   {

@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-7",
  "lang": "en",
- "title": "Lesson 3 – A Walk Around Town (Unit 2)",
+ "title": "Lesson 3 – A Walk Around Town",
  "intro": "تالت درس في وحدة المدينة: حروف المكان next to / behind / in front of / between، والسؤال بـ Where…? زي ما الكتاب بيشرحه، ونص عن صاحبين بيساعدوا راجل كبير.",
  "sections": [
   {

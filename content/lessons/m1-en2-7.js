@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m1-en2-7",
  "lang": "en",
- "title": "Lesson 3 – Shady’s Happy Family (Unit 2)",
+ "title": "Lesson 3 – Shady’s Happy Family",
  "intro": "تالت درس في وحدة العيلة: عيلة Shady اللي بتساعد وتشارك، وقاعدة صفات الملكية my / his / her، وقيمة الدرس إن أفراد العيلة بيساعدوا ويهتموا ببعض.",
  "sections": [
   {

@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-8",
  "lang": "en",
- "title": "Lesson 4 – Stories from My Town (Unit 2)",
+ "title": "Lesson 4 – Stories from My Town",
  "intro": "آخر درس في وحدة المدينة: السوق والحكاية، وكلمات thin / thank، وصوت /th/ زي ما الكتاب بيشرحه: thin – three – thank – Thursday.",
  "sections": [
   {

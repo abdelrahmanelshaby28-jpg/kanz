@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m1-en2-6",
  "lang": "en",
- "title": "Lesson 2 – At the Shop (Unit 2)",
+ "title": "Lesson 2 – At the Shop",
  "intro": "تاني درس في وحدة العيلة: Sherine في المحل مع أمها، وكلمات shop / fish / brush، وصوت /sh/ الهادي زي ما الكتاب بيشرحه: she – shop – fish – brush.",
  "sections": [
   {

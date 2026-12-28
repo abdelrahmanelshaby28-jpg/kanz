@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m1-en2-10",
  "lang": "en",
- "title": "Lesson 2 – My School Things (Unit 3)",
+ "title": "Lesson 2 – My School Things",
  "intro": "تاني درس في وحدة المدرسة: أدوات المدرسة وحروف الجر (on / in)، وصوت /ee/ الطويل زي ما الكتاب بيشرحه: tree – see – bee.",
  "sections": [
   {

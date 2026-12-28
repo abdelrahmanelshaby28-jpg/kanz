@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-2",
  "lang": "en",
- "title": "Lesson 2 – Learning Outside the Classroom (Unit 1)",
+ "title": "Lesson 2 – Learning Outside the Classroom",
  "intro": "تاني درس في وحدة حياة المدرسة: التعلّم برّه الفصل (صورة الطلبة في الجنينة)، وصوتي ee و ea اللي بينطقوا نفس الصوت الطويل: tree / bee / green · tea / read / clean.",
  "sections": [
   {

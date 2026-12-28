@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-9",
  "lang": "en",
- "title": "Lesson 1 – People Around Us (Unit 3)",
+ "title": "Lesson 1 – People Around Us",
  "intro": "أول درس في الوحدة التالتة People: المهن (teacher, doctor, nurse, chef) والصفات (kind, tall)، وقاعدة المضارع البسيط مع he / she (إضافة s).",
  "sections": [
   {

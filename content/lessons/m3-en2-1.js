@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-1",
  "lang": "en",
- "title": "Lesson 1 – My School Day (Unit 1)",
+ "title": "Lesson 1 – My School Day",
  "intro": "أول درس في كتاب تالتة إعدادي (الوحدة الأولى School Life): مواد الدراسة (math, English, science)، وأفعال المدرسة (study, read, write)، والمضارع البسيط بكل صيغه (إثبات ونفي وسؤال).",
  "sections": [
   {

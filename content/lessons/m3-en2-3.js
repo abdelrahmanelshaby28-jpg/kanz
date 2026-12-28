@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-3",
  "lang": "en",
- "title": "Lesson 3 – Good Habits at School (Unit 1)",
+ "title": "Lesson 3 – Good Habits at School",
  "intro": "تالت درس في وحدة حياة المدرسة: Ali الطالب المسؤول، وكلمات responsible / behavior / support / proud، وظروف التكرار always / usually / often / sometimes / never.",
  "sections": [
   {

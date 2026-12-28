@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m1-en2-5",
  "lang": "en",
- "title": "Lesson 1 – My Big Family (Unit 2)",
+ "title": "Lesson 1 – My Big Family",
  "intro": "أول درس في الوحدة التانية My Family: كلمات العيلة (mother, father, sister, brother, baby, grandma, uncle, aunt)، وقاعدة This is … للتعريف بشخص واحد، والنص عن عيلة Sherine.",
  "sections": [
   {

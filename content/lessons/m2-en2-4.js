@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-4",
  "lang": "en",
- "title": "Lesson 4 – My Family: Reading & Phonics (Unit 1)",
+ "title": "Lesson 4 – My Family: Reading & Phonics",
  "intro": "آخر درس في الوحدة الأولى: نص عن العيلة، وتعريفات كلمات العيلة، ونهايات الكلمات /nd/ و /st/ (friend – sand – hand · best – fast – list)، ومراجعة الأصوات القصيرة.",
  "sections": [
   {

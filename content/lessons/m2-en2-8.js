@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-8",
  "lang": "en",
- "title": "Lesson 4 – My Home: Reading & Phonics (Unit 2)",
+ "title": "Lesson 4 – My Home: Reading & Phonics",
  "intro": "آخر درس في وحدة البيت: وصف البيت من الداخل، وصوتي /ar/ و /or/ (car – park · fork – corn – horse)، وكتابة وصف للأوضة.",
  "sections": [
   {

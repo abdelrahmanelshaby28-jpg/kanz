@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-11",
  "lang": "en",
- "title": "Lesson 3 – My People Day (Unit 3)",
+ "title": "Lesson 3 – My People Day",
  "intro": "تالت درس في وحدة People: عيلة Ali (أبوه دكتور وأمه مدرّسة)، وقاعدة الملكية بـ ’s (Ali’s father · Sara’s mother)، وكلمات caring / kindness / proud.",
  "sections": [
   {

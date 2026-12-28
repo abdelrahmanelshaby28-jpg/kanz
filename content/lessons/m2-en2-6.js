@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-6",
  "lang": "en",
- "title": "Lesson 2 – In My Bedroom (Unit 2)",
+ "title": "Lesson 2 – In My Bedroom",
  "intro": "تاني درس في وحدة البيت: وصف أوضة النوم (quiet / comfortable)، وصوت /ar/ اللي في car – park – star، وقاعدة There is مع near.",
  "sections": [
   {

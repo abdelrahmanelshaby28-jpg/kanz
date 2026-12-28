@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-10",
  "lang": "en",
- "title": "Lesson 2 – In the Classroom (Unit 3)",
+ "title": "Lesson 2 – In the Classroom",
  "intro": "تاني درس في وحدة حياة المدرسة: أدوات الفصل (pen, pencil, eraser)، وحرف ee الطويل (tree – sheep – see – green – bee).",
  "sections": [
   {

@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-1",
  "lang": "en",
- "title": "Lesson 1 – My Family Members (Unit 1)",
+ "title": "Lesson 1 – My Family Members",
  "intro": "أول درس في كتاب تانية إعدادي (الوحدة الأولى My Family): كلمات أفراد العيلة (mother, father, sister, brother, cousin, friend)، وفعل be (am / is / are)، ونص Mona في الحديقة.",
  "sections": [
   {

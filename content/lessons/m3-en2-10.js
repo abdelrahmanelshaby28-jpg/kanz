@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-10",
  "lang": "en",
- "title": "Lesson 2 – Describe People (Unit 3)",
+ "title": "Lesson 2 – Describe People",
  "intro": "تاني درس في وحدة People: وصف الأشخاص والمهن (nurse / hospital)، وصوت g الناعم /j/ قبل e و i و y زي ما الكتاب بيشرحه: gym – giant – giraffe – gentle.",
  "sections": [
   {

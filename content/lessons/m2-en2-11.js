@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-11",
  "lang": "en",
- "title": "Lesson 3 – Where Are My Glasses? (Unit 3)",
+ "title": "Lesson 3 – Where Are My Glasses?",
  "intro": "تالت درس في وحدة حياة المدرسة: قصة Morad ونظارته، وكلمات glasses / classmates / friendly / need، وأسئلة المضارع البسيط بـ Do / Does والنفي don’t / doesn’t.",
  "sections": [
   {

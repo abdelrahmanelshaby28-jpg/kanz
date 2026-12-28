@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m1-en2-12",
  "lang": "en",
- "title": "Lesson 5 – My Classroom (Unit 3)",
+ "title": "Lesson 5 – My Classroom",
  "intro": "آخر درس في الوحدة التالتة: وصف الفصل من الشباك (الشجرة والمطر)، وصوت /ai/ اللي بينطق اسم الحرف A زي rain – train – tail، ومقارنته بصوت /ee/.",
  "sections": [
   {

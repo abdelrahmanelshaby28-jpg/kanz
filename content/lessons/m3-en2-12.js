@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-12",
  "lang": "en",
- "title": "Lesson 4 – Great Jobs, Great People (Unit 3)",
+ "title": "Lesson 4 – Great Jobs, Great People",
  "intro": "آخر درس في وحدة People: الشيف وشغله في المطبخ، وكلمات meal / group / active، وصوت g الصلب /g/ (go – game – good) مقابل الناعم /j/ (gym – giant).",
  "sections": [
   {

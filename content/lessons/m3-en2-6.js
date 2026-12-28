@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m3-en2-6",
  "lang": "en",
- "title": "Lesson 2 – A Creative Day at School (Unit 2)",
+ "title": "Lesson 2 – A Creative Day at School",
  "intro": "تاني درس في وحدة المدينة: يوم إبداعي في الفصل، وصوت /sh/ الهادي زي ما الكتاب بيشرحه: ship – shop – wash – shark.",
  "sections": [
   {

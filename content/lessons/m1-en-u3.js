@@ -125,7 +125,7 @@
   ]);
 
   // ===== 3) A hero who made a difference: Dr Mohamed Ghoneim =====
-  lesson(3, { title: "A hero who made a difference: Dr Mohamed Ghoneim", intro: "A doctor who built a world-famous hospital in Mansoura and helped thousands of patients. 🏥",
+  lesson(3, { title: "A hero who made a difference: Dr. Mohamed Ghoneim", intro: "A doctor who built a world-famous hospital in Mansoura and helped thousands of patients. 🏥",
     sections: [story("Text (written by Kanz): A doctor with a dream", [
       "Dr Mohamed Ghoneim is an Egyptian doctor who specialised in kidney diseases. He studied medicine and then worked at Mansoura University.",
       "He had a dream: to build a specialised centre for urology and kidneys in Egypt. With hard work and help from the community, the Urology and Nephrology Center in Mansoura opened in 1983.",

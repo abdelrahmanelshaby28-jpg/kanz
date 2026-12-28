@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-5",
  "lang": "en",
- "title": "Lesson 1 – My Home (Unit 2)",
+ "title": "Lesson 1 – My Home",
  "intro": "أول درس في الوحدة التانية My Home: كلمات البيت والأثاث (kitchen, bedroom, table, chair, sofa, park)، وقاعدة there is / there are، وكلمة near.",
  "sections": [
   {

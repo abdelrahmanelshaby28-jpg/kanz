@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m1-en2-9",
  "lang": "en",
- "title": "Lesson 1 – In My Classroom (Unit 3)",
+ "title": "Lesson 1 – In My Classroom",
  "intro": "أول درس في الوحدة التالتة My School and Friends: كلمات الفصل (pen, book, bag, desk, chair, teacher) وقاعدة There is / There are للفرق بين الواحد والجمع.",
  "sections": [
   {

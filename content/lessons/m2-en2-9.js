@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-9",
  "lang": "en",
- "title": "Lesson 1 – At School (Unit 3)",
+ "title": "Lesson 1 – At School",
  "intro": "أول درس في الوحدة التالتة School Life: المواد الدراسية (Arabic, English, Science, PE, Art, Math, Music)، والمضارع البسيط مع قاعدة إضافة -s مع he / she / it.",
  "sections": [
   {

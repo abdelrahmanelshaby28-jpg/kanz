@@ -1,6 +1,6 @@
 registerLesson({
  "id": "s3-eng-story-11",
- "title": "English: The Count of Monte Cristo, Chapter 11: The Fall of the Guilty",
+ "title": "English – The Count of Monte Cristo, Chapter 11: The Fall of the Guilty",
  "intro": "Chapter 11 (pp.270–272). تكتمل العاصفة: <b>Danglars</b> يُسجن ويُجوّع حتى يُنكسر كبرياؤه، فيعرف أن الكونت هو إدمون، وعقابه أن <b>يعيش</b> فارغًا ذليلًا وحيدًا. و<b>Villefort</b> ينهار في المحكمة، ثم يجد زوجته وابنه الصغير <b>قد سُمّا</b>، فيغرق في <b>الجنون</b>. وتزوره <b>Mercédès</b> سرًّا وتقول: <b>«العدالة بلا رحمة نوع آخر من القسوة»</b>. وأخيرًا يمنح Edmond <b>Maximilien</b> حبيبته <b>Valentine</b> حيّة، ويبتسم ابتسامة <b>أمل</b>.",
  "sections": [
   {

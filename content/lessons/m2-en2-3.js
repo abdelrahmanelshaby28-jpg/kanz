@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m2-en2-3",
  "lang": "en",
- "title": "Lesson 3 – My Sister’s Friend (Unit 1)",
+ "title": "Lesson 3 – My Sister’s Friend",
  "intro": "تالت درس في وحدة العيلة: عيلة Mona في الجنينة، وقاعدة الملكية بـ ’s (Mona’s sister · my brother’s ball)، وكلمات friendly / happy / kind / together.",
  "sections": [
   {

@@ -2,7 +2,7 @@
 registerLesson({
  "id": "m1-en2-8",
  "lang": "en",
- "title": "Lesson 4 – My Family (Unit 2)",
+ "title": "Lesson 4 – My Family",
  "intro": "رابع درس في وحدة العيلة: حوار Ali و Sara، وكلمات chair / chips / chain، وصوت /ch/ القوي مقابل /sh/ الهادي زي ما الكتاب بيقارن.",
  "sections": [
   {
