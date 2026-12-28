@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228cx";
+window.BUILD = "20261228cy";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8690,6 +8690,70 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["s2/italian"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s2/italian"].push(r); });
+  }
+})();
+
+/* ===== s1 — إنجليزي كلغة تانية ===== */
+(function () {
+  var rows = [
+  { "id": "s1-en2-1", "file": "s1-en2-1.js", "unit": "", "title": "Lesson 1 – Who am I? (Unit 1)" },
+  { "id": "s1-en2-2", "file": "s1-en2-2.js", "unit": "", "title": "Lesson 2 – About Me (Unit 1)" },
+  { "id": "s1-en2-3", "file": "s1-en2-3.js", "unit": "", "title": "Lesson 3 – My Classroom and Me (Unit 1)" },
+  { "id": "s1-en2-4", "file": "s1-en2-4.js", "unit": "", "title": "Lesson 4 – “About Me” Post (Unit 1)" },
+  { "id": "s1-en2-5", "file": "s1-en2-5.js", "unit": "", "title": "Lesson 1 – My Daily Routine (Unit 2)" },
+  { "id": "s1-en2-6", "file": "s1-en2-6.js", "unit": "", "title": "Lesson 2 – Technology in my Day (Unit 2)" },
+  { "id": "s1-en2-7", "file": "s1-en2-7.js", "unit": "", "title": "Lesson 3 – Living a Balanced and Healthy Life (Unit 2)" },
+  { "id": "s1-en2-8", "file": "s1-en2-8.js", "unit": "", "title": "Lesson 4 – Healthy Life in a Digital World (Unit 2)" },
+  { "id": "s1-en2-9", "file": "s1-en2-9.js", "unit": "", "title": "Lesson 1 – My School Day (Unit 3)" },
+  { "id": "s1-en2-10", "file": "s1-en2-10.js", "unit": "", "title": "Lesson 2 – Our School Project (Unit 3)" },
+  { "id": "s1-en2-11", "file": "s1-en2-11.js", "unit": "", "title": "Lesson 3 – Good School Habits (Unit 3)" },
+  { "id": "s1-en2-12", "file": "s1-en2-12.js", "unit": "", "title": "Lesson 4 – A Different School (Unit 3)" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s1"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "english2"; })[0];
+  if (!s) { s = { id: "english2", name: "إنجليزي كلغة تانية", icon: "🇬🇧", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["s1/english2"] = LESSONS["s1/english2"] || [];
+    var have2 = {};
+    LESSONS["s1/english2"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s1/english2"].push(r); });
+  }
+})();
+
+/* ===== s2 — إنجليزي كلغة تانية ===== */
+(function () {
+  var rows = [
+  { "id": "s2-en2-1", "file": "s2-en2-1.js", "unit": "", "title": "Lesson 1 – My Friend (Unit 1)" },
+  { "id": "s2-en2-2", "file": "s2-en2-2.js", "unit": "", "title": "Lesson 2 – Friends in Action (Unit 1)" },
+  { "id": "s2-en2-3", "file": "s2-en2-3.js", "unit": "", "title": "Lesson 3 – People and Friendship (Unit 1)" },
+  { "id": "s2-en2-4", "file": "s2-en2-4.js", "unit": "", "title": "Lesson 4 – Friendship and Good Behavior (Unit 1)" },
+  { "id": "s2-en2-5", "file": "s2-en2-5.js", "unit": "", "title": "Lesson 1 – Places In My Town (Unit 2)" },
+  { "id": "s2-en2-6", "file": "s2-en2-6.js", "unit": "", "title": "Lesson 2 – Directions Around Town (Unit 2)" },
+  { "id": "s2-en2-7", "file": "s2-en2-7.js", "unit": "", "title": "Lesson 3 – People In My Town (Unit 2)" },
+  { "id": "s2-en2-8", "file": "s2-en2-8.js", "unit": "", "title": "Lesson 4 – My Town and Technology (Unit 2)" },
+  { "id": "s2-en2-9", "file": "s2-en2-9.js", "unit": "", "title": "Lesson 1 – A Day in the Life of a Teenager (Unit 3)" },
+  { "id": "s2-en2-10", "file": "s2-en2-10.js", "unit": "", "title": "Lesson 2 – Technology in My Life (Unit 3)" },
+  { "id": "s2-en2-11", "file": "s2-en2-11.js", "unit": "", "title": "Lesson 3 – Healthy Technology Use (Unit 3)" },
+  { "id": "s2-en2-12", "file": "s2-en2-12.js", "unit": "", "title": "Lesson 4 – Online Safety & Responsibility (Unit 3)" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "english2"; })[0];
+  if (!s) { s = { id: "english2", name: "إنجليزي كلغة تانية", icon: "🇬🇧", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["s2/english2"] = LESSONS["s2/english2"] || [];
+    var have2 = {};
+    LESSONS["s2/english2"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s2/english2"].push(r); });
   }
 })();
 
