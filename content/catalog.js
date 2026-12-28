@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228dl";
+window.BUILD = "20261228dm";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11927,5 +11927,62 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
     var have2 = {};
     LESSONS["m2/science_fr"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/science_fr"].push(r); });
+  }
+})();
+
+/* ===== p6 — مهارات الزراعة (الترم الأول) ===== */
+(function () {
+  SUBJECTS["farming"] = SUBJECTS["farming"] || { name: "مهارات الزراعة", icon: "🌱" };
+  var rows = [
+ {
+  "id": "p6-fm-1",
+  "file": "p6-fm.js",
+  "unit": "الوحدة الأولى: نباتات الزينة",
+  "title": "زراعة النباتات المزهرة"
+ },
+ {
+  "id": "p6-fm-2",
+  "file": "p6-fm.js",
+  "unit": "الوحدة الأولى: نباتات الزينة",
+  "title": "فن تنسيق الأزهار"
+ },
+ {
+  "id": "p6-fm-3",
+  "file": "p6-fm.js",
+  "unit": "الوحدة الثانية: الصناعات الغذائية",
+  "title": "المربي"
+ },
+ {
+  "id": "p6-fm-4",
+  "file": "p6-fm.js",
+  "unit": "الوحدة الثالثة: الألبان",
+  "title": "اللبن الزبادي المطعم"
+ },
+ {
+  "id": "p6-fm-5",
+  "file": "p6-fm.js",
+  "unit": "الوحدة الرابعة: الزراعة المستدامة",
+  "title": "السياحة الزراعية"
+ },
+ {
+  "id": "p6-fm-6",
+  "file": "p6-fm.js",
+  "unit": "الوحدة الخامسة: نحل العسل",
+  "title": "تربية النحل"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "farming"; })[0];
+  if (!s) { s = { id: "farming", name: SUBJECTS["farming"].name, icon: SUBJECTS["farming"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p6/farming"] = LESSONS["p6/farming"] || [];
+    var have2 = {};
+    LESSONS["p6/farming"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p6/farming"].push(r); });
   }
 })();
