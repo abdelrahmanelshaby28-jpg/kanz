@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228cw";
+window.BUILD = "20261228cx";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8664,6 +8664,32 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["s3/german"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s3/german"].push(r); });
+  }
+})();
+
+/* ===== s2 — اللغة الإيطالية ===== */
+(function () {
+  var rows = [
+  { "id": "s2-it-1", "file": "s2-it-1.js", "unit": "Unità 1 – In contatto", "title": "Unità 1 – In contatto" },
+  { "id": "s2-it-2", "file": "s2-it-2.js", "unit": "Unità 2 – Dov'è?", "title": "Unità 2 – Dov'è?" },
+  { "id": "s2-it-3", "file": "s2-it-3.js", "unit": "Unità 3 – Una festa", "title": "Unità 3 – Una festa" },
+  { "id": "s2-it-4", "file": "s2-it-4.js", "unit": "Unità 4 – Quanti regali!", "title": "Unità 4 – Quanti regali!" },
+  { "id": "s2-it-5", "file": "s2-it-5.js", "unit": "Unità 5 – A tavola", "title": "Unità 5 – A tavola" },
+  { "id": "s2-it-6", "file": "s2-it-6.js", "unit": "Unità 6 – Cosa cuciniamo?", "title": "Unità 6 – Cosa cuciniamo?" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "italian"; })[0];
+  if (!s) { s = { id: "italian", name: "اللغة الإيطالية", icon: "🇮🇹", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["s2/italian"] = LESSONS["s2/italian"] || [];
+    var have2 = {};
+    LESSONS["s2/italian"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s2/italian"].push(r); });
   }
 })();
 
