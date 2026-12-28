@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228cu";
+window.BUILD = "20261228cv";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8536,7 +8536,7 @@ window.CATALOG = [
   var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s2"; })[0];
   if (!g) return;
   var s = g.subjects.filter(function (x) { return x.id === "german"; })[0];
-  if (!s) { s = { id: "german", ...SUBJECTS.german, lessons: [] }; g.subjects.push(s); }
+  if (!s) { s = { id: "german", name: "اللغة الألمانية", icon: "🇩🇪", lessons: [] }; g.subjects.push(s); }
   s.lessons = s.lessons || [];
   var have = {};
   s.lessons.forEach(function (l) { have[l.id] = 1; });
@@ -8546,6 +8546,99 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["s2/german"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s2/german"].push(r); });
+  }
+})();
+
+/* ===== p4 — المكتبات ومهارات البحث (الترم الأول) ===== */
+(function () {
+  SUBJECTS["libraries"] = SUBJECTS["libraries"] || { name: "المكتبات ومهارات البحث", icon: "📚" };
+  var rows = [
+ {
+  "id": "p4-lib-1",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "من النقش إلى القلم"
+ },
+ {
+  "id": "p4-lib-2",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "بدايات الكتب .. كيف بدأت؟"
+ },
+ {
+  "id": "p4-lib-3",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "أشهر المكتبات قديمًا وحديثًا"
+ },
+ {
+  "id": "p4-lib-4",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "الهدوء والنظام: أسرار القارئ المثالي"
+ },
+ {
+  "id": "p4-lib-5",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "صديقي الكتاب"
+ },
+ {
+  "id": "p4-lib-6",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "أسرار المكتبة من الرفوف إلى الأجهزة"
+ },
+ {
+  "id": "p4-lib-7",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "لغة الألوان في عالم المكتبات"
+ },
+ {
+  "id": "p4-lib-8",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "كيف أختار كتابي من الرف"
+ },
+ {
+  "id": "p4-lib-9",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "من المكتبة إلى بيتي"
+ },
+ {
+  "id": "p4-lib-10",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "عالم مصادر المعلومات"
+ },
+ {
+  "id": "p4-lib-11",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "مثلث المعرفة داخل المكتبة"
+ },
+ {
+  "id": "p4-lib-12",
+  "file": "p4-lib.js",
+  "unit": "الترم الأول",
+  "title": "من الرف إلى الإنجاز"
+ }
+];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "libraries"; })[0];
+  if (!s) { s = { id: "libraries", name: SUBJECTS["libraries"].name, icon: SUBJECTS["libraries"].icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["p4/libraries"] = LESSONS["p4/libraries"] || [];
+    var have2 = {};
+    LESSONS["p4/libraries"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p4/libraries"].push(r); });
   }
 })();
 
