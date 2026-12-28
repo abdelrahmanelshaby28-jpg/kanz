@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228ei";
+window.BUILD = "20261228ej";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12359,5 +12359,30 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
   rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
   if (typeof LESSONS !== "undefined") {
     LESSONS["p3/discovery"] = rows.slice();
+  }
+})();
+
+/* ===== s3 - تكنولوجيا المعلومات (الصف الثالث الثانوي) — الوحدة 2: مشروعات محاكاة البوابات المنطقية =====
+   يُضاف في نهاية content/catalog.js. الملفات المطلوبة في content/lessons/:
+   s3-ict-2-1.js, s3-ict-2-2.js, s3-ict-2-3.js, s3-ict-2-4.js
+   المصدر: ICT_EN_Sec3.pdf (إصدار ٢٠٢٦-٢٠٢٧) — نسخة الوحدة الثانية العربية غير منشورة، فالأسئلة إنجليزي بمصطلحات الكتاب والشرح عربي (provisional).
+   البلوك idempotent: بيضيف بس الدروس الناقصة، ومش بيلمس الوحدة الأولى. */
+(function () {
+  var rows = [
+  { id: "s3-ict-2-1", file: "s3-ict-2-1.js", unit: "الوحدة ٢: مشروعات محاكاة البوابات المنطقية", title: "The logic gates & the logic AND gate" },
+  { id: "s3-ict-2-2", file: "s3-ict-2-2.js", unit: "الوحدة ٢: مشروعات محاكاة البوابات المنطقية", title: "Producing a project of the logic AND gate simulation (VB.NET & PHP)" },
+  { id: "s3-ict-2-3", file: "s3-ict-2-3.js", unit: "الوحدة ٢: مشروعات محاكاة البوابات المنطقية", title: "The logic OR gate and its projects (VB.NET & PHP)" },
+  { id: "s3-ict-2-4", file: "s3-ict-2-4.js", unit: "الوحدة ٢: مشروعات محاكاة البوابات المنطقية", title: "The logic NOT gate, its projects & employing gates in life decisions" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "ict"; })[0];
+  if (!s) { s = { id: "ict", name: "تكنولوجيا المعلومات", icon: "💻", lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["s3/ict"] = s.lessons.slice();
   }
 })();
