@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228cz";
+window.BUILD = "20261228da";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -8847,6 +8847,73 @@ window.CATALOG = [
     var have2 = {};
     LESSONS["p5/libraries"].forEach(function (l) { have2[l.id] = 1; });
     rows.forEach(function (r) { if (!have2[r.id]) LESSONS["p5/libraries"].push(r); });
+  }
+})();
+
+/* ===== m2 — رياضيات بالفرنساوي (Math FR) ===== */
+(function () {
+  var rows = [
+  { "id": "m2-mf-1-1", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les nombres réels" },
+  { "id": "m2-mf-1-2", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les intervalles et les opérations sur les intervalles" },
+  { "id": "m2-mf-1-3", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les opérations sur les nombres réels" },
+  { "id": "m2-mf-1-4", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les lois des racines carrées et cubiques" },
+  { "id": "m2-mf-1-5", "file": "m2-mathfr-u1.js", "unit": "Unité 1 : Les nombres réels", "title": "Les lois des exposants dans les nombres réels" },
+  { "id": "m2-mf-2-1", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : La factorisation", "title": "La factorisation en extrayant le plus grand commun diviseur" },
+  { "id": "m2-mf-2-2", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : La factorisation", "title": "La factorisation d'un trinôme" },
+  { "id": "m2-mf-2-3", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : La factorisation", "title": "La factorisation des cas particuliers" },
+  { "id": "m2-mf-2-4", "file": "m2-mathfr-u2.js", "unit": "Unité 2 : La factorisation", "title": "La factorisation par regroupement et complétion du carré" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "m2"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "math_fr"; })[0];
+  if (!s) { s = { id: "math_fr", ...SUBJECTS.math_fr, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["m2/math_fr"] = LESSONS["m2/math_fr"] || [];
+    var have2 = {};
+    LESSONS["m2/math_fr"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["m2/math_fr"].push(r); });
+  }
+})();
+
+/* ===== s3 — إنجليزي كلغة تانية (الدفعة الأولى، وحدات ١–٣) ===== */
+(function () {
+  var rows = [
+  { "id": "s3-en2-1", "file": "s3-en2-1.js", "unit": "Unit 1 : Life in a Digital World", "title": "Lesson 1 – A Day in my Digital Life (Unit 1)" },
+  { "id": "s3-en2-2", "file": "s3-en2-2.js", "unit": "Unit 1 : Life in a Digital World", "title": "Lesson 2 – How We Use Technology (Unit 1)" },
+  { "id": "s3-en2-3", "file": "s3-en2-3.js", "unit": "Unit 1 : Life in a Digital World", "title": "Lesson 3 – Digital Devices (Unit 1)" },
+  { "id": "s3-en2-4", "file": "s3-en2-4.js", "unit": "Unit 1 : Life in a Digital World", "title": "Lesson 4 – Story Time: The Magic Classroom, Chapter One (Unit 1)" },
+  { "id": "s3-en2-5", "file": "s3-en2-5.js", "unit": "Unit 1 : Life in a Digital World", "title": "Lesson 5 – An Email to a Friend (Unit 1)" },
+  { "id": "s3-en2-6", "file": "s3-en2-6.js", "unit": "Unit 1 : Life in a Digital World", "title": "Lesson 6 – Team-Project: Roundtable (Unit 1)" },
+  { "id": "s3-en2-7", "file": "s3-en2-7.js", "unit": "Unit 2 : Learning to Learn", "title": "Lesson 1 – My Learning Journey (Unit 2)" },
+  { "id": "s3-en2-8", "file": "s3-en2-8.js", "unit": "Unit 2 : Learning to Learn", "title": "Lesson 2 – Learning Challenges and Solutions (Unit 2)" },
+  { "id": "s3-en2-9", "file": "s3-en2-9.js", "unit": "Unit 2 : Learning to Learn", "title": "Lesson 3 – Benefits of Learning Together (Unit 2)" },
+  { "id": "s3-en2-10", "file": "s3-en2-10.js", "unit": "Unit 2 : Learning to Learn", "title": "Lesson 4 – Story Time: The Magic Classroom, Chapter Two (Unit 2)" },
+  { "id": "s3-en2-11", "file": "s3-en2-11.js", "unit": "Unit 2 : Learning to Learn", "title": "Lesson 5 – My Learning Plan (Unit 2)" },
+  { "id": "s3-en2-12", "file": "s3-en2-12.js", "unit": "Unit 2 : Learning to Learn", "title": "Lesson 6 – Team-Project: Roundtable (Unit 2)" },
+  { "id": "s3-en2-13", "file": "s3-en2-13.js", "unit": "Unit 3 : Role Models", "title": "Lesson 1 – An Egyptian Hero: Dr. Samira Moussa (Unit 3)" },
+  { "id": "s3-en2-14", "file": "s3-en2-14.js", "unit": "Unit 3 : Role Models", "title": "Lesson 2 – Heroes and Role Models (Unit 3)" },
+  { "id": "s3-en2-15", "file": "s3-en2-15.js", "unit": "Unit 3 : Role Models", "title": "Lesson 3 – A Great Egyptian Thinker: Dr. Gamal Hemdan (Unit 3)" },
+  { "id": "s3-en2-16", "file": "s3-en2-16.js", "unit": "Unit 3 : Role Models", "title": "Lesson 4 – Story Time: The Magic Classroom, Chapter Three (Unit 3)" },
+  { "id": "s3-en2-17", "file": "s3-en2-17.js", "unit": "Unit 3 : Role Models", "title": "Lesson 5 – Dr Mohamed Ghoniem: A Hero Who Made a Difference (Unit 3)" },
+  { "id": "s3-en2-18", "file": "s3-en2-18.js", "unit": "Unit 3 : Role Models", "title": "Lesson 6 – Team-Project: Roundtable (Unit 3)" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s3"; })[0];
+  if (!g) return;
+  var s = g.subjects.filter(function (x) { return x.id === "english2"; })[0];
+  if (!s) { s = { id: "english2", ...SUBJECTS.english2, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") {
+    LESSONS["s3/english2"] = LESSONS["s3/english2"] || [];
+    var have2 = {};
+    LESSONS["s3/english2"].forEach(function (l) { have2[l.id] = 1; });
+    rows.forEach(function (r) { if (!have2[r.id]) LESSONS["s3/english2"].push(r); });
   }
 })();
 
