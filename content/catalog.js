@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228en";
+window.BUILD = "20261228eo";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12426,4 +12426,26 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
   s.lessons.forEach(function (l) { have[l.id] = 1; });
   rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
   if (typeof LESSONS !== "undefined") { LESSONS["p4/science_fr"] = s.lessons.slice(); }
+})();
+
+/* ===== s3 - اللغة الإيطالية (الصف الثالث الثانوي) — Progetto italiano Junior 3، Unità 1-6 ===== */
+(function () {
+  var rows = [
+  { id: "s3-it-1", file: "s3-it-1.js", unit: "Unità 1 – Progetti… extrascolastici", title: "Unità 1 – Progetti… extrascolastici" },
+  { id: "s3-it-2", file: "s3-it-2.js", unit: "Unità 2 – Saremo tutti delle stelle!", title: "Unità 2 – Saremo tutti delle stelle!" },
+  { id: "s3-it-3", file: "s3-it-3.js", unit: "Unità 3 – Ambiente ed ecologia", title: "Unità 3 – Ambiente ed ecologia" },
+  { id: "s3-it-4", file: "s3-it-4.js", unit: "Unità 4 – L'ho sentita!", title: "Unità 4 – L'ho sentita!" },
+  { id: "s3-it-5", file: "s3-it-5.js", unit: "Unità 5 – Facciamo spese", title: "Unità 5 – Facciamo spese" },
+  { id: "s3-it-6", file: "s3-it-6.js", unit: "Unità 6 – Che numero porti?", title: "Unità 6 – Che numero porti?" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "s3"; })[0];
+  if (!g) return;
+  if (!SUBJECTS.italian) { SUBJECTS.italian = { name: "اللغة الإيطالية", icon: "🇮🇹" }; }
+  var s = g.subjects.filter(function (x) { return x.id === "italian"; })[0];
+  if (!s) { s = { id: "italian", name: SUBJECTS.italian.name, icon: SUBJECTS.italian.icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") { LESSONS["s3/italian"] = s.lessons.slice(); }
 })();
