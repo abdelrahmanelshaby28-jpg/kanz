@@ -24,7 +24,7 @@
   const totals = () => { try { return JSON.parse(localStorage.getItem(TOTALS)) || {}; } catch { return {}; } };
   function noteTotals(lid, d) {
     const t = totals();
-    t[lid] = d.levels.map(l => (l.questions || []).length);
+    t[lid] = d.levels.map(l => (l.questions || []).filter(playable).length);
     try { localStorage.setItem(TOTALS, JSON.stringify(t)); } catch {}
   }
   const readKey = (k, empty) => { try { return JSON.parse(localStorage.getItem(k)) || empty; } catch { return empty; } };
@@ -459,6 +459,53 @@
       </div>`;
   }
 
+
+  /* ---------- ربط المناهج: السلسلة من KG لثانوي ---------- */
+  const LINKS = () => (window.KANZ_LINKS && window.KANZ_LINKS.links) || {};
+  const CHAIN = sid => (window.KANZ_LINKS && window.KANZ_LINKS.subj && window.KANZ_LINKS.subj[sid]) || null;
+  const lessonTitle = id => { const f = findLesson(id); return f ? f.l.title : id; };
+  const lessonGrade = id => { const f = findLesson(id); return f ? f.g.name : ""; };
+  // شريط السلسلة: كل صفوف المادة في سطر واحد، والصف الحالي معلّم
+  function chainStrip(gid, sid) {
+    const S = CHAIN(sid);
+    if (!S) return "";
+    const cur = S.chain.findIndex(x => x.g === gid);
+    return `<nav class="chainbar" aria-label="سلسلة ${S.name}">
+      ${S.chain.map((x, i) => `<a class="cchip${i === cur ? " now" : ""}" href="#/g/${x.g}/${sid}" title="${x.name}">${x.short}${i === cur ? "" : `<small>${x.n}</small>`}</a>`).join('<span class="carrow">‹</span>')}
+      <a class="cchip all" href="#/chain/${sid}">السلسلة كاملة</a></nav>`;
+  }
+  // بلوك الدرس: بيبني على إيه وبيوصل لإيه
+  function linkBlock(lid) {
+    const L = LINKS()[lid];
+    if (!L) return "";
+    const row = x => {
+      const why = String(x[1] || "").split("|").filter(Boolean).slice(0, 2);
+      return `<li><a href="#/l/${x[0]}"><bdi>${lessonTitle(x[0])}</bdi></a> <small>${lessonGrade(x[0])}</small>${why.length ? `<span class="why">${why.map(t => `<span class="ct">${t}</span>`).join("")}</span>` : ""}</li>`;
+    };
+    const b = (L.b || []), n = (L.n || []);
+    return `<article class="block linkblock">
+      <h2><span>🧵</span>مكان الدرس في السلسلة</h2>
+      <div class="linkcols">
+        <div><b class="linkhead">⬅️ بيبني على</b>${b.length ? `<ul class="linklist">${b.map(row).join("")}</ul>` : `<p class="lead">${isKg(lid) ? "بداية السلسلة: مفيش صف قبله." : "أول درس في مساره، مفيش درس قبله في الصفوف اللي فاتت."}</p>`}</div>
+        <div><b class="linkhead">➡️ بيوصل لإيه</b>${n.length ? `<ul class="linklist">${n.map(row).join("")}</ul>` : `<p class="lead">آخر السلسلة لحد دلوقتي: مفيش درس بعده بيبني عليه.</p>`}</div>
+      </div>
+    </article>`;
+  }
+  // صفحة السلسلة الكاملة لمادة واحدة
+  function chainView(sid) {
+    const S = CHAIN(sid);
+    if (!S) return notFound();
+    app.innerHTML = `
+      ${crumbs([["الرئيسية", "#/"], ["سلسلة " + S.name]])}
+      <h1 class="page-title">🧵 ${S.name}: من كي جي لتالتة ثانوي</h1>
+      <p class="lead">${S.chain.length} صف ورا بعض في سلسلة واحدة. افتح أي صف تشوف دروسه بالترتيب، وكل درس بيقول بيبني على إيه وبيوصل لإيه.</p>
+      ${S.chain.map((g, i) => `<details class="block chain-grade" ${i === 0 ? "open" : ""}>
+        <summary><b>${g.name}</b> <small>${g.n} درس</small></summary>
+        <p><a class="pill" href="#/g/${g.g}/${sid}">صفحة الصف كاملة</a></p>
+        <ol class="chain-lessons">${(findGrade(g.g).subjects.find(x => x.id === sid).lessons).map(l => `<li><a href="#/l/${l.id}"><bdi>${l.title}</bdi></a></li>`).join("")}</ol>
+      </details>`).join("")}`;
+  }
+
   function subjectView(gid, sid) {
     const g = findGrade(gid);
     const s = g && g.subjects.find(x => x.id === sid);
@@ -469,6 +516,7 @@
       <h1 class="page-title">${s.icon} ${s.name}</h1>
       <p class="lead">${g.name}</p>
       ${s.label ? `<p class="lead">${s.label}</p>` : ""}
+      ${chainStrip(gid, sid)}
       ${examOpen(g, s) ? `<a class="card go-card exam-entry" href="#/exam/${gid}/${sid}"><span class="go-icon" aria-hidden="true">📝</span><span class="grow"><b>امتحان شامل بوقت</b><small>اختار الدروس اللي ذاكرتها، والأسئلة بتتغيّر كل مرة</small></span></a>` : ""}
       ${s.lessons.length ? s.lessons.map((l, i) => {
         const got = Object.entries(p[l.id] || {}).reduce((n, [k, sc]) => n + starCount(sc, (tot[l.id] || [])[k] || 10), 0);
@@ -496,11 +544,12 @@
     // اسم الدرس من الفهرس (مطابق للكتاب)؛ عنوان الملف احتياطي فقط
     const title = (f.l && f.l.title) || d.title;
     noteTotals(lid, d);
-    const sizes = d.levels.map(l => (l.questions || []).length).filter(Boolean);
+    const sizes = d.levels.map(l => (l.questions || []).filter(playable).length).filter(Boolean);
     app.innerHTML = `
       ${crumbs([["الرئيسية", "#/"], [f.g.name, "#/g/" + f.g.id], [f.s.name, `#/g/${f.g.id}/${f.s.id}`], [title]])}
       <div ${dirAttr(d)}>
       <h1 class="page-title">${title}</h1>
+      ${linkBlock(lid)}
       ${isKg(lid) ? `<a class="card go-card exam-entry" dir="rtl" href="${tripHref(lid)}"><img class="go-pic" src="/kanz/play/img/small/ball.webp" alt=""><span class="grow"><b>العب رحلة الدرس</b><small>5 ألعاب بالصور. الشرح والأسئلة اللي تحت للأهل.</small></span></a>` : ""}
       <p class="lead">${d.intro}</p>
       ${(d.sections || []).map(s => {
@@ -512,7 +561,7 @@
         <h2><span>🗝️</span>${L(d).terms}</h2>
         <div class="terms">${terms(d).map(([w, m]) => `<div class="term"><b>${w}</b>${m ? `<span>${m}</span>` : ""}</div>`).join("")}</div>
       </article>` : ""}
-      <h2 class="sec" id="quiz">${L(d).quiz(d.levels.reduce((n, l) => n + l.questions.length, 0))}</h2>
+      <h2 class="sec" id="quiz">${L(d).quiz(d.levels.reduce((n, l) => n + (l.questions || []).filter(playable).length, 0))}</h2>
       <p class="lead">${L(d).hint(Math.min(...sizes), Math.max(...sizes))}</p>
       <div class="levels">
         ${d.levels.map((lv, i) => {
@@ -554,15 +603,17 @@
     .replace(/[^\p{L}\p{N}.]+/gu, " ").replace(/\s+/g, " ").trim();
   function answerIndex(q) {
     const o = (q.o || []).map(x => String(x));
-    if (Number.isInteger(q.a)) return (q.a >= 0 && q.a < o.length) ? q.a : 0;
+    if (Number.isInteger(q.a)) return (q.a >= 0 && q.a < o.length) ? q.a : -1;
     if (typeof q.a === "string" && q.a.trim()) {
       const t = q.a.trim();
       let k = o.findIndex(x => x.trim() === t);            // المطابقة الحرفية الأول
       if (k < 0) k = o.findIndex(x => normAns(x) === normAns(t));  // وبعدين بعد التوحيد
       if (k >= 0) return k;
     }
-    return 0;
+    return -1;
   }
+  // سؤال قابل للعب: صح/خطأ، أو له إجابة صح معروفة. غيره ما بيتعرضش في الاختبار.
+  const playable = q => ("t" in q) || answerIndex(q) >= 0;
 
   // سؤال من غير شرح مكتوب: نعرض الإجابة الصح بدل ما المكان يفضل فاضي أو يظهر فيه undefined
   function explain(q, opts, d) {
@@ -583,12 +634,13 @@
     const qs = level.questions;
     noteTotals(lid, d);
     writeKey(LAST, { l: lid, v: lvl });
-    const items = qs.map((q, qi) => ({ q, qi, d, lid, lvl }));
+    const items = qs.map((q, qi) => ({ q, qi, d, lid, lvl })).filter(it => playable(it.q));
+    if (!items.length) { location.hash = "#/l/" + lid; return; }
     const start = () => runQuiz({
       items, crumb: crumbs([[title, "#/l/" + lid], [level.name ? `${L(d).level(lvl + 1)}: ${level.name}` : L(d).level(lvl + 1)]]),
       done(score) {
         record(lid, lvl, score);
-        const n = starCount(score, qs.length), hasNext = lvl + 1 < d.levels.length && (d.levels[lvl + 1].questions || []).length;
+        const n = starCount(score, items.length), hasNext = lvl + 1 < d.levels.length && (d.levels[lvl + 1].questions || []).length;
         const after = hasNext ? { l: lid, v: lvl + 1 } : nextLesson(f);
         if (after) writeKey(LAST, after);
         app.innerHTML = `
@@ -709,7 +761,7 @@
     // سؤال اتشال من الدرس بعد تحديثه: يخرج من القايمة
     const gone = got.filter(x => x && x.gone).map(x => x.gone);
     if (gone.length) writeKey(MISTAKES, mistakes().filter(x => !gone.some(y => y.l === x.l && y.h === x.h)));
-    const items = got.filter(x => x && x.q);
+    const items = got.filter(x => x && x.q && playable(x.q));
     if (!items.length) { location.hash = "#/review"; if (here === "#/review") reviewView(); return; }
     const before = mistakes().length;
     runQuiz({
@@ -777,7 +829,7 @@
     const pools = (await Promise.all(some.map(async l => {
       try {
         const d = await loadLesson(l);
-        return shuffle(d.levels.flatMap((lv, v) => (lv.questions || []).map((q, qi) => ({ l: l.id, v, q: qi, h: sign(q), a: null, o: "t" in q ? [0, 1] : shuffle(q.o.map((_, k) => k)) }))));
+        return shuffle(d.levels.flatMap((lv, v) => (lv.questions || []).filter(playable).map((q, qi) => ({ l: l.id, v, q: qi, h: sign(q), a: null, o: "t" in q ? [0, 1] : shuffle(q.o.map((_, k) => k)) }))));
       } catch { return []; }
     }))).filter(p => p.length);
     while (out.length < n && pools.some(p => p.length)) for (const p of pools) {
@@ -888,6 +940,7 @@
     if (p[0] === "g") return gradeView(p[1]);
     if (p[0] === "l" && p[2] === "q") return quizView(p[1], +p[3]);
     if (p[0] === "l") return lessonView(p[1]);
+    if (p[0] === "chain") return chainView(p[1]);
     home();
   }
   window.addEventListener("hashchange", route);
