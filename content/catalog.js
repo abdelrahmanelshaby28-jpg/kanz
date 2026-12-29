@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261229ab";
+window.BUILD = "20261229ac";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11550,6 +11550,124 @@ SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", 
   if (!sub) { sub = { id: "spanish", name: "اللغة الإسبانية", icon: "🇪🇸", lessons: [] }; s2.subjects.push(sub); }
   sub.lessons = rows;
   sub.note = "اللغة الإسبانية — الصف الثاني الثانوي. المنشور حتى الآن ٧ وحدات (Unidad 7–13).";
+})();
+
+
+// ===================== Science (فرنساوي) — استكمال ص٤ وص٥ وص٦ =====================
+(function () {
+  SUBJECTS["science_fr"] = SUBJECTS["science_fr"] || { name: "Science (فرنساوي)", icon: "🧪" };
+  var rows = [
+    { id: "p4-sfr-1-1", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Cherchons les êtres vivants" },
+    { id: "p4-sfr-1-2", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Comment observe-t-on ?" },
+    { id: "p4-sfr-1-3", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Couleurs et formes des êtres vivants" },
+    { id: "p4-sfr-1-4", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Des lieux différents, des êtres vivants différents" },
+    { id: "p4-sfr-1-5", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Les êtres vivants désertiques" },
+    { id: "p4-sfr-2-1", file: "p4-sfr-u2.js", unit: "Chapitre 2 : Les insectes", title: "Les œufs et les larves" },
+    { id: "p4-sfr-2-2", file: "p4-sfr-u2.js", unit: "Chapitre 2 : Les insectes", title: "La chrysalide et les insectes adultes" },
+    { id: "p4-sfr-2-3", file: "p4-sfr-u2.js", unit: "Chapitre 2 : Les insectes", title: "La structure du corps des insectes adultes" },
+    { id: "p4-sfr-3-1", file: "p4-sfr-u3.js", unit: "Chapitre 3 : Les plantes", title: "Semer les graines" },
+    { id: "p4-sfr-3-2", file: "p4-sfr-u3.js", unit: "Chapitre 3 : Les plantes", title: "Après la germination" },
+    { id: "p4-sfr-3-3", file: "p4-sfr-u3.js", unit: "Chapitre 3 : Les plantes", title: "Les fleurs et les fruits" },
+    { id: "p4-sfr-3-4", file: "p4-sfr-u3.js", unit: "Chapitre 3 : Les plantes", title: "Les parties de la plante" },
+    { id: "p4-sfr-4-1", file: "p4-sfr-u4.js", unit: "Chapitre 4 : Les propriétés de la lumière", title: "Comment se propage la lumière du Soleil ?" },
+    { id: "p4-sfr-4-2", file: "p4-sfr-u4.js", unit: "Chapitre 4 : Les propriétés de la lumière", title: "La concentration de la lumière" },
+    { id: "p4-sfr-4-3", file: "p4-sfr-u4.js", unit: "Chapitre 4 : Les propriétés de la lumière", title: "Les ombres et le Soleil (1)" },
+    { id: "p4-sfr-4-4", file: "p4-sfr-u4.js", unit: "Chapitre 4 : Les propriétés de la lumière", title: "Les ombres et le Soleil (2)" },
+    { id: "p4-sfr-4-5", file: "p4-sfr-u4.js", unit: "Chapitre 4 : Les propriétés de la lumière", title: "Le Soleil et l’ombre" },
+    { id: "p4-sfr-5-1", file: "p4-sfr-u5.js", unit: "Chapitre 5 : Les propriétés du son", title: "Comment se produit le son ?" },
+    { id: "p4-sfr-5-2", file: "p4-sfr-u5.js", unit: "Chapitre 5 : Les propriétés du son", title: "L’intensité du son et la vibration" },
+    { id: "p4-sfr-5-3", file: "p4-sfr-u5.js", unit: "Chapitre 5 : Les propriétés du son", title: "Comment se propage le son ?" },
+    { id: "p4-sfr-6-1", file: "p4-sfr-u6.js", unit: "Chapitre 6 : La force du vent", title: "Les voitures qui fonctionnent avec la force des vents" },
+    { id: "p4-sfr-6-2", file: "p4-sfr-u6.js", unit: "Chapitre 6 : La force du vent", title: "La taille de la voile" },
+    { id: "p4-sfr-7-1", file: "p4-sfr-u7.js", unit: "Chapitre 7 : La force de l’élastique", title: "Les voitures fonctionnant par la force d’un élastique" },
+    { id: "p4-sfr-7-2", file: "p4-sfr-u7.js", unit: "Chapitre 7 : La force de l’élastique", title: "La force des rubans élastiques" },
+    { id: "p4-sfr-8-1", file: "p4-sfr-u8.js", unit: "Chapitre 8 : Le sol, l’eau et la vie en Égypte", title: "La relation entre la terre et l’eau" },
+    { id: "p4-sfr-8-2", file: "p4-sfr-u8.js", unit: "Chapitre 8 : Le sol, l’eau et la vie en Égypte", title: "Le transport des statues en pierre massive" }
+  ];
+  LESSONS["p4/science_fr"] = LESSONS["p4/science_fr"] || [];
+  var have = {}; LESSONS["p4/science_fr"].forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) LESSONS["p4/science_fr"].push(r); });
+  var gr = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!gr) return;
+  var s = gr.subjects.filter(function (x) { return x.id === "science_fr"; })[0];
+  if (!s) { s = { id: "science_fr", name: "Science (فرنساوي)", icon: "🧪", lessons: [] }; gr.subjects.push(s); }
+  s.lessons = LESSONS["p4/science_fr"];
+})();
+(function () {
+  SUBJECTS["science_fr"] = SUBJECTS["science_fr"] || { name: "Science (فرنساوي)", icon: "🧪" };
+  var rows = [
+    { id: "p5-sfr-1-1", file: "p5-sfr-u1.js", unit: "Chapitre 1 : Les os et les muscles", title: "Les os et les muscles" },
+    { id: "p5-sfr-1-2", file: "p5-sfr-u1.js", unit: "Chapitre 1 : Les os et les muscles", title: "La structure des os" },
+    { id: "p5-sfr-1-3", file: "p5-sfr-u1.js", unit: "Chapitre 1 : Les os et les muscles", title: "Le squelette complet du corps" },
+    { id: "p5-sfr-1-4", file: "p5-sfr-u1.js", unit: "Chapitre 1 : Les os et les muscles", title: "Le corps des animaux" },
+    { id: "p5-sfr-2-1", file: "p5-sfr-u2.js", unit: "Chapitre 2 : Les changements de saisons", title: "Les changements au cours de l’année" },
+    { id: "p5-sfr-2-2", file: "p5-sfr-u2.js", unit: "Chapitre 2 : Les changements de saisons", title: "Les animaux et la température" },
+    { id: "p5-sfr-3-1", file: "p5-sfr-u3.js", unit: "Chapitre 3 : Les conditions de la germination", title: "À l’intérieur de la graine" },
+    { id: "p5-sfr-3-2", file: "p5-sfr-u3.js", unit: "Chapitre 3 : Les conditions de la germination", title: "L’eau et la germination" },
+    { id: "p5-sfr-3-3", file: "p5-sfr-u3.js", unit: "Chapitre 3 : Les conditions de la germination", title: "L’air et la germination" },
+    { id: "p5-sfr-3-4", file: "p5-sfr-u3.js", unit: "Chapitre 3 : Les conditions de la germination", title: "La température et la germination" },
+    { id: "p5-sfr-3-5", file: "p5-sfr-u3.js", unit: "Chapitre 3 : Les conditions de la germination", title: "Résumé de la germination" },
+    { id: "p5-sfr-4-1", file: "p5-sfr-u4.js", unit: "Chapitre 4 : Les conditions de la croissance", title: "La lumière du Soleil et la croissance" },
+    { id: "p5-sfr-4-2", file: "p5-sfr-u4.js", unit: "Chapitre 4 : Les conditions de la croissance", title: "L’engrais et la croissance" },
+    { id: "p5-sfr-5-1", file: "p5-sfr-u5.js", unit: "Chapitre 5 : De la fleur au fruit", title: "La structure de la fleur de luffa" },
+    { id: "p5-sfr-5-2", file: "p5-sfr-u5.js", unit: "Chapitre 5 : De la fleur au fruit", title: "Comment utiliser le microscope ?" },
+    { id: "p5-sfr-5-3", file: "p5-sfr-u5.js", unit: "Chapitre 5 : De la fleur au fruit", title: "La pollinisation et comment les fruits se développent" },
+    { id: "p5-sfr-6-1", file: "p5-sfr-u6.js", unit: "Chapitre 6 : La croissance et la reproduction chez l’être humain", title: "Les étapes de croissance de l’être humain" },
+    { id: "p5-sfr-6-2", file: "p5-sfr-u6.js", unit: "Chapitre 6 : La croissance et la reproduction chez l’être humain", title: "Points communs entre parents et enfants" },
+    { id: "p5-sfr-6-3", file: "p5-sfr-u6.js", unit: "Chapitre 6 : La croissance et la reproduction chez l’être humain", title: "Conditions pour une croissance saine" },
+    { id: "p5-sfr-7-1", file: "p5-sfr-u7.js", unit: "Chapitre 7 : La croissance et la reproduction des animaux", title: "Animaux qui donnent naissance" },
+    { id: "p5-sfr-7-2", file: "p5-sfr-u7.js", unit: "Chapitre 7 : La croissance et la reproduction des animaux", title: "Animaux qui pondent des œufs" },
+    { id: "p5-sfr-7-3", file: "p5-sfr-u7.js", unit: "Chapitre 7 : La croissance et la reproduction des animaux", title: "Comparaisons des animaux et conservation de l’espèce" },
+    { id: "p5-sfr-8-1", file: "p5-sfr-u8.js", unit: "Chapitre 8 : Les changements météorologiques", title: "Les nuages et la météo" },
+    { id: "p5-sfr-8-2", file: "p5-sfr-u8.js", unit: "Chapitre 8 : Les changements météorologiques", title: "Le mouvement des nuages" },
+    { id: "p5-sfr-8-3", file: "p5-sfr-u8.js", unit: "Chapitre 8 : Les changements météorologiques", title: "Prévisions météorologiques" },
+    { id: "p5-sfr-9-1", file: "p5-sfr-u9.js", unit: "Chapitre 9 : Le cycle de l’eau", title: "Évaporation de l’eau" },
+    { id: "p5-sfr-9-2", file: "p5-sfr-u9.js", unit: "Chapitre 9 : Le cycle de l’eau", title: "La vapeur d’eau dans l’air" },
+    { id: "p5-sfr-9-3", file: "p5-sfr-u9.js", unit: "Chapitre 9 : Le cycle de l’eau", title: "Où va l’eau ?" }
+  ];
+  LESSONS["p5/science_fr"] = LESSONS["p5/science_fr"] || [];
+  var have = {}; LESSONS["p5/science_fr"].forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) LESSONS["p5/science_fr"].push(r); });
+  var gr = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!gr) return;
+  var s = gr.subjects.filter(function (x) { return x.id === "science_fr"; })[0];
+  if (!s) { s = { id: "science_fr", name: "Science (فرنساوي)", icon: "🧪", lessons: [] }; gr.subjects.push(s); }
+  s.lessons = LESSONS["p5/science_fr"];
+})();
+(function () {
+  SUBJECTS["science_fr"] = SUBJECTS["science_fr"] || { name: "Science (فرنساوي)", icon: "🧪" };
+  var rows = [
+    { id: "p6-sfr-1-1", file: "p6-sfr-u1.js", unit: "Chapitre 1 : Les conditions de combustion", title: "L’air et la combustion des objets" },
+    { id: "p6-sfr-1-2", file: "p6-sfr-u1.js", unit: "Chapitre 1 : Les conditions de combustion", title: "Le rôle de l’oxygène" },
+    { id: "p6-sfr-1-3", file: "p6-sfr-u1.js", unit: "Chapitre 1 : Les conditions de combustion", title: "L’air après la combustion" },
+    { id: "p6-sfr-2-1", file: "p6-sfr-u2.js", unit: "Chapitre 2 : La respiration", title: "Comment la respiration se produit-elle ?" },
+    { id: "p6-sfr-2-2", file: "p6-sfr-u2.js", unit: "Chapitre 2 : La respiration", title: "Comment fonctionnent les poumons ?" },
+    { id: "p6-sfr-3-1", file: "p6-sfr-u3.js", unit: "Chapitre 3 : La digestion", title: "Où va la nourriture ?" },
+    { id: "p6-sfr-3-2", file: "p6-sfr-u3.js", unit: "Chapitre 3 : La digestion", title: "La fonction de la salive" },
+    { id: "p6-sfr-3-3", file: "p6-sfr-u3.js", unit: "Chapitre 3 : La digestion", title: "Comment se fait l’absorption ?" },
+    { id: "p6-sfr-4-1", file: "p6-sfr-u4.js", unit: "Chapitre 4 : La circulation sanguine et l’excrétion", title: "Le cœur et le sang" },
+    { id: "p6-sfr-4-2", file: "p6-sfr-u4.js", unit: "Chapitre 4 : La circulation sanguine et l’excrétion", title: "Comment fonctionnent les reins ?" },
+    { id: "p6-sfr-4-3", file: "p6-sfr-u4.js", unit: "Chapitre 4 : La circulation sanguine et l’excrétion", title: "Des organes différents" },
+    { id: "p6-sfr-5-1", file: "p6-sfr-u5.js", unit: "Chapitre 5 : La photosynthèse", title: "La lumière du Soleil et l’amidon" },
+    { id: "p6-sfr-5-2", file: "p6-sfr-u5.js", unit: "Chapitre 5 : La photosynthèse", title: "Les échanges gazeux" },
+    { id: "p6-sfr-6-1", file: "p6-sfr-u6.js", unit: "Chapitre 6 : Le transport de l’eau dans les plantes", title: "La transpiration" },
+    { id: "p6-sfr-6-2", file: "p6-sfr-u6.js", unit: "Chapitre 6 : Le transport de l’eau dans les plantes", title: "Le parcours de l’eau" },
+    { id: "p6-sfr-7-1", file: "p6-sfr-u7.js", unit: "Chapitre 7 : La chaîne alimentaire", title: "La chaîne alimentaire" },
+    { id: "p6-sfr-7-2", file: "p6-sfr-u7.js", unit: "Chapitre 7 : La chaîne alimentaire", title: "Les organismes vivants, l’eau et l’air" },
+    { id: "p6-sfr-8-1", file: "p6-sfr-u8.js", unit: "Chapitre 8 : Les chaînes alimentaires en Égypte", title: "Les chaînes alimentaires du désert et du Nil" },
+    { id: "p6-sfr-9-1", file: "p6-sfr-u9.js", unit: "Chapitre 9 : Les propriétés des solutions", title: "La classification des solutions" },
+    { id: "p6-sfr-9-2", file: "p6-sfr-u9.js", unit: "Chapitre 9 : Les propriétés des solutions", title: "Ce qui est dissous dans les solutions" },
+    { id: "p6-sfr-10-1", file: "p6-sfr-u10.js", unit: "Chapitre 10 : La réaction des solutions avec les métaux", title: "Les solutions aqueuses et les métaux" },
+    { id: "p6-sfr-10-2", file: "p6-sfr-u10.js", unit: "Chapitre 10 : La réaction des solutions avec les métaux", title: "Ce qui reste après l’évaporation" }
+  ];
+  LESSONS["p6/science_fr"] = LESSONS["p6/science_fr"] || [];
+  var have = {}; LESSONS["p6/science_fr"].forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) LESSONS["p6/science_fr"].push(r); });
+  var gr = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p6"; })[0];
+  if (!gr) return;
+  var s = gr.subjects.filter(function (x) { return x.id === "science_fr"; })[0];
+  if (!s) { s = { id: "science_fr", name: "Science (فرنساوي)", icon: "🧪", lessons: [] }; gr.subjects.push(s); }
+  s.lessons = LESSONS["p6/science_fr"];
 })();
 
 /* ===== p4 — التربية المسرحية (الترم الأول) ===== */

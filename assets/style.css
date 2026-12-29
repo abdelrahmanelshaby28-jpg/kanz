@@ -261,27 +261,3 @@ sup::before, sub::before { content: "\200C"; }
   border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 15px;
 }
 .gchip:hover { border-color: var(--primary); }
-
-/* ---------- ربط المناهج ---------- */
-.chainbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 16px}
-.cchip{display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border-radius:999px;background:#f1eefc;color:#4a2fa8;text-decoration:none;font-weight:700;font-size:14px;border:1px solid #ded5fb}
-.cchip small{font-weight:400;opacity:.75;font-size:11px}
-.cchip.now{background:#6c3ce9;color:#fff;border-color:#6c3ce9}
-.cchip.now small{opacity:.9}
-.cchip.all{background:#fff;border-style:dashed}
-.carrow{opacity:.35;font-size:12px}
-.linkblock .linkcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:640px){.linkblock .linkcols{grid-template-columns:1fr}}
-.linkhead{display:block;margin-bottom:6px;color:#4a2fa8}
-.linklist{margin:0;padding:0 18px 0 0;list-style:none}
-.linklist li{margin:0 0 8px}
-.linklist a{color:#2f1c6b;font-weight:700;text-decoration:none;border-bottom:1px dotted #b9a8f0}
-.linklist small{color:#777;margin-inline-start:6px}
-.why{display:inline-flex;flex-wrap:wrap;gap:4px;margin-inline-start:6px}
-.ct{background:#eef7ee;color:#2c6b2f;border-radius:8px;padding:1px 7px;font-size:12px}
-.chain-grade{margin:10px 0}
-.chain-grade summary{cursor:pointer;font-size:17px}
-.chain-grade summary small{color:#777;font-weight:400;margin-inline-start:8px}
-.chain-lessons{margin:10px 0 0;padding:0 20px 0 0;line-height:1.9}
-.chain-lessons a{color:#2f1c6b;text-decoration:none}
-.chain-lessons a:hover{text-decoration:underline}
