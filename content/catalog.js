@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261228em";
+window.BUILD = "20261228en";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12385,4 +12385,45 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
   if (typeof LESSONS !== "undefined") {
     LESSONS["s3/ict"] = s.lessons.slice();
   }
+})();
+
+/* ===== p5 - علوم بالفرنساوي (Science) — Chapitre 1 : Les os et les muscles ===== */
+(function () {
+  var rows = [
+  { id: "p5-sfr-1-1", file: "p5-sfr-u1.js", unit: "Chapitre 1 : Les os et les muscles", title: "Les os et les muscles" },
+  { id: "p5-sfr-1-2", file: "p5-sfr-u1.js", unit: "Chapitre 1 : Les os et les muscles", title: "La structure des os" },
+  { id: "p5-sfr-1-3", file: "p5-sfr-u1.js", unit: "Chapitre 1 : Les os et les muscles", title: "Le squelette complet du corps" },
+  { id: "p5-sfr-1-4", file: "p5-sfr-u1.js", unit: "Chapitre 1 : Les os et les muscles", title: "Le corps des animaux" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p5"; })[0];
+  if (!g) return;
+  if (!SUBJECTS.science_fr) { SUBJECTS.science_fr = { name: "Science (فرنساوي)", icon: "🧪" }; }
+  var s = g.subjects.filter(function (x) { return x.id === "science_fr"; })[0];
+  if (!s) { s = { id: "science_fr", name: SUBJECTS.science_fr.name, icon: SUBJECTS.science_fr.icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") { LESSONS["p5/science_fr"] = s.lessons.slice(); }
+})();
+
+/* ===== p4 - علوم بالفرنساوي (Science) — Chapitre 1 : La nature qui nous entoure ===== */
+(function () {
+  var rows = [
+  { id: "p4-sfr-1-1", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Cherchons les êtres vivants" },
+  { id: "p4-sfr-1-2", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Comment observe-t-on ?" },
+  { id: "p4-sfr-1-3", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Couleurs et formes des êtres vivants" },
+  { id: "p4-sfr-1-4", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Des lieux différents, des êtres vivants différents" },
+  { id: "p4-sfr-1-5", file: "p4-sfr-u1.js", unit: "Chapitre 1 : La nature qui nous entoure", title: "Les êtres vivants désertiques" }
+  ];
+  var g = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (x) { return x.id === "p4"; })[0];
+  if (!g) return;
+  if (!SUBJECTS.science_fr) { SUBJECTS.science_fr = { name: "Science (فرنساوي)", icon: "🧪" }; }
+  var s = g.subjects.filter(function (x) { return x.id === "science_fr"; })[0];
+  if (!s) { s = { id: "science_fr", name: SUBJECTS.science_fr.name, icon: SUBJECTS.science_fr.icon, lessons: [] }; g.subjects.push(s); }
+  s.lessons = s.lessons || [];
+  var have = {};
+  s.lessons.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
+  if (typeof LESSONS !== "undefined") { LESSONS["p4/science_fr"] = s.lessons.slice(); }
 })();
