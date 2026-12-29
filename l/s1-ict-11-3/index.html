@@ -24,15 +24,14 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s1/">أولى ثانوي</a> › <a href="/kanz/g/s1/ict/">تكنولوجيا المعلومات</a></nav>
 <h1>المحاكاة [2]</h1>
 <p class="intro">النموذج الاحتمالي بيتحاكى بالأرقام العشوائية، وأشهر طريقة هي مونت كارلو. الدرس ده بيشرح دالة RAND وSUM وIF، ومحاكاة قيمة π بتوليد نقاط عشوائية داخل مربع وحساب نسبة ما يقع داخل ربع دائرة، مع الصيغ المستخدمة في الجدول.</p>
-
-<section class="sec"><h2>🎲 الرقم العشوائي ودوال الجداول (ص<bdi dir="ltr">١٦١</bdi>)</h2><p><b>رقم عشوائي</b> (Random Number): رقم يمكن أن يظهر <b>باحتمال متساوٍ</b> ضمن نطاق معين.</p>
+<section class="sec"><h2>🎲 الرقم العشوائي ودوال الجداول</h2><p><b>رقم عشوائي</b> (Random Number): رقم يمكن أن يظهر <b>باحتمال متساوٍ</b> ضمن نطاق معين.</p>
       <ul>
       <li><b>SUM(range1:range2)</b>: يحسب <b>المجموع</b> للمدى من الخلية 1 إلى الخلية 2.</li>
       <li><b>IF(logical_expression, value_if_true, value_if_false)</b>: عندما يكون التعبير المنطقي <b>صحيحًا</b> تُعرض قيمة value_if_true، وعندما لا يكون صحيحًا تُعرض value_if_false. ومثالها: <b>=IF(A2>=70,"Pass","Fail")</b> أي اعرض «ناجح» إذا كانت النتيجة 70 أو أعلى وإلا «فشل».</li>
       <li><b>RAND()</b>: دالة تولد رقمًا عشوائيًّا <b>بين 0 و1</b>. ومثال: الصيغة <b>=RAND()*6+1</b> تولد عددًا عشوائيًّا <b>أكبر من أو يساوي 1 وأقل من 7</b>.</li>
     </ul></section>
-<section class="sec"><h2>🎯 طريقة مونت كارلو (ص<bdi dir="ltr">١٦١</bdi>)</h2><p><b>طريقة مونت كارلو</b> (Monte Carlo Method): طريقة <b>لحل المشكلات باستخدام أرقام عشوائية</b> في النماذج الاحتمالية.</p></section>
-<section class="sec"><h2>🥧 محاكاة القيمة التقريبية لـπ (ص<bdi dir="ltr">١٦١</bdi>–<bdi dir="ltr">١٦٢</bdi>)</h2><ol>
+<section class="sec"><h2>🎯 طريقة مونت كارلو</h2><p><b>طريقة مونت كارلو</b> (Monte Carlo Method): طريقة <b>لحل المشكلات باستخدام أرقام عشوائية</b> في النماذج الاحتمالية.</p></section>
+<section class="sec"><h2>🥧 محاكاة القيمة التقريبية لـπ</h2><ol>
       <li>استخدم الدالة <b>RAND</b> لتوليد <b>100 نقطة عشوائية</b> (= N) بإحداثيات X وY بين <b>0 و1</b>.</li>
       <li>احسب عدد النقاط (= n) التي تقع <b>داخل ربع الدائرة</b>.</li>
       <li>بما أن n : N ≈ π : 4 فإن <b>π ≈ 4n ÷ N</b>.</li>
@@ -53,6 +52,6 @@
 <nav class="pager"><a rel="prev" href="/kanz/l/s1-ict-11-2/">→ الدرس السابق: المحاكاة [1]</a><a rel="next" href="/kanz/l/s1-ict-11-4/">الدرس التالي: Queues ←</a></nav>
 </main>
 <footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
-<script src="/kanz/assets/share.js?v=20261229aa" defer></script>
+<script src="/kanz/assets/share.js?v=20261229af" defer></script>
 </body>
 </html>

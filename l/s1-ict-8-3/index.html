@@ -24,25 +24,24 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s1/">أولى ثانوي</a> › <a href="/kanz/g/s1/ict/">تكنولوجيا المعلومات</a></nav>
 <h1>بروتوكولات الاتصال</h1>
 <p class="intro">عشان جهازين يتكلموا على الشبكة لازم يتفقوا على قواعد، والقواعد دي اسمها بروتوكولات. الدرس ده بيشرح الحزمة والـheader، وبروتوكولات TCP وUDP وIP، ومجموعة TCP/IP بأربع طبقات، وخطوات إرسال البيانات على الإنترنت من التقسيم للحزم لحد إعادة الترتيب.</p>
-
-<section class="sec"><h2>📦 الحزمة وبروتوكول الاتصال (ص<bdi dir="ltr">١١٤</bdi>)</h2><ul>
+<section class="sec"><h2>📦 الحزمة وبروتوكول الاتصال</h2><ul>
       <li><b>الحزمة</b> (Packet): الوحدة المستخدمة عند <b>تقسيم البيانات</b> إلى أجزاء صغيرة ليتم إرسالها عبر الشبكة، ويتم إرسالها مع <b>header</b> يتضمن <b>معلومات الوجهة</b>.</li>
       <li><b>بروتوكول الاتصال</b>: <b>اتفاقية مشتركة</b> في شبكات المعلومات والاتصالات.</li>
     </ul></section>
-<section class="sec"><h2>📜 TCP وUDP وIP (ص<bdi dir="ltr">١١٤</bdi>)</h2><div class="table-wrap"><table>
+<section class="sec"><h2>📜 TCP وUDP وIP</h2><div class="table-wrap"><table>
       <tr><th>البروتوكول</th><th>وظيفته</th></tr>
       <tr><td><b>TCP</b></td><td>يقسم البيانات المراد إرسالها إلى <b>حزم</b>، ويرتب الحزم المستلمة <b>بالترتيب</b>، ويطلب <b>إعادة إرسال</b> أي حزم مفقودة أثناء الاتصال.</td></tr>
       <tr><td><b>UDP</b></td><td>يؤكد على إرسال البيانات في <b>الوقت الفعلي</b>، ويُستخدم <b>للمكالمات الصوتية وبث الفيديو</b> (لا يضمن سلامة البيانات أو ترتيبها).</td></tr>
       <tr><td><b>IP</b></td><td>البروتوكول الذي <b>يعين عناوين IP</b> لتسليم الحزم إلى <b>الوجهة الصحيحة</b>.</td></tr>
     </table></div></section>
-<section class="sec"><h2>🧱 طبقات TCP/IP الأربع (ص<bdi dir="ltr">١١٤</bdi>)</h2><div class="table-wrap"><table>
+<section class="sec"><h2>🧱 طبقات TCP/IP الأربع</h2><div class="table-wrap"><table>
       <tr><th>الطبقة</th><th>الوظائف الرئيسية</th><th>أمثلة</th></tr>
       <tr><td><b>الطبقة الرابعة:</b> طبقة التطبيق</td><td>الاتصال بين <b>التطبيقات</b></td><td>HTTP، SMTP</td></tr>
       <tr><td><b>الطبقة الثالثة:</b> طبقة النقل</td><td>التحكم في الاتصال، <b>كشف الأخطاء</b>، وإعادة إرسال البيانات</td><td>TCP، UDP</td></tr>
       <tr><td><b>الطبقة الثانية:</b> طبقة الإنترنت</td><td><b>تخصيص عنوان IP</b> وتحديد <b>المسار</b></td><td>IP</td></tr>
       <tr><td><b>الطبقة الأولى:</b> طبقة واجهة الشبكة</td><td><b>الاتصال المادي</b> والتفاعل بين <b>الأجهزة</b></td><td>Ethernet</td></tr>
     </table></div></section>
-<section class="sec"><h2>🔁 آلية إرسال البيانات على الإنترنت (ص<bdi dir="ltr">١١٤</bdi>)</h2><ol>
+<section class="sec"><h2>🔁 آلية إرسال البيانات على الإنترنت</h2><ol>
       <li>قسّم البيانات التي تريد إرسالها إلى <b>حزم</b>.</li>
       <li>أرفق <b>عناوين IP</b> للمرسل والمستلم إلى <b>header</b> كل حزمة.</li>
       <li>حدّد <b>مسار الاتصال الأمثل</b> لكل حزمة (وهذا يُسمى <b>routing</b> أي التوجيه) وسلّمها إلى الوجهة.</li>
@@ -62,6 +61,6 @@
 <nav class="pager"><a rel="prev" href="/kanz/l/s1-ict-8-2/">→ الدرس السابق: عناوين IP وأسماء النطاقات</a><a rel="next" href="/kanz/l/s1-ict-8-4/">الدرس التالي: آلية عمل صفحات الويب والبريد الإلكتروني ←</a></nav>
 </main>
 <footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
-<script src="/kanz/assets/share.js?v=20261229aa" defer></script>
+<script src="/kanz/assets/share.js?v=20261229af" defer></script>
 </body>
 </html>

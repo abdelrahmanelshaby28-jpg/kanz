@@ -24,17 +24,16 @@
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s1/">أولى ثانوي</a> › <a href="/kanz/g/s1/ict/">تكنولوجيا المعلومات</a></nav>
 <h1>HTML, JS</h1>
 <p class="intro">الدرس ده عن JavaScript اللي بتشتغل داخل المتصفح وبتخلي الصفحة تفاعلية تستجيب لإجراءات المستخدم. وبيشرح الوصول للعناصر بـid، وخاصية textContent، والتفاعل مع الأزرار بـonclick، وتغيير حجم النص بـstyle.fontSize.</p>
-
-<section class="sec"><h2>⚡ JavaScript والتفاعلية (ص<bdi dir="ltr">١٩٦</bdi>)</h2><p><b>JavaScript</b>: <b>لغة برمجة تعمل داخل متصفحات الويب</b>. ومن خلال دمجها في صفحات الويب يمكنك <b>إضفاء تفاعلية على الصفحة</b> أو <b>إحداث تغييرات استجابةً لإجراءات المستخدم</b>.</p>
+<section class="sec"><h2>⚡ JavaScript والتفاعلية</h2><p><b>JavaScript</b>: <b>لغة برمجة تعمل داخل متصفحات الويب</b>. ومن خلال دمجها في صفحات الويب يمكنك <b>إضفاء تفاعلية على الصفحة</b> أو <b>إحداث تغييرات استجابةً لإجراءات المستخدم</b>.</p>
       <p>فتصبح الصفحة <b>تفاعلية</b> (Interactive) بحيث <b>تتغير وتستجيب لإجراءات المستخدم</b> (User Action).</p>
       <p>وفي المقارنة: HTML مسؤولة عن <b>Structure and Content</b> («Headings, text, etc.»)، وJavaScript مسؤولة عن <b>Manipulation</b> («Moving, zooming, changing, etc.»).</p></section>
-<section class="sec"><h2>🎯 الـid وخاصية textContent (ص<bdi dir="ltr">١٩٦</bdi>–<bdi dir="ltr">١٩٧</bdi>)</h2><p>يُحدَّد الوسم في HTML باستخدام <b>مُحدِّد فريد id</b>، وتستخدم JavaScript هذا الـid <b>للوصول إلى تلك الفقرة وتغيير النص الموجود بداخلها</b>.</p>
+<section class="sec"><h2>🎯 الـid وخاصية textContent</h2><p>يُحدَّد الوسم في HTML باستخدام <b>مُحدِّد فريد id</b>، وتستخدم JavaScript هذا الـid <b>للوصول إلى تلك الفقرة وتغيير النص الموجود بداخلها</b>.</p>
       <p>وخاصية <b>textContent</b> هي الأداة المستخدمة خصيصًا <b>لتحديد (أو الوصول إلى) المحتوى النصي داخل أي وسم</b>.</p>
       <p>ومثال الكتاب: <b>&lt;h1 id="name"&gt;Adam&lt;/h1&gt;</b> مع <b>document.getElementById("name").textContent = "Omar";</b> فيتغير الاسم إلى <b>Omar</b>.</p></section>
-<section class="sec"><h2>🖱️ التفاعل مع الأزرار (ص<bdi dir="ltr">١٩٨</bdi>)</h2><p>لتغيير النص بالنقر على زر: في HTML نضع <b>&lt;p id="name"&gt;Adam&lt;/p&gt;</b> و<b>&lt;button id="btn"&gt;Change Text&lt;/button&gt;</b>.</p>
+<section class="sec"><h2>🖱️ التفاعل مع الأزرار</h2><p>لتغيير النص بالنقر على زر: في HTML نضع <b>&lt;p id="name"&gt;Adam&lt;/p&gt;</b> و<b>&lt;button id="btn"&gt;Change Text&lt;/button&gt;</b>.</p>
       <p>وفي JavaScript: <b>const p = document.getElementById("name");</b> و<b>const btn = document.getElementById("btn");</b> ثم <b>btn.onclick = () =&gt; { p.textContent = "Omar"; };</b></p>
       <p>وعند تشغيل الكود والضغط على الزر <b>يتغير الاسم فورًا</b>.</p></section>
-<section class="sec"><h2>🔠 تغيير حجم النص (ص<bdi dir="ltr">١٩٩</bdi>)</h2><p>بنفس الأسلوب، وبعد جلب العنصرين: <b>btn.onclick = () =&gt; { text.style.fontSize = 50 + "px"; };</b></p>
+<section class="sec"><h2>🔠 تغيير حجم النص</h2><p>بنفس الأسلوب، وبعد جلب العنصرين: <b>btn.onclick = () =&gt; { text.style.fontSize = 50 + "px"; };</b></p>
       <p>وعند الضغط على الزر <b>يصبح حجم خط الاسم أكبر</b>.</p></section>
 <section class="sec quiz"><h2>أسئلة الدرس (كل الأسئلة — <bdi dir="ltr">100</bdi>)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p>
 <h3>المستوى الأول</h3><ol class="qs"><li><p class="q">JavaScript هي…</p><ul class="opts"><li>لغة برمجة تعمل داخل متصفحات الويب</li><li>قاعدة بيانات</li><li>نظام تشغيل</li><li>لغة تنسيق صفحات</li></ul></li><li><p class="q">دمج JavaScript في صفحة ويب يتيح…</p><ul class="opts"><li>تغيير هيكل الصفحة فقط</li><li>إضفاء تفاعلية وتغييرات استجابةً لإجراءات المستخدم</li><li>تخزين البيانات</li><li>تسريع الشبكة</li></ul></li><li><p class="q">الصفحة التي تتغير وتستجيب لإجراءات المستخدم تسمى…</p><ul class="opts"><li>ثابتة</li><li>سحابية</li><li>تفاعلية (Interactive)</li><li>مشفرة</li></ul></li><li><p class="q">إجراءات المستخدم تسمى بالإنجليزية…</p><ul class="opts"><li>Manipulation</li><li>Structure</li><li>Content</li><li>User Action</li></ul></li><li><p class="q">JavaScript مسؤولة عن…</p><ul class="opts"><li>Manipulation (التحريك والتكبير والتغيير)</li><li>التصميم فقط</li><li>قواعد البيانات</li><li>Structure and Content</li></ul></li><li><p class="q">لتحديد وسم بشكل فريد في HTML نستخدم…</p><ul class="opts"><li>class</li><li>id</li><li>title</li><li>meta</li></ul></li><li><p class="q">الخاصية المستخدمة لتحديد أو الوصول إلى المحتوى النصي داخل أي وسم هي…</p><ul class="opts"><li>fontSize</li><li>onclick</li><li>textContent</li><li>style</li></ul></li><li><p class="q">للوصول إلى عنصر بمعرّفه في JavaScript نستخدم…</p><ul class="opts"><li>document.getText</li><li>document.style</li><li>document.onclick</li><li>document.getElementById</li></ul></li><li><p class="q">لتنفيذ كود عند النقر على زر نستخدم…</p><ul class="opts"><li>btn.onclick</li><li>btn.style</li><li>btn.id</li><li>btn.textContent</li></ul></li><li><p class="q">لتغيير حجم الخط من JavaScript نستخدم…</p><ul class="opts"><li>textContent</li><li>style.fontSize</li><li>onclick</li><li>id</li></ul></li></ol>
@@ -50,6 +49,6 @@
 <nav class="pager"><a rel="prev" href="/kanz/l/s1-ict-13-2/">→ الدرس السابق: HTML, CSS</a><a rel="next" href="/kanz/l/s1-ict-13-4/">الدرس التالي: إنشاء صفحة ويب ثابتة ←</a></nav>
 </main>
 <footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
-<script src="/kanz/assets/share.js?v=20261229aa" defer></script>
+<script src="/kanz/assets/share.js?v=20261229af" defer></script>
 </body>
 </html>

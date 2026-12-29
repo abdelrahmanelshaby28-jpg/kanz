@@ -23,21 +23,20 @@
 <main>
 <nav class="crumbs"><a href="/kanz/">الرئيسية</a> › <a href="/kanz/g/s1/">أولى ثانوي</a> › <a href="/kanz/g/s1/ict/">تكنولوجيا المعلومات</a></nav>
 <h1>البرمجة التطبيقية [2]</h1>
-<p class="intro">الدرس ده عن الدوال: تعريفها بـdef، والوسيطة (argument) اللي بتُمرَّر للدالة، وقيمة الإرجاع (return value) بـreturn، واستدعاء الدالة. وأمثلة الكتاب: دالة y = 2x، ودالة مساحة المثلث، ودالة مساحة الدائرة، ودالة الحكم بالنجاح والفشل.</p>
-
-<section class="sec"><h2>🧩 الدالة والوسيطة وقيمة الإرجاع (ص<bdi dir="ltr">١٨٦</bdi>)</h2><p><b>الدالة</b> (Function): <b>مجموعة من العمليات التي يقوم بها جهاز كمبيوتر يوصف بأنها وحدة متماسكة</b>.</p>
+<p class="intro">الدرس ده عن الدوال: تعريفها بـdef، والوسيطة (argument) اللي بتُمرَّر للدالة، وقيمة الإرجاع (return value) بـreturn، واستدعاء الدالة. وأمثلة الكتاب: دالة y = <bdi dir="ltr">2</bdi>x، ودالة مساحة المثلث، ودالة مساحة الدائرة، ودالة الحكم بالنجاح والفشل.</p>
+<section class="sec"><h2>🧩 الدالة والوسيطة وقيمة الإرجاع</h2><p><b>الدالة</b> (Function): <b>مجموعة من العمليات التي يقوم بها جهاز كمبيوتر يوصف بأنها وحدة متماسكة</b>.</p>
       <ul>
       <li>لاستقبال قيمة داخل دالة يُعرَف باسم <b>الوسيطة</b> (argument).</li>
       <li>واستخدام <b>return</b> يجعل من الممكن <b>تمرير القيمة الناتجة عن العملية داخل الدالة إلى المتصل</b> كـ<b>قيمة إرجاع</b> (return value).</li>
       <li>عند استخدام دالة من الضروري إجراء <b>عملية استدعاء للدالة</b> (Function Call).</li>
     </ul>
       <p>وصيغة التعريف: <b>def [function name] (Argument 1, Argument 2, …):</b> ثم العملية ثم <b>return [return value]</b>. وصيغة الاستدعاء: <b>Function name (Argument 1, Argument 2, …)</b>.</p></section>
-<section class="sec"><h2>📈 دالة بوسيطة واحدة (ص<bdi dir="ltr">١٨٦</bdi>)</h2><p>مثال الكتاب: برنامج للعثور على الدالة <b>y = 2x</b>:</p>
+<section class="sec"><h2>📈 دالة بوسيطة واحدة</h2><p>مثال الكتاب: برنامج للعثور على الدالة <b>y = 2x</b>:</p>
       <p><b>def function(x):</b> ← <b>y = 2*x</b> ← <b>return y</b> ← <b>print(function(5))</b> والنتيجة <b>10</b>.</p>
       <p>ثم <b>print(function(6))</b> يعطي <b>12</b>، و<b>print(function(7))</b> يعطي <b>14</b>.</p></section>
-<section class="sec"><h2>🔺 دالة بوسيطتين (ص<bdi dir="ltr">١٨٦</bdi>)</h2><p>مثال الكتاب: برنامج لإيجاد مساحة المثلث:</p>
+<section class="sec"><h2>🔺 دالة بوسيطتين</h2><p>مثال الكتاب: برنامج لإيجاد مساحة المثلث:</p>
       <p><b>def area(base, height):</b> ← <b>S = base*height/2</b> ← <b>return S</b> ← <b>print(area(10, 5))</b> والنتيجة <b>25</b>.</p></section>
-<section class="sec"><h2>🏗️ الدوال المدمجة والمعرفة (ص<bdi dir="ltr">١٨٦</bdi>–<bdi dir="ltr">١٨٨</bdi>)</h2><p>تشمل الدوال <b>الدوال المدمجة</b> (built in function) مثل <b>print</b> التي يمكن استخدامها <b>بدون تعريف</b>، و<b>الدوال المعرفة من قبل المستخدم</b> التي يمكنك تحديدها.</p>
+<section class="sec"><h2>🏗️ الدوال المدمجة والمعرفة</h2><p>تشمل الدوال <b>الدوال المدمجة</b> (built in function) مثل <b>print</b> التي يمكن استخدامها <b>بدون تعريف</b>، و<b>الدوال المعرفة من قبل المستخدم</b> التي يمكنك تحديدها.</p>
       <p>ومثال الكتاب: <b>def circle(r):</b> ← <b>S = r*r*3.14</b> ← <b>return S</b> ثم <b>a = circle(5)</b> ← <b>print(a)</b> يعرض <b>78.5</b>.</p>
       <p>ومثال آخر: <b>def judge(score):</b> مع <b>if score &gt;= 80</b> فـ Pass و<b>else</b> فـ Fail، واستدعاء <b>judge(40)</b>.</p></section>
 <section class="sec quiz"><h2>أسئلة الدرس (كل الأسئلة — <bdi dir="ltr">100</bdi>)</h2><p class="note">جاوبها هنا للتدريب، أو افتح الدرس كامل في التطبيق عشان تسجّل نجومك.</p>
@@ -54,6 +53,6 @@
 <nav class="pager"><a rel="prev" href="/kanz/l/s1-ict-12-4/">→ الدرس السابق: البرمجة التطبيقية [1]</a><a rel="next" href="/kanz/l/s1-ict-13-1/">الدرس التالي: الذكاء الاصطناعي التوليدي ←</a></nav>
 </main>
 <footer><p dir="rtl">© ٢٠٢٦ كنز — إعداد عبدالرحمن الشهابي · النسخة الرسمية: abdelrahmanelshaby28-jpg.github.io/kanz</p></footer>
-<script src="/kanz/assets/share.js?v=20261229aa" defer></script>
+<script src="/kanz/assets/share.js?v=20261229af" defer></script>
 </body>
 </html>
