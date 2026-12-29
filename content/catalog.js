@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261229aa";
+window.BUILD = "20261229ab";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -11528,6 +11528,28 @@ SUBJECTS.spanish = { name: "اللغة الإسبانية", icon: "🇪🇸" };
   if (!sub) { sub = { id: "spanish", name: "اللغة الإسبانية", icon: "🇪🇸", lessons: [] }; s1.subjects.push(sub); }
   sub.lessons = rows;
   sub.note = "اللغة الإسبانية — الصف الأول الثانوي. المنشور حتى الآن ٦ وحدات (Unidad 1–6).";
+})();
+
+
+// ===================== ثانية ثانوي — اللغة الإسبانية =====================
+SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", icon: "🇪🇸" };
+(function () {
+  const rows = [
+    { id: "s2-es-1", file: "s2-es-1.js", unit: "Unidad 7 – En casa", title: "Unidad 7 – En casa" },
+    { id: "s2-es-2", file: "s2-es-2.js", unit: "Unidad 8 – ¡A comer!", title: "Unidad 8 – ¡A comer!" },
+    { id: "s2-es-3", file: "s2-es-3.js", unit: "Unidad 9 – Mi barrio", title: "Unidad 9 – Mi barrio" },
+    { id: "s2-es-4", file: "s2-es-4.js", unit: "Unidad 10 – ¡Vamos de excursión!", title: "Unidad 10 – ¡Vamos de excursión!" },
+    { id: "s2-es-5", file: "s2-es-5.js", unit: "Unidad 11 – El viernes", title: "Unidad 11 – El viernes" },
+    { id: "s2-es-6", file: "s2-es-6.js", unit: "Unidad 12 – Hoy no voy a clase", title: "Unidad 12 – Hoy no voy a clase" },
+    { id: "s2-es-7", file: "s2-es-7.js", unit: "Unidad 13 – ¿Qué has hecho hoy?", title: "Unidad 13 – ¿Qué has hecho hoy?" }
+  ];
+  LESSONS["s2/spanish"] = rows;
+  const s2 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s2");
+  if (!s2) return;
+  let sub = s2.subjects.find(x => x.id === "spanish");
+  if (!sub) { sub = { id: "spanish", name: "اللغة الإسبانية", icon: "🇪🇸", lessons: [] }; s2.subjects.push(sub); }
+  sub.lessons = rows;
+  sub.note = "اللغة الإسبانية — الصف الثاني الثانوي. المنشور حتى الآن ٧ وحدات (Unidad 7–13).";
 })();
 
 /* ===== p4 — التربية المسرحية (الترم الأول) ===== */
