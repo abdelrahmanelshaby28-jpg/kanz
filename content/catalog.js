@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261229cc";
+window.BUILD = "20261229cd";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -564,7 +564,7 @@ const LESSONS = {
     { id: "kg2-en-t2u4story", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Term 2 Unit 4 Story: Sara and Zein at the Beach" },
     { id: "kg2-en-t2u4song", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Term 2 Unit 4 Song: Summer Time Song" },
     { id: "kg2-en-t2u4rev", file: "kg2-en.js", unit: "Term 2: Unit 4", title: "Term 2 Unit 4 Review" },
-    { id: "kg2-en-t2review", file: "kg2-en.js", unit: "Term 2: Review", title: "Review: Units 1 to 4" },
+    { id: "kg2-en-t2review", file: "kg2-en.js", unit: "Term 2: Review", title: "Review: Term 2 — Food, Jobs, Space and Summer" },
     { id: "kg2-en-r1", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 1 Review" },
     { id: "kg2-en-r2", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 2 Review" },
     { id: "kg2-en-r3", file: "kg2-en.js", unit: "Term 1: Unit Reviews (from the book)", title: "Unit 3 Review" },
