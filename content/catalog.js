@@ -11562,7 +11562,17 @@ SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", 
     { id: "s3-es-1", file: "s3-es-1.js", unit: "Unidad 14 – En mi tiempo libre…", title: "Unidad 14 – En mi tiempo libre…" },
     { id: "s3-es-2", file: "s3-es-2.js", unit: "Unidad 15 – Mi personaje", title: "Unidad 15 – Mi personaje" },
     { id: "s3-es-3", file: "s3-es-3.js", unit: "Unidad 16 – En Internet", title: "Unidad 16 – En Internet" },
-    { id: "s3-es-4", file: "s3-es-4.js", unit: "Unidad 17 – ¿Qué voy a ser de mayor?", title: "Unidad 17 – ¿Qué voy a ser de mayor?" }
+    { id: "s3-es-4", file: "s3-es-4.js", unit: "Unidad 17 – ¿Qué voy a ser de mayor?", title: "Unidad 17 – ¿Qué voy a ser de mayor?" },
+
+    { id: "s3-es-5", file: "s3-es-5.js", unit: "Unidad 18 – En el centro comercial", title: "Unidad 18 – En el centro comercial" },
+
+    { id: "s3-es-6", file: "s3-es-6.js", unit: "Unidad 19 – En el país del Nilo", title: "Unidad 19 – En el país del Nilo" },
+
+    { id: "s3-es-7", file: "s3-es-7.js", unit: "Unidad 20 – En tiempos del faraón", title: "Unidad 20 – En tiempos del faraón" },
+
+    { id: "s3-es-8", file: "s3-es-8.js", unit: "Unidad 21 – ¡Buena idea!", title: "Unidad 21 – ¡Buena idea!" },
+
+    { id: "s3-es-9", file: "s3-es-9.js", unit: "Unidad 22 – Deporte y vida sana", title: "Unidad 22 – Deporte y vida sana" }
   ];
   LESSONS["s3/spanish"] = rows;
   const s3 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s3");
@@ -11570,7 +11580,7 @@ SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", 
   let sub = s3.subjects.find(x => x.id === "spanish");
   if (!sub) { sub = { id: "spanish", name: "اللغة الإسبانية", icon: "🇪🇸", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = rows;
-  sub.note = "اللغة الإسبانية — الصف الثالث الثانوي. المنشور حتى الآن ٤ وحدات (Unidad 14–17).";
+  sub.note = "اللغة الإسبانية — الصف الثالث الثانوي. المنشور حتى الآن ٩ وحدات (Unidad 14–22).";
 })();
 
 // ===================== Science (فرنساوي) — استكمال ص٤ وص٥ وص٦ =====================
