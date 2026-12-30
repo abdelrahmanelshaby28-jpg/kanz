@@ -11555,6 +11555,24 @@ SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", 
 })();
 
 
+// ===================== ثالثة ثانوي — اللغة الإسبانية =====================
+SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", icon: "🇪🇸" };
+(function () {
+  const rows = [
+    { id: "s3-es-1", file: "s3-es-1.js", unit: "Unidad 14 – En mi tiempo libre…", title: "Unidad 14 – En mi tiempo libre…" },
+    { id: "s3-es-2", file: "s3-es-2.js", unit: "Unidad 15 – Mi personaje", title: "Unidad 15 – Mi personaje" },
+    { id: "s3-es-3", file: "s3-es-3.js", unit: "Unidad 16 – En Internet", title: "Unidad 16 – En Internet" },
+    { id: "s3-es-4", file: "s3-es-4.js", unit: "Unidad 17 – ¿Qué voy a ser de mayor?", title: "Unidad 17 – ¿Qué voy a ser de mayor?" }
+  ];
+  LESSONS["s3/spanish"] = rows;
+  const s3 = window.CATALOG.flatMap(st => st.grades).find(g => g.id === "s3");
+  if (!s3) return;
+  let sub = s3.subjects.find(x => x.id === "spanish");
+  if (!sub) { sub = { id: "spanish", name: "اللغة الإسبانية", icon: "🇪🇸", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = rows;
+  sub.note = "اللغة الإسبانية — الصف الثالث الثانوي. المنشور حتى الآن ٤ وحدات (Unidad 14–17).";
+})();
+
 // ===================== Science (فرنساوي) — استكمال ص٤ وص٥ وص٦ =====================
 (function () {
   SUBJECTS["science_fr"] = SUBJECTS["science_fr"] || { name: "Science (فرنساوي)", icon: "🧪" };
