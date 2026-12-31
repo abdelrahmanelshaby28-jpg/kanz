@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261229cw";
+window.BUILD = "20261229cx";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12792,4 +12792,25 @@ SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", 
   s.lessons.forEach(function (l) { have[l.id] = 1; });
   rows.forEach(function (r) { if (!have[r.id]) s.lessons.push(r); });
   if (typeof LESSONS !== "undefined") { LESSONS["s3/nahw"] = s.lessons.slice(); }
+})();
+
+// ===================== تالتة ثانوي — الفرنساوي: دفعة ١ من ٣ (٣١ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Club@dos PLUS 3 — Méthode de français (وزارة التربية والتعليم 2026/2027).
+// U1 Leçon 1 · U1 Leçon 2 · U2 Leçon 2. الباتش إضافي فقط وidempotent.
+(function () {
+  var rows = [
+    { id: "s3-fr-1", file: "s3-fr-1.js", unit: "Unité 1 · ص٦–١٢", title: "Leçon 1 – Dire quel sport on fait" },
+    { id: "s3-fr-2", file: "s3-fr-2.js", unit: "Unité 1 · ص١٣–١٤ و١٦", title: "Leçon 2 – Exprimer la possession" },
+    { id: "s3-fr-5", file: "s3-fr-5.js", unit: "Unité 2 · ص٢٧–٢٨", title: "Leçon 2 – Parler de quelque chose sans dire son nom (en)" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
 })();
