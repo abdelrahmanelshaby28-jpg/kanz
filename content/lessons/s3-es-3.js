@@ -685,23 +685,13 @@ registerLesson({
     },
     {
      "q": "«¿Puedo hacer los deberes ahora? — Sí, ___.»",
-     "o": [
-      "haz los, haz los",
-      "los haces, los haces",
-      "hazlas, hazlas",
-      "hazlos, hazlos"
-     ],
+     "o":["haz-los, haz-los", "los haces, los haces", "hazlas, hazlas", "hazlos, hazlos"],
      "e": "«los deberes» جمع مذكر، والضمير «los» يلتصق بأمر «hacer» الشاذ: «hazlos».",
      "a": 3
     },
     {
      "q": "«¿Puedo poner la televisión? — Sí, ___.»",
-     "o": [
-      "ponla, ponla",
-      "pon la, pon la",
-      "la pones, la pones",
-      "ponlo, ponlo"
-     ],
+     "o":["ponla, ponla", "pon-la, pon-la", "la pones, la pones", "ponlo, ponlo"],
      "e": "«la televisión» مؤنث مفرد، فيلتصق الضمير «la» بأمر «poner»: «ponla».",
      "a": 0
     },
