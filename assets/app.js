@@ -688,7 +688,7 @@
     let i = 0, score = 0;
     function ask() {
       const it = items[i], { q, d } = it;
-      const opts = "t" in q ? choices(q, d) : shuffle(choices(q, d));
+      const opts = shuffle(choices(q, d));
       app.innerHTML = `
         <div class="quiz" ${dirAttr(d)}>
           ${crumb}
@@ -829,7 +829,7 @@
     const pools = (await Promise.all(some.map(async l => {
       try {
         const d = await loadLesson(l);
-        return shuffle(d.levels.flatMap((lv, v) => (lv.questions || []).filter(playable).map((q, qi) => ({ l: l.id, v, q: qi, h: sign(q), a: null, o: "t" in q ? [0, 1] : shuffle(q.o.map((_, k) => k)) }))));
+        return shuffle(d.levels.flatMap((lv, v) => (lv.questions || []).filter(playable).map((q, qi) => ({ l: l.id, v, q: qi, h: sign(q), a: null, o: shuffle("t" in q ? [0, 1] : q.o.map((_, k) => k)) }))));
       } catch { return []; }
     }))).filter(p => p.length);
     while (out.length < n && pools.some(p => p.length)) for (const p of pools) {
