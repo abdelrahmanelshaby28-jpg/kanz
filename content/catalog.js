@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261229fh";
+window.BUILD = "20261229fi";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1975,7 +1975,7 @@ LESSONS["p5/ict"] = [
 
 // ===================== الصف الثالث الإعدادي (الفصل الدراسي الأول) =====================
 (() => {
-  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-math-u1b.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-sci-u2b.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u1b.js", "m3-soc-u4b.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js"]);
+  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-math-u1b.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-sci-u2b.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u1b.js", "m3-soc-u4b.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js", "m3-rev-en-model2.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign({ id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M3_READY.has(file) ? { file } : {})));
@@ -2148,7 +2148,8 @@ LESSONS["p5/ict"] = [
       L("m3-en-6-2", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "The Story That Helped Me"),
       L("m3-en-6-4", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Grammar: Reported Speech"),
       L("m3-en-6-3", "m3-en-u6.js", "Unit 6: Why Do We Like Stories?", "Elements of A Story"),
-      L("m3-en-6-5", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Review 2: Units 4-6")
+      L("m3-en-6-5", "m3-en-u6b.js", "Unit 6: Why Do We Like Stories?", "Review 2: Units 4-6"),
+      L("m3-rev-en-model2", "m3-rev-en-model2.js", "مراجعة عامة", "النموذج الاسترشادي الثاني — إنجليزي")
     ];
   })();
   [["الملامح الطبيعية والحضارية لقارات العالم الجديد", ["موقع ومظاهر سطح قارات العالم الجديد", "الحضارات القديمة في الأمريكتين"]],
