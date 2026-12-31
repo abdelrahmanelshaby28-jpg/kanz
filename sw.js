@@ -858,6 +858,7 @@ self.addEventListener("fetch", event => {
     url.pathname.endsWith("/about.html") ||
     /\/play\/(trip|lvl)\/[^/]+\.(js|css)$/.test(url.pathname) ||
     url.pathname.endsWith("/assets/app.js") ||
+    url.pathname.endsWith("/assets/share.js") ||
     url.pathname.endsWith("/assets/style.css");
   if (isLive) {
     event.respondWith((async () => {
