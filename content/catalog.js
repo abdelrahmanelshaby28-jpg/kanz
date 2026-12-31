@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261229es";
+window.BUILD = "20261229et";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12822,6 +12822,26 @@ SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", 
     { id: "s3-fr-3", file: "s3-fr-3.js", unit: "Unité 1 · ص١٥–١٦", title: "Leçon 3 – Proposer, accepter ou refuser" },
     { id: "s3-fr-4", file: "s3-fr-4.js", unit: "Unité 2 · ص٢١–٢٦", title: "Leçon 1 – Parler des aliments et des boissons" },
     { id: "s3-fr-6", file: "s3-fr-6.js", unit: "Unité 2 · ص٢٩–٣٠", title: "Leçon 3 – Exprimer des quantités" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
+})();
+
+/* ===================== s3/french — Unité 3 (s3-fr-7..9) ===================== */
+// الكتاب: Club@dos PLUS 3 — U3 Leçons 1–3. إضافي فقط وidempotent.
+(function () {
+  var rows = [
+    { id: "s3-fr-7", file: "s3-fr-7.js", unit: "Unité 3 · Leçon 1", title: "Leçon 1 – Dire ce qu'on sait faire" },
+    { id: "s3-fr-8", file: "s3-fr-8.js", unit: "Unité 3 · Leçon 2", title: "Leçon 2 – Demander et donner une explication" },
+    { id: "s3-fr-9", file: "s3-fr-9.js", unit: "Unité 3 · Leçon 3", title: "Leçon 3 – Raconter au passé (1)" }
   ];
   var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
   var have = {};
