@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261229gy";
+window.BUILD = "20261229gz";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -1975,7 +1975,7 @@ LESSONS["p5/ict"] = [
 
 // ===================== الصف الثالث الإعدادي (الفصل الدراسي الأول) =====================
 (() => {
-  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-math-u1b.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-sci-u2b.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u1b.js", "m3-soc-u4b.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js", "m3-rev-en-model2.js", "m3-rev-ar-model1.js", "m3-rev-ar-adwaa1.js", "m3-rev-ar-adwaa2.js", "m3-rev-sci-model4.js", "m3-rev-math-sh1.js", "m3-rev-math-sh2.js", "m3-rev-math-sh3.js", "m3-rev-math-sh4.js", "m3-rev-math-sh5.js", "m3-rev-math-sh6.js", "m3-rev-math-sh7.js", "m3-rev-math-sh8.js", "m3-rev-math-sh9.js", "m3-rev-math-sh10.js", "m3-rev-sci-unit3.js", "m3-rev-sci-unit1.js", "m3-rev-std-full1.js", "m3-rev-std-geo1-l1.js", "m3-rev-std-geo1-l1b.js", "m3-rev-std-geo1-l2.js", "m3-rev-std-geo1-l3.js", "m3-rev-std-his2-l1.js", "m3-rev-std-his2-l2.js", "m3-rev-std-his2-l3.js", "m3-rev-std-his2-tests.js"]);
+  const M3_READY = new Set(["m3-math-u1.js", "m3-math-u2.js", "m3-math-u3.js", "m3-math-u4.js", "m3-math-u1b.js", "m3-sci-u1.js", "m3-sci-u2.js", "m3-sci-u3.js", "m3-sci-u4.js", "m3-sci-u2b.js", "m3-ar-u1.js", "m3-ar-u2.js", "m3-ar-u3.js", "m3-en-u1.js", "m3-en-u2.js", "m3-en-u3.js", "m3-en-u4.js", "m3-en-u5.js", "m3-en-u6.js", "m3-soc-u1.js", "m3-soc-u1b.js", "m3-soc-u4b.js", "m3-soc-u2.js", "m3-soc-u3.js", "m3-soc-u4.js", "m3-rev-en-model2.js", "m3-rev-ar-model1.js", "m3-rev-ar-adwaa1.js", "m3-rev-ar-adwaa2.js", "m3-rev-sci-model4.js", "m3-rev-math-sh1.js", "m3-rev-math-sh2.js", "m3-rev-math-sh3.js", "m3-rev-math-sh4.js", "m3-rev-math-sh5.js", "m3-rev-math-sh6.js", "m3-rev-math-sh7.js", "m3-rev-math-sh8.js", "m3-rev-math-sh9.js", "m3-rev-math-sh10.js", "m3-rev-sci-unit3.js", "m3-rev-sci-unit1.js", "m3-rev-std-full1.js", "m3-rev-std-geo1-l1.js", "m3-rev-std-geo1-l1b.js", "m3-rev-std-geo1-l2.js", "m3-rev-std-geo1-l3.js", "m3-rev-std-his2-l1.js", "m3-rev-std-his2-l2.js", "m3-rev-std-his2-l3.js", "m3-rev-std-his2-tests.js", "m3-rev-std-geo3-l1.js"]);
   const add = (key, pre, file, unitNo, unit, titles) => {
     LESSONS[key] = LESSONS[key] || [];
     titles.forEach((t, i) => LESSONS[key].push(Object.assign({ id: `${pre}-${unitNo}-${i + 1}`, unit, title: t }, M3_READY.has(file) ? { file } : {})));
@@ -2196,7 +2196,8 @@ LESSONS["p5/ict"] = [
       L("m3-rev-std-his2-l1", "m3-rev-std-his2-l1.js", "مراجعة عامة", "تاريخ — تولية محمد علي (و٢ د١)"),
       L("m3-rev-std-his2-l2", "m3-rev-std-his2-l2.js", "مراجعة عامة", "تاريخ — بناء الدولة الحديثة (و٢ د٢)"),
       L("m3-rev-std-his2-l3", "m3-rev-std-his2-l3.js", "مراجعة عامة", "تاريخ — خلفاء محمد علي (و٢ د٣)"),
-      L("m3-rev-std-his2-tests", "m3-rev-std-his2-tests.js", "مراجعة عامة", "تاريخ — اختبارات وحدة محمد علي (و٢)")
+      L("m3-rev-std-his2-tests", "m3-rev-std-his2-tests.js", "مراجعة عامة", "تاريخ — اختبارات وحدة محمد علي (و٢)"),
+      L("m3-rev-std-geo3-l1", "m3-rev-std-geo3-l1.js", "مراجعة عامة", "جغرافيا — الغابات والحشائش (و٣ د١)")
     ];
   })();
 })();
