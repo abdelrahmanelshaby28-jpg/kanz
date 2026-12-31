@@ -254,7 +254,7 @@
       window.KANZ_LESSONS = window.KANZ_LESSONS || [];
       window.registerLesson = function (o) { window.KANZ_LESSONS.push(o); return o; };
       var cat = document.createElement('script');
-      cat.src = '../../content/lessons/catalog.js?v=' + Date.now();
+      cat.src = '../../content/catalog.js?v=' + Date.now();
       cat.onload = function () {
         var meta = findMeta(id);
         if (!meta) { rej('الدرس مش موجود في الفهرس'); return; }
