@@ -29,7 +29,10 @@
     var t = (h1 && h1.textContent.trim()) || (document.querySelector('meta[property="og:title"]') || {}).content || document.title;
     return t.replace(/\s*\|\s*Kanz\s*$/, '').replace(/\s*—\s*كنز\s*$/, '');
   }
-  function currentText() { return currentTitle() + ' — كنز\n' + currentLink(); }
+  function currentText() {
+    var t = currentTitle();
+    return (/كنز/.test(t) ? t : t + ' — كنز') + '\n' + currentLink();
+  }
 
   var css = document.createElement('style');
   css.textContent = [
@@ -65,12 +68,18 @@
   }
 
   /* In-app navigation changes the hash without reloading, so the row built above
-     would keep the link of the page it was created on. Refresh it on every route change. */
+     would keep the link of the page it was created on. Recompute it on every route
+     change, and again right before the share actually happens: the app renders the
+     new view asynchronously, so a hashchange-time refresh can still read the
+     previous lesson's <h1> (and a cold deep link has no <h1> at all yet). */
   function refresh() {
     var wa = row.querySelector('.share-wa');
     if (wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent(currentText());
   }
   window.addEventListener('hashchange', refresh);
+  ['pointerdown', 'touchstart', 'focus', 'keydown'].forEach(function (ev) {
+    row.querySelector('.share-wa').addEventListener(ev, refresh, { passive: true });
+  });
 
   /* goatcounter binds once at load, and count.js is async: the row is built after that,
      so bind it now if count.js is ready, otherwise wait for it (bounded). */
