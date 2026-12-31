@@ -6,7 +6,7 @@
    ============================================================ */
 
 // رقم إصدار المحتوى: يُضاف لعناوين ملفات الدروس حتى يحمّل المتصفح أحدث نسخة
-window.BUILD = "20261229cx";
+window.BUILD = "20261229cy";
 
 const SUBJECTS = {
   arabic:     { name: "اللغة العربية",        icon: "📖" },
@@ -12802,6 +12802,26 @@ SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", 
     { id: "s3-fr-1", file: "s3-fr-1.js", unit: "Unité 1 · ص٦–١٢", title: "Leçon 1 – Dire quel sport on fait" },
     { id: "s3-fr-2", file: "s3-fr-2.js", unit: "Unité 1 · ص١٣–١٤ و١٦", title: "Leçon 2 – Exprimer la possession" },
     { id: "s3-fr-5", file: "s3-fr-5.js", unit: "Unité 2 · ص٢٧–٢٨", title: "Leçon 2 – Parler de quelque chose sans dire son nom (en)" }
+  ];
+  var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
+  var have = {};
+  cur.forEach(function (l) { have[l.id] = 1; });
+  rows.forEach(function (r) { if (!have[r.id]) { cur.push(r); have[r.id] = 1; } });
+  LESSONS["s3/french"] = cur;
+  var s3 = window.CATALOG.flatMap(function (st) { return st.grades; }).filter(function (g) { return g.id === "s3"; })[0];
+  if (!s3) return;
+  var sub = s3.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
+  sub.lessons = LESSONS["s3/french"];
+})();
+
+// ===================== تالتة ثانوي — الفرنساوي: دفعة ١ تكملة (٣١ ديسمبر ٢٠٢٦) =====================
+// الكتاب: Club@dos PLUS 3 — U1 Leçon 3 · U2 Leçon 1 · U2 Leçon 3. إضافي فقط وidempotent.
+(function () {
+  var rows = [
+    { id: "s3-fr-3", file: "s3-fr-3.js", unit: "Unité 1 · ص١٥–١٦", title: "Leçon 3 – Proposer, accepter ou refuser" },
+    { id: "s3-fr-4", file: "s3-fr-4.js", unit: "Unité 2 · ص٢١–٢٦", title: "Leçon 1 – Parler des aliments et des boissons" },
+    { id: "s3-fr-6", file: "s3-fr-6.js", unit: "Unité 2 · ص٢٩–٣٠", title: "Leçon 3 – Exprimer des quantités" }
   ];
   var cur = (typeof LESSONS !== "undefined" && LESSONS["s3/french"]) ? LESSONS["s3/french"] : [];
   var have = {};
