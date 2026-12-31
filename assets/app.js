@@ -531,7 +531,7 @@
         <a class="card lesson-row" href="${isKg(l.id) ? tripHref(l.id) : `#/l/${l.id}`}">
           <div class="num">${i + 1}</div>
           <div class="grow"><h3>${l.title}</h3></div>
-          <span class="pill">${isKg(l.id) ? (st[l.id] ? "معاك الملصق" : "العب") : `⭐ ${got} / 30`}</span>
+          <span class="pill">${isKg(l.id) ? (st[l.id] ? "معاك الملصق" : "العب") : `⭐ ${got} / ${((tot[l.id] || []).length || 10) * 3}`}</span>
         </a>`;
       }).join("") : `<div class="empty"><div class="big">🚧</div><p>دروس المادة دي بتتجهز… ارجع قريب!</p></div>`}`;
   }
