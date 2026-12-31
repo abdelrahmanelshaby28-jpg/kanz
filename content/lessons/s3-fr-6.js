@@ -240,34 +240,19 @@ registerLesson({
    "questions": [
     {
      "q": "Comment écrit-on 100 en lettres ?",
-     "o": [
-      "cent",
-      "cents",
-      "cent s",
-      "une centaine de"
-     ],
+     "o":["cent", "cents", "centes", "une centaine de"],
      "e": "العدد 100 وحده يُكتب «cent» دون s، كما في قاعدة الدرس.",
      "a": 0
     },
     {
      "q": "Comment écrit-on 200 en lettres ?",
-     "o": [
-      "deux centes",
-      "deux cents",
-      "deux cent",
-      "deux cent s"
-     ],
+     "o":["deux centes", "deux cents", "deux cent", "deux-cents"],
      "e": "«deux cents» مع s، لأن «cent» مضروب ولا يتبعه عدد آخر.",
      "a": 1
     },
     {
      "q": "Comment écrit-on 500 en lettres ?",
-     "o": [
-      "cinq cent s",
-      "cinq centes",
-      "cinq cents",
-      "cinq cent"
-     ],
+     "o":["cinq-cents", "cinq centes", "cinq cents", "cinq cent"],
      "e": "«cinq cents» بالجمع، لأن «cent» يأتي بعد مضروب ولا يتبعه رقم.",
      "a": 2
     },
@@ -284,34 +269,19 @@ registerLesson({
     },
     {
      "q": "Comment écrit-on 3 000 en lettres ?",
-     "o": [
-      "trois mille",
-      "trois milles",
-      "trois mille s",
-      "trois milliers"
-     ],
+     "o":["trois mille", "trois milles", "trois-mille", "trois milliers"],
      "e": "قاعدة الدرس: «Mille est invariable: 3 000 ➞ trois mille»، فلا يأخذ s أبدًا.",
      "a": 0
     },
     {
      "q": "Comment écrit-on 204 en lettres ?",
-     "o": [
-      "deux centquatre",
-      "deux cent quatre",
-      "deux cents quatre",
-      "deux cents quatre s"
-     ],
+     "o":["deux cent quatres", "deux cent quatre", "deux cents quatre", "deux cents quatres"],
      "e": "إذا تبع «cent» عدد آخر يُكتب دون s: «deux cent quatre»، وهي مثال القاعدة.",
      "a": 1
     },
     {
      "q": "Comment écrit-on 900 en lettres ?",
-     "o": [
-      "neuf cent s",
-      "neuf centes",
-      "neuf cents",
-      "neuf cent"
-     ],
+     "o":["neuf-cents", "neuf centes", "neuf cents", "neuf cent"],
      "e": "«neuf cents» بالجمع، لأن «cent» مضروب ولا يتبعه رقم.",
      "a": 2
     },
@@ -1215,12 +1185,7 @@ registerLesson({
     },
     {
      "q": "Quelle écriture est correcte pour 800 ?",
-     "o": [
-      "huit centes",
-      "huit cents",
-      "huit cent",
-      "huit cent s"
-     ],
+     "o":["huit centes", "huit cents", "huit cent", "huit-cents"],
      "e": "«huit cents» بالجمع، لأن «cent» مضروب وغير متبوع برقم.",
      "a": 1
     },
