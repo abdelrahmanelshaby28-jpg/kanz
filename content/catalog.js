@@ -12947,3 +12947,22 @@ SUBJECTS.spanish = SUBJECTS.spanish || { name: "اللغة الإسبانية", 
   if (!sub) { sub = { id: "french", name: "الفرنسية", icon: "🇫🇷", lessons: [] }; s3.subjects.push(sub); }
   sub.lessons = LESSONS["s3/french"];
 })();
+
+/* ===== m3/french — ربط امتحانات المحافظات بقسم الفرنساوي في تالتة إعدادي ===== */
+// بعض بلوكات المنهج بتبني قسم french في m3 لوحده وتتجاهل LESSONS["m3/french"]،
+// فالبلوك ده بيضمن إن دروس الامتحانات (m3-rev-fr-gov*) ظاهرة في القسم. idempotent.
+(function () {
+  if (typeof window === "undefined" || !window.CATALOG) return;
+  var grades = window.CATALOG.flatMap(function (st) { return st.grades || []; });
+  var g = grades.filter(function (x) { return x.id === "m3"; })[0];
+  if (!g) return;
+  var sub = g.subjects.filter(function (s) { return s.id === "french"; })[0];
+  if (!sub) { sub = { id: "french", name: "اللغة الفرنسية", icon: "🥐", lessons: [] }; g.subjects.push(sub); }
+  sub.lessons = sub.lessons || [];
+  var have = {};
+  sub.lessons.forEach(function (l) { have[l.id] = 1; });
+  var src = (typeof LESSONS !== "undefined" && LESSONS["m3/french"]) ? LESSONS["m3/french"] : [];
+  src.forEach(function (l) {
+    if (l && l.id && l.id.indexOf("m3-rev-fr-gov") === 0 && !have[l.id]) { sub.lessons.push(l); have[l.id] = 1; }
+  });
+})();
