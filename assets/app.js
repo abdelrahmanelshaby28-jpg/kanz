@@ -497,7 +497,7 @@
     if (!S) return notFound();
     app.innerHTML = `
       ${crumbs([["الرئيسية", "#/"], ["سلسلة " + S.name]])}
-      <h1 class="page-title">🧵 ${S.name}: من كي جي لتالتة ثانوي</h1>
+      <h1 class="page-title">🧵 ${S.name}: ${S.chain.length > 1 ? `من ${S.chain[0].name} إلى ${S.chain[S.chain.length - 1].name}` : S.chain[0].name}</h1>
       <p class="lead">${S.chain.length} صف ورا بعض في سلسلة واحدة. افتح أي صف تشوف دروسه بالترتيب، وكل درس بيقول بيبني على إيه وبيوصل لإيه.</p>
       ${S.chain.map((g, i) => `<details class="block chain-grade" ${i === 0 ? "open" : ""}>
         <summary><b>${g.name}</b> <small>${g.n} درس</small></summary>
