@@ -142,3 +142,6 @@ sup::before, sub::before { content: "\200C"; }
 a:focus-visible, button:focus-visible, summary:focus-visible, .cta:focus-visible {
   outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 12px;
 }
+
+/* اتجاه النص داخل المحتوى: كل فقرة/عنصر ياخد اتجاهه من أول حرف قوي فيه (إنجليزي LTR، عربي RTL) */
+main :is(p,li,h2,h3,dt,dd),.intro{unicode-bidi:plaintext}

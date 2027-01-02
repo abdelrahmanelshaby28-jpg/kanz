@@ -32,7 +32,7 @@
     ".ks-msg{margin:0;font-size:15px;line-height:1.7;min-height:1px}",
     ".ks-msg.ok{color:var(--ok,#0d7a53);background:var(--ok-bg,#e3f8ef);border-radius:12px;padding:10px 12px}",
     ".ks-msg.bad{color:var(--bad,#e5484d);background:var(--bad-bg,#fdecec);border-radius:12px;padding:10px 12px}",
-    ".ks-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}"
+    ".ks-hp{position:absolute!important;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);margin:-1px;padding:0;border:0}"
   ].join("\n");
 
   var ERR = {
