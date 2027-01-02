@@ -37,7 +37,7 @@ registerLesson({
   {
    "icon": "😊",
    "h": "Estados de ánimo",
-   "html": "<p>من جدول الوحدة: <b>está contento · está triste · está enfadado · está nervioso · está preocupado · está aburrido · tiene miedo</b>.</p><p>والسؤال: <b>¿Estás triste?</b> — والحالات تُعبَّر عنها بـ<b>estar + صفة</b>، ما عدا <b>tener miedo</b> الذي يأخذ اسمًا.</p><p>ومن الوحدة: <b>Said está contento porque le gusta mucho la película y Miguel está aburrido porque dice que es muy romántica</b>.</p>"
+   "html": "<p>من جدول الوحدة: <b>está contento · está triste · está enfadado · está nervioso · está preocupado · está aburrido · tiene miedo</b>.</p><p>والسؤال: <b>¿Estás triste?</b> — والحالات تُعبَّر عنها بـ <b>estar + صفة</b>، ما عدا <b>tener miedo</b> الذي يأخذ اسمًا.</p><p>ومن الوحدة: <b>Said está contento porque le gusta mucho la película y Miguel está aburrido porque dice que es muy romántica</b>.</p>"
   },
   {
    "icon": "🎭",

@@ -17,7 +17,7 @@ registerLesson({
   {
    "icon": "🔁",
    "h": "Le pronom y",
-   "html": "<p><b>y</b> يعوّض مكانًا مسبوقًا بـ<b>à</b> أو <b>chez</b>: Vous allez à la librairie / au supermarché / chez moi ? — <b>Oui, on y va.</b></p><p><b>Au présent:</b> Tu es chez toi ? — <b>Oui, j'y suis. / Non, je n'y suis pas.</b></p><p><b>À l'impératif:</b> <b>Vas-y !</b> (مع y يأخذ أمر «aller» للمفرد s في النهاية)</p><p><b>Au futur proche:</b> Vous allez aller au cinéma ? — <b>Oui, on va y aller.</b></p><p><b>Au passé composé:</b> Il est allé au cinéma ? — <b>Oui, il y est allé.</b></p><p>ومن الحوار: <b>Tu viens avec nous à la librairie ? — Non, j'y suis allé ce matin. Je vais voir Thomas.</b></p>"
+   "html": "<p><b>y</b> يعوّض مكانًا مسبوقًا بـ <b>à</b> أو <b>chez</b>: Vous allez à la librairie / au supermarché / chez moi ? — <b>Oui, on y va.</b></p><p><b>Au présent:</b> Tu es chez toi ? — <b>Oui, j'y suis. / Non, je n'y suis pas.</b></p><p><b>À l'impératif:</b> <b>Vas-y !</b> (مع y يأخذ أمر «aller» للمفرد s في النهاية)</p><p><b>Au futur proche:</b> Vous allez aller au cinéma ? — <b>Oui, on va y aller.</b></p><p><b>Au passé composé:</b> Il est allé au cinéma ? — <b>Oui, il y est allé.</b></p><p>ومن الحوار: <b>Tu viens avec nous à la librairie ? — Non, j'y suis allé ce matin. Je vais voir Thomas.</b></p>"
   }
  ],
  "terms": [

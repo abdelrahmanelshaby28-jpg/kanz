@@ -17,7 +17,7 @@ registerLesson({
   {
    "icon": "⚧",
    "h": "El género de los nombres: las profesiones",
-   "html": "<p>الأسماء المنتهية بـ<b>-dor · -tor · -sor</b> تأخذ <b>-a</b> في المؤنث: <b>escritor → escritora · investigador → investigadora · profesor → profesora · director → directora · diseñador → diseñadora</b>.</p><p>وفي حالات يكون الفرق في نهاية مختلفة: <b>actor → actriz · alcalde → alcaldesa · poeta → poetisa</b>.</p><p>والأسماء المنتهية بـ<b>-ista</b> و<b>-ante</b> لها <b>صيغة واحدة</b> للمذكر والمؤنث: <b>periodista · cantante · electricista · futbolista · guía turístico</b> (هذه الأخيرة تتغير صفتها فقط).</p>"
+   "html": "<p>الأسماء المنتهية بـ <b>-dor · -tor · -sor</b> تأخذ <b>-a</b> في المؤنث: <b>escritor → escritora · investigador → investigadora · profesor → profesora · director → directora · diseñador → diseñadora</b>.</p><p>وفي حالات يكون الفرق في نهاية مختلفة: <b>actor → actriz · alcalde → alcaldesa · poeta → poetisa</b>.</p><p>والأسماء المنتهية بـ <b>-ista</b> و <b>-ante</b> لها <b>صيغة واحدة</b> للمذكر والمؤنث: <b>periodista · cantante · electricista · futbolista · guía turístico</b> (هذه الأخيرة تتغير صفتها فقط).</p>"
   },
   {
    "icon": "🎯",
@@ -32,7 +32,7 @@ registerLesson({
   {
    "icon": "🔤",
    "h": "El número de los nombres",
-   "html": "<p><b>¡FÍJATE!</b> كثير من الأسماء المنتهية بـ<b>-s</b> لها <b>الشكل نفسه</b> في المفرد والجمع: <b>el / los lunes, martes, miércoles, jueves, viernes · el / los cumpleaños, paraguas, microondas · la / las crisis, tesis</b>.</p><p>ولا تتبع القاعدة العامة إلا إذا كان الحرف الأخير عليه <b>acento مكتوب</b>: <b>país → países · inglés → ingleses · autobús → autobuses</b>.</p><p>ومن التمرين: <b>El jueves que viene acaban las clases y el viernes vamos a Helwan a casa de mis abuelos como todos los viernes, y nos quedamos allí hasta el domingo. Este fin de semana es especial, porque el sábado es el cumpleaños de mi hermano Youssef y vamos a hacerle una fiesta. Todos los cumpleaños hacemos fiestas. Me hicieron muchos regalos, pero el que más me gustó fue el paraguas que me regaló mi madre. Después de la fiesta mi madre preparó palomitas en el microondas.</b></p>"
+   "html": "<p><b>¡FÍJATE!</b> كثير من الأسماء المنتهية بـ <b>-s</b> لها <b>الشكل نفسه</b> في المفرد والجمع: <b>el / los lunes, martes, miércoles, jueves, viernes · el / los cumpleaños, paraguas, microondas · la / las crisis, tesis</b>.</p><p>ولا تتبع القاعدة العامة إلا إذا كان الحرف الأخير عليه <b>acento مكتوب</b>: <b>país → países · inglés → ingleses · autobús → autobuses</b>.</p><p>ومن التمرين: <b>El jueves que viene acaban las clases y el viernes vamos a Helwan a casa de mis abuelos como todos los viernes, y nos quedamos allí hasta el domingo. Este fin de semana es especial, porque el sábado es el cumpleaños de mi hermano Youssef y vamos a hacerle una fiesta. Todos los cumpleaños hacemos fiestas. Me hicieron muchos regalos, pero el que más me gustó fue el paraguas que me regaló mi madre. Después de la fiesta mi madre preparó palomitas en el microondas.</b></p>"
   },
   {
    "icon": "🧠",

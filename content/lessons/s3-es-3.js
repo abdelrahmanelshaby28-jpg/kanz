@@ -7,12 +7,12 @@ registerLesson({
   {
    "icon": "⌨️",
    "h": "El imperativo irregular (tú / usted)",
-   "html": "<p>ثمانية أفعال أمر شاذة في صيغة <b>tú</b> و<b>usted</b>:</p><p><b>(Tú)</b> sé · haz · ten · pon · di · ve · ven · sal</p><p><b>(Usted)</b> sea · haga · tenga · ponga · diga · vaya · venga · salga</p><p>أفعالها الأصلية: <b>ser · hacer · tener · poner · decir · ir · venir · salir</b>.</p><p>ومن التمارين: <b>Hijo, sé bueno. Tienes que estudiar más. · Mishmish, sal del frigorífico. Eres un gato malo. · Ven al cine conmigo esta tarde. Te invito. · Ten cuidado. Mira bien antes de cruzar la calle. · Pon los libros encima de la mesa. · Haga deporte. Usted necesita hacer un poco de ejercicio.</b></p>"
+   "html": "<p>ثمانية أفعال أمر شاذة في صيغة <b>tú</b> و <b>usted</b>:</p><p><b>(Tú)</b> sé · haz · ten · pon · di · ve · ven · sal</p><p><b>(Usted)</b> sea · haga · tenga · ponga · diga · vaya · venga · salga</p><p>أفعالها الأصلية: <b>ser · hacer · tener · poner · decir · ir · venir · salir</b>.</p><p>ومن التمارين: <b>Hijo, sé bueno. Tienes que estudiar más. · Mishmish, sal del frigorífico. Eres un gato malo. · Ven al cine conmigo esta tarde. Te invito. · Ten cuidado. Mira bien antes de cruzar la calle. · Pon los libros encima de la mesa. · Haga deporte. Usted necesita hacer un poco de ejercicio.</b></p>"
   },
   {
    "icon": "🔗",
    "h": "Imperativo + pronombre de CD",
-   "html": "<p><b>¡FÍJATE!</b> مع الأمر تُكتب ضمائر المفعول المباشر <b>بعده</b> و<b>ملتصقة به</b>: <b>lo · la · los · las</b>.</p><p>ومن الحوار: <b>¿Puedo coger el lápiz? — Cógelo, cógelo. · ¿Puedo cerrar la ventana? — Ciérrala, ciérrala. · ¿Puedo borrar la pizarra? — Bórrala, bórrala. · ¿Puedo cerrar las ventanas? — Ciérralas, ciérralas. · ¿Puedo apagar el ordenador? — Apágalo, apágalo. · ¿Puedo tirar a la basura estos papeles? — Tíralos, tíralos.</b></p><p>ومن التمارين: <b>¿Puedo cerrar la puerta? — Ciérrala, ciérrala. · ¿Puedo abrir la ventana? — Ábrela, ábrela. · ¿Puedo coger un caramelo? — Cógelo, cógelo. · ¿Puedo tirar este periódico? — Tíralo, tíralo. · ¿Puedo hacer los deberes ahora? — Hazlos, hazlos. · ¿Puedo poner la televisión? — Ponla, ponla.</b></p>"
+   "html": "<p><b>¡FÍJATE!</b> مع الأمر تُكتب ضمائر المفعول المباشر <b>بعده</b> و <b>ملتصقة به</b>: <b>lo · la · los · las</b>.</p><p>ومن الحوار: <b>¿Puedo coger el lápiz? — Cógelo, cógelo. · ¿Puedo cerrar la ventana? — Ciérrala, ciérrala. · ¿Puedo borrar la pizarra? — Bórrala, bórrala. · ¿Puedo cerrar las ventanas? — Ciérralas, ciérralas. · ¿Puedo apagar el ordenador? — Apágalo, apágalo. · ¿Puedo tirar a la basura estos papeles? — Tíralos, tíralos.</b></p><p>ومن التمارين: <b>¿Puedo cerrar la puerta? — Ciérrala, ciérrala. · ¿Puedo abrir la ventana? — Ábrela, ábrela. · ¿Puedo coger un caramelo? — Cógelo, cógelo. · ¿Puedo tirar este periódico? — Tíralo, tíralo. · ¿Puedo hacer los deberes ahora? — Hazlos, hazlos. · ¿Puedo poner la televisión? — Ponla, ponla.</b></p>"
   },
   {
    "icon": "🙋",
@@ -22,7 +22,7 @@ registerLesson({
   {
    "icon": "🎁",
    "h": "Pronombres de complemento indirecto",
-   "html": "<p><b>(A mí) me · (A ti) te · (A él / A ella / A usted) le · (A nosotros) nos · (A vosotros) os · (A ellos / A ellas / A ustedes) les</b></p><p><b>Doy un regalo a María → Le doy un regalo.</b> «un regalo» مفعول مباشر، و«a María» مفعول غير مباشر نستبدله بـ<b>le</b> حتى لا نكرر الاسم.</p><p>ومن الحوار: <b>Ayer fuimos al City Stars y mis padres nos compraron dos ordenadores, uno a mi hermano y otro a mí. · ¿Os han comprado un ordenador portátil a cada uno? · No, a mí no. Le han comprado un portátil a mi hermano. · A ti también te han comprado uno, ¿no? · Sí, me han comprado uno, pero no es portátil. · ¿Y tú qué les has dicho?</b></p><p>ومن التمارين: <b>Le he comprado un regalo de cumpleaños a mi madre. · El jefe le ha dado vacaciones a Sofía. · A mis padres les he regalado un ramo de flores. · Mi madre me ha preparado la cena a mis hermanos y a mí. · Mi novio me dio una rosa roja el día de San Valentín. · Si apruebas el examen te compro un juguete.</b></p>"
+   "html": "<p><b>(A mí) me · (A ti) te · (A él / A ella / A usted) le · (A nosotros) nos · (A vosotros) os · (A ellos / A ellas / A ustedes) les</b></p><p><b>Doy un regalo a María → Le doy un regalo.</b> «un regalo» مفعول مباشر، و«a María» مفعول غير مباشر نستبدله بـ <b>le</b> حتى لا نكرر الاسم.</p><p>ومن الحوار: <b>Ayer fuimos al City Stars y mis padres nos compraron dos ordenadores, uno a mi hermano y otro a mí. · ¿Os han comprado un ordenador portátil a cada uno? · No, a mí no. Le han comprado un portátil a mi hermano. · A ti también te han comprado uno, ¿no? · Sí, me han comprado uno, pero no es portátil. · ¿Y tú qué les has dicho?</b></p><p>ومن التمارين: <b>Le he comprado un regalo de cumpleaños a mi madre. · El jefe le ha dado vacaciones a Sofía. · A mis padres les he regalado un ramo de flores. · Mi madre me ha preparado la cena a mis hermanos y a mí. · Mi novio me dio una rosa roja el día de San Valentín. · Si apruebas el examen te compro un juguete.</b></p>"
   },
   {
    "icon": "⚖️",
@@ -32,7 +32,7 @@ registerLesson({
   {
    "icon": "🥇",
    "h": "mejor, peor, mayor, menor",
-   "html": "<p><b>¡FÍJATE!</b> <b>bueno → mejor · malo → peor · grande → mayor · pequeño → menor</b></p><p><b>mayor</b> و<b>menor</b> تُستعملان أساسًا للمقارنة في <b>السن</b>: <b>Said tiene dieciséis años y Nura catorce. Said es mayor que Nura, y Nura es menor que Said.</b></p><p>ومن التمارين: <b>Mi cuaderno es mejor que tu cuaderno. · Esta marca de aceite es mejor que esa. · Juan tiene veinte años y Alicia dieciocho. · Raquel es menor que sus hermanos. · El Ahly es mejor que el Zamalek. · Mi ordenador es peor que el tuyo.</b></p>"
+   "html": "<p><b>¡FÍJATE!</b> <b>bueno → mejor · malo → peor · grande → mayor · pequeño → menor</b></p><p><b>mayor</b> و <b>menor</b> تُستعملان أساسًا للمقارنة في <b>السن</b>: <b>Said tiene dieciséis años y Nura catorce. Said es mayor que Nura, y Nura es menor que Said.</b></p><p>ومن التمارين: <b>Mi cuaderno es mejor que tu cuaderno. · Esta marca de aceite es mejor que esa. · Juan tiene veinte años y Alicia dieciocho. · Raquel es menor que sus hermanos. · El Ahly es mejor que el Zamalek. · Mi ordenador es peor que el tuyo.</b></p>"
   },
   {
    "icon": "❓",

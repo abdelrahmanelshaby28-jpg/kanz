@@ -7,7 +7,7 @@ registerLesson({
   {
    "icon": "📜",
    "h": "El Pretérito Imperfecto: formas regulares",
-   "html": "<p>نضيف إلى جذر الفعل النهايات التالية:</p><p><b>Verbos en -AR</b> (llevar): <b>yo llevaba · tú llevabas · él/ella/usted llevaba · nosotros/as llevábamos · vosotros/as llevabais · ellos/as/ustedes llevaban</b></p><p><b>Verbos en -ER</b> (hacer): <b>yo hacía · tú hacías · él/ella/usted hacía · nosotros/as hacíamos · vosotros/as hacíais · ellos/as/ustedes hacían</b></p><p><b>Verbos en -IR</b> (vivir): <b>yo vivía · tú vivías · él/ella/usted vivía · nosotros/as vivíamos · vosotros/as vivíais · ellos/as/ustedes vivían</b></p><p><b>ملاحظة مهمة:</b> الأفعال المنتهية بـ<b>-er</b> و<b>-ir</b> لها <b>نفس النهايات</b> في هذا الزمن.</p>"
+   "html": "<p>نضيف إلى جذر الفعل النهايات التالية:</p><p><b>Verbos en -AR</b> (llevar): <b>yo llevaba · tú llevabas · él/ella/usted llevaba · nosotros/as llevábamos · vosotros/as llevabais · ellos/as/ustedes llevaban</b></p><p><b>Verbos en -ER</b> (hacer): <b>yo hacía · tú hacías · él/ella/usted hacía · nosotros/as hacíamos · vosotros/as hacíais · ellos/as/ustedes hacían</b></p><p><b>Verbos en -IR</b> (vivir): <b>yo vivía · tú vivías · él/ella/usted vivía · nosotros/as vivíamos · vosotros/as vivíais · ellos/as/ustedes vivían</b></p><p><b>ملاحظة مهمة:</b> الأفعال المنتهية بـ <b>-er</b> و <b>-ir</b> لها <b>نفس النهايات</b> في هذا الزمن.</p>"
   },
   {
    "icon": "⚠️",
