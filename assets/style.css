@@ -296,8 +296,8 @@ sup::before, sub::before { content: "\200C"; }
   background: #faf6ff; border: 1px solid var(--line); border-radius: 14px;
 }
 .linkblock .linklist li a { min-width: 0; overflow-wrap: anywhere; }
-.linkblock .linklist li small { color: var(--muted); font-size: 13px; }
-.linkblock .why { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.linkblock .linklist li small { color: var(--muted); font-size: 13px; margin-inline-start: 2px; }
+.linkblock .why { display: inline-flex; flex-wrap: wrap; gap: 5px; margin-inline-start: 6px; }
 .linkblock .ct {
   background: #f1eaff; color: var(--primary-dark);
   border-radius: 999px; padding: 1px 8px;
