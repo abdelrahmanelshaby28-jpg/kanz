@@ -561,6 +561,7 @@
         <h2><span>🗝️</span>${L(d).terms}</h2>
         <div class="terms">${terms(d).map(([w, m]) => `<div class="term"><b>${w}</b>${m ? `<span>${m}</span>` : ""}</div>`).join("")}</div>
       </article>` : ""}
+      <div class="ks-mount" data-lesson="${lid}" data-grade="${f.g.id}" data-subject="${f.s.id}"></div>
       <h2 class="sec" id="quiz">${L(d).quiz(d.levels.reduce((n, l) => n + (l.questions || []).filter(playable).length, 0))}</h2>
       <p class="lead">${L(d).hint(Math.min(...sizes), Math.max(...sizes))}</p>
       <div class="levels">
@@ -580,6 +581,8 @@
     wrapTables(app);
     if (d.lang !== "en") fixMath(app);
     raisePowers(app, lid);
+    const ks = app.querySelector(".ks-mount");
+    if (ks && window.KanzSummaries) window.KanzSummaries.mount(ks, lid, ks.dataset.grade, ks.dataset.subject);
   }
 
   // جداول الشرح تُلفّ بحاوية تتمرر أفقيًا بدل ما تخرج عن الصفحة على الموبايل
