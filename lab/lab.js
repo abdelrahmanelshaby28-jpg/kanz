@@ -32,7 +32,7 @@
     GRADES.forEach(function (g) {
       (g.subjects || []).forEach(function (s) {
         (s.lessons || []).forEach(function (l, i) {
-          INDEX.push({ id: l.id, title: l.title, unit: l.unit, gid: g.id, gname: g.name, sid: s.id, sname: s.name, sicon: s.icon, i: i });
+          INDEX.push({ id: l.id, title: l.title, unit: l.unit, file: l.file, gid: g.id, gname: g.name, sid: s.id, sname: s.name, sicon: s.icon, i: i });
         });
       });
     });
@@ -151,12 +151,12 @@
       return '<section class="unit"><h3>' + esc(u) + '</h3><div class="stack" style="margin-top:8px">' +
         map[u].map(function (l) {
           var idx = INDEX.findIndex(function (x) { return x.id === l.id; });
-          return '<div class="card lesson">' +
+          return '<a class="card lesson" href="#/l/' + l.id + '">' +
             '<div class="num">' + n(idx >= 0 ? (INDEX[idx].i + 1) : 1) + '</div>' +
             '<div class="mid"><p class="rtitle">' + esc(l.title) + '</p>' +
             '<div class="meta"><span class="tag">' + qText(qOf(l.id)) + '</span><span class="tag">' + lvText(lvOf(l.id)) + '</span></div></div>' +
-            '<a class="gobtn" href="#/l/' + l.id + '">ابدأ</a>' +
-            '</div>';
+            '<span class="go">ابدأ</span>' +
+            '</a>';
         }).join("") + '</div></section>';
     }).join("");
     return '<main class="wrap">' +
@@ -185,11 +185,40 @@
         '<h1 style="margin-top:8px">' + esc(it.title) + '</h1>' +
         '<div class="meta"><span class="tag">' + qText(qOf(it.id)) + '</span><span class="tag">' + lvText(lvOf(it.id)) + '</span><span class="tag ok">تصحيح فوري</span></div>' +
       '</section>' +
-      '<div class="ctas" style="margin-top:14px"><a class="btn violet" href="' + APP + '#/l/' + it.id + '">ابدأ الأسئلة (' + n(qOf(it.id)) + ')</a>' +
-        (next ? '<a class="btn line" style="flex:0 0 auto;padding:0 16px" href="#/l/' + next.id + '">الدرس التالي</a>' : "") + '</div>' +
+      '<article class="lbody" id="lesson-body"><p class="note">بيتحمّل الدرس…</p></article>' +
       '<div id="ks-slot" data-grade="' + esc(it.gid) + '" data-subject="' + esc(it.sid) + '"></div>' +
-      '<div class="foot-nav">' + (prev ? '<a class="btn line" href="#/l/' + prev.id + '">الدرس السابق</a>' : "") + '</div>' +
+      '<section class="qcta">' +
+        '<a class="btn violet" href="' + APP + '#/l/' + it.id + '">ابدأ الأسئلة (' + n(qOf(it.id)) + ')</a>' +
+      '</section>' +
+      '<div class="foot-nav">' +
+        (prev ? '<a class="btn line" href="#/l/' + prev.id + '">الدرس السابق</a>' : "") +
+        (next ? '<a class="btn line" href="#/l/' + next.id + '">الدرس التالي</a>' : "") +
+      '</div>' +
       '</main>';
+  }
+
+  function loadLessonBody(it) {
+    var box = document.getElementById("lesson-body");
+    if (!box || !it.file) return Promise.resolve();
+    return fetch("/kanz/content/lessons/" + it.file, { cache: "force-cache" })
+      .then(function (r) { if (!r.ok) throw new Error("no file"); return r.text(); })
+      .then(function (src) {
+        var found = null;
+        try { new Function("registerLesson", src)(function (o) { if (o && o.id === it.id) found = o; }); } catch (e) { throw e; }
+        if (!found) throw new Error("no lesson");
+        var html = "";
+        // شرح الدرس نفسه HTML جاهز من محتوى الموقع، فبيتحط زي ما هو (زي الصفحة الحية)
+        if (found.intro) html += '<p class="lintro">' + found.intro + '</p>';
+        (found.sections || []).forEach(function (sec) {
+          html += '<section class="lsec">' + (sec.h ? '<h3>' + esc(sec.h) + '</h3>' : '') + (sec.html || "") + '</section>';
+        });
+        if (!html) html = '<p class="note">الدرس ده لسه من غير شرح مكتوب.</p>';
+        box.innerHTML = html;
+        return found;
+      })
+      .catch(function () {
+        box.innerHTML = '<p class="note">مش قادر أجيب شرح الدرس دلوقتي — الأسئلة والملخصات شغالين زي ما هما.</p>';
+      });
   }
 
   function route() {
@@ -202,9 +231,14 @@
     else html = home();
     root.innerHTML = html;
     window.scrollTo(0, 0);
-    if ((m = h.match(/^#\/l\/([^/]+)/)) && window.KanzSummaries) {
-      var slot = document.getElementById("ks-slot");
-      if (slot) { try { window.KanzSummaries.mount(slot, m[1], slot.dataset.grade, slot.dataset.subject); } catch (e) {} }
+    if ((m = h.match(/^#\/l\/([^/]+)/))) {
+      var lid = m[1], it = findLesson(lid);
+      loadLessonBody(it).then(function () {
+        var slot = document.getElementById("ks-slot");
+        if (slot && window.KanzSummaries) {
+          try { window.KanzSummaries.mount(slot, lid, slot.dataset.grade, slot.dataset.subject); } catch (e) {}
+        }
+      });
     }
     var q = document.getElementById("q");
     if (q) q.addEventListener("input", function () { search(q.value); });
