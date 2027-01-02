@@ -69,7 +69,7 @@ h2.sec { font-size: 26px; margin: 34px 0 14px; }
 }
 a.card:hover, button.card:hover { transform: translateY(-4px); border-color: var(--primary); }
 .card .big { font-size: 38px; line-height: 1; margin-bottom: 8px; }
-.card h3 { margin: 0; font-size: 20px; }
+.card h3 { margin: 0; font-size: 20px; unicode-bidi: plaintext; }
 .card small { color: var(--muted); }
 .card.soon { opacity: .6; }
 .num {

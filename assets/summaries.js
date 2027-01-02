@@ -175,7 +175,7 @@
     var meta = el("div", "ks-meta");
     var count = el("span", "ks-count", "٠ / ١٢٠٠");
     count.setAttribute("dir", "ltr");
-    var hint = el("p", "ks-hint", "الاسم الأول بس، من غير اسم العيلة · من غير لينك أو رقم تليفون أو إيميل أو صور");
+    var hint = el("p", "ks-hint", "الاسم الأول بس، بدون اسم العيلة أو لينك أو رقم تليفون أو إيميل أو صور");
     meta.appendChild(hint);
     meta.appendChild(count);
 
